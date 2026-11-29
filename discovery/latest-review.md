@@ -1,4 +1,4 @@
-# SHOWS automated discovery review — 2026-11-27
+# SHOWS automated discovery review — 2026-11-29
 
 Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.
 
@@ -8,45 +8,47 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 | Source | Result | Items checked | New | Music | Unclassified | With art | Held | Skipped |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Black Water | Checked | 7 | 0 | 0 | 0 | 0 | 0 | 7 |
-| High Water Mark | Checked | 66 | 1 | 0 | 1 | 0 | 0 | 65 |
+| Black Water | Checked | 8 | 1 | 1 | 0 | 0 | 0 | 7 |
+| High Water Mark | Checked | 65 | 1 | 0 | 1 | 0 | 0 | 64 |
 | Soundcontrol PDX | Checked | 5 | 0 | 0 | 0 | 0 | 3 | 2 |
 | Twilight Cafe and Bar | Checked | 32 | 0 | 0 | 0 | 0 | 3 | 29 |
-| Star Theater | Checked | 36 | 0 | 0 | 0 | 0 | 3 | 33 |
-| Dante's | Checked | 44 | 2 | 0 | 2 | 2 | 3 | 39 |
-| Roseland Theater | Checked | 30 | 0 | 0 | 0 | 0 | 3 | 27 |
-| Wonder Ballroom | Checked | 31 | 0 | 0 | 0 | 0 | 9 | 22 |
-| Hawthorne Theatre | Checked | 40 | 0 | 0 | 0 | 0 | 3 | 37 |
-| Crystal Ballroom | Checked | 51 | 0 | 0 | 0 | 0 | 3 | 48 |
-| Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 2 | 28 |
-| Turn! Turn! Turn! | Checked | 20 | 1 | 1 | 0 | 1 | 1 | 18 |
-| Kenton Club | Checked | 10 | 0 | 0 | 0 | 0 | 4 | 6 |
-| Mississippi Studios / Polaris Hall | Checked | 30 | 0 | 0 | 0 | 0 | 0 | 30 |
-| Holocene | Checked | 49 | 0 | 0 | 0 | 0 | 20 | 29 |
+| Star Theater | Checked | 34 | 0 | 0 | 0 | 0 | 3 | 31 |
+| Dante's | Checked | 43 | 2 | 2 | 0 | 2 | 3 | 38 |
+| Roseland Theater | Checked | 29 | 0 | 0 | 0 | 0 | 2 | 27 |
+| Wonder Ballroom | Checked | 30 | 0 | 0 | 0 | 0 | 8 | 22 |
+| Hawthorne Theatre | Checked | 37 | 0 | 0 | 0 | 0 | 2 | 35 |
+| Crystal Ballroom | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Revolution Hall | Checked | 30 | 2 | 0 | 2 | 2 | 1 | 27 |
+| Turn! Turn! Turn! | Checked | 19 | 1 | 1 | 0 | 1 | 1 | 17 |
+| Kenton Club | Checked | 8 | 0 | 0 | 0 | 0 | 3 | 5 |
+| Mississippi Studios / Polaris Hall | Checked | 30 | 3 | 0 | 2 | 3 | 0 | 27 |
+| Holocene | Checked | 47 | 0 | 0 | 0 | 0 | 19 | 28 |
 | Starday Tavern | Checked | 1592 | 0 | 0 | 0 | 0 | 45 | 1547 |
-| The Off Beat / Friends of Noise | Checked | 13 | 0 | 0 | 0 | 0 | 4 | 9 |
-| Aladdin Theater | Checked | 79 | 0 | 0 | 0 | 0 | 3 | 76 |
-| Mission Theater | Checked | 57 | 0 | 0 | 0 | 0 | 1 | 56 |
+| The Off Beat / Friends of Noise | Checked | 11 | 0 | 0 | 0 | 0 | 4 | 7 |
+| Aladdin Theater | Checked | 77 | 0 | 0 | 0 | 0 | 3 | 74 |
+| Mission Theater | Checked | 55 | 0 | 0 | 0 | 0 | 1 | 54 |
 | Nova PDX | Checked | 12 | 0 | 0 | 0 | 0 | 0 | 12 |
-| Lola's Room | Checked | 11 | 0 | 0 | 0 | 0 | 2 | 9 |
-| The Showdown | Checked | 51 | 0 | 0 | 0 | 0 | 14 | 37 |
-| 45 East | Checked | 16 | 0 | 0 | 0 | 0 | 0 | 16 |
+| Lola's Room | Checked | 10 | 0 | 0 | 0 | 0 | 1 | 9 |
+| The Showdown | Checked | 49 | 0 | 0 | 0 | 0 | 13 | 36 |
+| 45 East | Checked | 14 | 0 | 0 | 0 | 0 | 0 | 14 |
 | Mammoth Northwest | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| The 1905 | Checked | 8 | 3 | 3 | 0 | 3 | 1 | 4 |
+| The 1905 | Checked | 8 | 1 | 1 | 0 | 1 | 0 | 7 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 1 | 49 |
-| Alberta Street Pub | Checked | 57 | 0 | 0 | 0 | 0 | 7 | 50 |
-| Alberta Rose Theatre | Checked | 57 | 0 | 0 | 0 | 0 | 5 | 52 |
+| Alberta Street Pub | Checked | 53 | 0 | 0 | 0 | 0 | 7 | 46 |
+| Alberta Rose Theatre | Checked | 55 | 0 | 0 | 0 | 0 | 5 | 50 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ### Classification review
 
-New candidate categories: **Music** 4 · **Unclassified** 3.
-**3 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 5 · **Unclassified** 5 · **Workshops** 1.
+**5 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- High Water Mark Lounge: Filthy Dyke! — https://www.treetix.com/event/204967/highwatermark
-- Dante's: BLACK HEARTS — https://www.danteslive.com/tm-event/black-hearts/
-- Dante's: JEFFREY NOTHING with Sister Kill Cycle & Guests — https://www.danteslive.com/tm-event/jeffrey-nothing-with-sister-kill-cycle-guests/
+- High Water Mark Lounge: Free Show! Nate's birthday party! — https://www.treetix.com/event/204968/highwatermark
+- Revolution Hall: Garcia Birthday Band — https://www.etix.com/ticket/p/69058105/garcia-birthday-band-portland-revolution-hall
+- Revolution Hall: Pigs on the Wing: Beyond Pompeii — https://www.etix.com/ticket/p/30492694/pigs-on-the-wingbeyond-pompeii-portland-revolution-hall
+- Mississippi Studios: Portland Songwriters Guild: Holiday Hits Vol. 5 — https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios
+- Mississippi Studios: Nasalrod (7-Inch Release) — https://www.etix.com/ticket/p/82138674/nasalrod-7inch-release-portland-mississippi-studios
 
 ### Connections requiring work
 
@@ -69,6 +71,7 @@ New candidate categories: **Music** 4 · **Unclassified** 3.
 
 ### Failed source checks
 
+- crystal-ballroom: Crystal official page exposes no first-party event links; audit changed layout
 - atlantis-lounge: Atlantis source returned no verified original dated events
 
 
@@ -76,7 +79,7 @@ New candidate categories: **Music** 4 · **Unclassified** 3.
 
 Compared only **uniquely matched event-specific primary URLs** found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 4** · Ambiguous matching source URLs: 3.
+**Potential changes: 4** · Ambiguous matching source URLs: 4.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
@@ -85,26 +88,33 @@ Compared only **uniquely matched event-specific primary URLs** found again in th
 | Listed time changed | The Showdown — Casual Eddie | 20:00 → 21:00 | https://www.showdownpdx.com/tm-event/casual-eddie-7/ |
 | Listed time changed | The Showdown — Tropical Latin Goth Club NYE Pari | 20:00 → 21:00 | https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/ |
 
-The 3 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
+The 4 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
 
-## New candidates: 7
+## New candidates: 11
 
+- black-water: 1 proposals
 - high-water: 1 proposals
 - dantes: 2 proposals
+- revolution-hall: 2 proposals
 - turn-turn-turn: 1 proposals
-- the-1905: 3 proposals
+- mississippi-polaris: 3 proposals
+- the-1905: 1 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2026-12-11 | Filthy Dyke! | High Water Mark Lounge | 20:00 (doors/show unverified) | https://www.treetix.com/event/204967/highwatermark |
-| 2027-02-13 | BLACK HEARTS | Dante's | 21:00 (doors/show unverified) | https://www.danteslive.com/tm-event/black-hearts/ |
-| 2027-02-18 | JEFFREY NOTHING with Sister Kill Cycle & Guests | Dante's | 19:30 (doors/show unverified) | https://www.danteslive.com/tm-event/jeffrey-nothing-with-sister-kill-cycle-guests/ |
-| 2026-12-17 | Water Shrews + V. Vecker (Fla) + Tom Scully (Sea) + PatrickMcCauley | Turn! Turn! Turn! | 20:00 (doors/show unverified) | https://app.opendate.io/e/water-shrews-v-vecker-fla-tom-scully-sea-patrickmccauley-december-17-2026-806010 |
-| 2026-12-02 | Christopher Brown Quartet — 6:30 PM show | The 1905 | 18:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13240/2026-12-02 |
-| 2026-12-02 | Christopher Brown Quartet — 8:30 PM show | The 1905 | 20:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13240/2026-12-02 |
-| 2026-12-03 | Aimee Nolte Quartet — 6:30 PM show | The 1905 | 18:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13241/2026-12-03 |
+| 2026-12-26 | DJ SMOOTH HOPPERATOR | Black Water | 00:00 (doors/show unverified) | https://bar.blackwaterpdx.com/ |
+| 2026-12-30 | Free Show! Nate's birthday party! | High Water Mark Lounge | 19:30 (doors/show unverified) | https://www.treetix.com/event/204968/highwatermark |
+| 2026-12-25 | HOTWAX disco~glam~metal~punk~hiphop | Dante's | 23:55 (doors/show unverified) | https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/ |
+| 2026-12-26 | SMASH disco~glam~metal~punk-hiphop | Dante's | 23:30 (doors/show unverified) | https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/ |
+| 2027-01-16 | Garcia Birthday Band | Revolution Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/69058105/garcia-birthday-band-portland-revolution-hall |
+| 2027-01-23 | Pigs on the Wing: Beyond Pompeii | Revolution Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/30492694/pigs-on-the-wingbeyond-pompeii-portland-revolution-hall |
+| 2026-12-26 | Marcia Bassett & St Celfer + Nowhere Flower + The Tenses | Turn! Turn! Turn! | 20:00 (doors/show unverified) | https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257 |
+| 2026-12-17 | Portland Songwriters Guild: Holiday Hits Vol. 5 | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios |
+| 2026-12-18 | Nasalrod (7-Inch Release) | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/82138674/nasalrod-7inch-release-portland-mississippi-studios |
+| 2026-12-19 | Grass with Class featuring Band of Comerados | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/49320816/grass-with-class-featuring-band-of-comerados-portland-polaris-hall |
+| 2026-12-03 | Aimee Nolte Quartet — 8:30 PM show | The 1905 | 20:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13241/2026-12-03 |
 
-## Held for review: 140
+## Held for review: 128
 
 - [soundcontrol-pdx] Mustard Plug, The Planet Smashers, The Venomous Pinks — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204952/soundcontrol
 - [soundcontrol-pdx] Western Standard Time, The Cascadians, Weekend Kids, Impact Sound! — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204960/soundcontrol
@@ -118,10 +128,8 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [dantes] TRISTAN DAMRON followed by Sinferno Cabaret — Same venue/date; different existing bill; manual comparison https://www.danteslive.com/tm-event/tristan-damron-followed-by-sinferno-cabaret/
 - [dantes] RHEA C. ARACHNE followed by Sinferno Cabaret — Same venue/date; different existing bill; manual comparison https://www.danteslive.com/tm-event/rhea-c-arachne-followed-by-sinferno-cabaret/
 - [dantes] BAZ MOTO followed by Sinferbno Cabaret — Same venue/date; different existing bill; manual comparison https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/
-- [roseland] The Amity Affliction: HOUSE OF CARDS 2026 — Same venue/date; different existing bill; manual comparison https://roselandpdx.com/event/the-amity-affliction-house-of-cards-2026/roseland-theater/portland-oregon/
 - [roseland] Frankie and the Witch Fingers + Gibby Haynes: Butthole Surfer Mania — Same venue/date; different existing bill; manual comparison https://roselandpdx.com/event/frankie-and-the-witch-fingers-gibby-haynes-butthole-surfer-mania/roseland-theater/portland-oregon/
 - [roseland] Smith & Myers – Early Entry Package ADD-ON (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event https://roselandpdx.com/event/smith-myers-early-entry-package-add-on-entry-ticket-not-included/roseland-theater/portland-oregon/
-- [wonder-ballroom] J-Fell Nite Wave — Same venue/date; different existing bill; manual comparison https://wonderballroom.com/event/j-fell-nite-wave-present-the-cure-depeche-mode-new-order-tribute-night/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] feeble little horse — Same venue/date; different existing bill; manual comparison https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] Earlybirds Club - Hip-Hop & R&B Night | Wonder Ballroom — Primary event title does not publish a full dated year https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] Jack Kays - Jack Kays And His Band | Wonder Ballroom — Primary event title does not publish a full dated year https://wonderballroom.com/event/jack-kays-jack-kays-and-his-band/wonder-ballroom/portland-oregon/
@@ -130,20 +138,13 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [wonder-ballroom] *Rescheduled & Moved to Hawthorne Theatre* SiM - HOOMAN WORLD TOUR | Wonder Ballroom — Moved, postponed or canceled show; not at Wonder Ballroom https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] Hazlett — Event body date does not match the official title date https://wonderballroom.com/event/hazlett/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] Xana - Where Else Would I Go? | Wonder Ballroom — Primary event title does not publish a full dated year https://wonderballroom.com/event/xana-where-else-would-i-go/wonder-ballroom/portland-oregon/
-- [hawthorne-theatre] DJ RAPHI — Same venue/date; different existing bill; manual comparison https://hawthornetheatre.com/event/dj-raphi/hawthorne-theatre/portland-oregon/
 - [hawthorne-theatre] MATT HANSEN – THE ORCHID TOUR – Soundcheck Experience UPGRADE (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event https://hawthornetheatre.com/event/matt-hansen-the-orchid-tour-soundcheck-experience-upgrade-entry-ticket-not-included/hawthorne-theatre/portland-oregon/
 - [hawthorne-theatre] Taylor Fest *RESCHEDULED DATE* — Venue reports show moved, canceled or postponed https://hawthornetheatre.com/event/taylor-fest-rescheduled-date/hawthorne-theatre/portland-oregon/
-- [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/
-- [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/
-- [crystal-ballroom] 4th Annual Celebration of the 1968 Grateful Dead Concerts — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/
-- [revolution-hall] Neurosis — Missing full weekday/year or source-provided UTC date on official show card https://www.etix.com/ticket/p/36423231/neurosis-portland-revolution-hall
-- [revolution-hall] Neurosis — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/91554135/neurosis-portland-revolution-hall
+- [revolution-hall] Pink Martini — Missing full weekday/year or source-provided UTC date on official show card https://www.etix.com/ticket/p/95614321/pink-martini-portland-revolution-hall
 - [turn-turn-turn] Tracey Nelson + Joe Glass — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468
-- [kenton-club] (2026-11-27) Madison True Band-Midnight Jade — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
 - [kenton-club] (2026-12-05) DJ Action Slacks Flame Peppermint Twist Holiday Dance Party — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
 - [kenton-club] (2026-12-12) The Trabants Holiday Review performing (The Ventures Christmas Album) Monovisions-The No Goes- Los Spooks-Cheex- — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
 - [kenton-club] (2026-12-26) NO Show New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
-- [holocene] VROOM VROOM: A Charli XCX Dance Night ft: DJ sets by Mr. Harry & PLUS — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-11-28-vroom-vroom-a-charli-xcx-dance-night-ft-dj-sets-by-mr-harry-plus
 - [holocene] Chai & Roses: Disco Tea Dance Party for QTBIPOC & Allies — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-11-29-chai-roses-disco-tea-dance-party-for-qtbipoc-allies
 - [holocene] Tommy Fleece: Live. Loud. Ultrasonic. Tour — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-02-tommy-fleece-live-loud-ultrasonic-tour-w-reserv
 - [holocene] Una Noche De Bienestar ft. Barrio Mestizo — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-03-una-noche-de-bienestar-ft-barrio-mestizo
@@ -216,9 +217,7 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [aladdin-theater] RESCHEDULED TO 2/19/27: Ladysmith Black Mambazo — Official changed-status or ticket-addon listing requires review https://www.etix.com/ticket/p/75251922/rescheduled-to-21927ladysmith-black-mambazo-portland-aladdin-theater
 - [aladdin-theater] Bruce Cockburn with Jeff Pevar and Inger Nova — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/57495192/bruce-cockburn-with-jeff-pevar-and-inger-nova-portland-aladdin-theater
 - [mission-theater] Dr. Brady Smith — Mission card lacks event identity, date or unambiguous published start https://www.mcmenamins.com/events/278043-dr-brady-smith
-- [lolas-room] Inaugural Holiday Bazaar Brewfest — Time range or TBA is not a published event start https://www.mcmenamins.com/events/278696-inaugural-holiday-bazaar-brewfest
 - [lolas-room] 2000s New Year's Eve Y2K Ball 2010s in Lola's Room — Shared Crystal Ballroom and Lola's Room event needs room-specific review https://www.mcmenamins.com/events/278503-2000s-new-years-eve-y2k-ball
-- [showdown] Black Friday Boot Scoot with Silk & Steel and Dance Lessons with Peggy and Jared — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/black-friday-boot-scoot-with-silk-steel-and-dance-lessons-with-peggy-and-jared/
 - [showdown] Madam Cooper's Country Cabaret — Original event detail lacks unambiguous full-year Google Calendar date https://www.showdownpdx.com/tm-event/madam-coopers-country-cabaret-69/
 - [showdown] FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 1 — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary/
 - [showdown] Katy Sue & the Holiness and Nina Yates & the Heartaches — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/katy-sue-the-holiness-and-nina-yates-the-heartaches/
@@ -232,7 +231,6 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [showdown] Madam Cooper's Country Cabaret — Original event detail lacks unambiguous full-year Google Calendar date https://www.showdownpdx.com/tm-event/madam-coopers-country-cabaret-70/
 - [showdown] Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-william-surly-the-barroom-gospel-and-keston-brouillette-the-pickled-hearts-8/
 - [showdown] Madam Cooper's Country Cabaret — Original event detail lacks unambiguous full-year Google Calendar date https://www.showdownpdx.com/tm-event/madam-coopers-country-cabaret-71/
-- [the-1905] CLOSED FOR THE HOLIDAY — Original ticket performance lacks a linked event-specific page https://the1905.turntabletickets.com/shows/13237/2026-11-27
 - [jack-london-revue] STORYVILLE CONFIDENTIAL "WEST COAST" NYE — Same venue/date; different existing bill; manual comparison https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
 - [alberta-street-pub] Bridgetown Trivia on the Heated Patio! — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9
 - [alberta-street-pub] YULE BE SORRY - BRADY TUCSON // HANNAH GLAVOR // LEXIE — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2026/12/14/yule-be-sorry-brady-tucson-hannah-glavor-lexie
@@ -247,8 +245,9 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [alberta-rose-theatre] Ballet of Lights: Sleeping Beauty in a Sparkling Show 2/21 — Original series performance date or independent ticket ID missing https://albertarosetheatre.com/calendar/category/series/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-2-21/alberta-rose-theatre/portland-oregon/
 - [alberta-rose-theatre] Ballet of Lights: Sleeping Beauty in a Sparkling Show 2/21 — Original series performance date or independent ticket ID missing https://albertarosetheatre.com/calendar/category/series/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-2-21/alberta-rose-theatre/portland-oregon/
 
-## Source errors: 1
+## Source errors: 2
 
+- crystal-ballroom: Crystal official page exposes no first-party event links; audit changed layout
 - atlantis-lounge: Atlantis source returned no verified original dated events
 
 ## Required editorial checks
