@@ -1,10 +1,10 @@
-# Portland music & independent culture source scout — 2026-11-26
+# Portland music & independent culture source scout — 2026-11-28
 
 **Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.
 
 This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**26 source pages attempted; 3 inaccessible/changed; 1 newly discovered links; 135 total recorded research leads.**
+**26 source pages attempted; 3 inaccessible/changed; 2 newly discovered links; 138 total recorded research leads.**
 
 ## Source health
 
@@ -41,7 +41,8 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| pdx-events-holiday-index | [Geek the Halls Holiday Craft Fair](https://www.pdxguildofgeeks.com/geek-the-halls) | possible-event-or-market-link | order-stone-100">Sunday, November 29 10:00 AM Geek the Halls Holiday Craft Fair · DoubleTree Hotel, Portland, OR <a href="https://www.google.com/maps/search/?ap |
+| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/60085572/fernando-viciconte-the-lucky-house-album-release-with-special-guest-luther-russell-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | -sm-3--> Buy Tickets |
+| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/93260618/white-album-xmas-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | -sm-3--> Buy Tickets |
 
 ## First-party venue connection watches
 
