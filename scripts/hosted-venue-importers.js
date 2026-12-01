@@ -25,6 +25,22 @@ function parseHostedLinks(html,source){
  if(links.length>75)throw Error(source.name+" calendar has over 75 links; pagination/coverage review needed");
  return links;
 }
+function safeEventsPageUrl(value,source){
+ try{
+  const u=new URL(value,source.baseUrl),base=new URL(source.baseUrl);
+  if(u.protocol!=="https:"||u.hostname!==base.hostname||u.username||u.password||u.port||u.search||u.hash)return null;
+  const m=/^\/events\/page\/([2-9]|1[0-2])\/?$/i.exec(u.pathname);
+  return m?u.href:null;
+ }catch(_){return null;}
+}
+function parseHostedPages(html,source){
+ const seen=new Set(),pages=[];
+ for(const a of String(html).matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>/gi)){
+  const url=safeEventsPageUrl(a[1],source);
+  if(url&&!seen.has(url)){seen.add(url);pages.push(url);}
+ }
+ return pages;
+}
 function decode(text){
  return String(text||"").replace(/&(?:nbsp|amp|quot|apos|lt|gt);/gi,c=>({ "&nbsp;":" ","&amp;":"&","&quot;":'"',"&apos;":"'","&lt;":"<","&gt;":">"}[c.toLowerCase()]||c))
   .replace(/&#(?:x([0-9a-f]+)|([0-9]+));/gi,(_,h,d)=>{const n=parseInt(h||d,h?16:10);return n>0&&n<=0x10ffff?String.fromCodePoint(n):" ";});
@@ -61,4 +77,4 @@ function parseHostedDetail(html,detailUrl,source){
   description:"Official "+room+" dated event page; verify the time, format and status before approval",
   ...(image?{artwork:image}:{})};
 }
-module.exports={safeEventUrl,parseHostedLinks,parseHostedDetail};
+module.exports={safeEventUrl,safeEventsPageUrl,parseHostedLinks,parseHostedPages,parseHostedDetail};
