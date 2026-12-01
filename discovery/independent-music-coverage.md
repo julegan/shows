@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-11-27
+# Independent original music source reconciliation — 2026-11-29
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -12,33 +12,33 @@ This audit covers observed first-party dated events at selected independent musi
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | failed | 0 |
 
-## 30-day window through 2026-12-27
+## 30-day window through 2026-12-29
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 5 | 4 | 0 | 1 | 5 |
-| Jack London Revue | 20 | 20 | 0 | 0 | 16 |
-| Alberta Street Pub | 50 | 44 | 0 | 6 | 41 |
+| The Off Beat / Friends of Noise | 4 | 3 | 0 | 1 | 4 |
+| Jack London Revue | 19 | 19 | 0 | 0 | 15 |
+| Alberta Street Pub | 50 | 43 | 0 | 7 | 40 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 60-day window through 2027-01-26
+## 60-day window through 2027-01-28
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 11 | 8 | 0 | 3 | 11 |
-| Jack London Revue | 32 | 31 | 0 | 1 | 26 |
-| Alberta Street Pub | 55 | 48 | 0 | 7 | 45 |
+| The Off Beat / Friends of Noise | 9 | 6 | 0 | 3 | 9 |
+| Jack London Revue | 31 | 30 | 0 | 1 | 24 |
+| Alberta Street Pub | 51 | 44 | 0 | 7 | 41 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 90-day window through 2027-02-25
+## 90-day window through 2027-02-27
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 11 | 8 | 0 | 3 | 11 |
-| Jack London Revue | 49 | 48 | 0 | 1 | 39 |
-| Alberta Street Pub | 56 | 49 | 0 | 7 | 46 |
+| The Off Beat / Friends of Noise | 9 | 6 | 0 | 3 | 9 |
+| Jack London Revue | 47 | 46 | 0 | 1 | 37 |
+| Alberta Street Pub | 52 | 45 | 0 | 7 | 42 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
@@ -59,14 +59,14 @@ This audit covers observed first-party dated events at selected independent musi
 
 ## Verified original match samples
 
-- 2026-11-27 · The Off Beat / Friends of Noise · 11/27 Let's Meet at The Off Beat · published · Style not verified
-- 2026-11-27 · Alberta Street Pub · TITS UP · published · Style not verified
-- 2026-11-27 · Alberta Street Pub · Kitschmas Crackers Black Friday · published · Style not verified
-- 2026-11-28 · Jack London Revue · ONE WAY OUT - ALLMAN BROTHERS BAND TRIBUTE · published · Style not verified
-- 2026-11-28 · Jack London Revue · BURLY-Q REVUE · published · Style not verified
-- 2026-11-28 · Alberta Street Pub · Radio Giants · published · Style not verified
-- 2026-11-28 · Alberta Street Pub · R.O.T.R. Presents Dreww Moon · published · Style not verified
 - 2026-11-29 · Alberta Street Pub · Soda Jinx // Jay & Hex // Fly! Tanager · published · Style not verified
+- 2026-11-29 · Alberta Street Pub · Sunday Sessions featuring Santiago & Friends · published · Style not verified
+- 2026-11-30 · Alberta Street Pub · Comedy & Monday Night Football Hosted by Hazel Dell Hottie · published · Style not verified
+- 2026-12-01 · Alberta Street Pub · Boomerang Sky Onion Rei Deora · published · Style not verified
+- 2026-12-02 · Alberta Street Pub · PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory · published · Style not verified
+- 2026-12-03 · Jack London Revue · MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays · published · Jazz
+- 2026-12-03 · Alberta Street Pub · The Thesis 12 YEAR ANNIVERSARY · published · Style not verified
+- 2026-12-04 · Jack London Revue · L'RAIN · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 
