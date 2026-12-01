@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {ROOM,ticketUrl,parseCard,parseMississippi}=require("../scripts/mississippi-polaris-importer");
+const {ROOM,ticketUrl,safePageUrl,pages,parseCard,parseMississippi}=require("../scripts/mississippi-polaris-importer");
 const src={id:"mississippi-polaris",url:"https://mississippistudios.com/calendar",baseUrl:"https://mississippistudios.com"};
 const ms="https://www.etix.com/ticket/p/97738010/the-fourth-wall-portland-mississippi-studios";
 const ph="https://www.etix.com/ticket/p/62650540/bedouine-portland-polaris-hall";
@@ -19,6 +19,12 @@ assert.equal(ticketUrl(ph,"Polaris Hall"),ph);
 assert.equal(ticketUrl(ph,"Mississippi Studios"),null);
 assert.equal(ticketUrl(ms+"?t=1","Mississippi Studios"),null);
 assert.equal(ticketUrl(ms.replace("www.etix.com","unknown.example"),"Mississippi Studios"),null);
+assert.equal(safePageUrl("/full-view/2"),"https://mississippistudios.com/full-view/2");
+assert.equal(safePageUrl("https://mississippistudios.com/full-view/12/"),"https://mississippistudios.com/full-view/12");
+assert.equal(safePageUrl("/full-view/13"),null);
+assert.equal(safePageUrl("https://evil.example/full-view/2"),null);
+assert.deepEqual(pages('<a href="/full-view/2">2</a><a href="/full-view/3/">3</a><a href="/full-view/2">again</a>'),
+ ["https://mississippistudios.com/full-view/2","https://mississippistudios.com/full-view/3"]);
 const first=card("Mississippi Studios","16896",ms,"The Fourth Wall","Thursday, October 22, 2026");
 const second=card("Polaris Hall","16900",ph,"Bedouine","Thursday, October 22, 2026");
 const parsed=parseMississippi('<div id="full-list">'+first+second+first+'</div><div id="compact-list"></div>',src);
@@ -42,4 +48,4 @@ const early=rows[0].event;
 const late={...early,id:early.id+"-late",title:early.title+" (Late)",startsAt:"2026-10-22T22:00:00-07:00",url:"https://www.etix.com/ticket/p/11111111/late-show-portland-mississippi-studios"};
 assert.equal(reconcile([],[{event:early},{event:late}]).accepted.length,2,"Distinct ticketed early and late Mississippi performances can coexist");
 assert.equal(reconcile([],[{event:early},{event:{...late,url:early.url}}]).accepted.length,1,"Shared ticket URL must not bypass collision holds");
-console.log("PASS — Original Mississippi and Polaris event room ids, original Etix URL, date/weekday, showtime, cancellation, provenance and dual-room intake");
+console.log("PASS — Original Mississippi and Polaris room ids, bounded full-view pagination, Etix URL, date/weekday, showtime, cancellation, provenance and dual-room intake");
