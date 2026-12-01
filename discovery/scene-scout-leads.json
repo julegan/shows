@@ -645,6 +645,17 @@
       "firstSeenOn": "2026-11-08"
     },
     {
+      "url": "https://www.etix.com/ticket/p/41650042/dark-side-a-piece-for-assorted-lunatics-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-11-30"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/41664852/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre?partner_id=100",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -907,6 +918,17 @@
       "why": "--> Buy Tickets <!-- end",
       "rank": 7,
       "firstSeenOn": "2026-11-09"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/56048997/dark-side-a-piece-for-assorted-lunatics-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-11-29"
     },
     {
       "url": "https://www.etix.com/ticket/p/56163757/white-album-xmas-portland-alberta-rose-theatre?partner_id=100",
