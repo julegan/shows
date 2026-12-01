@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {parseHostedLinks,parseHostedDetail,safeEventUrl}=require("../scripts/hosted-venue-importers");
+const {parseHostedLinks,parseHostedPages,parseHostedDetail,safeEventUrl,safeEventsPageUrl}=require("../scripts/hosted-venue-importers");
 const sources=require("../discovery/sources.json").sources;
 const r=sources.find(s=>s.id==="roseland"),h=sources.find(s=>s.id==="hawthorne-theatre");
 assert(r&&h);
@@ -13,6 +13,13 @@ assert.equal(safeEventUrl("/event/other/hawthorne-lounge/portland-oregon/",h),nu
 const listing='<a href="'+ros+'">Basement</a><a href="'+ros+'">Duplicate</a><a href="https://bad.invalid/event/evil/roseland-theater/portland-oregon/">Bad</a>';
 assert.deepEqual(parseHostedLinks(listing,r),[ros]);
 assert.throws(()=>parseHostedLinks("<p>Calendar layout changed</p>",r),/no first-party event-detail/);
+assert.equal(safeEventsPageUrl("/events/page/2/",h),"https://hawthornetheatre.com/events/page/2/");
+assert.equal(safeEventsPageUrl("/events/page/12/",r),"https://roselandpdx.com/events/page/12/");
+assert.equal(safeEventsPageUrl("/events/page/13/",h),null,"Pagination is deliberately bounded");
+assert.equal(safeEventsPageUrl("https://evil.example/events/page/2/",h),null);
+assert.deepEqual(parseHostedPages('<a href="/events/page/2/">Next</a><a href="/events/page/2/">Duplicate</a><a href="/events/page/3/">Older</a>',h),
+ ["https://hawthornetheatre.com/events/page/2/","https://hawthornetheatre.com/events/page/3/"]);
+
 const html='<html><head><script>var date="Saturday, December 5th, 2026 9:00PM";</script></head><body><h1>Basement</h1><p>Wednesday, October 28</p><p>Doors: 6 pm Show: 7 pm</p><section>Wednesday, October 28th, 2026 7:00PM Roseland Theater All Ages</section></body></html>';
 const item=parseHostedDetail(html,ros,r);
 assert.equal(item.title,"Basement");
@@ -30,4 +37,4 @@ assert.equal(hItem.title,"Ho99o9 & N8NOFACE – Sincerely___ The Void");
 assert.equal(hItem.venue,"Hawthorne Theatre");
 assert.equal(hItem.startDate,"2026-10-29T02:30:00.000Z");
 assert.match(parseHostedDetail(hawDoc.replace("Hawthorne Theatre All Ages","Hawthorne Lounge All Ages"),haw,h).hold,/Lounge/);
-console.log("PASS — Roseland/Hawthorne official event details, exact showtimes, room identity, moved/VIP exclusion and primary URL restrictions");
+console.log("PASS — Roseland/Hawthorne official event details, bounded pagination, exact showtimes, room identity, moved/VIP exclusion and primary URL restrictions");
