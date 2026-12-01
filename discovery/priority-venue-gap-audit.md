@@ -6,9 +6,9 @@
 
 | Next days | Through | All approved | Music | Type unconfirmed | Music without style evidence |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 30 | 2026-12-30 | 437 | 118 | 272 | 85 |
-| 56 | 2027-01-25 | 542 | 155 | 337 | 110 |
-| 90 | 2027-02-28 | 669 | 187 | 426 | 134 |
+| 30 | 2026-12-30 | 449 | 124 | 275 | 88 |
+| 56 | 2027-01-25 | 566 | 165 | 348 | 116 |
+| 90 | 2027-02-28 | 706 | 199 | 448 | 142 |
 
 ## Preferred and scene venues — rolling 56 days
 
@@ -18,20 +18,20 @@ Both groups have equal editorial priority. **Approved** counts all categories, n
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | preferred | Black Water | checked (8 raw) | 8 | 1 | 7 | 1 | 8 | 8 | 0 | 0 |
 | preferred | High Water Mark Lounge | checked (64 raw) | 24 | 3 | 12 | 3 | 24 | 24 | 0 | 0 |
-| preferred | Twilight Cafe and Bar | checked (16 raw) | 14 | 11 | 0 | 10 | 15 | 11 | 2 | 2 |
+| preferred | Twilight Cafe and Bar | checked (16 raw) | 16 | 12 | 0 | 10 | 15 | 13 | 0 | 2 |
 | preferred | The Coffin Club | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
-| preferred | Star Theater | checked (34 raw) | 12 | 12 | 0 | 12 | 13 | 10 | 1 | 2 |
-| preferred | Dante's | checked (46 raw) | 30 | 8 | 19 | 0 | 38 | 30 | 4 | 4 |
+| preferred | Star Theater | checked (34 raw) | 13 | 13 | 0 | 13 | 13 | 11 | 0 | 2 |
+| preferred | Dante's | checked (46 raw) | 34 | 9 | 20 | 0 | 38 | 34 | 0 | 4 |
 | preferred | Roseland Theater | checked (31 raw) | 8 | 1 | 7 | 0 | 7 | 6 | 0 | 1 |
 | preferred | Wonder Ballroom | checked (31 raw) | 5 | 1 | 4 | 0 | 5 | 4 | 0 | 1 |
 | preferred | Hawthorne Theatre | checked (39 raw) | 15 | 6 | 9 | 2 | 15 | 15 | 0 | 0 |
 | preferred | High Limit Room | adapter-needed | 1 | 1 | 0 | 0 | unknown | — | — | — |
 | preferred | Crystal Ballroom | checked (52 raw) | 16 | 3 | 13 | 1 | 16 | 14 | 0 | 2 |
-| preferred | Revolution Hall | checked (30 raw) | 21 | 3 | 18 | 0 | 22 | 20 | 1 | 1 |
-| preferred | Mississippi Studios | checked (30 raw) | 16 | 0 | 16 | 0 | 17 | 15 | 2 | 0 |
-| preferred | Holocene | checked (50 raw) | 25 | 16 | 9 | 14 | 26 | 14 | 2 | 10 |
+| preferred | Revolution Hall | checked (30 raw) | 22 | 3 | 19 | 0 | 22 | 21 | 0 | 1 |
+| preferred | Mississippi Studios | checked (124 raw) | 18 | 0 | 18 | 0 | 33 | 17 | 16 | 0 |
+| preferred | Holocene | checked (50 raw) | 27 | 18 | 9 | 16 | 26 | 16 | 0 | 10 |
 | preferred | Doug Fir Lounge | reopening-watch | 0 | 0 | 0 | 0 | unknown | — | — | — |
-| preferred | Nova PDX | checked (12 raw) | 12 | 0 | 12 | 0 | 12 | 11 | 1 | 0 |
+| preferred | Nova PDX | checked (12 raw) | 13 | 0 | 13 | 0 | 12 | 12 | 0 | 0 |
 | preferred | Star Bar | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | preferred | Lola's Room | checked (10 raw) | 9 | 0 | 9 | 0 | 9 | 9 | 0 | 0 |
 | preferred | The Showdown | failed (0 raw) | 27 | 1 | 24 | 0 | unknown | — | — | — |
@@ -44,18 +44,18 @@ Both groups have equal editorial priority. **Approved** counts all categories, n
 | preferred | Shanghai Tunnel | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | preferred | Turn! Turn! Turn! | checked (18 raw) | 17 | 14 | 3 | 14 | 16 | 15 | 0 | 1 |
 | preferred | Starday Tavern | checked (1592 raw) | 37 | 1 | 33 | 1 | 34 | 33 | 0 | 1 |
-| preferred | The Off Beat | checked (12 raw) | 10 | 10 | 0 | 10 | 9 | 6 | 1 | 2 |
+| preferred | The Off Beat | checked (12 raw) | 11 | 11 | 0 | 11 | 9 | 7 | 0 | 2 |
 | scene | The Alleyway | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
-| scene | Polaris Hall | checked (30 raw) | 13 | 0 | 12 | 0 | 13 | 13 | 0 | 0 |
+| scene | Polaris Hall | checked (124 raw) | 13 | 0 | 12 | 0 | 18 | 13 | 5 | 0 |
 | scene | AZØTH | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | scene | Hawthorne Lounge | adapter-needed | 1 | 0 | 1 | 0 | unknown | — | — | — |
 | scene | Word Virus Books | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | scene | The Six (Midnight PDX Bar) | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | scene | Show Bar at Revolution Hall | checked (30 raw) | 7 | 0 | 6 | 0 | 7 | 7 | 0 | 0 |
 | scene | Aladdin Theater | checked (81 raw) | 14 | 0 | 14 | 0 | 14 | 13 | 0 | 1 |
-| scene | Mission Theater | checked (63 raw) | 24 | 1 | 22 | 1 | 29 | 23 | 6 | 0 |
-| scene | The 1905 | checked (8 raw) | 4 | 4 | 0 | 0 | 8 | 4 | 4 | 0 |
-| scene | Jack London Revue | checked (50 raw) | 30 | 6 | 23 | 1 | 30 | 29 | 0 | 1 |
+| scene | Mission Theater | checked (63 raw) | 30 | 1 | 28 | 1 | 29 | 29 | 0 | 0 |
+| scene | The 1905 | checked (8 raw) | 8 | 8 | 0 | 2 | 8 | 8 | 0 | 0 |
+| scene | Jack London Revue | checked (50 raw) | 30 | 6 | 23 | 1 | 16 | 16 | 0 | 0 |
 | scene | The Goodfoot | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | scene | Alberta Street Pub | checked (50 raw) | 42 | 9 | 29 | 5 | 48 | 41 | 0 | 7 |
 | scene | Alberta Rose Theatre | checked (59 raw) | 28 | 3 | 24 | 1 | 28 | 27 | 0 | 1 |
@@ -101,22 +101,21 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 | Alberta Rose Theatre | review needed | 1 source records not conservatively matched to approved events; 5 held original records (0 dated, 5 undated). Verif |
 | Alberta Street Pub | review needed | 7 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Crystal Ballroom | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
-| Dante's | review needed | 8 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
+| Dante's | review needed | 4 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Hawthorne Theatre | review needed | 0 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
-| Holocene | review needed | 12 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Veri |
-| Jack London Revue | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
+| Holocene | review needed | 10 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Veri |
+| Jack London Revue | review needed | 0 source records not conservatively matched to approved events; 17 held original records (0 dated, 17 undated). Ver |
 | Lola's Room | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
-| Mission Theater | review needed | 6 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
-| Mississippi Studios | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
-| Nova PDX | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
-| Revolution Hall | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
+| Mission Theater | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
+| Mississippi Studios | review needed | 16 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Veri |
+| Polaris Hall | review needed | 5 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
+| Revolution Hall | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Roseland Theater | review needed | 1 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
-| Star Theater | review needed | 3 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
+| Star Theater | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Starday Tavern | review needed | 1 source records not conservatively matched to approved events; 44 held original records (0 dated, 44 undated). Ver |
-| The 1905 | review needed | 4 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
-| The Off Beat | review needed | 3 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
+| The Off Beat | review needed | 2 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
 | Turn! Turn! Turn! | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
-| Twilight Cafe and Bar | review needed | 4 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
+| Twilight Cafe and Bar | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Wonder Ballroom | review needed | 1 source records not conservatively matched to approved events; 9 held original records (0 dated, 9 undated). Verif |
 
 ### Research event-specific genre evidence (not automatic tagging)
@@ -130,14 +129,15 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 | Crystal Ballroom | genre unverified | 1 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Hawthorne Theatre | genre unverified | 2 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | High Water Mark Lounge | genre unverified | 3 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
-| Holocene | genre unverified | 14 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
+| Holocene | genre unverified | 16 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Jack London Revue | genre unverified | 1 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Kenton Club | genre unverified | 8 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Mission Theater | genre unverified | 1 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Mississippi Pizza / Atlantis Lounge | genre unverified | 3 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
-| Star Theater | genre unverified | 12 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
+| Star Theater | genre unverified | 13 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Starday Tavern | genre unverified | 1 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
-| The Off Beat | genre unverified | 10 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
+| The 1905 | genre unverified | 2 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
+| The Off Beat | genre unverified | 11 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Turn! Turn! Turn! | genre unverified | 14 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Twilight Cafe and Bar | genre unverified | 10 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 
@@ -182,8 +182,6 @@ These items were parsable from a connected first-party source and were **not** m
 - 2026-12-24 — [Elvis' Christmas Eve Special!](https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw) — held for reconciliation
 ### Aladdin Theater (1 review)
 - 2026-12-04 — [SOLD OUT: Cat Clyde & Dean Johnson](https://www.etix.com/ticket/p/48494309/sold-outcat-clyde-dean-johnson-portland-aladdin-theater) — held for reconciliation
-### Jack London Revue (1 review)
-- 2026-12-31 — [STORYVILLE CONFIDENTIAL "WEST COAST" NYE](https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/) — held for reconciliation
 ### Alberta Rose Theatre (1 review)
 - 2027-01-09 — [Fernando Viciconte – The Lucky House Album Release with special guest Luther Russell](https://albertarosetheatre.com/event/fernando-viciconte-the-lucky-house-album-release-with-special-guest-luther-russell/alberta-rose-theatre/portland-oregon/) — held for reconciliation
 
@@ -196,6 +194,7 @@ Connected parsers can miss listings, dates, and some rooms. Investigate these ga
 - **Wonder Ballroom**: checked; 9 held records without a parseable date.
 - **Hawthorne Theatre**: checked; 2 held records without a parseable date.
 - **High Limit Room**: adapter-needed; original published events remain unmeasured.
+- **Mississippi Studios**: checked; 2 held records without a parseable date.
 - **Holocene**: checked; 1 held records without a parseable date.
 - **Doug Fir Lounge**: reopening-watch.
 - **Star Bar**: adapter-needed; original published events remain unmeasured.
@@ -209,12 +208,14 @@ Connected parsers can miss listings, dates, and some rooms. Investigate these ga
 - **Starday Tavern**: checked; 44 held records without a parseable date.
 - **The Off Beat**: checked; 1 held records without a parseable date.
 - **The Alleyway**: adapter-needed; original published events remain unmeasured.
+- **Polaris Hall**: checked; 2 held records without a parseable date.
 - **AZØTH**: adapter-needed; original published events remain unmeasured.
 - **Hawthorne Lounge**: adapter-needed; original published events remain unmeasured.
 - **Word Virus Books**: adapter-needed; original published events remain unmeasured.
 - **The Six (Midnight PDX Bar)**: adapter-needed; original published events remain unmeasured.
 - **Aladdin Theater**: checked; 1 held records without a parseable date.
 - **Mission Theater**: checked; 1 held records without a parseable date.
+- **Jack London Revue**: checked; 17 held records without a parseable date.
 - **The Goodfoot**: adapter-needed; original published events remain unmeasured.
 - **Alberta Rose Theatre**: checked; 5 held records without a parseable date.
 - **Keys Lounge**: adapter-needed; original published events remain unmeasured.
