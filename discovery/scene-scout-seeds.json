@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
   "purpose": "Curated original music venues, independent organizers, and unusual culture sources for discovering NEW candidate event/source links. Research only; not enabled importers.",
-  "updatedOn": "2026-11-08",
+  "updatedOn": "2026-12-01",
   "rules": [
+    "During November through early January, elevate distinctive holiday and winter markets (queer makers, oddities, occult/witchy, zines/print, vintage/records, DIY art and community exchange) as a seasonal first-class discovery priority without turning SHOWS into a generic holiday calendar.",
     "Prioritize original venue/ticket calendars and independent organizers across music genres, plus artist/vendor touring pages and selective underground or local indexes.",
     "Never infer an event year from the date a webpage was posted, or assume a seasonal market recurrence. Vendor listings are leads, not independently verified event calendars.",
     "Inspect actual geographic venue/location for every proposed event; out-of-region oddities and goth markets are common search false positives.",
@@ -10,6 +11,30 @@
     "Research all music styles including jazz, blues, soul, hip-hop, R&B, funk, folk, global, electronic and underground rock/punk/metal, plus relevant independent zines, record fairs, markets and art. Do not crawl generic nonmusic calendars just to inflate volume."
   ],
   "seeds": [
+    {
+      "id": "queer-social-club-portland",
+      "label": "Queer Social Club Portland events",
+      "url": "https://queersocialclub.com/events-portland",
+      "kind": "selective-community-calendar",
+      "focus": "Seasonally important queer maker markets, zines, art, free markets and community events. Use as discovery leads and follow organizer-owned evidence before canonical publication; do not import generic nightlife or unrelated LGBTQ+ programming",
+      "relevance": "high"
+    },
+    {
+      "id": "rae-loft-public-events",
+      "label": "Rae Loft public event calendar",
+      "url": "https://www.raeloftpdx.com/events",
+      "kind": "original-venue",
+      "focus": "Host-curated public markets and unusual community events, including Wicked Craft occult/witchy markets; verify organizer, admission, age and event identity individually",
+      "relevance": "high"
+    },
+    {
+      "id": "past-lives-makerspace",
+      "label": "Past Lives Makerspace events",
+      "url": "https://www.pastlives.space/events",
+      "kind": "original-organizer",
+      "focus": "Independent maker, oddities, art and workshop events; elevate holiday-season markets such as Holiday Bizarre while requiring exact dated original evidence",
+      "relevance": "high"
+    },
     {
       "id": "plus-plus-bizarre-bazaar",
       "label": "PAM CUT: Plus Plus Bizarre Bazaar",
