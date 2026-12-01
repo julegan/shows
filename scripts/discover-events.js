@@ -357,7 +357,23 @@ async function fetchItems(source){
  if(body.length>3000000)throw Error("Feed exceeds size limit");
  if(source.adapter==="black-water-ics")return adapters.parseBlackWaterIcs(body,source,localDay(new Date()));
  if(source.adapter==="kenton-official-html")return kenton.parseKenton(body);
- if(source.adapter==="mississippi-polaris-html")return indie.parseMississippi(body,source);
+ if(source.adapter==="mississippi-polaris-html"){
+  const visited=new Set([u.href]),queue=indie.pages(body),rows=[...indie.parseMississippi(body,source)];
+  while(queue.length){
+   const link=queue.shift();
+   if(visited.has(link))continue;
+   if(visited.size>=12)throw Error("Mississippi / Polaris pagination exceeds bounded 12-page coverage");
+   visited.add(link);
+   const res=await fetch(link,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},signal:AbortSignal.timeout(16000),redirect:"error"});
+   if(!res.ok||!res.headers.get("content-type")?.includes("text/html"))throw Error("Mississippi / Polaris pagination returned invalid response");
+   const html=await res.text();
+   if(html.length>3000000)throw Error("Mississippi / Polaris paginated page exceeds size limit");
+   rows.push(...indie.parseMississippi(html,source));
+   for(const next of indie.pages(html))if(!visited.has(next)&&!queue.includes(next))queue.push(next);
+  }
+  const seen=new Set();
+  return rows.filter(x=>{if(!x.fullUrl)return true;if(seen.has(x.fullUrl))return false;seen.add(x.fullUrl);return true;});
+ }
  if(source.adapter==="starday-google-html")return starday.parseStarday(body,source);
  if(source.adapter==="holocene-event-html"){
   const original=holocene.links(body),rows=[];
