@@ -52,6 +52,22 @@ function parseCard(chunk,source){
    timeEvidence:"Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue",
    ...(imageUrl?{artwork:{url:imageUrl,sourceUrl:source.url,origin:"official-venue-calendar",credit:"Venue-provided event flyer",usageApproved:null}}:{})};
 }
+function safePageUrl(value){
+ try{
+  const u=new URL(value,HOST);
+  if(u.protocol!=="https:"||u.origin!==HOST||u.username||u.password||u.port||u.search||u.hash)return null;
+  const m=/^\/full-view\/([1-9]|1[0-2])\/?$/.exec(u.pathname);
+  return m?HOST+"/full-view/"+m[1]:null;
+ }catch(_){return null}
+}
+function pages(html){
+ const out=[],seen=new Set();
+ for(const m of String(html||"").matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>/gi)){
+  const url=safePageUrl(m[1]);
+  if(url&&!seen.has(url)){seen.add(url);out.push(url);}
+ }
+ return out;
+}
 function parseMississippi(html,source){
  if(source.id!=="mississippi-polaris"||new URL(source.url).origin!==HOST)throw Error("Unexpected source");
  const raw=String(html||""),start=raw.indexOf('id="full-list"'),end=raw.indexOf('id="compact-list"');
@@ -61,4 +77,4 @@ function parseMississippi(html,source){
  const rows=chunks.map(c=>parseCard(c.slice(0,18000),source)),seen=new Set();
  return rows.filter(x=>{if(!x.fullUrl)return true;if(seen.has(x.fullUrl))return false;seen.add(x.fullUrl);return true});
 }
-module.exports={ROOM,ticketUrl,parseCard,parseMississippi};
+module.exports={ROOM,ticketUrl,safePageUrl,pages,parseCard,parseMississippi};
