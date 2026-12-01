@@ -2,12 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**147 public table rows checked; 61 distinct relevant research leads (51 preferred-venue, 10 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**145 public table rows checked; 59 distinct relevant research leads (49 preferred-venue, 10 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-11-29 | [Chai & Roses Disco Tea Party](https://ra.co/events/2564215) | Holocene | Not categorized / Dj Anjali And The Incredible Kid | Preferred SHOWS venue |
-| 2026-11-29 | [Church Of Hive / Goth-Industrial-Darkwave / DJs Skully : Saint : Pains Grey /Star Theater, 11-29 9Pm](https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971943) | Star Theater | Not categorized / Church Of Hive Pdx | Preferred SHOWS venue + relevant music tag |
 | 2026-12-02 | [Tommy Fleece](https://dice.fm/event/8e7ppw-minty-boi-presents-tommy-fleece-live-in-portland-with-reserv-2nd-dec-holocene-portland-tickets) | Holocene | electro house, synthpop, hyperpop / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2026-12-03 | [Slow Techno Ft. Maude Vôs](https://ra.co/events/2592144) | Process Pdx | Not categorized / Not listed | Relevant electronic / dark music tag |
 | 2026-12-04 | [Andrew Bayer at 45 East](https://45east.tixr.com/andrewbayer1204) | 45 East | trance, electro house, progressive house / Not listed | Preferred SHOWS venue |
