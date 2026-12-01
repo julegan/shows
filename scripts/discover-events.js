@@ -468,7 +468,25 @@ async function fetchItems(source){
   return rows;
  }
  if(source.adapter==="hosted-venue-html"){
-  const links=hosted.parseHostedLinks(body,source);
+  const pages=[{url:source.url,html:body}],visited=new Set(),eventLinks=new Set();
+  while(pages.length){
+   const current=pages.shift();
+   if(visited.has(current.url))continue;
+   visited.add(current.url);
+   for(const link of hosted.parseHostedLinks(current.html,source))eventLinks.add(link);
+   for(const pageUrl of hosted.parseHostedPages(current.html,source)){
+    if(visited.has(pageUrl)||pages.some(x=>x.url===pageUrl))continue;
+    if(visited.size+pages.length>=12)throw Error(source.name+" event pagination exceeds 12 pages; audit coverage rather than truncate");
+    const pageResponse=await fetch(pageUrl,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},signal:AbortSignal.timeout(14000),redirect:"error"});
+    if(!pageResponse.ok||!pageResponse.headers.get("content-type")?.includes("text/html"))throw Error(source.name+" event pagination returned invalid response");
+    const pageHtml=await pageResponse.text();
+    if(pageHtml.length>1600000)throw Error(source.name+" event archive page exceeds size limit");
+    pages.push({url:pageUrl,html:pageHtml});
+   }
+  }
+  const links=[...eventLinks];
+  if(!links.length)throw Error(source.name+" calendar yielded no first-party event links across pagination");
+  if(links.length>240)throw Error(source.name+" calendar exceeds bounded event-link coverage; audit pagination");
   const rows=[];
   // Bound parallelism and stop on unparseable primary source changes.
   for(let i=0;i<links.length;i+=4){
