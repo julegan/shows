@@ -76,6 +76,26 @@ assert(results.some(x=>x.url==="https://jazz.example.org/events/2026-11-15-jazz-
  "Original music venue event-specific links are now scouted without requiring punk or market language");
 assert(!results.some(x=>x.url==="https://jazz.example.org/contact"),"Routine venue navigation is not a show lead");
 assert(results.some(x=>x.type==="original-venue-calendar"),"Original music calendar itself is retained for review");
+
+const wilfsSeed=seeds.seeds.find(s=>s.id==="music-wilfs");
+assert(wilfsSeed,"Original local jazz and blues calendar stays in scheduled research");
+assert.equal(wilfsSeed.kind,"original-venue");
+assert.equal(wilfsSeed.url,"https://wilfsrestaurant.com/events/");
+const wilfsFixture='<h2>December 2026 jazz concerts</h2>'+
+ '<a href="/event/big-band-holiday-third-thursday-concert-series-featuring-linda-lee-michelet-john-gilmore-and-a-8-piece-band/">Big Band Holiday! Featuring Linda Lee Michelet &amp; John Gilmore</a>'+
+ '<a href="/event/swing-in-the-holidays-with-linda-lee-michelet-john-gilmore-2/">Swing in the Holidays with Linda Lee Michelet &amp; John Gilmore</a>'+
+ '<a href="/event/norman-sylvester-band-w-lenanne-miller/">Norman Sylvester Band w/ Lenanne Miller</a>'+
+ '<a href="/contact/">Contact</a>'+
+ '<a href="/poster.jpg">Poster</a>';
+const wilfsLeads=scout.inspect(wilfsSeed,wilfsFixture);
+assert.equal(wilfsLeads.filter(x=>x.url.startsWith("https://wilfsrestaurant.com/event/")).length,3,
+ "Original venue links for local jazz and blues survive genre-neutral discovery; two separate dates are not collapsed");
+assert(wilfsLeads.every(x=>x.confidence==="research-only"&&!x.startsAt&&!x.venue&&!x.artwork),
+ "A source lead is not a verified timed event or artwork permission");
+assert(!wilfsLeads.some(x=>/contact|poster\.jpg/.test(x.url)));
+assert(!scout.inspect(wilfsSeed,wilfsFixture,new Set([wilfsLeads.find(x=>x.url.includes("norman-sylvester")).url]))
+ .some(x=>x.url.includes("norman-sylvester")),"Do not repeat already known original event URLs");
+
 const hipHopVenue={id:"underground-hip-hop-original",label:"Hip-hop tickets",url:"https://scene.example.org/events/",
  kind:"original-venue",focus:"Original rap and R&B show announcements"};
 results=scout.inspect(hipHopVenue,

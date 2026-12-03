@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Curated original music venues, independent organizers, and unusual culture sources for discovering NEW candidate event/source links. Research only; not enabled importers.",
-  "updatedOn": "2026-12-01",
+  "updatedOn": "2026-12-03",
   "rules": [
     "During November through early January, elevate distinctive holiday and winter markets (queer makers, oddities, occult/witchy, zines/print, vintage/records, DIY art and community exchange) as a seasonal first-class discovery priority without turning SHOWS into a generic holiday calendar.",
     "Prioritize original venue/ticket calendars and independent organizers across music genres, plus artist/vendor touring pages and selective underground or local indexes.",
@@ -201,6 +201,14 @@
       "url": "https://www.atelieryaffe.com/events",
       "kind": "original-venue",
       "focus": "Event collaborator directory for A Beat Happening, RnB PDX Chapter, Sight & Sound and BIPOC open-mic organizers; lacks reliably dated primary event cards, so treat as source leads only",
+      "relevance": "high"
+    },
+    {
+      "id": "music-wilfs",
+      "label": "Wilfs Restaurant & Jazz Bar original entertainment calendar",
+      "url": "https://wilfsrestaurant.com/events/",
+      "kind": "original-venue",
+      "focus": "Dated local jazz and blues performances at Union Station, 800 NW 6th Avenue. Verify event-specific show clocks separately from dinner/doors, distinguish closures and reservation reminders from performances, and retain distinct dates for repeated bills.",
       "relevance": "high"
     }
   ]
