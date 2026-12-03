@@ -133,6 +133,28 @@
       "firstSeenOn": "2026-11-06"
     },
     {
+      "url": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist-2/doug-fir/portland-oregon/",
+      "titleHint": "Deerhoof (Masks Requested by Artist)",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Monqui Presents Deerhoof (Masks Requested by Artist)",
+      "rank": 7,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist/doug-fir/portland-oregon/",
+      "titleHint": "Deerhoof (Masks Requested by Artist)",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Monqui Presents Deerhoof (Masks Requested by Artist)",
+      "rank": 7,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
       "url": "https://feverup.com/m/188755",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -601,6 +623,17 @@
       "firstSeenOn": "2026-11-06"
     },
     {
+      "url": "https://www.etix.com/ticket/p/34629134/deerhoof-masks-requested-by-artist-portland-doug-fir?partner_id=100",
+      "titleHint": "PRE SALE ENDS 10 PM",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "PRE SALE ENDS 10 PM <div class = \"col-12 col-sm-6 mt-1 d-none d-sm-block text-center eventMore",
+      "rank": 5,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/34629134/deerhoof-portland-doug-fir?partner_id=100",
       "titleHint": "PRE SALE STARTS 12/3",
       "source": "registry-doug-fir",
@@ -654,6 +687,17 @@
       "why": "PRE SALE STARTS 12/3 <div class=",
       "rank": 5,
       "firstSeenOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/38566977/deerhoof-masks-requested-by-artist-portland-doug-fir?partner_id=100",
+      "titleHint": "PRE SALE ENDS 10 PM",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "PRE SALE ENDS 10 PM <div class = \"col-12 col-sm-6 mt-1 d-none d-sm-block text-center eventMore",
+      "rank": 5,
+      "firstSeenOn": "2026-12-03"
     },
     {
       "url": "https://www.etix.com/ticket/p/38566977/deerhoof-portland-doug-fir?partner_id=100",
@@ -887,6 +931,17 @@
       "firstSeenOn": "2026-11-09"
     },
     {
+      "url": "https://www.etix.com/ticket/p/48399425/aj-mclean-presents-alexander-james-the-better-man-tour-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/48896518/the-next-waltz-portland-alberta-rose-theatre?partner_id=100",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -1050,6 +1105,28 @@
       "why": "-sm-3--> Buy Tickets",
       "rank": 7,
       "firstSeenOn": "2026-11-07"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/66761180/kumo-99-up-for-air-tour-portland-doug-fir?partner_id=100",
+      "titleHint": "ON SALE 12/4",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "ON SALE 12/4 <div class=",
+      "rank": 5,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/67572416/fat-dog-portland-doug-fir?partner_id=100",
+      "titleHint": "PRE SALE ENDS 10 PM",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "PRE SALE ENDS 10 PM <div class=",
+      "rank": 5,
+      "firstSeenOn": "2026-12-03"
     },
     {
       "url": "https://www.etix.com/ticket/p/68434532/brant-bjork-portland-doug-fir?partner_id=100",
@@ -1758,6 +1835,17 @@
       "why": "=Night+Out\">Night Out , Mental Health , Health Care , Local Org Mingle In The Moonlight: A Fundraiser for Baby Blues Connection <li class=\"eventlist-meta-item",
       "rank": 9,
       "firstSeenOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/spicy-holiday-night-market",
+      "titleHint": "Spicy Holiday Night Market benefiting Subrosa Book via Fractured Atlas",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Night Market , Artists , Makers , PDX , Portland Spicy Holiday Night Market benefiting Subrosa Book via Fractured Atlas <li class=\"eventlist-meta-item",
+      "rank": 6,
+      "firstSeenOn": "2026-12-03"
     },
     {
       "url": "https://www.raeloftpdx.com/events/subrosa-pdx-event",
