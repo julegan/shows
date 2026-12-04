@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-01",
+  "sourceCheckedAt": "2026-12-04",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 1859,
-  "addedOccurrences": 92,
-  "batchId": "auto-discovery-2026-12-01-100",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 1861,
+  "addedOccurrences": 2,
+  "batchId": "trusted-original-2026-12-04",
+  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -78286,6 +78286,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-jack-london-revue-2027-02-23-1214494a366e",
+    "title": "Tinsley Ellis",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Doors: 7:00pm Show: 8:00pm Ages: 21+ &ldquo;Ellis delivers a powerful punch of deep roots blues and wicked guitar...a foot-stomping, raucous good time...a joyous and triumphant celebration of acoustic music. You&rsquo;ll feel it down to the bone.&rdquo; –Liv",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/tinsley-ellis/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-04",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/tinsley-ellis/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-04",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-04",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "jack-london-revue"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-02-23-571380f59ec8",
     "title": "Sylvan Esso",
     "subtitle": "Source-discovered venue event · details need review",
@@ -78482,6 +78531,55 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-jack-london-revue-2027-02-24-a0e0921973c2",
+    "title": "Quube featuring Chad Wackerman, Jimmy Haslip, Alex Machacek and Steve Hunt",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-24T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Quube featuring Chad Wackerman, Jimmy Haslip, Alex Machacek and Steve Hunt Doors: 7:00pm Show: 8:00pm 21+ Chad Wackerman has a new group together: Quube - with guitar wizard Alex Machacek, bass session legend and Yellowjackets founding member Jimmy Haslip an",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-04",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-04",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-04",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "jack-london-revue"
     }
   },
   {
