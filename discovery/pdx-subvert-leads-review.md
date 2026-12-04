@@ -4,7 +4,7 @@
 
 The source serializes dates as UTC (`$D...Z`) while its UI displays the same clock components. This is **not proof of a Pacific-local show timestamp**: do not use the serialized offset or displayed clock as an approved show/doors time without original flyer/organizer corroboration. All-ages flags and possible locations remain source claims.
 
-**Black Water priority:** 4 dated source leads; 4 original flyer references available for rights and event-identity review. PDX//SUBVERT is a cross-venue scene guide, not the official calendar for every listed venue.
+**Black Water priority:** 3 dated source leads; 3 original flyer references available for rights and event-identity review. PDX//SUBVERT is a cross-venue scene guide, not the official calendar for every listed venue.
 
 ## Proposed Black Water matches to already listed SHOWS events
 
@@ -13,15 +13,17 @@ These links are **review-only**, not approved for embedding. Match checks compar
 No unique two-artist Black Water matches without existing artwork in the approved calendar. Review the source leads below; do not infer a missing or duplicate event.
 
 
-**5 direct scene listings; 0 ordinary review leads, 5 explicit holds; 0 automatically approved.**
+**7 direct scene listings; 0 ordinary review leads, 7 explicit holds; 0 automatically approved.**
 
 | Source date and displayed clock (unverified) | Bands / format | Source venue | Age | Source holds and research |
 | --- | --- | --- | --- | --- |
-| 2026-12-03 03:00 | Fashion Change / Brainwash Victims / Wasted Strike / American Spectrum | Black Water | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796074998/subvert/g2fvzobptymlicg8cawr.jpg |
 | 2026-12-13 03:00 | Labrat / Poise / It’s A Setup / 22RE / Dry Heave | Black Water | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1793847002/subvert/wp8brjycntv9ffljfv2h.jpg |
 | 2026-12-19 03:00 | Spirit Possession (record release) / Nightfell / Puerta Negra | Black Water | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1795236334/subvert/fg9vm5yq9yrm3ywau4lj.jpg |
 | 2027-01-17 00:00 | Thee Cormans / Guantanamo Baywatch / observers / Sloppy Kisses / Dark/Light / Rickets / Queens of Punk / Noxeema / Dj Truhn Juice | Black Water | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1794851168/subvert/tabz1bjrrli2qqdbrukt.jpg |
+| 2026-12-06 03:30 | shitfits / subjunctives / nite sprites | Alleyway | Age policy not confirmed | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796425947/subvert/ibebg5zlkqy2mttk2q26.jpg |
+| 2026-12-13 03:00 | machine country / Clydex Cash / C8 Sludge | torture dungeon | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Notes: ask a punk; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796425728/subvert/jpe2xfuycjyi3ll334au.jpg |
 | 2026-12-16 03:00 | Pig City / FTC / Arsenal Mall | High Limit Room | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg |
+| 2027-01-08 03:00 | Giallo / Dry Socket / World IHate / Culprit / Chopping Block | Black Water 5115 NE Sandy Blvd | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Notes: lmtd number of tickets available in-store at Black Water Records; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796425272/subvert/osmtkwoeynt4ej5kyhej.jpg |
 
 No source flyers are copied, downloaded, hotlinked, or deemed usable. Before adding any event, verify the original event-specific artist, venue, poster or ticket announcement, any cancellation or change, the timezone/time type, address, age-policy and duplicate against SHOWS. Event counts cannot be treated as venue-feed completeness.
 

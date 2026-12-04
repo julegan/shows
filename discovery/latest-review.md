@@ -1,4 +1,4 @@
-# SHOWS automated discovery review — 2026-12-01
+# SHOWS automated discovery review — 2026-12-04
 
 Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.
 
@@ -8,53 +8,53 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 | Source | Result | Items checked | New | Music | Unclassified | With art | Held | Skipped |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Black Water | Checked | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
-| High Water Mark | Checked | 64 | 0 | 0 | 0 | 0 | 0 | 64 |
+| Black Water | Checked | 9 | 2 | 1 | 1 | 0 | 0 | 7 |
+| High Water Mark | Checked | 64 | 2 | 0 | 2 | 0 | 0 | 62 |
 | Soundcontrol PDX | Checked | 5 | 0 | 0 | 0 | 0 | 3 | 2 |
-| Twilight Cafe and Bar | Checked | 16 | 0 | 0 | 0 | 0 | 2 | 14 |
-| Star Theater | Checked | 34 | 0 | 0 | 0 | 0 | 3 | 31 |
-| Dante's | Checked | 46 | 0 | 0 | 0 | 0 | 2 | 44 |
-| Roseland Theater | Checked | 31 | 0 | 0 | 0 | 0 | 3 | 28 |
-| Wonder Ballroom | Checked | 31 | 0 | 0 | 0 | 0 | 10 | 21 |
-| Hawthorne Theatre | Checked | 39 | 0 | 0 | 0 | 0 | 2 | 37 |
-| Crystal Ballroom | Checked | 52 | 0 | 0 | 0 | 0 | 3 | 49 |
-| Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 1 | 29 |
-| Turn! Turn! Turn! | Checked | 18 | 0 | 0 | 0 | 0 | 1 | 17 |
+| Twilight Cafe and Bar | Checked | 17 | 1 | 1 | 0 | 1 | 2 | 14 |
+| Star Theater | Checked | 36 | 2 | 2 | 0 | 2 | 3 | 31 |
+| Dante's | Checked | 46 | 0 | 0 | 0 | 0 | 34 | 12 |
+| Roseland Theater | Checked | 32 | 0 | 0 | 0 | 0 | 4 | 28 |
+| Wonder Ballroom | Checked | 32 | 1 | 0 | 1 | 1 | 10 | 21 |
+| Hawthorne Theatre | Checked | 39 | 3 | 0 | 3 | 3 | 1 | 35 |
+| Crystal Ballroom | Checked | 55 | 4 | 0 | 4 | 4 | 4 | 47 |
+| Revolution Hall | Checked | 30 | 2 | 0 | 2 | 2 | 3 | 25 |
+| Turn! Turn! Turn! | Checked | 17 | 0 | 0 | 0 | 0 | 1 | 16 |
 | Kenton Club | Checked | 8 | 0 | 0 | 0 | 0 | 3 | 5 |
-| Mississippi Studios / Polaris Hall | Checked | 124 | 92 | 4 | 87 | 92 | 2 | 30 |
-| Holocene | Checked | 50 | 0 | 0 | 0 | 0 | 18 | 32 |
-| Starday Tavern | Checked | 1592 | 0 | 0 | 0 | 0 | 45 | 1547 |
-| The Off Beat / Friends of Noise | Checked | 12 | 0 | 0 | 0 | 0 | 4 | 8 |
-| Aladdin Theater | Checked | 81 | 0 | 0 | 0 | 0 | 4 | 77 |
-| Mission Theater | Checked | 63 | 0 | 0 | 0 | 0 | 2 | 61 |
-| Nova PDX | Checked | 12 | 0 | 0 | 0 | 0 | 0 | 12 |
-| Lola's Room | Checked | 10 | 0 | 0 | 0 | 0 | 1 | 9 |
-| The Showdown | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 45 East | Checked | 17 | 0 | 0 | 0 | 0 | 0 | 17 |
+| Mississippi Studios / Polaris Hall | Checked | 131 | 8 | 0 | 8 | 8 | 7 | 116 |
+| Holocene | Checked | 52 | 4 | 4 | 0 | 4 | 17 | 31 |
+| Starday Tavern | Checked | 1593 | 3 | 1 | 2 | 0 | 45 | 1545 |
+| The Off Beat / Friends of Noise | Checked | 19 | 6 | 6 | 0 | 6 | 5 | 8 |
+| Aladdin Theater | Checked | 82 | 3 | 0 | 3 | 3 | 4 | 75 |
+| Mission Theater | Checked | 62 | 2 | 0 | 2 | 2 | 2 | 58 |
+| Nova PDX | Checked | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
+| Lola's Room | Checked | 15 | 5 | 0 | 5 | 5 | 1 | 9 |
+| The Showdown | Checked | 49 | 0 | 0 | 0 | 0 | 40 | 9 |
+| 45 East | Checked | 19 | 2 | 2 | 0 | 2 | 0 | 17 |
 | Mammoth Northwest | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
-| Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 17 | 33 |
-| Alberta Street Pub | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
-| Alberta Rose Theatre | Checked | 59 | 0 | 0 | 0 | 0 | 6 | 53 |
+| The 1905 | Checked | 8 | 1 | 1 | 0 | 1 | 1 | 6 |
+| Jack London Revue | Checked | 50 | 2 | 0 | 2 | 2 | 33 | 15 |
+| Alberta Street Pub | Checked | 46 | 0 | 0 | 0 | 0 | 7 | 39 |
+| Alberta Rose Theatre | Checked | 57 | 0 | 0 | 0 | 0 | 6 | 51 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ### Classification review
 
-New candidate categories: **Music** 4 · **Performance** 1 · **Unclassified** 87.
-**87 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 18 · **Unclassified** 35.
+**35 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- Mississippi Studios: MAE.SUN 6th Annual Winter Solstice Party — https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios
-- Mississippi Studios: The Macks — https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios
-- Mississippi Studios: Tezeta Band — https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios
-- Mississippi Studios: 50 First Jokes — https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios
-- Mississippi Studios: Jacqueline Hyde (EP Release) — https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios
-- Mississippi Studios: Lil' Lilith Fair — https://www.etix.com/ticket/p/69296420/lillilith-fair-portland-mississippi-studios
-- Polaris Hall: Swirlies — https://www.etix.com/ticket/p/68494828/swirlies-portland-polaris-hall
-- Mississippi Studios: Local Love Letter #32: Unspeakable Carnage — https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios
-- Mississippi Studios: Ismael Loutfi — https://www.etix.com/ticket/p/75830664/ismael-loutfi-portland-mississippi-studios
-- Mississippi Studios: The Builders and the Butchers - 20th Anniversary of Debut Album — https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios
-- Plus 77 other unclassified candidates in the full event table below.
+- Black Water: BEGINNERS’ PINBALL NIGHT — https://bar.blackwaterpdx.com/
+- High Water Mark Lounge: Stroganoff, Slurrs, Found Found Footage — https://www.treetix.com/event/204969/highwatermark
+- High Water Mark Lounge: Kill Michael, Ember Vale, Sonnam — https://www.treetix.com/event/204970/highwatermark
+- Wonder Ballroom: Spike and the Gimme Gimmes — https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/
+- Hawthorne Theatre: THE TRL PARTY: The Ultimate 2000s Throwback Party — https://hawthornetheatre.com/event/the-trl-party-the-ultimate-2000s-throwback-party/hawthorne-theatre/portland-oregon/
+- Hawthorne Theatre: Shayfer James – Distress Call, Andromeda Tour 2027 — https://hawthornetheatre.com/event/shayfer-james-distress-call-andromeda-tour-2027/hawthorne-theatre/portland-oregon/
+- Hawthorne Theatre: POINT NORTH — https://hawthornetheatre.com/event/point-north/hawthorne-theatre/portland-oregon/
+- Crystal Ballroom: Abbie Gamboa — https://www.crystalballroompdx.com/events/280339-abbie-gamboa/
+- Crystal Ballroom: Stomptown — https://www.crystalballroompdx.com/events/280683-stomptown/
+- Crystal Ballroom: The Portland Record Show — https://www.crystalballroompdx.com/events/280776-the-portland-record-show/
+- Plus 25 other unclassified candidates in the full event table below.
 
 ### Connections requiring work
 
@@ -77,7 +77,6 @@ New candidate categories: **Music** 4 · **Performance** 1 · **Unclassified** 8
 
 ### Failed source checks
 
-- showdown: The operation was aborted due to timeout
 - atlantis-lounge: Atlantis source returned no verified original dated events
 
 
@@ -85,115 +84,96 @@ New candidate categories: **Music** 4 · **Performance** 1 · **Unclassified** 8
 
 Compared only **uniquely matched event-specific primary URLs** found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 2** · Ambiguous matching source URLs: 5.
+**Potential changes: 5** · Ambiguous matching source URLs: 3.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
 | Listed time changed | Starday Tavern — Sam Henson Holiday Happy Hour | 16:30 → 17:30 | https://www.google.com/calendar/event?eid=MnFwazBnYzdjaWFoMDlubWc5YWE3ZWE4NW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| Listed time changed | The Showdown — Casual Eddie | 20:00 → 21:00 | https://www.showdownpdx.com/tm-event/casual-eddie-7/ |
 | Listed time changed | Star Theater — CHURCH OF HIVE | 21:00 → 22:00 | https://www.startheaterportland.com/tm-event/church-of-hive-14/ |
+| Listed time changed | Starday Tavern — Ringer & The Bells | 20:00 → 19:00 | https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| Listed time changed | The Showdown — Tropical Latin Goth Club NYE Pari | 20:00 → 21:00 | https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/ |
 
-The 5 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
+The 3 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
 
-## New candidates: 92
+## New candidates: 53
 
-- mississippi-polaris: 92 proposals
+- black-water: 2 proposals
+- high-water: 2 proposals
+- twilight: 1 proposals
+- star-theater: 2 proposals
+- wonder-ballroom: 1 proposals
+- hawthorne-theatre: 3 proposals
+- crystal-ballroom: 4 proposals
+- revolution-hall: 2 proposals
+- mississippi-polaris: 8 proposals
+- holocene: 4 proposals
+- starday-tavern: 3 proposals
+- the-off-beat: 6 proposals
+- aladdin-theater: 3 proposals
+- mission-theater: 2 proposals
+- lolas-room: 5 proposals
+- 45-east: 2 proposals
+- the-1905: 1 proposals
+- jack-london-revue: 2 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2026-12-21 | MAE.SUN 6th Annual Winter Solstice Party | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios |
-| 2026-12-26 | Holiday Rehab Comedy Show | Mississippi Studios | 19:30 (doors/show unverified) | https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios |
-| 2026-12-31 | The Macks | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios |
-| 2026-12-31 | New Year's Eve with DJ Anjali and The Incredible Kid | Polaris Hall | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall |
-| 2027-01-01 | Tezeta Band | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios |
-| 2027-01-02 | 50 First Jokes | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios |
-| 2027-01-07 | Jacqueline Hyde (EP Release) | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios |
-| 2027-01-08 | Family Worship Center & White Lightning Co. (Album Release) | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/65563353/family-worship-center-white-lightning-coalbum-release-portland-mississippi-studios |
-| 2027-01-09 | Lil' Lilith Fair | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/69296420/lillilith-fair-portland-mississippi-studios |
-| 2027-01-12 | Swirlies | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/68494828/swirlies-portland-polaris-hall |
-| 2027-01-13 | Local Love Letter #32: Unspeakable Carnage | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios |
-| 2027-01-14 | Ismael Loutfi | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/75830664/ismael-loutfi-portland-mississippi-studios |
-| 2027-01-15 | The Builders and the Butchers - 20th Anniversary of Debut Album | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios |
-| 2027-01-16 | Immersion | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios |
-| 2027-01-19 | The Magic Of 7 | Polaris Hall | 19:00 (doors/show unverified) | https://www.etix.com/ticket/p/83449465/the-magic-of-7-portland-polaris-hall |
-| 2027-01-20 | Carmen Christopher | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/89316186/carmen-christopher-portland-mississippi-studios |
-| 2027-01-21 | Satsang | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/45761095/satsang-portland-mississippi-studios |
-| 2027-01-21 | Tara Clerkin Trio | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall |
-| 2027-01-22 | Angela Autumn | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/79070971/angela-autumn-portland-polaris-hall |
-| 2027-01-22 | Taper's Choice | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios |
-| 2027-01-23 | Youth Fountain | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios |
-| 2027-01-26 | Sam Burton | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios |
-| 2027-01-28 | Death Valley Girls | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios |
-| 2027-01-29 | Nat & Alex Wolff - The Soon Tour | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/79718693/nat-alex-wolff-the-soon-tour-portland-polaris-hall |
-| 2027-01-30 | Cytrus | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios |
-| 2027-02-03 | Elephant Stone | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios |
-| 2027-02-03 | galdive & rum.gold - A Friend Tour | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/49234574/galdive-rumgold-a-friend-tour-portland-polaris-hall |
-| 2027-02-04 | Pratt & Moody - 2027 Tour | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/68264366/pratt-moody-2027-tour-portland-mississippi-studios |
-| 2027-02-05 | Peter Bradley Adams | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/61929359/peter-bradley-adams-portland-mississippi-studios |
-| 2027-02-06 | The Sheepdogs - Out All Night Tour | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/73766197/the-sheepdogs-out-all-night-tour-portland-mississippi-studios |
-| 2027-02-10 | Brainstory | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/75180596/brainstory-portland-mississippi-studios |
-| 2027-02-15 | Aubory Bugg | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/80560698/aubory-bugg-portland-polaris-hall |
-| 2027-02-16 | Bold Voices: Alberga & Beethoven | Polaris Hall | 19:00 (doors/show unverified) | https://www.etix.com/ticket/p/72924617/bold-voicesalberga-beethoven-portland-polaris-hall |
-| 2027-02-18 | Kendall Lujan (Album Release) | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/87872087/kendall-lujan-album-release-portland-mississippi-studios |
-| 2027-02-19 | Eddie 9V | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/72420045/eddie-9v-portland-mississippi-studios |
-| 2027-02-20 | Ryan Conner | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/47998328/ryan-conner-portland-mississippi-studios |
-| 2027-02-21 | @ | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/59168154/-portland-polaris-hall |
-| 2027-02-23 | Powerplant | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/49245439/powerplant-portland-polaris-hall |
-| 2027-02-24 | An Evening with Low Cut Connie (SOLO) | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/76985740/an-evening-with-low-cut-connie-solo-portland-mississippi-studios |
-| 2027-02-26 | HOT FREAKS - SOFT BODY TOUR | Polaris Hall | 20:30 (doors/show unverified) | https://www.etix.com/ticket/p/79230493/hot-freaks-soft-body-tour-portland-polaris-hall |
-| 2027-02-26 | Sparklmami | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/64371383/sparklmami-portland-mississippi-studios |
-| 2027-02-27 | Syd & Olivia Talk Sh*t | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/92834953/syd-olivia-talk-sht-portland-mississippi-studios |
-| 2027-03-01 | Tommy Lefroy | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/59594240/tommy-lefroy-portland-mississippi-studios |
-| 2027-03-01 | Sam Burchfield | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/43913540/sam-burchfield-portland-polaris-hall |
-| 2027-03-02 | Claud and the Live Music | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/47231395/claud-and-the-live-music-portland-polaris-hall |
-| 2027-03-03 | Bonny Doon | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/84410515/bonny-doon-portland-mississippi-studios |
-| 2027-03-04 | Lilly Hiatt & Trever M. Keith | Mississippi Studios | 19:00 (doors/show unverified) | https://www.etix.com/ticket/p/92461949/lilly-hiatt-trever-mkeith-portland-mississippi-studios |
-| 2027-03-04 | Brooke Alexx - Dream Girl Tour | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/65853898/brooke-alexx-dream-girl-tour-portland-polaris-hall |
-| 2027-03-05 | Darlingside | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/99773010/darlingside-portland-polaris-hall |
-| 2027-03-05 | May Erlewine with Packy Lundholm | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/42433332/may-erlewine-with-packy-lundholm-portland-mississippi-studios |
-| 2027-03-06 | Bobby Rush: An Intimate Night of Stories & Songs | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/86110925/bobby-rushan-intimate-night-of-stories-songs-portland-mississippi-studios |
-| 2027-03-07 | Sparrow Smith and the Resonant Rogues | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/30903177/sparrow-smith-and-the-resonant-rogues-portland-polaris-hall |
-| 2027-03-09 | Danielle Ponder - Everything Has Changed: The Tour | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/52316729/danielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios |
-| 2027-03-09 | Cursive - Happy Hollow 20th Anniversary | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/94603946/cursive-happy-hollow-20th-anniversary-portland-polaris-hall |
-| 2027-03-11 | The Body & Cel Genesis | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios |
-| 2027-03-12 | Christian Kuria: EAST TOUR | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/89304668/christian-kuriaeast-tour-portland-polaris-hall |
-| 2027-03-17 | The Music Of Tom Verlaine | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/48920297/the-music-of-tom-verlaine-portland-mississippi-studios |
-| 2027-03-17 | Luke Kidgell | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/42812493/luke-kidgell-portland-polaris-hall |
-| 2027-03-19 | The Mother Hips | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/54584960/the-mother-hips-portland-mississippi-studios |
-| 2027-05-17 | Jealousy To Collaboration | Polaris Hall | 19:00 (doors/show unverified) | https://www.etix.com/ticket/p/55187444/jealousy-to-collaboration-portland-polaris-hall |
-| 2027-05-19 | Madra Salach | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/56194896/madra-salach-portland-mississippi-studios |
-| 2027-05-20 | Dirty Projectors (Solo) | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/84434265/dirty-projectors-solo-portland-polaris-hall |
-| 2027-06-19 | Vlad Holiday | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/38357185/vlad-holiday-portland-mississippi-studios |
-| 2027-03-21 | All My Friends Tour with Pivot Gang | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/93050804/all-my-friends-tour-with-pivot-gang-portland-mississippi-studios |
-| 2027-03-24 | Islandman | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/54820713/islandman-portland-mississippi-studios |
-| 2027-03-27 | Fenne Lily | Mississippi Studios | 20:30 (doors/show unverified) | https://www.etix.com/ticket/p/30921138/fenne-lily-portland-mississippi-studios |
-| 2027-03-28 | Karen y Los Remedios | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/44145418/karen-y-los-remedios-portland-mississippi-studios |
-| 2027-03-28 | Games We Play – "I Wish I Never Quit" US Tour | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/62479117/games-we-play-i-wish-i-never-quitus-tour-portland-polaris-hall |
-| 2027-03-29 | Rikas North America 2027 | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/46754874/rikas-north-america-2027-portland-polaris-hall |
-| 2027-03-30 | Hudson Freeman - This Tour Is Doomed | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/58604952/hudson-freeman-this-tour-is-doomed-portland-mississippi-studios |
-| 2027-03-30 | Wild Pink | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/55888947/wild-pink-portland-polaris-hall |
-| 2027-03-31 | The Braymores | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/31536223/the-braymores-portland-mississippi-studios |
-| 2027-03-31 | Worldpeace DMT | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/92282133/worldpeace-dmt-portland-polaris-hall |
-| 2027-04-01 | Oscar Lindsey - Sunshine Tour | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/69780875/oscar-lindsey-sunshine-tour-portland-polaris-hall |
-| 2027-04-02 | Midrift | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/33938580/midrift-portland-polaris-hall |
-| 2027-04-02 | Radio Free Alice | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios |
-| 2027-04-07 | Love Letter | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/45876528/love-letter-portland-polaris-hall |
-| 2027-04-08 | Sadurn | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/43186261/sadurn-portland-mississippi-studios |
-| 2027-04-08 | Valencia Grace | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/83463584/valencia-grace-portland-polaris-hall |
-| 2027-04-15 | Peel Dream Magazine - North America 2027 | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/58446890/peel-dream-magazine-north-america-2027-portland-polaris-hall |
-| 2027-04-16 | Clap Your Hands Say Yeah | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/92934349/clap-your-hands-say-yeah-portland-mississippi-studios |
-| 2027-04-17 | KOO KOO | Polaris Hall | 13:00 (doors/show unverified) | https://www.etix.com/ticket/p/71453109/koo-koo-portland-polaris-hall |
-| 2027-04-20 | Coming Together | Polaris Hall | 19:00 (doors/show unverified) | https://www.etix.com/ticket/p/87453810/coming-together-portland-polaris-hall |
-| 2027-04-24 | SOLD OUT: An Evening with Matt Nathanson - To The Point Solo Tour 2027 (Night 1) | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/95096640/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-1-portland-polaris-hall |
-| 2027-04-25 | The F16s - All Dogs Go To Heaven North America ‘27 | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/69828668/the-f16s-all-dogs-go-to-heaven-north-america-27-portland-mississippi-studios |
-| 2027-04-25 | SOLD OUT: An Evening with Matt Nathanson - To The Point Solo Tour 2027 (Night 2) | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/41106184/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-2-portland-polaris-hall |
-| 2027-04-26 | SOLD OUT: An Evening with Matt Nathanson - To The Point Solo Tour 2027 (Night 3) | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/45683875/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-3-portland-polaris-hall |
-| 2027-04-27 | Ron Gallo | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/71590476/ron-gallo-portland-mississippi-studios |
-| 2027-04-28 | Gurriers | Polaris Hall | 19:30 (doors/show unverified) | https://www.etix.com/ticket/p/45287656/gurriers-portland-polaris-hall |
-| 2027-05-04 | The Chameleons | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios |
-| 2027-05-08 | Laura Gibson with full band | Mississippi Studios | 21:00 (doors/show unverified) | https://www.etix.com/ticket/p/54814591/laura-gibson-with-full-band-portland-mississippi-studios |
-| 2027-05-11 | Hotel Mira | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/49730994/hotel-mira-portland-mississippi-studios |
+| 2026-12-08 | FREEFORM RADIO DJ NIGHT | Black Water | 00:00 (doors/show unverified) | https://bar.blackwaterpdx.com/ |
+| 2026-12-09 | BEGINNERS’ PINBALL NIGHT | Black Water | 00:00 (doors/show unverified) | https://bar.blackwaterpdx.com/ |
+| 2026-12-17 | Stroganoff, Slurrs, Found Found Footage | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204969/highwatermark |
+| 2027-01-30 | Kill Michael, Ember Vale, Sonnam | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204970/highwatermark |
+| 2026-12-17 | Wizzerd w/ LáGoon, Mount Saturn | Twilight Cafe and Bar | 20:00 (doors/show unverified) | https://www.twilightcafeandbar.com/event/469685/wizzerd-w-lagoon-mount-saturn |
+| 2026-12-31 | MOTHER NYE Drag Extravaganza starring RAJA! | Star Theater | 22:00 (doors/show unverified) | https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/ |
+| 2027-03-06 | Beach Weather | Star Theater | 20:00 (doors/show unverified) | https://www.startheaterportland.com/tm-event/beach-weather/ |
+| 2026-12-09 | Spike and the Gimme Gimmes | Wonder Ballroom | 20:00 (doors/show unverified) | https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/ |
+| 2027-01-15 | THE TRL PARTY: The Ultimate 2000s Throwback Party | Hawthorne Theatre | 20:30 (doors/show unverified) | https://hawthornetheatre.com/event/the-trl-party-the-ultimate-2000s-throwback-party/hawthorne-theatre/portland-oregon/ |
+| 2027-04-20 | Shayfer James – Distress Call, Andromeda Tour 2027 | Hawthorne Theatre | 20:00 (doors/show unverified) | https://hawthornetheatre.com/event/shayfer-james-distress-call-andromeda-tour-2027/hawthorne-theatre/portland-oregon/ |
+| 2027-04-27 | POINT NORTH | Hawthorne Theatre | 19:30 (doors/show unverified) | https://hawthornetheatre.com/event/point-north/hawthorne-theatre/portland-oregon/ |
+| 2027-02-12 | Abbie Gamboa | Crystal Ballroom | 19:00 (doors/show unverified) | https://www.crystalballroompdx.com/events/280339-abbie-gamboa/ |
+| 2027-02-27 | Stomptown | Crystal Ballroom | 19:00 (doors/show unverified) | https://www.crystalballroompdx.com/events/280683-stomptown/ |
+| 2027-04-17 | The Portland Record Show | Crystal Ballroom | 12:00 (doors/show unverified) | https://www.crystalballroompdx.com/events/280776-the-portland-record-show/ |
+| 2027-07-24 | Joshua Slone | Crystal Ballroom | 19:30 (doors/show unverified) | https://www.crystalballroompdx.com/events/280606-joshua-slone/ |
+| 2027-01-29 | Locked On Blazers (Live Podcast) | Show Bar at Revolution Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/86641653/locked-on-blazers-live-podcast-portland-show-bar-at-revolution-hall |
+| 2027-01-30 | Bad Suns - Disappear Here: A Ten Year Celebration | Revolution Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/33087462/bad-suns-disappear-herea-ten-year-celebration-portland-revolution-hall |
+| 2027-01-12 | Low Bar Chorale | Mississippi Studios | 19:30 (doors/show unverified) | https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios |
+| 2027-01-27 | Pocket | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios |
+| 2027-01-29 | Port Velvet | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios |
+| 2027-01-31 | Sama Dams | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios |
+| 2027-02-07 | Jeremiah Coughlan’s Super Cool Sunday Live Special Taping | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/69253819/jeremiah-coughlans-super-cool-sunday-live-special-taping-portland-mississippi-studios |
+| 2027-02-21 | Blu & Khrysis / R.A.P. Ferreira | Mississippi Studios | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/41302365/blu-khrysis-rapferreira-portland-mississippi-studios |
+| 2027-03-06 | Knoll | Polaris Hall | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/43647584/knoll-portland-polaris-hall |
+| 2027-03-10 | Holy Fawn | Mississippi Studios | 19:30 (doors/show unverified) | https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios |
+| 2026-12-26 | SNAP! '90s Dance Party!: Ugly Sweater Party | Holocene | 20:00 (doors/show unverified) | https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party |
+| 2027-01-07 | Tenants // New Body Electric // Good Time Cowboy | Holocene | 20:00 (doors/show unverified) | https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy |
+| 2027-01-22 | Lea Bertucci // Marcus Fischer | Holocene | 18:00 (doors/show unverified) | https://www.holocene.org/events/2027-01-22-lea-bertucci-marcus-fischer-early-show |
+| 2027-03-27 | Meldrop | Holocene | 18:00 (doors/show unverified) | https://www.holocene.org/events/2027-03-27-meldrop-early-show |
+| 2026-12-27 | El Sobrante & The Remainders | Starday Tavern | 19:00 (doors/show unverified) | https://www.google.com/calendar/event?eid=dWkyZ2J0Z3NubjZramxhNGs1Z2Z2Z3M1ajRfMjAyNjEyMjhUMDMwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
+| 2026-12-31 | Reverb Brothers | Starday Tavern | 17:30 (doors/show unverified) | https://www.google.com/calendar/event?eid=M251MDFpcmI1anFsN3M5OWJsaXVmNmdoMXEgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| 2026-12-22 | Dan Duval's Free Jazz Christmas | Starday Tavern | 19:00 (doors/show unverified) | https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| 2026-12-19 | 12/19 Almost November, Jean Wilder, Afraid of Women, and Screenshot | The Off Beat | 19:00 (doors/show unverified) | https://calendar.friendsofnoise.org/shows/12-19-almost-november-jean-wilder-afraid-of-women-and-screenshot-december-19-2026-812249 |
+| 2026-12-20 | 12/20 Larry Yes, Sandy Street Stompers, Myla King | The Off Beat | 19:00 (doors/show unverified) | https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889 |
+| 2026-12-22 | 12/22 Orofino, Coco, Angel Marie, Passing By | The Off Beat | 19:00 (doors/show unverified) | https://calendar.friendsofnoise.org/shows/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267 |
+| 2026-12-31 | 12/31 EXTREME NEW YEARS EVE EXTRAVAGANZA | The Off Beat | 19:00 (doors/show unverified) | https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855 |
+| 2027-01-09 | 1/9 Ve'ondre Mitchell, Benicio Bryant, The Blood Sisters | The Off Beat | 19:00 (doors/show unverified) | https://calendar.friendsofnoise.org/shows/1-9-ve-ondre-mitchell-benicio-bryant-the-blood-sisters-january-09-2027-812960 |
+| 2027-01-17 | 1/17 Local News Legend, Mother’s Day Rogers, Metropolitan Area XGirlfriends | The Off Beat | 19:00 (doors/show unverified) | https://calendar.friendsofnoise.org/shows/1-17-local-news-legend-mother-s-day-rogers-metropolitan-area-xgirlfriends-january-17-2027-812277 |
+| 2027-01-16 | ALPHA B Presents DOC MEETS WORLD | Aladdin Theater | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/70445236/alpha-b-presents-doc-meets-world-portland-aladdin-theater |
+| 2027-05-15 | CHRISTINA P. | Aladdin Theater | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/74031118/christina-p-portland-aladdin-theater |
+| 2027-05-20 | The Felice Brothers | Aladdin Theater | 20:00 (doors/show unverified) | https://www.etix.com/ticket/p/51053739/the-felice-brothers-portland-aladdin-theater |
+| 2027-01-03 | Mission Theater History & Art Tour | Mission Theater | 13:00 (doors/show unverified) | https://www.mcmenamins.com/events/280794-mission-theater-history-art-tour |
+| 2027-03-20 | The Garcia Project | Mission Theater | 20:00 (doors/show unverified) | https://www.mcmenamins.com/events/280476-the-garcia-project |
+| 2027-03-06 | 90's Dance Flashback | Lola's Room | 21:00 (doors/show unverified) | https://www.mcmenamins.com/events/280764-90s-dance-flashback |
+| 2027-03-12 | 2010's Dance Flashback | Lola's Room | 21:00 (doors/show unverified) | https://www.mcmenamins.com/events/280767-2010s-dance-flashback |
+| 2027-03-13 | 2000's Dance Flashback | Lola's Room | 21:00 (doors/show unverified) | https://www.mcmenamins.com/events/280766-2000s-dance-flashback |
+| 2027-03-20 | 90's Dance Flashback | Lola's Room | 21:00 (doors/show unverified) | https://www.mcmenamins.com/events/280763-90s-dance-flashback |
+| 2027-03-27 | 2000's Dance Flashback | Lola's Room | 21:00 (doors/show unverified) | https://www.mcmenamins.com/events/280765-2000s-dance-flashback |
+| 2027-01-09 | REGGAETON RAVE | 45 East | 00:00 (doors/show unverified) | https://tixr.com/groups/45east/reggaeton0109 |
+| 2027-01-16 | MATT SASSARI | 45 East | 00:00 (doors/show unverified) | https://tixr.com/groups/45east/mattsassari0116 |
+| 2026-12-06 | CLOSED FOR PRIVATE EVENT — 1:00 PM show | The 1905 | 13:00 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13293/2026-12-06 |
+| 2027-02-23 | Tinsley Ellis | Jack London Revue | 20:00 (doors/show unverified) | https://www.jacklondonrevue.com/tm-event/tinsley-ellis/ |
+| 2027-02-24 | Quube featuring Chad Wackerman, Jimmy Haslip, Alex Machacek and Steve Hunt | Jack London Revue | 20:00 (doors/show unverified) | https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/ |
 
-## Held for review: 139
+## Held for review: 236
 
 - [soundcontrol-pdx] Mustard Plug, The Planet Smashers, The Venomous Pinks — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204952/soundcontrol
 - [soundcontrol-pdx] Western Standard Time, The Cascadians, Weekend Kids, Impact Sound! — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204960/soundcontrol
@@ -203,11 +183,44 @@ The 5 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [star-theater] greaterkind & Arietta Ward play Earth, Wind & Fire — Same venue/date; different existing bill; manual comparison https://www.startheaterportland.com/tm-event/greaterkind-arietta-ward-play-earth-wind-fire/
 - [star-theater] MISSIO: Love & Heartbreak Tour with Ryan Oakes & Wrung — Same venue/date; different existing bill; manual comparison https://www.startheaterportland.com/tm-event/missio-love-heartbreak-tour-with-fifteenoeight-and-kent-osborne/
 - [star-theater] JOS&Eacute; JAMES SINGS SINATRA — Same venue/date; different existing bill; manual comparison https://www.startheaterportland.com/tm-event/jose-james-sings-sinatra-2/
-- [dantes] RHEA C. ARACHNE followed by Sinferno Cabaret — Same venue/date; different existing bill; manual comparison https://www.danteslive.com/tm-event/rhea-c-arachne-followed-by-sinferno-cabaret/
-- [dantes] BAZ MOTO followed by Sinferbno Cabaret — Same venue/date; different existing bill; manual comparison https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-29/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/ugly-sweater-show-with-old-cross-carden-stab-in-the-dark-stop/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/rhea-c-arachne-followed-by-sinferno-cabaret/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/sinferno-cabaret-15/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/karaoke-from-hell-119/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/fly-out-for-your-funeral-with-sadboisam-fat50-public-skills/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-30/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/magenta-wave-with-guests/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/sinferno-cabaret-16/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/karaoke-from-hell-120/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/
+- [dantes] Untitled — Dante's detail unavailable: The operation was aborted due to timeout https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/sinferno-cabaret-17/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/karaoke-from-hell/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/jerry-joseph/
+- [dantes] Untitled — Dante's detail unavailable: The operation was aborted due to timeout https://www.danteslive.com/tm-event/winterfest-2027-day-1/
+- [dantes] Untitled — Dante's detail unavailable: The operation was aborted due to timeout https://www.danteslive.com/tm-event/winterfest-2027-day-2/
+- [dantes] Untitled — Dante's detail unavailable: The operation was aborted due to timeout https://www.danteslive.com/tm-event/popsmear/
+- [dantes] Untitled — Dante's detail unavailable: The operation was aborted due to timeout https://www.danteslive.com/tm-event/mustard-plug-with-the-planet-smashers-the-venomous-pinks/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/dominique-the-diamonds-with-satan-es-real/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/western-standard-time-ska-orchestra-with-the-cascadians-weekend-kids/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/escape-from-the-zoo-with-special-guests/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/the-drowns-with-guests/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/trha-with-saidan-barbelith/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/coven-6669-with-damage-overdose-battle-cattle-imperiosus/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/black-hearts/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/beyond-creation-the-aura-15th-anniversary-tour-with-decrepit-birth-vulvodynia/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/jeffrey-nothing-with-sister-kill-cycle-guests/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/reverend-horton-heat-with-special-guest/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/emo-vs-pop-punk-myspace-music-video-party-2/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/extermination-dismemberment-with-organectomy-vomit-forth-necroticgorebeast/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/primer-55-with-guests/
+- [dantes] Untitled — Dante's detail HTTP 504 https://www.danteslive.com/tm-event/seven-spires-with-aether-realm-lords-of-the-trident/
 - [roseland] Frankie and the Witch Fingers + Gibby Haynes: Butthole Surfer Mania — Same venue/date; different existing bill; manual comparison https://roselandpdx.com/event/frankie-and-the-witch-fingers-gibby-haynes-butthole-surfer-mania/roseland-theater/portland-oregon/
 - [roseland] Smith & Myers – Early Entry Package ADD-ON (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event https://roselandpdx.com/event/smith-myers-early-entry-package-add-on-entry-ticket-not-included/roseland-theater/portland-oregon/
 - [roseland] BLANK — No explicit year + dated performance time in venue detail https://roselandpdx.com/event/blank/roseland-theater/portland-oregon/
+- [roseland] Shadow of Intent – Reclaimer 10th Anniversary North American Tour — No explicit year + dated performance time in venue detail https://roselandpdx.com/event/shadow-of-intent-reclaimer-10th-anniversary-north-american-tour/roseland-theater/portland-oregon/
 - [wonder-ballroom] feeble little horse — Same venue/date; different existing bill; manual comparison https://wonderballroom.com/event/feeble-little-horse-bitknot-tour/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] Earlybirds Club - Hip-Hop & R&B Night | Wonder Ballroom — Primary event title does not publish a full dated year https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] The 2027 Portland Mardi Gras Ball | Wonder Ballroom — Primary event title does not publish a full dated year https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/
@@ -218,26 +231,32 @@ The 5 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [wonder-ballroom] *Rescheduled & Moved to Hawthorne Theatre* SiM - HOOMAN WORLD TOUR | Wonder Ballroom — Moved, postponed or canceled show; not at Wonder Ballroom https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] Hazlett — Event body date does not match the official title date https://wonderballroom.com/event/hazlett/wonder-ballroom/portland-oregon/
 - [wonder-ballroom] Xana - Where Else Would I Go? | Wonder Ballroom — Primary event title does not publish a full dated year https://wonderballroom.com/event/xana-where-else-would-i-go/wonder-ballroom/portland-oregon/
-- [hawthorne-theatre] MATT HANSEN – THE ORCHID TOUR – Soundcheck Experience UPGRADE (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event https://hawthornetheatre.com/event/matt-hansen-the-orchid-tour-soundcheck-experience-upgrade-entry-ticket-not-included/hawthorne-theatre/portland-oregon/
 - [hawthorne-theatre] Taylor Fest *RESCHEDULED DATE* — Venue reports show moved, canceled or postponed https://hawthornetheatre.com/event/taylor-fest-rescheduled-date/hawthorne-theatre/portland-oregon/
+- [crystal-ballroom] Untitled — Original event metadata reports another room or venue move https://www.crystalballroompdx.com/events/278878-spike-and-the-gimme-gimmes/
 - [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/
 - [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/
 - [crystal-ballroom] 4th Annual Celebration of the 1968 Grateful Dead Concerts — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/
+- [revolution-hall] SOLD OUT: Amber Autry: Happy Holler Tour (Early Show) — Missing full weekday/year or source-provided UTC date on official show card https://www.etix.com/ticket/p/82008250/sold-outamber-autryhappy-holler-tour-early-show-portland-revolution-hall
+- [revolution-hall] SOLD OUT: Amber Autry: Happy Holler Tour (Late Show) — Missing full weekday/year or source-provided UTC date on official show card https://www.etix.com/ticket/p/50577979/sold-outamber-autryhappy-holler-tour-late-show-portland-revolution-hall
 - [revolution-hall] SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/58008973/sold-outsanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall
 - [turn-turn-turn] Tracey Nelson + Joe Glass — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468
 - [kenton-club] (2026-12-05) DJ Action Slacks Flame Peppermint Twist Holiday Dance Party — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
 - [kenton-club] (2026-12-12) The Trabants Holiday Review performing (The Ventures Christmas Album) Monovisions-The No Goes- Los Spooks-Cheex- — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
 - [kenton-club] (2026-12-26) NO Show New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
+- [mississippi-polaris] SOLD OUT: Buck Meek — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/56106710/sold-outbuck-meek-portland-mississippi-studios
+- [mississippi-polaris] SOLD OUT: Oliver Hazard — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios
+- [mississippi-polaris] SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE! — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios
+- [mississippi-polaris] Generación Suicida — Source venue ID and original ticket room disagree 
+- [mississippi-polaris] SOLD OUT: Danielle Ponder - Everything Has Changed: The Tour — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/52316729/sold-outdanielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios
 - [mississippi-polaris] MOVED TO REVOLUTION HALL: Ruby Waters - Suppre$$ions North America Tour — Original listing indicates change or cancellation 
 - [mississippi-polaris] Charlotte Adigéry & Bolis Pupul - Mainland Madinina — Source venue ID and original ticket room disagree 
-- [holocene] Tommy Fleece: Live. Loud. Ultrasonic. Tour — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-02-tommy-fleece-live-loud-ultrasonic-tour-w-reserv
-- [holocene] Una Noche De Bienestar ft. Barrio Mestizo — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-03-una-noche-de-bienestar-ft-barrio-mestizo
 - [holocene] Renee Christine — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-04-renee-christine-w-katy-and-the-null-sets-early-show
-- [holocene] Jeremiah Chiu — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-06-jeremiah-chiu-w-dj-cuica
+- [holocene] Jeremiah Chiu — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-06-jeremiah-chiu-w-limanjaya-dj-cuica
 - [holocene] Salo // Psychic Guilt // Mourning Service — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-09-salo-psychic-guilt-mourning-service
 - [holocene] daine — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-10-sold-out-daine-w-eilish-constance
 - [holocene] Candi Pop Christmas Party: A Girly Pop Dance Party — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-11-candi-pop-christmas-party-a-girly-pop-dance-party
 - [holocene] The Moth StorySLAM: ANYTHING GOES — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-14-the-moth-storyslam-anything-goes
+- [holocene] FINGER HEART: THE K-POP NIGHT feat. DJ Emoji Heap & performance by Nikki NiHao — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2026-12-17-finger-heart-the-k-pop-night-feat-dj-emoji-heap-performance-by-nikki-nihao
 - [holocene] The Hugs // Brites // Tradie — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie
 - [holocene] Dungeons & Drag Queens — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2027-01-23-dungeons-drag-queens-early-show
 - [holocene] RENDER FAIRE 2027: FULL DUNGEON ACTIVATION, A Feast of Fools and NPCs feat. Morgan Garrett — Same venue/date; different existing bill; manual comparison https://www.holocene.org/events/2027-01-27-render-faire-2027-full-dungeon-activation-a-feast-of-fools-and-npcs-feat-morgan-
@@ -293,8 +312,9 @@ The 5 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [starday-tavern] Closed — Source lists closure or schedule change 
 - [starday-tavern] CLOSED FOR CHRISTMAS — Source lists closure or schedule change 
 - [starday-tavern] Elvis' Christmas Eve Special! — Same venue/date; different existing bill; manual comparison https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [the-off-beat] 12/3 Mel Bryant & the Mercy Makers, Everybody's Worried About Owen, Trans Panic, You Loom Angelic — Same venue/date; different existing bill; manual comparison https://calendar.friendsofnoise.org/shows/12-3-mel-bryant-the-mercy-makers-everybody-s-worried-about-owen-trans-panic-you-loom-angelic-december-03-2026-756887
 - [the-off-beat] 12/18 The Slightest Bits, Amy Beth and Thee Creeps, Ashby Bison, Coco — Missing or contradictory performance clock in official description https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550
+- [the-off-beat] 12/26 Charli Cheek, NORIO, gu4fy — Same venue/date; different existing bill; manual comparison https://calendar.friendsofnoise.org/shows/12-26-charli-cheek-norio-gu4fy-december-26-2026-805744
+- [the-off-beat] 12/29 Melt The Sound, Melt The System — Missing or contradictory performance clock in official description https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283
 - [the-off-beat] 1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band, Divers (Benefit Show) — Same venue/date; different existing bill; manual comparison https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-divers-benefit-show-january-25-2027-799242
 - [the-off-beat] 1/26 SOLD OUT Fifteen, All Girl Summer Fun Band, Corner Office (Benefit Show) — Same venue/date; different existing bill; manual comparison https://calendar.friendsofnoise.org/shows/1-26-sold-out-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876
 - [aladdin-theater] SOLD OUT: Cat Clyde & Dean Johnson — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/48494309/sold-outcat-clyde-dean-johnson-portland-aladdin-theater
@@ -304,24 +324,81 @@ The 5 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [mission-theater] Dr. Brady Smith — Mission card lacks event identity, date or unambiguous published start https://www.mcmenamins.com/events/278043-dr-brady-smith
 - [mission-theater] Biamp Portland Jazz Festival Presented by PDX Jazz Stumptown Sirens Jazz Orchestra — Same venue/date; different existing bill; manual comparison https://www.mcmenamins.com/events/279176-biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra
 - [lolas-room] 2000s New Year's Eve Y2K Ball 2010s in Lola's Room — Shared Crystal Ballroom and Lola's Room event needs room-specific review https://www.mcmenamins.com/events/278503-2000s-new-years-eve-y2k-ball
-- [jack-london-revue] BURLY-Q REVUE — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/
-- [jack-london-revue] The Sam Harris Band Performing Charlie Brown Christmas, and more — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/
-- [jack-london-revue] BURLY-Q REVUE — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/
-- [jack-london-revue] JERRY JOSEPH & THE JACKMORMONS — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/jerry-joseph/
-- [jack-london-revue] STORYVILLE CONFIDENTIAL "EAST COAST" NYE — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/
-- [jack-london-revue] STORYVILLE CONFIDENTIAL "WEST COAST" NYE — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
-- [jack-london-revue] Kota Dosa with Special Guests TBA — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/kota-dosa-with-special-guests-tba/
-- [jack-london-revue] The Mike Dillon Band Feat Brad Haas & Otto Schrang — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/the-mike-dillon-band-feat-brad-haas/
-- [jack-london-revue] CHUCK ISRAELS JAZZ ORCH – Jazz Titan Thursdays — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-2/
-- [jack-london-revue] GRANDIFOLIA — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/grandifolia/
-- [jack-london-revue] MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-2/
-- [jack-london-revue] The Tracy Stone Band — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/the-tracy-stone-band/
-- [jack-london-revue] KIMAYA DIGGS — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/kimaya-diggs/
-- [jack-london-revue] LUIS J GOMEZ — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/luis-j-gomez/
-- [jack-london-revue] MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-3/
-- [jack-london-revue] CHUCK ISRAELS JAZZ ORCH – Jazz Titan Thursdays — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-3/
-- [jack-london-revue] Kneebody – Early Show — JLR official event page unavailable: The operation was aborted due to timeout https://www.jacklondonrevue.com/tm-event/kneebody-early-show/
-- [alberta-street-pub] Bridgetown Trivia on the Heated Patio! — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9
+- [showdown] FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 1 — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary/
+- [showdown] Two Runner with Trinity Jane — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/two-runner-2/
+- [showdown] Katy Sue & the Holiness and Nina Yates & the Heartaches — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/katy-sue-the-holiness-and-nina-yates-the-heartaches/
+- [showdown] Holiday Variety Show Featuring FC Community Choir & Chamber Orchestra, Max Marcos, Big Spender, Katy & the Null Sets, and more — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/holiday-variety-show-featuring-fc-community-choir-chamber-orchestra-max-marcos-big-spender-katy-the-null-sets-and-more/
+- [showdown] FLUFF & GRAVY RECORDS 15TH ANNIVERSARY ~ NIGHT 2 — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/
+- [showdown] A Very Tradwife Christmas with Tradwife String Band and Special Guests — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/a-very-tradwife-christmas-with-tradwife-string-band-and-special-guests/
+- [showdown] Casual Eddie — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/casual-eddie-8/
+- [showdown] Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Jones/ KARAOKE @ 9:30 — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/square-dancing-with-miss-pralines-whip-lodge-tenderstrokes/
+- [showdown] Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie/
+- [showdown] Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-william-surly-the-barroom-gospel-and-keston-brouillette-the-pickled-hearts-7/
+- [showdown] Pistil, Sam Gelband, and Withholden — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/pistil-sam-gelband-and-withholden/
+- [showdown] Honky Tonk Christmas with Pati Rojas Band, William Surly and the Barroom Gospel Band, Keston Brouillette and the Pickled Hearts, and Jake and the Hill People — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/honky-tonk-christmas-with-pati-rojas-band-william-surly-and-the-barroom-gospel-band-keston-brouillette-and-the-pickled-hearts-and-jake-and-the-hill-people/
+- [showdown] Casual Eddie — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/casual-eddie-9/
+- [showdown] Winter Solstice Celebration: Butterchurch/Sm&ouml;rkyrka with Scandi Dance Lessons and A Winter Song Circle — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/
+- [showdown] Two-Step Tuesday with Best Intentions and Dance Lessons with Peggy — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/
+- [showdown] Whiskey Wednesday with Intermediate Two-Step Lessons and The James Sasser Quintet — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-james-sasser-quintet/
+- [showdown] The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/
+- [showdown] Casual Eddie — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/casual-eddie-10/
+- [showdown] Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/
+- [showdown] Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/
+- [showdown] JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/
+- [showdown] MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/
+- [showdown] Two-Step Tuesday with Patsy's Decline and Two Step Lessons with Robbie — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/two-step-tuesday-with-patsys-decline-and-two-step-lessons-with-robbie/
+- [showdown] Madam Cooper's Country Cabaret — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/madam-coopers-country-cabaret-70/
+- [showdown] Shannon McNally — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/shannon-mcnally/
+- [showdown] Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-spare-parts-2/
+- [showdown] Whiskey Wednesday with Intermediate Two-Step Lessons and J. Killen — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-j-killen/
+- [showdown] MAITA with Isabeau Waia'u Walker — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/maita-with-isabeau-waiau-walker/
+- [showdown] No Depression: Uncle Tupelo and Wilco Tribute with Left of the Dial and Wilclone — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/no-depression-uncle-tupelo-and-wilco-tribute-with-left-of-the-dial-and-wilclone/
+- [showdown] Square Dancing with Caller Steph Noll and Big Chimney Barn Dance — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/square-dancing-with-caller-steph-noll-and-big-chimney-barn-dance/
+- [showdown] Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-william-surly-the-barroom-gospel-and-keston-brouillette-the-pickled-hearts-8/
+- [showdown] Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests-2/
+- [showdown] Kalida Album Release with Camille Tredoux — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/kalida-album-release-with-camille-tredoux/
+- [showdown] Madam Cooper's Country Cabaret — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/madam-coopers-country-cabaret-71/
+- [showdown] Mariee Siou — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/mariee-siou-2/
+- [showdown] Shakedown at The Showdown: JT Wise Band Plays Dead with Rhapsody In Red — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/shakedown-at-the-showdown-jt-wise-band-plays-dead-with-rhapsody-in-red/
+- [showdown] REVEREND HORTON HEAT with Special Guest — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/reverend-horton-heat-with-special-guest/
+- [showdown] Surfing for Daisy — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/surfing-for-daisy/
+- [showdown] Anna Ash with Sam Plecker — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/anna-ash-with-sam-plecker/
+- [showdown] Uncle Strut — Showdown event detail unavailable: Showdown source unavailable HTTP 504, NOT evidence of zero shows https://www.showdownpdx.com/tm-event/uncle-strut/
+- [the-1905] Behind The Scene with The Christopher Brown Quartet — 1:00 PM show — Same venue/date; different existing bill; manual comparison https://the1905.turntabletickets.com/shows/13476/2026-12-06
+- [jack-london-revue] LILLA'S SOULFUL CHRISTMAS — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/lillas-soulful-christmas/
+- [jack-london-revue] BURLY-Q REVUE — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/
+- [jack-london-revue] The Three Ds – Nog Harder — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/the-three-ds/
+- [jack-london-revue] HOLIDAY HANGOVER — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/holiday-hangover/
+- [jack-london-revue] BURLY-Q REVUE — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/
+- [jack-london-revue] The Sean Holmes Band — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/
+- [jack-london-revue] JERRY JOSEPH & THE JACKMORMONS — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/jerry-joseph/
+- [jack-london-revue] STORYVILLE CONFIDENTIAL "EAST COAST" NYE — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/
+- [jack-london-revue] STORYVILLE CONFIDENTIAL "WEST COAST" NYE — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
+- [jack-london-revue] The Mike Dillon Band Feat Brad Haas & Otto Schrang — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/the-mike-dillon-band-feat-brad-haas/
+- [jack-london-revue] CHUCK ISRAELS JAZZ ORCH – Jazz Titan Thursdays — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-2/
+- [jack-london-revue] GRANDIFOLIA — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/grandifolia/
+- [jack-london-revue] MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-2/
+- [jack-london-revue] The Tracy Stone Band — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/the-tracy-stone-band/
+- [jack-london-revue] KIMAYA DIGGS — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/kimaya-diggs/
+- [jack-london-revue] LUIS J GOMEZ — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/luis-j-gomez/
+- [jack-london-revue] MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-3/
+- [jack-london-revue] Early Show-Black Tie/White Noise: Low with The Christopher Brown Quartet — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/early-show-black-tie-white-noise-low-with-the-christopher-brown-quartet/
+- [jack-london-revue] Late Show-Black Tie/White Noise: Low with The Christopher Brown Quartet — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/late-show-black-tie-white-noise-low-with-the-christopher-brown-quartet/
+- [jack-london-revue] CHUCK ISRAELS JAZZ ORCH – Jazz Titan Thursdays — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-4/
+- [jack-london-revue] ROSE TINTED: A TRIBUTE TO J DILLA — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/rose-tinted-a-tribute-to-j-dilla/
+- [jack-london-revue] IRON PROPHECY – BOB MARLEY B-DAY BASH — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/iron-prophecy-bob-marley-b-day-bash/
+- [jack-london-revue] Kahil El'Zabar – Ethnic Heritage Ensemble – Black History Month Tour – EARLY SHOW — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/kahil-elzabar-ethnic-heritage-ensemble-black-history-month-tour-early-show/
+- [jack-london-revue] Kahil El'Zabar – Ethnic Heritage Ensemble – Black History Month Tour – LATE SHOW — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/kahil-elzabar-ethnic-heritage-ensemble-black-history-month-tour-late-show/
+- [jack-london-revue] MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-12/
+- [jack-london-revue] VINCEN GARCIA — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/vincen-garcia/
+- [jack-london-revue] Mouse Powell — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/mouse-powell/
+- [jack-london-revue] REVEREND HORTON HEAT with Special Guest — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/reverend-horton-heat-with-special-guest/
+- [jack-london-revue] An Evening With Trio Subtonic — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/an-evening-with-trio-subtonic/
+- [jack-london-revue] Early Show – Delfeayo Marsalis — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/early-show-delfeayo-marsalis/
+- [jack-london-revue] Late Show – Delfeayo Marsalis — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/late-show-delfeayo-marsalis/
+- [jack-london-revue] MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-13/
+- [jack-london-revue] Hot 8 Brass Band — JLR official event page unavailable: JLR original page HTTP 504 or non-HTML https://www.jacklondonrevue.com/tm-event/hot-8-brass-band/
+- [alberta-street-pub] MANY WATERS // ANN ANNIE — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2026/11/15/randal-wyatt
 - [alberta-street-pub] YULE BE SORRY - BRADY TUCSON // HANNAH GLAVOR // LEXIE — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2026/12/14/yule-be-sorry-brady-tucson-hannah-glavor-lexie
 - [alberta-street-pub] PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42
 - [alberta-street-pub] FESTIVALE COOL NUTZ - NIGHT TWO — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5
@@ -335,9 +412,8 @@ The 5 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [alberta-rose-theatre] Ballet of Lights: Sleeping Beauty in a Sparkling Show 2/21 — Original series performance date or independent ticket ID missing https://albertarosetheatre.com/calendar/category/series/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-2-21/alberta-rose-theatre/portland-oregon/
 - [alberta-rose-theatre] Lúnasa featuring special guest Daoirí Farrell — Original Alberta Rose single event title/URL unverified 
 
-## Source errors: 2
+## Source errors: 1
 
-- showdown: The operation was aborted due to timeout
 - atlantis-lounge: Atlantis source returned no verified original dated events
 
 ## Required editorial checks
@@ -347,3 +423,6 @@ The 5 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - Check duplicates, source permalink, venue/date, ticket status, age, and cancellation information.
 - Leave genre, cost, accessibility and end times unknown without evidence.
 - After approving and merging this PR, review the corresponding portfolio sync PR.
+## Automatically published trusted originals
+
+2 verified first-party new bill(s) published without pending-rights artwork. All other source proposals, conflicts and historical changes remain under review.
