@@ -4,7 +4,7 @@
 
 This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**29 source pages attempted; 4 inaccessible/changed; 8 newly discovered links; 183 total recorded research leads.**
+**30 source pages attempted; 4 inaccessible/changed; 8 newly discovered links; 191 total recorded research leads.**
 
 ## Source health
 
@@ -34,6 +34,7 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 | Late Lyrics independent hip-hop and R&B open mic | Read-only check succeeded | 6 |
 | PDX Hip Hop Week original organizer calendar | Read-only check succeeded | 1 |
 | L’Atelier Yaffe local music collaborators | Read-only check succeeded | 4 |
+| Wilfs Restaurant & Jazz Bar original entertainment calendar | Read-only check succeeded | 8 |
 | The Coffin Club — official source watch | Read-only check succeeded | 0 |
 | High Limit Room — official source watch | Read-only check succeeded | 0 |
 | Doug Fir Lounge — official source watch | Read-only check succeeded | 13 |
@@ -44,14 +45,14 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| rae-loft-public-events | [Spicy Holiday Night Market benefiting Subrosa Book via Fractured Atlas](https://www.raeloftpdx.com/events/spicy-holiday-night-market) | possible-event-or-market-link | Night Market , Artists , Makers , PDX , Portland Spicy Holiday Night Market benefiting Subrosa Book via Fractured Atlas <li class="eventlist-meta-item |
-| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/48399425/aj-mclean-presents-alexander-james-the-better-man-tour-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | -sm-3--> Buy Tickets |
-| registry-doug-fir | [Deerhoof (Masks Requested by Artist)](https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist-2/doug-fir/portland-oregon/) | possible-event-or-market-link | Monqui Presents Deerhoof (Masks Requested by Artist) |
-| registry-doug-fir | [Deerhoof (Masks Requested by Artist)](https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist/doug-fir/portland-oregon/) | possible-event-or-market-link | Monqui Presents Deerhoof (Masks Requested by Artist) |
-| registry-doug-fir | [PRE SALE ENDS 10 PM](https://www.etix.com/ticket/p/34629134/deerhoof-masks-requested-by-artist-portland-doug-fir?partner_id=100) | possible-event-or-market-link | PRE SALE ENDS 10 PM <div class = "col-12 col-sm-6 mt-1 d-none d-sm-block text-center eventMore |
-| registry-doug-fir | [PRE SALE ENDS 10 PM](https://www.etix.com/ticket/p/38566977/deerhoof-masks-requested-by-artist-portland-doug-fir?partner_id=100) | possible-event-or-market-link | PRE SALE ENDS 10 PM <div class = "col-12 col-sm-6 mt-1 d-none d-sm-block text-center eventMore |
-| registry-doug-fir | [ON SALE 12/4](https://www.etix.com/ticket/p/66761180/kumo-99-up-for-air-tour-portland-doug-fir?partner_id=100) | possible-event-or-market-link | ON SALE 12/4 <div class= |
-| registry-doug-fir | [PRE SALE ENDS 10 PM](https://www.etix.com/ticket/p/67572416/fat-dog-portland-doug-fir?partner_id=100) | possible-event-or-market-link | PRE SALE ENDS 10 PM <div class= |
+| music-wilfs | [Ron Steen Jazz Vocal Showcase with Paula Byrne](https://wilfsrestaurant.com/event/1821/) | possible-event-or-market-link | ribe_events status-publish has-post-thumbnail hentry tribe-events-last","startTime":"December 16 \/\/ 7:00 pm","endTime":"December 16 \/\/ 9:00 pm"}'> Ron Steen |
+| music-wilfs | [Jan Koenig and Friends for Vocal Jazz Jam](https://wilfsrestaurant.com/event/jan-koenig/) | possible-event-or-market-link | ribe_events status-publish has-post-thumbnail hentry tribe-events-last","startTime":"December 23 \/\/ 7:00 pm","endTime":"December 23 \/\/ 9:00 pm"}'> Jan Koeni |
+| music-wilfs | [Ron Steen Vocal Jazz Jam with Matt Simek on vocals](https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-2/) | possible-event-or-market-link | -tribe_events status-publish has-post-thumbnail hentry tribe-events-last","startTime":"December 9 \/\/ 7:00 pm","endTime":"December 9 \/\/ 9:00 pm"}'> Ron Steen |
+| music-wilfs | [Ron Steen Vocal Jazz Jam every Wednesday with Rita Marquez on vocals](https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-3/) | possible-event-or-market-link | ribe_events status-publish has-post-thumbnail hentry tribe-events-last","startTime":"December 30 \/\/ 7:00 pm","endTime":"December 30 \/\/ 9:00 pm"}'> Ron Steen |
+| music-wilfs | [Sofia Tardy on Vocals for the Ron Steen Jazz Jam](https://wilfsrestaurant.com/event/zsofia-tardy-laura-cunard/) | possible-event-or-market-link | -tribe_events status-publish has-post-thumbnail hentry tribe-events-last","startTime":"December 2 \/\/ 7:00 pm","endTime":"December 2 \/\/ 9:00 pm"}'> Sofia Tar |
+| music-wilfs | [Big Band Holiday! Featuring Linda Lee Michelet &#038; John Gilmore SAVE THE DATE](https://wilfsrestaurant.com/event/big-band-holiday-third-thursday-concert-series-featuring-linda-lee-michelet-john-gilmore-and-a-8-piece-band/) | possible-event-or-market-link | ribe_events status-publish has-post-thumbnail hentry tribe-events-last","startTime":"December 17 \/\/ 7:00 pm","endTime":"December 17 \/\/ 8:30 pm"}'> Big Band |
+| music-wilfs | [Norman Sylvester Band w/ Lenanne Miller](https://wilfsrestaurant.com/event/norman-sylvester-band-w-lenanne-miller/) | possible-event-or-market-link | ribe_events status-publish has-post-thumbnail hentry tribe-events-last","startTime":"December 19 \/\/ 7:00 pm","endTime":"December 19 \/\/ 9:30 pm"}'> Norman Sy |
+| music-wilfs | [Wilfs Restaurant & Jazz Bar original entertainment calendar](https://wilfsrestaurant.com/events/) | original-venue-calendar | Dated local jazz and blues performances at Union Station, 800 NW 6th Avenue. Verify event-specific show clocks separately from dinner/doors, distinguish closure |
 
 ## First-party venue connection watches
 

@@ -437,6 +437,93 @@
       "firstSeenOn": "2026-11-06"
     },
     {
+      "url": "https://wilfsrestaurant.com/event/1821/",
+      "titleHint": "Ron Steen Jazz Vocal Showcase with Paula Byrne",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "ribe_events status-publish has-post-thumbnail hentry tribe-events-last\",\"startTime\":\"December 16 \\/\\/ 7:00 pm\",\"endTime\":\"December 16 \\/\\/ 9:00 pm\"}'> Ron Steen",
+      "rank": 8,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://wilfsrestaurant.com/event/big-band-holiday-third-thursday-concert-series-featuring-linda-lee-michelet-john-gilmore-and-a-8-piece-band/",
+      "titleHint": "Big Band Holiday! Featuring Linda Lee Michelet &#038; John Gilmore SAVE THE DATE",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "ribe_events status-publish has-post-thumbnail hentry tribe-events-last\",\"startTime\":\"December 17 \\/\\/ 7:00 pm\",\"endTime\":\"December 17 \\/\\/ 8:30 pm\"}'> Big Band",
+      "rank": 7,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://wilfsrestaurant.com/event/jan-koenig/",
+      "titleHint": "Jan Koenig and Friends for Vocal Jazz Jam",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "ribe_events status-publish has-post-thumbnail hentry tribe-events-last\",\"startTime\":\"December 23 \\/\\/ 7:00 pm\",\"endTime\":\"December 23 \\/\\/ 9:00 pm\"}'> Jan Koeni",
+      "rank": 8,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://wilfsrestaurant.com/event/norman-sylvester-band-w-lenanne-miller/",
+      "titleHint": "Norman Sylvester Band w/ Lenanne Miller",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "ribe_events status-publish has-post-thumbnail hentry tribe-events-last\",\"startTime\":\"December 19 \\/\\/ 7:00 pm\",\"endTime\":\"December 19 \\/\\/ 9:30 pm\"}'> Norman Sy",
+      "rank": 5,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-2/",
+      "titleHint": "Ron Steen Vocal Jazz Jam with Matt Simek on vocals",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-tribe_events status-publish has-post-thumbnail hentry tribe-events-last\",\"startTime\":\"December 9 \\/\\/ 7:00 pm\",\"endTime\":\"December 9 \\/\\/ 9:00 pm\"}'> Ron Steen",
+      "rank": 8,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-3/",
+      "titleHint": "Ron Steen Vocal Jazz Jam every Wednesday with Rita Marquez on vocals",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "ribe_events status-publish has-post-thumbnail hentry tribe-events-last\",\"startTime\":\"December 30 \\/\\/ 7:00 pm\",\"endTime\":\"December 30 \\/\\/ 9:00 pm\"}'> Ron Steen",
+      "rank": 8,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://wilfsrestaurant.com/event/zsofia-tardy-laura-cunard/",
+      "titleHint": "Sofia Tardy on Vocals for the Ron Steen Jazz Jam",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-tribe_events status-publish has-post-thumbnail hentry tribe-events-last\",\"startTime\":\"December 2 \\/\\/ 7:00 pm\",\"endTime\":\"December 2 \\/\\/ 9:00 pm\"}'> Sofia Tar",
+      "rank": 8,
+      "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://wilfsrestaurant.com/events/",
+      "titleHint": "Wilfs Restaurant & Jazz Bar original entertainment calendar",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "original-venue-calendar",
+      "confidence": "research-only",
+      "why": "Dated local jazz and blues performances at Union Station, 800 NW 6th Avenue. Verify event-specific show clocks separately from dinner/doors, distinguish closure",
+      "firstSeenOn": "2026-12-03"
+    },
+    {
       "url": "https://www.albertastreetpub.com/music/2025/12/6/lunch-amp-soul-with-the-mel-brown-organ-trio",
       "titleHint": "Lunch & Soul with the Mel Brown Organ Trio",
       "source": "music-alberta-street",
