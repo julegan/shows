@@ -133,6 +133,50 @@
       "firstSeenOn": "2026-11-06"
     },
     {
+      "url": "https://dougfirlounge.com/event/blitzen-trapper-2/doug-fir/portland-oregon/",
+      "titleHint": "MORE INFO",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "able=\"false\">BUY TICKETS MORE INFO <div class=\"bottomSection \"",
+      "rank": 4,
+      "firstSeenOn": "2026-12-04"
+    },
+    {
+      "url": "https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/",
+      "titleHint": "MORE INFO",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "able=\"false\">BUY TICKETS MORE INFO <div class=\"bottomSection \"",
+      "rank": 4,
+      "firstSeenOn": "2026-12-04"
+    },
+    {
+      "url": "https://dougfirlounge.com/event/brant-bjork/doug-fir/portland-oregon/",
+      "titleHint": "MORE INFO",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "able=\"false\">BUY TICKETS MORE INFO <div class=\"bottomSection \"",
+      "rank": 4,
+      "firstSeenOn": "2026-12-04"
+    },
+    {
+      "url": "https://dougfirlounge.com/event/ciaran/doug-fir/portland-oregon/",
+      "titleHint": "MORE INFO",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "able=\"false\">BUY TICKETS MORE INFO <div class=\"bottomSection \"",
+      "rank": 4,
+      "firstSeenOn": "2026-12-04"
+    },
+    {
       "url": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist-2/doug-fir/portland-oregon/",
       "titleHint": "Deerhoof (Masks Requested by Artist)",
       "source": "registry-doug-fir",
@@ -153,6 +197,39 @@
       "why": "Monqui Presents Deerhoof (Masks Requested by Artist)",
       "rank": 7,
       "firstSeenOn": "2026-12-03"
+    },
+    {
+      "url": "https://dougfirlounge.com/event/fat-dog/doug-fir/portland-oregon/",
+      "titleHint": "MORE INFO",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "able=\"false\">BUY TICKETS MORE INFO <div class=\"bottomSection \"",
+      "rank": 4,
+      "firstSeenOn": "2026-12-04"
+    },
+    {
+      "url": "https://dougfirlounge.com/event/horse-feathers-2/doug-fir/portland-oregon/",
+      "titleHint": "MORE INFO",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "icket/p/84355750/horse-feathers-portland-doug-fir?partner_id=100\">BUY TICKETS MORE INFO <!-- end event",
+      "rank": 4,
+      "firstSeenOn": "2026-12-04"
+    },
+    {
+      "url": "https://dougfirlounge.com/event/horse-feathers/doug-fir/portland-oregon/",
+      "titleHint": "MORE INFO",
+      "source": "registry-doug-fir",
+      "from": "https://dougfirlounge.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "icket/p/32086249/horse-feathers-portland-doug-fir?partner_id=100\">BUY TICKETS MORE INFO <!-- end event",
+      "rank": 4,
+      "firstSeenOn": "2026-12-04"
     },
     {
       "url": "https://feverup.com/m/188755",
@@ -1423,6 +1500,17 @@
       "why": "icportland PRESS: https://www.facebook.com/events/868641565215258/ https://www.eventbrite.com/e/a-beat-happening-february-2025-edition-tickets-1220305068309 <a",
       "rank": 6,
       "firstSeenOn": "2026-11-08"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/holiday-wubz-w-domenique-dj-habibti-and-cosmic-cowgirl-at-stb-tickets-2005925785021?aff=ebdsoporgprofile",
+      "titleHint": "holiday wubz w domenique dj habibti and cosmic cowgirl at stb tickets 2005925785021",
+      "source": "registry-shanghai-tunnel",
+      "from": "https://www.eventbrite.com/o/shanghai-tunnel-underground-bar-venue-112736462551",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> <section style=\"--EventCardDetailsPadding:8px 8px 16px 1",
+      "rank": 5,
+      "firstSeenOn": "2026-12-04"
     },
     {
       "url": "https://www.eventbrite.com/e/oxbow-field-trip-2026-with-a-beat-happening-and-people-of-color-outdoors-tickets-1989113583273?aff=oddtdtcreator",
