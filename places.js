@@ -172,8 +172,10 @@ window.SHOWS_PLACES = [
   {
     "id": "doug-fir",
     "name": "Doug Fir Lounge",
-    "aliases": [],
-    "calendarUrl": "https://dougfirlounge.com/"
+    "aliases": [
+      "Doug Fir"
+    ],
+    "calendarUrl": "https://dougfirlounge.com/events/"
   },
   {
     "id": "azoth",

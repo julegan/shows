@@ -282,13 +282,15 @@
     {
       "id": "doug-fir",
       "name": "Doug Fir Lounge",
-      "tier": "watch",
-      "ingestionStatus": "not-open",
-      "calendarUrl": "https://dougfirlounge.com/",
-      "aliases": [],
-      "notes": "USER-PREFERRED future venue; not currently reopened. New address 301 SE Morrison St; October 2026 reporting targets early 2027 (possibly February, subject to change), replacing older fall-2026 plans. Official site currently lists no events. Watch reopening announcements; do not mark live until confirmed.",
+      "tier": "core",
+      "ingestionStatus": "active-adapter",
+      "calendarUrl": "https://dougfirlounge.com/events/",
+      "aliases": [
+        "Doug Fir"
+      ],
+      "notes": "User-preferred core concert venue. Official new-location calendar at 301 SE Morrison St began listing February–June 2027 shows by December 5, 2026. Review-only RHP calendar adapter; mandatory live CI verification before merge. Announced events do not establish that the venue has already opened.",
       "editorialPreference": "preferred",
-      "reopeningStatus": "projected-early-2027-not-confirmed"
+      "reopeningStatus": "future-events-announced-opening-not-confirmed"
     },
     {
       "id": "azoth",

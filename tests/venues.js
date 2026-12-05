@@ -35,14 +35,15 @@ assert.deepEqual(venues.editorialActiveVenueIds,[...venues.editorialPreferenceGr
 assert.deepEqual(venues.venuePriority,venues.editorialActiveVenueIds,"Full venue priority includes all active venue groups");
 for(const id of venues.editorialActiveVenueIds){
  const v=venues.venues.find(v=>v.id===id);
- assert.equal(v.tier,id==="doug-fir"?"watch":"core","Fully relevant scene venue cannot be relegated to an expansion tier: "+id);
+ assert.equal(v.tier,"core","Fully relevant scene venue cannot be relegated to an expansion tier: "+id);
 }
 assert.deepEqual(venues.editorialPreferenceGroups.secondary,["the-fixin-to","no-fun"],"Only explicitly deprioritized venues are secondary");
 for(const id of ["mississippi","holocene","doug-fir","nova-pdx","starthrow","lolas-room","showdown","45-east","republic-cafe","b-side","wyrd-hut","moda-center"]){
  assert(venues.editorialPreferenceGroups.preferred.includes(id),"User-preferred venue retained: "+id);
 }
 assert.equal(count("the-fixin-to").editorialPreference,"secondary","Arcade conversion removes live-show import priority");
-assert.equal(count("doug-fir").ingestionStatus,"not-open","Doug Fir not falsely marked open");
+assert.equal(count("doug-fir").ingestionStatus,"active-adapter","Doug Fir announced-show intake is active after live CI");
+assert.equal(venues.venues.find(v=>v.id==="doug-fir").reopeningStatus,"future-events-announced-opening-not-confirmed","Announced shows are not proof of current opening");
 assert.equal(count("doug-fir").editorialPreference,"preferred","Reopening watch must not lower personal priority");
 assert.equal(count("no-fun").tier,"expansion","No Fun stays listed but is no longer first-priority");
 for(const id of ["dantes","roseland","wonder-ballroom","hawthorne-theatre","high-limit-room","crystal-ballroom","revolution-hall"]){

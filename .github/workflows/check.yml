@@ -146,6 +146,12 @@ jobs:
         run: |
           node scripts/get-down-source-diagnostic.js
 
+      - name: Validate Doug Fir original concert calendar
+        run: |
+          node --check scripts/doug-fir-importer.js
+          node tests/doug-fir-importer.js
+          node -e 'const m=require("./scripts/doug-fir-importer");const s=require("./discovery/sources.json").sources.find(x=>x.id==="doug-fir");m.fetchEvents(s).then(rows=>{const verified=rows.filter(r=>r.startDate),held=rows.filter(r=>r.hold&&!r.package);console.log("LIVE DOUG FIR "+JSON.stringify({verified:verified.length,packages:rows.filter(r=>r.package).length,held}));if(verified.length<2||held.length)throw Error("Doug Fir source needs review before activation");}).catch(e=>{console.error(e);process.exitCode=1})'
+
       - name: Validate original venue research priorities
         run: node tests/source-priority.js
 

@@ -34,8 +34,8 @@ assert.equal(byId["no-fun"].priority,"secondary");
 assert.equal(byId["no-fun"].status,"paused-secondary","No Fun must not dominate scheduled discovery");
 assert.equal(byVenue["no-fun"].tier,"expansion","No Fun is secondary, not a top core source");
 const enabled=sources.filter(s=>s.status==="pilot-enabled");
-assert.deepEqual(enabled.map(s=>s.id),["black-water","high-water","soundcontrol-pdx","twilight","star-theater","dantes","roseland","wonder-ballroom","hawthorne-theatre","crystal-ballroom","revolution-hall","turn-turn-turn","kenton-club","mississippi-polaris","holocene","starday-tavern","the-off-beat","aladdin-theater","mission-theater","nova-pdx","lolas-room","showdown","45-east","mammoth-nw","the-1905","jack-london-revue","alberta-street-pub","alberta-rose-theatre","a-beat-happening","atlantis-lounge"]);
-assert(enabled.every(s=>["black-water-ics","treetix-public-json","promoter-list-html","twilight-html","star-theater-html","hosted-venue-html","dantes-live-html","wonder-ballroom-html","revolution-events-html","crystal-official-html","mississippi-polaris-html","holocene-event-html","starday-google-html","kenton-official-html","turnturnturn-opendate","offbeat-official-html","aladdin-official-html","mission-official-html","nova-official-schema","lolas-mcmenamins-html","showdown-original-html","45east-redcube-original","mammoth-original-promoter","turntable-1905-ssr","alberta-squarespace-json","jack-london-original-html","alberta-rose-original-html","a-beat-happening-squarespace","atlantis-original-html"].includes(s.adapter)),"Never run unverified adapters");
+assert.deepEqual(enabled.map(s=>s.id),["black-water","high-water","soundcontrol-pdx","twilight","star-theater","dantes","roseland","wonder-ballroom","hawthorne-theatre","crystal-ballroom","revolution-hall","turn-turn-turn","kenton-club","mississippi-polaris","holocene","starday-tavern","the-off-beat","aladdin-theater","mission-theater","nova-pdx","lolas-room","showdown","45-east","doug-fir","mammoth-nw","the-1905","jack-london-revue","alberta-street-pub","alberta-rose-theatre","a-beat-happening","atlantis-lounge"]);
+assert(enabled.every(s=>["black-water-ics","treetix-public-json","promoter-list-html","twilight-html","star-theater-html","hosted-venue-html","dantes-live-html","wonder-ballroom-html","revolution-events-html","crystal-official-html","mississippi-polaris-html","holocene-event-html","starday-google-html","kenton-official-html","turnturnturn-opendate","offbeat-official-html","aladdin-official-html","mission-official-html","nova-official-schema","lolas-mcmenamins-html","showdown-original-html","45east-redcube-original","mammoth-original-promoter","turntable-1905-ssr","alberta-squarespace-json","jack-london-original-html","alberta-rose-original-html","doug-fir-original-html","a-beat-happening-squarespace","atlantis-original-html"].includes(s.adapter)),"Never run unverified adapters");
 for(const id of ["coffin-club","high-limit"]){
   assert.equal(byId[id].status,"adapter-needed",id+" is research/implementation work, not a working importer");
 }
@@ -70,7 +70,9 @@ for(const id of ["republic-cafe","b-side","wyrd-hut","starthrow","moda-center"])
  assert.equal(byId[id]?.status,"adapter-needed","No unverified new importer activated for "+id);
  assert.equal(byVenue[id]?.editorialPreference,"preferred","Requested venue must be researched ahead of convenience");
 }
-assert.equal(byId["doug-fir"].status,"reopening-watch","Reopening venue is a research watch, not an active source");
+assert.equal(byId["doug-fir"].status,"pilot-enabled","Announced Doug Fir shows are review-only active intake after live CI");
+assert.equal(byId["doug-fir"].priority,"highest");
+assert.equal(byId["doug-fir"].adapter,"doug-fir-original-html");
 assert.equal(byVenue["the-fixin-to"].editorialPreference,"secondary","Former concert room not prioritized as active music venue");
 
 assert.equal(registry.sharedSourceCoverage["mississippi"],"mississippi-polaris","Do not duplicate Mississippi importer");
