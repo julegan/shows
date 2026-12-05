@@ -21,6 +21,7 @@ const offbeat=require("./offbeat-importer");
 const aladdin=require("./aladdin-importer");
 const alberta=require("./alberta-street-pub-importer");
 const rose=require("./alberta-rose-importer");
+const doug=require("./doug-fir-importer");
 const jlr=require("./jack-london-importer");
 const atlantis=require("./atlantis-importer");
 const abh=require("./a-beat-happening-importer");
@@ -91,6 +92,7 @@ function urlOf(item,src){
   if(src.adapter==="aladdin-official-html")return aladdin.ticketUrl(u.href);
   if(src.adapter==="alberta-squarespace-json")return alberta.eventUrl(u.href);
   if(src.adapter==="alberta-rose-original-html")return rose.eventUrl(u.href)||rose.ticketUrl(u.href)?.url||null;
+  if(src.adapter==="doug-fir-original-html")return doug.eventUrl(u.href);
   if(src.adapter==="jack-london-original-html")return jlr.eventUrl(u.href);
   if(src.adapter==="atlantis-original-html")return atlantis.eventUrl(u.href);
   if(src.adapter==="a-beat-happening-squarespace")return abh.eventUrl(u.href);
@@ -214,6 +216,7 @@ function reconcile(existing,records){
    let valid=false;
    if(sourceId==="twilight")valid=host==="twilightcafeandbar.com"&&/^\/event\/\d{4,}(?:\/[^/]+)?\/?$/i.test(p);
    if(sourceId==="star-theater")valid=host==="startheaterportland.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
+   if(sourceId==="doug-fir")valid=event.venue==="Doug Fir Lounge"&&!!doug.eventUrl(u.href);
    if(sourceId==="dantes")valid=host==="danteslive.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="showdown")valid=host==="showdownpdx.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="roseland")valid=host==="roselandpdx.com"&&/^\/event\/[^/]+\/roseland-theater\/portland-oregon\/?$/i.test(p)&&event.venue==="Roseland Theater";
@@ -316,6 +319,7 @@ async function fetchItems(source){
  if(source.adapter==="alberta-squarespace-json")return alberta.fetchEvents(source);
  if(source.adapter==="a-beat-happening-squarespace")return abh.fetchEvents(source);
  if(source.adapter==="alberta-rose-original-html")return rose.fetchEvents(source);
+ if(source.adapter==="doug-fir-original-html")return doug.fetchEvents(source);
  if(source.adapter==="jack-london-original-html")return jlr.fetchEvents(source);
   if(source.adapter==="atlantis-original-html")return atlantis.fetchEvents(source);
  if(source.adapter==="offbeat-official-html")return offbeat.fetchEvents(source);

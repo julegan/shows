@@ -28,7 +28,7 @@ const registryWatch=scout.registryVenueSeeds(sourceRegistry,venueRegistry,seeds.
 assert(registryWatch.seeds.some(x=>x.id==="registry-coffin-club"),"Coffin's existing official URL should be auto-checked");
 assert(registryWatch.seeds.some(x=>x.id==="registry-high-limit-room"),"High Limit's official show URL should be auto-checked");
 assert(registryWatch.seeds.some(x=>x.id==="registry-moda-center"),"Preferred arena is not excluded from venue watch");
-assert(registryWatch.seeds.some(x=>x.id==="registry-doug-fir"),"Reopening-watch URL is monitored without assuming reopening");
+assert(!registryWatch.seeds.some(x=>x.id==="registry-doug-fir"),"Connected Doug Fir must not be duplicated by research-only watches");
 assert(!registryWatch.seeds.some(x=>x.id==="registry-the-goodfoot"),"Curated seed covers the Goodfoot; don't duplicate network requests");
 assert(!registryWatch.seeds.some(x=>x.id==="registry-the-fixin-to"),"Secondary venue is not automatically elevated");
 assert(registryWatch.withoutUrl.some(x=>x.id==="b-side"),"Missing B-Side source URL becomes an actionable research gap");

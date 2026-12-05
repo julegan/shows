@@ -531,10 +531,14 @@
       "venueRegistryId": "doug-fir",
       "name": "Doug Fir Lounge",
       "venue": "Doug Fir Lounge",
-      "status": "reopening-watch",
-      "priority": "editorial-active",
-      "url": "https://dougfirlounge.com/",
-      "reason": "Preferred future venue: new 301 SE Morrison location has NOT reopened. October 2026 reporting projects early 2027; no announced event feed and no assumed opening date. Monitor official announcements."
+      "status": "pilot-enabled",
+      "priority": "highest",
+      "url": "https://dougfirlounge.com/events/",
+      "reason": "First-party calendar now advertises dated 2027 shows at the new Portland room. Review-only original calendar adapter; mandatory live CI verifies the full current roster before merge. No automatic publication or assumption of opening day.",
+      "baseUrl": "https://dougfirlounge.com",
+      "address": "301 SE Morrison St, Portland, OR 97214",
+      "neighborhood": "Buckman",
+      "adapter": "doug-fir-original-html"
     },
     {
       "id": "alleyway",
