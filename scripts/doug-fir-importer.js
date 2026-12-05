@@ -1,12 +1,14 @@
 "use strict";
-/* Original Doug Fir RHP calendar: explicit month/year and individually linked
- * performances at the new 301 SE Morrison room. Packages are not concerts.
- * Keep separate nights and sold-out performances; no invented genre or times.
- * Shared calendar markup follows the existing Alberta Rose original adapter. */
+/* Parse the original Doug Fir list by the published month/year, dated event
+ * links and explicit show clock, not another venue's CSS classes. */
 const {clean,clockText,dateFor}=require("./alberta-rose-importer");
+const {eventArtworkFromHtml}=require("./priority-importers");
 const BASE="https://dougfirlounge.com",CALENDAR=BASE+"/events/";
 const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const venue="Doug Fir Lounge";
+const DATE=/\b(Sun|Mon|Tue|Wed|Thu|Fri|Sat),?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2})\b/i;
+const PACKAGE=/\b(?:\d+[-– ]show package|multi[-– ]show package|vip upgrade|ticket add-on|upgrade only)\b/i;
+const STATUS=/\b(?:canceled|cancelled|postponed|rescheduled|moved to)\b/i;
 function eventUrl(raw){
  try{
   const u=new URL(raw,BASE);
@@ -15,80 +17,108 @@ function eventUrl(raw){
   return u.href.replace(/\/?$/,"/");
  }catch(_){return null;}
 }
-function art(block,url){
- const raw=block.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i)?.[1];
- try{
-  const u=new URL(raw,BASE);
-  if(u.origin!==BASE||u.username||u.password||u.search||u.hash||!/^\/wp-content\/uploads\/20\d\d\/\d\d\/[^/?#]+\.(?:jpe?g|jfif|png|webp)$/i.test(u.pathname)||/(?:logo|placeholder|default)/i.test(u.pathname))return null;
-  return {url:u.href,sourceUrl:url,origin:"official-venue-calendar",credit:"Doug Fir Lounge original event artwork",usageApproved:null};
- }catch(_){return null;}
+function visible(html){
+ return clean(String(html).replace(/<!--[\s\S]*?-->|<(script|style|template)\b[^>]*>[\s\S]*?<\/\1>/gi," "),3000000);
 }
-function links(html){
- const found=new Set();
- for(const m of String(html).matchAll(/<a\b[^>]*\bhref\s*=\s*["']([^"']+)["']/gi)){
-  const u=eventUrl(m[1]);if(u)found.add(u);
+function anchors(html){
+ const out=[];
+ for(const m of html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a\s*>/gi)){
+  const raw=m[1].match(/\bhref\s*=\s*["']([^"']+)["']/i)?.[1];
+  const url=eventUrl(raw||"");
+  if(url)out.push({url,at:m.index,end:m.index+m[0].length,label:visible(m[2])});
  }
- return [...found];
+ return out;
 }
-function single(block,group){
- const title=clean(block.match(/<h2\b[^>]*class=["'][^"']*\brhp-event__title--list\b[^"']*["'][^>]*>([\s\S]*?)<\/h2>/i)?.[1],220);
- const urls=links(block);
- const url=urls.length===1?urls[0]:null;
- if(!title||!url)return {hold:"Missing unique original Doug Fir performance title or exact-room URL",title,url};
- if(/\b(?:\d+[- ]show package|multi[- ]show package|vip upgrade|ticket add-on|upgrade only)\b/i.test(title))return {hold:"Ticket package/add-on, not another performance",title,url,package:true};
- if(/\b(?:canceled|cancelled|postponed|rescheduled|moved to)\b/i.test(clean(block,1500)))return {hold:"Original listing indicates status change",title,url};
- const date=clean(block.match(/<div\b[^>]*id\s*=\s*["']eventDate["'][^>]*>([\s\S]*?)<\/div>/i)?.[1],70);
- const dm=/^(Sun|Mon|Tue|Wed|Thu|Fri|Sat),?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2})$/i.exec(date);
- const clock=clockText(block.match(/<span\b[^>]*class\s*=\s*["'][^"']*\brhp-event__time-text--list\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/i)?.[1]);
- if(!dm||!group||MONTHS[group.month-1].slice(0,3).toLowerCase()!==dm[2].toLowerCase()||!clock.show||clock.conflicting)return {hold:"Missing matching explicit calendar year/date or SHOW time",title,url};
- const startDate=dateFor(group.month,group.year,dm[3],dm[1],clock.show,clock.doors);
- if(!startDate)return {hold:"Calendar weekday or doors/show conflict",title,url};
- const artwork=art(block,url);
- const soldOut=/\bsold out\b/i.test(clean(block,2000));
- return {title,fullUrl:url,venue,startDate,sourceVerifiedMusic:false,
-  timeEvidence:"Official Doug Fir calendar month/year and weekday agree with individually labeled SHOW time at the exact Portland room.",
-  description:"Original Doug Fir event listing. "+(soldOut?"Source marks this show sold out; check current availability. ":"")+"Event format and details require editorial review.",
-  ...(artwork?{artwork}:{})};
+function groupBefore(html,at){
+ const text=visible(html.slice(0,at));
+ const rx=new RegExp("\\b("+MONTHS.join("|")+")\\s+(20\\d\\d)\\b","gi");
+ const matches=[...text.matchAll(rx)];
+ const m=matches.at(-1);
+ return m?{month:MONTHS.findIndex(x=>x.toLowerCase()===m[1].toLowerCase())+1,year:Number(m[2])}:null;
 }
 function parse(html){
  if(typeof html!=="string"||html.length<1000||html.length>3000000)throw Error("Doug Fir original calendar missing or oversized");
- if(!/\b301\s+SE\s+MORRISON\s+ST\b/i.test(clean(html,html.length)))throw Error("New Doug Fir venue address missing from original calendar");
- const start=html.indexOf("generalView rhp-mobile-list"),end=html.indexOf("generalView rhp-",start+18);
- if(start<0||end<=start)throw Error("Doug Fir original mobile calendar delimiter changed");
- const region=html.slice(start,end),marks=[];
- for(const m of region.matchAll(/<span class=['"]rhp-events-list-separator-month[^>]*><span>([^<]+)<\/span><\/span>/gi))
-  marks.push({at:m.index,kind:"month",text:clean(m[1])});
- for(const m of region.matchAll(/<div class\s*=\s*["']([^"']*\beventWrapper\b[^"']*)["'][^>]*>/gi)){
-  const kind=/\brhpSingleEvent\b/.test(m[1])?"single":/\brhpEventSeries\b/.test(m[1])?"series":null;
-  if(kind)marks.push({at:m.index,kind});
+ html=html.replace(/<!--[\s\S]*?-->|<(script|style|template)\b[^>]*>[\s\S]*?<\/\1>/gi," ");
+ if(!/\b301\s+SE\s+MORRISON\s+ST\b/i.test(visible(html)))throw Error("New Doug Fir venue address missing from original calendar");
+ const refs=anchors(html),groups=[];
+ for(const ref of refs){
+  const last=groups.at(-1);
+  if(last?.url===ref.url)last.refs.push(ref);
+  else groups.push({url:ref.url,refs:[ref]});
  }
- marks.sort((a,b)=>a.at-b.at);
- const cards=marks.filter(x=>x.kind!=="month").length;
- if(!cards||cards>150||!marks.some(x=>x.kind==="month"))throw Error("Unexpected Doug Fir calendar card/month structure");
- let group=null;const records=[],seen=new Set();
- for(let i=0;i<marks.length;i++){
-  const m=marks[i];
-  if(m.kind==="month"){
-   const date=/^([A-Za-z]+)\s+(20\d\d)$/.exec(m.text),month=date?MONTHS.indexOf(date[1])+1:0;
-   if(!month)throw Error("Doug Fir calendar month/year missing");
-   group={month,year:Number(date[2])};continue;
+ if(!groups.length||groups.length>350)throw Error("Unexpected Doug Fir official event-link count");
+ const byUrl=new Map();
+ for(let i=0;i<groups.length;i++){
+  const g=groups[i],url=g.url;
+  const start=g.refs[0].at,end=groups[i+1]?.refs[0].at??html.length;
+  const block=html.slice(start,end),text=visible(block);
+  const dated=g.refs.find(r=>DATE.test(r.label));
+  const dm=DATE.exec(dated?.label||text);
+  const labels=g.refs.map(x=>x.label).filter(x=>x&&!DATE.test(x)&&! /^(?:more info|buy tickets|sold out|tickets|details|learn more)$/i.test(x));
+  const title=labels[0];
+  const group=groupBefore(html,dated?.at??start);
+  const hold=reason=>({hold:reason,title,url});
+  let row;
+  if(!title||!dm||!group||MONTHS[group.month-1].slice(0,3).toLowerCase()!==dm[2].toLowerCase())
+   row=hold("Missing unique linked title or explicit calendar year/date");
+  else if(PACKAGE.test(title))row={...hold("Ticket package/add-on, not another performance"),package:true};
+  else if(STATUS.test(text))row=hold("Original listing indicates status change");
+  else{
+   const times=[...text.matchAll(/\bShow\s*:\s*(\d{1,2}(?::\d\d)?\s*[ap]m)\b/gi)];
+   const clock=clockText(text.match(/(?:\bDoors\s*:\s*\d{1,2}(?::\d\d)?\s*[ap]m\s*(?:\|\|)?\s*)?\bShow\s*:\s*\d{1,2}(?::\d\d)?\s*[ap]m\b/i)?.[0]);
+   const startDate=times.length===1&&clock.show&&!clock.conflicting&&dateFor(group.month,group.year,dm[3],dm[1],clock.show,clock.doors);
+   if(!startDate)row=hold("Calendar weekday/date or explicit SHOW clock conflict");
+   else row={title,fullUrl:url,venue,startDate,sourceVerifiedMusic:false,
+    timeEvidence:"Official Doug Fir month/year and weekday agree with explicitly labeled SHOW time at the exact Portland room.",
+    description:"Original Doug Fir event listing. "+(/\bsold out\b/i.test(text)?"Source marks this show sold out; check current availability. ":"")+"Event format and details require editorial review.",
+    calendarDate:dm[0],calendarShow:clock.show};
   }
-  const block=region.slice(m.at,marks[i+1]?.at??region.length);
-  const r=m.kind==="single"?single(block,group):{hold:"Unverified event series structure; individual performances require review",url:links(block)[0]};
-  const key=r.fullUrl||r.url;
-  if(key&&seen.has(key))throw Error("Duplicate Doug Fir original performance URL; review layout");
-  if(key)seen.add(key);
-  records.push(r);
+  const old=byUrl.get(url);
+  if(old){
+   if(old.startDate&&row.startDate&&old.startDate===row.startDate&&old.title===row.title)continue;
+   if(old.package&&row.package)continue;
+   // A second layout may contain an image-only link. Do not let that
+   // supersede a complete dated record, but hold contradictory dates.
+   if(old.startDate&&row.hold&& !dm)continue;
+   if(row.startDate&&old.hold&&!old.title){byUrl.set(url,row);continue;}
+   byUrl.set(url,hold("Conflicting repeated original performance links"));
+  }else byUrl.set(url,row);
  }
- const all=links(html),unaccounted=all.filter(u=>!seen.has(u));
- if(unaccounted.length)records.push(...unaccounted.map(url=>({hold:"Official event link not covered by dated list; audit source",url})));
- if(!records.some(r=>r.startDate))throw Error("No individually verified Doug Fir performances");
- return records;
+ const rows=[...byUrl.values()];
+ if(!rows.some(r=>r.startDate))throw Error("No individually verified Doug Fir performances: "+JSON.stringify(rows.slice(0,5)));
+ return rows;
+}
+async function get(url,request){
+ const r=await request(url,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},redirect:"error",signal:AbortSignal.timeout(20000)});
+ if(!r.ok||!r.headers.get("content-type")?.includes("text/html"))throw Error("Doug Fir original page HTTP "+r.status);
+ const html=await r.text();
+ if(html.length>3000000)throw Error("Doug Fir original page oversized");
+ return html;
+}
+function verifyDetail(html,row){
+ const h=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+ const title=visible(h?.[1]||"");
+ const body=visible(html);
+ const date=/\b(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday),?\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\b/i.exec(body);
+ const card=DATE.exec(row.calendarDate);
+ const clock=clockText(body.slice(Math.max(0,date?.index||0)).match(/(?:\bDoors\s*:\s*\d{1,2}(?::\d\d)?\s*[ap]m\s*(?:\|\|)?\s*)?\bShow\s*:\s*\d{1,2}(?::\d\d)?\s*[ap]m\b/i)?.[0]);
+ if(title.toLowerCase()!==row.title.toLowerCase()||!date||!card||date[1].slice(0,3).toLowerCase()!==card[1].toLowerCase()||date[2].slice(0,3).toLowerCase()!==card[2].toLowerCase()||Number(date[3])!==Number(card[3])||clock.show!==row.calendarShow||clock.conflicting||STATUS.test(body)||!/\b301\s+SE\s+MORRISON\s+ST\b/i.test(body))
+  return {hold:"Official detail title, date, SHOW time, status or address differs from roster",title:row.title,url:row.fullUrl};
+ const artwork=eventArtworkFromHtml(html,row.fullUrl,row.title);
+ const {calendarDate,calendarShow,...event}=row;
+ return {...event,...(artwork?{artwork}:{})};
 }
 async function fetchEvents(src,request=fetch){
  if(src?.id!=="doug-fir"||src.adapter!=="doug-fir-original-html"||src.url!==CALENDAR||src.baseUrl!==BASE)throw Error("Unexpected Doug Fir source configuration");
- const r=await request(CALENDAR,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},redirect:"error",signal:AbortSignal.timeout(20000)});
- if(!r.ok||!r.headers.get("content-type")?.includes("text/html"))throw Error("Doug Fir original calendar HTTP "+r.status);
- return parse(await r.text());
+ const rows=parse(await get(CALENDAR,request)),results=[];
+ for(let i=0;i<rows.length;i+=4){
+  results.push(...await Promise.all(rows.slice(i,i+4).map(async row=>{
+   if(row.hold)return row;
+   try{return verifyDetail(await get(row.fullUrl,request),row);}
+   catch(e){return {hold:"Original detail unavailable: "+String(e.message||e),title:row.title,url:row.fullUrl};}
+  })));
+ }
+ if(!results.some(r=>r.startDate))throw Error("No corroborated Doug Fir performance details: "+JSON.stringify(results.slice(0,5)));
+ return results;
 }
-module.exports={BASE,CALENDAR,eventUrl,single,parse,fetchEvents};
+module.exports={BASE,CALENDAR,eventUrl,parse,verifyDetail,fetchEvents};
