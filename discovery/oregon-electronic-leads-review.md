@@ -2,12 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**153 public table rows checked; 63 distinct relevant research leads (54 preferred-venue, 9 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**145 public table rows checked; 61 distinct relevant research leads (53 preferred-venue, 8 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-04 | [Andrew Bayer at 45 East](https://45east.tixr.com/andrewbayer1204) | 45 East | trance, electro house, progressive house / Not listed | Preferred SHOWS venue |
-| 2026-12-04 | [Process Residency Night - Sprklbb Invites: Shaun J Wright](https://ra.co/events/2592083) | Process Pdx | house, techno / Not listed | Relevant electronic / dark music tag |
 | 2026-12-05 | [Soul'd Out Presents: Lau Noah X Adam Neely](https://www.ticketweb.com/event/lau-noah-x-adam-neely-jack-london-revue-tickets/14972893) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-05 | [Greaterkind + Arietta Ward Plays Earth, Wind & Fire](https://www.ticketweb.com/event/greaterkind-arietta-ward-play-star-theater-tickets/15059153) | Star Theater | drum and bass, breakbeats / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2026-12-05 | [Alyssa Jolee](https://www.tixr.com/groups/45east/events/alyssa-jolee-210981) | 45 East | big room hard techno, EDM / Not listed | Preferred SHOWS venue + relevant music tag |
