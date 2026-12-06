@@ -53,12 +53,15 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   border-color: var(--selected);
 }
 .preview-filters label { color: var(--sub); }
-.preview-filters input, .preview-filters select {
+.preview-filters input, .preview-filters select,
+.preview-filters .preview-date-field {
   background: var(--paper);
   color: var(--ink);
   border-color: var(--control-border);
 }
 .preview-filters input::placeholder { color: #aaa8a6; opacity: 1; }
+.preview-filters .preview-date-field:focus-within { outline-color: var(--focus); }
+.preview-filters .preview-date-field input[type=date] { background: transparent; }
 .preview-filters select option { background: var(--paper); color: var(--ink); }
 .preview-summary, .preview-info, .shows-month-help { color: var(--sub); }
 
@@ -104,6 +107,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   color: var(--selected-ink);
 }
 .shows-date-count { background: #39393d; color: var(--ink); }
+
 .shows-month-day { color: var(--ink); }
 .shows-month-day:hover { background: #38383c; }
 .shows-month-event { background: #27272a; border-color: #555559; color: var(--ink); }
@@ -162,7 +166,6 @@ dialog::backdrop { background: rgb(0 0 0 / .76); }
 .shows-feedback-dialog #feedbackStatus { min-height: 1.5em; font-size: 13px; line-height: 1.5; color: var(--ink); }
 .shows-feedback-dialog :is(button, textarea, input, select):focus-visible,
 .shows-feedback-invite button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
-
 /* Music discovery: prominent but compact, with an explicit multiple-selection state. */
 .preview-style-filter{
   margin:0 0 18px;

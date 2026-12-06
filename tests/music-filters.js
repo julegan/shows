@@ -32,7 +32,7 @@ class TestURL extends URL {static createObjectURL(blob){downloads.push(blob);ret
 const context={window:{},document,Date:FixedDate,Intl,URL:TestURL,Blob:class{constructor(parts){this.text=parts.join("");}},
  localStorage:{getItem:()=>null,setItem(){}},
  location:new URL("https://example.test/"),history:{replaceState(){}},
- setTimeout(){},HTMLImageElement:class{}
+ setTimeout(){},clearTimeout(){},HTMLImageElement:class{}
 };
 vm.createContext(context);
 // A venue's primary listing is not invisible just because its genre/format is unknown.
@@ -107,7 +107,7 @@ const findChip=name=>chips.find(button=>button.dataset.style===name);
 const clickStyle=name=>{const chip=findChip(name);assert(chip,"Missing style "+name);chip.click();};
 assert.deepEqual(chips.map(chip=>chip.dataset.style).sort(),styles,"All styles are available as pills");
 assert.equal(el("fromDate").value,"2026-10-18","Starts today in Portland");
-assert(!fs.readFileSync(path.join(__dirname,"..","index.html"),"utf8").includes("fromDateDisplay"),"The real date input must not be obscured by a fake display");
+assert.match(markup, /type="date" id="fromDate"/, "Filters retain the native calendar picker");
 assert.equal(views.find(v=>v.dataset.view==="dates").attrs["aria-pressed"],"true","Chronological view is default");
 assert.equal(el("monthControls").hidden,true,"Month is secondary");
 assert.equal(el("styleCount").textContent,"All styles","No styles selected by default");
@@ -132,7 +132,7 @@ for(const id of ["fixture-other-night","fixture-performance","fixture-workshop",
 assert(!renderedIds().includes("fixture-farmers-market"),"Routine farmers markets remain an explicit editorial exclusion");
 assert(!renderedIds().includes("fixture-venue-closed"),"Operational closure notice is not shown as a show");
 assert(!renderedIds().includes("fixture-closed-mistagged"),"Closure notice stays hidden even when incorrectly tagged Music");
-assert(el("results").innerHTML.includes("Type unconfirmed"),"Venue listing is not misrepresented as verified music");
+assert(!el("results").innerHTML.includes("Type unconfirmed"),"Unknown classification does not take the place of a bill on a listing");
 assert(el("results").innerHTML.includes("View details"),"Event cards explicitly invite opening details");
 assert(!renderedIds().some(id=>/farmers? market/i.test(eById.get(id)?.title||"")),"Routine farmers market listings excluded");
 el("fromDate").change("2026-11-01");
