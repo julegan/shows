@@ -2,15 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**145 public table rows checked; 61 distinct relevant research leads (53 preferred-venue, 8 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**132 public table rows checked; 56 distinct relevant research leads (49 preferred-venue, 7 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-05 | [Soul'd Out Presents: Lau Noah X Adam Neely](https://www.ticketweb.com/event/lau-noah-x-adam-neely-jack-london-revue-tickets/14972893) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
-| 2026-12-05 | [Greaterkind + Arietta Ward Plays Earth, Wind & Fire](https://www.ticketweb.com/event/greaterkind-arietta-ward-play-star-theater-tickets/15059153) | Star Theater | drum and bass, breakbeats / Not listed | Preferred SHOWS venue + relevant music tag |
-| 2026-12-05 | [Alyssa Jolee](https://www.tixr.com/groups/45east/events/alyssa-jolee-210981) | 45 East | big room hard techno, EDM / Not listed | Preferred SHOWS venue + relevant music tag |
-| 2026-12-05 | [Global Based: 12 Year Anniversary w/ Mijo & Friends](https://ra.co/events/2589803) | Holocene | Not categorized / Not listed | Preferred SHOWS venue |
-| 2026-12-05 | [Subsensory + Be Yourself: Mary Yuzovskaya (Berlin) & Screendoor](https://ra.co/events/2580121) | 525 Se Pine St. | techno / Subsensory, Be Yourself Pdx | Relevant electronic / dark music tag |
 | 2026-12-06 | [Soul'd Out Presents: June MCdoom w/ Eliana Glass](https://www.ticketweb.com/event/june-mcdoom-jack-london-revue-tickets/14992053) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-06 | [Church Of Hive / Goth-Industrial-Darkwave / DJs Skully : Ronabell / Star Theater, 12-6 10Pm](https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971603) | Star Theater | Not categorized / Church Of Hive Pdx | Preferred SHOWS venue + relevant music tag |
 | 2026-12-06 | [Frost Children: After Life After Party](https://aftontickets.com/event/buyticket/nvjq33wzxo) | High Limit Room | hyperpop / Not listed | Preferred SHOWS venue |
