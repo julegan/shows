@@ -8,7 +8,7 @@ const fixture = {
   id:"gig-100", title:"Test Group + Guests", category:"Music",
   startsAt:"2026-11-14T19:00:00-08:00", startTimeKind:"doors",
   venue:"Test Venue", neighborhood:"Portland", url:"https://example.com/show",
-  accessibility:"Step-free entry", sourceCheckedAt:"2026-11-09",
+  description:"A one-night bill.", accessibility:"Step-free entry", sourceCheckedAt:"2026-11-09",
   artwork:{url:"https://example.com/flyer.png",sourceUrl:"https://example.com/show",credit:"Test Venue",usageApproved:true}
 };
 function start(address, useNativeShare = true) {
@@ -67,8 +67,8 @@ function shareClick(session) {
   assert.equal(query.styles.get("--shows-event-page-top"),"-425px","Background keeps its prior position");
   const detail = query.nodes.get("dialogContent").innerHTML;
   assert.match(detail,/Test Group \+ Guests/);
-  const readingOrder = ["dialogTitle","detail-info","Step-free entry","Official listing","preview-detail-art",
-    "detail-description","Share event","detail-footnote","detail-sources","Sources:","Source checked","Artwork attribution"];
+  const readingOrder = ["dialogTitle","sheet-venue","sheet-time","Official listing","Share event","preview-detail-art",
+    "A one-night bill.","Step-free entry","Add to calendar","one-hour placeholder","Sources &amp; listing notes","Source checked","Artwork attribution"];
   let last = -1;
   for (const marker of readingOrder) {
     const position = detail.indexOf(marker);
