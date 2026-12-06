@@ -1436,6 +1436,17 @@
       "firstSeenOn": "2026-12-01"
     },
     {
+      "url": "https://www.etix.com/ticket/p/81619764/dare-and-derrierenightfall-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-06"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/82352507/science-on-tap-save-the-planetrecycleor-not-portland-alberta-rose-theatre?partner_id=100",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
