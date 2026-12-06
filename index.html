@@ -3,61 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#151517">
-  <meta name="description" content="Portland's music-first calendar for punk, metal, goth, hardcore, independent art, zines and unusual markets.">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Portland’s calendar for live music, independent art, zines and DIY culture.">
   <title>SHOWS — Portland music and independent culture</title>
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./preview.css">
   <link rel="stylesheet" href="./theme.css">
+  <link rel="stylesheet" href="./handbill.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to events</a>
-  <header class="masthead">
-    <div class="frame nav">
-      <a class="logo" href="./" aria-label="SHOWS home">SHOWS<span aria-hidden="true">.</span></a>
-      <span class="nav-location">PORTLAND, OREGON</span>
-      <a href="#about" class="nav-about">About SHOWS ↗</a>
-    </div>
-
-  </header>
   <main class="frame preview-shell" id="main" tabindex="-1">
-    <section class="preview-intro shows-intro" aria-labelledby="previewTitle">
-      <div>
-        <p class="shows-intro-label">Portland / Oregon</p>
-        <h1 id="previewTitle">Upcoming in Portland</h1>
-      </div>
-      <p class="shows-intro-description">Punk, metal, goth, hardcore and other live music. Independent art, zines, DIY and unusual markets.</p>
-    </section>
-    <div class="preview-navigation" role="group" aria-label="Browse events">
-      <button class="preview-tab" type="button" data-view="dates" aria-pressed="true">By date</button>
-      <button class="preview-tab" type="button" data-view="places" aria-pressed="false">Places</button>
-      <button class="preview-tab" type="button" data-view="month" aria-pressed="false">Month</button>
-    </div>
-    <section class="preview-filters" aria-label="Find events">
-      <label class="preview-search" for="search">Search events or venues
-        <input type="search" id="search" autocomplete="off" placeholder="Band, venue, genre, artist…"></label>
-      <label class="preview-date" for="fromDate" id="fromDateLabel">From date
-        <input type="date" id="fromDate" aria-label="From date"></label>
-      <label for="neighborhood">Neighborhood
-        <select id="neighborhood"><option value="">All neighborhoods</option></select></label>
-    </section>
-    <section class="preview-style-filter" aria-labelledby="styleHeading">
-      <div class="preview-style-header">
-        <div>
-          <h2 id="styleHeading">Music styles</h2>
-          <p id="styleHelp">Choose any number. Events match any selected style.</p>
+    <header class="handbill-masthead">
+      <div class="masthead-line"><span>Portland, Oregon</span><span>Music, art &amp; independent culture</span></div>
+      <h1><a href="./" aria-label="SHOWS home">SHOWS<span aria-hidden="true">.</span></a></h1>
+      <nav class="handbill-nav" aria-label="Browse events">
+        <button type="button" data-view="dates" aria-pressed="true">By date</button>
+        <button type="button" data-view="places" aria-pressed="false">Places</button>
+        <button type="button" data-view="month" aria-pressed="false">Month</button>
+        <button type="button" id="searchToggle" aria-expanded="false" aria-controls="searchPanel">Search</button>
+        <button type="button" id="filterToggle" aria-expanded="false" aria-controls="filterPanel">Filters<span id="filterToggleCount"></span></button>
+      </nav>
+    </header>
+    <label class="preview-search preview-search-primary" id="searchPanel" for="search" hidden>Search events or venues
+      <input type="search" id="search" autocomplete="off" placeholder="Band, venue, genre, artist…"></label>
+    <div class="preview-active-filters" id="activeFilters" aria-live="polite"></div>
+    <div id="filterPanel" hidden class="preview-filter-panel">
+      <section class="preview-filters" aria-label="Find events">
+        <label class="preview-date" for="fromDate" id="fromDateLabel">From date
+          <span class="preview-date-field"><span class="preview-date-display" id="fromDateDisplay" aria-hidden="true">Select date</span><input type="date" id="fromDate"></span></label>
+        <label for="neighborhood">Neighborhood
+          <select id="neighborhood"><option value="">All neighborhoods</option></select></label>
+      </section>
+      <section class="preview-style-filter" aria-labelledby="styleHeading">
+        <div class="preview-style-header">
+          <div>
+            <h2 id="styleHeading">Music styles</h2>
+            <p id="styleHelp">Choose any number. Events match any selected style.</p>
+          </div>
+          <span class="preview-style-count" id="styleCount">All styles</span>
         </div>
-        <span class="preview-style-count" id="styleCount">All styles</span>
+        <div class="preview-style-chips" id="styleChips" role="group" aria-labelledby="styleHeading" aria-describedby="styleHelp"></div>
+        <button type="button" class="preview-style-more" id="showStyles" aria-expanded="false" hidden>Browse all music styles</button>
+      </section>
+      <div class="preview-actions">
+        <button type="button" id="jumpToday">Start today</button>
+        <button type="button" id="freeOnly" aria-pressed="false">Free</button>
+        <button type="button" id="savedOnly" aria-pressed="false">★ Saved</button>
+        <button type="button" id="clearFilters">Clear filters</button>
+        <button type="button" id="exportVisible">↓ Export listed events (.ics)</button>
       </div>
-      <div class="preview-style-chips" id="styleChips" role="group" aria-labelledby="styleHeading" aria-describedby="styleHelp"></div>
-      <button type="button" class="preview-style-more" id="showStyles" aria-expanded="false" hidden>Browse all music styles</button>
-    </section>
-    <div class="preview-actions">
-      <button type="button" id="jumpToday">Start today</button>
-      <button type="button" id="freeOnly" aria-pressed="false">Free</button>
-      <button type="button" id="savedOnly" aria-pressed="false">★ Saved</button>
-      <button type="button" id="clearFilters">Clear filters</button>
-      <button type="button" id="exportVisible">↓ Export listed events (.ics)</button>
     </div>
     <div class="shows-month-controls" id="monthControls" hidden>
       <button type="button" id="previousMonth" aria-label="Previous month">←</button>
@@ -103,6 +98,7 @@
     <button id="feedbackDone" type="button" hidden>Done</button>
   </dialog>
   <dialog id="eventDialog" class="preview-dialog" aria-labelledby="dialogTitle"><div id="dialogContent"></div></dialog>
+  <script src="./program.js"></script>
   <script src="./places.js"></script>
   <script src="./events.js"></script>
   <script src="./app.js"></script>

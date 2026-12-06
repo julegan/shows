@@ -1,16 +1,33 @@
 (() => {
   "use strict";
   const zone = "America/Los_Angeles";
-  const events = (window.SHOWS_EVENTS || []).slice().sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
+  const program = window.SHOWS_PROGRAM;
+  const records = window.SHOWS_EVENTS || [];
+  const events = (program ? program.prepare(records) : records).slice().sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
   const $ = (id) => document.getElementById(id);
   const dateLong = new Intl.DateTimeFormat("en-US", {timeZone: zone, weekday: "long", month: "long", day: "numeric"});
   const dateShort = new Intl.DateTimeFormat("en-US", {timeZone: zone, month: "short", day: "numeric"});
+  const dateDisplayFormat = new Intl.DateTimeFormat("en-US", {timeZone: "UTC", month: "short", day: "numeric", year: "numeric"});
+  const weekdayFormat = new Intl.DateTimeFormat("en-US", {timeZone: zone, weekday: "long"});
   const timeFormat = new Intl.DateTimeFormat("en-US", {timeZone: zone, hour: "numeric", minute: "2-digit"});
+  const dayFormat = new Intl.DateTimeFormat("en-US", {timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit"});
   const state = {view: "dates", start: ymdDate(new Date()), month: ymdDate(new Date()).slice(0,7), search: "", neighborhood: "", styles: new Set(), onlyFree: false, onlySaved: false, limit: 60};
   const today = state.start;
+  const params = new URL(location.href).searchParams;
+  const initialDate = params.get("date");
+  if (/^\d{4}-\d{2}-\d{2}$/.test(initialDate) && Number.isFinite(Date.parse(initialDate)) &&
+      new Date(initialDate).toISOString().slice(0,10) === initialDate) {
+    state.start = initialDate;
+    state.month = initialDate.slice(0,7);
+  }
+  if (params.get("view") === "places") state.view = "places";
+  let venueKey = state.view === "places" ? params.get("venue") : null;
+  let searchOpen = false;
+  let filterPanelOpen = false;
   const savedKey = "shows-saved-v1";
+  const track = (name, params = {}) => window.portfolioAnalytics?.track?.(name, {project:"shows", ...params});
   let saved = new Set();
-  try { saved = new Set(JSON.parse(localStorage.getItem(savedKey) || "[]")); } catch (_) {}
+  try { saved = new Set(JSON.parse(localStorage.getItem(savedKey) || "[]").map(id => program ? program.resolveId(id, events) : id)); } catch (_) {}
   // All source-listed events are discoverable regardless of category or genre.
   // Routine farmers markets are an explicit editorial exclusion, not a classification
   // uncertainty. Venue-closure notices are not events, even if mistagged as Music.
@@ -18,10 +35,7 @@
     !/^(?:closed|closure|venue closed|no events?)\b/i.test(String(e.title || "").trim()) &&
     !isRoutineFarmersMarket(e));
   const neighborhoods = [...new Set(eligible.map(e => e.neighborhood).filter(Boolean))].sort();
-  // Stable genre taxonomy: user-facing genre choices remain selectable before
-  // a source has approved listings; unclassified events stay in the default feed.
-  // Keep legacy mixed labels when approved events still use them, without
-  // projecting Country onto Americana-only or vice versa.
+  // Match the canonical SHOWS taxonomy, including genres that have no listings yet.
   const supportedStyles = ["Jazz","Blues","Hip-hop & rap","R&B & soul","Funk & disco",
     "Folk & bluegrass","Country","Americana","Electronic & dance","Reggae & ska",
     "Global & traditional","Classical & chamber","Indie & alternative","Pop"];
@@ -47,7 +61,7 @@
     $("showStyles").textContent = stylesExpanded ? "Show fewer styles ↑" : "Browse all "+styles.length+" styles ↓";
   }
   function ymdDate(date) {
-    const parts = new Intl.DateTimeFormat("en-US", {timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit"}).formatToParts(date);
+    const parts = dayFormat.formatToParts(date);
     const part = t => parts.find(p => p.type === t).value;
     return part("year") + "-" + part("month") + "-" + part("day");
   }
@@ -61,12 +75,13 @@
   }
   function inSearch(e) {
     if (!state.search) return true;
-    return [e.title, e.subtitle, e.category, e.venue, e.neighborhood, e.description, ...(e.tags || []), ...(e.musicStyles || [])].join(" ").toLowerCase().includes(state.search);
+    return [e.title, e.subtitle, e.category, e.venue, e.movedFrom, e.neighborhood, e.description, ...(e.tags || []), ...(e.musicStyles || [])].join(" ").toLowerCase().includes(state.search);
   }
   function filtered() {
     return eligible.filter(e =>
       (state.view === "month" ? ymd(e).slice(0,7) === state.month : ymd(e) >= state.start) &&
       inSearch(e) &&
+      (state.view !== "places" || !venueKey || placeInfo(e.venue).key === venueKey) &&
       (!state.neighborhood || state.neighborhood === e.neighborhood) &&
       (!state.styles.size || (e.musicStyles || []).some(name => state.styles.has(name))) &&
       (!state.onlyFree || e.free === true) &&
@@ -125,24 +140,42 @@
   }
   function clock(e) {
     if (e.startTimeKind === "date-only") return "Time TBA";
-    const prefix = e.startTimeKind === "doors" ? "Doors " : e.startTimeKind === "listed" ? "Listed time " : "";
-    return prefix + timeFormat.format(new Date(e.startsAt));
+    const kind = timeLabel(e);
+    return kind + " " + timeFormat.format(new Date(e.startsAt));
+  }
+  function timeLabel(e) {
+    return e.startTimeKind === "doors" ? "Doors" : e.startTimeKind === "show" ? "Show" : "Listed time";
   }
   function art(e, detail) {
-    const a = e.artwork;
-    const ok = a && /^https:\/\/[^<>"'\s]+$/i.test(a.url || "") && /^https:\/\//i.test(a.sourceUrl || "") &&
-      (a.origin === "official-event-page" || a.origin === "official-venue-calendar" || a.usageApproved === true) && a.usageApproved !== false;
-    const content = ok ? '<img alt="" loading="lazy" decoding="async" referrerpolicy="strict-origin-when-cross-origin" src="' + esc(a.url) + '">' : '<span>No flyer available</span>';
+    const image = approvedPlaceArt(e);
+    if (!image && !detail) return "";
+    const content = image ? '<img alt="" loading="lazy" decoding="async" referrerpolicy="strict-origin-when-cross-origin" src="' + esc(e.artwork.url) + '">' : '<span>No flyer available</span>';
     return '<span aria-hidden="true" class="' + (detail ? "preview-detail-art" : "preview-art") + '">' + content + '</span>';
   }
   function card(e) {
-    return '<button type="button" class="preview-event" data-event="' + esc(e.id) + '">' + art(e, false) +
-      '<span class="preview-event-text"><span class="preview-eyebrow">' + esc(displayCategory(e)) +
-      (e.musicStyles && e.musicStyles.length ? ' · ' + esc(e.musicStyles.slice(0, 2).join(" / ")) : "") +
-      '</span><span class="preview-event-title">' + esc(e.title) + '</span><span class="preview-meta">' +
-      esc(clock(e)) + ' · <span class="preview-venue">' + esc(e.venue) + '</span></span>' +
-      '<span class="preview-meta">' + esc(e.price || "Price not confirmed") + '</span>' +
-      '<span class="preview-event-cta">View details <span aria-hidden="true">→</span></span></span></button>';
+    const price = /\$|^free\b|^donation/i.test(e.price || "") ? e.price : "";
+    const age = /\d+\+|all ages/i.test(e.age || "") ? e.age : "";
+    const detail = e.accessibility || [price,age].filter(Boolean).join(" · ") || (e.musicStyles || []).slice(0,2).join(" / ");
+    const time = e.startTimeKind === "date-only" ? "Time TBA" : timeFormat.format(new Date(e.startsAt));
+    return '<button type="button" class="preview-event" data-event="' + esc(e.id) + '">' +
+      '<span class="bill-clock">' + esc(time) + '</span>' +
+      '<span class="preview-event-text"><span class="preview-event-title">' + esc(e.title) + '</span>' +
+      (e.movedFrom ? '<strong class="bill-notice">Moved to '+esc(e.venue)+'</strong>' : "") +
+      '<span class="preview-meta">'+esc(e.movedFrom ? "Formerly "+e.movedFrom : e.venue)+(e.startTimeKind === "date-only" ? "" : " · "+timeLabel(e))+'</span>' +
+      (detail ? '<span class="bill-note">'+esc(detail)+'</span>' : "") + '</span>' + art(e, false) +
+      '<span class="bill-arrow"><span class="sr-only">View details</span><span aria-hidden="true">→</span></span></button>';
+  }
+  function weeklyFeature(items) {
+    const edition = program?.edition;
+    if (!edition || state.start < edition.from || state.start > edition.through) return "";
+    const e = items.find(event => event.id === edition.eventId);
+    if (!e) return "";
+    return '<button type="button" class="weekly-bill" data-event="'+esc(e.id)+'">' +
+      '<span class="feature-top"><span>On the bill this week</span><span>'+esc(dateShort.format(new Date(e.startsAt)))+'</span></span>' +
+      '<img class="feature-art" src="'+esc(edition.image)+'" alt="" width="786" height="342">' +
+      '<span class="feature-copy"><strong>'+esc(edition.artist)+'</strong><b>'+esc(edition.bill)+'</b>'+
+      '<span class="feature-facts">'+esc(e.venue)+' · '+esc(clock(e))+' · '+esc(e.age)+'</span>'+
+      '<span class="feature-story">'+esc(e.description)+'</span><span class="feature-link">Event details →</span></span></button>';
   }
   function renderDates(items) {
     const visible = items.slice(0, state.limit);
@@ -156,10 +189,20 @@
     if (state.start === today && !groups.has(today) && groups.size > 0) {
       html += '<div class="preview-empty"><h3>Nothing listed today yet.</h3><p>Keep scrolling for upcoming events. Coverage is still growing at several venues.</p></div>';
     }
+    let feature = weeklyFeature(items);
+    const totals = new Map();
+    for (const e of items) { const day = ymd(e); totals.set(day,(totals.get(day) || 0)+1); }
     for (const [day, list] of groups) {
-      html += '<section class="preview-day"><div class="preview-day-heading"><h3>' + esc(dateLong.format(new Date(list[0].startsAt))) +
-        '</h3><span>' + (day === today ? "TODAY · " : "") + list.length + ' listed' + (list.length === 1 ? "" : " events") +
-        '</span></div><div class="preview-cards">' + list.map(card).join("") + '</div></section>';
+      const date = new Date(list[0].startsAt);
+      const weekday = weekdayFormat.format(date);
+      const count = totals.get(day);
+      const rows = list.map(card);
+      if (feature) rows.splice(Math.min(2, rows.length),0,feature);
+      html += '<section class="preview-day'+(feature ? ' with-feature' : '')+'"><div class="handbill-list" style="--listing-rows:'+ (list.length+1) +'">'+
+        '<header class="preview-day-heading"><h2>'+esc(weekday)+'<small>'+esc(dateDisplayFormat.format(new Date(day+"T12:00:00Z")))+'</small></h2>'+
+        '<span>'+(day === today ? 'Today · ' : '')+count+' listing'+(count===1?'':'s')+'</span></header>'+
+        rows.join("")+'</div></section>';
+      feature = "";
     }
     return html || '<div class="preview-empty"><h3>No listings found.</h3><p>Try a different start date or clear search and filters. Music coverage is still growing.</p></div>';
   }
@@ -182,7 +225,7 @@
   function placeInfo(venue) {
     const match = placeIndex.get(normalizePlace(venue));
     return {key: match ? "venue-"+match.id : "unlisted-"+normalizePlace(venue),
-      name:match ? match.name : venue, calendarUrl:match?.calendarUrl || ""};
+      name:match ? match.name : venue, calendarUrl:match?.calendarUrl || "", profile:program?.venues[match?.id]};
   }
   function placeGroups(items) {
     const groups = new Map();
@@ -221,7 +264,7 @@
     const a = event.artwork;
     return !!(a && /^https:\/\/[^<>"'\s]+$/i.test(a.url || "") &&
       /^https:\/\//i.test(a.sourceUrl || "") &&
-      (a.origin==="official-event-page" || a.origin==="official-venue-calendar" || a.usageApproved===true) &&
+      (a.origin==="official-event-page" || a.origin==="official-venue-calendar" || a.usageApproved === true) &&
       a.usageApproved!==false);
   }
   function placeEvent(event, featured=false) {
@@ -233,22 +276,27 @@
       (approvedPlaceArt(event)?'<span class="place-feature-art">'+art(event,false)+'</span>':'')+
       '<span class="place-feature-body"><span class="place-feature-date">'+esc(date)+'</span>'+
       '<span class="place-feature-title">'+esc(event.title)+'</span>'+
-      '<span class="place-feature-type">'+esc((event.musicStyles||[]).slice(0,2).join(" / ") || displayCategory(event))+
+      '<span class="place-feature-type">'+esc((event.musicStyles||[]).slice(0,2).join(" / ") || (event.category === "Unclassified" ? "" : event.category))+
       '</span></span></button>';
   }
   function renderPlaces(items) {
-    if (!items.length) return '<div class="preview-empty"><h3>No places found.</h3><p>Try another start date or clear filters.</p></div>';
-    const places = placeGroups(items);
-    return '<p class="places-intro">Browse venues through their upcoming programming. Regular series are condensed here; By date and calendar exports retain every listing. SHOWS is not a complete venue calendar.</p>'+
-      '<div class="preview-place-list">'+places.map(place=>{
+    const all = placeGroups(items);
+    const places = venueKey ? all.filter(place => place.key === venueKey) : all;
+    const back = '<a class="all-places" href="?view=places'+(state.start===today ? '' : '&amp;date='+esc(state.start))+'">← All places</a>';
+    if (!places.length) return (venueKey ? back : '')+'<div class="preview-empty"><h3>No places found.</h3><p>Try another start date or clear filters.</p></div>';
+    const index = venueKey ? back : '<div class="venue-index"><h2>Places</h2><label>Jump to a venue <select id="venueJump"><option value="">Choose a venue</option>'+
+      places.map(place => '<option value="place-heading-'+esc(place.key)+'">'+esc(place.name)+'</option>').join("")+
+      '</select></label></div>';
+    return index+'<div class="preview-place-list">'+places.map(place=>{
       const list = place.events, first = list[0];
       const address = list.find(event=>event.address)?.address;
       const {programs,repeating} = recurringPrograms(list);
       const specials = list.filter(event=>!repeating.has(event.id));
       const expanded = expandedPlaces.has(place.key) && (specials.length>6 || programs.length>0);
       const contentId="place-events-"+place.key;
-      const meta = esc(first.neighborhood || "Portland")+' · '+list.length+
+      const meta = esc(first.neighborhood && first.neighborhood !== "Not confirmed" ? first.neighborhood : "Portland")+' · '+list.length+
         ' listed event'+(list.length===1?"":"s");
+      const profile = place.profile || {};
       let contents = "";
       if (expanded) {
         contents = '<div class="place-full-list" id="'+esc(contentId)+'"><h4>All upcoming listings</h4>'+
@@ -270,9 +318,13 @@
       }
       const hasMore = specials.length>6 || programs.length>0;
       return '<article class="preview-place" aria-labelledby="place-heading-'+esc(place.key)+'">'+
-        '<header class="place-heading"><h3 id="place-heading-'+esc(place.key)+'">'+esc(place.name)+'</h3>'+
-        '<p>'+meta+'</p>'+
+        '<header class="place-heading"><h3 tabindex="-1" id="place-heading-'+esc(place.key)+'">'+esc(place.name)+'</h3>'+
+        '<p class="venue-meta">'+meta+'</p>'+
+        (profile.story ? '<p class="venue-story">'+esc(profile.story)+' <a href="'+esc(profile.source)+'" target="_blank" rel="noopener noreferrer">About the venue ↗</a></p>' : "")+
+        (address ? '<p class="venue-address">'+esc(address)+'</p>' : "")+
+        (profile.access ? '<p class="venue-access">'+esc(profile.access)+' <a href="'+esc(profile.accessUrl)+'" target="_blank" rel="noopener noreferrer">Venue access guide ↗</a></p>' : "")+
         '<div class="place-links">'+
+        (!venueKey ? '<a href="?view=places&amp;venue='+esc(encodeURIComponent(place.key))+(state.start===today ? '' : '&amp;date='+esc(state.start))+'">Venue profile →</a>' : "")+
         (address?'<a target="_blank" rel="noopener noreferrer" href="'+esc(mapLink(address))+'">Directions</a>':"")+
         (place.calendarUrl?'<a target="_blank" rel="noopener noreferrer" href="'+esc(place.calendarUrl)+'">Venue calendar</a>':"")+
         '</div></header>'+contents+
@@ -282,14 +334,36 @@
         '</article>';
       }).join("")+'</div>';
   }
+  function activeFilterLabels() {
+    const labels=[];
+    if(state.view !== "month" && state.start!==today) labels.push(dateDisplayFormat.format(new Date(state.start+"T12:00:00Z")));
+    if(state.neighborhood) labels.push(state.neighborhood);
+    for(const style of state.styles) labels.push(style);
+    if(state.onlyFree) labels.push("Free");
+    if(state.onlySaved) labels.push("Saved");
+    return labels;
+  }
+  function renderFilterDisclosure() {
+    const labels=activeFilterLabels();
+    $("searchToggle").setAttribute("aria-label",state.search ? "Search, query active" : "Search");
+    $("filterToggleCount").textContent=labels.length ? " ("+labels.length+")" : "";
+    $("filterPanel").hidden=!filterPanelOpen;
+    $("filterToggle").setAttribute("aria-expanded",String(filterPanelOpen));
+    const chips = state.view === "dates" && state.start !== today ? labels.slice(1) : labels;
+    $("activeFilters").innerHTML=chips.slice(0,3).map(label=>'<span class="preview-active-filter">'+esc(label)+'</span>').join("")+
+      (chips.length>3?'<span class="preview-active-filter">+'+(chips.length-3)+' more</span>':"");
+  }
   function render() {
     updateStyleChips();
+    renderFilterDisclosure();
     // Synchronize the visible date with the native picker every time the view changes.
     $("fromDate").value = state.start;
+    $("fromDateDisplay").textContent = dateDisplayFormat.format(new Date(state.start + "T12:00:00Z"));
     const items = filtered();
+    $("summary").className = state.view === "dates" && !state.search && !state.neighborhood && !state.styles.size && !state.onlyFree && !state.onlySaved ? "sr-only" : "preview-summary";
     const monthLabel = new Intl.DateTimeFormat("en-US",{timeZone:"UTC",month:"long",year:"numeric"}).format(new Date(state.month+"-01T12:00:00Z"));
     $("summary").textContent = state.view === "places" ?
-      placeGroups(items).length + " places · " + items.length + " matching listings from " + state.start + " onward" :
+      (venueKey ? "Venue profile" : placeGroups(items).length + " places") + " · " + items.length + " matching listings from " + state.start + " onward" :
       items.length + " matching event listing" + (items.length === 1 ? "" : "s") +
       (state.view === "month" ? " in "+monthLabel : " from "+state.start+" onward · ordered by date");
     $("results").innerHTML = state.view === "dates" ? renderDates(items) :
@@ -303,8 +377,7 @@
     $("freeOnly").setAttribute("aria-pressed", String(state.onlyFree));
     $("savedOnly").setAttribute("aria-pressed", String(state.onlySaved));
     document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === state.view)));
-    $("previewTitle").textContent = state.view === "month" ? monthLabel + " in Portland" :
-      state.start === today ? "Upcoming in Portland" : "From " + state.start;
+
   }
   function icsEscape(s) { return String(s || "").replace(/\\/g,"\\\\").replace(/\r?\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;"); }
   function icsDate(date) { return date.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,""); }
@@ -368,6 +441,7 @@
   // Freezing the underlying document prevents touch scroll from escaping to
   // the list and preserves the reader's original position on close.
   let eventPageScrollY = null;
+  let eventOpener = null;
   function lockEventPage() {
     if (eventPageScrollY !== null) return;
     eventPageScrollY = window.scrollY || 0;
@@ -385,7 +459,8 @@
     window.scrollTo(0, scrollY);
     document.documentElement.classList.remove("shows-event-modal-open");
   }
-  function detail(e) {
+  function detail(e, opener = null) {
+    eventOpener = opener;
     const dlg = $("eventDialog");
     const sources = e.sources && e.sources.length ? e.sources : [{name:e.source||"Event source",url:e.url}];
     const links = sources.filter(s => /^https:\/\//.test(s.url || "")).map(s =>
@@ -398,6 +473,7 @@
       '</span><button type="button" class="dialog-close" data-close aria-label="Close event">×</button></div>'+
       '<h2 id="dialogTitle">'+esc(e.title)+'</h2><p class="detail-sub">'+esc(e.subtitle || "")+
       '</p><div class="detail-info"><div><strong>When</strong><span>'+esc(dateLong.format(new Date(e.startsAt)))+'<br>'+esc(clock(e))+
+      (e.doorsAt && e.startTimeKind === "show" ? '<br>Doors '+esc(timeFormat.format(new Date(e.doorsAt))) : '')+
       (e.endsAt?' – '+esc(timeFormat.format(new Date(e.endsAt))):' · end time unconfirmed')+
       '</span></div><div><strong>Where</strong><span>'+esc(e.venue)+'<br>'+esc(e.address||"Address not confirmed")+
       (e.address ? ' · <a href="'+esc(mapLink(e.address))+'" target="_blank" rel="noopener noreferrer">Directions ↗</a>' : '')+
@@ -405,8 +481,8 @@
       '</span></div><div><strong>Ages</strong><span>'+esc(e.age||"Unconfirmed")+
       '</span></div></div>'+
       (e.accessibility?'<p class="preview-info"><strong>Access:</strong> '+esc(e.accessibility)+'</p>':"")+
-      '<div class="detail-actions"><a class="primary" target="_blank" rel="noopener noreferrer" href="'+esc(e.url)+'">Official listing ↗</a></div>'+
-      art(e,true)+'<p class="detail-description">'+esc(e.description||"")+'</p>'+
+      '<div class="detail-actions"><a class="primary" data-outbound="official_listing" data-event-id="'+esc(e.id)+'" target="_blank" rel="noopener noreferrer" href="'+esc(e.url)+'">Official listing ↗</a></div>'+
+      art(e,true)+(approvedPlaceArt(e)?'<a class="full-flyer" href="'+esc(e.artwork.url)+'" target="_blank" rel="noopener noreferrer">Open full artwork ↗</a>':"")+'<p class="detail-description">'+esc(e.description||"")+'</p>'+
       '<div class="detail-actions"><a target="_blank" rel="noopener noreferrer" href="'+esc(googleLink(e))+'">+ Google Calendar ↗</a>'+
       '<button type="button" data-ics="'+esc(e.id)+'">↓ Apple / Outlook (.ics)</button>'+
       '<button type="button" data-save="'+esc(e.id)+'">'+(saved.has(e.id)?"★ Saved — remove":"☆ Save for later")+'</button>'+
@@ -448,6 +524,7 @@
     chip.addEventListener("click",()=>{
       if(state.styles.has(name))state.styles.delete(name);else state.styles.add(name);
       state.limit=60;render();
+      track("shows_filter_apply",{interaction:"filter_apply",component:"music_styles",filter_type:"music_style",filter_value:name,active_filter_count:state.styles.size,results_count:filtered().length});
     });
     $("styleChips").appendChild(chip);
     styleButtons.push({name,chip,glyph});
@@ -456,19 +533,55 @@
     stylesExpanded=!stylesExpanded;
     updateStyleChips();
   });
+  $("filterToggle").addEventListener("click",()=>{
+    filterPanelOpen=!filterPanelOpen;
+    renderFilterDisclosure();
+    track("shows_filter_open",{interaction:"filter_open",component:"filter_panel",value:filterPanelOpen?"open":"closed",active_filter_count:activeFilterLabels().length});
+    if(filterPanelOpen) $("filterPanel").querySelector("input,select,button")?.focus();
+  });
+  $("searchToggle").addEventListener("click",()=>{
+    searchOpen = !searchOpen;
+    $("searchPanel").hidden = !searchOpen;
+    $("searchToggle").setAttribute("aria-expanded",String(searchOpen));
+    if (searchOpen) $("search").focus();
+  });
+  $("results").addEventListener("change", event => {
+    if (event.target.id !== "venueJump" || !event.target.value) return;
+    const heading = $(event.target.value);
+    if (heading) {
+      heading.focus({preventScroll:true});
+      heading.scrollIntoView({block:"start"});
+    }
+  });
   $("fromDate").value = state.start;
   for (const el of document.querySelectorAll("[data-view]")) el.addEventListener("click", () => {
+    if (venueKey) {
+      venueKey=null;
+      const url=new URL(location.href);
+      url.searchParams.delete("venue");
+      url.searchParams.delete("view");
+      history.replaceState(null,"",url.pathname+url.search);
+    }
     state.view=el.dataset.view;state.limit=60;render();
+    track("shows_view_change",{interaction:"view_change",component:"browse_tabs",view:state.view,results_count:filtered().length});
   });
-  $("search").addEventListener("input",e => {state.search=e.target.value.trim().toLowerCase();state.limit=60;render();});
-  $("fromDate").addEventListener("change",e => {if(/^\d{4}-\d\d-\d\d$/.test(e.target.value)){state.start=e.target.value;state.limit=60;render();}});
-  $("neighborhood").addEventListener("change",e => {state.neighborhood=e.target.value;state.limit=60;render();});
+  let searchTimer;
+  $("search").addEventListener("input",e => {
+    state.search=e.target.value.trim().toLowerCase();state.limit=60;render();
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(()=>{
+      if(!state.search)return;
+      track("shows_search_use",{interaction:"search",component:"event_search",value:Math.min(state.search.length,80),results_count:filtered().length});
+    },800);
+  });
+  $("fromDate").addEventListener("change",e => {if(/^\d{4}-\d\d-\d\d$/.test(e.target.value)){state.start=e.target.value;state.limit=60;render();track("shows_filter_apply",{interaction:"filter_apply",component:"from_date",filter_type:"date",active_filter_count:1,results_count:filtered().length});}});
+  $("neighborhood").addEventListener("change",e => {state.neighborhood=e.target.value;state.limit=60;render();track("shows_filter_apply",{interaction:"filter_apply",component:"neighborhood",filter_type:"neighborhood",filter_value:state.neighborhood||"all",active_filter_count:state.neighborhood?1:0,results_count:filtered().length});});
   $("jumpToday").addEventListener("click",() => {
     state.start=today;state.month=today.slice(0,7);state.view="dates";$("fromDate").value=today;state.limit=60;render();
   });
   $("previousMonth").addEventListener("click",() => changeMonth(-1));
   $("nextMonth").addEventListener("click",() => changeMonth(1));
-  $("freeOnly").addEventListener("click",() => {state.onlyFree=!state.onlyFree;state.limit=60;render();});
+  $("freeOnly").addEventListener("click",() => {state.onlyFree=!state.onlyFree;state.limit=60;render();track("shows_filter_apply",{interaction:"filter_apply",component:"free_only",filter_type:"free",filter_value:state.onlyFree,active_filter_count:state.onlyFree?1:0,results_count:filtered().length});});
   $("savedOnly").addEventListener("click",() => {state.onlySaved=!state.onlySaved;state.limit=60;render();});
   $("clearFilters").addEventListener("click",() => {
     state.search="";state.neighborhood="";state.styles.clear();state.onlyFree=false;state.onlySaved=false;state.limit=60;
@@ -486,12 +599,17 @@
       return;
     }
     const hit=event.target.closest("[data-event]");
-    if(hit){const e=events.find(item=>item.id===hit.dataset.event);if(e)detail(e);return;}
+    if(hit){const e=events.find(item=>item.id===hit.dataset.event);if(e){const visible=filtered();track("shows_event_open",{interaction:"event_open",component:"event_card",item_id:e.id,item_type:e.category,position:Math.max(1,visible.findIndex(item=>item.id===e.id)+1),view:state.view});detail(e,hit);}return;}
     const day=event.target.closest("[data-day]");
     if(day){state.start=day.dataset.day;state.view="dates";state.limit=60;$("fromDate").value=state.start;render();}
   });
   $("eventDialog").addEventListener("click",async event => {
     if(event.target===$("eventDialog")||event.target.closest("[data-close]")){closeDialog();return;}
+    const outbound=event.target.closest("[data-outbound]");
+    if(outbound){
+      track("shows_outbound_click",{interaction:"outbound_click",component:"event_detail",item_id:outbound.dataset.eventId||"",destination_type:outbound.dataset.outbound});
+      return;
+    }
     const hit=event.target.closest("button");if(!hit)return;
     if(hit.dataset.ics){const e=events.find(x=>x.id===hit.dataset.ics);if(e)download([e],"shows-"+e.id);}
     if(hit.dataset.series){const list=events.filter(x=>x.seriesId===hit.dataset.series);download(list,"shows-series-"+hit.dataset.series);}
@@ -504,8 +622,8 @@
       const url = eventUrl(e);
       const summary = [dateShort.format(new Date(e.startsAt)), clock(e), e.venue].filter(Boolean).join(" · ");
       try {
-        if (navigator.share) await navigator.share({title: e.title, text: summary, url});
-        else { await navigator.clipboard.writeText([e.title, summary, url].join("\n")); hit.textContent = "✓ Event details copied"; }
+        if (navigator.share) { await navigator.share({title: e.title, text: summary, url}); track("share",{interaction:"share",component:"event_detail",item_id:e.id,share_method:"native"}); }
+        else { await navigator.clipboard.writeText([e.title, summary, url].join("\n")); hit.textContent = "✓ Event details copied"; track("share",{interaction:"share",component:"event_detail",item_id:e.id,share_method:"clipboard"}); }
       } catch (error) {
         if (error && error.name === "AbortError") return;
         hit.textContent = "Copy this URL: " + url;
@@ -515,13 +633,20 @@
   $("eventDialog").addEventListener("close",() => {
     unlockEventPage(); // Also handles native Escape and platform close gestures.
     clearEventLocation();
+    if (!document.querySelector?.("dialog[open]") && eventOpener) {
+      const target = eventOpener.isConnected ? eventOpener : $("filterToggle");
+      target.focus({preventScroll:true});
+    }
+    eventOpener = null;
   });
   document.addEventListener("error",event => {
     const img=event.target;
     if(!(img instanceof HTMLImageElement) || !img.closest(".preview-art,.preview-detail-art"))return;
     const wrap=img.parentElement;
+    if (wrap.closest(".place-feature-art")) { wrap.closest(".place-feature-art").remove(); return; }
     img.remove();
-    wrap.textContent="No flyer available";
+    if (wrap.classList.contains("preview-art")) wrap.remove();
+    else wrap.textContent="No flyer available";
   },true);
   render();
   // New share links use ?event=; keep existing bookmarked #event= links working.
@@ -532,7 +657,8 @@
   }
   const sharedId = queryEvent || hashEvent;
   if (sharedId) {
-    const e = events.find(x => x.id === sharedId);
+    const id = program ? program.resolveId(sharedId, events) : sharedId;
+    const e = events.find(x => x.id === id);
     if (e) detail(e);
   }
 })();
