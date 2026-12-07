@@ -1,46 +1,43 @@
-# SHOWS — Portland music and independent culture
+# SHOWS — local music and independent culture
 
-**Canonical source repository** for [SHOWS on julieowens.me](https://julieowens.me/projects/shows/). SHOWS is a working, static, music-first calendar with automated discovery and **human-reviewed publication**, not a live, unmoderated event feed. Its name and design can evolve.
+**Canonical source repository** for [SHOWS](https://julieowens.me/projects/shows/), a music-first, genre-inclusive event calendar. Portland is the first operating region. SHOWS combines automated discovery with evidence-backed classification, reviewed changes and a narrowly authorized trusted-original publication lane.
 
-The default experience is a chronological list starting on the current Portland date. Browse **By date**, **Places**, or **Month**; search events and venues; filter by neighborhood, music style, free admission or saved events; and open the original organizer listing. Individual and visible events can be added/exported to Google Calendar, Apple Calendar and other calendar applications. Saved events stay in the visitor's browser; there are no user accounts.
+Browse by date (the default), Places or Month; search and filter events; save listings locally and export to a personal calendar. No account is required. Source-listed events are not endorsements or guarantees of availability.
 
-The editorial focus is Portland-area punk, metal, hardcore, goth, darkwave and adjacent independent music, with a selective layer of art, DIY, zines and unusual markets. Generic city listings and routine farmers markets are not the priority. A source-listed event is not an endorsement; organizers' dates, times, access policies and prices can change.
+## Documentation
 
-## Where things live
+| Document | Owns |
+| --- | --- |
+| [PRODUCT.md](PRODUCT.md) | Vision, scope, principles, non-goals and success measures |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | Current system, source lifecycle and regional scalability direction |
+| [ROADMAP.md](ROADMAP.md) | Current priorities, future work and deferred decisions |
+| [EDITORIAL.md](EDITORIAL.md) | Inclusion, classification, evidence, corrections and publication policy |
+| [discovery/README.md](discovery/README.md) | Current discovery operations, registries, reports and troubleshooting |
+| [ARTWORK.md](ARTWORK.md) | Image provenance, permissions and backfills |
+| [AGENTS.md](AGENTS.md) | Contributor and AI-assisted workflow instructions |
+| [discovery/HISTORY.md](discovery/HISTORY.md) | Historical probes, source research and superseded procedures |
+| [Issues](https://github.com/julegan/shows/issues) / [PRs](https://github.com/julegan/shows/pulls) | Actionable work and reviewed changes |
 
-- **This repository (`julegan/shows`)** is the canonical source for app code, approved event data, venue adapters, editorial rules and source research.
-- **[`julegan/portfolio`](https://github.com/julegan/portfolio)** deploys a reviewed copy at `dist/projects/shows/`, served at [julieowens.me/projects/shows](https://julieowens.me/projects/shows/). Do not create an independent SHOWS public deployment without a decision to do so.
-- `app.js`, `index.html`, `styles.css`, `preview.css`, and `theme.css` make up the current browser experience. **`preview.css` is still production CSS**, despite its historical filename; do not delete it as an old preview artifact.
-- `events.js` is the approved static event dataset. Do not assume a fixed count or an October–December-only horizon.
-- `discovery/venues.json`, `discovery/sources.json`, and `scripts/` describe and implement original source connections and importers.
-- `EDITORIAL.md`, `ARTWORK.md`, `discovery/README.md`, and the other source/review documents provide editorial standards, source evidence, holds and historical investigation records.
+Earlier source reviews ([EVENT-SOURCES.md](EVENT-SOURCES.md), [MUSIC-SOURCES.md](MUSIC-SOURCES.md), [VENUE-COVERAGE.md](VENUE-COVERAGE.md)) preserve dated evidence, not current coverage. For actual status, use the machine-readable registries and latest Actions reports.
 
-## How updates reach the site
+## Repository and release model
 
-1. The [daily discovery workflow](.github/workflows/discover.yml) checks supported venue, artist and promoter sources, collects source-specific artwork where possible, and records validation, source health and review outcomes.
-2. When accepted source changes exist, the workflow proposes a **SHOWS pull request**. Nothing is published automatically. Julie reviews and merges approved additions on `main`.
-3. The [portfolio's reviewed sync workflow](https://github.com/julegan/portfolio/blob/main/.github/workflows/sync-shows.yml) detects the approved dataset and proposes a **separate portfolio PR**. The portfolio changes only after that PR is reviewed and merged.
-4. Application code and CSS changes require coordinated review in both repositories; the automated sync does not transfer UI changes.
-
-Source access can fail, and not every venue is covered. A missing listing is not proof of cancellation or that no event exists. Hold uncertain dates, conflicting details, ambiguous genres, inaccessible sources and unverified end times for review instead of inventing data. See [EDITORIAL.md](EDITORIAL.md), [AGENTS.md](AGENTS.md), and [discovery/README.md](discovery/README.md).
-
-Artwork references come from original event or venue sources when available and carry provenance. A source image URL or attribution does **not** establish broad reuse rights; continue reviewing permissions and retain neutral treatments when suitable art is unavailable.
-
-## Account-free feedback (deployed portfolio only)
-
-The calendar includes an optional **Send feedback** form for errors, missing events, bugs and ideas. It is hidden until the portfolio's Cloudflare Worker receiver is configured. Reports become **public GitHub issues**, not automatically approved events, and the form warns contributors not to enter personal information. The backend, anti-spam checks and one-time setup are documented in the [portfolio's SHOWS-FEEDBACK.md](https://github.com/julegan/portfolio/blob/main/SHOWS-FEEDBACK.md).
+- This repository owns canonical app code, approved data, source adapters and editorial decisions.
+- [julegan/portfolio](https://github.com/julegan/portfolio) hosts the reviewed public copy in `dist/projects/shows/`. Do not create an independent deployment without an owner decision.
+- `events.js` is the canonical event snapshot. `program.js` and `listing-tags.js` prepare editorial and classification evidence; `app.js`, `index.html` and CSS render the experience. `preview.css` is production CSS despite its name.
+- `discovery/venues.json`, `discovery/sources.json` and `scripts/` define venue identities, source connections and importers.
+- The [daily discovery workflow](.github/workflows/discover.yml) collects records, artwork and reports. The reviewed [trusted-source policy](discovery/trusted-sources.json) permits only qualifying append-only originals; all other event changes and new code/configuration remain review-only.
+- [Portfolio sync](https://github.com/julegan/portfolio/blob/main/.github/workflows/sync-shows.yml) independently validates the narrow trusted-additive lane or opens/refreshes a rolling publication PR. UI and classification code require a coordinated release separately from the event dataset. See [discovery operations](discovery/README.md).
 
 ## Running and testing
 
-SHOWS is static HTML, CSS and browser JavaScript; it has no production backend, mandatory account, or bundler. For a local preview:
+SHOWS uses static HTML, CSS and browser JavaScript, with no required application backend or bundler. Serve locally:
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Then open [http://localhost:8000](http://localhost:8000). A local HTTP server mirrors how the snapshot is served.
-
-Run focused checks before PRs:
+Open http://localhost:8000. Run focused checks before PRs:
 
 ```sh
 node --check app.js
@@ -50,12 +47,10 @@ node tests/music-filters.js
 node tests/discovery.js
 ```
 
-[CI workflows](.github/workflows/check.yml) run more extensive source, event, browser and accessibility tests. Automated WCAG checks are not a substitute for keyboard, screen-reader and real-device QA.
+See [CI](.github/workflows/check.yml) for more extensive checks. Automated WCAG checks do not replace keyboard, screen-reader and real-device QA.
 
-## Research, diagnostics and maintenance
+## Feedback and contributions
 
-The source/review Markdown documents preserve historical findings; they are **not** all current coverage reports. Read current data and the latest approved run before quoting counts or source health. The many manually dispatched `probe-*.yml` workflows and `scripts/probe-*.js` files are read-only **source diagnostics**, not alternate public pages or event import pipelines. Keep them while they are needed for blocked providers or regression investigations, and remove them only after checking active importer dependencies.
+The deployed portfolio includes an optional account-free feedback form when its Cloudflare receiver is configured. Feedback becomes public GitHub issues, not approved events; do not include personal information. See the [portfolio feedback guide](https://github.com/julegan/portfolio/blob/main/SHOWS-FEEDBACK.md).
 
-The previous SHOWS A/B UI comparison has been settled in favor of the mixed, date-first production calendar. Its `preview-a/` and `preview-b/` routes and legacy preview renderer were removed from the portfolio; do not republish them. Retain meaningful importer tests and the currently used `preview.css` stylesheet.
-
-For implementation constraints and approval rules, start with [AGENTS.md](AGENTS.md).
+Start with [AGENTS.md](AGENTS.md). Keep docs and issues current when decisions change. Preserve source evidence and diagnostic workflows that remain necessary. Do not restore the retired `preview-a/` or `preview-b/` routes or legacy renderer.

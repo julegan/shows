@@ -1,0 +1,28 @@
+# SHOWS roadmap
+
+Living priorities, not delivery commitments. Use GitHub issues for actionable work and PRs for reviewed changes. Update this document when the owner changes direction, an objective is achieved, or priorities shift. Do not treat unapproved options as requirements.
+
+## Now: make listings meaningfully discoverable
+
+**Highest priority:** classify all eligible upcoming listings across the full calendar, not just today/tomorrow. Every music event should have at least one evidenced genre; every non-music event should have a specific activity. Keep unclassified events visible. Use the two overlapping research queues introduced by [#243](https://github.com/julegan/shows/pull/243) and report coverage by venue and region/date window. Prioritize the nearest unclassified bills and poorly covered venues while balancing genres. Improve classification at ingestion and apply verified recurring-program and artist evidence only where identity/applicability is established. Preserve evidence and test the user-facing filters.
+
+Continue source health, source recovery and essential coverage work alongside classification; do not allow core source loss while filling genre gaps. Use [#158](https://github.com/julegan/shows/issues/158), [#100](https://github.com/julegan/shows/issues/100) and current source-specific issues for reconciliation. Do not repeat old audits or count unmerged proposals as published changes.
+
+## Next: make coverage resilient
+
+Permanent product responsibility, not a one-time milestone. Extend current per-run health diagnostics into historical anomaly detection and source lifecycle tracking; investigate empty or degraded sources, verify closures and moves, discover replacement channels, and retire obsolete integrations without destroying history. Preserve original evidence and authorized access. Social-first discovery remains a difficult but important research area ([#120](https://github.com/julegan/shows/issues/120)); alternate feeds, direct publisher relationships and source-owner cooperation are preferable to restricted scraping.
+
+Progressively move repeatable collection, evidence normalization, reporting and health checks into GitHub Actions so AI-assisted research focuses on exceptions and source changes. See [ARCHITECTURE.md](ARCHITECTURE.md) for the target design; implement in small reviewed increments.
+
+## Later: region-ready operation
+
+Portland is the proving ground for shared adapters, regional source configuration, canonical identifiers, timezones, metrics and review processes. Identify Portland-specific assumptions as changes touch them. Design for repeatable region onboarding and lower manual maintenance cost, not a separate bespoke calendar per city. No additional region or multi-city interface is approved yet.
+
+## Deferred / research
+
+- [#245: Personal venue preferences](https://github.com/julegan/shows/issues/245). Capture further user feedback before deciding whether temporary venue filters, persistent favorites, prioritization or another approach is warranted. Do not implement yet.
+- Editorial roundups and other new browsing concepts may be explored later; keep the calendar and discovery quality central.
+
+## Tracking
+
+[Product success measures](PRODUCT.md#success-measures) define what to report. Use the canonical Actions reports and merged code/data for current status; historic source reviews are evidence, not the current backlog. Link issue and PR numbers as work is proposed or completed.
