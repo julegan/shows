@@ -43,3 +43,7 @@ New scene leads are collected through the read-only scout and rolling research P
 See [ARTWORK.md](../ARTWORK.md) for original image evidence, usage and manual backfills. Check the run artifact for full reports before making changes. If the problem is a specific source, link the run and evidence in its existing issue or create a focused issue. Keep diagnostic workflows while they are needed; remove them only after confirming no active dependencies.
 
 Historical notes remain available in [HISTORY.md](HISTORY.md). Do not treat their dated observations, older source states or superseded publishing procedures as current instructions.
+
+## Operational outcomes
+
+The refresh workflow records `shows-discovery-outcomes` (90-day artifact) after trusted publication and before rolling review reconciliation. Counts distinguish new proposed IDs, successfully pushed trusted additions, and remaining new proposals. Failed or absent trusted pushes count zero accepted. Pending proposals can repeat across runs; do not sum them as unique discoveries. This does not establish review PR creation, human acceptance, or portfolio deployment. Missing artifacts are unknown, not zero.
