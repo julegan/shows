@@ -1,0 +1,27 @@
+const {test,expect}=require('@playwright/test');
+const url='https://julieowens.me/projects/shows/';
+test.use({timezoneId:'America/Los_Angeles',viewport:{width:390,height:844}});
+test.beforeEach(async ({page})=>{
+  await page.context().setExtraHTTPHeaders({'Sec-GPC':'1'});
+  await page.route('**/*',r=>new URL(r.request().url()).origin===new URL(url).origin?r.continue():r.abort());
+});
+test('deployed calendar loads and core controls work',async({page})=>{
+  const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  const response=await page.goto(url,{waitUntil:'domcontentloaded'});
+  expect(response.status()).toBe(200);
+  await expect(page.locator('#results [data-event]').first()).toBeVisible({timeout:15000});
+  await page.locator('#filterToggle').click();
+  await expect(page.locator('#filterPanel')).toBeVisible();
+  await expect(page.locator('#fromDate')).not.toBeFocused();
+  const chip=page.locator('#styleChips button:visible').first();
+  await chip.click();
+  await expect(chip).toHaveAttribute('aria-pressed','true');
+  await page.locator('#clearFilters').click();
+  await page.locator('#filterToggle').click();
+  await page.locator('#results [data-event]').first().click();
+  await expect(page.locator('#eventDialog')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#eventDialog')).not.toBeVisible();
+  expect(errors).toEqual([]);
+});
