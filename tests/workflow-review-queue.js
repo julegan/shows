@@ -49,7 +49,9 @@ for(const name of ["Partition verified original additions from editorial review"
  assert.equal(status.status,0,status.stderr||"Trusted step shell syntax invalid: "+name);
 }
 
-const proposal=text.slice(text.indexOf("      - name: Create or refresh a single rolling SHOWS review PR"));
+const proposalStart=text.indexOf("      - name: Create or refresh a single rolling SHOWS review PR");
+// Stop at the next step or job, rather than treating later YAML as shell.
+const proposal=text.slice(proposalStart).split(/\n(?= {2}\S| {6}- )/)[0];
 assert(proposal.includes('gh pr edit "$number" --body-file'),"Rolling PR body must be updated with current source evidence");
 assert(proposal.includes('git push --force-with-lease='),"Pending bot branch cannot be force-updated without a lease");
 assert(proposal.includes('gh pr create --title'),"A new reviewed PR is opened when needed");
