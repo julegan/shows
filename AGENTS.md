@@ -1,25 +1,31 @@
 # Working on SHOWS
 
-Julie Owens directs and approves this project. Submit changes through pull requests; do not commit to main or merge a PR on her behalf. New event additions require her review except for independently verified, append-only original-source records explicitly admitted by the owner-reviewed trusted publication policy. This exception applies only to the scheduled data bot, not to assistant-initiated direct commits or code/source-configuration changes. Never merge a PR for her.
+Julie Owens directs and approves SHOWS. Submit changes through pull requests; never commit assistant changes directly to main or merge a PR on her behalf. The narrowly scoped trusted-data bot exception is defined in [EDITORIAL.md](EDITORIAL.md) and [discovery/trusted-sources.json](discovery/trusted-sources.json); it does not authorize assistant writes to main or unreviewed code, configuration or trust changes.
 
-## Preserve the editorial priority
+## Read before changing the project
 
-Read [EDITORIAL.md](EDITORIAL.md) before researching or changing event coverage. Independent music of all genres is the core; punk, metal, goth, hardcore and adjacent DIY scenes remain essential but are not an exclusivity rule. Proactively expand jazz, hip-hop, soul, funk, folk, electronic and experimental venues. The approved default mixed feed contains music plus a selective layer of independent art, DIY, zines and unusual markets; routine farmers markets and generic city/community events no longer belong in default discovery. Do not prioritize importing unrelated recurring events to inflate event counts.
+- [PRODUCT.md](PRODUCT.md): durable intent, scope and success measures.
+- [ROADMAP.md](ROADMAP.md): current priorities and deferred decisions.
+- [ARCHITECTURE.md](ARCHITECTURE.md): current implementation versus target design.
+- [EDITORIAL.md](EDITORIAL.md): evidence, inclusion, classification and review rules.
+- [discovery/README.md](discovery/README.md) and [ARTWORK.md](ARTWORK.md): operational details.
 
-Begin each expansion with original venue calendars and independent promoters across music genres; use the source-scout registry to make additional music-venue leads a continuing scheduled workflow. Record gaps when a source is inaccessible or ambiguous, and continue looking for primary ticket, artist, label, or promoter evidence. Do not fill a music coverage gap with unrelated events just to increase the event count. Report unique music bills separately from recurring market occurrences.
+These documents, machine-readable registries, current code, latest Actions reports and linked issues/PRs are the durable project record. Do not rely on private conversation history. If a direction changes, propose corresponding documentation updates and actionable issues. Do not silently change an established policy or claim an unimplemented target exists.
 
-Use verified public listings in Portland city limits. Preserve stable event IDs, original source categories, source URLs, check dates, and the distinction between source statements and SHOWS classifications. Do not invent dates, genre labels, costs, age restrictions, accessibility features, or end times. Label DJ nights and tribute bills accurately. Hold conflicting dates or start times for review.
+## Work from the current priorities
 
-## Source and deployment
+Inspect existing issues, PRs, canonical records and run reports before starting; avoid duplicate work. The current highest priority is full-calendar evidence-backed classification; read [ROADMAP.md](ROADMAP.md) for the next work. Make concrete tested improvements rather than repeat audits. Preserve inclusive music coverage, original source evidence and artwork rights. Research new sources and recover degraded ones continuously, without waiting for the owner to name each venue.
 
-This repository is the canonical SHOWS source. `julegan/portfolio` contains the deployed snapshot at `dist/projects/shows/`; prepare the corresponding portfolio PR for a release, preserving its return link to `/projects/`. Do not create a separate public deployment unless Julie requests one.
+Use the currently approved Portland geographic boundary and local timezone rules; the existing operating scope is Portland, not a new regional rollout. Keep shared logic region-ready without silently widening the intake boundary.
 
-The homepage is date-first from Portland's current day; Month and Places are secondary views. Keep search, music-style filters, free/saved, individual/series exports, and Google/Apple Calendar useful. Maintain accessible controls, explicit Pacific offsets, and the disclosed editable export placeholder for unknown end times. Run the repository's existing checks after changes.
+## Implementation and verification
 
-## Venue-first discovery and original flyers
+Preserve stable event/venue IDs, source categories and URLs, check dates, explicit time semantics, unknown fields and eligibility. Never guess genres, dates, prices, age/access details or event status. Collect eligible listings before classification. Use `node scripts/audit-venue-coverage.js` and `node scripts/report-tag-coverage.js` for relevant audits; count unique bills, dated occurrences and missing classifications separately. Keep unclassified events visible in the default feed.
 
-The canonical source list is `discovery/venues.json`; source adapters live in `discovery/sources.json` and `scripts/`. Intake every upcoming dated event from each supported venue, then classify; do not drop bills because genre detection is uncertain. Prioritize closing missing-data gaps for core underground venues and report counts by venue, not just event totals. Use `node scripts/audit-venue-coverage.js` to inspect gaps. Save original event poster URLs only with linked evidence, creator/source attribution and rights review; use no invented graphic placeholders. Automated importers should open PRs, not publish.
+Maintain accessible date-first browsing, search, genre/activity filters, Places and Month, saved events, exports and the editable end-time placeholder. Run relevant existing tests; report checks not run. Do not weaken tests to pass a check.
 
-## Trusted event-source automation
+Canonical code/data lives here; the public site is deployed from `julegan/portfolio` at `dist/projects/shows/`. Coordinate UI, classification code and cache-version changes in the portfolio release and preserve the return link to `/projects/`. Do not create a separate deployment without approval.
 
-After the owner merges the trusted publication policy PR, scheduled SHOWS collection may publish only proven *new* source records admitted by `discovery/trusted-sources.json` and validated by `scripts/trusted-publication.js`. Existing event edits, removals, artwork rights, same-night conflicts and newly connected sources remain review-only. A bot push to `main` is never forced; if branch protection or a concurrent update blocks it, the original proposals must remain in the rolling review PR. UI/source-code changes continue to use human-reviewed PRs.
+## Review and reporting
+
+Never bypass source restrictions, leak secrets, invent artwork or use an image URL as permission to mirror it. New sources, trust changes, edits/removals of approved events and UI/code changes require reviewed PRs. Scheduled trusted append-only publication fails closed into the rolling review path if its checks or push fail. Preserve historic records and evidence, and distinguish proposed, merged and publicly deployed changes. Report only substantive progress and explicit blockers.
