@@ -18,6 +18,7 @@ jobs:
           node tests/source-health-history.js
           node tests/source-health-incidents.js
           node tests/source-diagnostics.js
+          node tests/source-migration.js
       - name: Check JavaScript syntax
         run: |
           node --check app.js
