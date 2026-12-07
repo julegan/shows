@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+const {metrics}=require('../scripts/report-tag-coverage');
+const {render}=require('../scripts/classification-scorecard');
+const m=metrics({listings:10,withInterest:6,withStyle:3,missing:[1,2,3,4],needStyle:[1,2]},'2026-12-07');
+assert.equal(m.confirmedMusic,5);
+assert.equal(m.missingInterest,4);
+assert.match(render(m),/60.0%/);
+assert.match(render(m),/30.0%/);
+assert.match(render(metrics({listings:0,withInterest:0,withStyle:0,missing:[],needStyle:[]},'2026-12-07')),/Not applicable/);
+console.log('Classification scorecard fixtures passed');
