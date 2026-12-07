@@ -17,36 +17,34 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Roseland Theater | Checked | 31 | 0 | 0 | 0 | 0 | 3 | 28 |
 | Wonder Ballroom | Checked | 30 | 0 | 0 | 0 | 0 | 9 | 21 |
 | Hawthorne Theatre | Checked | 37 | 0 | 0 | 0 | 0 | 1 | 36 |
-| Crystal Ballroom | Checked | 54 | 0 | 0 | 0 | 0 | 4 | 50 |
-| Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 1 | 29 |
-| Turn! Turn! Turn! | Checked | 15 | 0 | 0 | 0 | 0 | 2 | 13 |
+| Crystal Ballroom | Checked | 53 | 0 | 0 | 0 | 0 | 4 | 49 |
+| Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 0 | 30 |
+| Turn! Turn! Turn! | Checked | 16 | 1 | 1 | 0 | 1 | 2 | 13 |
 | Kenton Club | Checked | 6 | 0 | 0 | 0 | 0 | 2 | 4 |
-| Mississippi Studios / Polaris Hall | Checked | 127 | 0 | 0 | 0 | 0 | 6 | 121 |
+| Mississippi Studios / Polaris Hall | Checked | 126 | 0 | 0 | 0 | 0 | 6 | 120 |
 | Holocene | Checked | 49 | 0 | 0 | 0 | 0 | 16 | 33 |
 | Starday Tavern | Checked | 1593 | 0 | 0 | 0 | 0 | 45 | 1548 |
 | The Off Beat / Friends of Noise | Checked | 19 | 0 | 0 | 0 | 0 | 6 | 13 |
 | Aladdin Theater | Checked | 80 | 0 | 0 | 0 | 0 | 3 | 77 |
 | Mission Theater | Checked | 60 | 0 | 0 | 0 | 0 | 2 | 58 |
-| Nova PDX | Checked | 10 | 1 | 0 | 1 | 1 | 0 | 9 |
+| Nova PDX | Checked | 10 | 0 | 0 | 0 | 0 | 0 | 10 |
 | Lola's Room | Checked | 15 | 0 | 0 | 0 | 0 | 1 | 14 |
 | The Showdown | Checked | 47 | 0 | 0 | 0 | 0 | 13 | 34 |
 | 45 East | Checked | 17 | 0 | 0 | 0 | 0 | 0 | 17 |
 | Doug Fir Lounge | Checked | 33 | 0 | 0 | 0 | 0 | 2 | 31 |
 | Mammoth Northwest | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 6 | 2 |
+| The 1905 | Checked | 8 | 2 | 2 | 0 | 2 | 2 | 4 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 1 | 49 |
 | Alberta Street Pub | Checked | 42 | 0 | 0 | 0 | 0 | 7 | 35 |
-| Alberta Rose Theatre | Checked | 58 | 1 | 0 | 1 | 1 | 8 | 49 |
+| Alberta Rose Theatre | Checked | 58 | 0 | 0 | 0 | 0 | 8 | 50 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ### Classification review
 
-New candidate categories: **Unclassified** 2.
-**2 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 3.
+**0 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- Nova PDX: OREGON FIGHT NIGHT 2027 - MUAY THAI — https://tixr.com/e/217646
-- Alberta Rose Theatre: Glass of Hearts, This Year’s Model, Precious – Tributes to Bands of the New Wave: Blondie, Elvis Costello and Pretenders — https://albertarosetheatre.com/event/glass-of-hearts-this-years-model-precious-tributes-to-bands-of-the-new-wave-blondie-elvis-costello-and-pretenders/alberta-rose-theatre/portland-oregon/
 
 ### Connections requiring work
 
@@ -87,17 +85,18 @@ Compared only **uniquely matched event-specific primary URLs** found again in th
 
 The 3 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
 
-## New candidates: 2
+## New candidates: 3
 
-- nova-pdx: 1 proposals
-- alberta-rose-theatre: 1 proposals
+- turn-turn-turn: 1 proposals
+- the-1905: 2 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2027-01-23 | OREGON FIGHT NIGHT 2027 - MUAY THAI | Nova PDX | 17:00 (doors/show unverified) | https://tixr.com/e/217646 |
-| 2027-01-29 | Glass of Hearts, This Year’s Model, Precious – Tributes to Bands of the New Wave: Blondie, Elvis Costello and Pretenders | Alberta Rose Theatre | 20:00 (doors/show unverified) | https://albertarosetheatre.com/event/glass-of-hearts-this-years-model-precious-tributes-to-bands-of-the-new-wave-blondie-elvis-costello-and-pretenders/alberta-rose-theatre/portland-oregon/ |
+| 2027-02-17 | Stephen Steinbrink + Kate Davis + Layperson | Turn! Turn! Turn! | 20:00 (doors/show unverified) | https://app.opendate.io/e/stephen-steinbrink-kate-davis-layperson-february-17-2027-814218 |
+| 2026-12-11 | Zach Connolly Quartet - 'Season's Greetings' — 6:30 PM show | The 1905 | 18:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13296/2026-12-11 |
+| 2026-12-11 | Zach Connolly Quartet - 'Season's Greetings' — 8:30 PM show | The 1905 | 20:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13296/2026-12-11 |
 
-## Held for review: 146
+## Held for review: 141
 
 - [soundcontrol-pdx] Mustard Plug, The Planet Smashers, The Venomous Pinks — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204952/soundcontrol
 - [soundcontrol-pdx] Western Standard Time, The Cascadians, Weekend Kids, Impact Sound! — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204960/soundcontrol
@@ -124,7 +123,6 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/
 - [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/
 - [crystal-ballroom] 4th Annual Celebration of the 1968 Grateful Dead Concerts — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/
-- [revolution-hall] Choir! Choir! Choir! — Missing full weekday/year or source-provided UTC date on official show card https://www.etix.com/ticket/p/62407948/choirchoirchoir-portland-revolution-hall
 - [turn-turn-turn] Love Hiss (duo) + AC Sapphire + Elizabeth Venable (Fronjentress) — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-venable-fronjentress-december-13-2026-805028
 - [turn-turn-turn] Tracey Nelson + Joe Glass — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468
 - [kenton-club] (2026-12-12) The Trabants Holiday Review performing (The Ventures Christmas Album) Monovisions-The No Goes- Los Spooks-Cheex- — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
@@ -225,10 +223,6 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - [doug-fir] Garcia Birthday Band 2-SHOW PACKAGE — Ticket package/add-on, not another performance https://dougfirlounge.com/event/garcia-birthday-band-2-show-package/doug-fir/portland-oregon/
 - [the-1905] CLOSED FOR PRIVATE EVENT — Original ticket performance lacks a linked event-specific page https://the1905.turntabletickets.com/shows/13293/2026-12-06
 - [the-1905] Behind The Scene with The Christopher Brown Quartet — Original ticket performance lacks a linked event-specific page https://the1905.turntabletickets.com/shows/13476/2026-12-06
-- [the-1905] Arietta Ward Birthday Show — Original show clock and Pacific date conflict with source UTC instant https://the1905.turntabletickets.com/shows/13294/2026-12-09
-- [the-1905] Arietta Ward Birthday Show — Original show clock and Pacific date conflict with source UTC instant https://the1905.turntabletickets.com/shows/13294/2026-12-09
-- [the-1905] George Fludas Trio with George Colligan and Robert Rodriguez — Original show clock and Pacific date conflict with source UTC instant https://the1905.turntabletickets.com/shows/13295/2026-12-10
-- [the-1905] George Fludas Trio with George Colligan and Robert Rodriguez — Original show clock and Pacific date conflict with source UTC instant https://the1905.turntabletickets.com/shows/13295/2026-12-10
 - [jack-london-revue] STORYVILLE CONFIDENTIAL "WEST COAST" NYE — Same venue/date; different existing bill; manual comparison https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
 - [alberta-street-pub] MANY WATERS // ANN ANNIE — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2026/11/15/randal-wyatt
 - [alberta-street-pub] YULE BE SORRY - BRADY TUCSON // HANNAH GLAVOR // LEXIE — Same venue/date; different existing bill; manual comparison https://www.albertastreetpub.com/music/2026/12/14/yule-be-sorry-brady-tucson-hannah-glavor-lexie
@@ -257,6 +251,3 @@ The 3 ambiguous URLs were not classified as changes. Investigate duplicated or r
 - Check duplicates, source permalink, venue/date, ticket status, age, and cancellation information.
 - Leave genre, cost, accessibility and end times unknown without evidence.
 - After approving and merging this PR, review the corresponding portfolio sync PR.
-## Automatically published trusted originals
-
-1 verified first-party new bill(s) published without pending-rights artwork. All other source proposals, conflicts and historical changes remain under review.
