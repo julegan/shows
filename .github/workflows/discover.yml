@@ -11,6 +11,8 @@ on:
       - '.github/workflows/discover.yml'
       - 'scripts/discover-events.js'
       - 'scripts/source-health-history.js'
+      - 'scripts/source-health-incidents.js'
+      - 'tests/source-health-incidents.js'
       - 'tests/source-health-history.js'
       - 'scripts/source-change-review.js'
       - 'scripts/verified-corrections.js'
@@ -100,6 +102,7 @@ jobs:
           node scripts/source-health-history.js /tmp/shows-health/source-health-history.json discovery/source-health-current.json /tmp/shows-health/next.json >> "$GITHUB_STEP_SUMMARY"
           mv /tmp/shows-health/next.json /tmp/shows-health/source-health-history.json
       - name: Retain rolling source health history
+        id: health_artifact
         if: always() && hashFiles('discovery/source-health-current.json') != ''
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -367,3 +370,32 @@ jobs:
             echo "Created one rolling canonical SHOWS review PR." >> "$GITHUB_STEP_SUMMARY"
           fi
           echo "After canonical approval, Portfolio polls approved main and opens or refreshes its publishing PR." >> "$GITHUB_STEP_SUMMARY"
+
+  source-incidents:
+    needs: refresh
+    if: always() && github.ref == 'refs/heads/main' && !cancelled()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      actions: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '22'
+      - name: Reconcile incidents from this run only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          node tests/source-health-incidents.js
+          count="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=shows-source-health" --jq '.total_count')"
+          if [ "$count" -eq 0 ]; then
+            echo "No current source observations; incidents unchanged."
+            exit 0
+          fi
+          gh run download "$GITHUB_RUN_ID" --name shows-source-health --dir /tmp/shows-health
+          node scripts/source-health-incidents.js /tmp/shows-health/source-health-history.json
