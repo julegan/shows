@@ -30,3 +30,7 @@ Portland is the proving ground for shared adapters, regional source configuratio
 ## Cross-cutting: operational independence and quality
 
 Alongside classification and source resilience, inventory existing browser and deployment checks, close high-impact gaps, and establish repeatable scheduled UI/UX, accessibility and regression diagnostics. Route reproducible findings to deduplicated issues and reviewed fixes. Track routine AI/human intervention and progressively automate recurring work. Preserve human approval for design and policy decisions. Prioritize based on observed failures and maintenance burden rather than building a separate testing platform prematurely.
+
+### Operational limits and visual review
+
+Source recovery probes currently cover at most five anomalous sources per run with a ten-second timeout per request. Surface evidence of deferred probes or timeout pressure and notify the owner before proposing increases; do not silently raise either limit. Visual review captures representative mobile and desktop states in the existing browser workflow. Establish stable fixtures and owner-approved reference images before enforcing pixel-difference thresholds; changing event content is not itself a visual regression.
