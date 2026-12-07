@@ -15,6 +15,11 @@ test('record calendar performance observations',async({page},info)=>{
  if(!await page.locator('#filterPanel').isVisible())await page.locator('#filterToggle').click();
  await expect(page.locator('#filterPanel')).toBeVisible();
  const result={browser:info.project.name,readyMs,filterOpenMs:Date.now()-filterStart,...metrics};
+ if(process.env.SHOWS_PERFORMANCE_DIR){
+  const fs=require('node:fs');
+  fs.mkdirSync(process.env.SHOWS_PERFORMANCE_DIR,{recursive:true});
+  fs.writeFileSync(process.env.SHOWS_PERFORMANCE_DIR+'/'+info.project.name+'.json',JSON.stringify(result));
+ }
  await info.attach('performance-observation',{body:JSON.stringify(result,null,2),contentType:'application/json'});
  console.log('SHOWS performance '+JSON.stringify(result));
 });
