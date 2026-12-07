@@ -34,3 +34,7 @@ Measure within a defined region and future date window; report denominators and 
 | Usability | People can find events by relevant interests and venue, reach the original source, and export dates; test accessibility and collect real feedback. |
 
 Only classification has an explicit numeric target at present. Other measures are proposed operational metrics; establish baselines before setting thresholds. See [ROADMAP.md](ROADMAP.md) for priorities and [ARCHITECTURE.md](ARCHITECTURE.md) for implementation boundaries.
+
+## Operational independence and continuous quality
+
+SHOWS should remain reliable for extended periods without AI-assisted operations. Measure the share of collection and classification completed by deterministic automation, human and AI interventions per region, operating cost, and time to detect and resolve failures. Establish baselines before numeric targets. Continuous UI/UX quality is part of operational reliability: measure functional regressions, accessibility, mobile usability and deployed-site consistency. Automated checks complement, not replace, real-user feedback and human design judgment.
