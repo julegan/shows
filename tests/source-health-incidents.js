@@ -1,0 +1,14 @@
+"use strict";
+const assert=require("node:assert/strict");
+const {plan,marker}=require("../scripts/source-health-incidents");
+const snap=(n,status)=>({runId:String(n),sources:[{id:"venue-a",status,examined:status==="checked"?40:0}]});
+const failed=[1,2,3].map(n=>snap(n,"failed"));
+const issue={number:5,user:{login:"github-actions[bot]"},body:marker("venue-a")};
+assert.equal(plan(failed,[])[0].kind,"create");
+assert.equal(plan(failed,[issue])[0].kind,"update");
+assert.equal(plan(failed,[{...issue,user:{login:"human"}}])[0].kind,"create");
+assert.equal(plan([...failed,snap(4,"checked")],[issue]).length,0);
+assert.equal(plan([...failed,snap(4,"checked"),snap(5,"checked")],[issue])[0].kind,"close");
+assert.equal(plan(failed.slice(0,2),[]).length,0);
+assert.equal(plan([{runId:"4",sources:[]}],[issue]).length,0);
+console.log("PASS source incident planning");
