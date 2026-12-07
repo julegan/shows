@@ -1,0 +1,51 @@
+name: SHOWS live monitor
+on:
+  schedule:
+    - cron: '43 16 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shows-live-monitor
+  cancel-in-progress: false
+jobs:
+  smoke:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      outcome: ${{ steps.smoke.outcome }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - id: smoke
+        run: npx playwright test --config playwright.live.config.cjs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: shows-live-diagnostics
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14
+  report:
+    needs: smoke
+    if: always() && github.ref == 'refs/heads/main' && (needs.smoke.outputs.outcome == 'failure' || needs.smoke.outputs.outcome == 'success')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: bash scripts/report-live-monitor.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MONITOR_OUTCOME: ${{ needs.smoke.outputs.outcome }}
