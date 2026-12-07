@@ -1,0 +1,3 @@
+# Performance observations
+
+Existing browser checks record initial listing readiness, DOMContentLoaded, resource count and encoded body size, event script size, DOM node count and filter opening time. Measurements use the actual local calendar snapshot, block third-party requests, and are attached to the browser report per engine. They are observations, not real-user Core Web Vitals or network benchmarks. Runner timing and calendar volume vary; establish historical baselines before introducing thresholds. Compare event script size and DOM growth alongside timing. Future work: retain longitudinal metrics, measure production separately, and flag sustained regressions rather than single noisy runs.
