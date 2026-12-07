@@ -97,6 +97,12 @@ jobs:
           ARTWORK_BATCH_MODE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.artwork_batch != '' && 'manual' || 'rotate' }}
           ARTWORK_RUN_ATTEMPT: ${{ github.run_attempt }}
         run: node scripts/backfill-artwork.js
+      - name: Collect original performer genre evidence for the review PR
+        run: node scripts/collect-performer-tags.js
+      - name: Report discovery tag gaps
+        run: |
+          node scripts/report-tag-coverage.js > discovery/tag-coverage.md
+          head -n 4 discovery/tag-coverage.md >> "$GITHUB_STEP_SUMMARY"
       - name: Record source outcomes and monthly horizon
         run: |
           sed -n '1,/## New candidates:/p' discovery/latest-review.md >> "$GITHUB_STEP_SUMMARY"
@@ -130,6 +136,7 @@ jobs:
             discovery/priority-venue-gap-audit.md
             discovery/treetix-coverage-review.md
             discovery/artwork-backfill-review.md
+            discovery/tag-coverage.md
             discovery/doomtown-leads-review.md
             discovery/pdx-subvert-leads-review.md
             discovery/wyrd-secondary-leads-review.md

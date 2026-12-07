@@ -35,6 +35,7 @@ const context={window:{},document,Date:FixedDate,Intl,URL:TestURL,Blob:class{con
  setTimeout(){},clearTimeout(){},HTMLImageElement:class{}
 };
 vm.createContext(context);
+vm.runInContext(fs.readFileSync(path.join(__dirname,"..","listing-tags.js"),"utf8"),context);
 // A venue's primary listing is not invisible just because its genre/format is unknown.
 vm.runInContext(fs.readFileSync(path.join(__dirname,"..","events.js"),"utf8"),context);
 const fixtureBase=context.window.SHOWS_EVENTS.find(e=>e.category==="Music");
@@ -86,6 +87,7 @@ for (let n=0;n<9;n++) {
 }
 vm.runInContext(fs.readFileSync(path.join(__dirname,"..","places.js"),"utf8"),context);
 context.window.SHOWS_PLACES.push({id:"fixture-venue",name:"Fixture Venue",aliases:["Fixture Hall"],calendarUrl:null});
+context.window.SHOWS_EVENTS = context.window.SHOWS_EVENTS.map(context.window.SHOWS_TAGS.apply);
 vm.runInContext(fs.readFileSync(path.join(__dirname,"..","app.js"),"utf8"),context);
 const events=context.window.SHOWS_EVENTS;
 const eById=new Map(events.map(e=>[e.id,e]));
@@ -139,6 +141,7 @@ el("fromDate").change("2026-11-01");
 for(const style of ["Metal","Punk","Hardcore","Country","Americana","Country & Americana"]){
   clickStyle(style);
   const expected=Array.from(events.filter(e=>e.startsAt.slice(0,10)>="2026-11-01"&&(e.musicStyles||[]).includes(style)),e=>e.id).sort();
+  for (let i=60; i<expected.length; i+=60) el("showMore").click();
   assert.deepEqual(renderedIds(),expected,"Chronological feed respects "+style+" filter");
   views.find(v=>v.dataset.view==="places").click();
   // Highlight/compact previews show at most six one-off events per place;
@@ -253,4 +256,17 @@ assert.equal(el("fromDate").value,"2026-10-18","Clear includes the active start 
 el("jumpToday").click();
 assert.equal(el("fromDate").value,"2026-10-18","Today button restores initial date");
 assert.equal(views.find(v=>v.dataset.view==="dates").attrs["aria-pressed"],"true");
-console.log("PASS — music filters, date-first default, month, Places, free/saved, exclusions, and ICS exports.");
+
+
+el("clearFilters").click();
+el("eventType").change("Karaoke");
+assert(renderedIds().includes("fixture-weekly-karaoke-0"),"Karaoke is findable by event type");
+assert(!renderedIds().includes("fixture-country-concert"));
+assert.match(el("activeFilters").innerHTML,/Karaoke/);
+clickStyle("Country");
+assert(!renderedIds().includes("fixture-weekly-karaoke-0"));
+assert(!renderedIds().includes("fixture-country-concert"));
+el("clearFilters").click();
+assert.equal(el("eventType").value,"");
+
+console.log("PASS — music and event-type filters, dates, Places, free/saved, exclusions and exports.");

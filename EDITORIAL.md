@@ -77,3 +77,9 @@ The calendar is the product: people should be able to find something worth atten
 ## Proactive genre and venue expansion (November 2026)
 
 SHOWS is **music first, not genre-exclusive**. Do not require the owner to initiate each new coverage source. Every source audit should identify missing music styles, missing independent rooms and event-specific poster gaps, and prepare reviewable source/adapter improvements. The six original music sources in the registry (The 1905, Jack London Revue, The Goodfoot, Alberta Street Pub, Alberta Rose Theatre and Keys Lounge) are all full-priority research targets. The Thesis is a separate original hip-hop promoter, not a venue. Source-scouting uses original sites and produces a rolling research PR; collectors must not turn leads into events without verified original event identity, dates, venue, times and source rights. Existing underground venues retain full priority. Style classification relies on event-specific original claims and may remain unknown; never fabricate a genre from a venue stereotype. Any independent genre can be worthy of inclusion, regardless of popularity or aesthetic.
+
+## Discovery tag coverage
+
+Every public listing should be findable by a specific interest. For music, research the billed artists’ genres even when the format is already known. For other events, use a specific activity such as karaoke, a market or a workshop. Keep incomplete listings public while collecting evidence. Venue, date, a general Music label and an unknown classification each leave the interest research open.
+
+Each discovery run includes a tag coverage report with two overlapping queues, sorted by the next Portland date. One identifies listings missing a specific interest, the other identifies confirmed music still needing genre evidence. The report groups repeated venue and bill titles and retains the number of dated listings. Record which performer supports a genre on mixed bills.

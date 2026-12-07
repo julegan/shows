@@ -51,6 +51,7 @@ function start(address, useNativeShare = true) {
     }, navigator,localStorage:{getItem(){return null;},setItem(){}},
     URL,Intl,Date,setTimeout(){},HTMLImageElement:class{}
   };
+  vm.runInNewContext(fs.readFileSync("listing-tags.js","utf8"),context);
   vm.runInNewContext(app,context);
   return {location,nodes,shares,copies,dialog:node("eventDialog"),body,styles,restores};
 }
