@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {append,summarize}=require('../scripts/performance-history');
+const snap=(n,v)=>({runId:String(n),samples:['chromium','webkit','firefox'].map(browser=>({browser,readyMs:v,filterOpenMs:v,eventScriptBytes:v,domNodes:v,domContentLoadedMs:v}))});
+let h=[];for(let i=0;i<7;i++)h=append(h,snap(i,200));
+h=append(h,snap(7,400));assert(!summarize(h).some(r=>r.sustained));
+h=append(h,snap(8,400));h=append(h,snap(9,400));assert(summarize(h).find(r=>r.metric==='readyMs').sustained);
+assert(!summarize(h).find(r=>r.metric==='eventScriptBytes').sustained);
+assert.equal(append(h,snap(9,400)).length,10);
+assert.throws(()=>append(h,{runId:'x',samples:[]}));
+for(let i=10;i<110;i++)h=append(h,snap(i,200));assert.equal(h.length,90);
+console.log('Performance history fixtures passed');
