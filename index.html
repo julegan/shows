@@ -33,6 +33,8 @@
       <section class="preview-filters" aria-label="Find events">
         <label class="preview-date" for="fromDate" id="fromDateLabel">From date
           <span class="preview-date-field"><span class="preview-date-display" id="fromDateDisplay" aria-hidden="true">Select date</span><input type="date" id="fromDate"></span></label>
+        <label for="eventType">Event type
+          <select id="eventType"><option value="">All event types</option></select></label>
         <label for="neighborhood">Neighborhood
           <select id="neighborhood"><option value="">All neighborhoods</option></select></label>
       </section>
@@ -99,6 +101,7 @@
     <button id="feedbackDone" type="button" hidden>Done</button>
   </dialog>
   <dialog id="eventDialog" class="preview-dialog" aria-labelledby="dialogTitle"><div id="dialogContent"></div></dialog>
+  <script src="./listing-tags.js?v=1"></script>
   <script src="./program.js"></script>
   <script src="./places.js"></script>
   <script src="./events.js"></script>

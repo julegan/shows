@@ -6,6 +6,8 @@
 const verifiedPrograms=require("./verified-programs");
 const STYLES=[
  {label:"Post-punk", rx:/\bpost[\s-]?punk\b/i},
+ {label:"Emo",rx:/\bemo (?:music|show|night|punk)\b/i},
+ {label:"Singer-songwriter",rx:/\bsinger[ -]songwriter\b/i},
  {label:"Hardcore", rx:/\bhardcore(?:\s+punk)?\b/i},
  {label:"Goth & darkwave", rx:/\b(?:goth(?:ic)?|darkwave|coldwave)\b/i},
  {label:"Industrial & EBM",rx:/\b(?:industrial\s+(?:music|DJ|night|dance|techno)|EBM|electronic body music)\b/i},
