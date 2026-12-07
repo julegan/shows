@@ -1,6 +1,6 @@
 const {test,expect}=require('@playwright/test');
 const {day,events,dataset}=require('./fixtures/visual-calendar.cjs');
-for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
+for(const viewport of [{width:320,height:568},{width:390,height:844},{width:430,height:932},{width:768,height:1024},{width:1280,height:800},{width:1440,height:900}]){
  test('visual review '+viewport.width,async({page},info)=>{
   await page.setViewportSize(viewport);
   await page.clock.setFixedTime(new Date(day+'T12:00:00-08:00'));
