@@ -17,14 +17,14 @@ jobs:
   browser:
     # Pin a runner supported by the pinned Playwright release.
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - name: Run browser checks and compare approved visual references
         env:
           SHOWS_VISUAL_COMPARE: ${{ hashFiles('tests/browser/visual-review.spec.js-snapshots/*.png') != '' && '1' || '0' }}
@@ -32,7 +32,7 @@ jobs:
           set -euo pipefail
           if [ "$SHOWS_VISUAL_COMPARE" = 1 ]; then
             count=$(find tests/browser/visual-review.spec.js-snapshots -maxdepth 1 -name '*.png' | wc -l)
-            test "$count" -eq 10 || { echo 'Expected ten approved reference PNGs'; exit 1; }
+            test "$count" -eq 60 || { echo 'Expected sixty approved reference PNGs'; exit 1; }
           fi
           npx playwright test --config playwright.config.cjs --update-snapshots=none
       - name: Prepare candidate visual references
