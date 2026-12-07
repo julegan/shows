@@ -26,3 +26,7 @@ Portland is the proving ground for shared adapters, regional source configuratio
 ## Tracking
 
 [Product success measures](PRODUCT.md#success-measures) define what to report. Use the canonical Actions reports and merged code/data for current status; historic source reviews are evidence, not the current backlog. Link issue and PR numbers as work is proposed or completed.
+
+## Cross-cutting: operational independence and quality
+
+Alongside classification and source resilience, inventory existing browser and deployment checks, close high-impact gaps, and establish repeatable scheduled UI/UX, accessibility and regression diagnostics. Route reproducible findings to deduplicated issues and reviewed fixes. Track routine AI/human intervention and progressively automate recurring work. Preserve human approval for design and policy decisions. Prioritize based on observed failures and maintenance burden rather than building a separate testing platform prematurely.

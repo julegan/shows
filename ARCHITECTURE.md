@@ -39,3 +39,7 @@ Routine collection, validation, anomaly detection and supported enrichment belon
 ## Related guidance
 
 [Product](PRODUCT.md) · [Roadmap](ROADMAP.md) · [Editorial](EDITORIAL.md) · [Discovery operations](discovery/README.md) · [Contributor rules](AGENTS.md)
+
+## Target: continuous product quality and operational independence
+
+Prefer deterministic scheduled and PR-triggered checks for repeatable operations. Extend existing tests rather than duplicate them. Cover critical browser journeys (date, genre/activity filters, search, Places, event details, sharing), mobile focus and scrolling, sticky navigation, visual regressions, accessibility, performance and canonical/deployed consistency. Use representative viewport sizes and stable fixtures; distinguish external availability failures from code regressions. Retain actionable diagnostics, screenshots where appropriate, and reproducible steps. Deduplicate findings against existing issues; propose tested fixes through reviewed PRs. AI-assisted investigation and exploratory UX review should focus on novel failures and design questions, not routine execution. Never auto-merge code or weaken tests to hide failures. Evaluate recurring AI work for conversion into durable software capabilities. These are target capabilities, not claims that all checks exist today.
