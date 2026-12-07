@@ -1,12 +1,12 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-07T01:30:52.694Z; Portland date: 2026-12-06. This workflow does not publish images.
+Generated 2026-12-07T04:43:16.084Z; Portland date: 2026-12-06. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **237**
-- Already have image references: **198**
+- Upcoming music listings: **240**
+- Already have image references: **201**
 - Missing artwork: **39**
 - Missing listings with supported individual source pages: **9**
 - Missing listings needing another source or individual permalink: **30**
@@ -14,7 +14,7 @@ Image URLs must be reviewed for event identity, attribution, suitability and usa
 - Near-term events: **36**; eligible source pages: **11**
 - Near-term eligible source rechecks this run: **11** of **11** (never truncated by the backlog budget)
 - Missing music artwork beyond tomorrow: **3** in coming week, **6** beyond
-- Rotating older-art batch: **0** of **0** (requested 110; backlog budget 200; total requests include all eligible today/tomorrow)
+- Rotating older-art batch: **0** of **0** (requested 114; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
 - Total original event-page requests attempted: **20**; artwork proposed: **0**; other responses: **11**
 
@@ -65,8 +65,9 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 - SOURCE_TITLE_TOKEN_MATCH: 9
 - HTTP_404: 8
-- NO_EVENT_IMAGE: 2
 - SOURCE_STATUS_REVIEW: 1
+- NO_EVENT_IMAGE: 1
+- FETCH_ERROR: 1
 
 ## Missing music artwork by venue
 
@@ -95,7 +96,7 @@ No new verified images proposed in this batch. The action completed successfully
 - You, The Audience • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/you-the-audience-tba-tba
 - Henry Ivie-Gardner • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
 - Etta Dean • TBA • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/etta-dean-tba-tba
-- Tito Padrino • 61TO16 • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/tito-padrino-61to16-tba
+- Tito Padrino • 61TO16 • TBA (No Fun) — FETCH_ERROR — https://www.nofunportland.com/events/tito-padrino-61to16-tba
 - Jake Soffer • Jarrett Tetsuo Domen • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/jake-soffer-jarrett-tetsuo-domen-tba
 - BLISTER • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/blister-tba-tba
 
