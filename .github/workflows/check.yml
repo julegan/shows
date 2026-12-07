@@ -14,7 +14,9 @@ jobs:
         with:
           node-version: '22'
       - name: Validate source health history
-        run: node tests/source-health-history.js
+        run: |
+          node tests/source-health-history.js
+          node tests/source-health-incidents.js
       - name: Check JavaScript syntax
         run: |
           node --check app.js
