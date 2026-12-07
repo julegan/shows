@@ -22,13 +22,25 @@ for(const viewport of [{width:320,height:568},{width:390,height:844},{width:430,
   await capture('dates');
   if(!await page.locator('#filterPanel').isVisible())await page.locator('#filterToggle').click();
   await capture('filters');
-  await page.locator('#results [data-event]').first().click();
+  // Exercise a music event: SHOWS is music-first and the synthetic first card is a market.
+  const musicCard=page.locator('#results [data-event]').filter({hasText:'Punk showcase'}).first();
+  await expect(musicCard).toBeVisible();
+  await musicCard.click();
   await expect(page.locator('#eventDialog')).toBeVisible();
   await capture('event');
   await page.keyboard.press('Escape');
+  await expect(page.locator('#eventDialog')).not.toBeVisible();
+
+  // Capture Places and Month as actual browsing views, not screens obscured by open filters.
+  await page.locator('#filterToggle').click();
+  await expect(page.locator('#filterPanel')).toBeHidden();
   await page.locator('[data-view="places"]').click();
+  await expect(page.locator('#venueJump')).toBeVisible();
+  await expect(page.locator('#venueJump')).toBeInViewport();
   await capture('places');
   await page.locator('[data-view="month"]').click();
+  await expect(page.locator('#monthControls')).toBeVisible();
+  await expect(page.locator('#monthControls')).toBeInViewport();
   await capture('month');
  });
 }
