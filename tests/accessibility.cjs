@@ -65,7 +65,11 @@ async function showsViews(browser,viewport){
   assert.equal(await page.locator(".shows-month-grid").count(),0,"Month overview should not load by default");
   assert(!(/mobile-first experiment|compare these two working layouts/i).test(await page.locator("body").innerText()),"No test copy in released homepage");
   errors.push(...await audit(page,"SHOWS date-first "+viewport.width));
-  await page.locator("#filterToggle").click();
+  await page.locator("#filterToggle").focus();
+  await page.keyboard.press("Enter");
+  assert.equal(await page.evaluate(()=>document.activeElement.id),"filterToggle","Opening Filters preserves keyboard focus");
+  await page.keyboard.press("Tab");
+  assert.equal(await page.evaluate(()=>document.activeElement.id),"fromDate","The date field remains first in the panel tab order");
   await page.locator("#searchToggle").click();
   assert(await page.locator("#search").evaluate(el=>el===document.activeElement),"Search receives focus on opening");
   // Exercise the approved source URL independently of third-party hotlink or expiry behavior.
