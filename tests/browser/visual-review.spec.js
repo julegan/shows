@@ -1,10 +1,5 @@
 const {test,expect}=require('@playwright/test');
-const fs=require('node:fs');
-const vm=require('node:vm');
-const sandbox={window:{}};
-vm.runInNewContext(fs.readFileSync('events.js','utf8'),sandbox);
-const dates=sandbox.window.SHOWS_EVENTS.map(e=>e.startsAt.slice(0,10)).sort();
-const day=dates[Math.floor(dates.length/2)];
+const {day,events,dataset}=require('./fixtures/visual-calendar.cjs');
 for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
  test('visual review '+viewport.width,async({page},info)=>{
   await page.setViewportSize(viewport);
@@ -12,14 +7,17 @@ for(const viewport of [{width:390,height:844},{width:1440,height:900}]){
   await page.route('**/*',route=>{
    const u=new URL(route.request().url());
    if(u.origin!=='http://127.0.0.1:8000')return route.abort();
+   if(u.pathname==='/events.js')return route.fulfill({contentType:'application/javascript',body:'window.SHOWS_DATASET='+JSON.stringify(dataset)+';window.SHOWS_EVENTS='+JSON.stringify(events)+';'});
    return route.continue();
   });
   await page.goto('http://127.0.0.1:8000/');
+  await expect(page.locator('#results')).toContainText('Punk showcase');
   await expect(page.locator('#results [data-event]').first()).toBeVisible();
   await page.evaluate(()=>document.fonts.ready);
   const capture=async name=>{
    const image=await page.screenshot({animations:'disabled',caret:'hide',mask:[page.locator('#results img')]});
    await info.attach(viewport.width+'-'+name,{body:image,contentType:'image/png'});
+   if(process.env.SHOWS_VISUAL_COMPARE==='1')await expect(page).toHaveScreenshot(viewport.width+'-'+name+'.png',{animations:'disabled',caret:'hide',maxDiffPixelRatio:0.001,mask:[page.locator('#results img')]});
   };
   await capture('dates');
   if(!await page.locator('#filterPanel').isVisible())await page.locator('#filterToggle').click();
