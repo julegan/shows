@@ -22,6 +22,10 @@ function coverage(records, from, through) {
   }
   return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle};
 }
+function metrics(c,from) {
+  const confirmedMusic=c.withStyle+c.needStyle.length;
+  return {from,listings:c.listings,withInterest:c.withInterest,missingInterest:c.missing.length,withStyle:c.withStyle,confirmedMusic,missingMusicGenre:c.needStyle.length};
+}
 function report(c, from) {
   const lines = ["# SHOWS discovery tag coverage", "",
     "Portland dates from "+from+". "+c.withInterest+" of "+c.listings+" listings have a specific event type or a music style.",
@@ -43,8 +47,10 @@ function report(c, from) {
   return lines.join("\n");
 }
 if (require.main === module) {
-  const from = process.argv[2] || pacificDay();
+  const args=process.argv.slice(2).filter(a=>a!=="--json");
+  const from = args[0] || pacificDay();
   const data = parseFile(fs.readFileSync(path.resolve(__dirname,"../events.js"),"utf8"));
-  process.stdout.write(report(coverage(data.events,from,process.argv[3]),from)+"\n");
+  const c=coverage(data.events,from,args[1]);
+  process.stdout.write((process.argv.includes("--json")?JSON.stringify(metrics(c,from),null,2):report(c,from))+"\n");
 }
-module.exports = {coverage};
+module.exports = {coverage,metrics};
