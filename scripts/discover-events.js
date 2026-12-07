@@ -618,6 +618,7 @@ async function run(opts={}){
    console.log(src.id+": "+items.length+" source items examined");
   }catch(e){errors.push({source:src.id,error:String(e.message||e)});sourceRuns.push({id:src.id,status:"failed",examined:0});console.error(src.id+": "+String(e.message||e));}
  }
+ if(opts.write!==false && process.env.GITHUB_RUN_ID)fs.writeFileSync(path.join(root,"discovery/source-health-current.json"),JSON.stringify({runId:process.env.GITHUB_RUN_ID,observedAt:now.toISOString(),sources:sourceRuns},null,2)+"\n");
  if(errors.length===sources.length)throw Error("Every source failed; no silent success");
  const changes=detectPublishedChanges(parsed.events,found,{today:localDay(now)});
  // An already-published bill can change even when there are no *new* bills.

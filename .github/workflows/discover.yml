@@ -10,6 +10,8 @@ on:
     paths:
       - '.github/workflows/discover.yml'
       - 'scripts/discover-events.js'
+      - 'scripts/source-health-history.js'
+      - 'tests/source-health-history.js'
       - 'scripts/source-change-review.js'
       - 'scripts/verified-corrections.js'
       - 'scripts/treetix-coverage.js'
@@ -36,6 +38,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: read
 concurrency:
   group: shows-refresh
   cancel-in-progress: false
@@ -81,6 +84,30 @@ jobs:
         env:
           COFFIN_VENUEPILOT_APP_ID: ${{ secrets.COFFIN_VENUEPILOT_APP_ID }}
         run: node scripts/discover-events.js
+      - name: Restore previous source health history and record current observation
+        if: always() && hashFiles('discovery/source-health-current.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          node tests/source-health-history.js
+          mkdir -p /tmp/shows-health
+          # Artifacts exist even when later discovery or publication steps fail.
+          prior="$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?name=shows-source-health&per_page=100" --jq '.artifacts[] | select(.expired == false) | .workflow_run.id' | sed -n '1p')"
+          if [ -n "$prior" ]; then
+            gh run download "$prior" --name shows-source-health --dir /tmp/shows-health
+          fi
+          node scripts/source-health-history.js /tmp/shows-health/source-health-history.json discovery/source-health-current.json /tmp/shows-health/next.json >> "$GITHUB_STEP_SUMMARY"
+          mv /tmp/shows-health/next.json /tmp/shows-health/source-health-history.json
+      - name: Retain rolling source health history
+        if: always() && hashFiles('discovery/source-health-current.json') != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: shows-source-health
+          path: /tmp/shows-health/source-health-history.json
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: error
       - name: Collect original underground-show leads (review-only)
         run: node scripts/doomtown-leads.js
       - name: Collect PDX//SUBVERT original punk and metal show leads (research-only)
