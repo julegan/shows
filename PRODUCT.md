@@ -1,0 +1,36 @@
+# SHOWS product direction
+
+Status: living product guidance. Portland is the first operating region, not the intended limit of the product.
+
+## Purpose
+
+Help people discover something worth attending in their local music and independent culture scene, understand what is known about it, and put it on their own calendar. SHOWS is music-first, not genre-exclusive; underground and independent communities are core strengths. It is not a generic city events directory.
+
+## Principles
+
+- **Coverage is a continuing responsibility.** Venues, promoters, publishing channels and communities change; discover new sources, detect degradation, repair integrations and retire obsolete sources with evidence. A successful fetch is not proof of complete coverage.
+- **Collect first, classify second.** Include eligible source-listed events even when metadata is incomplete. Research every music event for evidence-supported genre tags and every non-music event for specific activity tags. Unknowns remain visible in the default feed; do not invent classifications.
+- **Local discovery, inclusive default.** Make it easy to browse by date, venue, genre or activity without prescribing individual taste. Venue preferences are a research opportunity, not a requirement or reason to suppress venues globally.
+- **Evidence before convenience.** Prioritize relevant scenes and original sources even when a source is difficult to integrate. Preserve provenance, identity, uncertainty and artwork rights; respect access restrictions.
+- **Accessible, account-free, useful.** Maintain accessible controls, mobile and desktop usability, and calendar sharing/export. Avoid user accounts, attendance/social features and intentional collection of personal information. Keep personal preferences on-device if approved.
+- **Design locally, architect for expansion.** Build a repeatable regional coverage system with shared schema, taxonomy, source lifecycle, validation and UI. Do not make the cost of maintaining each new city proportional to manual effort. Portland remains the operating scope until another regional boundary is explicitly approved.
+- **Sustainable operations.** Prefer deterministic automation and reusable source adapters. AI-assisted research helps discover, reconcile and repair sources, but the project must remain understandable and operable without any single AI provider or maintainer.
+
+## Scope and non-goals
+
+See [EDITORIAL.md](EDITORIAL.md) for precise inclusion, evidence and publication policy. SHOWS currently includes music of all genres and a selective layer of independent culture. Routine farmers markets and venue closure notices are explicit exclusions. It is not an endorsement of venues or events, a ticket seller, a social network, or a guarantee of complete or current listings. Do not expand the active geographic scope or introduce a multi-city UI without a product decision.
+
+## Success measures
+
+Measure within a defined region and future date window; report denominators and changes in the population. Counts alone are not evidence of coverage.
+
+| Measure | Definition / direction |
+| --- | --- |
+| Classification | Eligible upcoming events with a specific interest tag; target 100%. Track confirmed music with at least one evidenced genre separately; target 100%. Track unresolved event types and known music without genre. |
+| Source coverage | Verified dated listings against original source rosters where measurable; report uncovered venues, gaps and holds, not merely number of adapters. |
+| Freshness | Time between verifiable source announcement/change and discovery or approved publication, where source timestamps exist. |
+| Resilience | Time to detect changed or failing sources and recover or establish replacements; track silent/empty responses and unresolved anomalies. |
+| Maintenance cost | Manual research, review and repair effort per region and per run; seek fewer routine interventions without reducing integrity. |
+| Usability | People can find events by relevant interests and venue, reach the original source, and export dates; test accessibility and collect real feedback. |
+
+Only classification has an explicit numeric target at present. Other measures are proposed operational metrics; establish baselines before setting thresholds. See [ROADMAP.md](ROADMAP.md) for priorities and [ARCHITECTURE.md](ARCHITECTURE.md) for implementation boundaries.
