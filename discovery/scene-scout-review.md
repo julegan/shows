@@ -1,10 +1,10 @@
-# Portland music & independent culture source scout — 2026-12-04
+# Portland music & independent culture source scout — 2026-12-06
 
 **Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.
 
 This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**30 source pages attempted; 4 inaccessible/changed; 8 newly discovered links; 199 total recorded research leads.**
+**29 source pages attempted; 5 inaccessible/changed; 1 newly discovered links; 200 total recorded research leads.**
 
 ## Source health
 
@@ -17,7 +17,7 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 | NoPo Creatives Arts Market | Read-only check succeeded | 1 |
 | PDX Moon Market | Read-only check succeeded | 0 |
 | Portland Flea | Read-only check succeeded | 1 |
-| Portland Indie Book & Art Fair vendor directory | Read-only check succeeded | 1 |
+| Portland Indie Book & Art Fair vendor directory | Error — Seed source exceeded size cap | 0 |
 | Woodland Shrine maker event appearances | Read-only check succeeded | 3 |
 | Portland holiday markets index | Read-only check succeeded | 0 |
 | Portland Monthly's holiday market guide | Read-only check succeeded | 0 |
@@ -37,7 +37,6 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 | Wilfs Restaurant & Jazz Bar original entertainment calendar | Read-only check succeeded | 8 |
 | The Coffin Club — official source watch | Read-only check succeeded | 0 |
 | High Limit Room — official source watch | Read-only check succeeded | 0 |
-| Doug Fir Lounge — official source watch | Read-only check succeeded | 20 |
 | Moda Center — official source watch | Error — Seed source returned non-HTML or HTTP 404 | 0 |
 | Shanghai Tunnel — official source watch | Read-only check succeeded | 13 |
 
@@ -45,18 +44,11 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| registry-doug-fir | [MORE INFO](https://dougfirlounge.com/event/blitzen-trapper-2/doug-fir/portland-oregon/) | possible-event-or-market-link | able="false">BUY TICKETS MORE INFO <div class="bottomSection " |
-| registry-doug-fir | [MORE INFO](https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/) | possible-event-or-market-link | able="false">BUY TICKETS MORE INFO <div class="bottomSection " |
-| registry-doug-fir | [MORE INFO](https://dougfirlounge.com/event/brant-bjork/doug-fir/portland-oregon/) | possible-event-or-market-link | able="false">BUY TICKETS MORE INFO <div class="bottomSection " |
-| registry-doug-fir | [MORE INFO](https://dougfirlounge.com/event/ciaran/doug-fir/portland-oregon/) | possible-event-or-market-link | able="false">BUY TICKETS MORE INFO <div class="bottomSection " |
-| registry-doug-fir | [MORE INFO](https://dougfirlounge.com/event/fat-dog/doug-fir/portland-oregon/) | possible-event-or-market-link | able="false">BUY TICKETS MORE INFO <div class="bottomSection " |
-| registry-doug-fir | [MORE INFO](https://dougfirlounge.com/event/horse-feathers-2/doug-fir/portland-oregon/) | possible-event-or-market-link | icket/p/84355750/horse-feathers-portland-doug-fir?partner_id=100">BUY TICKETS MORE INFO <!-- end event |
-| registry-doug-fir | [MORE INFO](https://dougfirlounge.com/event/horse-feathers/doug-fir/portland-oregon/) | possible-event-or-market-link | icket/p/32086249/horse-feathers-portland-doug-fir?partner_id=100">BUY TICKETS MORE INFO <!-- end event |
-| registry-shanghai-tunnel | [holiday wubz w domenique dj habibti and cosmic cowgirl at stb tickets 2005925785021](https://www.eventbrite.com/e/holiday-wubz-w-domenique-dj-habibti-and-cosmic-cowgirl-at-stb-tickets-2005925785021?aff=ebdsoporgprofile) | possible-event-or-market-link | 08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)"> <section style="--EventCardDetailsPadding:8px 8px 16px 1 |
+| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/81619764/dare-and-derrierenightfall-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | -sm-3--> Buy Tickets |
 
 ## First-party venue connection watches
 
-**5** additional official pages for unconnected preferred or scene venues were inspected; some are already included in the curated scout seeds. **9** active venues still lack an original URL in the registry. Neither count proves there are any or no future shows.
+**4** additional official pages for unconnected preferred or scene venues were inspected; some are already included in the curated scout seeds. **9** active venues still lack an original URL in the registry. Neither count proves there are any or no future shows.
 
 | Venue | Registry status | Next step |
 | --- | --- | --- |
