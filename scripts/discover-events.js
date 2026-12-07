@@ -38,6 +38,7 @@ const {classifyEvent}=require("./event-classification");
 const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
+const {errorCode}=require("./source-diagnostics");
 const {detectPublishedChanges,renderChangeReview}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
@@ -616,7 +617,7 @@ async function run(opts={}){
     found.push(record.event?record:{...record,sourceId:src.id});
    }
    console.log(src.id+": "+items.length+" source items examined");
-  }catch(e){errors.push({source:src.id,error:String(e.message||e)});sourceRuns.push({id:src.id,status:"failed",examined:0});console.error(src.id+": "+String(e.message||e));}
+  }catch(e){errors.push({source:src.id,error:String(e.message||e)});sourceRuns.push({id:src.id,status:"failed",examined:0,errorCode:errorCode(e.message||e)});console.error(src.id+": "+String(e.message||e));}
  }
  if(opts.write!==false && process.env.GITHUB_RUN_ID)fs.writeFileSync(path.join(root,"discovery/source-health-current.json"),JSON.stringify({runId:process.env.GITHUB_RUN_ID,observedAt:now.toISOString(),sources:sourceRuns},null,2)+"\n");
  if(errors.length===sources.length)throw Error("Every source failed; no silent success");
