@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
-      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright install --with-deps chromium webkit firefox
       - name: Run browser checks and compare approved visual references
         env:
           SHOWS_VISUAL_COMPARE: ${{ hashFiles('tests/browser/visual-review.spec.js-snapshots/*.png') != '' && '1' || '0' }}
