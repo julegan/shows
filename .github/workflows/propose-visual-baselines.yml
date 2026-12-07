@@ -1,0 +1,32 @@
+name: Propose SHOWS visual baseline references
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/propose-visual-baselines.yml'
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Successful manual main-branch browser regression run ID, reviewed before import'
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  propose:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_ID: ${{ github.event_name == 'push' && '47773207949' || inputs.run_id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: true
+      - name: Verify reviewed artifact and create a review-only PR
+        run: bash scripts/propose-visual-baselines.sh
