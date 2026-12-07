@@ -25,7 +25,35 @@ jobs:
       - run: npm install --no-save --package-lock=false @playwright/test@1.56.1
       - run: npx playwright install --with-deps chromium
       - id: smoke
+        env:
+          SHOWS_LIVE_DATASET_OUT: /tmp/shows-live-dataset.json
         run: npx playwright test --config playwright.live.config.cjs
+      - name: Report deployed dataset observation
+        if: always()
+        run: |
+          echo "## Deployed SHOWS dataset" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f /tmp/shows-live-dataset.json ]; then
+            node - <<'NODE'
+          const m=require('/tmp/shows-live-dataset.json');
+          console.log('Snapshot comparison: '+m.status);
+          if(m.status!=='unknown')console.log('Cache version matches loaded bytes: '+m.assetVersionMatches);
+          if(m.status==='different'||m.assetVersionMatches===false)console.log('::warning::SHOWS dataset differs or cache version is inconsistent; investigate deployment timing.');
+          if(m.status==='unknown')console.log('::warning::SHOWS dataset freshness unknown.');
+          const fs=require('node:fs');
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'Snapshot comparison: **'+m.status+'**. '+(m.status==='unknown'?m.reason:'Cache version matches loaded bytes: '+m.assetVersionMatches)+'. A different snapshot may reflect normal deployment lag.\n');
+          NODE
+          else
+            echo "Unknown — browser did not reach dataset measurement." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Retain live dataset observation
+        if: always() && !cancelled()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: shows-live-dataset
+          path: /tmp/shows-live-dataset.json
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: ignore
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         if: always()
         with:
