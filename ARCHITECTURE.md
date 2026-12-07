@@ -1,0 +1,41 @@
+# SHOWS architecture and sustainability
+
+This document distinguishes current implementation from target architecture. It does not authorize changes to production data, trust policies, geographic scope or deployment.
+
+## Current system
+
+- [julegan/shows](https://github.com/julegan/shows) is canonical for UI, approved event data, source registries, adapters and policy. Browser UI is static HTML/CSS/JavaScript; `events.js` is the published data snapshot. `program.js` and `listing-tags.js` prepare editorial and classification evidence for browsing.
+- `discovery/venues.json` identifies venues and editorial priority groups; `discovery/sources.json` identifies source integrations. A venue, promoter, publisher and source URL are distinct concepts. A registered venue is not proof of active coverage.
+- [Daily discovery](.github/workflows/discover.yml) collects eligible records, artwork and reports; the canonical tag coverage report is generated from prepared records. Source scouting is review-only. See [discovery/README.md](discovery/README.md) for operations.
+- [Trusted publication policy](discovery/trusted-sources.json) permits only independently verified append-only records from explicitly authorized sources, subject to validation and bounds. Everything outside that lane is review-only. Code, configuration, trust changes, corrections and removals require owner review.
+- [Portfolio sync](https://github.com/julegan/portfolio/blob/main/.github/workflows/sync-shows.yml) deploys the approved canonical dataset through its own narrow trusted-additive check or rolling review PR. UI and classification-code changes must be coordinated separately; sync is not a general code deployment. The live site is https://julieowens.me/projects/shows/.
+- ChatGPT's scheduled coverage expansion researches gaps and proposes reviewable changes. It is not a GitHub Action or required runtime dependency. Its instructions should refer to these repository documents.
+
+## Target: continuous source lifecycle
+
+Current per-run health and discrepancy reports provide a starting point, not a persistent historical health system. Evolve existing registries and reports rather than inventing a second source database.
+
+1. **Discover:** continually find new venues, promoters, original ticket/artist sites and community publishers; observe migration to social-first channels. Register leads separately from approved sources.
+2. **Verify:** establish identity, geographic scope, rights/access, event-specific evidence and source quality. Prefer authorized feeds, exports and public first-party pages. Do not bypass blocked pages or use unofficial restricted APIs.
+3. **Connect:** use reusable adapters with deterministic fixtures, explicit coverage limits and clear failure modes; review new configurations and trust assignments.
+4. **Monitor:** record last attempted and successful check, last verified event, result counts, holds, parse/schema errors, coverage horizon, and changes relative to previous runs. Distinguish reachable-empty, unexpectedly empty, blocked, degraded and unverified. A 200 response alone is insufficient.
+5. **Investigate and recover:** compare expected cadence and independent evidence; identify renamed/relocated venues, migrated publishers, new ticket providers, changed markup and alternate first-party sources. Propose repairs with tests and source evidence.
+6. **Retire:** verify closure, permanent migration or obsolescence before disabling collection; retain stable identities, provenance, prior events and reason/date of retirement. Never infer event cancellation from an empty/missing source. All changes to already approved records require review.
+
+Proposed persistent health fields and statuses are design candidates, not an implemented schema. Determine retention, baselines, alert thresholds and ownership through incremental issues. Anomalies should produce actionable evidence and not create repeated empty PRs.
+
+## Target: region-ready architecture
+
+Use Portland to prove the operating model. Separate reusable capabilities (schema, classification, adapter interfaces, deduplication, review gates, health reports, accessibility and UI) from regional configuration (boundary, timezone, venues, promoters, regional publishers, local priorities and source credentials). Keep venue IDs stable and design for collisions across regions; do not conflate similarly named venues. Use region-local dates and timezones, not a global assumption that every event is Pacific time. Keep editorial inclusion and source eligibility separate from technical integration status.
+
+Future region onboarding should have explicit boundary/timezone configuration, local source discovery and validation, baseline coverage, health monitoring, and an owner-reviewed launch gate. Do not generalize current code prematurely or start importing another region until approved.
+
+## Classification and maintenance
+
+Apply verified genre evidence at event level, including mixed bills with performer-specific provenance. Normalize to shared taxonomy; use a specific activity for non-music. Treat unknowns as research work, not an exclusion. Prioritize repeatable source metadata extraction, verified recurring-program/artist evidence, and exception queues. Never use venue reputation as a substitute for genre evidence.
+
+Routine collection, validation, anomaly detection and supported enrichment belong in GitHub Actions; assisted investigation handles ambiguous cases and proposes changes. Preserve fail-closed behavior, stable event IDs, deterministic tests, data review and the narrow trusted lane. Keep secrets out of registries and public issues.
+
+## Related guidance
+
+[Product](PRODUCT.md) · [Roadmap](ROADMAP.md) · [Editorial](EDITORIAL.md) · [Discovery operations](discovery/README.md) · [Contributor rules](AGENTS.md)
