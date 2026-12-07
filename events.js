@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-06",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 1961,
+  "totalOccurrences": 1962,
   "addedOccurrences": 1,
-  "batchId": "trusted-original-2026-12-06",
-  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
+  "batchId": "auto-discovery-2026-12-06-110",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -252,6 +252,10 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-04-103",
       "addedOccurrences": 51
+    },
+    {
+      "batchId": "trusted-original-2026-12-06",
+      "addedOccurrences": 1
     },
     {
       "batchId": "trusted-original-2026-12-06",
@@ -72795,6 +72799,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "45-east",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-nova-pdx-2027-01-23-3f2916f03867",
+    "title": "OREGON FIGHT NIGHT 2027 - MUAY THAI",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Nova PDX",
+    "address": "722 E Burnside St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Nova homepage card displays a time; whether doors or performance needs editorial confirmation Nova original event calendar has this dated listing and original ticket link; format and genres need classification.",
+    "source": "Nova PDX",
+    "url": "https://tixr.com/e/217646",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-06",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Nova PDX",
+        "url": "https://tixr.com/e/217646",
+        "kind": "organizer",
+        "checkedAt": "2026-12-06",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.prod.website-files.com/61e6fdab63acd785c481dbcf/6b16079ce3909dca9610c963_abfb5aa6-d9d6-44c9-b516-111338881d18.webp",
+      "sourceUrl": "https://www.novapdxevents.com/event-calendar",
+      "origin": "official-event-page",
+      "credit": "Nova PDX official calendar artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-06",
+    "discovery": {
+      "sourceId": "nova-pdx",
       "method": "primary-source-collection"
     }
   },
