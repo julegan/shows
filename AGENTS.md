@@ -1,6 +1,6 @@
 # Working on SHOWS
 
-Julie Owens directs and approves SHOWS. Submit changes through pull requests; never commit assistant changes directly to main or merge a PR on her behalf. The narrowly scoped trusted-data bot exception is defined in [EDITORIAL.md](EDITORIAL.md) and [discovery/trusted-sources.json](discovery/trusted-sources.json); it does not authorize assistant writes to main or unreviewed code, configuration or trust changes.
+Julie directs and approves SHOWS. Submit changes through pull requests; never commit assistant changes directly to main or merge a PR on her behalf. The narrowly scoped trusted-data bot exception is defined in [EDITORIAL.md](EDITORIAL.md) and [discovery/trusted-sources.json](discovery/trusted-sources.json); it does not authorize assistant writes to main or unreviewed code, configuration or trust changes.
 
 ## Read before changing the project
 
