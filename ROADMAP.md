@@ -34,3 +34,7 @@ Alongside classification and source resilience, inventory existing browser and d
 ### Operational limits and visual review
 
 Source recovery probes currently cover at most five anomalous sources per run with a ten-second timeout per request. Surface evidence of deferred probes or timeout pressure and notify the owner before proposing increases; do not silently raise either limit. Visual review captures representative mobile and desktop states in the existing browser workflow. Establish stable fixtures and owner-approved reference images before enforcing pixel-difference thresholds; changing event content is not itself a visual regression.
+
+### Operational scorecard
+
+Start with weekly rolling 30-day scheduled workflow outcomes and rerun counts in Actions summaries. These are reliability proxies, not an independence percentage. Next instrument actual useful outcomes (accepted events, trusted publication, incident recovery), explicitly attributed intervention where observable, and cross-repository publishing. Do not infer AI/human identity from GitHub author or bot account. Report missing telemetry as unknown. Preserve classification as the highest product priority.
