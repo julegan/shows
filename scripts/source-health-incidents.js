@@ -2,6 +2,7 @@
 const fs=require("node:fs");
 const {execFileSync}=require("node:child_process");
 const {summarize}=require("./source-health-history");
+const {diagnostic}=require("./source-diagnostics");
 const marker=id=>"<!-- shows-source-health:"+id+" -->";
 function plan(history,issues){
  const actions=[];
@@ -19,13 +20,15 @@ function run(history){
  const repo=process.env.GITHUB_REPOSITORY;
  const issues=JSON.parse(gh("api","--paginate","--slurp","repos/"+repo+"/issues?state=open&per_page=100")).flat();
  const url=process.env.GITHUB_SERVER_URL+"/"+repo+"/actions/runs/"+process.env.GITHUB_RUN_ID;
+ const diagnostics=diagnostic(history,JSON.parse(fs.readFileSync("discovery/sources.json","utf8")));
  for(const a of plan(history,issues)){
   const {row}=a;
   if(a.kind==="close"){
    gh("issue","close",String(a.number),"--comment","Two consecutive successful observations without a current anomaly. Fetch recovery only; coverage completeness is not established. "+url);
    continue;
   }
-  const body=[marker(row.id),"Source ID: "+row.id,"Signals: "+a.flags.join("; "),"Latest status: "+row.status,"Examined: "+row.examined,"Same-result streak: "+row.streak,"Prior checked median: "+(row.median??"unknown"),"Run: "+url,"","Investigate the original endpoint, publication changes and authorized alternatives. Do not retire a source or change published events based on this signal alone. Check existing source-specific issues before proposing a repair."].join("\n\n");
+  const d=diagnostics.find(x=>x.id===row.id);
+  const body=[marker(row.id),...(d?["Priority: "+d.priority,"Adapter: "+d.adapter,"Endpoint: "+d.endpoint,"Diagnostic: "+d.diagnosis]:[]),"Source ID: "+row.id,"Signals: "+a.flags.join("; "),"Latest status: "+row.status,"Examined: "+row.examined,"Same-result streak: "+row.streak,"Prior checked median: "+(row.median??"unknown"),"Run: "+url,"","Investigate the original endpoint, publication changes and authorized alternatives. Do not retire a source or change published events based on this signal alone. Check existing source-specific issues before proposing a repair."].join("\n\n");
   if(a.kind==="update")gh("issue","edit",String(a.number),"--body",body);
   else gh("issue","create","--title","[Source health] "+row.id,"--body",body);
  }

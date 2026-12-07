@@ -1,0 +1,15 @@
+"use strict";
+const assert=require("node:assert/strict");
+const {classify,diagnostic,errorCode}=require("../scripts/source-diagnostics");
+assert.match(classify("403","failed"),/do not bypass/);
+assert.match(classify("404","failed"),/replacement/);
+assert.match(classify("503","failed"),/upstream/);
+assert.match(classify("schema","failed"),/adapter/);
+assert.match(classify("","empty"),/Empty/);
+assert.equal(errorCode("HTTP 403 https://example.com/?token=secret"),"403");
+assert.equal(errorCode("secret credential"),"unknown");
+const history=[1,2,3].map(n=>({runId:String(n),sources:[{id:"a",status:"failed",examined:0,errorCode:"404"}]}));
+const result=diagnostic(history,{sources:[{id:"a",url:"https://example.com/events?secret=abc",adapter:"html",priority:"highest"}]});
+assert.equal(result[0].endpoint,"https://example.com/events");
+assert.match(result[0].diagnosis,/replacement/);
+console.log("PASS source diagnostics");

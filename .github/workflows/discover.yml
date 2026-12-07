@@ -12,6 +12,8 @@ on:
       - 'scripts/discover-events.js'
       - 'scripts/source-health-history.js'
       - 'scripts/source-health-incidents.js'
+      - 'scripts/source-diagnostics.js'
+      - 'tests/source-diagnostics.js'
       - 'tests/source-health-incidents.js'
       - 'tests/source-health-history.js'
       - 'scripts/source-change-review.js'
@@ -392,6 +394,7 @@ jobs:
         run: |
           set -euo pipefail
           node tests/source-health-incidents.js
+          node tests/source-diagnostics.js
           count="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=shows-source-health" --jq '.total_count')"
           if [ "$count" -eq 0 ]; then
             echo "No current source observations; incidents unchanged."
