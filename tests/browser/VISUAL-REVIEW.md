@@ -1,0 +1,15 @@
+# Visual reference review
+
+The browser regression workflow uses fixed synthetic calendar data and captures five states at two viewport sizes. No reference images are approved merely by running a test.
+
+## Establish or update references
+
+1. On main, manually dispatch SHOWS browser regression with prepare_visual_references enabled.
+2. Download the shows-visual-reference-candidates artifact. Review all ten PNGs against the intended design, including mobile filters, event detail, Places and Month.
+3. Add the approved PNGs to tests/browser/visual-review.spec.js-snapshots/ through a normal reviewed PR. Preserve the generated filenames.
+4. Once ten reference images are present, ordinary CI enables screenshot comparison and disallows snapshot updates. Missing or differing snapshots fail the test.
+5. For intentional design changes, review candidate references from the proposed design before replacing approved images in a reviewed PR. Do not approve reference changes merely to silence failures.
+
+The initial tolerance is 0.1% differing pixels. Review observed noise before changing it. Reference images are generated using the same pinned Chromium/Ubuntu environment as CI. Screenshot comparison supplements, not replaces, accessibility and functional checks.
+
+Until the first approved reference set is committed, screenshot capture continues without a visual difference gate. The manual generation workflow never writes to the repository.
