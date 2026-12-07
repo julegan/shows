@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict');
+const {plan,marker}=require('../scripts/performance-incidents');
+const snap=(n,v)=>({runId:String(n),samples:['chromium','webkit','firefox'].map(browser=>({browser,readyMs:v,filterOpenMs:v,domContentLoadedMs:v,eventScriptBytes:100000,domNodes:200}))});
+const h=Array.from({length:7},(_,i)=>snap(i,200)).concat([snap(7,400),snap(8,400),snap(9,400)]);
+const bot={number:12,user:{login:'github-actions[bot]'},body:marker};
+assert.equal(plan(h,[]).action,'create');
+assert.equal(plan(h,[bot]).action,'update');
+assert.equal(plan(h,[{...bot,user:{login:'human'}}]).action,'create');
+assert.equal(plan(h.slice(0,9),[]).action,'none');
+assert.equal(plan([...h,snap(10,200)],[bot]).action,'none');
+assert.equal(plan([...h,snap(10,200),snap(11,200)],[bot]).action,'close');
+assert.equal(plan(h.slice(0,3),[bot]).action,'none');
+console.log('Performance incident fixtures passed');
