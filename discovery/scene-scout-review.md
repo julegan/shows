@@ -1,10 +1,10 @@
-# Portland music & independent culture source scout — 2026-12-06
+# Portland music & independent culture source scout — 2026-12-07
 
 **Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.
 
 This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**29 source pages attempted; 5 inaccessible/changed; 1 newly discovered links; 200 total recorded research leads.**
+**29 source pages attempted; 4 inaccessible/changed; 1 newly discovered links; 201 total recorded research leads.**
 
 ## Source health
 
@@ -17,7 +17,7 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 | NoPo Creatives Arts Market | Read-only check succeeded | 1 |
 | PDX Moon Market | Read-only check succeeded | 0 |
 | Portland Flea | Read-only check succeeded | 1 |
-| Portland Indie Book & Art Fair vendor directory | Error — Seed source exceeded size cap | 0 |
+| Portland Indie Book & Art Fair vendor directory | Read-only check succeeded | 1 |
 | Woodland Shrine maker event appearances | Read-only check succeeded | 3 |
 | Portland holiday markets index | Read-only check succeeded | 0 |
 | Portland Monthly's holiday market guide | Read-only check succeeded | 0 |
@@ -38,13 +38,13 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 | The Coffin Club — official source watch | Read-only check succeeded | 0 |
 | High Limit Room — official source watch | Read-only check succeeded | 0 |
 | Moda Center — official source watch | Error — Seed source returned non-HTML or HTTP 404 | 0 |
-| Shanghai Tunnel — official source watch | Read-only check succeeded | 13 |
+| Shanghai Tunnel — official source watch | Read-only check succeeded | 14 |
 
 ## Newly surfaced unverified music and culture leads
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/81619764/dare-and-derrierenightfall-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | -sm-3--> Buy Tickets |
+| registry-shanghai-tunnel | [nowhere fast lucky as us flying whammy at shanghai tunnel bar tickets 2006041341654](https://www.eventbrite.com/e/nowhere-fast-lucky-as-us-flying-whammy-at-shanghai-tunnel-bar-tickets-2006041341654?aff=ebdsoporgprofile) | possible-event-or-market-link | 08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)"> <section style="--EventCardDetailsPadding:8px 8px 16px 1 |
 
 ## First-party venue connection watches
 
