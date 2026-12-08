@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-06
+# Independent original music source reconciliation — 2026-12-07
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -12,39 +12,38 @@ This audit covers observed first-party dated events at selected independent musi
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | failed | 0 |
 
-## 30-day window through 2027-01-05
+## 30-day window through 2027-01-06
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 9 | 8 | 0 | 1 | 9 |
-| Jack London Revue | 20 | 19 | 0 | 1 | 17 |
-| Alberta Street Pub | 40 | 33 | 0 | 7 | 32 |
+| Jack London Revue | 19 | 18 | 0 | 1 | 16 |
+| Alberta Street Pub | 36 | 30 | 0 | 6 | 30 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 60-day window through 2027-02-04
+## 60-day window through 2027-02-05
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 15 | 12 | 0 | 3 | 15 |
-| Jack London Revue | 32 | 31 | 0 | 1 | 25 |
-| Alberta Street Pub | 40 | 33 | 0 | 7 | 32 |
+| Jack London Revue | 31 | 29 | 1 | 1 | 23 |
+| Alberta Street Pub | 36 | 30 | 0 | 6 | 30 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 90-day window through 2027-03-06
+## 90-day window through 2027-03-07
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 15 | 12 | 0 | 3 | 15 |
-| Jack London Revue | 50 | 49 | 0 | 1 | 40 |
-| Alberta Street Pub | 41 | 34 | 0 | 7 | 33 |
+| Jack London Revue | 50 | 47 | 2 | 1 | 39 |
+| Alberta Street Pub | 37 | 31 | 0 | 6 | 31 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
 ## Original event exceptions (earliest first)
 
-- 2026-12-07 · Alberta Street Pub · MANY WATERS // ANN ANNIE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.albertastreetpub.com/music/2026/11/15/randal-wyatt
 - 2026-12-14 · Alberta Street Pub · YULE BE SORRY - BRADY TUCSON // HANNAH GLAVOR // LEXIE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.albertastreetpub.com/music/2026/12/14/yule-be-sorry-brady-tucson-hannah-glavor-lexie
 - 2026-12-16 · Alberta Street Pub · PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42
 - 2026-12-17 · Alberta Street Pub · FESTIVALE COOL NUTZ - NIGHT TWO · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5
@@ -61,14 +60,14 @@ This audit covers observed first-party dated events at selected independent musi
 
 ## Verified original match samples
 
-- 2026-12-06 · Jack London Revue · JUNE MCDOOM · published · Style not verified
-- 2026-12-06 · Alberta Street Pub · THE HOT LOVIN' JAZZ BABIES · published · Jazz
-- 2026-12-06 · Alberta Street Pub · Sundays Featuring - Rose Tinted · published · Style not verified
-- 2026-12-07 · Alberta Street Pub · Comedy & Monday Night Football Hosted by Hazel Dell Hottie · published · Style not verified
 - 2026-12-08 · Alberta Street Pub · Bridgetown Trivia on the Heated Patio! · published · Style not verified
 - 2026-12-09 · Alberta Street Pub · PDX SMOKE Presents - Wednesday Night Social - Cigars, Dominos & Music · published · Style not verified
 - 2026-12-10 · Jack London Revue · MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays · published · Jazz
 - 2026-12-10 · Alberta Street Pub · John Badger // Cosacci // Franco · published · Style not verified
+- 2026-12-11 · Jack London Revue · MARK GUILIANA · published · Style not verified
+- 2026-12-11 · Alberta Street Pub · TITS UP · published · Style not verified
+- 2026-12-11 · Alberta Street Pub · Jonny Cool // Mic Crenshaw · published · Style not verified
+- 2026-12-12 · Jack London Revue · THE ROYAL WE · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 
