@@ -4,6 +4,10 @@
 
 Browse by date (the default), Places or Month; search and filter events; save listings locally and export to a personal calendar. No account is required. Source-listed events are not endorsements or guarantees of availability.
 
+## Objective progress
+
+[**Current objectives, completion criteria and measured progress**](PROGRESS.md) · [Latest automated scorecard](https://github.com/julegan/shows/actions/workflows/operational-scorecard.yml).
+
 ## Documentation
 
 | Document | Owns |
@@ -11,6 +15,7 @@ Browse by date (the default), Places or Month; search and filter events; save li
 | [PRODUCT.md](PRODUCT.md) | Vision, scope, principles, non-goals and success measures |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Current system, source lifecycle and regional scalability direction |
 | [ROADMAP.md](ROADMAP.md) | Current priorities, future work and deferred decisions |
+| [PROGRESS.md](PROGRESS.md) | Outcome ledger, acceptance criteria, baseline and current status |
 | [EDITORIAL.md](EDITORIAL.md) | Inclusion, classification, evidence, corrections and publication policy |
 | [discovery/README.md](discovery/README.md) | Current discovery operations, registries, reports and troubleshooting |
 | [ARTWORK.md](ARTWORK.md) | Image provenance, permissions and backfills |
