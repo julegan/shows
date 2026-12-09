@@ -1524,6 +1524,17 @@
       "firstSeenOn": "2026-12-04"
     },
     {
+      "url": "https://www.eventbrite.com/e/nowhere-fast-lucky-as-us-flying-whammy-at-shanghai-tunnel-bar-tickets-2006041341654?aff=ebdsoporgprofile",
+      "titleHint": "nowhere fast lucky as us flying whammy at shanghai tunnel bar tickets 2006041341654",
+      "source": "registry-shanghai-tunnel",
+      "from": "https://www.eventbrite.com/o/shanghai-tunnel-underground-bar-venue-112736462551",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> <section style=\"--EventCardDetailsPadding:8px 8px 16px 1",
+      "rank": 5,
+      "firstSeenOn": "2026-12-07"
+    },
+    {
       "url": "https://www.eventbrite.com/e/oxbow-field-trip-2026-with-a-beat-happening-and-people-of-color-outdoors-tickets-1989113583273?aff=oddtdtcreator",
       "titleHint": "https://www.eventbrite.com/e/oxbow-field-trip-2026-with-a-beat-happening-and-people-of-color-outdoors-tickets-1989113583273?aff=oddtdtcreator",
       "source": "music-a-beat-happening",
