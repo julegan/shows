@@ -934,6 +934,85 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "horse-feathers-pdx": {
+    "name": "Horse Feathers",
+    "styles": [
+      "Americana"
+    ],
+    "url": "https://killrockstars.com/products/house-with-no-home-deluxe-reissue",
+    "basis": "Label describes the band's release as minimalist Americana."
+  },
+  "cloud-nothings": {
+    "name": "Cloud Nothings",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "url": "https://www.carparkrecords.com/press/cloud-nothings-2/",
+    "basis": "Label identifies Dylan Baldi's Cleveland indie-rock project; Monqui's calendar confirms the February 24 Doug Fir bill with Spite House."
+  },
+  "fat-dog-uk": {
+    "name": "Fat Dog",
+    "styles": [
+      "Punk",
+      "Electronic & dance",
+      "Pop",
+      "Rock"
+    ],
+    "url": "https://wildcard.dominomusic.com/news/us/fat-dog-release-new-song-shit-love",
+    "basis": "Label describes the London band's electro-punk, art-pop, rock and rave elements."
+  },
+  "kumo-99": {
+    "name": "KUMO 99",
+    "styles": [
+      "Electronic & dance",
+      "Noise & experimental"
+    ],
+    "url": "https://kumo99.bandcamp.com/album/kumo-99",
+    "basis": "Artist's album tags include electronic, experimental, jungle and techno."
+  },
+  "gotts-street-park": {
+    "name": "Gotts Street Park",
+    "styles": [
+      "R&B & soul",
+      "Hip-hop & rap",
+      "Jazz"
+    ],
+    "url": "https://www.blueflowersmusic.com/products/gotts-street-park-volume-two",
+    "basis": "Label describes the band's combination of soul, hip-hop, R&B and jazz."
+  },
+  "flooding-kc": {
+    "name": "Flooding",
+    "styles": [
+      "Noise & experimental",
+      "Rock",
+      "Post-punk",
+      "Hardcore"
+    ],
+    "url": "https://www.bighassle.com/flooding",
+    "basis": "Artist's publicity agency describes noise rock, post-punk and post-hardcore."
+  },
+  "her-new-knife": {
+    "name": "Her New Knife",
+    "styles": [
+      "Indie & alternative",
+      "Noise & experimental",
+      "Rock"
+    ],
+    "url": "https://hernewknife.bandcamp.com/track/lyre-3",
+    "basis": "Artist's release tags include alternative, noise rock and shoegaze; the same joint tour bill is confirmed by the April 1 Substation promoter listing."
+  },
+  "jerrys-middle-finger": {
+    "name": "Jerry’s Middle Finger",
+    "styles": [
+      "Blues",
+      "Reggae & ska",
+      "R&B & soul",
+      "Rock"
+    ],
+    "url": "https://jerrysmiddlefinger.com/about",
+    "basis": "Band's official biography describes its performances of the Jerry Garcia Band repertoire, including blues, reggae, Motown and psychedelic rock."
+  },
   "deerhoof": {
     "name": "Deerhoof",
     "styles": [
@@ -1422,6 +1501,113 @@
   }
 };
   const artistBills = {
+  "auto-doug-fir-2027-02-18-9ec2a6f3cf11": {
+    "title": "Horse Feathers",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-18",
+    "url": "https://dougfirlounge.com/event/horse-feathers/doug-fir/portland-oregon/",
+    "artists": [
+      "horse-feathers-pdx"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-02-19-efba97e10acf": {
+    "title": "Horse Feathers",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-19",
+    "url": "https://dougfirlounge.com/event/horse-feathers-2/doug-fir/portland-oregon/",
+    "artists": [
+      "horse-feathers-pdx"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-02-24-ca3d4befe4b3": {
+    "title": "Cloud Nothings",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-24",
+    "url": "https://dougfirlounge.com/event/cloud-nothings/doug-fir/portland-oregon/",
+    "artists": [
+      "cloud-nothings"
+    ],
+    "remaining": [
+      "Spite House"
+    ]
+  },
+  "auto-doug-fir-2027-04-02-ee7cce2eb32c": {
+    "title": "Fat Dog",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-04-02",
+    "url": "https://dougfirlounge.com/event/fat-dog/doug-fir/portland-oregon/",
+    "artists": [
+      "fat-dog-uk"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-04-16-8dbe7661466e": {
+    "title": "KUMO 99 – UP FOR AIR TOUR",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-04-16",
+    "url": "https://dougfirlounge.com/event/kumo-99-up-for-air-tour/doug-fir/portland-oregon/",
+    "artists": [
+      "kumo-99"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-04-05-e3483c8a0ce2": {
+    "title": "Gotts Street Park Presents: Somewhere Here Tour 2027 USA",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-04-05",
+    "url": "https://dougfirlounge.com/event/gotts-street-park-presents-somewhere-here-tour-2027-usa/doug-fir/portland-oregon/",
+    "artists": [
+      "gotts-street-park"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-03-31-1a3e19c588c8": {
+    "title": "Flooding + Her New Knife",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-31",
+    "url": "https://dougfirlounge.com/event/flooding-her-new-knife/doug-fir/portland-oregon/",
+    "artists": [
+      "flooding-kc",
+      "her-new-knife"
+    ],
+    "remaining": []
+  },
+  "auto-doug-fir-2027-05-21-ed99a15f2bbb": {
+    "title": "Jerry’s Middle Finger",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-05-21",
+    "url": "https://dougfirlounge.com/event/jerrys-middle-finger/doug-fir/portland-oregon/",
+    "artists": [
+      "jerrys-middle-finger"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-05-22-6a4ff024a078": {
+    "title": "Jerry’s Middle Finger",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-05-22",
+    "url": "https://dougfirlounge.com/event/jerrys-middle-finger-2/doug-fir/portland-oregon/",
+    "artists": [
+      "jerrys-middle-finger"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
   "auto-doug-fir-2027-02-20-5d5c526f99db": {
     "title": "Deerhoof (Masks Requested by Artist)",
     "venue": "Doug Fir Lounge",
