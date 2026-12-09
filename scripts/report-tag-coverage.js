@@ -19,7 +19,32 @@ function coverage(records, from, through) {
     "Wonder Ballroom","Sound Control","Doug Fir Lounge"]);
   const coreStyles = new Set(["Metal","Punk","Hardcore","Goth & darkwave","Post-punk",
     "Industrial & EBM","Noise & experimental","Emo"]);
-  let withStyle = 0;
+  const byVenue = new Map(), byGenre = new Map();
+  let withStyle = 0, musicWithArtistEvidence = 0, structuredMusic = 0;
+  for (const e of listings) {
+    const knownMusic = e.musicStyles.length > 0 || e.eventTypes.some(t => ["Music","Live music","DJ sets","Acoustic sets","Singalongs"].includes(t));
+    const v = byVenue.get(e.venue) || {venue:e.venue,listings:0,knownMusic:0,withGenre:0,unresolvedType:0,incompleteRoster:0,coreReview:0};
+    v.listings++;
+    if (e.category === "Unclassified" && !knownMusic) v.unresolvedType++;
+    if (knownMusic) {
+      v.knownMusic++;
+      if(e.musicStyles.length)v.withGenre++;
+      if(e.artistGenreEvidence?.length)musicWithArtistEvidence++;
+      if(e.sourcePerformers?.length)structuredMusic++;
+    }
+    if(e.unreviewedArtists?.length)v.incompleteRoster++;
+    byVenue.set(e.venue,v);
+    const live=e.eventTypes.includes("Live music")||e.eventTypes.includes("Acoustic sets");
+    const dj=e.eventTypes.includes("DJ sets");
+    const format=live&&dj?"mixed":live?"live":dj?"dj":"unverifiedOrOther";
+    for(const genre of new Set(e.musicStyles)){
+      const g=byGenre.get(genre)||{genre,occurrences:0,bills:new Set(),live:0,dj:0,mixed:0,unverifiedOrOther:0};
+      g.occurrences++;
+      g.bills.add(JSON.stringify([e.venue,e.title]));
+      g[format]++;
+      byGenre.set(genre,g);
+    }
+  }
   for (const e of listings) {
     if (e.unreviewedArtists?.length) incompleteBills.push(e);
     const musicCandidate = e.category === "Music" || e.category === "Unclassified" ||
@@ -33,11 +58,16 @@ function coverage(records, from, through) {
     if (!e.eventTypes.some(type => !["Music","Live music","Performance"].includes(type))) missing.push(e);
     if (e.eventTypes.some(type => ["Music","Live music","DJ sets","Acoustic sets","Singalongs"].includes(type))) needStyle.push(e);
   }
-  return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle, incompleteBills, coreSceneReview};
+  for(const e of coreSceneReview)byVenue.get(e.venue).coreReview++;
+  const venues=[...byVenue.values()].sort((a,b)=>(b.knownMusic-b.withGenre)-(a.knownMusic-a.withGenre)||a.venue.localeCompare(b.venue));
+  const genres=[...byGenre.values()].map(g=>({...g,bills:g.bills.size})).sort((a,b)=>a.genre.localeCompare(b.genre));
+  return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle, incompleteBills, coreSceneReview,venues,genres,musicWithArtistEvidence,structuredMusic};
 }
 function metrics(c,from) {
   const confirmedMusic=c.withStyle+c.needStyle.length;
-  return {from,listings:c.listings,withInterest:c.withInterest,missingInterest:c.missing.length,withStyle:c.withStyle,confirmedMusic,missingMusicGenre:c.needStyle.length};
+  return {from,listings:c.listings,withInterest:c.withInterest,missingInterest:c.missing.length,withStyle:c.withStyle,confirmedMusic,missingMusicGenre:c.needStyle.length,
+    incompleteRosterOccurrences:c.incompleteBills?.length??0,coreReviewOccurrences:c.coreSceneReview?.length??0,
+    musicWithArtistEvidence:c.musicWithArtistEvidence??0,structuredMusic:c.structuredMusic??0,venues:c.venues??[],genres:c.genres??[]};
 }
 function report(c, from) {
   const lines = ["# SHOWS discovery tag coverage", "",

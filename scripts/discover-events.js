@@ -572,11 +572,46 @@ async function fetchItems(source){
   return url?{...item,artwork:{url,sourceUrl:source.url,origin:"official-event-page",credit:"Venue event listing",usageApproved:null}}:item;
  });
 }
-function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null){
+// Measure every valid source observation before reconciliation, not just new
+// proposals. Already-published bills still provide useful metadata evidence.
+function artistPilotMetrics(found,sourceRuns,sourceRegistry){
+ const rows=[];
+ for(const src of sourceRegistry.filter(s=>s.status==="pilot-enabled"&&s.adapter==="twilight-html")){
+  const run=sourceRuns.find(r=>r.id===src.id);
+  const observed=[...new Map(found.filter(r=>r.event?.discovery?.sourceId===src.id)
+   .map(r=>[r.event.id,r.event])).values()];
+  const music=observed.filter(e=>e.category==="Music");
+  const structured=music.filter(e=>e.sourcePerformers?.length);
+  let performers=0,matched=0,unmatched=0,genreAddedBills=0,matchedBills=0;
+  for(const e of structured){
+   // Count individual source performer records, not deduplicated artist names.
+   for(const p of e.sourcePerformers){
+    performers++;
+    if(sourceArtistReview([p])?.evidence.length)matched++;else unmatched++;
+   }
+   if(e.artistGenreEvidence?.length)matchedBills++;
+   if(e.tags.some(t=>t.startsWith("Artist-evidenced ")))genreAddedBills++;
+  }
+  rows.push({sourceId:src.id,status:run?.status||"not-run",observed:observed.length,
+   music:music.length,structured:structured.length,matchedBills,performers,matched,unmatched,genreAddedBills,
+   lineupUnverified:structured.length});
+ }
+ return rows;
+}
+function renderArtistPilot(rows){
+ const lines=["## Artist evidence ingestion pilot (this run)","",
+  "Distinct valid source occurrences before reconciliation, including already-published events. Structured rosters do not establish full lineup completeness. Unclassified event types are excluded from the known-music denominator. No source support is inferred from a failed or empty run.","",
+  "| Source | Status | Observed | Known music | Structured roster | Matched bills | Performer records | Matched | Unmatched | New genre on bill | Lineup unverified |",
+  "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"];
+ for(const r of rows)lines.push("| "+[r.sourceId,r.status,r.observed,r.music,r.structured,r.matchedBills,r.performers,r.matched,r.unmatched,r.genreAddedBills,r.lineupUnverified].join(" | ")+" |");
+ return lines.join("\n")+"\n";
+}
+function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,artistPilot=[]){
  const lines=["# SHOWS automated discovery review — "+localDay(now),"",
   "Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.","",
   sourceHealthSummary({sourceRuns,sourceRegistry,accepted:r.accepted,held:r.held,skipped:r.skipped,errors}),
   renderChangeReview(changeReview),
+  renderArtistPilot(artistPilot),
   "## New candidates: "+r.accepted.length,"",
   ...[...new Set(r.accepted.map(e=>e.discovery?.sourceId).filter(Boolean))].map(id=>"- "+id+": "+r.accepted.filter(e=>e.discovery?.sourceId===id).length+" proposals"),"" ,
   "| Date | Event | Venue | Listed time | Primary listing |",
@@ -665,8 +700,9 @@ async function run(opts={}){
  console.log(JSON.stringify({proposed:result.accepted.length,bySource:Object.fromEntries(sources.map(s=>[s.id,result.accepted.filter(e=>e.discovery?.sourceId===s.id).length])),held:result.held.length,skipped:result.skipped.length,errors}));
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("SAMPLE HELDS "+JSON.stringify(result.held.slice(0,14)));
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("PROPOSED TITLES "+JSON.stringify(result.accepted.map(e=>({date:e.startsAt.slice(0,10),title:e.title,url:e.url}))));
- if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes));
- const reviewResult={...result,errors,sourceRuns,changes,corrections,treetixReview,independentMusicReview};
+ const artistPilot=artistPilotMetrics(found,sourceRuns,registry.sources);
+ if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes,artistPilot));
+ const reviewResult={...result,errors,sourceRuns,changes,corrections,treetixReview,independentMusicReview,artistPilot};
  if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length)return reviewResult;
  const newEvents=[...corrections.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
  const batch="auto-discovery-"+localDay(now)+"-"+(process.env.GITHUB_RUN_NUMBER||"local"),prev=[...(parsed.meta.previousBatches||[])];
@@ -682,4 +718,4 @@ async function run(opts={}){
  return {...reviewResult,karaokeReclassified:karaoke.changed,output};
 }
 if(require.main===module)run().catch(e=>{console.error("Discovery failed: "+e.message);process.exitCode=1;});
-module.exports={localTime,localDay,discoveryEndDay,DISCOVERY_HORIZON_DAYS,parseFile,itemsOf,urlOf,music,categoryOf,extract,reconcile,fetchItems,run};
+module.exports={localTime,localDay,discoveryEndDay,DISCOVERY_HORIZON_DAYS,parseFile,itemsOf,urlOf,music,categoryOf,extract,reconcile,fetchItems,run,artistPilotMetrics,renderArtistPilot};
