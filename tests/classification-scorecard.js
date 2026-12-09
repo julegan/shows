@@ -118,3 +118,437 @@ assert.equal(leads.genreAddedBills,0);
 assert.match(renderArtistPilot([leads]),/https:\/\/witnessfixture\.bandcamp\.com/);
 assert.deepEqual(collapsedEvents[0].event.musicStyles,[]);
 console.log('Prior approved performer evidence remains research-only');
+
+
+// Reviewed exact occurrences at Doug Fir's new room, captured from the
+// December 8 canonical snapshot. These are not inferred future repeats.
+const dougFirReviewed = [
+  [
+    {
+      "id": "auto-doug-fir-2027-02-18-9ec2a6f3cf11",
+      "title": "Horse Feathers",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-18T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/horse-feathers/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Americana"
+    ],
+    [
+      "Horse Feathers"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-02-19-efba97e10acf",
+      "title": "Horse Feathers",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-19T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/horse-feathers-2/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Americana"
+    ],
+    [
+      "Horse Feathers"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-02-20-5d5c526f99db",
+      "title": "Deerhoof (Masks Requested by Artist)",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-20T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock",
+      "Noise & experimental"
+    ],
+    [
+      "Deerhoof"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-02-21-45f0264df9a6",
+      "title": "Deerhoof (Masks Requested by Artist)",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-21T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist-2/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock",
+      "Noise & experimental"
+    ],
+    [
+      "Deerhoof"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-02-24-ca3d4befe4b3",
+      "title": "Cloud Nothings",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-24T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/cloud-nothings/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Indie & alternative",
+      "Rock"
+    ],
+    [
+      "Cloud Nothings"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-02-26-3fd799e45faa",
+      "title": "Stephen Malkmus",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-26T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/stephen-malkmus-4/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    [
+      "Stephen Malkmus"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-02-27-5dc1a32e427f",
+      "title": "Stephen Malkmus",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-27T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/stephen-malkmus/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    [
+      "Stephen Malkmus"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-02-28-cb310cc2a902",
+      "title": "Stephen Malkmus",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-02-28T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/stephen-malkmus-2/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    [
+      "Stephen Malkmus"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-03-01-ebb5b769451c",
+      "title": "Stephen Malkmus",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-01T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/stephen-malkmus-3/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    [
+      "Stephen Malkmus"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-03-11-d867a0261f26",
+      "title": "Brant Bjork",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-11T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/brant-bjork/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    [
+      "Brant Bjork"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-03-12-157aabc1560b",
+      "title": "Ural Thomas & The Pain",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-12T20:00:00-08:00",
+      "url": "https://dougfirlounge.com/event/ural-thomas-the-pain/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "R&B & soul"
+    ],
+    [
+      "Ural Thomas & The Pain"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-03-31-1a3e19c588c8",
+      "title": "Flooding + Her New Knife",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-31T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/flooding-her-new-knife/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Noise & experimental",
+      "Rock",
+      "Post-punk",
+      "Hardcore",
+      "Indie & alternative"
+    ],
+    [
+      "Flooding",
+      "Her New Knife"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-04-02-ee7cce2eb32c",
+      "title": "Fat Dog",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-04-02T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/fat-dog/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Punk",
+      "Electronic & dance",
+      "Pop",
+      "Rock"
+    ],
+    [
+      "Fat Dog"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-04-05-e3483c8a0ce2",
+      "title": "Gotts Street Park Presents: Somewhere Here Tour 2027 USA",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-04-05T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/gotts-street-park-presents-somewhere-here-tour-2027-usa/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "R&B & soul",
+      "Hip-hop & rap",
+      "Jazz"
+    ],
+    [
+      "Gotts Street Park"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-04-16-8dbe7661466e",
+      "title": "KUMO 99 – UP FOR AIR TOUR",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-04-16T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/kumo-99-up-for-air-tour/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Electronic & dance",
+      "Noise & experimental"
+    ],
+    [
+      "KUMO 99"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-04-23-c1e535d9d6b4",
+      "title": "Quasi",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-04-23T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/quasi/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Indie & alternative",
+      "Rock"
+    ],
+    [
+      "Quasi"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-04-24-165496c63f0a",
+      "title": "Quasi",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-04-24T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/quasi-2/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Indie & alternative",
+      "Rock"
+    ],
+    [
+      "Quasi"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-05-04-39a0cd589c81",
+      "title": "Earth Tongue",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-05-04T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/earth-tongue/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    [
+      "Earth Tongue"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-05-21-ed99a15f2bbb",
+      "title": "Jerry’s Middle Finger",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-05-21T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/jerrys-middle-finger/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Blues",
+      "Reggae & ska",
+      "R&B & soul",
+      "Rock"
+    ],
+    [
+      "Jerry’s Middle Finger"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-05-22-6a4ff024a078",
+      "title": "Jerry’s Middle Finger",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-05-22T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/jerrys-middle-finger-2/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Blues",
+      "Reggae & ska",
+      "R&B & soul",
+      "Rock"
+    ],
+    [
+      "Jerry’s Middle Finger"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-06-04-9198abf25ef7",
+      "title": "Blitzen Trapper",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-06-04T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Folk & bluegrass",
+      "Indie & alternative"
+    ],
+    [
+      "Blitzen Trapper"
+    ]
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-06-05-309d3b1ac98b",
+      "title": "Blitzen Trapper",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-06-05T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/blitzen-trapper-2/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Folk & bluegrass",
+      "Indie & alternative"
+    ],
+    [
+      "Blitzen Trapper"
+    ]
+  ]
+];
+const {apply:applyListingTags}=require('../listing-tags');
+for (const [event,styles,artistNames] of dougFirReviewed) {
+  const prepared=applyListingTags(event);
+  assert.deepEqual([...prepared.musicStyles].sort(),[...styles].sort(),event.id);
+  assert.deepEqual(prepared.artistGenreEvidence.map(a=>a.name),artistNames,event.id);
+  assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith('https://')&&a.basis),event.id);
+  assert(prepared.eventTypes.includes('Music'),event.id);
+  assert.equal(event.category,'Unclassified','Preserve source category');
+  assert.equal(event.musicStyles,undefined,'Do not mutate imported data');
+  for(const change of [
+    {id:'unreviewed-'+event.id},
+    {title:event.title+' (changed bill)'},
+    {venue:'Other Venue'},
+    {startsAt:'2028-01-01T20:00:00-08:00'},
+    {url:'https://example.org/another-bill'}
+  ]) {
+    const changed=applyListingTags({...event,...change});
+    assert.equal(changed.artistGenreEvidence,undefined,'Reject nonmatching exact occurrence');
+    assert.equal(changed.musicStyles.length,0,'Never transfer genre on a name or venue alone');
+  }
+}
+const dougFirCoverage=coverage(dougFirReviewed.map(([event])=>event),'2026-12-08');
+assert.equal(dougFirCoverage.listings,22);
+assert.equal(dougFirCoverage.withInterest,22);
+assert.equal(dougFirCoverage.withStyle,22);
+assert.equal(dougFirCoverage.needStyle.length,0);
+assert.equal(dougFirCoverage.musicWithArtistEvidence,22);
+assert.deepEqual(applyListingTags(dougFirReviewed[2][0]).unreviewedArtists,['Earthball']);
+assert.deepEqual(applyListingTags(dougFirReviewed[4][0]).unreviewedArtists,['Spite House']);
+console.log('Doug Fir cohort: 22 exact dated occurrences, evidence, unchanged raw records and identity mismatch guards passed');
