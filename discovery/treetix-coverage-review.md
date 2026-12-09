@@ -1,7 +1,7 @@
-# TreeTix provider-wide source reconciliation — 2026-12-06
+# TreeTix provider-wide source reconciliation — 2026-12-07
 
-**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-06T23:19:25Z. No verified pagination or upstream total; coverage is limited to this response.
-**Scope:** publicly listed events with source dates from 2026-12-06 through 2028-01-10 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
+**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-07T12:00:04Z. No verified pagination or upstream total; coverage is limited to this response.
+**Scope:** publicly listed events with source dates from 2026-12-07 through 2028-01-11 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
 **Safety:** this report does not import new producers, approve events, infer genres, or delete missing/rescheduled listings. Every source format is considered; unknown type is not an exclusion.
 
 ## Snapshot dispositions
@@ -28,9 +28,9 @@ Counts describe the observed feed, not an expected quota. Missing upstream pages
 
 | Horizon | Through | Provider records in scope | Approved by ID | Proposed by ID | Exception / investigation |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 30 days | 2027-01-05 | 16 | 16 | 0 | 0 |
-| 60 days | 2027-02-04 | 25 | 23 | 0 | 2 |
-| 90 days | 2027-03-06 | 32 | 29 | 0 | 3 |
+| 30 days | 2027-01-06 | 16 | 16 | 0 | 0 |
+| 60 days | 2027-02-05 | 25 | 23 | 0 | 2 |
+| 90 days | 2027-03-07 | 32 | 29 | 0 | 3 |
 
 ## Event-by-event exceptions
 
