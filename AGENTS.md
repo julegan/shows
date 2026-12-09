@@ -6,6 +6,7 @@ Julie directs and approves SHOWS. Submit changes through pull requests; never co
 
 - [PRODUCT.md](PRODUCT.md): durable intent, scope and success measures.
 - [ROADMAP.md](ROADMAP.md): current priorities and deferred decisions.
+- [PROGRESS.md](PROGRESS.md): measured outcomes, completion criteria, unresolved gaps and delivery discipline.
 - [ARCHITECTURE.md](ARCHITECTURE.md): current implementation versus target design.
 - [EDITORIAL.md](EDITORIAL.md): evidence, inclusion, classification and review rules.
 - [discovery/README.md](discovery/README.md) and [ARTWORK.md](ARTWORK.md): operational details.
@@ -17,6 +18,10 @@ These documents, machine-readable registries, current code, latest Actions repor
 Inspect existing issues, PRs, canonical records and run reports before starting; avoid duplicate work. The current highest priority is full-calendar evidence-backed classification; read [ROADMAP.md](ROADMAP.md) for the next work. Make concrete tested improvements rather than repeat audits. Preserve inclusive music coverage, original source evidence and artwork rights. Research new sources and recover degraded ones continuously, without waiting for the owner to name each venue.
 
 Use the currently approved Portland geographic boundary and local timezone rules; the existing operating scope is Portland, not a new regional rollout. Keep shared logic region-ready without silently widening the intake boundary.
+
+## Outcome-sized delivery
+
+Apply the update and delivery discipline in [PROGRESS.md](PROGRESS.md) on every task, including scheduled tasks. Define a measurable acceptance slice and continue on one owned branch/draft PR across research, implementation and verification. Small commits do not require small approval packets. Resume unfinished work without requesting routine owner direction; investigate failed checks and prepare dependent Portfolio releases before handing off where safe. Record checkpoints and blockers when execution limits prevent completion. Do not mark incomplete work ready. Update the outcome ledger within substantive work PRs, not separate daily reporting PRs. This does not expand permissions or change owner approval requirements.
 
 ## Implementation and verification
 
