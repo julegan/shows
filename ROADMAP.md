@@ -14,7 +14,7 @@ Continue source health, source recovery and essential coverage work alongside cl
 
 Permanent product responsibility, not a one-time milestone. Extend current per-run health diagnostics into historical anomaly detection and source lifecycle tracking; investigate empty or degraded sources, verify closures and moves, discover replacement channels, and retire obsolete integrations without destroying history. Preserve original evidence and authorized access. Social-first discovery remains a difficult but important research area ([#120](https://github.com/julegan/shows/issues/120)); alternate feeds, direct publisher relationships and source-owner cooperation are preferable to restricted scraping.
 
-Progressively move repeatable collection, evidence normalization, reporting and health checks into GitHub Actions so AI-assisted research focuses on exceptions and source changes. See [ARCHITECTURE.md](ARCHITECTURE.md) for the target design; implement in small reviewed increments.
+Progressively move repeatable collection, evidence normalization, reporting and health checks into GitHub Actions so AI-assisted research focuses on exceptions and source changes. See [ARCHITECTURE.md](ARCHITECTURE.md) for the target design; implement in coherent, tested outcome-sized delivery packages; small commits may be grouped into one reviewed PR.
 
 ## Later: region-ready operation
 
@@ -27,7 +27,7 @@ Portland is the proving ground for shared adapters, regional source configuratio
 
 ## Tracking
 
-[Product success measures](PRODUCT.md#success-measures) define what to report. Use the canonical Actions reports and merged code/data for current status; historic source reviews are evidence, not the current backlog. Link issue and PR numbers as work is proposed or completed.
+[Product success measures](PRODUCT.md#success-measures) define what to report. [PROGRESS.md](PROGRESS.md) tracks measurable acceptance criteria, current outcome status, evidence and remaining work; follow its delivery discipline. Use the canonical Actions reports and merged code/data for current status; historic source reviews are evidence, not the current backlog. Link issue and PR numbers as work is proposed or completed.
 
 ## Cross-cutting: operational independence and quality
 
@@ -39,4 +39,4 @@ Source recovery probes currently cover at most five anomalous sources per run wi
 
 ### Operational scorecard
 
-Start with weekly rolling 30-day scheduled workflow outcomes and rerun counts in Actions summaries. These are reliability proxies, not an independence percentage. Next instrument actual useful outcomes (accepted events, trusted publication, incident recovery), explicitly attributed intervention where observable, and cross-repository publishing. Do not infer AI/human identity from GitHub author or bot account. Report missing telemetry as unknown. Preserve classification as the highest product priority.
+Measure rolling 30-day scheduled workflow outcomes and rerun counts in Actions summaries. These are reliability proxies, not an independence percentage. Next instrument actual useful outcomes (accepted events, trusted publication, incident recovery), explicitly attributed intervention where observable, and cross-repository publishing. Do not infer AI/human identity from GitHub author or bot account. Report missing telemetry as unknown. Preserve classification as the highest product priority.
