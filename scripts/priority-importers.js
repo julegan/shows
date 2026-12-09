@@ -113,14 +113,39 @@ function parseTwilightLinks(html,source){
  }
  return result.slice(0,75);
 }
+// Retain only explicitly typed musical performers from the selected event
+// node, not unrelated organizations or page-wide artist mentions.
+function structuredMusicPerformers(event){
+ const rows=Array.isArray(event.performer)?event.performer:[event.performer];
+ const result=[];
+ const seen=new Set();
+ for(const p of rows.slice(0,30)){
+  if(!p||typeof p!=="object"||typeof p.name!=="string")continue;
+  const types=Array.isArray(p["@type"])?p["@type"]:[p["@type"]];
+  if(!types.includes("MusicGroup")&&!(event["@type"]==="MusicEvent"&&types.includes("Person")))continue;
+  const name=clean(p.name).slice(0,200);
+  if(!name)continue;
+  const urls=[];
+  for(const raw of [p.url,...(Array.isArray(p.sameAs)?p.sameAs:[p.sameAs])].slice(0,10)){
+   if(typeof raw!=="string"||raw.length>1024)continue;
+   try{
+    const u=new URL(raw);
+    if(u.protocol==="https:"&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&!urls.includes(u.href))urls.push(u.href);
+   }catch(_){}
+  }
+  const key=JSON.stringify([name,urls]);
+  if(!seen.has(key)){seen.add(key);result.push({name,urls});}
+ }
+ return result;
+}
 function parseTwilightDetail(html,detailUrl,source){
  const scripts=[...String(html).matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
  let event;
  for(const match of scripts){
   try{
    const obj=JSON.parse(match[1]);
-   if(obj["@type"]==="Event"){event=obj;break;}
-   if(Array.isArray(obj["@graph"]))event=obj["@graph"].find(x=>x["@type"]==="Event");
+   if(["Event","MusicEvent"].includes(obj["@type"])){event=obj;break;}
+   if(Array.isArray(obj["@graph"]))event=obj["@graph"].find(x=>["Event","MusicEvent"].includes(x["@type"]));
    if(event)break;
   }catch(_){}
  }
@@ -133,7 +158,10 @@ function parseTwilightDetail(html,detailUrl,source){
  if(/cancelled|canceled|postponed|rescheduled|moved/.test(status))return {hold:"Venue event status requires cancellation/reschedule review",title:clean(event.name),url:official};
  const location=typeof event.location?.name==="string"?event.location.name:"";
  if(location&&!/twilight/i.test(location))return {hold:"Event location is no longer Twilight",title:clean(event.name),url:official};
+ const sourcePerformers=structuredMusicPerformers(event);
  return {title:clean(event.name),startDate:event.startDate,fullUrl:official,sourceVerifiedMusic: !!(event.performer||/live|music|concert/i.test(event.description||"")),
+   ...(event["@type"]==="MusicEvent"?{sourceEventType:"MusicEvent"}:{}),
+   ...(sourcePerformers.length?{sourcePerformers}:{}),
    description:"Official Twilight event schema",artwork:eventArtworkFromHtml(html,official),timeEvidence:"Twilight publishes this as performance start",eventFormat:"unverified",venue:source.venue};
 }
 function parseSoundcontrol(html,source){
