@@ -2,13 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**132 public table rows checked; 56 distinct relevant research leads (49 preferred-venue, 7 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**128 public table rows checked; 53 distinct relevant research leads (46 preferred-venue, 7 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-06 | [Soul'd Out Presents: June MCdoom w/ Eliana Glass](https://www.ticketweb.com/event/june-mcdoom-jack-london-revue-tickets/14992053) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
-| 2026-12-06 | [Church Of Hive / Goth-Industrial-Darkwave / DJs Skully : Ronabell / Star Theater, 12-6 10Pm](https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971603) | Star Theater | Not categorized / Church Of Hive Pdx | Preferred SHOWS venue + relevant music tag |
-| 2026-12-06 | [Frost Children: After Life After Party](https://aftontickets.com/event/buyticket/nvjq33wzxo) | High Limit Room | hyperpop / Not listed | Preferred SHOWS venue |
 | 2026-12-11 | [Soul'd Out Presents: Mark Guiliana](https://www.ticketweb.com/event/mark-guiliana-jack-london-revue-tickets/14267294) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-11 | [Facets, Nyc (Italomatic/Optimo/Eskimo Records)](https://ra.co/events/2588750) | The Sonder Bar | house, techno / Sonder Listening Bar | Relevant electronic / dark music tag |
 | 2026-12-11 | [Deekline at The Den](https://eventim.us/denpdxdeekline1211) | The Den | drum and bass, jungle, dubstep / Red Cube | Relevant electronic / dark music tag |
