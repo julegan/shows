@@ -934,6 +934,65 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "deerhoof": {
+    "name": "Deerhoof",
+    "styles": [
+      "Rock",
+      "Noise & experimental"
+    ],
+    "url": "https://deerhoof.bandcamp.com/album/milk-man",
+    "basis": "Artist's release tags identify experimental rock."
+  },
+  "stephen-malkmus": {
+    "name": "Stephen Malkmus",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://stephenmalkmus.bandcamp.com/album/traditional-techniques",
+    "basis": "Artist's solo release notes describe his rock and roll sound."
+  },
+  "brant-bjork": {
+    "name": "Brant Bjork",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.soundofliberation.com/artists/brant-bjork",
+    "basis": "Artist's booking agency describes his stoner rock and desert rock career."
+  },
+  "ural-thomas-the-pain": {
+    "name": "Ural Thomas & The Pain",
+    "styles": [
+      "R&B & soul"
+    ],
+    "url": "https://www.marmosetmusic.com/artists/ural-thomas-and-the-pain",
+    "basis": "Artist licensing agency identifies the group's soul music."
+  },
+  "quasi-pdx": {
+    "name": "Quasi",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "url": "https://www.subpop.com/news/2022/03/21/sub_pop_signs_quasi_for_the_world_and_beyond",
+    "basis": "Record label identifies the Portland duo as indie rock and roll."
+  },
+  "earth-tongue": {
+    "name": "Earth Tongue",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://earthtongue.bandcamp.com/music",
+    "basis": "Artist profile identifies the New Zealand duo's heavy psychedelic rock."
+  },
+  "blitzen-trapper": {
+    "name": "Blitzen Trapper",
+    "styles": [
+      "Folk & bluegrass",
+      "Indie & alternative"
+    ],
+    "url": "https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/",
+    "basis": "Original Doug Fir June 4 bill biography identifies the Portland group with indie folk; the June 5 date is separately listed by the venue."
+  },
   "year-of-the-cobra": {
     "name": "Year of the Cobra",
     "styles": [
@@ -1363,6 +1422,162 @@
   }
 };
   const artistBills = {
+  "auto-doug-fir-2027-02-20-5d5c526f99db": {
+    "title": "Deerhoof (Masks Requested by Artist)",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-20",
+    "url": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist/doug-fir/portland-oregon/",
+    "artists": [
+      "deerhoof"
+    ],
+    "remaining": [
+      "Earthball"
+    ]
+  },
+  "auto-doug-fir-2027-02-21-45f0264df9a6": {
+    "title": "Deerhoof (Masks Requested by Artist)",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-21",
+    "url": "https://dougfirlounge.com/event/deerhoof-masks-requested-by-artist-2/doug-fir/portland-oregon/",
+    "artists": [
+      "deerhoof"
+    ],
+    "remaining": [
+      "Earthball"
+    ]
+  },
+  "auto-doug-fir-2027-02-26-3fd799e45faa": {
+    "title": "Stephen Malkmus",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-26",
+    "url": "https://dougfirlounge.com/event/stephen-malkmus-4/doug-fir/portland-oregon/",
+    "artists": [
+      "stephen-malkmus"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-02-27-5dc1a32e427f": {
+    "title": "Stephen Malkmus",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-27",
+    "url": "https://dougfirlounge.com/event/stephen-malkmus/doug-fir/portland-oregon/",
+    "artists": [
+      "stephen-malkmus"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-02-28-cb310cc2a902": {
+    "title": "Stephen Malkmus",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-28",
+    "url": "https://dougfirlounge.com/event/stephen-malkmus-2/doug-fir/portland-oregon/",
+    "artists": [
+      "stephen-malkmus"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-03-01-ebb5b769451c": {
+    "title": "Stephen Malkmus",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-01",
+    "url": "https://dougfirlounge.com/event/stephen-malkmus-3/doug-fir/portland-oregon/",
+    "artists": [
+      "stephen-malkmus"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-03-11-d867a0261f26": {
+    "title": "Brant Bjork",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-11",
+    "url": "https://dougfirlounge.com/event/brant-bjork/doug-fir/portland-oregon/",
+    "artists": [
+      "brant-bjork"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-03-12-157aabc1560b": {
+    "title": "Ural Thomas & The Pain",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-12",
+    "url": "https://dougfirlounge.com/event/ural-thomas-the-pain/doug-fir/portland-oregon/",
+    "artists": [
+      "ural-thomas-the-pain"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-04-23-c1e535d9d6b4": {
+    "title": "Quasi",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-04-23",
+    "url": "https://dougfirlounge.com/event/quasi/doug-fir/portland-oregon/",
+    "artists": [
+      "quasi-pdx"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-04-24-165496c63f0a": {
+    "title": "Quasi",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-04-24",
+    "url": "https://dougfirlounge.com/event/quasi-2/doug-fir/portland-oregon/",
+    "artists": [
+      "quasi-pdx"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-05-04-39a0cd589c81": {
+    "title": "Earth Tongue",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-05-04",
+    "url": "https://dougfirlounge.com/event/earth-tongue/doug-fir/portland-oregon/",
+    "artists": [
+      "earth-tongue"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-06-04-9198abf25ef7": {
+    "title": "Blitzen Trapper",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-06-04",
+    "url": "https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/",
+    "artists": [
+      "blitzen-trapper"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-06-05-309d3b1ac98b": {
+    "title": "Blitzen Trapper",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-06-05",
+    "url": "https://dougfirlounge.com/event/blitzen-trapper-2/doug-fir/portland-oregon/",
+    "artists": [
+      "blitzen-trapper"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
   "twilight-cafe-and-bar-ignite-with-year-of-the-cobra-and-guest-2026-12-10": {
     "title": "Ignite with Year of the Cobra and guest",
     "venue": "Twilight Cafe and Bar",
