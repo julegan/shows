@@ -9,8 +9,8 @@ const {eligible} = require("../listing-tags");
 
 const terms = {
   "Punk":["punk","punk rock","street punk","crust punk","pop punk","oi!"],
-  "Post-punk":["post-punk"], "Hardcore":["hardcore","hardcore punk","post-hardcore"],
-  "Metal":["metal","black metal","death metal","doom metal","heavy metal","thrash metal","grindcore"],
+  "Post-punk":["post-punk"], "Hardcore":["hardcore","hardcore punk","post-hardcore","powerviolence","power violence"],
+  "Metal":["metal","black metal","death metal","doom metal","heavy metal","thrash metal","grindcore","metalcore","deathcore","sludge metal","stoner metal","technical death metal","progressive metal","djent"],
   "Rock":["rock","hard rock","psychedelic rock","stoner rock","rock n roll","post-rock"],
   "Noise & experimental":["experimental","noise rock","noise"],
   "Goth & darkwave":["goth","gothic rock","dark wave","darkwave"],
@@ -56,7 +56,7 @@ async function collect(events, today, getPage) {
   let changed = 0, unavailable = 0;
   const candidates = events.filter(e => e.startsAt.slice(0,10) >= today && eligible(e) &&
     ["Music","Unclassified"].includes(e.category) && !e.performerTags?.length &&
-    eventCalendar(e.url)?.calendar === "highwatermark" && e.venue === "High Water Mark Lounge");
+    ["highwatermark","soundcontrol"].includes(eventCalendar(e.url)?.calendar) && e.venue === "High Water Mark Lounge");
   for (const e of candidates.sort((a,b) => a.startsAt.localeCompare(b.startsAt))) {
     let page;
     try { page = await getPage(e.url); } catch { unavailable++; continue; }

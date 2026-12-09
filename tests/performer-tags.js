@@ -24,6 +24,22 @@ for (const changed of [html.replace("December 12","December 13"),html.replace("M
   assert.equal(coverage(listings,"2026-12-06").withStyle,1);
   assert.equal(coverage([event],"2026-12-06").missing.length,1);
   assert.equal(coverage([{...event,category:"Music"}],"2026-12-06").needStyle.length,1);
+  const promoter={...event,id:"promoter",url:"https://www.treetix.com/event/234567/soundcontrol"};
+  const excluded=[
+    {...promoter,id:"different-venue",venue:"Other Venue"},
+    {...promoter,id:"different-calendar",url:"https://www.treetix.com/event/234567/otherpromoter"},
+    {...promoter,id:"wrong-host",url:"https://example.org/event/234567/soundcontrol"}
+  ];
+  const promoterListings=[promoter,...excluded];
+  let requests=0;
+  const promoterResult=await collect(promoterListings,"2026-12-06",async url=>{
+    requests++;assert.equal(url,promoter.url);return page+card("Support","metalcore, technical death metal, sludge metal, powerviolence");
+  });
+  assert.equal(requests,1);
+  assert.equal(promoterResult.changed,1);
+  assert.deepEqual(promoter.musicStyles,["Metal","Hardcore"]);
+  assert(excluded.every(e=>!e.performerTags));
+  assert.equal((await collect(promoterListings,"2026-12-06",async()=>html)).changed,0);
   const karaoke = coverage([{...event,category:"Karaoke"}],"2026-12-06");
   assert.equal(karaoke.withInterest,1);
   assert.equal(karaoke.needStyle.length,0);
