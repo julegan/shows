@@ -575,7 +575,27 @@ async function fetchItems(source){
 }
 // Measure every valid source observation before reconciliation, not just new
 // proposals. Already-published bills still provide useful metadata evidence.
-function artistPilotMetrics(found,sourceRuns,sourceRegistry){
+// Previously approved event-specific performer cards are useful cross-source
+// identity research leads, not proof that a same-name artist is on a new bill.
+function priorPerformerEvidence(approved=[]){
+ const index=new Map();
+ for(const e of approved){
+  if(!e.performerTags?.length)continue;
+  const original=treetix.eventCalendar(e.url);
+  if(!original||!["highwatermark","soundcontrol"].includes(original.calendar)||e.venue!=="High Water Mark Lounge")continue;
+  for(const p of e.performerTags){
+   if(typeof p.name!=="string"||!/^https:\/\/[a-z0-9-]+\.bandcamp\.com\/?$/i.test(p.url||"")||!p.styles?.length)continue;
+   const key=p.name.normalize("NFC").trim().replace(/\s+/g," ").toLowerCase();
+   if(!key)continue;
+   const rows=index.get(key)||[];
+   if(!rows.some(row=>row.artistUrl===p.url&&row.eventUrl===e.url))rows.push({name:p.name,artistUrl:p.url,eventUrl:e.url,date:e.startsAt.slice(0,10),styles:[...p.styles]});
+   index.set(key,rows);
+  }
+ }
+ return index;
+}
+function artistPilotMetrics(found,sourceRuns,sourceRegistry,approved=[]){
+ const prior=priorPerformerEvidence(approved);
  const rows=[];
  for(const src of sourceRegistry.filter(s=>s.status==="pilot-enabled"&&s.adapter==="twilight-html")){
   const run=sourceRuns.find(r=>r.id===src.id);
@@ -588,7 +608,7 @@ function artistPilotMetrics(found,sourceRuns,sourceRegistry){
   for(const e of structured){
    const lineup=collapsedLineup(e);
    if(lineup)lineupResearch.push({eventId:e.id,title:e.title,date:e.startsAt?.slice(0,10)||"",eventUrl:e.url,status:lineup.status,
-    candidates:lineup.candidates.map(name=>({name,registryNameCandidates:diagnoseSourceArtist({name,urls:[]}).nameCandidates}))});
+    candidates:lineup.candidates.map(name=>({name,registryNameCandidates:diagnoseSourceArtist({name,urls:[]}).nameCandidates,priorEvidence:prior.get(name.normalize("NFC").trim().replace(/\s+/g," ").toLowerCase())||[]}))});
    // Count individual source performer records, not deduplicated artist names.
    for(const p of e.sourcePerformers){
     performers++;
@@ -642,6 +662,11 @@ function renderArtistPilot(rows){
  lines.push("","| Date | Original event title | Parsing status | Artist candidates (registry name candidates in parentheses) | Original listing |",
   "| --- | --- | --- | --- | --- |");
  for(const r of rows)for(const row of r.lineupResearch||[])lines.push("| "+[row.date,row.title,row.status,row.candidates.map(a=>a.name+" ("+a.registryNameCandidates+")").join("; ")||"(manual review)",row.eventUrl].map(cell).join(" | ")+" |");
+ lines.push("","### Prior approved performer evidence (identity research leads only)","",
+  "These records connect an extracted name to artist-specific Bandcamp evidence from a different approved original event. They do not establish that the same artist plays the current event. Review identity before binding or transferring genres.","",
+  "| Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |",
+  "| --- | --- | --- | --- | --- |");
+ for(const r of rows)for(const row of r.lineupResearch||[])for(const a of row.candidates)for(const p of a.priorEvidence||[])lines.push("| "+[row.title,a.name,p.artistUrl,p.eventUrl,p.styles.join(", ")].map(cell).join(" | ")+" |");
  return lines.join("\n")+"\n";
 }
 function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,artistPilot=[]){
@@ -738,7 +763,7 @@ async function run(opts={}){
  console.log(JSON.stringify({proposed:result.accepted.length,bySource:Object.fromEntries(sources.map(s=>[s.id,result.accepted.filter(e=>e.discovery?.sourceId===s.id).length])),held:result.held.length,skipped:result.skipped.length,errors}));
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("SAMPLE HELDS "+JSON.stringify(result.held.slice(0,14)));
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("PROPOSED TITLES "+JSON.stringify(result.accepted.map(e=>({date:e.startsAt.slice(0,10),title:e.title,url:e.url}))));
- const artistPilot=artistPilotMetrics(found,sourceRuns,registry.sources);
+ const artistPilot=artistPilotMetrics(found,sourceRuns,registry.sources,parsed.events);
  if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes,artistPilot));
  const reviewResult={...result,errors,sourceRuns,changes,corrections,treetixReview,independentMusicReview,artistPilot};
  if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length)return reviewResult;
