@@ -35,6 +35,7 @@ const independentMusicCoverage=require("./independent-music-coverage");
 const mammoth=require("./mammoth-importer");
 const the1905=require("./the-1905-importer");
 const {classifyEvent}=require("./event-classification");
+const {sourceArtistReview}=require("../listing-tags");
 const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
@@ -179,14 +180,22 @@ function extract(item,src,now){
  if(blocked)return {hold:"Historical source conflict: "+blocked.reason,title,url,date};
  const sourceMatch=reviewed.forEvent({url,title,venue:item.venue||src.venue,date});
  const classification=sourceMatch||classifyEvent({...item,sourceId:src.id}),category=classification.category;
+ // Pilot only on the official Twilight adapter, which extracts typed musical
+ // performers from its event schema. This never changes the source trust lane.
+ const sourcePerformers=src.adapter==="twilight-html"&&category==="Music"&&Array.isArray(item.sourcePerformers)?item.sourcePerformers:null;
+ const artistReview=sourceArtistReview(sourcePerformers);
+ const artistStyles=artistReview?.evidence.flatMap(a=>a.styles)||[];
+ const musicStyles=[...new Set([...classification.musicStyles,...artistStyles])];
  const asof=localDay(now);
  const identity=src.adapter==="turntable-1905-ssr"?url+"|performance:"+String(item.sourcePerformanceId||""):src.adapter==="black-water-ics"?String(item.uid||url)+"|"+date:src.adapter==="kenton-official-html"?url+"|"+norm(title):url;
  const id="auto-"+src.id+"-"+date+"-"+crypto.createHash("sha256").update(identity).digest("hex").slice(0,12);
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
  return {event:{
   id,title,subtitle:"Source-discovered venue event · details need review",category,
-  tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),"Time needs confirmation","Format needs confirmation"],
-  musicStyles:classification.musicStyles,eventFormat:"unverified",
+  tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),"Time needs confirmation","Format needs confirmation"],
+  musicStyles,eventFormat:"unverified",
+  ...(sourcePerformers?.length?{sourcePerformers}:{}),
+  ...(artistReview?.evidence.length?{artistGenreEvidence:artistReview.evidence}:{}),
   classificationEvidence:classification.evidence,
   ...(classification.evidenceUrl?{classificationSourceUrl:classification.evidenceUrl}:{}),
   startTimeKind:dateOnly?"date-only":"listed",startsAt:start,endsAt:null,venue:item.venue||src.venue,address:item.address===undefined?src.address:item.address,neighborhood:item.neighborhood||src.neighborhood||"Not confirmed",
