@@ -153,3 +153,42 @@ assert.equal(moved.held.length,1);
  assert.equal(result.accepted.length+result.held.length+result.skipped.length,1);
  console.log("PASS — source discovery parsing, primary URL policy, music holds, exact Pacific/DST, duplicate safety and review statuses");
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+/* Source performer evidence can be reused without guessing names or lineups. */
+{
+ const {parseTwilightDetail}=require("../scripts/priority-importers");
+ const {apply,sourceArtistReview}=require("../listing-tags");
+ const twilight=JSON.parse(fs.readFileSync(path.join(root,"discovery/sources.json"),"utf8")).sources.find(s=>s.id==="twilight");
+ const url="https://www.twilightcafeandbar.com/event/987124/fixture-performer-evidence";
+ const event={"@type":"MusicEvent",name:"Fixture mixed bill",startDate:"2026-11-10T20:00:00-08:00",
+  location:{name:"Twilight Cafe and Bar"},performer:[
+   {"@type":"MusicGroup",name:"High on Fire",url:"https://highonfireofficial.com/"},
+   {"@type":"MusicGroup",name:"Unknown Support",url:"https://example.org/support"},
+   {"@type":"Organization",name:"Unrelated organizer",url:"https://example.org/organizer"}
+  ]};
+ const parse=obj=>parseTwilightDetail('<script type="application/ld+json">'+JSON.stringify(obj)+'</script>',url,twilight);
+ const result=parse(event);
+ assert.equal(result.sourcePerformers.length,2,"Only event-linked musical performers retained");
+ assert(result.sourcePerformers.some(p=>p.name==="Unknown Support"));
+ const candidate=extract(result,twilight,now).event;
+ assert(candidate,"Source performer fixture is eligible");
+ assert(candidate.musicStyles.includes("Metal"),"Known artist with matching URL classified during ingestion");
+ assert(candidate.tags.includes("Artist-evidenced Metal"));
+ assert(candidate.artistGenreEvidence.some(a=>a.name==="High on Fire"));
+ const prepared=apply(candidate);
+ assert(prepared.unreviewedArtists.includes("Unknown Support"));
+ assert(prepared.unreviewedArtists.includes("Full source lineup not independently verified"));
+ for(const performer of [
+  {"@type":"MusicGroup",name:"High on Fire"},
+  {"@type":"MusicGroup",name:"High on Fire",url:"https://example.org/another-band"},
+  {"@type":"MusicGroup",name:"Other artist",url:"https://highonfireofficial.com/"},
+  {"@type":"Organization",name:"High on Fire",url:"https://highonfireofficial.com/"}
+ ]){
+  const other=extract(parse({...event,performer:[performer]}),twilight,now).event;
+  assert(other&&!other.musicStyles.includes("Metal"),"No artist genre from name alone, mismatched URL/name, or nonperformer type");
+ }
+ const karaoke=extract(parse({...event,name:"Karaoke Night"}),twilight,now).event;
+ assert.equal(karaoke.category,"Karaoke");
+ assert(!karaoke.musicStyles.includes("Metal"),"Explicit nonmusic format takes precedence");
+ assert(!sourceArtistReview([{name:"High on Fire",urls:["https://highonfireofficial.com/?other=1"]}]).evidence.length);
+}
