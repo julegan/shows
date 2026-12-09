@@ -36,6 +36,7 @@ const mammoth=require("./mammoth-importer");
 const the1905=require("./the-1905-importer");
 const {classifyEvent}=require("./event-classification");
 const {sourceArtistReview,diagnoseSourceArtist}=require("../listing-tags");
+const {collapsedLineup}=require("./lineup-candidates");
 const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
@@ -583,8 +584,11 @@ function artistPilotMetrics(found,sourceRuns,sourceRegistry){
   const music=observed.filter(e=>e.category==="Music");
   const structured=music.filter(e=>e.sourcePerformers?.length);
   let performers=0,matched=0,unmatched=0,genreAddedBills=0,matchedBills=0;
-  const unresolved=[];
+  const unresolved=[],lineupResearch=[];
   for(const e of structured){
+   const lineup=collapsedLineup(e);
+   if(lineup)lineupResearch.push({eventId:e.id,title:e.title,date:e.startsAt?.slice(0,10)||"",eventUrl:e.url,status:lineup.status,
+    candidates:lineup.candidates.map(name=>({name,registryNameCandidates:diagnoseSourceArtist({name,urls:[]}).nameCandidates}))});
    // Count individual source performer records, not deduplicated artist names.
    for(const p of e.sourcePerformers){
     performers++;
@@ -600,7 +604,7 @@ function artistPilotMetrics(found,sourceRuns,sourceRegistry){
   }
   rows.push({sourceId:src.id,status:run?.status||"not-run",observed:observed.length,
    music:music.length,structured:structured.length,matchedBills,performers,matched,unmatched,genreAddedBills,
-   lineupUnverified:structured.length,unresolved});
+   lineupUnverified:structured.length,unresolved,lineupResearch});
  }
  return rows;
 }
@@ -627,6 +631,17 @@ function renderArtistPilot(rows){
   for(const d of r.unresolved)lines.push("| "+[d.date,d.title,d.name||"(missing)",d.reason,d.nameCandidates,d.linkCandidates,d.links.join(", ")||"(none)",d.eventUrl].map(cell).join(" | ")+" |");
  }
 
+ lines.push("","### Collapsed lineup research (candidates only)","",
+  "These names are parsed from a source field that repeats the full event title without identity links. They are leads, not verified artist identities or genre claims. Registry name candidates never authorize reuse. Program and ambiguous titles may require manual interpretation.","",
+  "| Source | Collapsed fields | Fields with candidates | Artist candidate observations | Unparsed fields |",
+  "| --- | ---: | ---: | ---: | ---: |");
+ for(const r of rows){
+  const research=r.lineupResearch||[];
+  lines.push("| "+[r.sourceId,research.length,research.filter(x=>x.candidates.length).length,research.reduce((n,x)=>n+x.candidates.length,0),research.filter(x=>!x.candidates.length).length].map(cell).join(" | ")+" |");
+ }
+ lines.push("","| Date | Original event title | Parsing status | Artist candidates (registry name candidates in parentheses) | Original listing |",
+  "| --- | --- | --- | --- | --- |");
+ for(const r of rows)for(const row of r.lineupResearch||[])lines.push("| "+[row.date,row.title,row.status,row.candidates.map(a=>a.name+" ("+a.registryNameCandidates+")").join("; ")||"(manual review)",row.eventUrl].map(cell).join(" | ")+" |");
  return lines.join("\n")+"\n";
 }
 function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,artistPilot=[]){
