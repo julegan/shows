@@ -30,6 +30,10 @@ Collect every eligible future dated event from supported sources within configur
 
 The daily workflow runs `scripts/report-tag-coverage.js` and retains `discovery/tag-coverage.md` in its artifact. Use the prepared, eligible records and both overlapping queues: missing specific interests and confirmed music missing genre. Research earliest upcoming bills and under-tagged venues first, then continue across the full horizon. Report counts by venue and date window; keep proposed changes distinct from merged and live changes.
 
+### Structured artist evidence pilot
+
+Twilight's original event JSON-LD is the first adapter to retain explicitly typed musical performers and their HTTPS identity links. Ingestion can reuse an existing artist record in `listing-tags.js` only when both the normalized performer name and a reviewed identity URL match exactly and uniquely. Name-only and unmatched performers remain research candidates; the structured roster is not proof of full lineup coverage. Explicit nonmusic formats retain precedence. The pilot does not modify approved event records, expand trusted publication, or require an external artist API. Inspect real source metadata availability before extending to additional adapters; fixtures prove behavior, not live match yield.
+
 ## Source health, investigation and recovery
 
 The per-run source-health summary distinguishes checked, empty, failed and held results; it is not a persistent uptime history or proof of coverage. Inspect counts, date horizon and source-specific holds. Treat unexplained zeros, schema changes, redirects, access errors and source disappearance as investigation work, not as cancellations or proof that a venue has no shows.
