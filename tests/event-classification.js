@@ -154,3 +154,39 @@ for(const x of ["SOLD OUT: Wednesday Night Special: Kyle Kinane (Early)","SOLD O
 }
 
 console.log("PASS — event-specific format and style evidence with negative comedy, games, brand-name, venue and artist-only cases");
+
+test("Grindcore live show", "Music", ["Metal"]);
+test("Djent concert", "Music", ["Metal"]);
+test("Powerviolence show", "Music", ["Hardcore"]);
+test("D-beat live show", "Music", ["Punk"]);
+test("Grindcore trivia night", "Other");
+const listingTags=require("../listing-tags");
+const {coverage}=require("../scripts/report-tag-coverage");
+const ids=[
+ "twilight-cafe-and-bar-ignite-with-year-of-the-cobra-and-guest-2026-12-10",
+ "auto-twilight-2026-12-17-0e8fa286da6f",
+ "auto-soundcontrol-pdx-2026-12-20-7e9fe44c6451",
+ "auto-twilight-2027-01-03-fb229dc23d12",
+ "auto-star-theater-2027-03-14-abc285d8be04"
+];
+for(const id of ids){
+ const original=objects.find(e=>e.id===id);
+ assert(original, "Verified source occurrence retained: "+id);
+ const prepared=listingTags.apply(original);
+ assert(prepared.musicStyles.includes("Metal"), "Verified bill discoverable as Metal: "+id);
+ assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.basis&&a.name));
+ assert(prepared.unreviewedArtists.length,"Partial artist roster is not considered complete");
+ for(const style of original.musicStyles||[])assert(prepared.musicStyles.includes(style),"Existing styles retained");
+ for(const variant of [{title:"Unrelated bill"},{venue:"Wrong venue"},{url:"https://example.org/other"},{startsAt:"2027-12-31T20:00:00-08:00"},{id:"unreviewed-same-name"}]){
+  const unmatched=listingTags.apply({...original,...variant});
+  assert(!unmatched.artistGenreEvidence,"Unverified artist identity cannot inherit evidence");
+ }
+}
+const ignite=listingTags.apply(objects.find(e=>e.id===ids[0]));
+assert(ignite.musicStyles.includes("Hardcore")&&ignite.musicStyles.includes("Metal"),"Mixed bill retains both genres");
+const conjurer=listingTags.apply(objects.find(e=>e.id===ids[3]));
+assert(conjurer.musicStyles.includes("Hardcore")&&conjurer.musicStyles.includes("Metal"),"Supporting act contributes genres");
+const report=coverage(objects,"2026-12-08","2027-03-14");
+assert(report.incompleteBills.some(e=>e.id===ids[0]),"Already tagged mixed bills remain in artist review queue");
+assert(report.coreSceneReview.some(e=>e.id===ids[0]),"Core scene review includes partially classified bill");
+console.log("PASS — underground vocabulary, exact artist identity, mixed bills and partial review queues");
