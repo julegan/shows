@@ -1467,15 +1467,30 @@
   function identityName(value) {
     return typeof value === "string" ? value.normalize("NFC").trim().replace(/\s+/g," ").toLowerCase() : "";
   }
+  // Share the exact same match logic between ingestion and diagnostics.
+  function inspectArtistIdentity(performer) {
+    const name = typeof performer?.name === "string" ? performer.name.trim() : "";
+    const links = new Set((Array.isArray(performer?.urls) ? performer.urls : []).map(identityUrl).filter(Boolean));
+    const registry = Object.values(artists);
+    const nameMatches = registry.filter(a => identityName(a.name) === identityName(name));
+    const linkMatches = registry.filter(a => [a.url, ...(a.identityUrls || [])].some(url => links.has(identityUrl(url))));
+    const matches = name ? nameMatches.filter(a => linkMatches.includes(a)) : [];
+    const reason = !name ? "missing-name" : matches.length === 1 ? "matched" :
+      matches.length > 1 ? "ambiguous-identity" : !links.size ? "missing-identity-link" :
+      nameMatches.length ? "name-known-link-mismatch" :
+      linkMatches.length ? "link-known-name-mismatch" : "registry-gap";
+    return {name, links:[...links], matches, reason, nameCandidates:nameMatches.length, linkCandidates:linkMatches.length};
+  }
+  function diagnoseSourceArtist(performer) {
+    const {matches, ...diagnostic} = inspectArtistIdentity(performer);
+    return diagnostic;
+  }
   function sourceArtistReview(performers) {
     if (!Array.isArray(performers) || !performers.length) return null;
     const evidence = [], remaining = [];
     for (const performer of performers.slice(0,30)) {
-      const name = typeof performer?.name === "string" ? performer.name.trim() : "";
+      const {name,matches} = inspectArtistIdentity(performer);
       if (!name) continue;
-      const links = new Set((Array.isArray(performer.urls) ? performer.urls : []).map(identityUrl).filter(Boolean));
-      const matches = Object.values(artists).filter(a => identityName(a.name) === identityName(name) &&
-        [a.url, ...(a.identityUrls || [])].some(url => links.has(identityUrl(url))));
       if (matches.length === 1) {
         if (!evidence.includes(matches[0])) evidence.push(matches[0]);
       } else if (!remaining.includes(name)) remaining.push(name);
@@ -1553,7 +1568,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview};
+  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();
