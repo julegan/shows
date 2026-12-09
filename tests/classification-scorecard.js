@@ -552,3 +552,20 @@ assert.equal(dougFirCoverage.musicWithArtistEvidence,22);
 assert.deepEqual(applyListingTags(dougFirReviewed[2][0]).unreviewedArtists,['Earthball']);
 assert.deepEqual(applyListingTags(dougFirReviewed[4][0]).unreviewedArtists,['Spite House']);
 console.log('Doug Fir cohort: 22 exact dated occurrences, evidence, unchanged raw records and identity mismatch guards passed');
+
+
+// A dated full-snapshot observation makes the proposed result reproducible in
+// PR CI, where the main-only classification artifact is not retained.
+// Do not assert fixed aggregate totals as the approved dataset evolves.
+const approvedDougSnapshot=require('../scripts/discover-events').parseFile(
+  require('node:fs').readFileSync(require('node:path').join(__dirname,'../events.js'),'utf8')
+).events;
+const dougFirSnapshotDate='2026-12-08';
+const dougFirSnapshot=metrics(coverage(approvedDougSnapshot,dougFirSnapshotDate),dougFirSnapshotDate);
+const dougFirVenueSnapshot=dougFirSnapshot.venues.find(v=>v.venue==='Doug Fir Lounge');
+console.log('Doug Fir delivery observation '+JSON.stringify({
+  from:dougFirSnapshot.from,listings:dougFirSnapshot.listings,withInterest:dougFirSnapshot.withInterest,
+  missingInterest:dougFirSnapshot.missingInterest,withStyle:dougFirSnapshot.withStyle,
+  confirmedMusic:dougFirSnapshot.confirmedMusic,missingMusicGenre:dougFirSnapshot.missingMusicGenre,
+  venue:dougFirVenueSnapshot
+}));
