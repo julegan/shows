@@ -32,9 +32,37 @@ assert.match(render(snapshot),/Genre gaps by venue/);
 const source={id:'twilight',status:'pilot-enabled',adapter:'twilight-html'};
 const sourceEvent={...base,id:'observed',discovery:{sourceId:source.id},tags:['Artist-evidenced Metal'],sourcePerformers:[{name:'Year of the Cobra',urls:['https://yearofthecobra.bandcamp.com/album/year-of-the-cobra']},{name:'Unresolved fixture',urls:[]}],artistGenreEvidence:[{name:'Year of the Cobra'}]};
 const observed=artistPilotMetrics([{event:sourceEvent},{event:sourceEvent},{event:{...sourceEvent,id:'unknown',sourcePerformers:[],artistGenreEvidence:[],tags:[]}}],[{id:source.id,status:'checked'}],[source]);
-assert.deepEqual(observed,[{sourceId:'twilight',status:'checked',observed:2,music:2,structured:1,matchedBills:1,performers:2,matched:1,unmatched:1,genreAddedBills:1,lineupUnverified:1}]);
+assert.deepEqual(observed.map(({unresolved,...totals})=>totals),[{sourceId:'twilight',status:'checked',observed:2,music:2,structured:1,matchedBills:1,performers:2,matched:1,unmatched:1,genreAddedBills:1,lineupUnverified:1}]);
+assert.equal(observed[0].unresolved.length,1);
+assert.equal(observed[0].unresolved[0].reason,'missing-identity-link');
+assert.equal(observed[0].unresolved[0].eventId,'observed');
+assert.match(renderArtistPilot(observed),/Unresolved fixture/);
 assert.match(renderArtistPilot(observed),/before reconciliation/);
 const failed=artistPilotMetrics([],[{id:source.id,status:'failed'}],[source])[0];
 assert.equal(failed.status,'failed');
 assert.equal(failed.observed,0);
 console.log('Artist pilot and genre/venue scorecard fixtures passed');
+
+const {diagnoseSourceArtist,sourceArtistReview}=require('../listing-tags');
+const verifiedUrl='https://yearofthecobra.bandcamp.com/album/year-of-the-cobra';
+const identityCases=[
+ [{name:' Year of the COBRA ',urls:[verifiedUrl]},'matched',1,1],
+ [{name:'Year of the Cobra',urls:[]},'missing-identity-link',1,0],
+ [{name:'Unknown artist',urls:[]},'missing-identity-link',0,0],
+ [{name:'Year of the Cobra',urls:['https://example.org/another-artist']},'name-known-link-mismatch',1,0],
+ [{name:'Unconfirmed alias',urls:[verifiedUrl]},'link-known-name-mismatch',0,1],
+ [{name:'Unknown artist',urls:['https://example.org/unknown']},'registry-gap',0,0],
+ [{name:'Year of the Cobra',urls:[verifiedUrl+'?other=1']},'missing-identity-link',1,0],
+ [{name:'',urls:[verifiedUrl]},'missing-name',0,1]
+];
+for(const [performer,reason,nameCandidates,linkCandidates] of identityCases){
+ const d=diagnoseSourceArtist(performer);
+ assert.equal(d.reason,reason);
+ assert.equal(d.nameCandidates,nameCandidates);
+ assert.equal(d.linkCandidates,linkCandidates);
+ assert.equal(!!sourceArtistReview([performer])?.evidence.length,reason==='matched','Diagnostics must use the same match predicate');
+}
+const diagnosticReport=renderArtistPilot([{...observed[0],unresolved:[{...observed[0].unresolved[0],name:'<script>|bad\nmarkup',links:[]}]}]);
+assert(!diagnosticReport.includes('<script>'));
+assert.match(diagnosticReport,/&lt;script&gt; bad markup/);
+console.log('Artist identity diagnostic fixtures passed');
