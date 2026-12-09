@@ -35,7 +35,7 @@ const independentMusicCoverage=require("./independent-music-coverage");
 const mammoth=require("./mammoth-importer");
 const the1905=require("./the-1905-importer");
 const {classifyEvent}=require("./event-classification");
-const {sourceArtistReview}=require("../listing-tags");
+const {sourceArtistReview,diagnoseSourceArtist}=require("../listing-tags");
 const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
@@ -583,18 +583,24 @@ function artistPilotMetrics(found,sourceRuns,sourceRegistry){
   const music=observed.filter(e=>e.category==="Music");
   const structured=music.filter(e=>e.sourcePerformers?.length);
   let performers=0,matched=0,unmatched=0,genreAddedBills=0,matchedBills=0;
+  const unresolved=[];
   for(const e of structured){
    // Count individual source performer records, not deduplicated artist names.
    for(const p of e.sourcePerformers){
     performers++;
-    if(sourceArtistReview([p])?.evidence.length)matched++;else unmatched++;
+    const d=diagnoseSourceArtist(p);
+    if(d.reason==="matched")matched++;
+    else {
+     unmatched++;
+     unresolved.push({...d,eventId:e.id,title:e.title,date:e.startsAt?.slice(0,10)||"",eventUrl:e.url});
+    }
    }
    if(e.artistGenreEvidence?.length)matchedBills++;
    if(e.tags.some(t=>t.startsWith("Artist-evidenced ")))genreAddedBills++;
   }
   rows.push({sourceId:src.id,status:run?.status||"not-run",observed:observed.length,
    music:music.length,structured:structured.length,matchedBills,performers,matched,unmatched,genreAddedBills,
-   lineupUnverified:structured.length});
+   lineupUnverified:structured.length,unresolved});
  }
  return rows;
 }
@@ -604,6 +610,23 @@ function renderArtistPilot(rows){
   "| Source | Status | Observed | Known music | Structured roster | Matched bills | Performer records | Matched | Unmatched | New genre on bill | Lineup unverified |",
   "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"];
  for(const r of rows)lines.push("| "+[r.sourceId,r.status,r.observed,r.music,r.structured,r.matchedBills,r.performers,r.matched,r.unmatched,r.genreAddedBills,r.lineupUnverified].join(" | ")+" |");
+ const cell=value=>String(value??"").replace(/[|\r\n]/g," ").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/\x60/g,"'").slice(0,1200);
+ lines.push("","### Unmatched artist identity diagnostics","",
+  "Reasons are evidence gaps, not genre assertions. Name and URL candidate counts are separate: a missing link can also coincide with a registry gap. Only uniquely matched name-and-link pairs qualify for reuse.","",
+  "| Source | Reason | Performer observations |","| --- | --- | ---: |");
+ for(const r of rows){
+  const counts=new Map();
+  for(const d of r.unresolved||[])counts.set(d.reason,(counts.get(d.reason)||0)+1);
+  for(const [reason,count] of [...counts].sort((a,b)=>a[0].localeCompare(b[0])))lines.push("| "+[r.sourceId,reason,count].map(cell).join(" | ")+" |");
+ }
+ for(const r of rows){
+  if(!r.unresolved?.length)continue;
+  lines.push("","#### "+cell(r.sourceId)+" — individual unresolved performers","",
+   "| Date | Event | Performer | Reason | Registry name candidates | Registry URL candidates | Source identity links | Original listing |",
+   "| --- | --- | --- | --- | ---: | ---: | --- | --- |");
+  for(const d of r.unresolved)lines.push("| "+[d.date,d.title,d.name||"(missing)",d.reason,d.nameCandidates,d.linkCandidates,d.links.join(", ")||"(none)",d.eventUrl].map(cell).join(" | ")+" |");
+ }
+
  return lines.join("\n")+"\n";
 }
 function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,artistPilot=[]){
