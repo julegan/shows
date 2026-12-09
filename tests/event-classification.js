@@ -175,7 +175,8 @@ for(const id of ids){
  const prepared=listingTags.apply(original);
  assert(prepared.musicStyles.includes("Metal"), "Verified bill discoverable as Metal: "+id);
  assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.basis&&a.name));
- assert(prepared.unreviewedArtists.length,"Partial artist roster is not considered complete");
+ if(id===ids[0]||id===ids[1])assert.deepEqual(prepared.unreviewedArtists,[],"All currently published named artists have reviewed genre evidence");
+ else assert(prepared.unreviewedArtists.length,"Partial artist roster is not considered complete");
  for(const style of original.musicStyles||[])assert(prepared.musicStyles.includes(style),"Existing styles retained");
  for(const variant of [{title:"Unrelated bill"},{venue:"Wrong venue"},{url:"https://example.org/other"},{startsAt:"2027-12-31T20:00:00-08:00"},{id:"unreviewed-same-name"}]){
   const unmatched=listingTags.apply({...original,...variant});
@@ -187,8 +188,8 @@ assert(ignite.musicStyles.includes("Hardcore")&&ignite.musicStyles.includes("Met
 const conjurer=listingTags.apply(objects.find(e=>e.id===ids[3]));
 assert(conjurer.musicStyles.includes("Hardcore")&&conjurer.musicStyles.includes("Metal"),"Supporting act contributes genres");
 const report=coverage(objects,"2026-12-08","2027-03-14");
-assert(report.incompleteBills.some(e=>e.id===ids[0]),"Already tagged mixed bills remain in artist review queue");
-assert(report.coreSceneReview.some(e=>e.id===ids[0]),"Core scene review includes partially classified bill");
+assert(report.incompleteBills.some(e=>e.id===ids[3]),"Already tagged mixed bills with unresolved support remain in artist review queue");
+assert(report.coreSceneReview.some(e=>e.id===ids[3]),"Core scene review includes partially classified bill");
 console.log("PASS — underground vocabulary, exact artist identity, mixed bills and partial review queues");
 
 const coreBatchTwo = {
@@ -263,3 +264,31 @@ for(const [id,expected] of Object.entries(coreBatchTwo)){
   "Changed source identity cannot inherit evidence");
 }
 console.log("PASS — second core-scene evidence batch");
+
+const newTwilightReviews={
+ "auto-twilight-2026-12-11-a8be39e679a1":["Americana","Folk & bluegrass"],
+ "auto-twilight-2026-12-13-29015bf556f4":["Indie & alternative","R&B & soul"],
+ "auto-twilight-2026-12-18-6a765a48fe4d":["Rock"]
+};
+for(const [id,styles] of Object.entries(newTwilightReviews)){
+ const original=objects.find(e=>e.id===id);
+ assert(original);
+ const prepared=listingTags.apply(original);
+ assert(styles.every(s=>prepared.musicStyles.includes(s)));
+ assert(prepared.unreviewedArtists.length);
+ assert(!listingTags.apply({...original,title:"Different bill"}).artistGenreEvidence);
+}
+const updatedIgnite=require("../program").prepare(objects).find(e=>e.id===ids[0]);
+assert.equal(updatedIgnite.title,"Ignite w/ Year of the Cobra, Berzerk, Witness The End");
+assert.equal(updatedIgnite.url,"https://www.twilightcafeandbar.com/event/467469/ignite-w-year-of-the-cobra-berzerk-witness-the-end");
+assert(["Punk","Metal","Hardcore"].every(s=>updatedIgnite.musicStyles.includes(s)));
+assert.equal(updatedIgnite.artistGenreEvidence.length,4);
+assert.deepEqual(updatedIgnite.unreviewedArtists,[]);
+const originalIgnite=objects.find(e=>e.id===ids[0]);
+assert.equal(require("../program").prepare([{...originalIgnite,venue:"Wrong venue"}])[0].title,originalIgnite.title);
+const wizzerd=listingTags.apply(objects.find(e=>e.id===ids[1]));
+assert.equal(wizzerd.artistGenreEvidence.length,3);
+const punkmas=listingTags.apply(objects.find(e=>e.id==="auto-twilight-2026-12-12-c36ba72e546d"));
+assert.equal(punkmas.artistGenreEvidence.length,3);
+assert.deepEqual(punkmas.unreviewedArtists,["The Seditionist"]);
+console.log("PASS — verified Twilight evidence and original occurrence lineup correction");
