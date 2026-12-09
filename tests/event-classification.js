@@ -190,3 +190,76 @@ const report=coverage(objects,"2026-12-08","2027-03-14");
 assert(report.incompleteBills.some(e=>e.id===ids[0]),"Already tagged mixed bills remain in artist review queue");
 assert(report.coreSceneReview.some(e=>e.id===ids[0]),"Core scene review includes partially classified bill");
 console.log("PASS — underground vocabulary, exact artist identity, mixed bills and partial review queues");
+
+const coreBatchTwo = {
+  "auto-black-water-2026-12-18-b020152f227a": [
+    "Metal",
+    "Goth & darkwave",
+    "Industrial & EBM"
+  ],
+  "auto-roseland-2026-12-30-e9b883896dc5": [
+    "Metal"
+  ],
+  "auto-roseland-2027-01-26-b6554e94fbdd": [
+    "Metal"
+  ],
+  "auto-wonder-ballroom-2027-02-09-cba3ae68a926": [
+    "Metal"
+  ],
+  "auto-dantes-2027-02-17-f1f798518f39": [
+    "Metal"
+  ],
+  "auto-soundcontrol-pdx-2027-02-26-e47984094271": [
+    "Metal",
+    "Hardcore"
+  ],
+  "auto-hawthorne-theatre-2027-02-28-c5c8e46957cd": [
+    "Metal"
+  ],
+  "auto-hawthorne-theatre-2027-03-15-b9adce3bdb00": [
+    "Metal"
+  ],
+  "auto-hawthorne-theatre-2027-01-20-5a511860449a": [
+    "Hardcore"
+  ],
+  "auto-dantes-2027-01-29-a2aba6636b68": [
+    "Metal"
+  ],
+  "auto-roseland-2027-02-25-612c04461719": [
+    "Metal"
+  ],
+  "auto-hawthorne-theatre-2027-03-12-60aa893a7e8a": [
+    "Metal"
+  ],
+  "auto-hawthorne-theatre-2027-03-25-061990fa9aa6": [
+    "Metal"
+  ],
+  "auto-dantes-2026-12-12-0c46b982bc42": [
+    "Punk",
+    "Emo"
+  ],
+  "auto-twilight-2026-12-12-c36ba72e546d": [
+    "Punk",
+    "Hardcore",
+    "Reggae & ska"
+  ],
+  "auto-hawthorne-theatre-2027-03-09-16c009e325cf": [
+    "Metal"
+  ],
+  "auto-roseland-2026-12-31-935c7a7a8b0f": [
+    "Punk",
+    "Folk & bluegrass",
+    "Jazz"
+  ]
+};
+for(const [id,expected] of Object.entries(coreBatchTwo)){
+ const original=objects.find(e=>e.id===id);
+ assert(original,"Reviewed core-scene occurrence still exists: "+id);
+ const prepared=listingTags.apply(original);
+ for(const style of expected)assert(prepared.musicStyles.includes(style),"Core-scene bill discoverable as "+style+": "+id);
+ assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.name&&a.basis));
+ assert(prepared.unreviewedArtists.length,"Unverified supporting lineup remains explicitly incomplete");
+ assert(!listingTags.apply({...original,url:"https://example.org/unverified"}).artistGenreEvidence,
+  "Changed source identity cannot inherit evidence");
+}
+console.log("PASS — second core-scene evidence batch");
