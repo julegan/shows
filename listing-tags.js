@@ -1268,6 +1268,98 @@
     "identityUrls": [
       "https://slendergems.bandcamp.com/"
     ]
+  },
+  "eyes-set-to-kill": {
+    "name": "Eyes Set To Kill",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://theduckclub.com/show/eyes-set-to-kill/",
+    "basis": "Tour promoter describes the Tempe band as alternative metal; Hawthorne confirms the December 12 bill."
+  },
+  "sicksense": {
+    "name": "Sicksense",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://sicksense.com/",
+    "basis": "Official band site describes metalcore, nu metal and djent."
+  },
+  "twist-it-philadelphia": {
+    "name": "Twist It",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://twistitband.com/home",
+    "basis": "Official artist site describes Philadelphia hard rock and lists the exact Hawthorne Theatre tour date."
+  },
+  "as-the-life-leaves-your-eyes": {
+    "name": "asthelifeleavesyoureyes",
+    "styles": [
+      "Metal",
+      "Hardcore"
+    ],
+    "url": "https://asthelifeleavesyoureyes.bandcamp.com/album/you-left-a-sinner-covered-in-the-blood",
+    "basis": "Portland band's own release is tagged metalcore, metal and northwest hardcore.",
+    "identityUrls": [
+      "https://asthelifeleavesyoureyes.bandcamp.com/"
+    ]
+  },
+  "nightfell-pdx": {
+    "name": "Nightfell",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://southernlord.com/nightfell-portland-outfit-to-co-release-debut-album-via-southern-lord-parasitic/",
+    "basis": "Label identifies the Portland metal duo and describes its debut as extreme metal.",
+    "identityUrls": [
+      "https://nightfell.bandcamp.com/music",
+      "https://nightfell.bandcamp.com/"
+    ]
+  },
+  "hog-pdx": {
+    "name": "HÖG",
+    "styles": [
+      "Metal",
+      "Rock",
+      "Punk"
+    ],
+    "url": "https://hogpdx.bandcamp.com/album/blackhole",
+    "basis": "Portland artist's album identifies its local origin and tags heavy metal, hard rock and punk rock.",
+    "identityUrls": [
+      "https://hogpdx.bandcamp.com/"
+    ]
+  },
+  "stainless-pdx": {
+    "name": "Stainless",
+    "styles": [
+      "Metal",
+      "Rock"
+    ],
+    "url": "https://stainlesspdx.bandcamp.com/album/lady-of-lust-steel",
+    "basis": "Portland band's own album description specifies heavy metal and hard rock.",
+    "identityUrls": [
+      "https://stainlesspdx.bandcamp.com/"
+    ]
+  },
+  "barbelith-baltimore": {
+    "name": "Barbelith",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://barbelith.bandcamp.com/album/barbelith-trh",
+    "basis": "Artist's split release with billed headliner Trhä identifies the Baltimore atmospheric black metal band.",
+    "identityUrls": [
+      "https://barbelith.bandcamp.com/"
+    ]
+  },
+  "vulvodynia": {
+    "name": "Vulvodynia",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://uniqueleaderrecords.bandcamp.com/track/eulogy-of-ashes",
+    "basis": "Record label describes the band's melodic death metal direction."
   }
 };
   const artistBills = {
@@ -1303,12 +1395,11 @@
     "date": "2026-12-20",
     "url": "https://www.treetix.com/event/204929/soundcontrol",
     "artists": [
-      "early-moods"
+      "early-moods",
+      "hog-pdx",
+      "stainless-pdx"
     ],
-    "remaining": [
-      "H.O.G.",
-      "Stainless"
-    ]
+    "remaining": []
   },
   "auto-twilight-2027-01-03-fb229dc23d12": {
     "title": "Conjurer w/ Armed for Apocalypse & Guest",
@@ -1343,11 +1434,10 @@
     "url": "https://bar.blackwaterpdx.com/",
     "artists": [
       "spirit-possession",
-      "puerta-negra"
+      "puerta-negra",
+      "nightfell-pdx"
     ],
-    "remaining": [
-      "Nightfell"
-    ]
+    "remaining": []
   },
   "auto-roseland-2026-12-30-e9b883896dc5": {
     "title": "High On Fire",
@@ -1392,11 +1482,10 @@
     "url": "https://www.danteslive.com/tm-event/beyond-creation-the-aura-15th-anniversary-tour-with-decrepit-birth-vulvodynia/",
     "artists": [
       "beyond-creation",
-      "decrepit-birth"
+      "decrepit-birth",
+      "vulvodynia"
     ],
-    "remaining": [
-      "Vulvodynia"
-    ]
+    "remaining": []
   },
   "auto-soundcontrol-pdx-2027-02-26-e47984094271": {
     "title": "Acephalix, Sulfuric Cautery, Blood Monolith",
@@ -1455,11 +1544,10 @@
     "url": "https://www.danteslive.com/tm-event/trha-with-saidan-barbelith/",
     "artists": [
       "trha",
-      "saidan"
+      "saidan",
+      "barbelith-baltimore"
     ],
-    "remaining": [
-      "Barbelith"
-    ]
+    "remaining": []
   },
   "auto-roseland-2027-02-25-612c04461719": {
     "title": "Beast In Black: North American Tour 2027",
@@ -1588,6 +1676,19 @@
       "Blister",
       "Mr. Boy"
     ]
+  },
+  "auto-hawthorne-theatre-2026-12-12-defccee49b8b": {
+    "title": "Eyes Set To Kill",
+    "venue": "Hawthorne Theatre",
+    "date": "2026-12-12",
+    "url": "https://hawthornetheatre.com/event/eyes-set-to-kill/hawthorne-theatre/portland-oregon/",
+    "artists": [
+      "eyes-set-to-kill",
+      "sicksense",
+      "twist-it-philadelphia",
+      "as-the-life-leaves-your-eyes"
+    ],
+    "remaining": []
   }
 };
   // A source-listed name is not identity evidence on its own. Match an explicit

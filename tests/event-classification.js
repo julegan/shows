@@ -175,7 +175,7 @@ for(const id of ids){
  const prepared=listingTags.apply(original);
  assert(prepared.musicStyles.includes("Metal"), "Verified bill discoverable as Metal: "+id);
  assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.basis&&a.name));
- if(id===ids[0]||id===ids[1])assert.deepEqual(prepared.unreviewedArtists,[],"All currently published named artists have reviewed genre evidence");
+ if(id===ids[0]||id===ids[1]||id===ids[2])assert.deepEqual(prepared.unreviewedArtists,[],"All currently published named artists have reviewed genre evidence");
  else assert(prepared.unreviewedArtists.length,"Partial artist roster is not considered complete");
  for(const style of original.musicStyles||[])assert(prepared.musicStyles.includes(style),"Existing styles retained");
  for(const variant of [{title:"Unrelated bill"},{venue:"Wrong venue"},{url:"https://example.org/other"},{startsAt:"2027-12-31T20:00:00-08:00"},{id:"unreviewed-same-name"}]){
@@ -259,7 +259,8 @@ for(const [id,expected] of Object.entries(coreBatchTwo)){
  const prepared=listingTags.apply(original);
  for(const style of expected)assert(prepared.musicStyles.includes(style),"Core-scene bill discoverable as "+style+": "+id);
  assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.name&&a.basis));
- assert(prepared.unreviewedArtists.length,"Unverified supporting lineup remains explicitly incomplete");
+ if(["auto-black-water-2026-12-18-b020152f227a","auto-dantes-2027-01-29-a2aba6636b68","auto-dantes-2027-02-17-f1f798518f39"].includes(id))assert.deepEqual(prepared.unreviewedArtists,[],"All named performers reviewed");
+ else assert(prepared.unreviewedArtists.length,"Unverified supporting lineup remains explicitly incomplete");
  assert(!listingTags.apply({...original,url:"https://example.org/unverified"}).artistGenreEvidence,
   "Changed source identity cannot inherit evidence");
 }
@@ -292,3 +293,39 @@ const punkmas=listingTags.apply(objects.find(e=>e.id==="auto-twilight-2026-12-12
 assert.equal(punkmas.artistGenreEvidence.length,3);
 assert.deepEqual(punkmas.unreviewedArtists,["The Seditionist"]);
 console.log("PASS — verified Twilight evidence and original occurrence lineup correction");
+
+const completedCoreBills = {
+  "auto-hawthorne-theatre-2026-12-12-defccee49b8b": [
+    "Metal",
+    "Hardcore",
+    "Rock"
+  ],
+  "auto-black-water-2026-12-18-b020152f227a": [
+    "Metal",
+    "Goth & darkwave",
+    "Industrial & EBM"
+  ],
+  "auto-soundcontrol-pdx-2026-12-20-7e9fe44c6451": [
+    "Metal",
+    "Rock",
+    "Punk"
+  ],
+  "auto-dantes-2027-01-29-a2aba6636b68": [
+    "Metal"
+  ],
+  "auto-dantes-2027-02-17-f1f798518f39": [
+    "Metal"
+  ]
+};
+for(const [id,styles] of Object.entries(completedCoreBills)){
+ const original=objects.find(e=>e.id===id);
+ assert(original,"Exact reviewed occurrence exists");
+ const prepared=listingTags.apply(original);
+ assert(styles.every(s=>prepared.musicStyles.includes(s)),"Every verified genre is discoverable: "+id);
+ assert.deepEqual(prepared.unreviewedArtists,[]);
+ assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.basis));
+ for(const variant of [{id:"wrong-id"},{title:"Different bill"},{venue:"Wrong venue"},{url:"https://example.org/wrong"},{startsAt:"2027-12-31T20:00:00-08:00"}]){
+  assert(!listingTags.apply({...original,...variant,sourcePerformers:[]}).artistGenreEvidence,"No occurrence evidence transfer across changed identity");
+ }
+}
+console.log("PASS — verified core metal bills and supporting artist coverage");
