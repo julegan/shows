@@ -934,6 +934,86 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "seth-david": {
+    "name": "Seth David",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.sethdavid.net/about",
+    "basis": "Artist bio describes modern electronic bass music with R&B vocal influences."
+  },
+  "bryce-alakai": {
+    "name": "Bryce Alakai",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://brycealakai.com/",
+    "basis": "Artist bio describes house and UK garage."
+  },
+  "gravedgr": {
+    "name": "GRAVEDGR",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://grayarea.co/events/gravedgr-and-guests-dec-19-2026",
+    "basis": "Tour promoter describes hard techno and hard dance."
+  },
+  "getter": {
+    "name": "Getter",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.insomniac.com/music/artists/Getter/",
+    "basis": "Promoter biography identifies dubstep, trap and bass house."
+  },
+  "drinkurwater": {
+    "name": "DRINKURWATER",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.insomniac.com/music/artists/drinkurwater/",
+    "basis": "Promoter biography describes heavy dubstep and bass music."
+  },
+  "matt-sassari": {
+    "name": "Matt Sassari",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.purplewall.com/roster/matt-sassari",
+    "basis": "Booking roster biography describes techno and tech house."
+  },
+  "durante": {
+    "name": "Durante",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://anjunadeep.com/artists/304288-durante",
+    "basis": "Record label describes house and techno."
+  },
+  "romain-garcia": {
+    "name": "Romain Garcia",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://anjunadeep.com/gb/artists/196565-romain-garcia",
+    "basis": "Record label identifies melodic and progressive electronic music."
+  },
+  "artifakts": {
+    "name": "Artifakts",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.philosrecords.com/artifakts",
+    "basis": "Label identifies the Wisconsin artist's electronic genre fusion."
+  },
+  "parkbreezy": {
+    "name": "parkbreezy",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.parkbreezy.com/about-3",
+    "basis": "Artist biography describes live electronic and bass music."
+  },
   "horse-feathers-pdx": {
     "name": "Horse Feathers",
     "styles": [
@@ -1501,6 +1581,115 @@
   }
 };
   const artistBills = {
+  "auto-45-east-2026-12-11-a212e6ef4892": {
+    "title": "SETH DAVID + SCHMUX",
+    "venue": "45 East",
+    "date": "2026-12-11",
+    "url": "https://tixr.com/groups/45east/sethdavid1211",
+    "artists": [
+      "seth-david"
+    ],
+    "remaining": [
+      "Schmux"
+    ]
+  },
+  "auto-45-east-2026-12-12-9974fc64b0a4": {
+    "title": "BRYCE ALAKAI",
+    "venue": "45 East",
+    "date": "2026-12-12",
+    "url": "https://tixr.com/groups/45east/brycealakai1212",
+    "artists": [
+      "bryce-alakai"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2026-12-18-97541c796451": {
+    "title": "GRAVEDGR",
+    "venue": "45 East",
+    "date": "2026-12-18",
+    "url": "https://tixr.com/groups/45east/gravedgr1218",
+    "artists": [
+      "gravedgr"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2026-12-19-1052d89058b8": {
+    "title": "GETTER",
+    "venue": "45 East",
+    "date": "2026-12-19",
+    "url": "https://tixr.com/groups/45east/getter1219",
+    "artists": [
+      "getter"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-01-15-011a1415fd0f": {
+    "title": "DRINKURWATER",
+    "venue": "45 East",
+    "date": "2027-01-15",
+    "url": "https://tixr.com/groups/45east/drinkurwater0115",
+    "artists": [
+      "drinkurwater"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-01-16-9a23a44015b9": {
+    "title": "MATT SASSARI",
+    "venue": "45 East",
+    "date": "2027-01-16",
+    "url": "https://tixr.com/groups/45east/mattsassari0116",
+    "artists": [
+      "matt-sassari"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-01-22-9a1844e9e43d": {
+    "title": "DURANTE",
+    "venue": "45 East",
+    "date": "2027-01-22",
+    "url": "https://tixr.com/groups/45east/durante0122",
+    "artists": [
+      "durante"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-01-29-37346f15fd41": {
+    "title": "ROMAIN GARCIA",
+    "venue": "45 East",
+    "date": "2027-01-29",
+    "url": "https://tixr.com/groups/45east/romaingarcia0129",
+    "artists": [
+      "romain-garcia"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-01-23-73de29c28655": {
+    "title": "ARTIFAKTS X PARKBREEZY",
+    "venue": "45 East",
+    "date": "2027-01-23",
+    "url": "https://tixr.com/groups/45east/artifakts0123",
+    "artists": [
+      "artifakts",
+      "parkbreezy"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
   "auto-doug-fir-2027-02-18-9ec2a6f3cf11": {
     "title": "Horse Feathers",
     "venue": "Doug Fir Lounge",
