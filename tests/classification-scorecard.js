@@ -103,3 +103,18 @@ assert.equal(collapsedLineup({...collapsedEvents[0].event,sourcePerformers:[{nam
 assert.equal(collapsedLineup({...collapsedEvents[0].event,sourcePerformers:[{name:collapsedEvents[0].event.title,urls:['https://example.org/artist']}]}),null);
 assert.equal(collapsedLineup({...collapsedEvents[0].event,sourcePerformers:[{name:'Ignite',urls:[]},{name:'Year of the Cobra',urls:[]}]}),null);
 console.log('Collapsed lineup candidate extraction fixtures passed');
+
+const priorEvent={...base,id:'prior',venue:'High Water Mark Lounge',url:'https://www.treetix.com/event/204963/highwatermark',startsAt:'2026-12-08T20:00:00-08:00',performerTags:[
+ {name:'Witness The End',url:'https://witnessfixture.bandcamp.com/',styles:['Hardcore']},
+ {name:'Ignite',url:'https://unverified.example.org/',styles:['Metal']}
+]};
+const leads=artistPilotMetrics([collapsedEvents[0]],[{id:source.id,status:'checked'}],[source],[priorEvent,{...priorEvent},{...priorEvent,venue:'Other Venue'}])[0];
+const witness=leads.lineupResearch[0].candidates.find(a=>a.name==='Witness The End');
+assert.equal(witness.priorEvidence.length,1);
+assert.equal(witness.priorEvidence[0].eventUrl,priorEvent.url);
+assert.equal(leads.lineupResearch[0].candidates.find(a=>a.name==='Ignite').priorEvidence.length,0);
+assert.equal(leads.matched,0);
+assert.equal(leads.genreAddedBills,0);
+assert.match(renderArtistPilot([leads]),/https:\/\/witnessfixture\.bandcamp\.com/);
+assert.deepEqual(collapsedEvents[0].event.musicStyles,[]);
+console.log('Prior approved performer evidence remains research-only');
