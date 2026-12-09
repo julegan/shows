@@ -49,6 +49,28 @@ Core-scene review candidates are not confirmed missing genres. Music with unconf
 | High Water Mark Lounge | 63 | 8 | 7 | 15 |
 | High Limit Room | 3 | 0 | 0 | 3 |
 
+## Proposed delivery checkpoint — December 9, 2026: Doug Fir classification recovery
+
+Status: **draft, not review-ready**. The approved December 8 baseline was retrieved from [scorecard run 48246924500](https://github.com/julegan/shows/actions/runs/48246924500), artifact 16256533984, head 9bf6cdaae0ffc66157ad5d1613f027c7377f5990. It covers all eligible local dates on or after December 8 in the canonical snapshot (events blob dfb426fcf425ff742db87d48baf9857ba53ec8c7).
+
+Acceptance slice: recover supported genre tags for Doug Fir's upcoming cohort, with exact artist-to-occurrence bindings, no changes to approved raw event data, and explicit unresolved roster evidence. This checkpoint adds 15 reviewed artist records across 22 existing dated occurrences (February 18–June 5, 2027). Multiple nights are independently bound to their existing IDs, dates and source URLs; no new dates are generated. The mixed Flooding/Her New Knife bill has separate artist evidence. Unverified supporting acts remain in the research queue, including Earthball and Spite House.
+
+| Measure, same December 8 snapshot | Merged baseline | Proposed expected after (pending CI) |
+| --- | ---: | ---: |
+| Eligible dated occurrences | 1,025 | 1,025 |
+| Specific interest | 394 (38.4%) | 416 (40.6%) |
+| Missing specific interest | 631 | 609 |
+| Confirmed music with genre | 198/352 (56.3%) | 220/374 (58.8%) |
+| Confirmed music missing genre | 154 | 154 |
+| Doug Fir listings with genre | 0/32 | 22/32 |
+| Doug Fir unresolved type | 30 | 8 |
+
+The 22 repairs were previously unresolved event types, not resolutions of the already-confirmed music genre queue. Figures in the proposed column are arithmetic expectations, not measured merged or live results. PR CI runs the canonical prepared-record report and tests all 22 exact bindings plus title, venue, date, URL and ID mismatch guards; it logs the dated full-snapshot observation. The main-branch baseline workflow, browser regression, WCAG and security checks passed at the inspected head; new head checks have not yet been verified. Portfolio main and the public site remain unchanged.
+
+Remaining: ten Doug Fir occurrences without genres (including two DJ sets whose musical repertoire needs event-specific evidence), roster/support verification, then the nearest and largest remaining gaps including 45 East (18 confirmed music without genre), Holocene, Star Theater, Mississippi Studios and Polaris Hall. Review the main scorecard/discovery reports again before claiming new baseline counts. Prepare a coordinated Portfolio code/cache-version release only after the canonical package is validated. No approval requested.
+
+Delivery risk: December 18 remains the target for review-ready packages, December 21–22 for approvals/deployment contingency. From the fixed baseline, the proposed batch would retire 22 of 631 missing-specific-interest records; it does not reduce the 154 known-music genre gaps. If no other repairs are merged, the nine calendar days from December 9 to December 18 require approximately 68 additional specific-interest repairs per day after this proposed batch, and 17 confirmed-music genre repairs per day, before new imports/expiration and assuming all proposals are accepted. This is required pace, not observed sustainable throughput. A 7–14 day forecast is low confidence until cohort-wide extraction and verified delivery throughput are demonstrated; the remaining development objectives are at risk. Continue substantive cohorts and reusable source metadata extraction rather than relying on hourly personal automation or isolated tags.
+
 ## Current machine-generated observations
 
 - [Latest operational/classification scorecard runs](https://github.com/julegan/shows/actions/workflows/operational-scorecard.yml): approved canonical main metrics, venue/genre/format breakdown, research queues, rolling 30-day workflow reliability. Markdown and JSON observations retained as artifacts; no main-branch writes. A failed/missing observation is not zero.
