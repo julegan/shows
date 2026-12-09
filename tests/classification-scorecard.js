@@ -569,3 +569,103 @@ console.log('Doug Fir delivery observation '+JSON.stringify({
   confirmedMusic:dougFirSnapshot.confirmedMusic,missingMusicGenre:dougFirSnapshot.missingMusicGenre,
   venue:dougFirVenueSnapshot
 }));
+
+
+// 45 East confirmed-music gap recovery: exact approved occurrences, not venue-wide genre inference.
+const eastReviewed=[
+  {
+    "id": "auto-45-east-2026-12-11-a212e6ef4892",
+    "title": "SETH DAVID + SCHMUX",
+    "venue": "45 East",
+    "startsAt": "2026-12-11T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/sethdavid1211",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2026-12-12-9974fc64b0a4",
+    "title": "BRYCE ALAKAI",
+    "venue": "45 East",
+    "startsAt": "2026-12-12T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/brycealakai1212",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2026-12-18-97541c796451",
+    "title": "GRAVEDGR",
+    "venue": "45 East",
+    "startsAt": "2026-12-18T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/gravedgr1218",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2026-12-19-1052d89058b8",
+    "title": "GETTER",
+    "venue": "45 East",
+    "startsAt": "2026-12-19T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/getter1219",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2027-01-15-011a1415fd0f",
+    "title": "DRINKURWATER",
+    "venue": "45 East",
+    "startsAt": "2027-01-15T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/drinkurwater0115",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2027-01-16-9a23a44015b9",
+    "title": "MATT SASSARI",
+    "venue": "45 East",
+    "startsAt": "2027-01-16T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/mattsassari0116",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2027-01-22-9a1844e9e43d",
+    "title": "DURANTE",
+    "venue": "45 East",
+    "startsAt": "2027-01-22T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/durante0122",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2027-01-29-37346f15fd41",
+    "title": "ROMAIN GARCIA",
+    "venue": "45 East",
+    "startsAt": "2027-01-29T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/romaingarcia0129",
+    "category": "Music",
+    "tags": []
+  },
+  {
+    "id": "auto-45-east-2027-01-23-73de29c28655",
+    "title": "ARTIFAKTS X PARKBREEZY",
+    "venue": "45 East",
+    "startsAt": "2027-01-23T00:00:00-08:00",
+    "url": "https://tixr.com/groups/45east/artifakts0123",
+    "category": "Music",
+    "tags": []
+  }
+];
+for(const event of eastReviewed){
+ const prepared=applyListingTags(event);
+ assert.deepEqual(prepared.musicStyles,['Electronic & dance'],event.id);
+ assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith('https://')&&a.basis));
+ for(const change of [{id:'other-'+event.id},{title:event.title+' (changed)'},{venue:'Other Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/other'}]){
+  const changed=applyListingTags({...event,...change});
+  assert.equal(changed.artistGenreEvidence,undefined);
+  assert.equal(changed.musicStyles.length,0);
+ }
+}
+assert.equal(coverage(eastReviewed,'2026-12-08').withStyle,9);
+assert.equal(coverage(eastReviewed,'2026-12-08').needStyle.length,0);
+assert.equal(applyListingTags(eastReviewed[8]).artistGenreEvidence.length,2);
+console.log('45 East cohort: nine exact occurrences, mixed bill and identity guards passed');
