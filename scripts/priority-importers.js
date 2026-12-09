@@ -160,6 +160,7 @@ function parseTwilightDetail(html,detailUrl,source){
  if(location&&!/twilight/i.test(location))return {hold:"Event location is no longer Twilight",title:clean(event.name),url:official};
  const sourcePerformers=structuredMusicPerformers(event);
  return {title:clean(event.name),startDate:event.startDate,fullUrl:official,sourceVerifiedMusic: !!(event.performer||/live|music|concert/i.test(event.description||"")),
+   ...(event["@type"]==="MusicEvent"?{sourceEventType:"MusicEvent"}:{}),
    ...(sourcePerformers.length?{sourcePerformers}:{}),
    description:"Official Twilight event schema",artwork:eventArtworkFromHtml(html,official),timeEvidence:"Twilight publishes this as performance start",eventFormat:"unverified",venue:source.venue};
 }
