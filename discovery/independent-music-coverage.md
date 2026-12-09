@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-07
+# Independent original music source reconciliation — 2026-12-08
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -12,32 +12,32 @@ This audit covers observed first-party dated events at selected independent musi
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | failed | 0 |
 
-## 30-day window through 2027-01-06
+## 30-day window through 2027-01-07
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 9 | 8 | 0 | 1 | 9 |
-| Jack London Revue | 19 | 18 | 0 | 1 | 16 |
+| Jack London Revue | 20 | 19 | 0 | 1 | 16 |
 | Alberta Street Pub | 36 | 30 | 0 | 6 | 30 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 60-day window through 2027-02-05
+## 60-day window through 2027-02-06
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 15 | 12 | 0 | 3 | 15 |
-| Jack London Revue | 31 | 29 | 1 | 1 | 23 |
+| Jack London Revue | 32 | 31 | 0 | 1 | 24 |
 | Alberta Street Pub | 36 | 30 | 0 | 6 | 30 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 90-day window through 2027-03-07
+## 90-day window through 2027-03-08
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 15 | 12 | 0 | 3 | 15 |
-| Jack London Revue | 50 | 47 | 2 | 1 | 39 |
+| Jack London Revue | 50 | 49 | 0 | 1 | 39 |
 | Alberta Street Pub | 37 | 31 | 0 | 6 | 31 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
