@@ -8,3 +8,33 @@ assert.match(render(m),/60.0%/);
 assert.match(render(m),/30.0%/);
 assert.match(render(metrics({listings:0,withInterest:0,withStyle:0,missing:[],needStyle:[]},'2026-12-07')),/Not applicable/);
 console.log('Classification scorecard fixtures passed');
+
+const {coverage}=require('../scripts/report-tag-coverage');
+const {artistPilotMetrics,renderArtistPilot}=require('../scripts/discover-events');
+const base={venue:'Fixture Venue',category:'Music',url:'https://example.org/show',tags:[],musicStyles:['Metal'],title:'Fixture metal bill'};
+const day='2026-12-10';
+const occurrence=(id,date,extra={})=>({...base,id,startsAt:date+'T20:00:00-08:00',...extra});
+const snapshot=metrics(coverage([
+ occurrence('one',day,{eventFormat:'live'}),
+ occurrence('two','2026-12-11',{eventFormat:'dj'}),
+ occurrence('three','2026-12-12',{eventFormat:'unverified',musicStyles:['Metal','Punk']}),
+ occurrence('four','2026-12-13',{musicStyles:[]}),
+ occurrence('five','2026-12-14',{category:'Unclassified',musicStyles:[]}),
+ occurrence('past','2026-12-01')
+],day),day);
+assert.equal(snapshot.listings,5);
+assert.equal(snapshot.confirmedMusic,4);
+assert.deepEqual(snapshot.genres.find(g=>g.genre==='Metal'),{genre:'Metal',occurrences:3,bills:1,live:1,dj:1,mixed:0,unverifiedOrOther:1});
+assert.equal(snapshot.venues[0].knownMusic,4);
+assert.equal(snapshot.venues[0].withGenre,3);
+assert.equal(snapshot.venues[0].unresolvedType,1);
+assert.match(render(snapshot),/Genre gaps by venue/);
+const source={id:'twilight',status:'pilot-enabled',adapter:'twilight-html'};
+const sourceEvent={...base,id:'observed',discovery:{sourceId:source.id},tags:['Artist-evidenced Metal'],sourcePerformers:[{name:'Year of the Cobra',urls:['https://yearofthecobra.bandcamp.com/album/year-of-the-cobra']},{name:'Unresolved fixture',urls:[]}],artistGenreEvidence:[{name:'Year of the Cobra'}]};
+const observed=artistPilotMetrics([{event:sourceEvent},{event:sourceEvent},{event:{...sourceEvent,id:'unknown',sourcePerformers:[],artistGenreEvidence:[],tags:[]}}],[{id:source.id,status:'checked'}],[source]);
+assert.deepEqual(observed,[{sourceId:'twilight',status:'checked',observed:2,music:2,structured:1,matchedBills:1,performers:2,matched:1,unmatched:1,genreAddedBills:1,lineupUnverified:1}]);
+assert.match(renderArtistPilot(observed),/before reconciliation/);
+const failed=artistPilotMetrics([],[{id:source.id,status:'failed'}],[source])[0];
+assert.equal(failed.status,'failed');
+assert.equal(failed.observed,0);
+console.log('Artist pilot and genre/venue scorecard fixtures passed');
