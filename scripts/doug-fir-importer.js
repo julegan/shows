@@ -71,7 +71,7 @@ function parse(html){
    else row={title,fullUrl:url,venue,startDate,sourceVerifiedMusic:false,
     timeEvidence:"Official Doug Fir month/year and weekday agree with explicitly labeled SHOW time at the exact Portland room.",
     description:"Original Doug Fir event listing. "+(/\bsold out\b/i.test(text)?"Source marks this show sold out; check current availability. ":"")+"Event format and details require editorial review.",
-    calendarDate:dm[0],calendarShow:clock.show};
+    calendarDate:dm[0],calendarYear:group.year,calendarShow:clock.show};
   }
   const old=byUrl.get(url);
   if(old){
@@ -99,13 +99,17 @@ function verifyDetail(html,row){
  const h=html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
  const title=visible(h?.[1]||"");
  const body=visible(html);
+ // An artist's explicitly dated relocation can appear in the biography.
+ // Keep scanning the rest of the page, including the rest of that sentence.
+ const statusText=body.replace(/\bin ((?:19|20)\d{2}),? (?:they|she|he|the band|the duo|the group) moved to\b/gi,
+  (phrase,year)=>Number(year)<row.calendarYear ? "" : phrase);
  const date=/\b(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday),?\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})\b/i.exec(body);
  const card=DATE.exec(row.calendarDate);
  const clock=clockText(body.slice(Math.max(0,date?.index||0)).match(/(?:\bDoors\s*:\s*\d{1,2}(?::\d\d)?\s*[ap]m\s*(?:\|\|)?\s*)?\bShow\s*:\s*\d{1,2}(?::\d\d)?\s*[ap]m\b/i)?.[0]);
- if(title.toLowerCase()!==row.title.toLowerCase()||!date||!card||date[1].slice(0,3).toLowerCase()!==card[1].toLowerCase()||date[2].slice(0,3).toLowerCase()!==card[2].toLowerCase()||Number(date[3])!==Number(card[3])||clock.show!==row.calendarShow||clock.conflicting||STATUS.test(body)||!/\b301\s+SE\s+MORRISON\s+ST\b/i.test(body))
+ if(title.toLowerCase()!==row.title.toLowerCase()||!date||!card||date[1].slice(0,3).toLowerCase()!==card[1].toLowerCase()||date[2].slice(0,3).toLowerCase()!==card[2].toLowerCase()||Number(date[3])!==Number(card[3])||clock.show!==row.calendarShow||clock.conflicting||STATUS.test(statusText)||!/\b301\s+SE\s+MORRISON\s+ST\b/i.test(body))
   return {hold:"Official detail title, date, SHOW time, status or address differs from roster",title:row.title,url:row.fullUrl};
  const artwork=eventArtworkFromHtml(html,row.fullUrl,row.title);
- const {calendarDate,calendarShow,...event}=row;
+ const {calendarDate,calendarYear,calendarShow,...event}=row;
  return {...event,...(artwork?{artwork}:{})};
 }
 async function fetchEvents(src,request=fetch){
