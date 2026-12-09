@@ -1,0 +1,69 @@
+# SHOWS objective progress
+
+Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for durable requirements, [ROADMAP.md](ROADMAP.md) for priority and [AGENTS.md](AGENTS.md) for execution rules. This is the human-readable outcome ledger, not a second backlog. Use existing issues for actionable exceptions.
+
+**Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
+
+## At a glance
+
+| Objective | Status | Completion / sustained success criteria | Current evidence and remaining work |
+| --- | --- | --- | --- |
+| All events meaningfully classified | In progress | 100% eligible listings have specific interests; 100% confirmed music has evidence-backed genre; no unresolved event types silently excluded; ongoing intake reports exceptions | 394/1,025 specific interests; 198/352 confirmed music with genres on canonical main. 631 interest gaps, 154 confirmed-music genre gaps. [Classification scorecard](https://github.com/julegan/shows/actions/workflows/operational-scorecard.yml). |
+| Underground music is first-class | In progress | Original-source reconciliation across core venues/promoters; missing genres and mixed-bill supporting artists reviewed; no venue-name inference; live genre filters return verified bills | 246 core-scene review candidates, 19 explicitly incomplete artist rosters; 26 music occurrences have artist evidence. Counts are not scene completeness. [#158](https://github.com/julegan/shows/issues/158), [#100](https://github.com/julegan/shows/issues/100). |
+| Complete priority-source coverage, including Doug Fir | In progress / blocked sources | Every eligible original-source occurrence reconciled as published, held with reason, or explicitly excluded; measured source coverage with unresolved exceptions visible | Doug Fir 32 upcoming, zero genre-tagged, 30 unresolved type. High Limit Room and Coffin Club gaps remain. [#103](https://github.com/julegan/shows/issues/103), [#75](https://github.com/julegan/shows/issues/75), [#77](https://github.com/julegan/shows/issues/77), [#158](https://github.com/julegan/shows/issues/158). Coverage denominators not yet established for every priority source. |
+| Broaden independent scene coverage | In progress | Reconcile original promoter/venue calendars for documented gaps, including punk/hardcore, hip-hop/R&B, social-first venues; activate only verified authorized sources | [#95](https://github.com/julegan/shows/issues/95), [#164](https://github.com/julegan/shows/issues/164), [#120](https://github.com/julegan/shows/issues/120), [#198](https://github.com/julegan/shows/issues/198). Restricted or unavailable sources must remain explicit blockers, not guessed data. |
+| Daily automated expansion and resilient source lifecycle | In progress | Daily collection and source health runs produce evidence of useful outcomes, investigate degradation and missing coverage, deduplicate incidents and validate repairs; unknown coverage remains visible | [Discovery](https://github.com/julegan/shows/actions/workflows/discover.yml), [scouting](https://github.com/julegan/shows/actions/workflows/scout-scene-sources.yml), source-health history, [#255](https://github.com/julegan/shows/issues/255), [#256](https://github.com/julegan/shows/issues/256). Automated collection exists; expansion/repair is not end-to-end autonomous. |
+| Reduce AI and owner operational burden | In progress | Routine collection, enrichment, validation, reporting and publishing run within approved policy without manual prompting; exceptions are actionable; measure owner approval handoffs, manual research and actual workflow outcomes; no claimed independence rate without telemetry | Trusted additive publication and rolling sync exist; classification code still requires two-repo releases. Baseline handoff and maintenance effort not instrumented. [Operational scorecard](https://github.com/julegan/shows/actions/workflows/operational-scorecard.yml). |
+| Automated quality, accessibility and usability | In progress | Repeatable Chromium and WebKit desktop/mobile checks, keyboard/accessibility checks and critical user journeys; reproducible failures triaged, repaired and retested; live deployment validated separately | [Browser regression](https://github.com/julegan/shows/actions/workflows/browser-regression.yml), [accessibility](https://github.com/julegan/shows/actions/workflows/accessibility.yml), [live monitor](https://github.com/julegan/shows/actions/workflows/live-monitor.yml). Not a substitute for real-device or screen-reader QA; full automated usability diagnosis not established. |
+| Reliable filters and date/place browsing | In progress | Relevant verified listings discoverable by date, venue, genre and activity; no accidental mobile picker activation, filter regressions or missing valid matches; classify unknowns without hiding them | Filtering implemented; tag gaps undermine usefulness. Test and verify actual deployed journeys before closing. |
+| Visual redesign and sticky navigation/day headings | Implemented; live QA open | Approved neutral visual direction and navigation persist while scrolling; verify mobile/desktop, event detail and accessibility | [Portfolio #141](https://github.com/julegan/portfolio/pull/141) and prior redesign merges. Do not claim every viewport/device independently verified. |
+| Consolidate durable project documentation | Implemented; maintain | Product, editorial, architecture, roadmap, operational and progress documents have distinct ownership and remain accurate | Existing canonical docs and this outcome ledger; update in substantive delivery PRs. |
+| Region-ready architecture | In progress / deferred rollout | Shared adapters, region boundaries/timezone, identifiers, source registry, repeatable onboarding and comparable metrics demonstrated without bespoke maintenance | Portland only; other regions, city header changes, standalone domain and monetization remain exploratory, not authorized rollout. |
+
+No completion percentage is assigned to objectives with no measured denominator. Implemented means the mechanism/change exists, not that every outcome has been validated. These are sustained goals; reopen if evidence shows regression.
+
+## Quantitative baseline — December 8, 2026
+
+Measured by the canonical prepared-record and eligibility logic in [report-tag-coverage.js](scripts/report-tag-coverage.js), local dates >= 2026-12-08 (inclusive), through the entire snapshot. Same events blob in both repositories, distinct classification code. Canonical commit [7b82b76](https://github.com/julegan/shows/commit/7b82b767c7a37c063083915125d8da2f31c0349e); Portfolio commit [8ed10d9](https://github.com/julegan/portfolio/commit/8ed10d9d346de7d60e114887d9bfd683410f2509). Portfolio main is the deployment candidate, not independently verified Cloudflare/browser content. [SHOWS #284](https://github.com/julegan/shows/pull/284) is merged but not yet synchronized to Portfolio at this observation.
+
+| Measure | Portfolio main | SHOWS main | Target |
+| --- | ---: | ---: | --- |
+| Eligible upcoming dated occurrences | 1,025 | 1,025 | Report population; not a quota |
+| Specific interest classification | 393/1,025 (38.3%) | 394/1,025 (38.4%) | 100% |
+| Missing specific interest | 632 | 631 | 0 |
+| Confirmed music with genre | 197/351 (56.1%) | 198/352 (56.3%) | 100% |
+| Confirmed music lacking genre | 154 | 154 | 0 |
+| Music occurrences with artist evidence | 25 | 26 | Track, verify applicability |
+| Core-scene review candidates | 251 | 246 | Resolve evidenced gaps and explicit exceptions |
+
+Core-scene review candidates are not confirmed missing genres. Music with unconfirmed event type is excluded from the confirmed-music denominator; its separate interest/type gap must remain visible. Dated occurrences are not unique bills. Compare dates, source snapshots and denominators; do not claim improvements caused by expired events or additions alone.
+
+| Selected canonical venue | All listings | Known music | Genre tagged | Unresolved type |
+| --- | ---: | ---: | ---: | ---: |
+| Doug Fir Lounge | 32 | 2 | 0 | 30 |
+| Star Theater | 37 | 37 | 15 | 0 |
+| Holocene | 54 | 43 | 10 | 11 |
+| Twilight Cafe and Bar | 15 | 13 | 10 | 0 |
+| Hawthorne Theatre | 38 | 16 | 14 | 22 |
+| Black Water | 8 | 4 | 2 | 4 |
+| High Water Mark Lounge | 63 | 8 | 7 | 15 |
+| High Limit Room | 3 | 0 | 0 | 3 |
+
+## Current machine-generated observations
+
+- [Latest operational/classification scorecard runs](https://github.com/julegan/shows/actions/workflows/operational-scorecard.yml): approved canonical main metrics, venue/genre/format breakdown, research queues, rolling 30-day workflow reliability. Markdown and JSON observations retained as artifacts; no main-branch writes. A failed/missing observation is not zero.
+- [Discovery runs](https://github.com/julegan/shows/actions/workflows/discover.yml): source health, reconciliation, candidate queues and verified/trusted publication. Distinguish proposed data from approved data.
+- [Portfolio publishing runs](https://github.com/julegan/portfolio/actions/workflows/sync-shows.yml) and [Portfolio main](https://github.com/julegan/portfolio/tree/main/dist/projects/shows): approved data/code parity, then [public SHOWS](https://julieowens.me/projects/shows/) verification.
+- [Open issues](https://github.com/julegan/shows/issues) contain source-specific blockers and exception work; [PRs](https://github.com/julegan/shows/pulls) contain proposed changes.
+
+## Update and delivery discipline
+
+At the start of each human or assistant task, read this ledger and the roadmap, reconcile the latest merged work and reports, and select the highest-priority unfinished outcome. Define an outcome-sized acceptance slice, planned tests and baseline before implementation. Do not create a new initiative simply because existing work is difficult.
+
+Work in small commits but consolidate related changes on a single assistant-owned branch/draft PR per coherent delivery slice. Continue research, implementation, tests and repairs on that branch without asking the owner to approve intermediate steps. Do not open a separate PR for every artist, fixture or documentation edit. Avoid unreviewably large or unrelated changes. Use a draft while incomplete; request owner review only when the package is coherent, checks have passed where observable, and known limitations are described. If execution limits prevent completion, persist a checkpoint and next actions on the branch or PR, resume there on the next authorized run, and do not call the incomplete package ready. Never modify someone else's or the bot's rolling PR without authorization. Do not wait for a merge to perform independent research, testing or preparation that does not depend on that merge.
+
+For a release spanning SHOWS and Portfolio, prepare the complete coordinated release on separate reviewable branches, record dependencies and cache/version parity, and present the required approvals together where safe. Never bypass branch protection, owner merges, source trust, or the approved publication model. A failed check is a repair task, not an automatic owner handoff. Escalate consequential policy/design/cost/security decisions and genuine external-access blockers; routine implementation choices within scope are delegated.
+
+Update this file's dated observations and affected objective rows in the same substantive work PR when evidence changes; do not create a daily documentation-only PR. Where the outcome is still pending merge/deployment, record that explicitly. Automatic scorecard runs refresh quantitative observations without an approval or commit; link to evidence and distinguish measured from unknown. On subsequent work reconcile the preceding release and its verified outcomes. Retain historic baseline or dated comparisons; do not overwrite history to hide regressions. If no substantive change, report no change without opening a PR.
+
+Each delivery report must include objective(s), acceptance slice, before/after counts with scope and denominators where applicable, verification and failed/unrun checks, remaining work and blockers, exact PRs, and owner actions required (if any). Track approval handoffs per outcome slice and across repositories; do not equate PR count or workflow success with operational independence. No new user approval or access is implied by this document.
