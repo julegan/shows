@@ -108,3 +108,10 @@ assert.equal(p0.rows.find(r=>r.venueId==="azoth").parsedOfficial,null);
 assert([p0,p1,p2,remaining].every(w=>w.sourceCompleteness===null&&w.classificationCorrectness===null&&!w.complete));
 assert.match(output,/Date-first integrated coverage and classification/);
 console.log("PASS — rolling source and classification reconciliation with unknown completeness");
+
+const novelVenue=make("new-room","New DIY Room","2026-11-04","New room benefit","https://venue.example/events/novel","Music",["Punk"]);
+const expandedAudit=analyze({events:[],sourceRegistry,venueRegistry,found:[{event:novelVenue}],reconciled:{accepted:[novelVenue]},sourceRuns:[],today:"2026-11-03"});
+assert.equal(expandedAudit.priorities[0].discoveredVenues[0].venue,"New DIY Room");
+assert.equal(expandedAudit.priorities[0].discoveredVenues[0].proposed,1);
+assert.match(report(expandedAudit),/New\/unindexed venue inventory/);
+assert.match(report(expandedAudit),/New DIY Room/);
