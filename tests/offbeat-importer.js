@@ -12,13 +12,21 @@ const schema={'@type':'MusicEvent',name:'Kill Michael',startDate:'2026-10-31T02:
 const page=(changes={},body='The Off Beat 8440 N Interstate Ave 6:30 Doors 7:00 Show')=>'<h1>Kill Michael</h1><p>'+body+'</p><a href="https://app.opendate.io/e/'+slug+'?utm_source=friends_of_noise">Tickets</a><script type="application/ld+json">'+JSON.stringify({...schema,...changes})+'</script>';
 const parsed=a.parseDetail(page(),item);assert(!parsed.hold);assert(parsed.sourceVerifiedMusic);assert(parsed.artwork);assert.equal(parsed.artwork.usageApproved,null);
 assert.equal(a.eventUrl(url+'/'),url);assert.equal(a.eventUrl(url+'?token=oops'),null);assert.equal(a.eventUrl(url.replace('calendar.friendsofnoise.org','evil.invalid')),null);
-assert(a.parseRoster(roster.replace('Venue: The Off Beat','Venue: Another Room'))[0].hold);
-const highLimitLead=a.parseRoster(roster.replace('Venue: The Off Beat','Venue: High Limit Room'))[0];
-assert.equal(highLimitLead.venue,'High Limit Room');
-assert.equal(highLimitLead.date,'2026-10-30');
-assert.equal(highLimitLead.url,url);
-assert.match(highLimitLead.hold,/Cross-venue/);
-assert.equal(highLimitLead.startDate,undefined,'Cross-venue lead must not enter the Off Beat importer');
+const cross=a.parseRoster(roster.replace('Venue: The Off Beat','Venue: New DIY Room'))[0];
+assert.equal(cross.venue,'New DIY Room');
+assert.equal(cross.startDate,'2026-10-30T19:00:00-07:00');
+assert.equal(cross.fullUrl,url);
+const newDetail=a.parseDetail(page({location:{name:'New DIY Room',address:{addressLocality:'Portland',addressRegion:'OR',streetAddress:'123 SE Example St'}}},'6:30 Doors 7:00 Show'),cross);
+assert(!newDetail.hold);
+assert.equal(newDetail.venue,'New DIY Room');
+assert.equal(newDetail.address,'123 SE Example St, Portland, OR');
+assert.equal(newDetail.venueLocationEvidence.registered,false);
+const newEvent=extract(newDetail,src,new Date('2026-10-29T12:00:00-07:00')).event;
+assert(newEvent);
+assert.equal(newEvent.venue,'New DIY Room');
+assert.equal(newEvent.address,'123 SE Example St, Portland, OR');
+assert(a.parseDetail(page({location:{name:'New DIY Room',address:'Portland, ME'}}),cross).hold);
+assert(a.parseDetail(page({location:{name:'Other Room',address:'Portland, OR'}}),cross).hold);
 assert(a.parseRoster(roster.replace('Venue: The Off Beat Organized By:','Venue: High Limit Room'))[0].hold);
 
 assert(a.parseRoster(roster.replace('-07:00','-08:00'))[0].hold,'Wrong DST offset held');
