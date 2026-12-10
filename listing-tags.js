@@ -2,6 +2,20 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-45-east-2027-01-09-d702b3735fbf": {
+    "title": "REGGAETON RAVE",
+    "venue": "45 East",
+    "date": "2027-01-09",
+    "eventUrl": "https://tixr.com/groups/45east/reggaeton0109",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.reggaetonrave.com/about",
+    "basis": "Organizer explicitly describes a reggaeton and EDM festival; Red Cube confirms January 9 Portland at https://www.redcubepresents.com/events/. Individual DJ roster not verified."
+  },
   "auto-mississippi-polaris-2026-12-06-43f15c1a85de": {
     "title": "School of Rock Vancouver - Fall 2026 Mid-Season Showcase",
     "styles": ["Rock", "Metal", "Pop"],
@@ -934,6 +948,61 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "forrest-nolan": {
+    "name": "Forrest Nolan",
+    "styles": [
+      "Pop",
+      "Indie & alternative",
+      "Rock"
+    ],
+    "url": "https://monqui.com/event/forrest-nolan-indie-movie-soundtrack-live/doug-fir-lounge/portland-oregon/",
+    "basis": "The March 21 original promoter event biography identifies Nolan's bedroom pop and alternative rock."
+  },
+  "the-palms-la": {
+    "name": "The Palms",
+    "styles": [
+      "Pop",
+      "Blues",
+      "Hip-hop & rap",
+      "Rock",
+      "Reggae & ska"
+    ],
+    "url": "https://monqui.com/event/the-palms/doug-fir-lounge/portland-oregon/",
+    "basis": "The April 27 original promoter event identifies the Los Angeles duo and describes pop, blues, hip-hop, rock and reggae elements."
+  },
+  "garcia-birthday-band-pdx": {
+    "name": "Garcia Birthday Band",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.garciabirthdayband.com/band-media",
+    "basis": "Band identifies itself as a Portland interpreter of the Grateful Dead repertoire; rock classification corroborated by venue and https://www.jambase.com/band/garcia-birthday-band. Original promoter confirms both March 26 and 27 at https://monqui.com/event/garcia-birthday-band/doug-fir-lounge/portland-oregon/ and https://monqui.com/event/garcia-birthday-band-2/doug-fir-lounge/portland-oregon/."
+  },
+  "omar-plus-uk": {
+    "name": "Omar+",
+    "styles": [
+      "Electronic & dance",
+      "R&B & soul"
+    ],
+    "url": "https://oltrebooking.com/artists/omar",
+    "basis": "Booking agency describes Omar+'s house and R&B vocal blend. Red Cube lists the distinctive billed name for February 13 Portland at https://www.redcubepresents.com/events/."
+  },
+  "hills-house-duo": {
+    "name": "HILLS",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://globaldancefestival.com/artist/hills/",
+    "basis": "Festival artist profile identifies the electronic duo and their tech house and melodic techno. Red Cube confirms February 20 Portland at https://www.redcubepresents.com/events/."
+  },
+  "sidequest-house": {
+    "name": "Sidequest",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.insomniac.com/music/artists/sidequest/",
+    "basis": "Insomniac identifies the DJ/producer's genre as house; Red Cube confirms April 24 at 45 East https://www.redcubepresents.com/events/."
+  },
   "delivery-melbourne": {
     "name": "Delivery",
     "styles": [
@@ -1619,6 +1688,90 @@
   }
 };
   const artistBills = {
+  "auto-doug-fir-2027-03-21-bdee9c3a3528": {
+    "title": "Forrest Nolan – Indie Movie Soundtrack Live",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-21",
+    "url": "https://dougfirlounge.com/event/forrest-nolan-indie-movie-soundtrack-live/doug-fir/portland-oregon/",
+    "artists": [
+      "forrest-nolan"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-04-27-e2bb175f0132": {
+    "title": "The Palms",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-04-27",
+    "url": "https://dougfirlounge.com/event/the-palms/doug-fir/portland-oregon/",
+    "artists": [
+      "the-palms-la"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-03-26-f47bcb2deb72": {
+    "title": "Garcia Birthday Band",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-26",
+    "url": "https://dougfirlounge.com/event/garcia-birthday-band/doug-fir/portland-oregon/",
+    "artists": [
+      "garcia-birthday-band-pdx"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-03-27-e1c97825b03f": {
+    "title": "Garcia Birthday Band",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-27",
+    "url": "https://dougfirlounge.com/event/garcia-birthday-band-2/doug-fir/portland-oregon/",
+    "artists": [
+      "garcia-birthday-band-pdx"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-02-13-f61584b6e73d": {
+    "title": "OMAR+",
+    "venue": "45 East",
+    "date": "2027-02-13",
+    "url": "https://tixr.com/groups/45east/omar0213",
+    "artists": [
+      "omar-plus-uk"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-02-20-837c3bc7f23e": {
+    "title": "HILLS",
+    "venue": "45 East",
+    "date": "2027-02-20",
+    "url": "https://tixr.com/groups/45east/hills0220",
+    "artists": [
+      "hills-house-duo"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-04-24-b0f8cc7395d9": {
+    "title": "SIDEQUEST",
+    "venue": "45 East",
+    "date": "2027-04-24",
+    "url": "https://tixr.com/groups/45east/sidequest0424",
+    "artists": [
+      "sidequest-house"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
   "auto-doug-fir-2027-03-29-d13bf26e3656": {
     "title": "Delivery",
     "venue": "Doug Fir Lounge",
@@ -2462,7 +2615,9 @@
   function apply(e) {
     const baseTitle = e.title.replace(/ — \d{1,2}:\d{2} [AP]M show$/i,"");
     const bill = bills[e.id];
-    const review = bill?.title === e.title ? bill : series.find(s => s.venue === e.venue && s.title === baseTitle);
+    const exactBill = bill?.title === e.title && (!bill.venue || bill.venue === e.venue) &&
+      (!bill.date || bill.date === String(e.startsAt || "").slice(0,10)) && (!bill.eventUrl || bill.eventUrl === e.url);
+    const review = exactBill ? bill : series.find(s => s.venue === e.venue && s.title === baseTitle);
     const artist = artistReview(e);
     const musicStyles = [...new Set([...(e.musicStyles || []), ...(review?.styles || []),
       ...(artist?.evidence.flatMap(a => a.styles) || [])])];
