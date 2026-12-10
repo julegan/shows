@@ -1878,16 +1878,16 @@ const stageOld={id:"fixture-approved",title:"Existing",venue:"Fixture venue",cat
 const stageFixture=events=>"window.SHOWS_DATASET = "+JSON.stringify({totalOccurrences:events.length,musicOccurrences:events.filter(e=>e.category==="Music").length,batchId:"fixture",addedOccurrences:events.length,sourceCheckedAt:"2026-12-10",previousBatches:[]})+";\nwindow.SHOWS_EVENTS = "+JSON.stringify(events)+";\n";
 const stageBaseline=stageFixture([stageOld]);
 const staged=stagedImport.stage(stageBaseline,"2026-12-10");
-assert.equal(staged.accepted.length,4);
+assert.equal(staged.accepted.length,6);
 const stagedData=stageParser(staged.output);
-assert.equal(stagedData.meta.totalOccurrences,5);
-assert.equal(stagedData.meta.addedOccurrences,4);
-assert.equal(stagedData.meta.musicOccurrences,5);
+assert.equal(stagedData.meta.totalOccurrences,7);
+assert.equal(stagedData.meta.addedOccurrences,6);
+assert.equal(stagedData.meta.musicOccurrences,7);
 assert.deepEqual(stagedData.events.find(e=>e.id===stageOld.id),stageOld);
 assert.equal(stagedImport.stage(staged.output,"2026-12-10").output,staged.output);
 assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").output,stageBaseline);
 const stageConflict=stageFixture([stageOld,{...stageOld,id:"other",venue:"Coffin Club",startsAt:"2026-12-18T22:00:00-08:00"}]);
-assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,3);
+assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,5);
 const stagePartition=stagePlan({baseline:stageBaseline,proposed:staged.output,now:new Date("2026-12-10T12:00:00-08:00")});
 assert.equal(stagePartition.trusted.length,0);
 assert.equal(stagePartition.current,stageBaseline);
@@ -2082,3 +2082,10 @@ for(const [id,title,venue,date,url,style,type] of [
 ]){const e={id,title,venue,startsAt:date+"T20:00:00-08:00",url,category:"Unclassified",tags:[],musicStyles:[]};const p=applyListingTags(e);assert(p.musicStyles.includes(style));assert(p.eventTypes.includes(type));for(const patch of [{id:"other"},{title:title+" changed"},{venue:"Other"},{startsAt:"2027-01-01T20:00:00-08:00"},{url:"https://example.org/changed"}])assert(!applyListingTags({...e,...patch}).musicStyles.includes(style));}
 const azoth9=staged.accepted.find(e=>e.id==="azoth-neon-wasteland-2026-12-12");assert(azoth9.musicStyles.includes("Metal"));assert(!azoth9.artwork);assert.equal(azoth9.startTimeKind,"doors");assert.equal(azoth9.venue,"Azoth Space");const azothConflict9=stageFixture([stageOld,{...stageOld,id:"other-azoth",venue:"Azoth",startsAt:"2026-12-12T20:00:00-08:00"}]);assert(!stagedImport.stage(azothConflict9,"2026-12-10").accepted.some(e=>e.id===azoth9.id));
 console.log("Ninth recovery: two exact genre bindings and Azoth editorial-only candidate passed");
+
+const goodfoot10=staged.accepted.filter(e=>e.venue==="The Goodfoot");
+assert.equal(goodfoot10.length,2);
+assert(goodfoot10.every(e=>e.musicStyles.length&&e.musicStyleEvidence.urls.includes(e.url)&&!e.artwork&&e.startTimeKind==="doors"));
+assert.equal(goodfoot10.find(e=>e.id.includes("soul-stew")).eventFormat,"dj");
+const goodfootConflict10=stageFixture([stageOld,{...stageOld,id:"other-goodfoot",venue:"Goodfoot Pub & Lounge",startsAt:"2026-12-10T20:00:00-08:00"}]);
+assert(!stagedImport.stage(goodfootConflict10,"2026-12-10").accepted.some(e=>e.id==="the-goodfoot-night-school-2026-12-10"));
