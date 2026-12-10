@@ -162,7 +162,9 @@ function extract(item,src,now){
   // TreeTix promoter location is checked against curated first-party venues
   // in the importer; retain the existing map for other promoter adapters.
   const verified=src.adapter==="treetix-public-json"?treetix.verifiedVenue(item.venue):null;
-  const mapped=verified||{
+  const locationEvidence=item.venueLocationEvidence;
+  const sourceLocation=locationEvidence&&locationEvidence.city==="Portland"&&locationEvidence.region==="OR"&&item.venue?{venue:item.venue,address:item.address??null,neighborhood:item.neighborhood||"Not confirmed"}:null;
+  const mapped=sourceLocation||verified||{
    "high water mark lounge":{venue:"High Water Mark Lounge",address:"6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",neighborhood:"Woodlawn"},
    "twilight cafe and bar":{venue:"Twilight Cafe and Bar",address:"832 SE Grand Ave, Portland, OR 97214",neighborhood:"Central Eastside"},
    "star theater":{venue:"Star Theater",address:"13 NW Sixth Avenue, Portland, OR 97209",neighborhood:"Old Town"},
@@ -172,7 +174,7 @@ function extract(item,src,now){
     "hawthorne lounge":{venue:"Hawthorne Lounge",address:"1507 SE 39th Ave, Portland, OR 97214",neighborhood:"Sunnyside"},
     "high limit room":{venue:"High Limit Room",address:"720 SE Hawthorne Blvd, Portland, OR 97214",neighborhood:"Buckman"}
   }[String(item.venue||"").toLowerCase()];
-  if(!mapped)return {hold:"Promoter venue location must be verified inside Portland",title,url,date:item.dateOnly,venue:item.venue};
+  if(!mapped)return {hold:"Promoter venue location must be verified inside Portland",title,url,date:start.slice(0,10),venue:item.venue};
   item={...item,...mapped};
  }
  const date=start.slice(0,10);
@@ -203,6 +205,7 @@ function extract(item,src,now){
   price:"See organizer for current admission",free:null,age:"Not published",
   description:"Automatically discovered from a primary venue or promoter listing. "+tidy(item.timeEvidence||"The listed time may mean doors instead of performance; confirm with organizer.")+" "+tidy(item.description||item.excerpt||item.body||""),
   source:src.name,url,icon:category==="Music"?"♫":"◇",sourceCheckedAt:asof,verificationMethod:"Automated venue data; editorial date, time, event type and cancellation verification required",
+  ...(item.venueLocationEvidence?{venueLocationEvidence:item.venueLocationEvidence}:{}),
   sourceCategories:cat,sources:[{name:src.name,url,kind:"organizer",checkedAt:asof,originalCategories:cat}],
   ...(item.artwork?{artwork:item.artwork}:{}),
    ...(item.sourceArtworkUrl?{sourceArtworkUrl:item.sourceArtworkUrl}:{}),
