@@ -82,7 +82,20 @@ function analyzeWindow({events=[],sourceRegistry={},venueRegistry={},found=[],re
    unresolved:unresolved.length,datedHolds,undatedHolds,unresolvedExamples
   };
  });
+ // A new venue is an actionable discovery, not a dropped row. Keep evidence
+ // from both the approved snapshot and this run's original source records.
+ const discoveries=new Map();
+ for(const e of [...approved,...sourceUnique].filter(e=>!idOf(e)&&norm(e.venue))){
+  const key=norm(e.venue),r=discoveries.get(key)||{venue:e.venue,approved:0,observed:0,proposed:0,firstDate:day(e),examples:[]};
+  r.firstDate=day(e)<r.firstDate?day(e):r.firstDate;discoveries.set(key,r);
+ }
+ for(const e of approved.filter(e=>!idOf(e)&&norm(e.venue)))discoveries.get(norm(e.venue)).approved++;
+ for(const e of sourceUnique.filter(e=>!idOf(e)&&norm(e.venue))){
+  const r=discoveries.get(norm(e.venue));r.observed++;if(proposedIds.has(e.id))r.proposed++;
+  if(r.examples.length<3)r.examples.push({date:day(e),title:e.title,url:e.url,sourceId:e.discovery?.sourceId??null});
+ }
  return {today,end,periods,rows,sourceCandidateCount:sourceUnique.length,
+   discoveredVenues:[...discoveries.values()].sort((a,b)=>a.firstDate.localeCompare(b.firstDate)||a.venue.localeCompare(b.venue)),
    totalUnrepresented:rows.reduce((n,r)=>n+r.unresolved+r.proposed,0)};
 }
 // Join the existing source observation with actual prepared-record classifications.
@@ -100,7 +113,7 @@ function priorityAudit(args){
     proposed:observed?r.proposed:null,unresolved:observed?r.unresolved:null,
     classificationGaps:local.length,classificationExamples:local,completeRoster:null};
   });
-  return {...w,classification:m,distinctClassificationGaps:q.length,rows,
+  return {...w,classification:m,distinctClassificationGaps:q.length,rows,discoveredVenues:observation.discoveredVenues,
    unindexedClassificationGaps:q.filter(e=>!alias.has(norm(e.venue))),
    unknownSourceVenues:rows.filter(r=>r.parsedOfficial===null).length,
    observedParsed:rows.reduce((n,r)=>n+(r.parsedOfficial??0),0),
@@ -122,6 +135,10 @@ function priorityLines(a){
   out.push("","### "+w.priority+" — venue reconciliation and classification worklist","","| Venue | Source state | Parsed | Matched | Proposed | Unmatched review | Dated holds | Undated holds | Classification gaps |","|---|---|---:|---:|---:|---:|---:|---:|---:|");
   for(const r of w.rows.filter(r=>w.priority==="P0"||r.source!=="checked"||r.unresolved||r.proposed||r.datedHolds||r.undatedHolds||r.classificationGaps))out.push("| "+[safe(r.name),safe(r.source),r.parsedOfficial??"unknown",r.represented??"—",r.proposed??"—",r.unresolved??"—",r.datedHolds,r.undatedHolds,r.classificationGaps].join(" | ")+" |");
   if(w.unindexedClassificationGaps.length){out.push("","Classification gaps at venues not in the registry: "+w.unindexedClassificationGaps.length+".");}
+  if(w.discoveredVenues?.length){
+   out.push("","New/unindexed venue inventory (source-backed event candidates do not require prior registry membership):","","| Venue | Approved events | Observed source records | Proposed | Earliest date |","|---|---:|---:|---:|---|");
+   for(const v of w.discoveredVenues)out.push("| "+[safe(v.venue),v.approved,v.observed,v.proposed,v.firstDate].join(" | ")+" |");
+  }
   if(w.priority==="P0")for(const r of w.rows)for(const e of r.unresolvedExamples)out.push("- "+e.date+" · "+safe(r.name)+" · ["+safe(e.title)+"]("+e.url+") — "+e.status);
  }
  return out;
