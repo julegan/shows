@@ -158,8 +158,12 @@ assert(report(uncertain).indexOf("2026-11-10 —")<report(uncertain).indexOf("20
  assert.deepEqual(candidate.matchIds,[staged.id]);
  assert.equal(collision.disposition,"held-in-intake");
  assert.match(collision.intakeReason,/Same venue\/date; different existing bill/);
- assert.equal(venue.disposition,"held-in-intake");
- assert.match(venue.intakeReason,/Unsupported or mismatched original Portland venue/);
+ assert.equal(venue.disposition,"proposed","A verified original Portland promoter listing must not depend on a curated venue allowlist");
+ const crossVenue=result.accepted.find(e=>e.sourceEventId===900003);
+ assert(crossVenue);
+ assert.equal(crossVenue.venue,"Mississippi Studios");
+ assert.equal(crossVenue.venueLocationEvidence.city,"Portland");
+ assert.deepEqual(venue.matchIds,[crossVenue.id]);
  assert.equal(producer.disposition,"unconnected-producer");
  assert.match(report(audit),/Intake: Same venue\/date/);
 
