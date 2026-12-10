@@ -51,6 +51,14 @@ jobs:
           node scripts/report-tag-coverage.js --queue-json > classification-research-queue.json
           node scripts/classification-scorecard.js classification-scorecard.json > classification-scorecard.md
           cat classification-scorecard.md >> "$GITHUB_STEP_SUMMARY"
+          # Keep compact current metrics and the highest-priority research rows
+          # visible in the read-only job log as well as in the full artifact.
+          node <<'NODE'
+          const q=require('./classification-research-queue.json');
+          const compact=({listings,withInterest,missingInterest,confirmedMusic,withStyle,missingMusicGenre})=>({listings,withInterest,missingInterest,confirmedMusic,withStyle,missingMusicGenre});
+          console.log("Rolling classification observation "+JSON.stringify({from:q.from,nearThrough:q.nearThrough,near:compact(q.near),full:compact(q.full),distinctQueued:q.queue.length,nearDistinctQueued:q.queue.filter(row=>row.date<=q.nearThrough).length}));
+          for(const row of q.queue.slice(0,30)) console.log("Classification research lead "+JSON.stringify(row));
+          NODE
       - name: Retain classification observation
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
