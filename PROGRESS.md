@@ -6,6 +6,8 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 ## At a glance
 
+**December 9 delivery slice (proposed):** Replace the hardcoded feature with up to five weekly rotating bills (core-scene priority); Dec 18 Spirit Possession / Nightfell / Puerta Negra and Nasalrod release bills reviewed against original sources. Add full upcoming occurrence reconciliation to daily discovery, distinguish missing/held/failed/ambiguous observations, and explicitly count the seven-day exception queue. Extend near-term direct checks to The Off Beat; flag unresolved Bleakfest #288. Pending CI and coordinated Portfolio release; full event-detail revalidation and rights confirmation remain open.
+
 | Objective | Status | Completion / sustained success criteria | Current evidence and remaining work |
 | --- | --- | --- | --- |
 | All events meaningfully classified | In progress | 100% eligible listings have specific interests; 100% confirmed music has evidence-backed genre; no unresolved event types silently excluded; ongoing intake reports exceptions | 394/1,025 specific interests; 198/352 confirmed music with genres on canonical main. 631 interest gaps, 154 confirmed-music genre gaps. [Classification scorecard](https://github.com/julegan/shows/actions/workflows/operational-scorecard.yml). |
