@@ -897,3 +897,158 @@ assert(applyListingTags(raveFixture).eventTypes.includes('Dance parties'));
 for(const change of [{id:'other-'+raveFixture.id},{title:'Different event'},{venue:'Other Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/other'}]) assert.equal(applyListingTags({...raveFixture,...change}).musicStyles.length,0);
 assert.equal(coverage([...nextCohort.map(([event])=>event),raveFixture],'2026-12-08').withStyle,8);
 console.log('Eight additional occurrences: artist evidence and exact program guard passed');
+
+
+// Date-first cross-venue repair; exact evidence and rolling seven-day observation.
+const dateFirstFixtures=[
+  {
+    "event": {
+      "id": "auto-holocene-2026-12-10-fe011809e484",
+      "title": "daine – w/ Eilish Constance – All Ages",
+      "venue": "Holocene",
+      "startsAt": "2026-12-10T20:00:00-08:00",
+      "url": "https://www.holocene.org/event/daine-w-eilish-constance-all-ages/holocene/portland/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    "styles": [
+      "Emo",
+      "Electronic & dance",
+      "Pop"
+    ],
+    "names": [
+      "daine"
+    ],
+    "remaining": [
+      "Eilish Constance"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-mission-theater-2026-12-10-965c9024450a",
+      "title": "That 1 Guy",
+      "venue": "Mission Theater",
+      "startsAt": "2026-12-10T20:00:00-08:00",
+      "url": "https://www.mcmenamins.com/events/279608-that-1-guy",
+      "category": "Unclassified",
+      "tags": []
+    },
+    "styles": [
+      "Noise & experimental",
+      "R&B & soul",
+      "Rock"
+    ],
+    "names": [
+      "That 1 Guy"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-star-theater-2026-12-10-932fa9eab451",
+      "title": "MISSIO: Love & Heartbreak Tour w/ Ryan Oakes, Wrung",
+      "venue": "Star Theater",
+      "startsAt": "2026-12-10T20:30:00-08:00",
+      "url": "https://www.startheaterportland.com/tm-event/missio-love-heartbreak-tour-w-fifteenoeight-kent-osborne/",
+      "category": "Music",
+      "tags": []
+    },
+    "styles": [
+      "Rock",
+      "Electronic & dance",
+      "Indie & alternative",
+      "Hip-hop & rap"
+    ],
+    "names": [
+      "MISSIO",
+      "Ryan Oakes"
+    ],
+    "remaining": [
+      "Wrung (identity not independently confirmed)"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-mississippi-polaris-2026-12-11-0eaab71d30e9",
+      "title": "SOLD OUT: Willi Carlisle - The Universal Bubba Tour",
+      "venue": "Mississippi Studios",
+      "startsAt": "2026-12-11T21:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/93180478/sold-outwilli-carlisle-the-universal-bubba-tour-portland-mississippi-studios",
+      "category": "Unclassified",
+      "tags": []
+    },
+    "styles": [
+      "Folk & bluegrass"
+    ],
+    "names": [
+      "Willi Carlisle"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-mississippi-polaris-2026-12-10-1c52a596b20a",
+      "title": "Nori Reed: Nori Is Present LIVE at Mississippi Studios",
+      "venue": "Mississippi Studios",
+      "startsAt": "2026-12-10T20:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/95870738/nori-reednori-is-present-live-at-mississippi-studios-portland-mississippi-studios",
+      "category": "Unclassified",
+      "tags": []
+    },
+    "styles": [],
+    "types": [
+      "Comedy"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-revolution-hall-2026-12-11-b8bf1a34003c",
+      "title": "DESI BANKS: YOUR FAVORITE COUSIN",
+      "venue": "Revolution Hall",
+      "startsAt": "2026-12-11T19:30:00-08:00",
+      "url": "https://www.etix.com/ticket/p/69921224/desi-banksyour-favorite-cousin-portland-revolution-hall",
+      "category": "Unclassified",
+      "tags": []
+    },
+    "styles": [],
+    "types": [
+      "Comedy"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-holocene-2026-12-11-27bdd1b7ade6",
+      "title": "Candi Pop Christmas Party: A Girly Pop Dance Party – 21+",
+      "venue": "Holocene",
+      "startsAt": "2026-12-11T21:00:00-08:00",
+      "url": "https://www.holocene.org/event/candi-pop-christmas-party-a-girly-pop-dance-party-21/holocene/portland/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "Dance parties"
+    ]
+  }
+];
+for(const f of dateFirstFixtures){
+ const e=f.event,p=applyListingTags(e);
+ assert.deepEqual([...p.musicStyles].sort(),[...f.styles].sort(),e.id);
+ if(f.names){assert.deepEqual(p.artistGenreEvidence.map(a=>a.name),f.names);assert.deepEqual(p.unreviewedArtists,f.remaining);}
+ if(f.types)for(const type of f.types)assert(p.eventTypes.includes(type),e.id);
+ assert.equal(e.musicStyles,undefined);
+ for(const change of [{id:'other-'+e.id},{title:e.title+' (changed)'},{venue:'Other Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/other'}]){
+  const changed=applyListingTags({...e,...change});assert.equal(changed.artistGenreEvidence,undefined);assert.equal(changed.tagReview,undefined);assert.equal(changed.musicStyles.length,0);
+ }
+}
+const dateFirstCoverage=coverage(dateFirstFixtures.map(f=>f.event),'2026-12-10','2026-12-11');
+assert.equal(dateFirstCoverage.withInterest,7);assert.equal(dateFirstCoverage.withStyle,5);assert.equal(dateFirstCoverage.needStyle.length,0);
+const dateFirstFull=metrics(coverage(approvedDougSnapshot,'2026-12-10'),'2026-12-10');
+const dateFirstWeek=metrics(coverage(approvedDougSnapshot,'2026-12-10','2026-12-16'),'2026-12-10');
+console.log('Date-first delivery observation '+JSON.stringify({through:'2026-12-16',week:{listings:dateFirstWeek.listings,withInterest:dateFirstWeek.withInterest,missingInterest:dateFirstWeek.missingInterest,confirmedMusic:dateFirstWeek.confirmedMusic,withStyle:dateFirstWeek.withStyle,missingMusicGenre:dateFirstWeek.missingMusicGenre},full:{listings:dateFirstFull.listings,withInterest:dateFirstFull.withInterest,missingInterest:dateFirstFull.missingInterest,confirmedMusic:dateFirstFull.confirmedMusic,withStyle:dateFirstFull.withStyle,missingMusicGenre:dateFirstFull.missingMusicGenre}}));
