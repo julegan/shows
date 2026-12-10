@@ -32,8 +32,11 @@ Measure within a defined region and future date window; report denominators and 
 | Resilience | Time to detect changed or failing sources and recover or establish replacements; track silent/empty responses and unresolved anomalies. |
 | Maintenance cost | Manual research, review and repair effort per region and per run; seek fewer routine interventions without reducing integrity. |
 | Usability | People can find events by relevant interests and venue, reach the original source, and export dates; test accessibility and collect real feedback. |
+| Audience utility | Primary audience measure: distinct days of SHOWS use per measured visitor per week. Also report weekly visitors, sessions per visitor, repeat-week retention, brief visits, Today entry/use, event details, outbound links and calendar exports. A small dedicated Portland audience is a valid successful outcome. Do not optimize for time on site, popularity or maximum reach. |
 
 Coverage and classification have explicit 100% targets and must be measured together by rolling date window; unresolved discrepancies and unknown source denominators preclude completion. Other measures require baselines before setting numeric thresholds. See [ROADMAP.md](ROADMAP.md) for priorities and [ARCHITECTURE.md](ARCHITECTURE.md) for implementation boundaries.
+
+See [ANALYTICS.md](ANALYTICS.md) for measurement definitions, privacy boundaries and reporting setup. Short useful sessions are successes; a page view does not prove satisfaction or attendance. Keep measurement aggregate and account-free, with no new visitor identifiers or engagement incentives.
 
 ## Operational independence and continuous quality
 
