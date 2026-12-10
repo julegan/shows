@@ -62,3 +62,21 @@ assert.throws(()=>s.parse(page.replace("6abd5377faf2348b784a3aa6","BAD_ID").repl
  await assert.rejects(s.fetchLeads({request:async()=>({ok:false,status:403,headers:{get:()=>"text/html"}}),now}),/HTTP 403/);
  console.log("PASS — PDX SUBVERT direct RSC objects, 3 original source leads, ambiguous 2AM/record-fair holds, image rights, 403 and no publication");
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+const hlRows=[
+ {id:"past",venue:"High Limit Room",date:"2026-12-09",bands:["Band A","Band B"]},
+ {id:"p0",venue:"The High Limit Room",date:"2026-12-10",bands:["Band A","Band B"]},
+ {id:"late",venue:"High Limit Room",date:"2026-12-11",bands:["Late Show"],hold:"Verify time"},
+ {id:"p1",venue:"HLR",date:"2026-12-12",bands:["Other Band","Other Support"]},
+ {id:"p2",venue:"High Limit Room",date:"2026-12-17",bands:["Future Bill"]},
+ {id:"wrong",venue:"Black Water",date:"2026-12-10",bands:["Band A","Band B"]}
+];
+const hlBase=[{id:"existing",venue:"High Limit Room",title:"Band A / Band B",startsAt:"2026-12-10T19:00:00-08:00"}];
+const hl=s.highLimitWorklist(hlRows,hlBase,"2026-12-10");
+assert.deepEqual(hl.map(x=>[x.id,x.priority]),[["p0","P0"],["late","P0"],["p1","P1"],["p2","P2"]]);
+assert.equal(hl[0].matchedId,"existing");assert.match(hl[0].disposition,/possible represented/);
+assert.equal(hl[1].disposition,"source hold");assert.match(hl[2].disposition,/no same-date/);
+assert(hl.every(x=>!x.publishable));assert.match(s.highLimitLines([]).join("\n"),/coverage remains unknown/);
+assert.match(s.highLimitLines(null).join("\n"),/unavailable/);
+assert.match(s.report(found,null,[],hl),/High Limit Room — integrated date-first lead queue/);
+console.log("PASS — High Limit Room scene-source reconciliation and rolling priorities");
