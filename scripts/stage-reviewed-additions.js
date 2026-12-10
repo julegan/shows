@@ -196,6 +196,85 @@ const candidates=[
     }
   ],
   "addedIn": "2026-12-10-coffin-primary-ticket-review"
+},
+{
+  "id": "high-limit-room-sunday-cruise-friend-2026-12-10",
+  "title": "Sunday Cruise / Friend",
+  "subtitle": "Original artist tour · editorial review",
+  "category": "Music",
+  "tags": [
+    "Live music",
+    "Official artist tour",
+    "Start time unconfirmed"
+  ],
+  "musicStyles": [
+    "Indie & alternative",
+    "Rock",
+    "Punk"
+  ],
+  "musicStyleEvidence": {
+    "basis": "Duck Club's Sunday Cruise artist biography identifies indie/alternative rock; Friend's official site quotes garage punk and indie rock descriptions. Other lineup genres not independently verified.",
+    "urls": [
+      "https://theduckclub.com/artist/sunday-cruise/",
+      "https://www.friendtheband.com/"
+    ]
+  },
+  "eventFormat": "live",
+  "startTimeKind": "date-only",
+  "startsAt": "2026-12-10T00:00:00-08:00",
+  "endsAt": null,
+  "venue": "High Limit Room",
+  "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+  "neighborhood": "Central Eastside",
+  "price": "See organizer for current admission",
+  "free": null,
+  "age": "See organizer for this event's age policy",
+  "description": "Friend's official tour confirms Portland at High Limit Room on Dec 10; Sunday Cruise's 2026 tour links the same date to Afton. Secondary listings report 7 PM and additional acts, but original ticket page could not be reverified. Confirm showtime and complete lineup with organizer.",
+  "source": "Friend and Sunday Cruise · official artist tours",
+  "url": "https://www.friendtheband.com/tour",
+  "icon": "♫",
+  "sourceCheckedAt": "2026-12-10",
+  "verificationMethod": "Friend original tour page confirms venue/date; Sunday Cruise original 2026 artist tour confirms date and Afton ticket link. Provider access challenged; exact time, status and additional lineup held.",
+  "sourceCategories": [],
+  "sources": [
+    {
+      "name": "Friend official tour",
+      "url": "https://www.friendtheband.com/tour",
+      "kind": "artist",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "Sunday Cruise official 2026 tour",
+      "url": "https://linktr.ee/sundaycruiseband",
+      "kind": "artist",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "Artist-linked Afton ticket (status and time unverified)",
+      "url": "https://aftontickets.com/event/buyticket/p79pplp39k",
+      "kind": "official-ticketing",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "Duck Club artist biography",
+      "url": "https://theduckclub.com/artist/sunday-cruise/",
+      "kind": "supporting-reference",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "Friend official biography/press",
+      "url": "https://www.friendtheband.com/",
+      "kind": "artist",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    }
+  ],
+  "statusReview": "Original ticket page could not be reverified December 10; confirm current status, complete lineup and showtime with organizer.",
+  "addedIn": "2026-12-10-coffin-primary-ticket-review"
 }
 ];
 const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"").replace(/^azoth(?: space)?$/,"azoth").replace(/^goodfoot(?: pub (?:&|and) lounge)?$/,"goodfoot");
