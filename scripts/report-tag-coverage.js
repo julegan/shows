@@ -2,8 +2,6 @@
 // Same effective records and eligibility rules as the public calendar.
 const fs = require("node:fs");
 const path = require("node:path");
-const {parseFile} = require("./discover-events");
-const {pacificDay} = require("./report-calendar-horizon");
 const program = require("../program");
 const {eligible} = require("../listing-tags");
 
@@ -84,14 +82,35 @@ function researchQueue(c) {
     Number(b.coreSceneCandidate)-Number(a.coreSceneCandidate)||
     a.venue.localeCompare(b.venue)||a.id.localeCompare(b.id));
 }
+// Inclusive Portland-local date boundaries; UTC noon arithmetic avoids DST shifts.
+function addLocalDays(from,n) {
+  const date=new Date(from+"T12:00:00Z");
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(from)||!Number.isFinite(date.valueOf())||date.toISOString().slice(0,10)!==from)throw Error("Invalid local date: "+from);
+  date.setUTCDate(date.getUTCDate()+n);
+  return date.toISOString().slice(0,10);
+}
+function priorityWindows(from) {
+  return [{priority:"P0",from,through:addLocalDays(from,1)},
+    {priority:"P1",from:addLocalDays(from,2),through:addLocalDays(from,6)},
+    {priority:"P2",from:addLocalDays(from,7),through:addLocalDays(from,18)},
+    {priority:"remaining",from:addLocalDays(from,19),through:null}];
+}
+function priorityFor(date,windows) {
+  return windows.find(w=>date>=w.from&&(!w.through||date<=w.through))?.priority??null;
+}
 function queueReport(records,from) {
   const date=new Date(from+"T12:00:00Z");
   date.setUTCDate(date.getUTCDate()+7);
   const through=date.toISOString().slice(0,10);
   const full=coverage(records,from);
   const near=coverage(records,from,through);
-  return {from,nearThrough:through,near:metrics(near,from),full:metrics(full,from),
-    queue:researchQueue(full)};
+  const windows=priorityWindows(from);
+  const queue=researchQueue(full).map(row=>({...row,priority:priorityFor(row.date,windows)}));
+  const priorities=windows.map(w=>({...w,...metrics(coverage(records,w.from,w.through),w.from),
+    distinctQueued:queue.filter(row=>row.priority===w.priority).length,
+    sourceCompleteness:null,classificationCorrectness:null}));
+  // Legacy near/full observations retained for comparable historical metrics.
+  return {from,nearThrough:through,near:metrics(near,from),full:metrics(full,from),priorities,queue};
 }
 function metrics(c,from) {
   const confirmedMusic=c.withStyle+c.needStyle.length;
@@ -120,6 +139,8 @@ function report(c, from) {
   return lines.join("\n");
 }
 if (require.main === module) {
+  const {parseFile}=require('./discover-events');
+  const {pacificDay}=require('./report-calendar-horizon');
   const args=process.argv.slice(2).filter(a=>a!=="--json"&&a!=="--queue-json");
   const from = args[0] || pacificDay();
   const data = parseFile(fs.readFileSync(path.resolve(__dirname,"../events.js"),"utf8"));
@@ -130,4 +151,4 @@ if (require.main === module) {
   process.stdout.write((process.argv.includes("--json")?JSON.stringify(metrics(c,from),null,2):report(c,from))+"\n");
   }
 }
-module.exports = {coverage,metrics,researchQueue,queueReport};
+module.exports = {coverage,metrics,researchQueue,queueReport,priorityWindows,priorityFor};
