@@ -1499,3 +1499,325 @@ console.log('Third morning recovery: '+morningRecovery3.length+' exact occurrenc
 const morningRecovery4=[{"event":{"id":"auto-turn-turn-turn-2026-12-12-59be7cc00b07","title":"Sea Holly + Gravure + Brotherhusbands + Quinn Gatsby","venue":"Turn! Turn! Turn!","startsAt":"2026-12-12T20:00:00-08:00","url":"https://app.opendate.io/e/sea-holly-gravure-brotherhusbands-quinn-gatsby-december-12-2026-805017","category":"Music","tags":["Source-listed Music","Time needs confirmation","Format needs confirmation","Separate same-day source listing; review bill and room"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Noise & experimental","Punk","Goth & darkwave"],"types":[],"names":["Gravure"],"remaining":["Sea Holly","Brotherhusbands","Quinn Gatsby"]},{"event":{"id":"auto-mississippi-polaris-2026-12-13-25aabd899a11","title":"ML Johnson (Release Show)","venue":"Mississippi Studios","startsAt":"2026-12-13T20:00:00-08:00","url":"https://www.etix.com/ticket/p/48776452/ml-johnson-release-show-portland-mississippi-studios","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Folk & bluegrass"],"types":[],"names":["Tispur"],"remaining":["ML Johnson","Slow C"]},{"event":{"id":"auto-kenton-club-2026-12-18-f5be9166fd60","title":"Achemondo-Vista House-Generifus","venue":"Kenton Club","startsAt":"2026-12-18T00:00:00-08:00","url":"https://www.kentonclub.com/","category":"Music","tags":["Source-listed Music","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"date-only"},"styles":["Indie & alternative","Folk & bluegrass"],"types":[],"names":["Generifus"],"remaining":["Achemondo","Vista House"]},{"event":{"id":"auto-star-theater-2026-12-19-ad7261cdbeed","title":"FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more","venue":"Star Theater","startsAt":"2026-12-19T18:00:00-08:00","url":"https://www.startheaterportland.com/tm-event/for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/","category":"Music","tags":["Source-listed Music","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Rock"],"types":[],"names":["Portugal. The Man"],"remaining":["Beautiful Freaks","Lord Lawrence","2NDSON","Wayne Grey","Other announced performers"]},{"event":{"id":"auto-mammoth-nw-2026-12-19-79431931f341","title":"Couch Dog","venue":"Hawthorne Lounge","startsAt":"2026-12-19T20:00:00-08:00","url":"https://mammothnw.com/event/couch-dog-2/hawthorne-theatre-lounge/portland-oregon/","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Rock","Indie & alternative"],"types":[],"names":["Couch Dog"],"remaining":["Dark Dazey"]},{"event":{"id":"auto-dantes-2026-12-19-074d3b8d9ed5","title":"MAGENTA WAVE with guests","venue":"Dante's","startsAt":"2026-12-19T21:00:00-08:00","url":"https://www.danteslive.com/tm-event/magenta-wave-with-guests/","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Rock"],"types":[],"names":["Magenta Wave"],"remaining":["Guests not independently confirmed"]},{"event":{"id":"auto-the-off-beat-2026-12-20-cb442ab1dd88","title":"12/20 Larry Yes, Sandy Street Stompers, Myla King","venue":"The Off Beat","startsAt":"2026-12-20T19:00:00-08:00","url":"https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889","category":"Music","tags":["Source-listed Music","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Folk & bluegrass","Singer-songwriter"],"types":[],"names":["Larry Yes"],"remaining":["Sandy Street Stompers","Myla King"]},{"event":{"id":"auto-mississippi-polaris-2026-12-21-fbf9abe66d9d","title":"MAE.SUN 6th Annual Winter Solstice Party","venue":"Mississippi Studios","startsAt":"2026-12-21T20:00:00-08:00","url":"https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Jazz"],"types":[],"names":["MAE.SUN"],"remaining":["Supporting lineup not independently confirmed"]},{"event":{"id":"auto-alberta-rose-theatre-2026-12-23-7e71027fff48","title":"Ben Rice’s Christmas Guitar Summit","venue":"Alberta Rose Theatre","startsAt":"2026-12-23T19:30:00-08:00","url":"https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/","category":"Unclassified","tags":["Category needs review","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"show"},"styles":["Blues"],"types":[],"names":["Ben Rice"],"remaining":["Johnny Wheels","Ty Curtis","Jake Blair","Glenn Hoover","PDX Hustle"]},{"event":{"id":"auto-holocene-2026-12-26-a0c849ea2cb3","title":"SNAP! '90s Dance Party!: Ugly Sweater Party","venue":"Holocene","startsAt":"2026-12-26T20:00:00-08:00","url":"https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party","category":"Music","tags":["Source-listed Music","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Electronic & dance","Pop","Hip-hop & rap","Indie & alternative","Rock","R&B & soul"],"types":["Dance parties"]},{"event":{"id":"auto-turn-turn-turn-2026-12-26-f567046b4579","title":"Marcia Bassett & St Celfer + Nowhere Flower + The Tenses","venue":"Turn! Turn! Turn!","startsAt":"2026-12-26T20:00:00-08:00","url":"https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257","category":"Music","tags":["Source-listed Music","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Noise & experimental"],"types":[],"names":["Marcia Bassett"],"remaining":["St Celfer","Nowhere Flower","The Tenses"]},{"event":{"id":"auto-alberta-rose-theatre-2026-12-28-8243908a1e2d","title":"Queer Eye for the Magi – A Holigay Cabaret","venue":"Alberta Rose Theatre","startsAt":"2026-12-28T19:30:00-08:00","url":"https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/","category":"Unclassified","tags":["Category needs review","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"show"},"styles":[],"types":["Drag & burlesque"]},{"event":{"id":"auto-hawthorne-theatre-2026-12-31-18ac2809ab91","title":"Blade Rave","venue":"Hawthorne Theatre","startsAt":"2026-12-31T20:00:00-08:00","url":"https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/","category":"Music","tags":["Source-listed Music","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Goth & darkwave","Electronic & dance"],"types":["DJ sets","Dance parties"]},{"event":{"id":"auto-aladdin-theater-2026-12-31-dc59c8cb47c5","title":"Jenny Don't and the Spurs Cowboy Prom NYE 2026","venue":"Aladdin Theater","startsAt":"2026-12-31T20:00:00-08:00","url":"https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Country"],"types":[],"names":["Jenny Don't and the Spurs"],"remaining":["Supporting lineup not independently confirmed"]},{"event":{"id":"auto-mission-theater-2026-12-31-2d4f0ff350af","title":"New Year's Eve with Garcia Birthday Band","venue":"Mission Theater","startsAt":"2026-12-31T20:00:00-08:00","url":"https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Rock"],"types":[],"names":["Garcia Birthday Band"],"remaining":["Supporting lineup not independently confirmed"]},{"event":{"id":"auto-alberta-rose-theatre-2026-12-31-30b300d0acc3","title":"Glitterfox with special guests Camp Crush – New Year’s Eve","venue":"Alberta Rose Theatre","startsAt":"2026-12-31T21:00:00-08:00","url":"https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Pop","Electronic & dance"],"types":[],"names":["Camp Crush"],"remaining":["Glitterfox"]},{"event":{"id":"auto-mississippi-polaris-2026-12-31-6c59fc829cb6","title":"The Macks","venue":"Mississippi Studios","startsAt":"2026-12-31T21:00:00-08:00","url":"https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios","category":"Unclassified","tags":["Category needs review","Time needs confirmation","Format needs confirmation"],"musicStyles":[],"eventFormat":"unverified","startTimeKind":"listed"},"styles":["Rock","Indie & alternative"],"types":[],"names":["The Macks"],"remaining":["Supporting lineup not independently confirmed"]}];
 for(const f of morningRecovery4){const e=f.event,p=applyListingTags(e);for(const s of f.styles)assert(p.musicStyles.includes(s),e.id+' '+s);for(const type of f.types)assert(p.eventTypes.includes(type),e.id+' '+type);if(f.names){assert.deepEqual(p.artistGenreEvidence.map(a=>a.name),f.names,e.id);assert.deepEqual(p.unreviewedArtists,f.remaining,e.id);for(const change of [{id:'different-'+e.id},{title:e.title+' changed'},{venue:'Unrelated Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/changed'}])assert.equal(applyListingTags({...e,...change}).artistGenreEvidence,undefined,e.id);}}
 console.log('Fourth morning recovery: '+morningRecovery4.length+' exact occurrences verified');
+
+
+// Fifth recovery batch: primary dated program evidence; generic series fallbacks
+// may still classify an occurrence but must never be mistaken for exact evidence.
+const morningRecovery5=[
+  {
+    "event": {
+      "id": "auto-lolas-room-2026-12-12-657be1a8ab69",
+      "title": "2000's Dance Flashback",
+      "venue": "Lola's Room",
+      "startsAt": "2026-12-12T20:00:00-08:00",
+      "url": "https://www.mcmenamins.com/events/278649-2000s-dance-flashback",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.mcmenamins.com/events/278649-2000s-dance-flashback"
+  },
+  {
+    "event": {
+      "id": "auto-lolas-room-2027-01-09-87bf1a674da5",
+      "title": "2000's Dance Flashback",
+      "venue": "Lola's Room",
+      "startsAt": "2027-01-09T20:00:00-08:00",
+      "url": "https://www.mcmenamins.com/events/279240-2000s-dance-flashback",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.mcmenamins.com/events/279240-2000s-dance-flashback"
+  },
+  {
+    "event": {
+      "id": "auto-lolas-room-2027-01-23-c8aa1ea0bcc3",
+      "title": "2000's Dance Flashback",
+      "venue": "Lola's Room",
+      "startsAt": "2027-01-23T20:00:00-08:00",
+      "url": "https://www.mcmenamins.com/events/279239-2000s-dance-flashback",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.mcmenamins.com/events/279239-2000s-dance-flashback"
+  },
+  {
+    "event": {
+      "id": "auto-lolas-room-2027-03-13-9a40348af054",
+      "title": "2000's Dance Flashback",
+      "venue": "Lola's Room",
+      "startsAt": "2027-03-13T20:00:00-08:00",
+      "url": "https://www.mcmenamins.com/events/280766-2000s-dance-flashback",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.mcmenamins.com/events/280766-2000s-dance-flashback"
+  },
+  {
+    "event": {
+      "id": "auto-lolas-room-2027-03-27-4f8c8b3809b1",
+      "title": "2000's Dance Flashback",
+      "venue": "Lola's Room",
+      "startsAt": "2027-03-27T20:00:00-08:00",
+      "url": "https://www.mcmenamins.com/events/280765-2000s-dance-flashback",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.mcmenamins.com/events/280765-2000s-dance-flashback"
+  },
+  {
+    "event": {
+      "id": "auto-star-theater-2026-12-13-c0541fb43472",
+      "title": "CHURCH OF HIVE",
+      "venue": "Star Theater",
+      "startsAt": "2026-12-13T20:00:00-08:00",
+      "url": "https://www.startheaterportland.com/tm-event/church-of-hive-12/",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.startheaterportland.com/tm-event/church-of-hive-12/"
+  },
+  {
+    "event": {
+      "id": "auto-star-theater-2026-12-20-3dbbb7908a6e",
+      "title": "CHURCH OF HIVE",
+      "venue": "Star Theater",
+      "startsAt": "2026-12-20T20:00:00-08:00",
+      "url": "https://www.startheaterportland.com/tm-event/church-of-hive-13/",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.startheaterportland.com/tm-event/church-of-hive-13/"
+  },
+  {
+    "event": {
+      "id": "auto-star-theater-2026-12-27-1dde8794898c",
+      "title": "CHURCH OF HIVE",
+      "venue": "Star Theater",
+      "startsAt": "2026-12-27T20:00:00-08:00",
+      "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.startheaterportland.com/tm-event/church-of-hive/"
+  },
+  {
+    "event": {
+      "id": "auto-star-theater-2027-01-03-bf02f63cae43",
+      "title": "CHURCH OF HIVE",
+      "venue": "Star Theater",
+      "startsAt": "2027-01-03T20:00:00-08:00",
+      "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "evidence": "https://www.startheaterportland.com/tm-event/church-of-hive-2/"
+  },
+  {
+    "event": {
+      "id": "auto-atlantis-lounge-2026-12-12-6a4d27b3546c",
+      "title": "FREE! Miss Charlotte and Friends",
+      "venue": "Mississippi Pizza / Atlantis Lounge",
+      "startsAt": "2026-12-12T20:00:00-08:00",
+      "url": "https://mississippipizza.com/event/free-miss-charlotte-and-friends/",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Singer-songwriter"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "evidence": "https://www.davidrovics.com/"
+  },
+  {
+    "event": {
+      "id": "auto-mississippi-polaris-2026-12-17-1ead621c1796",
+      "title": "Home For The Holidays",
+      "venue": "Polaris Hall",
+      "startsAt": "2026-12-17T20:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/87684712/home-for-the-holidays-portland-polaris-hall",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Classical & chamber"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "evidence": "https://45thparallelpdx.org/"
+  },
+  {
+    "event": {
+      "id": "auto-mississippi-polaris-2026-12-12-cfb4b089adbd",
+      "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+      "venue": "Mississippi Studios",
+      "startsAt": "2026-12-12T20:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "types": [
+      "Tributes",
+      "Live music"
+    ],
+    "evidence": "https://mississippistudios.com/calendar"
+  },
+  {
+    "event": {
+      "id": "auto-holocene-2026-12-17-066053487d6d",
+      "title": "FINGER HEART: THE K-POP NIGHT",
+      "venue": "Holocene",
+      "startsAt": "2026-12-17T20:00:00-08:00",
+      "url": "https://www.holocene.org/events/2026-12-17-finger-heart-the-k-pop-night",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties",
+      "Drag & burlesque"
+    ],
+    "evidence": "https://www.holocene.org/events/2026-12-17-finger-heart-the-k-pop-night-feat-dj-emoji-heap-performance-by-nikki-nihao"
+  },
+  {
+    "event": {
+      "id": "auto-jack-london-revue-2026-12-12-c1095f31551b",
+      "title": "BURLY-Q REVUE",
+      "venue": "Jack London Revue",
+      "startsAt": "2026-12-12T20:00:00-08:00",
+      "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [],
+    "types": [
+      "Cabaret"
+    ],
+    "evidence": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/"
+  },
+  {
+    "event": {
+      "id": "auto-jack-london-revue-2026-12-26-9128dcc602c2",
+      "title": "BURLY-Q REVUE",
+      "venue": "Jack London Revue",
+      "startsAt": "2026-12-26T20:00:00-08:00",
+      "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [],
+    "types": [
+      "Cabaret"
+    ],
+    "evidence": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/"
+  }
+];
+for (const f of morningRecovery5) {
+ const e=f.event,p=applyListingTags(e);
+ assert.deepEqual(p.tagReview.styles,f.styles,e.id);
+ assert.equal(p.tagReview.url,f.evidence,e.id);
+ assert.equal(p.tagReview.date,e.startsAt.slice(0,10),e.id);
+ for (const s of f.styles) assert(p.musicStyles.includes(s),e.id+' '+s);
+ for (const type of f.types) assert(p.eventTypes.includes(type),e.id+' '+type);
+ for (const change of [{id:'different-'+e.id},{title:e.title+' changed'},{venue:'Other Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/changed'}]) {
+   assert.notEqual(applyListingTags({...e,...change}).tagReview?.eventUrl,e.url,e.id+' exact binding must reject changed identity');
+ }
+}
+console.log('Fifth recovery: '+morningRecovery5.length+' dated evidence bindings and identity guards passed');
