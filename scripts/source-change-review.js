@@ -70,4 +70,51 @@ function renderChangeReview(review){
  if(ambiguous.length)lines.push("","The "+ambiguous.length+" ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.");
  return lines.join("\n")+"\n";
 }
-module.exports={normalizeUrl,detectPublishedChanges,renderChangeReview};
+
+// Every upcoming approved occurrence gets a disposition, including source
+// failure, missing rows, shared calendar URLs and changed source identities.
+// Observed means found again; it does NOT verify every detail or authorize edits.
+function validatePublished(approved,observations,sourceRuns,{today=nowDate()}={}){
+ const end=new Date(today+"T12:00:00Z");end.setUTCDate(end.getUTCDate()+6);
+ const through=end.toISOString().slice(0,10);
+ const sourceStatus=new Map(sourceRuns.map(r=>[r.id,r.status]));
+ const key=e=>[e.venue,e.title,e.startsAt?.slice(0,10)].map(v=>String(v||"").trim().toLowerCase()).join("|");
+ const byId=uniqueMatches(observations,x=>field(x)?.id);
+ const byUrl=uniqueMatches(observations,x=>normalizeUrl(field(x)?.url));
+ const byBill=uniqueMatches(observations,x=>field(x)?.title&&field(x)?.venue&&field(x)?.startsAt?key(field(x)):null);
+ const upcoming=approved.filter(e=>e.startsAt?.slice(0,10)>=today);
+ const approvedUrls=uniqueMatches(upcoming,e=>normalizeUrl(e.url));
+ const rows=upcoming.map(e=>{
+  const sourceId=e.discovery?.sourceId||null;
+  const url=normalizeUrl(e.url);
+  const sameSource=xs=>(xs||[]).filter(x=>!sourceId||idOf(x)===sourceId);
+  let matches=sameSource(byId.get(e.id));
+  if(!matches.length&&url&&approvedUrls.get(url)?.length===1)matches=sameSource(byUrl.get(url));
+  if(!matches.length)matches=sameSource(byBill.get(key(e)));
+  const run=sourceStatus.get(sourceId)||"not-run";
+  let status,reason;
+  if(matches.length>1){status="ambiguous";reason="Multiple matching source observations";}
+  else if(matches.length===1){
+   const m=matches[0],v=field(m);
+   if(m.hold||m.skip){status="held";reason=String(m.hold||m.skip);}
+   else if(v.venue!==e.venue||v.startsAt?.slice(0,10)!==e.startsAt.slice(0,10)){status="changed";reason="Venue or date differs from published occurrence";}
+   else if(v.startTimeKind===e.startTimeKind&&v.startsAt!==e.startsAt){status="changed";reason="Same-labeled clock differs from published occurrence";}
+   else {status="observed";reason="Matching source occurrence seen; other fields not independently verified";}
+  }else if(run==="checked"){status="missing";reason="Source returned listings but this occurrence was not matched";}
+  else if(run==="empty"||run==="failed"){status="source-unavailable";reason="Source returned "+run+"; event status unknown";}
+  else{status="not-covered";reason="No active source observation for this occurrence";}
+  return {id:e.id,title:e.title,venue:e.venue,date:e.startsAt.slice(0,10),url:e.url,sourceId,status,reason,urgent:e.startsAt.slice(0,10)<=through};
+ }).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
+ const counts={};for(const r of rows)counts[r.status]=(counts[r.status]||0)+1;
+ return {today,through,total:rows.length,counts,urgent:rows.filter(r=>r.urgent&&r.status!=="observed"),rows};
+}
+function renderValidation(review){
+ const cell=s=>String(s||"").replace(/[|\r\n]/g," ").replace(/[<>]/g,"").slice(0,240);
+ const rows=review.rows.filter(x=>x.status!=="observed");
+ return ["## Published-calendar revalidation (review only)","",
+  "**"+review.total+"** upcoming occurrences examined against this run's source observations; "+Object.entries(review.counts).map(([k,v])=>k+": "+v).join(" · ")+".",
+  "**"+review.urgent.length+"** unresolved occurrences within "+review.today+"–"+review.through+". Missing is not canceled; observed is not full field-level verification.","",
+  "| Date | Event | Source result | Reason | Original link |","| --- | --- | --- | --- | --- |",
+  ...rows.map(r=>"| "+[r.date,r.title+" — "+r.venue,r.status,r.reason,r.url].map(cell).join(" | ")+" |")].join("\n")+"\n";
+}
+module.exports={normalizeUrl,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation};

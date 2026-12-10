@@ -169,3 +169,6 @@ assert(workflow.includes("github.event_name == 'workflow_dispatch' && github.eve
 console.log("PASS — today/tomorrow source rechecks precede future flyer collection and no run-number batch can be empty");
 
 console.log("PASS — verified event photos, official venue match, missing-image coverage and review-only music priority");
+
+assert(same("The Off Beat","https://calendar.friendsofnoise.org/shows/12-12-bleakfest-december-12-2026-756862"),"Off Beat original show pages receive near-term rechecks");
+assert(same("The Off Beat","https://app.opendate.io/e/12-12-bleakfest-december-12-2026-756862"));

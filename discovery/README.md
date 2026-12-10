@@ -57,3 +57,7 @@ Historical notes remain available in [HISTORY.md](HISTORY.md). Do not treat thei
 ## Operational outcomes
 
 The refresh workflow records `shows-discovery-outcomes` (90-day artifact) after trusted publication and before rolling review reconciliation. Counts distinguish new proposed IDs, successfully pushed trusted additions, and remaining new proposals. Failed or absent trusted pushes count zero accepted. Pending proposals can repeat across runs; do not sum them as unique discoveries. This does not establish review PR creation, human acceptance, or portfolio deployment. Missing artifacts are unknown, not zero.
+
+### Published-calendar validation
+
+Every successful discovery run reconciles all upcoming approved occurrences against the current source scan and retains `published-validation.json` and `published-validation.md`. The workflow summary counts the full population and unresolved next-seven-day events. Observed means an occurrence was matched, not all fields reverified. Missing from a nonempty source, unavailable source, held, ambiguous and uncovered are distinct review outcomes; none alone establishes cancellation. Original Off Beat event links now participate in the existing today/tomorrow page rechecks. Review corrections under existing approval rules; do not silently delete listings. This does not automatically refresh the public per-event verification timestamp.

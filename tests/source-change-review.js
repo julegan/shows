@@ -40,3 +40,18 @@ assert.equal(delta.changes.length,0,"Unattested listed/doors times cannot be com
 delta=detectPublishedChanges(existing,observed(make(original,"2027-02-15T20:00:00-08:00")),{today:at});
 assert.equal(delta.changes.length,0,"Unchanged approved event is not reported");
 console.log("PASS — review-only, uniquely matching official event schedule changes; no missing-is-canceled inference");
+
+const {validatePublished,renderValidation}=require("../scripts/source-change-review");
+const bleak={id:"bleak",title:"Bleakfest",venue:"The Off Beat",startsAt:"2026-12-12T18:30:00-08:00",url:"https://calendar.friendsofnoise.org/shows/bleakfest-756862",discovery:{sourceId:"the-off-beat"}};
+const week=[bleak,{...bleak,id:"far",title:"Later show",startsAt:"2027-01-01T18:30:00-08:00",url:"https://calendar.friendsofnoise.org/shows/later-123"}];
+let v=validatePublished(week,[],[{id:"the-off-beat",status:"checked"}],{today:"2026-12-09"});
+assert.equal(v.total,2);assert.equal(v.counts.missing,2);assert.equal(v.urgent.length,1);
+assert.match(renderValidation(v),/Missing is not canceled/);
+v=validatePublished(week,[],[{id:"the-off-beat",status:"failed"}],{today:"2026-12-09"});
+assert.equal(v.counts["source-unavailable"],2);
+v=validatePublished(week,[{event:bleak}],[{id:"the-off-beat",status:"checked"}],{today:"2026-12-09"});
+assert.equal(v.counts.observed,1);assert.equal(v.urgent.length,0);
+v=validatePublished(week,[{event:{...bleak,startsAt:"2026-12-13T18:30:00-08:00"}}],[{id:"the-off-beat",status:"checked"}],{today:"2026-12-09"});
+assert.equal(v.counts.changed,1);assert.equal(v.urgent.length,1);
+v=validatePublished(week,[],[],{today:"2026-12-09"});assert.equal(v.counts["not-covered"],2);
+console.log("PASS — every upcoming occurrence gets a disposition; next-seven-day missing and source failures are explicit.");

@@ -41,7 +41,7 @@ const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
 const {errorCode}=require("./source-diagnostics");
-const {detectPublishedChanges,renderChangeReview}=require("./source-change-review");
+const {detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
 const root=path.resolve(__dirname,"..");
@@ -729,6 +729,12 @@ async function run(opts={}){
  if(opts.write!==false && process.env.GITHUB_RUN_ID)fs.writeFileSync(path.join(root,"discovery/source-health-current.json"),JSON.stringify({runId:process.env.GITHUB_RUN_ID,observedAt:now.toISOString(),sources:sourceRuns},null,2)+"\n");
  if(errors.length===sources.length)throw Error("Every source failed; no silent success");
  const changes=detectPublishedChanges(parsed.events,found,{today:localDay(now)});
+ const validation=validatePublished(parsed.events,found,sourceRuns,{today:localDay(now)});
+ if(opts.write!==false){
+  fs.writeFileSync(path.join(root,"discovery/published-validation.json"),JSON.stringify(validation,null,2)+"\n");
+  fs.writeFileSync(path.join(root,"discovery/published-validation.md"),renderValidation(validation));
+ }
+ console.log("CALENDAR REVALIDATION: "+validation.total+" published occurrences; "+validation.urgent.length+" unresolved in the next seven days; "+JSON.stringify(validation.counts));
  // An already-published bill can change even when there are no *new* bills.
  // Give changes their own review document so a routine no-new-events run
  // can still produce an editorial PR rather than silently discarding evidence.
