@@ -11,7 +11,9 @@ assert.deepEqual(r.rows.map(x=>x.priority),["P0","P2",null]);
 assert.equal(r.rows[0].date,"2026-12-11");assert(r.rows[0].url.startsWith("https://bsky.app/profile/"));
 assert.match(r.rows[1].hold,/Status\/change/);assert.match(r.rows[2].hold,/year\/date/);
 assert(r.rows.every(x=>!x.publishable));assert(r.cursorPresent);
-assert.deepEqual(s.dates("February 30, 2026 2026-02-31"),[]);
+assert.deepEqual(s.dates("February 30, 2026 2026-02-31 2/30/2026"),[]);
+assert.deepEqual(s.dates("3/30/2026"),["2026-03-30"]);
+assert.match(r.rows[2].flyerText,/HIGH LIMIT ROOM/);
 assert.match(s.report(r,null),/not examined/);assert.match(s.report(null,"HTTP 403"),/Source hold/);
 (async()=>{
  const request=async url=>{const u=new URL(url);assert.equal(u.origin,"https://public.api.bsky.app");assert.equal(u.searchParams.get("actor"),s.DID);return {ok:true,status:200,headers:{get:()=>"application/json"},body:new ReadableStream({start(c){c.enqueue(new TextEncoder().encode(JSON.stringify(sample)));c.close();}})}};
