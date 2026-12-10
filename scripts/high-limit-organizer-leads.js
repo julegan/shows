@@ -43,7 +43,7 @@ function parse(data,today){
   const ds=dates(text),date=ds.length===1?ds[0]:null;
   if(date&&date<today)continue;
   const hold=/\b(?:cancel(?:led|ed)?|postponed|rescheduled|moved)\b/i.test(text)?"Status/change language — verify current organizer announcement":!date?"Explicit event year/date absent or ambiguous — verify; do not infer from post date":"Review original post for event identity, time semantics, genre and status";
-  rows.push({id:uri,date,priority:date?priorityFor(date,windows):null,url:"https://bsky.app/profile/"+DID+"/post/"+uri.slice(prefix.length),excerpt:clean(r.text),flyerText:clean(alt),postedAt:/^20\\d{2}-\\d{2}-\\d{2}T/.test(String(r.createdAt||""))?String(r.createdAt).slice(0,30):null,hold,publishable:false});
+  rows.push({id:uri,date,priority:date?priorityFor(date,windows):null,url:"https://bsky.app/profile/"+DID+"/post/"+uri.slice(prefix.length),excerpt:clean(r.text),flyerText:clean(alt),postedAt:/^20\d{2}-\d{2}-\d{2}T/.test(String(r.createdAt||""))?String(r.createdAt).slice(0,30):null,hold,publishable:false});
  }
  return {rows:rows.sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999")||a.id.localeCompare(b.id)),examined:data.feed.length,cursorPresent:!!data.cursor};
 }
@@ -60,7 +60,7 @@ function report(result,error){
  const lines=["# High Limit Room — public organizer announcement pilot","","Feral Kickz public author feed, exact verified account DID. Bounded recent posts only; source inventory and complete venue coverage remain unknown. No automatic publication or image copying.",""];
  if(error)return [...lines,"Source hold: "+clean(error),"No event or cancellation inferred.",""].join("\n");
  lines.push("Examined "+result.examined+" public feed entries; "+result.rows.length+" venue-specific review leads. Additional pages: "+(result.cursorPresent?"not examined":"none indicated")+".","","| Priority | Date | Original organizer post | Review |","|---|---|---|---|");
- for(const x of result.rows)lines.push("| "+(x.priority||"unknown")+" | "+(x.date||"unverified")+" | [Original post]("+x.url+") — "+x.excerpt+" | "+clean(x.hold)+" |");
+ for(const x of result.rows)lines.push("| "+(x.priority||"unknown")+" | "+(x.date||"unverified")+" | [Original post]("+x.url+") — "+x.excerpt+(x.flyerText?"; flyer text: "+x.flyerText:"")+(x.postedAt?"; posted: "+x.postedAt:"")+" | "+clean(x.hold)+" |");
  if(!result.rows.length)lines.push("No matching leads in this bounded response; actual venue inventory is unknown.");
  return lines.join("\n")+"\n";
 }
