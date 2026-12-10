@@ -13,6 +13,12 @@ on:
       - scripts/report-venue-gap.js
       - scripts/stage-reviewed-additions.js
       - tests/venue-gap-audit.js
+      - scripts/venue-location.js
+      - scripts/discover-events.js
+      - scripts/*-importer.js
+      - tests/*-importer.js
+      - discovery/sources.json
+      - tests/source-priority.js
       - scripts/pdx-subvert-leads.js
       - tests/pdx-subvert-leads.js
       - scripts/classification-scorecard.js
@@ -28,6 +34,12 @@ on:
       - scripts/report-venue-gap.js
       - scripts/stage-reviewed-additions.js
       - tests/venue-gap-audit.js
+      - scripts/venue-location.js
+      - scripts/discover-events.js
+      - scripts/*-importer.js
+      - tests/*-importer.js
+      - discovery/sources.json
+      - tests/source-priority.js
       - scripts/pdx-subvert-leads.js
       - tests/pdx-subvert-leads.js
       - scripts/classification-scorecard.js
@@ -56,6 +68,11 @@ jobs:
         run: node scripts/operational-scorecard.js >> "$GITHUB_STEP_SUMMARY"
       - run: node tests/classification-scorecard.js
       - run: node tests/venue-gap-audit.js
+      - run: node tests/source-priority.js
+      - run: node tests/mammoth-importer.js
+      - run: node tests/offbeat-importer.js
+      - run: node tests/treetix-importer.js
+      - run: node tests/a-beat-happening-importer.js
       - run: node tests/pdx-subvert-leads.js
       - name: Measure approved calendar classification
         run: |
