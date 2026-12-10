@@ -2,6 +2,53 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-holocene-2026-12-26-a0c849ea2cb3": {
+    "title": "SNAP! '90s Dance Party!: Ugly Sweater Party",
+    "venue": "Holocene",
+    "date": "2026-12-26",
+    "eventUrl": "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party",
+    "styles": [
+      "Electronic & dance",
+      "Pop",
+      "Hip-hop & rap",
+      "Indie & alternative",
+      "Rock",
+      "R&B & soul"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party",
+    "basis": "Original event explicitly lists grunge, rave, pop, hip hop, alternative rock, rap and R&B repertoire."
+  },
+  "auto-alberta-rose-theatre-2026-12-28-8243908a1e2d": {
+    "title": "Queer Eye for the Magi – A Holigay Cabaret",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-28",
+    "eventUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Drag & burlesque"
+    ],
+    "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
+    "basis": "Original theatre identifies a queer holiday cabaret; musical genres not independently established."
+  },
+  "auto-hawthorne-theatre-2026-12-31-18ac2809ab91": {
+    "title": "Blade Rave",
+    "venue": "Hawthorne Theatre",
+    "date": "2026-12-31",
+    "eventUrl": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+    "styles": [
+      "Goth & darkwave",
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+    "basis": "Original venue specifies DJ repertoire of goth, techno, house and other EDM."
+  },
   "auto-mission-theater-2026-12-18-9a56855876fd": {
     "title": "Dr. Brady Smith",
     "venue": "Mission Theater",
@@ -1594,6 +1641,117 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "gravure-pdx": {
+    "name": "Gravure",
+    "styles": [
+      "Noise & experimental",
+      "Punk",
+      "Goth & darkwave"
+    ],
+    "url": "https://gravure.band/",
+    "basis": "Band describes its Portland experimental music as influenced by punk, goth and disco; the exact occurrence names Gravure."
+  },
+  "tispur-pdx": {
+    "name": "Tispur",
+    "styles": [
+      "Folk & bluegrass"
+    ],
+    "url": "https://tispur.bandcamp.com/music",
+    "basis": "Artist identifies Portland folk project; retained venue lineup explicitly names Tispur as supporting artist."
+  },
+  "generifus-olympia": {
+    "name": "Generifus",
+    "styles": [
+      "Indie & alternative",
+      "Folk & bluegrass"
+    ],
+    "url": "https://generifus.bandcamp.com/album/bird-beak",
+    "basis": "Olympia artist release explicitly tags indie folk and indie rock; exact Kenton lineup names Generifus."
+  },
+  "portugal-the-man": {
+    "name": "Portugal. The Man",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://fearlessrecords.com/artists/portugal-the-man/",
+    "basis": "Record label identifies rock band; exact original Star Theater bill identifies special performance."
+  },
+  "couch-dog-california": {
+    "name": "Couch Dog",
+    "styles": [
+      "Rock",
+      "Indie & alternative"
+    ],
+    "url": "https://first-avenue.com/performer/couch-dog/",
+    "basis": "Venue artist biography identifies indie/garage rock. Mammoth NW confirms Dec 19 Hawthorne Lounge with Dark Dazey."
+  },
+  "magenta-wave-seattle": {
+    "name": "Magenta Wave",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://magentawave.bandcamp.com/",
+    "basis": "Artist identifies Seattle rock band; exact original Dante's listing names Magenta Wave."
+  },
+  "larry-yes-pdx": {
+    "name": "Larry Yes",
+    "styles": [
+      "Folk & bluegrass",
+      "Singer-songwriter"
+    ],
+    "url": "https://larryyes.bandcamp.com/album/everyone-on-this-planet-is-family",
+    "basis": "Portland artist release tags folk rock and singer-songwriter; exact original Friends of Noise bill names Larry Yes."
+  },
+  "mae-sun": {
+    "name": "MAE.SUN",
+    "styles": [
+      "Jazz"
+    ],
+    "url": "https://mae-sun.bandcamp.com/track/one",
+    "basis": "Artist release tags jazz and contemporary jazz; original venue ticket identifies annual MAE.SUN party."
+  },
+  "ben-rice-pdx": {
+    "name": "Ben Rice",
+    "styles": [
+      "Blues"
+    ],
+    "url": "https://benricehustle.com/bio",
+    "basis": "Artist bio describes roots/blues; original Alberta Rose bill confirms Ben Rice and guests."
+  },
+  "marcia-bassett": {
+    "name": "Marcia Bassett",
+    "styles": [
+      "Noise & experimental"
+    ],
+    "url": "https://issueprojectroom.org/video/marcia-bassett-bob-bellerue",
+    "basis": "Original performance presenter describes experimental musician and sound collage/improvisation; exact original approved occurrence names Marcia Bassett."
+  },
+  "jenny-dont-spurs": {
+    "name": "Jenny Don't and the Spurs",
+    "styles": [
+      "Country"
+    ],
+    "url": "https://jennydontandthespurs.bandcamp.com/",
+    "basis": "Artist identifies country western band; original venue ticket names Cowboy Prom performer."
+  },
+  "camp-crush-pdx": {
+    "name": "Camp Crush",
+    "styles": [
+      "Pop",
+      "Electronic & dance"
+    ],
+    "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+    "basis": "Original show page identifies supporting Camp Crush as synth-pop duo."
+  },
+  "the-macks-pdx": {
+    "name": "The Macks",
+    "styles": [
+      "Rock",
+      "Indie & alternative"
+    ],
+    "url": "https://themacks.bandcamp.com/track/check-please",
+    "basis": "Portland artist release tags rock, alternative rock and garage rock; exact original ticket names band."
+  },
   "ruby-haunt": {
     "name": "Ruby Haunt",
     "styles": [
@@ -2681,6 +2839,189 @@
   }
 };
   const artistBills = {
+  "auto-turn-turn-turn-2026-12-12-59be7cc00b07": {
+    "title": "Sea Holly + Gravure + Brotherhusbands + Quinn Gatsby",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-12",
+    "url": "https://app.opendate.io/e/sea-holly-gravure-brotherhusbands-quinn-gatsby-december-12-2026-805017",
+    "artists": [
+      "gravure-pdx"
+    ],
+    "remaining": [
+      "Sea Holly",
+      "Brotherhusbands",
+      "Quinn Gatsby"
+    ]
+  },
+  "auto-mississippi-polaris-2026-12-13-25aabd899a11": {
+    "title": "ML Johnson (Release Show)",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-13",
+    "url": "https://www.etix.com/ticket/p/48776452/ml-johnson-release-show-portland-mississippi-studios",
+    "artists": [
+      "tispur-pdx"
+    ],
+    "remaining": [
+      "ML Johnson",
+      "Slow C"
+    ]
+  },
+  "auto-kenton-club-2026-12-18-f5be9166fd60": {
+    "title": "Achemondo-Vista House-Generifus",
+    "venue": "Kenton Club",
+    "date": "2026-12-18",
+    "url": "https://www.kentonclub.com/",
+    "artists": [
+      "generifus-olympia"
+    ],
+    "remaining": [
+      "Achemondo",
+      "Vista House"
+    ]
+  },
+  "auto-star-theater-2026-12-19-ad7261cdbeed": {
+    "title": "FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
+    "venue": "Star Theater",
+    "date": "2026-12-19",
+    "url": "https://www.startheaterportland.com/tm-event/for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/",
+    "artists": [
+      "portugal-the-man"
+    ],
+    "remaining": [
+      "Beautiful Freaks",
+      "Lord Lawrence",
+      "2NDSON",
+      "Wayne Grey",
+      "Other announced performers"
+    ]
+  },
+  "auto-mammoth-nw-2026-12-19-79431931f341": {
+    "title": "Couch Dog",
+    "venue": "Hawthorne Lounge",
+    "date": "2026-12-19",
+    "url": "https://mammothnw.com/event/couch-dog-2/hawthorne-theatre-lounge/portland-oregon/",
+    "artists": [
+      "couch-dog-california"
+    ],
+    "remaining": [
+      "Dark Dazey"
+    ]
+  },
+  "auto-dantes-2026-12-19-074d3b8d9ed5": {
+    "title": "MAGENTA WAVE with guests",
+    "venue": "Dante's",
+    "date": "2026-12-19",
+    "url": "https://www.danteslive.com/tm-event/magenta-wave-with-guests/",
+    "artists": [
+      "magenta-wave-seattle"
+    ],
+    "remaining": [
+      "Guests not independently confirmed"
+    ]
+  },
+  "auto-the-off-beat-2026-12-20-cb442ab1dd88": {
+    "title": "12/20 Larry Yes, Sandy Street Stompers, Myla King",
+    "venue": "The Off Beat",
+    "date": "2026-12-20",
+    "url": "https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889",
+    "artists": [
+      "larry-yes-pdx"
+    ],
+    "remaining": [
+      "Sandy Street Stompers",
+      "Myla King"
+    ]
+  },
+  "auto-mississippi-polaris-2026-12-21-fbf9abe66d9d": {
+    "title": "MAE.SUN 6th Annual Winter Solstice Party",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-21",
+    "url": "https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
+    "artists": [
+      "mae-sun"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-alberta-rose-theatre-2026-12-23-7e71027fff48": {
+    "title": "Ben Rice’s Christmas Guitar Summit",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-23",
+    "url": "https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+    "artists": [
+      "ben-rice-pdx"
+    ],
+    "remaining": [
+      "Johnny Wheels",
+      "Ty Curtis",
+      "Jake Blair",
+      "Glenn Hoover",
+      "PDX Hustle"
+    ]
+  },
+  "auto-turn-turn-turn-2026-12-26-f567046b4579": {
+    "title": "Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-26",
+    "url": "https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257",
+    "artists": [
+      "marcia-bassett"
+    ],
+    "remaining": [
+      "St Celfer",
+      "Nowhere Flower",
+      "The Tenses"
+    ]
+  },
+  "auto-aladdin-theater-2026-12-31-dc59c8cb47c5": {
+    "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
+    "venue": "Aladdin Theater",
+    "date": "2026-12-31",
+    "url": "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater",
+    "artists": [
+      "jenny-dont-spurs"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-mission-theater-2026-12-31-2d4f0ff350af": {
+    "title": "New Year's Eve with Garcia Birthday Band",
+    "venue": "Mission Theater",
+    "date": "2026-12-31",
+    "url": "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band",
+    "artists": [
+      "garcia-birthday-band-pdx"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-alberta-rose-theatre-2026-12-31-30b300d0acc3": {
+    "title": "Glitterfox with special guests Camp Crush – New Year’s Eve",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-31",
+    "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+    "artists": [
+      "camp-crush-pdx"
+    ],
+    "remaining": [
+      "Glitterfox"
+    ]
+  },
+  "auto-mississippi-polaris-2026-12-31-6c59fc829cb6": {
+    "title": "The Macks",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-31",
+    "url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
+    "artists": [
+      "the-macks-pdx"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
   "auto-mississippi-polaris-2026-12-13-4026f0e0c488": {
     "title": "Ruby Haunt",
     "venue": "Polaris Hall",
