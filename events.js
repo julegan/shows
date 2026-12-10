@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-09",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2050,
-  "addedOccurrences": 35,
-  "batchId": "auto-discovery-2026-12-09-125",
+  "totalOccurrences": 2053,
+  "addedOccurrences": 3,
+  "batchId": "auto-discovery-2026-12-09-126",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -276,11 +276,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "trusted-original-2026-12-09",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "auto-discovery-2026-12-09-125",
+      "addedOccurrences": 35
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 635
+  "musicOccurrences": 637
 };
 window.SHOWS_EVENTS = [
   {
@@ -67547,6 +67551,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-street-pub-2026-12-31-0a89152e8ada",
+    "title": "SUITS, SIPS & SLOW JAMS",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER: $20 BUY YOUR TICKETS EARLY ! Dress to impress, sip for less! Grown & sexy vibes at the pub with your soundtrack by celebrity DJ - DJ O.G.ONE ! Hosted by Swin Who says a classy night out has to come with a luxury price tag? Slip into your fines",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-09",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+        "kind": "organizer",
+        "checkedAt": "2026-12-09",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1796875932628-DHQZA5UFKS2I0ZB0FLZ9/IMG_5490.PNG",
+      "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Street Pub official event calendar",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-09",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-roseland-2026-12-31-935c7a7a8b0f",
     "title": "The Bridge City Sinners",
     "subtitle": "Source-discovered venue event · details need review",
@@ -68305,6 +68360,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-18",
     "discovery": {
       "sourceId": "no-fun",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-dantes-2027-01-02-e33bc93ed486",
+    "title": "CHRONIC ILLNESS with When Empires Fall, Conjuring Up Monsterz, & Object Unto Earth",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-09",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-09",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/69/49/33_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-09",
+    "discovery": {
+      "sourceId": "dantes",
       "method": "primary-source-collection"
     }
   },
@@ -71108,6 +71214,58 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "lolas-room",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-alberta-street-pub-2027-01-09-0204cd4b6df3",
+    "title": "Malcom Noble // Cool Breeze // Brittani Jenè! // Dj LUVONE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER: $10 AT THE DOOR",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2027/1/9/malcom-noble-cool-breeze-brittani-jen-dj-luvone",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-09",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2027/1/9/malcom-noble-cool-breeze-brittani-jen-dj-luvone",
+        "kind": "organizer",
+        "checkedAt": "2026-12-09",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1796877220889-ECSKSWKSW7OYILK47JRR/unsplash-image-yZlNNzVHsYg.jpg",
+      "sourceUrl": "https://www.albertastreetpub.com/music/2027/1/9/malcom-noble-cool-breeze-brittani-jen-dj-luvone",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Street Pub official event calendar",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-09",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
   },
