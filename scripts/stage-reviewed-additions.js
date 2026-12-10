@@ -4,29 +4,43 @@
 const fs=require("node:fs");
 const {parseFile,localDay}=require("./discover-events");
 const batch="2026-12-10-coffin-primary-ticket-review";
-const make=({id,title,date,time,styles,basis,artistUrls,url,secondary,description})=>({
+const make=({id,title,date,time,styles,basis,artistUrls,url,secondary,description,flyer,statusReview,price})=>({
  id,title,subtitle:"Original ticket listing · editorial review",category:"Music",tags:["Live music","21+"],
  musicStyles:styles,musicStyleEvidence:{basis,urls:artistUrls},eventFormat:"live",startTimeKind:"show",
  startsAt:date+"T"+time+":00-08:00",doorsAt:date+"T20:00:00-08:00",endsAt:null,venue:"The Coffin Club",
- address:"421 SE Grand Ave, Portland, OR 97214",neighborhood:"Central Eastside",price:"See organizer for current admission",
+ address:"421 SE Grand Ave, Portland, OR 97214",neighborhood:"Central Eastside",price:price||"See organizer for current admission",
  free:null,age:"21+",description,source:"The Coffin Club · official VenuePilot ticket",url,icon:"♫",sourceCheckedAt:"2026-12-10",
- verificationMethod:"Original ticket details recorded in Dec 10 PROGRESS.md; later retrieval unavailable. Independent dated listings corroborate; artist genre evidence separately verified.",
+ verificationMethod:"Original VenuePilot date, venue, doors/show and lineup rechecked December 10; artist genres independently sourced. Original flyer linked for editorial rights review.",
  sourceCategories:[],sources:[{name:"The Coffin Club · official VenuePilot ticket",url,kind:"official-ticketing",checkedAt:"2026-12-10",originalCategories:[]},
  ...artistUrls.map(url=>({name:"Artist genre evidence",url,kind:"artist",checkedAt:"2026-12-10",originalCategories:[]})),
- {name:"Independent event corroboration",url:secondary,kind:"supporting-reference",checkedAt:"2026-12-10",originalCategories:[]}],addedIn:batch
+ {name:"Independent event corroboration",url:secondary,kind:"supporting-reference",checkedAt:"2026-12-10",originalCategories:[]}],
+ ...(statusReview?{statusReview}:{}),
+ artwork:{url:flyer,sourceUrl:url,origin:"official-event-page",credit:"The Coffin Club · original event flyer; rights not confirmed",usageApproved:null},
+ addedIn:batch
 });
 const candidates=[
+ make({id:"the-coffin-club-soriah-2026-12-12",title:"Soriah / Esses / Shield Maiden",date:"2026-12-12",time:"20:30",
+ styles:["Noise & experimental","Electronic & dance","Goth & darkwave","Punk","Metal"],
+ basis:"Soriah's artist release tags experimental electronic and ambient; Esses' own release tags deathrock, dark punk, gothic and doom metal. Shield Maiden's individual genre not independently verified.",
+ artistUrls:["https://soriah.bandcamp.com/album/between-breath-and-stone","https://essesmusic.bandcamp.com/album/pain-at-the-altar-of-jest"],
+ url:"https://tickets.venuepilot.com/e/soriah-2026-12-12-the-coffin-portland-ba4ea8",secondary:"https://rainorshows.com/show/2026-12-12-the-coffin-club-soriah-esses-shield-maiden/",
+ flyer:"https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_f5ec300f03d5f812ad9eee4b0ba24cfb8af13a40d74c42c499ebfa4e09baa976.jpg",
+ price:"$18.59 advance / $24.77 day of show (incl. fees)",
+ description:"Live performances in the crypt with Soriah, Esses and Shield Maiden; flyer names DJs Just Dave and Aurora. Official ticket page confirms 8 PM doors and 8:30 PM show."}),
  make({id:"the-coffin-club-krampus-nacht-2026-12-18",title:"Krampus Nacht: Fading Signals / Ghost Fetish",date:"2026-12-18",time:"20:30",
  styles:["Post-punk","Goth & darkwave","Industrial & EBM","Electronic & dance","Pop"],
  basis:"Fading Signals identifies as post-punk; Ghost Fetish describes synth-pop, new wave and goth; reviewed organizer listing identifies DJ Amargada's darkwave and EBM repertoire.",
  artistUrls:["https://fadingsignals.bandcamp.com/album/fading-signals","https://ghostfetish.bandcamp.com/album/sculpture"],
  url:"https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d",secondary:"https://hitpdx.com/events/35685-krampus-nacht",
- description:"Live sets by Fading Signals and Ghost Fetish, darkwave/EBM DJs and burlesque. Earlier original ticket listing indicated 8 PM doors, 8:30 PM show and limited door tickets after online sellout. Current ticket availability unconfirmed; check organizer before travel."}),
+ flyer:"https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_7c5424e52a963b3472bdb01737d98923ef9313d3c27060c93294fd9d1f5e3672.jpg",
+ description:"Live sets by Fading Signals and Ghost Fetish, darkwave/EBM DJs and burlesque. Original ticket page lists 8 PM doors, 8:30 PM show, and online sellout with limited tickets at the door. Check organizer before travel."}),
  make({id:"the-coffin-club-new-years-eve-ball-2026-12-31",title:"New Year's Eve Ball: Altar De Fey / Deathcharge",date:"2026-12-31",time:"21:00",
  styles:["Goth & darkwave","Punk"],basis:"Altar De Fey identifies as deathrock; Portland Deathcharge's own release tags include death rock, goth and punk.",
  artistUrls:["https://altar-de-fey.bandcamp.com/music","https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2"],
  url:"https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",secondary:"https://hitpdx.com/venue/coffin-club",
- description:"Altar De Fey and Deathcharge with DJs. Earlier original ticket listing indicated 8 PM doors and 9 PM show and online sellout. Current availability unconfirmed; check organizer before travel."})
+ flyer:"https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_58931e292839bfd24641cba8d55567f47b2ecefb61096e328b12da7682df787a.jpg",
+ statusReview:"Showtime discrepancy: original flyer says 8:30 PM; ticket page says 9 PM. Confirm with venue.",
+ description:"Altar De Fey and Deathcharge with DJs. Both original sources list 8 PM doors; ticket page lists 9 PM show while flyer lists 8:30 PM. Online tickets sold out at December 10 recheck; confirm current status and showtime with venue."})
 ];
 const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"");
 function stage(input,today,baseline=input){
@@ -59,7 +73,7 @@ if(require.main===module){
  if(!baselineFile)throw Error("Explicit approved baseline file required");
  const result=stage(fs.readFileSync(file,"utf8"),localDay(new Date()),fs.readFileSync(baselineFile,"utf8"));
  if(result.accepted.length)fs.writeFileSync(file,result.output);
- const lines=["","## Explicit editorial-only import candidates","",...result.accepted.map(e=>"- Proposed: "+e.title+" — "+e.url+" (prior original details; current ticket status unconfirmed)"),...result.held.map(e=>"- Not added: "+e.id+" — "+e.reason),""];
+ const lines=["","## Explicit editorial-only import candidates","",...result.accepted.map(e=>"- Proposed: "+e.title+" — "+e.url+" (original ticket rechecked Dec 10; artwork rights pending; check current availability)"),...result.held.map(e=>"- Not added: "+e.id+" — "+e.reason),""];
  fs.appendFileSync(report,lines.join("\n"));
  console.log("REVIEW-ONLY ADDITIONS: "+JSON.stringify({accepted:result.accepted.map(e=>e.id),held:result.held}));
 }
