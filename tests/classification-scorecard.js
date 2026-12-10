@@ -1860,19 +1860,179 @@ const stageOld={id:"fixture-approved",title:"Existing",venue:"Fixture venue",cat
 const stageFixture=events=>"window.SHOWS_DATASET = "+JSON.stringify({totalOccurrences:events.length,musicOccurrences:events.filter(e=>e.category==="Music").length,batchId:"fixture",addedOccurrences:events.length,sourceCheckedAt:"2026-12-10",previousBatches:[]})+";\nwindow.SHOWS_EVENTS = "+JSON.stringify(events)+";\n";
 const stageBaseline=stageFixture([stageOld]);
 const staged=stagedImport.stage(stageBaseline,"2026-12-10");
-assert.equal(staged.accepted.length,2);
+assert.equal(staged.accepted.length,3);
 const stagedData=stageParser(staged.output);
-assert.equal(stagedData.meta.totalOccurrences,3);
-assert.equal(stagedData.meta.addedOccurrences,2);
-assert.equal(stagedData.meta.musicOccurrences,3);
+assert.equal(stagedData.meta.totalOccurrences,4);
+assert.equal(stagedData.meta.addedOccurrences,3);
+assert.equal(stagedData.meta.musicOccurrences,4);
 assert.deepEqual(stagedData.events.find(e=>e.id===stageOld.id),stageOld);
 assert.equal(stagedImport.stage(staged.output,"2026-12-10").output,staged.output);
 assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").output,stageBaseline);
 const stageConflict=stageFixture([stageOld,{...stageOld,id:"other",venue:"Coffin Club",startsAt:"2026-12-18T22:00:00-08:00"}]);
-assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,1);
+assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,2);
 const stagePartition=stagePlan({baseline:stageBaseline,proposed:staged.output,now:new Date("2026-12-10T12:00:00-08:00")});
 assert.equal(stagePartition.trusted.length,0);
 assert.equal(stagePartition.current,stageBaseline);
 assert.equal(stagePartition.pending,staged.output);
 assert(staged.accepted.every(e=>e.musicStyles.includes("Goth & darkwave")&&e.sources.some(s=>s.url===e.url)&&!e.discovery&&!e.trustPublication));
-console.log("Coffin review stage: two candidates, idempotence, date/venue conflict guards and zero trusted publications verified");
+console.log("Coffin review stage: three candidates, idempotence, date/venue conflict guards and zero trusted publications verified");
+
+// Seventh evidence recovery, with exact occurrence bindings.
+const continuation7=[
+  {
+    "event": {
+      "id": "auto-turn-turn-turn-2026-12-15-4d1cdfcd848e",
+      "title": "Tracey Nelson + friends",
+      "venue": "Turn! Turn! Turn!",
+      "startsAt": "2026-12-15T20:00:00-08:00",
+      "url": "https://app.opendate.io/e/tracey-nelson-friends-december-15-2026-779468",
+      "category": "Music",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Country",
+      "Americana",
+      "Indie & alternative"
+    ],
+    "names": [
+      "Tracey Nelson",
+      "Joe Glass"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-kenton-club-2026-12-19-c749993e6c2e",
+      "title": "Jamoke Family Christmas Jamoke-Cranefist-Appendage-Burner Phone",
+      "venue": "Kenton Club",
+      "startsAt": "2026-12-19T00:00:00-08:00",
+      "url": "https://www.kentonclub.com/",
+      "category": "Music",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Punk",
+      "Reggae & ska"
+    ],
+    "names": [
+      "Jamoke",
+      "Cranefist"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-no-fun-2026-12-19-3b12f0ac9099",
+      "title": "You, The Audience • TBA • TBA",
+      "venue": "No Fun",
+      "startsAt": "2026-12-19T19:00:00-08:00",
+      "url": "https://www.nofunportland.com/events/you-the-audience-tba-tba",
+      "category": "Music",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "names": [
+      "Speckle"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-mississippi-polaris-2026-12-19-0900e6f23921",
+      "title": "A Holiday Spectacular with Mitch & His Merry Melody Makers",
+      "venue": "Mississippi Studios",
+      "startsAt": "2026-12-19T20:30:00-08:00",
+      "url": "https://www.etix.com/ticket/p/59949944/a-holiday-spectacular-with-mitch-his-merry-melody-makers-portland-mississippi-studios",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Rock",
+      "R&B & soul"
+    ],
+    "types": [
+      "Live music"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-revolution-hall-2026-12-19-b6f40920a103",
+      "title": "Snow Bar Chorale",
+      "venue": "Revolution Hall",
+      "startsAt": "2026-12-19T19:30:00-08:00",
+      "url": "https://www.etix.com/ticket/p/57263739/snow-bar-chorale-portland-revolution-hall",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [],
+    "types": [
+      "Singalongs"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-alberta-rose-theatre-2026-12-20-880d7509c49f",
+      "title": "Stumptown Soul Holiday Spectacular — 3:00 PM show",
+      "venue": "Alberta Rose Theatre",
+      "startsAt": "2026-12-20T15:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/41664852/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre",
+      "category": "Music",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "R&B & soul"
+    ],
+    "types": [
+      "Live music"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-alberta-rose-theatre-2026-12-20-524c313ad127",
+      "title": "Stumptown Soul Holiday Spectacular — 7:00 PM show",
+      "venue": "Alberta Rose Theatre",
+      "startsAt": "2026-12-20T19:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/44031612/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre",
+      "category": "Music",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "R&B & soul"
+    ],
+    "types": [
+      "Live music"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-high-water-2026-12-12-bb096780ab95",
+      "title": "Left Of The Dial, Hot Honey",
+      "venue": "High Water Mark Lounge",
+      "startsAt": "2026-12-12T20:30:00-08:00",
+      "url": "https://www.treetix.com/event/204953/highwatermark",
+      "category": "Unclassified",
+      "tags": [],
+      "musicStyles": []
+    },
+    "styles": [
+      "Americana",
+      "Country"
+    ],
+    "types": [
+      "Live music"
+    ]
+  }
+];
+for(const f of continuation7){const e=f.event,p=applyListingTags(e);for(const style of f.styles)assert(p.musicStyles.includes(style),e.id+" "+style);for(const type of f.types||[])assert(p.eventTypes.includes(type),e.id+" "+type);if(f.names)assert.deepEqual(p.artistGenreEvidence.map(a=>a.name),f.names,e.id);for(const patch of [{id:"different-"+e.id},{title:e.title+" changed"},{venue:"Other venue"},{startsAt:"2028-01-01T20:00:00-08:00"},{url:"https://example.org/updated"}]){const changed=applyListingTags({...e,...patch});if(f.names)assert.equal(changed.artistGenreEvidence,undefined,e.id+" identity guard");else assert.notEqual(changed.tagReview?.eventUrl,e.url,e.id+" exact program guard");}}
+assert(staged.accepted.every(e=>e.artwork?.sourceUrl===e.url&&e.artwork?.usageApproved===null));
+assert.match(staged.accepted.find(e=>e.id.includes("new-years-eve")).statusReview,/8:30 PM.*9 PM/);
+assert.equal(staged.accepted.find(e=>e.id.includes("soriah")).startsAt,"2026-12-12T20:30:00-08:00");
+assert.equal(stagedImport.stage(stageBaseline,"2026-12-13").accepted.length,2);
+console.log("Seventh recovery: eight occurrence fixtures, Coffin official flyers and time discrepancy verified");
