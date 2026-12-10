@@ -14,6 +14,10 @@ function dates(text){
   const value=m[0],d=new Date(value+"T12:00:00Z");
   if(Number.isFinite(d.valueOf())&&d.toISOString().slice(0,10)===value)result.add(value);
  }
+ for(const m of text.matchAll(/\b(\d{1,2})\/(\d{1,2})\/(20\d{2})\b/g)){
+  const value=m[3]+"-"+m[1].padStart(2,"0")+"-"+m[2].padStart(2,"0"),d=new Date(value+"T12:00:00Z");
+  if(Number.isFinite(d.valueOf())&&d.toISOString().slice(0,10)===value)result.add(value);
+ }
  const months="january february march april may june july august september october november december".split(" ");
  for(const m of text.matchAll(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})\b/gi)){
   const value=m[3]+"-"+String(months.indexOf(m[1].toLowerCase())+1).padStart(2,"0")+"-"+m[2].padStart(2,"0"),d=new Date(value+"T12:00:00Z");
@@ -39,7 +43,7 @@ function parse(data,today){
   const ds=dates(text),date=ds.length===1?ds[0]:null;
   if(date&&date<today)continue;
   const hold=/\b(?:cancel(?:led|ed)?|postponed|rescheduled|moved)\b/i.test(text)?"Status/change language — verify current organizer announcement":!date?"Explicit event year/date absent or ambiguous — verify; do not infer from post date":"Review original post for event identity, time semantics, genre and status";
-  rows.push({id:uri,date,priority:date?priorityFor(date,windows):null,url:"https://bsky.app/profile/"+DID+"/post/"+uri.slice(prefix.length),excerpt:clean(text),hold,publishable:false});
+  rows.push({id:uri,date,priority:date?priorityFor(date,windows):null,url:"https://bsky.app/profile/"+DID+"/post/"+uri.slice(prefix.length),excerpt:clean(r.text),flyerText:clean(alt),postedAt:/^20\\d{2}-\\d{2}-\\d{2}T/.test(String(r.createdAt||""))?String(r.createdAt).slice(0,30):null,hold,publishable:false});
  }
  return {rows:rows.sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999")||a.id.localeCompare(b.id)),examined:data.feed.length,cursorPresent:!!data.cursor};
 }
