@@ -10,6 +10,9 @@ on:
       - program.js
       - listing-tags.js
       - scripts/report-tag-coverage.js
+      - scripts/report-venue-gap.js
+      - scripts/stage-reviewed-additions.js
+      - tests/venue-gap-audit.js
       - scripts/classification-scorecard.js
       - scripts/operational-scorecard.js
       - .github/workflows/operational-scorecard.yml
@@ -20,6 +23,9 @@ on:
       - listing-tags.js
       - scripts/operational-scorecard.js
       - scripts/report-tag-coverage.js
+      - scripts/report-venue-gap.js
+      - scripts/stage-reviewed-additions.js
+      - tests/venue-gap-audit.js
       - scripts/classification-scorecard.js
       - tests/classification-scorecard.js
       - tests/operational-scorecard.js
@@ -45,6 +51,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/operational-scorecard.js >> "$GITHUB_STEP_SUMMARY"
       - run: node tests/classification-scorecard.js
+      - run: node tests/venue-gap-audit.js
       - name: Measure approved calendar classification
         run: |
           node scripts/report-tag-coverage.js --json > classification-scorecard.json
