@@ -1870,6 +1870,41 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "dr-time-palm-springs": {
+    "name": "Dr. Time",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.chubfest.net/dr-time/",
+    "basis": "Original Chubfest artist profile describes DJ dance-music repertoire; original CHUNK Dec 11 promoter page confirms B2B with Daniel Martini."
+  },
+  "tradwife-stringband-pdx": {
+    "name": "Tradwife Stringband",
+    "styles": [
+      "Folk & bluegrass"
+    ],
+    "url": "https://kadenhurst.com/projects/",
+    "basis": "Band member's project page identifies old-time fiddle music and songs; exact date and bill confirmed on The Showdown calendar."
+  },
+  "hannah-glavor-pdx": {
+    "name": "Hannah Glavor",
+    "styles": [
+      "Indie & alternative",
+      "Folk & bluegrass",
+      "Pop",
+      "Singer-songwriter"
+    ],
+    "url": "https://hannahglavor.bandcamp.com/music",
+    "basis": "Artist identifies Portland singer-songwriter with indie pop and folk rock; updated original Alberta Street Pub calendar names Hannah Glavor with Brady Tucson and Lexie on Dec 14."
+  },
+  "haana-producer": {
+    "name": "Häana",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://thisishaana.bandcamp.com/",
+    "basis": "Artist describes downtempo bass and live electronics; original Nova Tixr event description confirms Dec 12 ethereal bass DJs and live music; billed artist identity corroborated by event roster."
+  },
   "gravure-pdx": {
     "name": "Gravure",
     "styles": [
@@ -3068,6 +3103,55 @@
   }
 };
   const artistBills = {
+  "auto-nova-pdx-2026-12-11-514802050a77": {
+    "title": "CHUNK",
+    "venue": "Nova PDX",
+    "date": "2026-12-11",
+    "url": "https://tixr.com/e/214348",
+    "artists": [
+      "dr-time-palm-springs"
+    ],
+    "remaining": [
+      "Daniel Martini (repertoire not independently confirmed)"
+    ]
+  },
+  "auto-showdown-2026-12-12-ad2222fdc14e": {
+    "title": "A Very Tradwife Christmas with Tradwife String Band and Special Guests",
+    "venue": "The Showdown",
+    "date": "2026-12-12",
+    "url": "https://www.showdownpdx.com/tm-event/a-very-tradwife-christmas-with-tradwife-string-band-and-special-guests/",
+    "artists": [
+      "tradwife-stringband-pdx"
+    ],
+    "remaining": [
+      "Special guests not independently confirmed"
+    ]
+  },
+  "auto-alberta-street-pub-2026-12-14-200c25149c64": {
+    "title": "Bradley Tucson // Lexie",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-14",
+    "url": "https://www.albertastreetpub.com/music/2026/12/14/bradley-tucson-lexie",
+    "artists": [
+      "hannah-glavor-pdx"
+    ],
+    "remaining": [
+      "Brady Tucson",
+      "Lexie"
+    ]
+  },
+  "auto-nova-pdx-2026-12-12-0e50b09df727": {
+    "title": "Lumina",
+    "venue": "Nova PDX",
+    "date": "2026-12-12",
+    "url": "https://tixr.com/e/208562",
+    "artists": [
+      "haana-producer"
+    ],
+    "remaining": [
+      "Other artists and DJs not independently confirmed"
+    ]
+  },
   "auto-turn-turn-turn-2026-12-12-59be7cc00b07": {
     "title": "Sea Holly + Gravure + Brotherhusbands + Quinn Gatsby",
     "venue": "Turn! Turn! Turn!",
