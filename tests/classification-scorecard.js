@@ -1821,3 +1821,13 @@ for (const f of morningRecovery5) {
  }
 }
 console.log('Fifth recovery: '+morningRecovery5.length+' dated evidence bindings and identity guards passed');
+
+// Bleakfest: uncertainty is not cancellation, and corrections must supersede it.
+const bleakReviewFixture={id:"auto-the-off-beat-2026-12-12-ccaeaa88a3da",title:"12/12 Bleakfest",venue:"The Off Beat",startsAt:"2026-12-12T18:30:00-08:00",url:"https://calendar.friendsofnoise.org/shows/12-12-bleakfest-december-12-2026-756862",sourceCheckedAt:"2026-11-06",category:"Music",musicStyles:[],tags:[]};
+const bleakProgram=require("../program");
+const bleakReviewed=bleakProgram.prepare([bleakReviewFixture])[0];
+assert.match(bleakReviewed.statusReview,/unconfirmed.*December 10/);
+assert.equal(bleakReviewed.eventStatus,undefined);
+assert.equal(bleakReviewFixture.statusReview,undefined);
+for(const patch of [{id:"other"},{title:"Other title"},{venue:"Other venue"},{startsAt:"2027-01-01T18:30:00-08:00"},{url:"https://example.org/updated"},{sourceCheckedAt:"2026-12-10"},{eventStatus:"canceled"}])assert.equal(bleakProgram.prepare([{...bleakReviewFixture,...patch}])[0].statusReview,undefined);
+console.log("Bleakfest uncertainty identity and freshness safeguards passed");
