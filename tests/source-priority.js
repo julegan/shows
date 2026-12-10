@@ -102,12 +102,12 @@ assert.equal(byId["45-east"].adapter,"45east-redcube-original","45 East original
 assert.equal(byVenue["45-east"].ingestionStatus,"active-adapter","45 East review-only discovery active");
 assert(!registry.sources.some(s=>["777-booking","third-eye-booking-pdx"].includes(s.id)),"Unverified promoter backlog cannot be enabled as a source");
 
-// Mammoth promoter pilot covers only the two verified gap rooms, not all PNW listings.
+// Original gap priorities are not admission limits; all original Portland rooms may be verified.
 assert.equal(byId["mammoth-nw"].status,"pilot-enabled");
 assert.equal(byId["mammoth-nw"].type,"promoter");
 assert.equal(byId["mammoth-nw"].venue,null,"Mammoth is not a physical venue");
 assert.deepEqual(byId["mammoth-nw"].coverageTargetIds,["hawthorne-lounge","high-limit-room"]);
-assert(!byId["mammoth-nw"].coverageTargetIds.includes("roseland"),"Existing venue adapter must not be duplicated");
+assert.equal(byId["mammoth-nw"].locationPolicy,"event-specific-portland");
 
 assert.equal(byId["the-1905"].status,"pilot-enabled");
 assert.equal(byId["the-1905"].adapter,"turntable-1905-ssr");
