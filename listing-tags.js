@@ -2,6 +2,110 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-mississippi-polaris-2026-12-10-5f6cbb8fd2fd": {
+    "title": "The Duke Of Cello",
+    "venue": "Polaris Hall",
+    "date": "2026-12-10",
+    "eventUrl": "https://www.etix.com/ticket/p/82870240/the-duke-of-cello-portland-polaris-hall",
+    "styles": [
+      "Jazz",
+      "Classical & chamber"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://45thparallelpdx.org/concerts/duke-of-cello",
+    "basis": "45th Parallel's original concert page identifies December 10 Polaris Hall, six cellists and percussion, Tchaikovsky's Nutcracker Suite and Duke Ellington's jazz arrangement."
+  },
+  "auto-alberta-rose-theatre-2026-12-10-3630c71ea489": {
+    "title": "White Album Xmas — 7:30 PM show",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-10",
+    "eventUrl": "https://www.etix.com/ticket/p/93577056/white-album-xmas-portland-alberta-rose-theatre",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://albertarosetheatre.com/calendar/category/series/white-album-xmas/alberta-rose-theatre/portland-oregon/",
+    "basis": "Original Alberta Rose Theatre full performance roster confirms this dated performance and Beatles tribute by The Nowhere Band with Rose City Circus. Rock is attributed to the named White Album repertoire (official Beatles recording information https://www.thebeatles.com/beatles-white-album-anniversary-editions-recording and https://www.thebeatles.com/back-ussr), not a new claim about individual performers."
+  },
+  "auto-alberta-rose-theatre-2026-12-11-9544944e472d": {
+    "title": "White Album Xmas — 7:30 PM show",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-11",
+    "eventUrl": "https://www.etix.com/ticket/p/56163757/white-album-xmas-portland-alberta-rose-theatre",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://albertarosetheatre.com/calendar/category/series/white-album-xmas/alberta-rose-theatre/portland-oregon/",
+    "basis": "Original Alberta Rose Theatre full performance roster confirms this dated performance and Beatles tribute by The Nowhere Band with Rose City Circus. Rock is attributed to the named White Album repertoire (official Beatles recording information https://www.thebeatles.com/beatles-white-album-anniversary-editions-recording and https://www.thebeatles.com/back-ussr), not a new claim about individual performers."
+  },
+  "auto-alberta-rose-theatre-2026-12-12-b3a60b0e7c26": {
+    "title": "White Album Xmas — 7:30 PM show",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.etix.com/ticket/p/82960769/white-album-xmas-portland-alberta-rose-theatre",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://albertarosetheatre.com/calendar/category/series/white-album-xmas/alberta-rose-theatre/portland-oregon/",
+    "basis": "Original Alberta Rose Theatre full performance roster confirms this dated performance and Beatles tribute by The Nowhere Band with Rose City Circus. Rock is attributed to the named White Album repertoire (official Beatles recording information https://www.thebeatles.com/beatles-white-album-anniversary-editions-recording and https://www.thebeatles.com/back-ussr), not a new claim about individual performers."
+  },
+  "auto-alberta-rose-theatre-2026-12-13-edd12e0d35f0": {
+    "title": "White Album Xmas — 4:00 PM show",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-13",
+    "eventUrl": "https://www.etix.com/ticket/p/62225030/white-album-xmas-matinee-portland-alberta-rose-theatre",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://albertarosetheatre.com/calendar/category/series/white-album-xmas/alberta-rose-theatre/portland-oregon/",
+    "basis": "Original Alberta Rose Theatre full performance roster confirms this dated performance and Beatles tribute by The Nowhere Band with Rose City Circus. Rock is attributed to the named White Album repertoire (official Beatles recording information https://www.thebeatles.com/beatles-white-album-anniversary-editions-recording and https://www.thebeatles.com/back-ussr), not a new claim about individual performers."
+  },
+  "auto-revolution-hall-2026-12-10-9fef8420f6d9": {
+    "title": "Live Wire with Luke Burbank",
+    "venue": "Revolution Hall",
+    "date": "2026-12-10",
+    "eventUrl": "https://www.etix.com/ticket/p/32891845/live-wire-with-luke-burbank-portland-revolution-hall",
+    "styles": [],
+    "types": [
+      "Talks & tours",
+      "Comedy"
+    ],
+    "url": "https://www.livewireradio.org/live-shows/20261210",
+    "basis": "Original organizer bills a mixed live radio program with Pattie Gonia, comedian Ophira Eisenberg, punk band Team Dresch and author David F. Walker. Preserve the talk/comedy program; separate artist evidence supplies the Punk tag."
+  },
+  "auto-alberta-street-pub-2026-12-11-6d6757f2367b": {
+    "title": "TITS UP",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-11",
+    "eventUrl": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-htysp",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://www.albertastreetpub.com/",
+    "basis": "Original venue homepage names its Tits Up Comedy program; exact December 11 original event page confirms the billed 5–7 PM occurrence. No music genre or unverified format asserted."
+  },
   "auto-mississippi-polaris-2026-12-10-1c52a596b20a": {
     "title": "Nori Reed: Nori Is Present LIVE at Mississippi Studios",
     "venue": "Mississippi Studios",
@@ -986,6 +1090,79 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "claes-almroth-trio-pdx": {
+    "name": "Claes Almroth Trio",
+    "styles": [
+      "Blues",
+      "Rock"
+    ],
+    "url": "https://yukontavernblog.wordpress.com/2020/02/25/claes-almroth-next-to-lutefisk-swedens-most-popular-export/",
+    "basis": "Original Yukon Tavern artist interview identifies the Portland trio and Almroth describes its repertoire as blues and rock. Starday's original approved calendar names the same distinctive trio; current Dec 10 occurrence retained."
+  },
+  "team-dresch-pdx": {
+    "name": "Team Dresch",
+    "styles": [
+      "Punk"
+    ],
+    "url": "https://www.teamdresch.com/bio-1",
+    "basis": "Band's official biography identifies Team Dresch as punk/queercore. Live Wire's exact December 10 Revolution Hall program https://www.livewireradio.org/live-shows/20261210 identifies the same Portland band alongside nonmusic guests; genre belongs to this musical guest, not the entire radio show."
+  },
+  "temper-city-thirty-knots": {
+    "name": "Temper City",
+    "styles": [
+      "Indie & alternative"
+    ],
+    "url": "https://music.apple.com/us/album/self-aware-single/1877803357",
+    "basis": "Official Self Aware release metadata credits Temper City under exclusive license to Thirty Knots and labels the single Alternative; official artist site identifies the same release. Dante's exact December 10 event https://www.danteslive.com/tm-event/temper-city-94-7fm-december-2-remember/ confirms headliner and Pretty Deadly support.",
+    "identityUrls": [
+      "https://www.tempercity.com/",
+      "https://music.apple.com/us/artist/temper-city/1872869285"
+    ]
+  },
+  "thee-honeybuds-pdx": {
+    "name": "Thee Honeybuds",
+    "styles": [
+      "Americana",
+      "Blues",
+      "Rock"
+    ],
+    "url": "https://www.hellogreatpacific.com/events/thee-honeybuds-1",
+    "basis": "Original Pendleton venue's January 23, 2026 program describes the band's Americana, blues and rock; Portland hometown and American roots sound corroborated by the artist-profile bio https://www.bandsintown.com/e/109254528-thee-honeybuds-at-the-drift-inn-hotel-and-restaurant?came_from=253. The approved Starday original calendar names the same group on December 10. Do not use conflicting third-party GTA description."
+  },
+  "dan-lurie-portland": {
+    "name": "Dan Lurie",
+    "styles": [
+      "Indie & alternative",
+      "Folk & bluegrass",
+      "Pop"
+    ],
+    "url": "https://danlurie.bandcamp.com/album/making-life-worthwhile",
+    "basis": "Artist's Bandcamp identifies Portland songwriter Dan Lurie, Literal Gold release and self-described indie/folk/pop. Exact approved original OpenDate bill names Dan Lurie; current direct ticket recheck was unavailable, so no new status or lineup claim is made.",
+    "identityUrls": [
+      "https://www.danluriemusic.com/"
+    ]
+  },
+  "heather-christie-starlettes-pdx": {
+    "name": "Heather Christie & The Starlettes",
+    "styles": [
+      "Americana",
+      "Folk & bluegrass",
+      "Rock",
+      "Singer-songwriter"
+    ],
+    "url": "https://heatherchristiemusic.bandcamp.com/album/heather-christie-the-starlettes-2",
+    "basis": "The band's own February 2026 EP identifies the Portland group, acoustic format, Americana, singer-songwriter and folk-rock tags. The exact approved original Starday calendar entry bills the same group; no venue-derived genre."
+  },
+  "pokey-lafarge": {
+    "name": "Pokey LaFarge",
+    "styles": [
+      "Americana",
+      "Folk & bluegrass",
+      "Rock"
+    ],
+    "url": "https://mokbpresents.com/artist/pokey-lafarge/",
+    "basis": "Original MOKB promoter artist profile identifies LaFarge's Americana, folk and rockabilly repertoire. Aladdin's original December 2026 calendar https://www.aladdin-theater.com/?style=calendar confirms December 11 at Aladdin Theater."
+  },
   "daine-melbourne": {
     "name": "daine",
     "styles": [
@@ -1774,6 +1951,91 @@
   }
 };
   const artistBills = {
+  "auto-starday-tavern-2026-12-10-c1ee6f599a9e": {
+    "title": "Claes Almroth Trio",
+    "venue": "Starday Tavern",
+    "date": "2026-12-10",
+    "url": "https://www.google.com/calendar/event?eid=NTlmbzc5ajVkMXNncjV1anJmODRlZnZoa2ZfMjAyNjEyMTFUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "artists": [
+      "claes-almroth-trio-pdx"
+    ],
+    "remaining": [
+      "Current supporting lineup, if any, not independently confirmed"
+    ]
+  },
+  "auto-revolution-hall-2026-12-10-9fef8420f6d9": {
+    "title": "Live Wire with Luke Burbank",
+    "venue": "Revolution Hall",
+    "date": "2026-12-10",
+    "url": "https://www.etix.com/ticket/p/32891845/live-wire-with-luke-burbank-portland-revolution-hall",
+    "artists": [
+      "team-dresch-pdx"
+    ],
+    "remaining": [
+      "Any additional musical guests not independently confirmed"
+    ]
+  },
+  "auto-dantes-2026-12-10-bc83eaf6d5f9": {
+    "title": "TEMPER CITY ~ 94/7fm December 2 Remember",
+    "venue": "Dante's",
+    "date": "2026-12-10",
+    "url": "https://www.danteslive.com/tm-event/temper-city-94-7fm-december-2-remember/",
+    "artists": [
+      "temper-city-thirty-knots"
+    ],
+    "remaining": [
+      "Pretty Deadly (genre and identity not independently confirmed)"
+    ]
+  },
+  "auto-starday-tavern-2026-12-10-c93640484f74": {
+    "title": "Thee Honeybuds",
+    "venue": "Starday Tavern",
+    "date": "2026-12-10",
+    "url": "https://www.google.com/calendar/event?eid=MmRibGdxMmo1bmFnMDBhZ3JqdnB2OW9mMDkgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "artists": [
+      "thee-honeybuds-pdx"
+    ],
+    "remaining": [
+      "Current supporting lineup, if any, not independently confirmed"
+    ]
+  },
+  "auto-turn-turn-turn-2026-12-10-2101bc495953": {
+    "title": "Super Taken + Zwongr + Dan Lurie",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-10",
+    "url": "https://app.opendate.io/e/super-taken-zwongr-dan-lurie-december-10-2026-805026",
+    "artists": [
+      "dan-lurie-portland"
+    ],
+    "remaining": [
+      "Super Taken",
+      "Zwongr"
+    ]
+  },
+  "auto-starday-tavern-2026-12-11-8d3031aa779e": {
+    "title": "Heather Christie & The Starlettes",
+    "venue": "Starday Tavern",
+    "date": "2026-12-11",
+    "url": "https://www.google.com/calendar/event?eid=NDA4YjcydWI4cHFmdGpwazZpZzhvczNlNDhfMjAyNjEyMTJUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "artists": [
+      "heather-christie-starlettes-pdx"
+    ],
+    "remaining": [
+      "Current supporting lineup, if any, not independently confirmed"
+    ]
+  },
+  "auto-aladdin-theater-2026-12-11-6da4418c8c5b": {
+    "title": "Pokey LaFarge",
+    "venue": "Aladdin Theater",
+    "date": "2026-12-11",
+    "url": "https://www.etix.com/ticket/p/55334627/pokey-lafarge-portland-aladdin-theater",
+    "artists": [
+      "pokey-lafarge"
+    ],
+    "remaining": [
+      "Full supporting lineup not independently confirmed"
+    ]
+  },
   "auto-holocene-2026-12-10-fe011809e484": {
     "title": "daine – w/ Eilish Constance – All Ages",
     "venue": "Holocene",
