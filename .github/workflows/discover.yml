@@ -10,6 +10,7 @@ on:
     paths:
       - '.github/workflows/discover.yml'
       - 'scripts/discover-events.js'
+      - 'scripts/stage-reviewed-additions.js'
       - 'scripts/source-health-history.js'
       - 'scripts/source-health-incidents.js'
       - 'scripts/source-diagnostics.js'
@@ -125,6 +126,10 @@ jobs:
         run: node scripts/republic-organizer-leads.js
       - name: Review Portland underground electronic scene leads (secondary, no publishing)
         run: node scripts/19hz-scene-leads.js
+      - name: Stage previously researched original-ticket additions for owner review
+        run: |
+          git show HEAD:events.js > /tmp/shows-stage-approved-events.js
+          node scripts/stage-reviewed-additions.js events.js discovery/latest-review.md /tmp/shows-stage-approved-events.js
       - name: Propose official art for existing and newly discovered music listings
         env:
           ARTWORK_BATCH: ${{ github.event.inputs.artwork_batch || github.run_number }}
@@ -195,6 +200,7 @@ jobs:
           node tests/venue-gap-audit.js
           node --check scripts/trusted-publication.js
           node tests/trusted-publication.js
+          node tests/classification-scorecard.js
           node tests/discovery-outcomes.js
           node --check app.js
           node --check events.js
