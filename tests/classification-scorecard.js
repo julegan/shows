@@ -756,3 +756,144 @@ const aprilAname=additionalCohort[3][0];
 assert.equal(applyListingTags({...aprilAname,id:'auto-45-east-2027-01-16-891fa70afae4',startsAt:'2027-01-16T22:00:00-08:00'}).musicStyles.length,0,'Do not transfer evidence to disputed January occurrence sharing URL');
 assert.equal(coverage(additionalCohort.map(([event])=>event),'2026-12-08').withStyle,4);
 console.log('Additional cohort: four exact genre bindings; disputed January anamē excluded from enrichment');
+
+
+// Original-source cohort plus exact recurring-program occurrence guard.
+const nextCohort=[
+  [
+    {
+      "id": "auto-doug-fir-2027-03-21-bdee9c3a3528",
+      "title": "Forrest Nolan – Indie Movie Soundtrack Live",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-21T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/forrest-nolan-indie-movie-soundtrack-live/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Pop",
+      "Indie & alternative",
+      "Rock"
+    ],
+    "Forrest Nolan"
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-04-27-e2bb175f0132",
+      "title": "The Palms",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-04-27T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/the-palms/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Pop",
+      "Blues",
+      "Hip-hop & rap",
+      "Rock",
+      "Reggae & ska"
+    ],
+    "The Palms"
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-03-26-f47bcb2deb72",
+      "title": "Garcia Birthday Band",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-26T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/garcia-birthday-band/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    "Garcia Birthday Band"
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-03-27-e1c97825b03f",
+      "title": "Garcia Birthday Band",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-27T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/garcia-birthday-band-2/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Rock"
+    ],
+    "Garcia Birthday Band"
+  ],
+  [
+    {
+      "id": "auto-45-east-2027-02-13-f61584b6e73d",
+      "title": "OMAR+",
+      "venue": "45 East",
+      "startsAt": "2027-02-13T00:00:00-08:00",
+      "url": "https://tixr.com/groups/45east/omar0213",
+      "category": "Music",
+      "tags": []
+    },
+    [
+      "Electronic & dance",
+      "R&B & soul"
+    ],
+    "Omar+"
+  ],
+  [
+    {
+      "id": "auto-45-east-2027-02-20-837c3bc7f23e",
+      "title": "HILLS",
+      "venue": "45 East",
+      "startsAt": "2027-02-20T00:00:00-08:00",
+      "url": "https://tixr.com/groups/45east/hills0220",
+      "category": "Music",
+      "tags": []
+    },
+    [
+      "Electronic & dance"
+    ],
+    "HILLS"
+  ],
+  [
+    {
+      "id": "auto-45-east-2027-04-24-b0f8cc7395d9",
+      "title": "SIDEQUEST",
+      "venue": "45 East",
+      "startsAt": "2027-04-24T00:00:00-07:00",
+      "url": "https://tixr.com/groups/45east/sidequest0424",
+      "category": "Music",
+      "tags": []
+    },
+    [
+      "Electronic & dance"
+    ],
+    "Sidequest"
+  ]
+];
+for(const [event,styles,name] of nextCohort){
+ const prepared=applyListingTags(event);
+ assert.deepEqual([...prepared.musicStyles].sort(),[...styles].sort(),event.id);
+ assert.deepEqual(prepared.artistGenreEvidence.map(a=>a.name),[name]);
+ assert(prepared.unreviewedArtists.length>0);
+ assert.equal(event.musicStyles,undefined);
+ for(const change of [{id:'other-'+event.id},{title:event.title+' (changed)'},{venue:'Other Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/other'}]){
+  const changed=applyListingTags({...event,...change}); assert.equal(changed.artistGenreEvidence,undefined); assert.equal(changed.musicStyles.length,0);
+ }
+}
+const raveFixture={
+  "id": "auto-45-east-2027-01-09-d702b3735fbf",
+  "title": "REGGAETON RAVE",
+  "venue": "45 East",
+  "startsAt": "2027-01-09T00:00:00-08:00",
+  "url": "https://tixr.com/groups/45east/reggaeton0109",
+  "category": "Music",
+  "tags": []
+};
+assert.deepEqual(applyListingTags(raveFixture).musicStyles,['Electronic & dance']);
+assert(applyListingTags(raveFixture).eventTypes.includes('Dance parties'));
+for(const change of [{id:'other-'+raveFixture.id},{title:'Different event'},{venue:'Other Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/other'}]) assert.equal(applyListingTags({...raveFixture,...change}).musicStyles.length,0);
+assert.equal(coverage([...nextCohort.map(([event])=>event),raveFixture],'2026-12-08').withStyle,8);
+console.log('Eight additional occurrences: artist evidence and exact program guard passed');
