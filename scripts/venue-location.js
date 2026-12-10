@@ -16,6 +16,9 @@ function resolve({name,city,state,street,postalCode}={}){
  const source=sources.find(s=>s.venueRegistryId===registered?.id&&registered&&s.address&&s.venue)
   ||sources.find(s=>key(s.venue)===key(label)&&s.address&&s.type!=="promoter");
  const road=clean(street);
+ const statedNumber=road.match(/^\d+/)?.[0],knownNumber=String(source?.address||"").match(/^\d+/)?.[0];
+ // An explicit conflicting street number needs review, not a canonical merge.
+ if(statedNumber&&knownNumber&&statedNumber!==knownNumber)return null;
  const zip=/^97\d{3}(?:-\d{4})?$/.test(String(postalCode||""))?String(postalCode):"";
  // Street field must actually be a street, never a city or an arbitrary URL.
  const address=/^\d+\s+[^,]+$/.test(road)&&!/^\d+\s+.*https?:/i.test(road)?road+", Portland, OR"+(zip?" "+zip:""):null;
