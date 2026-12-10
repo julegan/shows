@@ -15,6 +15,9 @@ on:
       - .github/workflows/operational-scorecard.yml
   pull_request:
     paths:
+      - events.js
+      - program.js
+      - listing-tags.js
       - scripts/operational-scorecard.js
       - scripts/report-tag-coverage.js
       - scripts/classification-scorecard.js

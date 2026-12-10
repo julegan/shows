@@ -2,6 +2,234 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-nova-pdx-2026-12-11-514802050a77": {
+    "title": "CHUNK",
+    "venue": "Nova PDX",
+    "date": "2026-12-11",
+    "eventUrl": "https://tixr.com/e/214348",
+    "styles": [],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://www.chunk-party.com/event-details/chunk-portland-december-11th",
+    "basis": "Promoter explicitly confirms Portland December 11 dance-floor event with DJ B2B Dr.Time/Daniel Martini. Ticket description has conflicting older copy; no musical genre inferred."
+  },
+  "auto-jack-london-revue-2026-12-12-69959f36bf4a": {
+    "title": "THE ROYAL WE",
+    "venue": "Jack London Revue",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.jacklondonrevue.com/tm-event/the-royal-we/",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.jacklondonrevue.com/tm-event/the-royal-we/",
+    "basis": "Official event describes the ensemble's modal jazz and improvisation."
+  },
+  "auto-atlantis-lounge-2026-12-12-f85cd045f679": {
+    "title": "Wizard People",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-12",
+    "eventUrl": "https://mississippipizza.com/event/wizard-people/",
+    "styles": [],
+    "types": [
+      "Film screenings"
+    ],
+    "url": "https://mississippipizza.com/event/wizard-people/",
+    "basis": "Venue describes the original film edit and live alternative narration of Wizard People."
+  },
+  "auto-revolution-hall-2026-12-12-192c64465765": {
+    "title": "Video Dance Attack Holiday Party!",
+    "venue": "Show Bar at Revolution Hall",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.etix.com/ticket/p/49325770/video-dance-attack-holiday-party-portland-show-bar-at-revolution-hall",
+    "styles": [],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.videodanceattack.com/events",
+    "basis": "Organizer confirms Dec 12 holiday video dance party at Show Bar; repertoire is not treated as an artist genre."
+  },
+  "auto-holocene-2026-12-12-fe599fcbee11": {
+    "title": "Santo Perreo: Reggaeton, Dembow, and Latin hits dance party",
+    "venue": "Holocene",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.holocene.org/events/2026-12-12-santo-perreo-reggaeton-dembow-and-latin-hits-dance-party",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "Dance parties",
+      "DJ sets"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-12-santo-perreo-reggaeton-dembow-and-latin-hits-dance-party",
+    "basis": "Original bill explicitly describes reggaeton, dembow and Latin hits DJ dance party; broad electronic/dance repertoire classification, not an individual artist tag."
+  },
+  "auto-alberta-street-pub-2026-12-13-8f7c7cfa0ed7": {
+    "title": "SUNDAYS Featuring Madison Rose & Party After",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-13",
+    "eventUrl": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after",
+    "styles": [
+      "R&B & soul",
+      "Funk & disco"
+    ],
+    "types": [],
+    "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after",
+    "basis": "Original dated Sunday Sessions page describes rotating soul, funk, and R&B bands and DJs; repertoire rather than individual artist attribution."
+  },
+  "auto-holocene-2026-12-14-8abaacfadc82": {
+    "title": "The Moth StorySLAM: ANYTHING GOES – 21+",
+    "venue": "Holocene",
+    "date": "2026-12-14",
+    "eventUrl": "https://www.holocene.org/event/the-moth-storyslam-anything-goes-21/holocene/portland/",
+    "styles": [],
+    "types": [
+      "Open mics"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-14-the-moth-storyslam-anything-goes",
+    "basis": "Official StorySLAM description explicitly identifies a live storytelling open mic."
+  },
+  "auto-alberta-street-pub-2026-12-16-46209604576f": {
+    "title": "The 2nd Annual POH-Hop Connect 4 Championship",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-16",
+    "eventUrl": "https://www.albertastreetpub.com/music/2026/12/16/the-2nd-annual-poh-hop-connect-4-championship",
+    "styles": [],
+    "types": [
+      "Trivia & games"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2026/12/16/the-2nd-annual-poh-hop-connect-4-championship",
+    "basis": "Official page identifies a Connect 4 tournament."
+  },
+  "auto-nova-pdx-2026-12-16-d476c47b1050": {
+    "title": "House Wednesday",
+    "venue": "Nova PDX",
+    "date": "2026-12-16",
+    "eventUrl": "https://tixr.com/e/214351",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.novapdxevents.com/event-calendar",
+    "basis": "Original venue calendar lists this dated House Wednesday occurrence; original recurring ticket https://www.tixr.com/groups/novapdx/events/house-wednesday-214353 describes DJ lineup and open decks. House program repertoire, not artist genre."
+  },
+  "auto-nova-pdx-2026-12-23-27c7b5a7a0f6": {
+    "title": "House Wednesday",
+    "venue": "Nova PDX",
+    "date": "2026-12-23",
+    "eventUrl": "https://tixr.com/e/214352",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.novapdxevents.com/event-calendar",
+    "basis": "Original venue calendar lists this dated House Wednesday occurrence; original recurring ticket https://www.tixr.com/groups/novapdx/events/house-wednesday-214353 describes DJ lineup and open decks. House program repertoire, not artist genre."
+  },
+  "auto-nova-pdx-2026-12-30-fd018d3947ec": {
+    "title": "House Wednesday",
+    "venue": "Nova PDX",
+    "date": "2026-12-30",
+    "eventUrl": "https://tixr.com/e/214353",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.novapdxevents.com/event-calendar",
+    "basis": "Original venue calendar lists this dated House Wednesday occurrence; original recurring ticket https://www.tixr.com/groups/novapdx/events/house-wednesday-214353 describes DJ lineup and open decks. House program repertoire, not artist genre."
+  },
+  "auto-nova-pdx-2027-01-06-e3383f6af3e5": {
+    "title": "House Wednesday",
+    "venue": "Nova PDX",
+    "date": "2027-01-06",
+    "eventUrl": "https://tixr.com/e/217732",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.novapdxevents.com/event-calendar",
+    "basis": "Original venue calendar lists this dated House Wednesday occurrence; original recurring ticket https://www.tixr.com/groups/novapdx/events/house-wednesday-214353 describes DJ lineup and open decks. House program repertoire, not artist genre."
+  },
+  "auto-nova-pdx-2027-01-13-f44f3b22cecc": {
+    "title": "House Wednesday",
+    "venue": "Nova PDX",
+    "date": "2027-01-13",
+    "eventUrl": "https://tixr.com/e/217733",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.novapdxevents.com/event-calendar",
+    "basis": "Original venue calendar lists this dated House Wednesday occurrence; original recurring ticket https://www.tixr.com/groups/novapdx/events/house-wednesday-214353 describes DJ lineup and open decks. House program repertoire, not artist genre."
+  },
+  "auto-nova-pdx-2027-01-20-1d22ddbdee41": {
+    "title": "House Wednesday",
+    "venue": "Nova PDX",
+    "date": "2027-01-20",
+    "eventUrl": "https://tixr.com/e/217734",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.novapdxevents.com/event-calendar",
+    "basis": "Original venue calendar lists this dated House Wednesday occurrence; original recurring ticket https://www.tixr.com/groups/novapdx/events/house-wednesday-214353 describes DJ lineup and open decks. House program repertoire, not artist genre."
+  },
+  "auto-nova-pdx-2027-01-27-8de5a4e39358": {
+    "title": "House Wednesday",
+    "venue": "Nova PDX",
+    "date": "2027-01-27",
+    "eventUrl": "https://tixr.com/e/217735",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.novapdxevents.com/event-calendar",
+    "basis": "Original venue calendar lists this dated House Wednesday occurrence; original recurring ticket https://www.tixr.com/groups/novapdx/events/house-wednesday-214353 describes DJ lineup and open decks. House program repertoire, not artist genre."
+  },
+  "auto-holocene-2026-12-20-c93e88590fa5": {
+    "title": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
+    "venue": "Holocene",
+    "date": "2026-12-20",
+    "eventUrl": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
+    "styles": [
+      "Goth & darkwave"
+    ],
+    "types": [
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
+    "basis": "Official bill describes three darkwave tribute bands covering Depeche Mode, The Cure and Siouxsie and the Banshees."
+  },
+  "auto-alberta-street-pub-2027-01-08-15bb909e2c26": {
+    "title": "TITS UP",
+    "venue": "Alberta Street Pub",
+    "date": "2027-01-08",
+    "eventUrl": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem",
+    "basis": "Original venue dated TITS UP series occurrence; venue identifies recurring comedy program."
+  },
   "auto-mississippi-polaris-2026-12-10-5f6cbb8fd2fd": {
     "title": "The Duke Of Cello",
     "venue": "Polaris Hall",
@@ -1090,6 +1318,84 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "quickly-quickly-pdx": {
+    "name": "Quickly Quickly",
+    "styles": [
+      "Pop",
+      "Singer-songwriter"
+    ],
+    "url": "https://secretlystore.com/pages/quickly-quickly",
+    "basis": "Label identifies Portland musician Graham Jonson and his psychedelic pop/songwriting direction. Exact original OpenDate bill names Quickly Quickly, Swinging and Slipper Elm."
+  },
+  "desert-shame-pdx": {
+    "name": "Desert Shame",
+    "styles": [
+      "Rock",
+      "Americana"
+    ],
+    "url": "https://desertshame.bandcamp.com/album/runaway",
+    "basis": "Band's own release identifies Portland rock and roll/Americana. Official Kenton calendar names Desert Shame with Exploding Whales and Trouble Cuts on Dec 11."
+  },
+  "cue-the-sun-pdx": {
+    "name": "Cue the Sun",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://cuethesunpdx.bandcamp.com/track/rogue-6",
+    "basis": "Artist's release explicitly labels death metal, sludge and doom. Original No Fun calendar https://www.nofunportland.com/ confirms updated Dec 11 Void Lord / Cue the Sun / Death Smoke lineup; the approved raw occurrence still has support TBA."
+  },
+  "trabants": {
+    "name": "Trabants",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.trabantsmusic.com/",
+    "basis": "Artist describes instrumental surf/garage music. Official Kenton roster identifies Trabants performing the Ventures Christmas Album on Dec 12."
+  },
+  "josie-edwards-nashville": {
+    "name": "Josie Edwards",
+    "styles": [
+      "Folk & bluegrass",
+      "Pop",
+      "Singer-songwriter"
+    ],
+    "url": "https://monqui.com/event/josie-edwards/holocene/portland-oregon/",
+    "basis": "Original promoter identifies Nashville folk-pop singer-songwriter and exact Dec 13 bill with Hudson Ingram."
+  },
+  "graham-hunt-madison": {
+    "name": "Graham Hunt",
+    "styles": [
+      "Rock",
+      "Indie & alternative",
+      "Pop"
+    ],
+    "url": "https://grahamhunt.bandcamp.com/album/try-not-to-laugh",
+    "basis": "Artist's own Madison release tags alternative/indie rock and power pop. Original Mississippi Studios calendar confirms Dec 14 Polaris bill with 9Million and Amulets."
+  },
+  "jd-mcpherson": {
+    "name": "JD McPherson",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://redlightmanagement.com/artists/j-d-mcpherson/",
+    "basis": "Artist management confirms Portland date on the Rock N Roll Christmas tour; title and venue match original ticket."
+  },
+  "yob-eugene": {
+    "name": "YOB",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://www.yobislove.com/about",
+    "basis": "Artist explicitly identifies doom metal; original Revolution Hall calendar identifies YOB with Wayfarer on Dec 17."
+  },
+  "wayfarer-denver": {
+    "name": "Wayfarer",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://profoundlorerecords.com/wayfarer-complete-work-on-new-album-worlds-blood-announce-us-tour-dates/",
+    "basis": "Original label describes black metal with dark Americana influences; Revolution Hall roster confirms Wayfarer with YOB."
+  },
   "claes-almroth-trio-pdx": {
     "name": "Claes Almroth Trio",
     "styles": [
@@ -1951,6 +2257,120 @@
   }
 };
   const artistBills = {
+  "auto-turn-turn-turn-2026-12-11-e49d423e372e": {
+    "title": "Quickly Quickly + Swinging + Slipper Elm",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-11",
+    "url": "https://app.opendate.io/e/quickly-quickly-swinging-slipper-elm-december-11-2026-805027",
+    "artists": [
+      "quickly-quickly-pdx"
+    ],
+    "remaining": [
+      "Swinging",
+      "Slipper Elm"
+    ]
+  },
+  "auto-kenton-club-2026-12-11-37bb69bce2a5": {
+    "title": "Exploding Whales-Trouble Cuts Desert Shame",
+    "venue": "Kenton Club",
+    "date": "2026-12-11",
+    "url": "https://www.kentonclub.com/",
+    "artists": [
+      "desert-shame-pdx"
+    ],
+    "remaining": [
+      "Exploding Whales",
+      "Trouble Cuts"
+    ]
+  },
+  "indie-no-void-lord-support-tba-2026-12-11": {
+    "title": "Void Lord • support TBA",
+    "venue": "No Fun",
+    "date": "2026-12-11",
+    "url": "https://www.nofunportland.com/events/void-lord-tba-tba",
+    "artists": [
+      "cue-the-sun-pdx"
+    ],
+    "remaining": [
+      "Void Lord",
+      "Death Smoke"
+    ]
+  },
+  "auto-kenton-club-2026-12-12-227c1476349f": {
+    "title": "Trabants playing The Ventures Christmas Album",
+    "venue": "Kenton Club",
+    "date": "2026-12-12",
+    "url": "https://www.kentonclub.com/",
+    "artists": [
+      "trabants"
+    ],
+    "remaining": [
+      "Monovisions",
+      "The No Goes",
+      "Los Spooks",
+      "Cheex"
+    ]
+  },
+  "auto-holocene-2026-12-13-77e4464776c3": {
+    "title": "Josie Edwards",
+    "venue": "Holocene",
+    "date": "2026-12-13",
+    "url": "https://www.holocene.org/events/2026-12-13-josie-edwards",
+    "artists": [
+      "josie-edwards-nashville"
+    ],
+    "remaining": [
+      "Hudson Ingram"
+    ]
+  },
+  "auto-mississippi-polaris-2026-12-14-e85a36bbc689": {
+    "title": "Graham Hunt / 9Million",
+    "venue": "Polaris Hall",
+    "date": "2026-12-14",
+    "url": "https://www.etix.com/ticket/p/44720856/graham-hunt-9million-portland-polaris-hall",
+    "artists": [
+      "graham-hunt-madison"
+    ],
+    "remaining": [
+      "9Million",
+      "Amulets"
+    ]
+  },
+  "auto-aladdin-theater-2026-12-15-e565d431834e": {
+    "title": "JD McPherson - SOCKS: A Rock N’ Roll Christmas Tour",
+    "venue": "Aladdin Theater",
+    "date": "2026-12-15",
+    "url": "https://www.etix.com/ticket/p/80605810/jd-mcpherson-socksa-rock-nroll-christmas-tour-portland-aladdin-theater",
+    "artists": [
+      "jd-mcpherson"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-revolution-hall-2026-12-17-30c067f000a2": {
+    "title": "YOB",
+    "venue": "Revolution Hall",
+    "date": "2026-12-17",
+    "url": "https://www.etix.com/ticket/p/50454498/yob-portland-revolution-hall",
+    "artists": [
+      "yob-eugene",
+      "wayfarer-denver"
+    ],
+    "remaining": []
+  },
+  "auto-starday-tavern-2026-12-25-fb02c47dac2d": {
+    "title": "Heather Christie & The Starlettes",
+    "venue": "Starday Tavern",
+    "date": "2026-12-25",
+    "url": "https://www.google.com/calendar/event?eid=OW92ZzFmMHJwM3ExbXJjYTJhZmFtdGRjb2NfMjAyNjEyMjZUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "artists": [
+      "heather-christie-starlettes-pdx"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
   "auto-starday-tavern-2026-12-10-c1ee6f599a9e": {
     "title": "Claes Almroth Trio",
     "venue": "Starday Tavern",
