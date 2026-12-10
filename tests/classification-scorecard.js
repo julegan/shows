@@ -1079,6 +1079,24 @@ assert.equal(queued.full.missingMusicGenre,4);
 assert.equal(queued.full.missingInterest,4);
 assert.equal(researchQueue(coverage([],day)).length,0);
 console.log('Date-first queue preserves overlapping gaps, exact dates, known clocks and rolling horizon');
+const {priorityWindows,priorityFor}=require('../scripts/report-tag-coverage');
+assert.deepEqual(priorityWindows('2026-12-10'),[
+ {priority:'P0',from:'2026-12-10',through:'2026-12-11'},
+ {priority:'P1',from:'2026-12-12',through:'2026-12-16'},
+ {priority:'P2',from:'2026-12-17',through:'2026-12-28'},
+ {priority:'remaining',from:'2026-12-29',through:null}
+]);
+const rolled=priorityWindows('2026-12-31');
+assert.equal(rolled[1].from,'2027-01-02');assert.equal(rolled[2].through,'2027-01-18');
+assert.equal(priorityFor('2026-12-09',priorityWindows('2026-12-10')),null);
+assert.deepEqual(queued.priorities.map(w=>w.listings),[5,0,1,0]);
+assert.deepEqual(queued.priorities.map(w=>w.distinctQueued),[4,0,1,0]);
+assert(queued.priorities.every(w=>w.sourceCompleteness===null&&w.classificationCorrectness===null));
+assert.equal(queued.priorities.reduce((sum,w)=>sum+w.listings,0),queued.full.listings);
+assert.equal(queued.priorities.reduce((sum,w)=>sum+w.distinctQueued,0),queued.queue.length);
+assert.deepEqual(queued.queue.map(row=>row.priority),['P0','P0','P0','P0','P2']);
+console.log('Rolling priority boundaries, partition, and unknown source completeness passed');
+
 
 
 // Dec 10 date-first research cohort. Exact approved occurrence identities, source
