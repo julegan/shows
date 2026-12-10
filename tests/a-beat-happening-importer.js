@@ -34,6 +34,10 @@ assert(candidate.sourceVerifiedMusic);
 assert(candidate.tags.some(t=>/hip.hop/i.test(t)));
 assert(m.record(original({location:{addressTitle:"Atlanta venue",addressLine1:"111 Fake Rd, Atlanta GA"}})).hold);
 assert(m.record(original({location:{addressTitle:"L'Atelier Yaffe",addressLine1:"222 Not Martin Luther King"}})).hold);
+const newRoom=m.record(original({location:{addressTitle:"New DIY Room",addressLine1:"123 SE Example St",addressLocality:"Portland",addressRegion:"OR"}}));
+assert(!newRoom.hold&&newRoom.venue==="New DIY Room"&&newRoom.venueLocationEvidence.registered===false);
+assert.equal(newRoom.address,"123 SE Example St, Portland, OR");
+assert(m.record(original({location:{addressTitle:"New DIY Room",addressLine1:"123 Main St",addressLocality:"Portland",addressRegion:"ME"}})).hold);
 assert(m.record(original({startDate:null})).hold);
 assert(m.record(original({endDate:when-1000})).hold);
 assert(m.record(original({timeZone:"America/New_York"})).hold);
@@ -46,6 +50,7 @@ assert.equal(m.parse(feed([original({startDate:Date.parse("2026-10-18T23:00:00Z"
 assert.throws(()=>m.parse({collection:{fullUrl:"/blog",urlId:"blog"},upcoming:[]}),/identity/);
 assert.throws(()=>m.parse({collection:{fullUrl:"/events",urlId:"events"}}),/batch/);
 const future=new Date("2026-11-17T12:00:00Z");
+assert.equal(extract(newRoom,source,future).event.venue,"New DIY Room");
 const extracted=extract(candidate,source,future);
 assert(extracted.event,"Individually dated original event should reach discovery review");
 assert.equal(extracted.event.venue,"L'Atelier Yaffe");
