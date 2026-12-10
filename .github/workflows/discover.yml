@@ -121,7 +121,25 @@ jobs:
       - name: Collect PDX//SUBVERT original punk and metal show leads (research-only)
         run: node scripts/pdx-subvert-leads.js
       - name: Collect High Limit Room public organizer announcements (research-only)
-        run: node scripts/high-limit-organizer-leads.js
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/shows-high-limit
+          prior="$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/artifacts?name=shows-high-limit-organizer-history&per_page=100" --jq '.artifacts[] | select(.expired == false and .workflow_run.head_branch == "main") | .workflow_run.id' | sed -n '1p')"
+          if [ -n "$prior" ]; then
+            gh run download "$prior" --name shows-high-limit-organizer-history --dir /tmp/shows-high-limit
+            test -s /tmp/shows-high-limit/history.json
+          fi
+          node scripts/high-limit-organizer-leads.js /tmp/shows-high-limit/history.json
+      - name: Retain High Limit organizer lead history
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: shows-high-limit-organizer-history
+          path: /tmp/shows-high-limit/history.json
+          retention-days: 90
+          overwrite: true
+          if-no-files-found: error
       - name: Collect Wyrd secondary music leads (research-only)
         run: node scripts/wyrd-secondary-leads.js
       - name: Review Republic/Ming original organizer ticket leads
