@@ -2036,3 +2036,11 @@ assert.match(staged.accepted.find(e=>e.id.includes("new-years-eve")).statusRevie
 assert.equal(staged.accepted.find(e=>e.id.includes("soriah")).startsAt,"2026-12-12T20:30:00-08:00");
 assert.equal(stagedImport.stage(stageBaseline,"2026-12-13").accepted.length,2);
 console.log("Seventh recovery: eight occurrence fixtures, Coffin official flyers and time discrepancy verified");
+
+// First-party lineup and date corrections must apply only to the exact stale occurrence.
+const lineup7=require("../program");
+for(const [id,title,clock,url] of [
+ ["auto-turn-turn-turn-2026-12-15-4d1cdfcd848e","Tracey Nelson + Joe Glass","20:00","https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468"],
+ ["auto-no-fun-2026-12-19-3b12f0ac9099","Baseball Methodist • You, The Audience • Speckle","20:00","https://www.nofunportland.com/events/baseball-methodist-you-the-audience-speckle"]
+]){const e=continuation7.find(f=>f.event.id===id).event;const p=lineup7.prepare([e])[0];assert.equal(p.title,title);assert.equal(p.url,url);assert.equal(p.startsAt.slice(11,16),clock);assert.equal(p.startTimeKind,"show");assert(p.artistGenreEvidence.length);assert.equal(lineup7.prepare([{...e,sourceCheckedAt:"2026-12-11"}])[0].title,e.title);assert.equal(lineup7.prepare([{...e,url:"https://example.org/changed"}])[0].title,e.title);}
+console.log("Two source-confirmed lineup corrections preserve artist evidence and respect newer source records");
