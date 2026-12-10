@@ -2,6 +2,172 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-mission-theater-2026-12-18-9a56855876fd": {
+    "title": "Dr. Brady Smith",
+    "venue": "Mission Theater",
+    "date": "2026-12-18",
+    "eventUrl": "https://www.mcmenamins.com/events/278043-dr-brady-smith",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://www.mcmenamins.com/events/278043-dr-brady-smith",
+    "basis": "Venue identifies stand-up comedy. Earlier approved occurrence retained; late show is a separate reconciliation lead."
+  },
+  "auto-atlantis-lounge-2026-12-18-c2b0fb010dd0": {
+    "title": "Baz Moto",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-18",
+    "eventUrl": "https://mississippipizza.com/event/baz-moto/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/baz-moto/",
+    "basis": "Venue confirms instrumentalists and vocalists; earlier bands do not establish current genre."
+  },
+  "auto-revolution-hall-2026-12-18-7f9e9175dc86": {
+    "title": "Mohanad Elshieky: Green Books",
+    "venue": "Revolution Hall",
+    "date": "2026-12-18",
+    "eventUrl": "https://www.etix.com/ticket/p/57958333/mohanad-elshiekygreen-books-portland-revolution-hall",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://linktr.ee/mohanad.elshieky",
+    "basis": "Artist official link page identifies Green Books comedy tour and Portland engagement."
+  },
+  "auto-holocene-2026-12-18-eba200c51a48": {
+    "title": "SATISFACTION (EDM Throwbacks Party)",
+    "venue": "Holocene",
+    "date": "2026-12-18",
+    "eventUrl": "https://www.holocene.org/events/2026-12-18-satisfaction-edm-throwbacks-party",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-18-satisfaction-edm-throwbacks-party",
+    "basis": "Venue identifies EDM throwback party."
+  },
+  "auto-alberta-rose-theatre-2026-12-19-f14f93536ecb": {
+    "title": "A Very George Michael Christmas with Holcombe Waller and Special Guests — 5:00 PM show",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-19",
+    "eventUrl": "https://www.etix.com/ticket/p/32253900/a-very-george-michael-christmas-with-holcombe-waller-and-special-guests-5-pm-show-portland-alberta-rose-theatre",
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://albertarosetheatre.com/calendar/category/series/a-very-george-michael-christmas-with-holcombe-waller-and-special-guests/alberta-rose-theatre/portland-oregon/",
+    "basis": "Theatre identifies George Michael and Wham tribute program, not a genre attribution to each guest."
+  },
+  "auto-alberta-rose-theatre-2026-12-19-8bfb6bae9099": {
+    "title": "A Very George Michael Christmas with Holcombe Waller and Special Guests — 8:00 PM show",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-19",
+    "eventUrl": "https://www.etix.com/ticket/p/32660764/a-very-george-michael-christmas-with-holcombe-waller-and-special-guests-8-pm-show-portland-alberta-rose-theatre",
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://albertarosetheatre.com/calendar/category/series/a-very-george-michael-christmas-with-holcombe-waller-and-special-guests/alberta-rose-theatre/portland-oregon/",
+    "basis": "Theatre identifies George Michael and Wham tribute program, not a genre attribution to each guest."
+  },
+  "auto-holocene-2026-12-19-e14602356ac2": {
+    "title": "Laffy Taffy: Nice and Naughty Edition",
+    "venue": "Holocene",
+    "date": "2026-12-19",
+    "eventUrl": "https://www.holocene.org/events/2026-12-19-laffy-taffy-nice-and-naughty-edition",
+    "styles": [
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "types": [
+      "Dance parties",
+      "DJ sets"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-19-laffy-taffy-nice-and-naughty-edition",
+    "basis": "Venue describes hip hop, R&B and club/dance music as event repertoire."
+  },
+  "auto-jack-london-revue-2026-12-20-f11c0ef93ca5": {
+    "title": "The Sam Harris Band Performing Charlie Brown's Christmas, and more",
+    "venue": "Jack London Revue",
+    "date": "2026-12-20",
+    "eventUrl": "https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/",
+    "basis": "Venue description specifies jazz and fusion originals and covers; support genre unverified."
+  },
+  "auto-alberta-street-pub-2027-01-03-e4c24d519ed0": {
+    "title": "SUNDAY SESSIONS FEATURING CHARLIE BROWN III",
+    "venue": "Alberta Street Pub",
+    "date": "2027-01-03",
+    "eventUrl": "https://www.albertastreetpub.com/music/2027/1/3/sunday-sessions-featuring-charlie-brown-iii",
+    "styles": [
+      "R&B & soul",
+      "Funk & disco"
+    ],
+    "types": [],
+    "url": "https://www.albertastreetpub.com/music/2027/1/3/sunday-sessions-featuring-charlie-brown-iii",
+    "basis": "Retained original venue description identifies rotating soul, funk and R&B bands/DJs; program repertoire only."
+  },
+  "auto-turn-turn-turn-2026-12-23-0e2444459225": {
+    "title": "Xmas Dance Night w/ DJ's Nosewitheyes + Miz Kitty + Space Cadet + Black Shelton",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-23",
+    "eventUrl": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
+    "styles": [
+      "Funk & disco",
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
+    "basis": "Original organizer description specifies funk, disco, Italo and electronic music."
+  },
+  "auto-jack-london-revue-2026-12-26-40619b7a1f06": {
+    "title": "HOLIDAY HANGOVER",
+    "venue": "Jack London Revue",
+    "date": "2026-12-26",
+    "eventUrl": "https://www.jacklondonrevue.com/tm-event/holiday-hangover/",
+    "styles": [],
+    "types": [
+      "Comedy",
+      "Live music"
+    ],
+    "url": "https://www.jacklondonrevue.com/tm-event/holiday-hangover/",
+    "basis": "Venue describes comedy and live music; musical genre unknown."
+  },
+  "auto-alberta-street-pub-2026-12-26-79aa3446280a": {
+    "title": "JT WISE BAND PLAYS DEAD",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-26",
+    "eventUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+    "styles": [],
+    "types": [
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+    "basis": "Venue describes classic Grateful Dead songs and jams; tribute repertoire."
+  },
   "indie-no-softgaze-greyhound-go-support-tba-2026-12-12": {
     "title": "Softgaze • Greyhound Go • support TBA",
     "venue": "No Fun",
@@ -1428,6 +1594,73 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "ruby-haunt": {
+    "name": "Ruby Haunt",
+    "styles": [
+      "Goth & darkwave",
+      "Indie & alternative"
+    ],
+    "url": "https://audiotree.bandcamp.com/album/ruby-haunt-on-audiotree-live",
+    "basis": "Recording session publisher identifies darkwave, slowcore and dream pop influences; artist Bandcamp confirms Polaris Hall date."
+  },
+  "mechlo-portland": {
+    "name": "Mechlo",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://mechlo.bandcamp.com/album/mechanized-lo-bit",
+    "basis": "Artist release identifies chiptune, electronica and synth pop; exact Twilight lineup includes Mechlo."
+  },
+  "tope-portland": {
+    "name": "Tope",
+    "styles": [
+      "Hip-hop & rap"
+    ],
+    "url": "https://tope.bandcamp.com/track/again-again",
+    "basis": "Artist identifies himself as Portland producer and rapper. Organizer confirms first-night lineup at https://www.eventbrite.com/e/a-night-with-tope-tickets-2004913435055."
+  },
+  "cool-nutz-portland": {
+    "name": "Cool Nutz",
+    "styles": [
+      "Hip-hop & rap"
+    ],
+    "url": "https://www.eventbrite.com/e/cool-nutz-bosko-harsh-game-for-the-people-tickets-2004929149056",
+    "basis": "Organizer confirms December 18 night two, Cool Nutz and Bosko, and identifies Cool Nutz as a hip-hop artist."
+  },
+  "cyrus-nabipoor": {
+    "name": "Cyrus Nabipoor",
+    "styles": [
+      "Jazz"
+    ],
+    "url": "https://cyrusnabipoor.bandcamp.com/album/live-at-the-marigny-opera-house",
+    "basis": "Artist recording tags modern jazz and crossover jazz; original venue names Cyrus as headliner."
+  },
+  "true-loves-seattle": {
+    "name": "True Loves",
+    "styles": [
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "url": "https://www.truelovesband.com/about",
+    "basis": "Artist identifies Seattle instrumental funk and soul band; original ticket names band."
+  },
+  "the-shivas-portland": {
+    "name": "The Shivas",
+    "styles": [
+      "Rock",
+      "Indie & alternative"
+    ],
+    "url": "https://theshivas.bandcamp.com/album/cant-stop-coming-around",
+    "basis": "Artist release tags garage rock and indie; venue confirms bill."
+  },
+  "patterson-hood": {
+    "name": "Patterson Hood",
+    "styles": [
+      "Singer-songwriter"
+    ],
+    "url": "https://pattersonhood.com/press-kit/",
+    "basis": "Artist press kit identifies singer-songwriter; original venue ticket identifies performer."
+  },
   "ac-sapphire": {
     "name": "AC Sapphire",
     "styles": [
@@ -2448,6 +2681,107 @@
   }
 };
   const artistBills = {
+  "auto-mississippi-polaris-2026-12-13-4026f0e0c488": {
+    "title": "Ruby Haunt",
+    "venue": "Polaris Hall",
+    "date": "2026-12-13",
+    "url": "https://www.etix.com/ticket/p/42616781/ruby-haunt-portland-polaris-hall",
+    "artists": [
+      "ruby-haunt"
+    ],
+    "remaining": [
+      "VHS Ghost"
+    ]
+  },
+  "auto-twilight-2026-12-16-0698ec1c7ae8": {
+    "title": "999 Kra! (20 Year Reunion Show) w/ Tonight We Launch, Mechlo, Denim Dad, Thee Three DJs",
+    "venue": "Twilight Cafe and Bar",
+    "date": "2026-12-16",
+    "url": "https://www.twilightcafeandbar.com/event/468931/999-kra-20-year-reunion-show-w-tonight-we-launch-mechlo-denim-dad-thee-three-djs",
+    "artists": [
+      "mechlo-portland"
+    ],
+    "remaining": [
+      "999 Kra!",
+      "Tonight We Launch",
+      "Denim Dad",
+      "Thee Three DJs"
+    ]
+  },
+  "auto-alberta-street-pub-2026-12-17-8cbe661c7e65": {
+    "title": "FESTIVALE COOL NUTZ - NIGHT ONE",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-17",
+    "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one",
+    "artists": [
+      "tope-portland"
+    ],
+    "remaining": [
+      "Talilo",
+      "Swiggle Mandela",
+      "Mighty"
+    ]
+  },
+  "auto-alberta-street-pub-2026-12-18-ede9a6244184": {
+    "title": "FESTIVALE COOL NUTZ - NIGHT TWO",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-18",
+    "url": "https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5",
+    "artists": [
+      "cool-nutz-portland"
+    ],
+    "remaining": [
+      "Bosko"
+    ]
+  },
+  "auto-jack-london-revue-2026-12-18-818335ff3914": {
+    "title": "Cyrus Nabipoor's Crescent City Christmas Card",
+    "venue": "Jack London Revue",
+    "date": "2026-12-18",
+    "url": "https://www.jacklondonrevue.com/tm-event/cyrus-nabipoors-crescent-city-christmas-card/",
+    "artists": [
+      "cyrus-nabipoor"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-aladdin-theater-2026-12-19-b22ccf0a8058": {
+    "title": "True Loves",
+    "venue": "Aladdin Theater",
+    "date": "2026-12-19",
+    "url": "https://www.etix.com/ticket/p/38815767/true-loves-portland-aladdin-theater",
+    "artists": [
+      "true-loves-seattle"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-mississippi-polaris-2026-12-20-e47b806784bb": {
+    "title": "The Shivas",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-20",
+    "url": "https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios",
+    "artists": [
+      "the-shivas-portland"
+    ],
+    "remaining": [
+      "Bijoux Cone"
+    ]
+  },
+  "auto-revolution-hall-2026-12-20-f3bfc5e91945": {
+    "title": "An Evening with Patterson Hood (of Drive-By Truckers)",
+    "venue": "Show Bar at Revolution Hall",
+    "date": "2026-12-20",
+    "url": "https://www.etix.com/ticket/p/30431441/an-evening-with-patterson-hood-of-driveby-truckers-portland-show-bar-at-revolution-hall",
+    "artists": [
+      "patterson-hood"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
   "auto-turn-turn-turn-2026-12-13-a1e96d89384c": {
     "title": "Love Hiss (duo) + AC Sapphire + Elizabeth Veneble",
     "venue": "Turn! Turn! Turn!",
