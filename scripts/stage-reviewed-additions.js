@@ -101,9 +101,104 @@ const candidates=[
     }
   ],
   "addedIn": "2026-12-10-coffin-primary-ticket-review"
+},
+{
+  "id": "the-goodfoot-night-school-2026-12-10",
+  "title": "Night School: Mr. Vale’s Math Class with Jay Si Proof",
+  "subtitle": "Official venue event · editorial review",
+  "category": "Music",
+  "tags": [
+    "Live music"
+  ],
+  "musicStyles": [
+    "Funk & disco",
+    "Blues"
+  ],
+  "musicStyleEvidence": {
+    "basis": "Official venue describes the headliner as a funk band playing blues, funk and jam-oriented material.",
+    "urls": [
+      "https://thegoodfoot.com/events/night-school-featuring-mr-vales-math-class-with-jay-si-proof-8pm-doors/"
+    ]
+  },
+  "eventFormat": "live",
+  "startTimeKind": "doors",
+  "startsAt": "2026-12-10T20:00:00-08:00",
+  "doorsAt": "2026-12-10T20:00:00-08:00",
+  "endsAt": "2026-12-11T02:00:00-08:00",
+  "venue": "The Goodfoot",
+  "address": "2845 SE Stark St, Portland, OR",
+  "neighborhood": "Southeast Portland",
+  "price": "$10",
+  "free": false,
+  "age": "See venue",
+  "description": "Live funk and blues with Mr. Vale’s Math Class and Jay Si Proof; $10, doors 8 PM.",
+  "source": "The Goodfoot · official event",
+  "url": "https://thegoodfoot.com/events/night-school-featuring-mr-vales-math-class-with-jay-si-proof-8pm-doors/",
+  "icon": "♫",
+  "sourceCheckedAt": "2026-12-10",
+  "verificationMethod": "Original dated venue page confirms title, date, doors, end time, price and musical repertoire; age and exact performance start not confirmed.",
+  "sourceCategories": [],
+  "sources": [
+    {
+      "name": "The Goodfoot · original venue event",
+      "url": "https://thegoodfoot.com/events/night-school-featuring-mr-vales-math-class-with-jay-si-proof-8pm-doors/",
+      "kind": "organizer",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    }
+  ],
+  "addedIn": "2026-12-10-coffin-primary-ticket-review"
+},
+{
+  "id": "the-goodfoot-soul-stew-2026-12-11",
+  "title": "Soul Stew with DJ Aquaman & Friends",
+  "subtitle": "Official venue event · editorial review",
+  "category": "Music",
+  "tags": [
+    "DJ sets"
+  ],
+  "musicStyles": [
+    "Funk & disco",
+    "R&B & soul",
+    "Electronic & dance"
+  ],
+  "musicStyleEvidence": {
+    "basis": "Original venue describes funk, soul, disco and breakbeats played on vinyl.",
+    "urls": [
+      "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-4/"
+    ]
+  },
+  "eventFormat": "dj",
+  "startTimeKind": "doors",
+  "startsAt": "2026-12-11T21:00:00-08:00",
+  "doorsAt": "2026-12-11T21:00:00-08:00",
+  "endsAt": "2026-12-12T02:00:00-08:00",
+  "venue": "The Goodfoot",
+  "address": "2845 SE Stark St, Portland, OR",
+  "neighborhood": "Southeast Portland",
+  "price": "$10",
+  "free": false,
+  "age": "See venue",
+  "description": "Vinyl DJ night featuring funk, soul, disco and breakbeats; $10, doors 9 PM.",
+  "source": "The Goodfoot · official event",
+  "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-4/",
+  "icon": "♫",
+  "sourceCheckedAt": "2026-12-10",
+  "verificationMethod": "Original dated venue page confirms title, date, doors, end time, price and musical repertoire; age and exact performance start not confirmed.",
+  "sourceCategories": [],
+  "sources": [
+    {
+      "name": "The Goodfoot · original venue event",
+      "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-4/",
+      "kind": "organizer",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    }
+  ],
+  "addedIn": "2026-12-10-coffin-primary-ticket-review"
 }
 ];
-const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"").replace(/^azoth(?: space)?$/,"azoth");
+const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"").replace(/^azoth(?: space)?$/,"azoth").replace(/^goodfoot(?: pub (?:&|and) lounge)?$/,"goodfoot");
 function stage(input,today,baseline=input){
  const p=parseFile(input),accepted=[],held=[];
  for(const e of candidates){
