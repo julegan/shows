@@ -1,5 +1,6 @@
 "use strict";
 // The calendar is linked by Friends of Noise's official event-calendar page.
+const {resolve:resolveLocation,key:venueKey}=require('./venue-location');
 const {wallToPacific}=require('./priority-importers');
 const {eventSchema}=require('./turnturnturn-opendate');
 function localTime(value){
@@ -26,19 +27,27 @@ function parseRoster(html){
  if(!url||!title||title.length>300||!validStart(start))return {hold:'Friends of Noise card title, URL or Pacific time cannot be verified',title,url};
  const venue=textOf(c).match(/Venue:\s*(.+?)\s*Organized By:/i)?.[1]?.trim();
  if(!venue)return {hold:'Friends of Noise card venue cannot be verified',title,url,date:start.slice(0,10)};
- if(!/^The Off Beat$/i.test(venue))return {hold:'Cross-venue Friends of Noise announcement at '+venue.slice(0,100)+' — verify original venue, event details and genre before proposing',title,url,date:start.slice(0,10),venue};
  if(seen.has(url))return {hold:'Duplicate Off Beat event permalink',title,url};seen.add(url);
- return {title,fullUrl:url,startDate:start,venue:VENUE,timeEvidence:'Venue-owned calendar publishes an explicit Pacific starting time; confirm show versus doors on the event detail.',description:'Venue-listed event; format and style require event-specific evidence.'};
+ return {title,fullUrl:url,startDate:start,venue:/^The Off Beat$/i.test(venue)?VENUE:venue,timeEvidence:'Venue-owned calendar publishes an explicit Pacific starting time; confirm show versus doors on the event detail.',description:'Venue-listed event; format and style require event-specific evidence.'};
  });
 }
 function parseDetail(html,card){
- const fail=hold=>({hold,title:card.title,url:card.fullUrl});
+ const fail=hold=>({hold,title:card.title,url:card.fullUrl,date:card.startDate?.slice(0,10),venue:card.venue});
  const schema=eventSchema(html),text=textOf(html),heading=textOf(String(html).match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
  if(!schema||!eventUrl(card.fullUrl))return fail('Missing original Off Beat event schema or URL');
  if(/cancel|postpon|resched|moved/i.test(String(schema.eventStatus)))return fail('Official status requires cancellation/reschedule review');
  if(schema.eventStatus!=='https://schema.org/EventScheduled')return fail('Missing explicit scheduled event status');
  if(textOf(schema.name)!==card.title||heading!==card.title||localTime(schema.startDate)!==card.startDate)return fail('Event title or start time disagrees with official roster');
- if(schema.location?.name!=='Friends of Noise / The Off Beat'||schema.location?.address!=='Portland, OR'||!/\b8440\s+N\s+Interstate\s+Ave\b/i.test(text))return fail('Official event venue/address does not match The Off Beat');
+ let location;
+ if(card.venue===VENUE){
+  if(schema.location?.name!=='Friends of Noise / The Off Beat'||schema.location?.address!=='Portland, OR'||!/\b8440\s+N\s+Interstate\s+Ave\b/i.test(text))return fail('Official event venue/address does not match The Off Beat');
+  location={venue:VENUE,address:"8440 N Interstate Ave, Portland, OR 97217",neighborhood:"Kenton"};
+ }else{
+  if(venueKey(schema.location?.name)!==venueKey(card.venue))return fail('Original roster and event detail disagree on venue');
+  const address=schema.location?.address;
+  location=resolveLocation({name:card.venue,city:typeof address==="string"&&/^Portland,\s*OR$/i.test(address)?"Portland":address?.addressLocality,state:typeof address==="string"&&/^Portland,\s*OR$/i.test(address)?"OR":address?.addressRegion,street:address?.streetAddress,postalCode:address?.postalCode});
+  if(!location)return fail('Original event location not verified inside Portland');
+ }
  const show=text.match(/(\d{1,2}(?::\d\d)?)\s+Show\b/i);
  // Source prose prints e.g. "6:30 Doors 7:00 Show"; the dated schema
  // independently establishes AM/PM. Require the printed clock to agree.
@@ -50,7 +59,7 @@ function parseDetail(html,card){
  try{const u=new URL(raw),id=slug.match(/-(\d+)$/)[1].padStart(9,'0').match(/.{3}/g).join('/');
  if(u.protocol==='https:'&&u.hostname==='s3.amazonaws.com'&&!u.username&&!u.password&&!u.port&&u.pathname.startsWith('/opendate-aws-assets/confirms/website_event_images/'+id+'/compressed/')&&/\.(?:jpg|jpeg|png|webp)$/i.test(u.pathname))artwork={url:u.href,sourceUrl:card.fullUrl,origin:'official-event-page',credit:'Friends of Noise / The Off Beat — source-provided event image',usageApproved:null};
  }catch{}
- return {...card,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',
+ return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',
  timeEvidence:'Official event schema and source description agree on the dated Pacific performance time; doors are separate.',
  description:text.slice(text.indexOf('When'),text.indexOf('Ticketing needs JavaScript')>0?text.indexOf('Ticketing needs JavaScript'):undefined).slice(0,1200),...(artwork?{artwork}:{})};
 }
