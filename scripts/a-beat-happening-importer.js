@@ -43,7 +43,10 @@ function record(raw){
  const street=clean(loc.addressLine1||loc.streetAddress,180);
  // Preserve the already verified venue; accept new venues when the source
  // explicitly identifies Portland, Oregon. Unknown location stays a hold.
+ const city=loc.addressLocality||loc.city,state=loc.addressRegion||loc.state;
+ if((city&&String(city).toLowerCase().trim()!=="portland")||(state&&!/^(?:OR|Oregon)$/i.test(String(state).trim())))return fail("Organizer explicitly identifies a location outside Portland, Oregon");
  const known=/^l'atelier yaffe$/i.test(place)&&/\b111\b.*\bmartin luther king\b/i.test(street);
+ if(/^l'atelier yaffe$/i.test(place)&&!known&&street)return fail("Original venue street conflicts with verified L'Atelier Yaffe location");
  const verified=known?{venue:"L'Atelier Yaffe",address:"111 NE Martin Luther King Jr Blvd, Portland, OR 97232",neighborhood:"Central Eastside"}:resolveLocation({name:place,street,city:loc.addressLocality||loc.city,state:loc.addressRegion||loc.state,postalCode:loc.postalCode});
  if(!verified)return {...fail("Organizer venue location not verified inside Portland; check original city/state and address"),venue:place};
  const detail=clean(raw.excerpt||raw.body,600);
