@@ -29,7 +29,7 @@ const candidates=[
  description:"Altar De Fey and Deathcharge with DJs. Earlier original ticket listing indicated 8 PM doors and 9 PM show and online sellout. Current availability unconfirmed; check organizer before travel."})
 ];
 const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"");
-function stage(input,today){
+function stage(input,today,baseline=input){
  const p=parseFile(input),accepted=[],held=[];
  for(const e of candidates){
   if(e.startsAt.slice(0,10)<today){held.push({id:e.id,reason:"Past occurrence"});continue;}
@@ -44,14 +44,20 @@ function stage(input,today){
  const events=[...p.events,...accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
  // Preserve the discovery batch if it already exists in this run; append the
  // independently reviewed provenance to each event without overwriting it.
+ const base=parseFile(baseline),baseIds=new Set(base.events.map(e=>e.id));
+ const existingBatch=p.meta.batchId!==base.meta.batchId;
  const meta={...p.meta,totalOccurrences:events.length,musicOccurrences:events.filter(e=>e.category==="Music").length,
-  addedOccurrences:(p.meta.addedOccurrences||0)+accepted.length,coverageThrough:events.reduce((m,e)=>e.startsAt.slice(0,10)>m?e.startsAt.slice(0,10):m,"")};
+  addedOccurrences:events.filter(e=>!baseIds.has(e.id)).length,coverageThrough:events.reduce((m,e)=>e.startsAt.slice(0,10)>m?e.startsAt.slice(0,10):m,"")};
+ if(!existingBatch){meta.batchId=batch;meta.previousBatches=[...(p.meta.previousBatches||[]),{batchId:p.meta.batchId,addedOccurrences:p.meta.addedOccurrences}];}
+ meta.editorialReview="Explicit reviewed additions require human PR approval; trusted-source policy is unchanged";
  const output=p.prefix+"window.SHOWS_DATASET = "+JSON.stringify(meta,null,2)+";\nwindow.SHOWS_EVENTS = "+JSON.stringify(events,null,2)+";\n";
  return {output,accepted,held};
 }
 if(require.main===module){
  const file=process.argv[2]||"events.js",report=process.argv[3]||"discovery/latest-review.md";
- const result=stage(fs.readFileSync(file,"utf8"),localDay(new Date()));
+ const baselineFile=process.argv[4];
+ if(!baselineFile)throw Error("Explicit approved baseline file required");
+ const result=stage(fs.readFileSync(file,"utf8"),localDay(new Date()),fs.readFileSync(baselineFile,"utf8"));
  if(result.accepted.length)fs.writeFileSync(file,result.output);
  const lines=["","## Explicit editorial-only import candidates","",...result.accepted.map(e=>"- Proposed: "+e.title+" — "+e.url+" (prior original details; current ticket status unconfirmed)"),...result.held.map(e=>"- Not added: "+e.id+" — "+e.reason),""];
  fs.appendFileSync(report,lines.join("\n"));
