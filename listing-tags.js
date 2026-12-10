@@ -2,6 +2,235 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-lolas-room-2026-12-12-657be1a8ab69": {
+    "title": "2000's Dance Flashback",
+    "venue": "Lola's Room",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.mcmenamins.com/events/278649-2000s-dance-flashback",
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.mcmenamins.com/events/278649-2000s-dance-flashback",
+    "basis": "Venue's dated event page identifies a 2000s music-video dance program with OutKast, Beyoncé, The Killers and other named performers."
+  },
+  "auto-lolas-room-2027-01-09-87bf1a674da5": {
+    "title": "2000's Dance Flashback",
+    "venue": "Lola's Room",
+    "date": "2027-01-09",
+    "eventUrl": "https://www.mcmenamins.com/events/279240-2000s-dance-flashback",
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.mcmenamins.com/events/279240-2000s-dance-flashback",
+    "basis": "Venue's dated event page identifies a 2000s music-video dance program with OutKast, Beyoncé, The Killers and other named performers."
+  },
+  "auto-lolas-room-2027-01-23-c8aa1ea0bcc3": {
+    "title": "2000's Dance Flashback",
+    "venue": "Lola's Room",
+    "date": "2027-01-23",
+    "eventUrl": "https://www.mcmenamins.com/events/279239-2000s-dance-flashback",
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.mcmenamins.com/events/279239-2000s-dance-flashback",
+    "basis": "Venue's dated event page identifies a 2000s music-video dance program with OutKast, Beyoncé, The Killers and other named performers."
+  },
+  "auto-lolas-room-2027-03-13-9a40348af054": {
+    "title": "2000's Dance Flashback",
+    "venue": "Lola's Room",
+    "date": "2027-03-13",
+    "eventUrl": "https://www.mcmenamins.com/events/280766-2000s-dance-flashback",
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.mcmenamins.com/events/280766-2000s-dance-flashback",
+    "basis": "Venue's dated event page identifies a 2000s music-video dance program with OutKast, Beyoncé, The Killers and other named performers."
+  },
+  "auto-lolas-room-2027-03-27-4f8c8b3809b1": {
+    "title": "2000's Dance Flashback",
+    "venue": "Lola's Room",
+    "date": "2027-03-27",
+    "eventUrl": "https://www.mcmenamins.com/events/280765-2000s-dance-flashback",
+    "styles": [
+      "Pop",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.mcmenamins.com/events/280765-2000s-dance-flashback",
+    "basis": "Venue's dated event page identifies a 2000s music-video dance program with OutKast, Beyoncé, The Killers and other named performers."
+  },
+  "auto-star-theater-2026-12-13-c0541fb43472": {
+    "title": "CHURCH OF HIVE",
+    "venue": "Star Theater",
+    "date": "2026-12-13",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/church-of-hive-12/",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.startheaterportland.com/tm-event/church-of-hive-12/",
+    "basis": "Original dated venue page identifies gothic, industrial and darkwave dance repertoire; supersedes generic recurring-series evidence."
+  },
+  "auto-star-theater-2026-12-20-3dbbb7908a6e": {
+    "title": "CHURCH OF HIVE",
+    "venue": "Star Theater",
+    "date": "2026-12-20",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/church-of-hive-13/",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.startheaterportland.com/tm-event/church-of-hive-13/",
+    "basis": "Original dated venue page identifies gothic, industrial and darkwave dance repertoire; supersedes generic recurring-series evidence."
+  },
+  "auto-star-theater-2026-12-27-1dde8794898c": {
+    "title": "CHURCH OF HIVE",
+    "venue": "Star Theater",
+    "date": "2026-12-27",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+    "basis": "Original dated venue page identifies gothic, industrial and darkwave dance repertoire; supersedes generic recurring-series evidence."
+  },
+  "auto-star-theater-2027-01-03-bf02f63cae43": {
+    "title": "CHURCH OF HIVE",
+    "venue": "Star Theater",
+    "date": "2027-01-03",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
+    "basis": "Original dated venue page identifies gothic, industrial and darkwave dance repertoire; supersedes generic recurring-series evidence."
+  },
+  "auto-atlantis-lounge-2026-12-12-6a4d27b3546c": {
+    "title": "FREE! Miss Charlotte and Friends",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-12",
+    "eventUrl": "https://mississippipizza.com/event/free-miss-charlotte-and-friends/",
+    "styles": [
+      "Singer-songwriter"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.davidrovics.com/",
+    "basis": "Dated Atlantis Lounge ukulele-book release page explicitly names David Rovics; his official site identifies him as a singer-songwriter. Genre applies to that artist, not the whole program."
+  },
+  "auto-mississippi-polaris-2026-12-17-1ead621c1796": {
+    "title": "Home For The Holidays",
+    "venue": "Polaris Hall",
+    "date": "2026-12-17",
+    "eventUrl": "https://www.etix.com/ticket/p/87684712/home-for-the-holidays-portland-polaris-hall",
+    "styles": [
+      "Classical & chamber"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://45thparallelpdx.org/",
+    "basis": "Original 45th Parallel organizer calendar confirms December 17 at Polaris Hall and a program of Tchaikovsky, French Christmas music and traditional carols."
+  },
+  "auto-mississippi-polaris-2026-12-12-cfb4b089adbd": {
+    "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "types": [
+      "Tributes",
+      "Live music"
+    ],
+    "url": "https://mississippistudios.com/calendar",
+    "basis": "Original venue calendar confirms the sold-out Radiohead tribute performing The Bends live; the tags describe the tribute repertoire."
+  },
+  "auto-holocene-2026-12-17-066053487d6d": {
+    "title": "FINGER HEART: THE K-POP NIGHT",
+    "venue": "Holocene",
+    "date": "2026-12-17",
+    "eventUrl": "https://www.holocene.org/events/2026-12-17-finger-heart-the-k-pop-night",
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties",
+      "Drag & burlesque"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-17-finger-heart-the-k-pop-night-feat-dj-emoji-heap-performance-by-nikki-nihao",
+    "basis": "Original dated venue detail confirms K-pop DJ set and drag performance."
+  },
+  "auto-jack-london-revue-2026-12-12-c1095f31551b": {
+    "title": "BURLY-Q REVUE",
+    "venue": "Jack London Revue",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/",
+    "styles": [],
+    "types": [
+      "Cabaret"
+    ],
+    "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/",
+    "basis": "Original December 12 venue listing confirms late-night cabaret separate from the earlier music performance."
+  },
+  "auto-jack-london-revue-2026-12-26-9128dcc602c2": {
+    "title": "BURLY-Q REVUE",
+    "venue": "Jack London Revue",
+    "date": "2026-12-26",
+    "eventUrl": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/",
+    "styles": [],
+    "types": [
+      "Cabaret"
+    ],
+    "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/",
+    "basis": "Original December 26 venue listing confirms late-night cabaret separate from the earlier music performance."
+  },
   "auto-holocene-2026-12-26-a0c849ea2cb3": {
     "title": "SNAP! '90s Dance Party!: Ugly Sweater Party",
     "venue": "Holocene",
