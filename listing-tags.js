@@ -2,6 +2,44 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-mississippi-polaris-2026-12-10-1c52a596b20a": {
+    "title": "Nori Reed: Nori Is Present LIVE at Mississippi Studios",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-10",
+    "eventUrl": "https://www.etix.com/ticket/p/95870738/nori-reednori-is-present-live-at-mississippi-studios-portland-mississippi-studios",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://www.norireed.com/bio",
+    "basis": "Artist bio identifies Nori Reed as a comedian; Mississippi Studios calendar confirms Dec 10 Nori Is Present https://mississippistudios.com/calendar."
+  },
+  "auto-revolution-hall-2026-12-11-b8bf1a34003c": {
+    "title": "DESI BANKS: YOUR FAVORITE COUSIN",
+    "venue": "Revolution Hall",
+    "date": "2026-12-11",
+    "eventUrl": "https://www.etix.com/ticket/p/69921224/desi-banksyour-favorite-cousin-portland-revolution-hall",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://desibanks.net/",
+    "basis": "Artist's site identifies stand-up comedy and the Your Favorite Cousin tour; Revolution Hall calendar confirms December 11 https://www.revolutionhall.com/?calendar_date=2721772800&style=grid."
+  },
+  "auto-holocene-2026-12-11-27bdd1b7ade6": {
+    "title": "Candi Pop Christmas Party: A Girly Pop Dance Party – 21+",
+    "venue": "Holocene",
+    "date": "2026-12-11",
+    "eventUrl": "https://www.holocene.org/event/candi-pop-christmas-party-a-girly-pop-dance-party-21/holocene/portland/",
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.holocene.org/event/candi-pop-christmas-party-a-girly-pop-dance-party-21/holocene/portland/",
+    "basis": "Original December 11 venue listing explicitly identifies bubblegum pop dance programming. Performer identities are not established; this is program repertoire, not a performer claim."
+  },
   "auto-45-east-2027-01-09-d702b3735fbf": {
     "title": "REGGAETON RAVE",
     "venue": "45 East",
@@ -948,6 +986,54 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "daine-melbourne": {
+    "name": "daine",
+    "styles": [
+      "Emo",
+      "Electronic & dance",
+      "Pop"
+    ],
+    "url": "https://www.holocene.org/events/2026-12-10-sold-out-daine-w-eilish-constance",
+    "basis": "Original Dec 10 venue biography identifies the Melbourne performer and describes emo, electronic and pop repertoire."
+  },
+  "that-1-guy": {
+    "name": "That 1 Guy",
+    "styles": [
+      "Noise & experimental",
+      "R&B & soul",
+      "Rock"
+    ],
+    "url": "https://www.mcmenamins.com/events/279608-that-1-guy",
+    "basis": "Dec 10 venue page identifies Mike Silverman and explicitly describes experimental music, funk and rock."
+  },
+  "missio-austin": {
+    "name": "MISSIO",
+    "styles": [
+      "Rock",
+      "Electronic & dance",
+      "Indie & alternative",
+      "Hip-hop & rap"
+    ],
+    "url": "https://nettwerk.com/news/texas-duo-missio-announces-cinematic-album-love-heartbreak-out-july-3rd",
+    "basis": "Label identifies the Austin duo and describes rock, electronic, indie and hip-hop elements in the Love & Heartbreak release; exact tour bill verified by Star Theater."
+  },
+  "ryan-oakes": {
+    "name": "Ryan Oakes",
+    "styles": [
+      "Hip-hop & rap",
+      "Rock"
+    ],
+    "url": "https://www.ryanoakesmusic.com/bio",
+    "basis": "Artist biography describes his rock-rap hybrid; original Star Theater bill explicitly names him."
+  },
+  "willi-carlisle": {
+    "name": "Willi Carlisle",
+    "styles": [
+      "Folk & bluegrass"
+    ],
+    "url": "https://www.willicarlisle.com/about",
+    "basis": "Official biography identifies Carlisle as a folksinger and describes The Universal Bubba; Mississippi Studios calendar lists the Dec 11 sold-out date https://mississippistudios.com/full-view/4."
+  },
   "forrest-nolan": {
     "name": "Forrest Nolan",
     "styles": [
@@ -1688,6 +1774,55 @@
   }
 };
   const artistBills = {
+  "auto-holocene-2026-12-10-fe011809e484": {
+    "title": "daine – w/ Eilish Constance – All Ages",
+    "venue": "Holocene",
+    "date": "2026-12-10",
+    "url": "https://www.holocene.org/event/daine-w-eilish-constance-all-ages/holocene/portland/",
+    "artists": [
+      "daine-melbourne"
+    ],
+    "remaining": [
+      "Eilish Constance"
+    ]
+  },
+  "auto-mission-theater-2026-12-10-965c9024450a": {
+    "title": "That 1 Guy",
+    "venue": "Mission Theater",
+    "date": "2026-12-10",
+    "url": "https://www.mcmenamins.com/events/279608-that-1-guy",
+    "artists": [
+      "that-1-guy"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-star-theater-2026-12-10-932fa9eab451": {
+    "title": "MISSIO: Love & Heartbreak Tour w/ Ryan Oakes, Wrung",
+    "venue": "Star Theater",
+    "date": "2026-12-10",
+    "url": "https://www.startheaterportland.com/tm-event/missio-love-heartbreak-tour-w-fifteenoeight-kent-osborne/",
+    "artists": [
+      "missio-austin",
+      "ryan-oakes"
+    ],
+    "remaining": [
+      "Wrung (identity not independently confirmed)"
+    ]
+  },
+  "auto-mississippi-polaris-2026-12-11-0eaab71d30e9": {
+    "title": "SOLD OUT: Willi Carlisle - The Universal Bubba Tour",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-11",
+    "url": "https://www.etix.com/ticket/p/93180478/sold-outwilli-carlisle-the-universal-bubba-tour-portland-mississippi-studios",
+    "artists": [
+      "willi-carlisle"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
   "auto-doug-fir-2027-03-21-bdee9c3a3528": {
     "title": "Forrest Nolan – Indie Movie Soundtrack Live",
     "venue": "Doug Fir Lounge",
