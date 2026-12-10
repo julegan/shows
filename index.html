@@ -25,10 +25,10 @@
         <button type="button" id="searchToggle" aria-expanded="false" aria-controls="searchPanel">Search</button>
         <button type="button" id="filterToggle" aria-expanded="false" aria-controls="filterPanel">Filters<span id="filterToggleCount"></span></button>
       </nav>
+      <div class="preview-active-filters" id="activeFilters" role="group" aria-label="Active filters" hidden></div>
     </header>
     <label class="preview-search preview-search-primary" id="searchPanel" for="search" hidden>Search events or venues
       <input type="search" id="search" autocomplete="off" placeholder="Band, venue, genre, artist…"></label>
-    <div class="preview-active-filters" id="activeFilters" aria-live="polite"></div>
     <div id="filterPanel" hidden class="preview-filter-panel">
       <section class="preview-filters" aria-label="Find events">
         <label class="preview-date" for="fromDate" id="fromDateLabel">From date
