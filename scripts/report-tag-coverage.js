@@ -63,6 +63,36 @@ function coverage(records, from, through) {
   const genres=[...byGenre.values()].map(g=>({...g,bills:g.bills.size})).sort((a,b)=>a.genre.localeCompare(b.genre));
   return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle, incompleteBills, coreSceneReview,venues,genres,musicWithArtistEvidence,structuredMusic};
 }
+// One chronological occurrence queue across both overlapping gap types.
+function researchQueue(c) {
+  const rows = new Map();
+  const coreIds = new Set(c.coreSceneReview.map(e => e.id));
+  for (const [gap, occurrences] of [["missingInterest",c.missing],["missingMusicGenre",c.needStyle]]) {
+    for (const e of occurrences) {
+      if (!rows.has(e.id)) rows.set(e.id,{id:e.id,date:e.startsAt.slice(0,10),startsAt:e.startsAt,
+        startTimeKind:e.startTimeKind ?? null,venue:e.venue,title:e.title,url:e.url,
+        coreSceneCandidate:coreIds.has(e.id),missingInterest:false,missingMusicGenre:false});
+      rows.get(e.id)[gap]=true;
+    }
+  }
+  // Unknown clocks (including midnight placeholders) must not outrank known times.
+  const clockKnown=e=>["show","doors","listed"].includes(e.startTimeKind) &&
+    !e.startsAt.slice(11,16).startsWith("00:00");
+  return [...rows.values()].sort((a,b)=>a.date.localeCompare(b.date)||
+    Number(clockKnown(b))-Number(clockKnown(a))||
+    (clockKnown(a)&&clockKnown(b)?a.startsAt.localeCompare(b.startsAt):0)||
+    Number(b.coreSceneCandidate)-Number(a.coreSceneCandidate)||
+    a.venue.localeCompare(b.venue)||a.id.localeCompare(b.id));
+}
+function queueReport(records,from) {
+  const date=new Date(from+"T12:00:00Z");
+  date.setUTCDate(date.getUTCDate()+7);
+  const through=date.toISOString().slice(0,10);
+  const full=coverage(records,from);
+  const near=coverage(records,from,through);
+  return {from,nearThrough:through,near:metrics(near,from),full:metrics(full,from),
+    queue:researchQueue(full)};
+}
 function metrics(c,from) {
   const confirmedMusic=c.withStyle+c.needStyle.length;
   return {from,listings:c.listings,withInterest:c.withInterest,missingInterest:c.missing.length,withStyle:c.withStyle,confirmedMusic,missingMusicGenre:c.needStyle.length,
@@ -90,10 +120,14 @@ function report(c, from) {
   return lines.join("\n");
 }
 if (require.main === module) {
-  const args=process.argv.slice(2).filter(a=>a!=="--json");
+  const args=process.argv.slice(2).filter(a=>a!=="--json"&&a!=="--queue-json");
   const from = args[0] || pacificDay();
   const data = parseFile(fs.readFileSync(path.resolve(__dirname,"../events.js"),"utf8"));
+  if(process.argv.includes("--queue-json")) {
+    process.stdout.write(JSON.stringify(queueReport(data.events,from),null,2)+"\n");
+  } else {
   const c=coverage(data.events,from,args[1]);
   process.stdout.write((process.argv.includes("--json")?JSON.stringify(metrics(c,from),null,2):report(c,from))+"\n");
+  }
 }
-module.exports = {coverage,metrics};
+module.exports = {coverage,metrics,researchQueue,queueReport};
