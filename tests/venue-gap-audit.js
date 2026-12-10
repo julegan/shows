@@ -91,3 +91,27 @@ assert.match(output,/Same-day unresolved/);
 assert(!output.includes("2027-03-02"),"Do not report distant events as 56-day gaps");
 assert.match(output,/not confirmed missing shows/i);
 console.log("PASS — 30/56/90-day priority venue audit, official-source match, proposed/held separation, and unknown connectors");
+
+const [p0,p1,p2,remaining]=analysis.priorities;
+assert.deepEqual([p0,p1,p2,remaining].map(w=>[w.priority,w.from,w.through]),[
+ ["P0","2026-11-03","2026-11-04"],["P1","2026-11-05","2026-11-09"],
+ ["P2","2026-11-10","2026-11-21"],["remaining","2026-11-22",null]
+]);
+assert.equal(p1.classification.listings,2);
+assert.equal(p1.distinctClassificationGaps,1);
+assert.equal(p1.observedParsed,1);
+assert.equal(p1.observedMatched,1);
+assert.equal(p2.observedUnmatched,2);
+assert.equal(p2.rows.find(r=>r.venueId==="black-water").datedHolds,1);
+assert.equal(p0.rows.find(r=>r.venueId==="coffin").parsedOfficial,null);
+assert.equal(p0.rows.find(r=>r.venueId==="azoth").parsedOfficial,null);
+assert([p0,p1,p2,remaining].every(w=>w.sourceCompleteness===null&&w.classificationCorrectness===null&&!w.complete));
+assert.match(output,/Date-first integrated coverage and classification/);
+console.log("PASS — rolling source and classification reconciliation with unknown completeness");
+
+const novelVenue=make("new-room","New DIY Room","2026-11-04","New room benefit","https://venue.example/events/novel","Music",["Punk"]);
+const expandedAudit=analyze({events:[],sourceRegistry,venueRegistry,found:[{event:novelVenue}],reconciled:{accepted:[novelVenue]},sourceRuns:[],today:"2026-11-03"});
+assert.equal(expandedAudit.priorities[0].discoveredVenues[0].venue,"New DIY Room");
+assert.equal(expandedAudit.priorities[0].discoveredVenues[0].proposed,1);
+assert.match(report(expandedAudit),/New\/unindexed venue inventory/);
+assert.match(report(expandedAudit),/New DIY Room/);

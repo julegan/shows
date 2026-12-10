@@ -108,7 +108,31 @@ function matchBlackWaterFlyers(records,events){
  }
  return out;
 }
-function report(result,error,matches=[]){
+// High Limit Room is not covered by a full first-party feed. Reuse this
+// already-fetched scene source rather than making a second network request.
+// Never infer a show from a scene venue name, title similarity or a blocked ticket.
+function highLimitWorklist(records,events,today){
+ const {priorityWindows,priorityFor}=require("./report-tag-coverage");
+ const windows=priorityWindows(today);
+ const norm=v=>String(v||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+ const isVenue=v=>["high limit room","the high limit room","hlr"].includes(norm(v));
+ const known=events.filter(e=>isVenue(e.venue));
+ return records.filter(e=>isVenue(e.venue)&&e.date&&e.date>=today).map(e=>{
+  const sameDate=known.filter(k=>String(k.startsAt||"").slice(0,10)===e.date);
+  const names=(e.bands||[]).map(norm).filter(n=>n.length>=4);
+  const matches=sameDate.filter(k=>names.filter(n=>norm(k.title).includes(n)).length>=2);
+  const disposition=e.hold?"source hold":matches.length===1?"possible represented bill; verify":matches.length>1?"ambiguous matches":sameDate.length?"same-date conflict; reconcile":"no same-date approved listing; verify original";
+  return {id:e.id,date:e.date,priority:priorityFor(e.date,windows),bands:e.bands,disposition,hold:e.hold,flyerReference:e.flyerReference,sourceUrl:SOURCE,matchedId:matches.length===1?matches[0].id:null,publishable:false};
+ }).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
+}
+function highLimitLines(rows){
+ if(rows===null)return ["","## High Limit Room — source reconciliation unavailable","","Approved snapshot could not be parsed; no coverage assertion."];
+ const lines=["","## High Limit Room — integrated date-first lead queue","","Scene-source leads are not the venue roster. No coverage denominator or new approved event is inferred. All rows require first-party date/venue, current status, lineup and classification verification.","","| Priority | Date | Bill | Reconciliation |","| --- | --- | --- | --- |"];
+ for(const e of rows)lines.push("| "+clean(e.priority)+" | "+clean(e.date)+" | "+clean((e.bands||[]).join(" / "))+" | "+clean(e.disposition)+(e.hold?"; "+clean(e.hold):"")+(e.flyerReference?"; [source flyer (rights unknown)]("+e.flyerReference+")":"")+" |");
+ if(!rows.length)lines.push("No dated High Limit Room leads in this scene-source response; actual venue coverage remains unknown.");
+ return lines;
+}
+function report(result,error,matches=[],highLimit=[]){
  const lines=["# PDX//SUBVERT — Portland punk/metal original scene listings (review-only)","",
  "**Original source:** [PDX//SUBVERT](https://subvert.blackwaterpdx.com/), revived by Black Water Records in October 2026. These are **research leads**, not verified or approved SHOWS events. Source records are directly read from the public homepage's embedded show metadata; there is no login, private API or ticket checkout request.","",
  "The source serializes dates as UTC (\`$D...Z\`) while its UI displays the same clock components. This is **not proof of a Pacific-local show timestamp**: do not use the serialized offset or displayed clock as an approved show/doors time without original flyer/organizer corroboration. All-ages flags and possible locations remain source claims.",""];
@@ -129,6 +153,7 @@ function report(result,error,matches=[]){
   const details=[note,x.notes&&"Notes: "+clean(x.notes),x.flyerReference&&"Original source flyer for manual review (reuse rights unverified): "+x.flyerReference].filter(Boolean).join("; ");
   lines.push("| "+clean(x.date+" "+x.displayedClock)+" | "+clean(x.bands.join(" / "))+" | "+clean(x.venue)+" | "+clean(x.age)+" | "+details+" |");
  }
+ lines.push(...highLimitLines(highLimit));
  lines.push("","No source flyers are copied, downloaded, hotlinked, or deemed usable. Before adding any event, verify the original event-specific artist, venue, poster or ticket announcement, any cancellation or change, the timezone/time type, address, age-policy and duplicate against SHOWS. Event counts cannot be treated as venue-feed completeness.","");
  return lines.join("\n")+"\n";
 }
@@ -144,17 +169,17 @@ async function fetchLeads({request=fetch,now=new Date()}={}){
 }
 async function main(){
  let result=null,error=null;try{result=await fetchLeads();}catch(e){error=e?.message||String(e);}
- let matches=[];
+ let matches=[],highLimit=null;
  if(result){
   try{
    const text=fs.readFileSync(path.join(__dirname,"../events.js"),"utf8");
    const eventsMatch=text.match(/window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/);
-   if(eventsMatch)matches=matchBlackWaterFlyers(result.records,JSON.parse(eventsMatch[1]));
+   if(eventsMatch){const events=JSON.parse(eventsMatch[1]);matches=matchBlackWaterFlyers(result.records,events);const parts=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));const today=parts.year+"-"+parts.month+"-"+parts.day;highLimit=highLimitWorklist(result.records,events,today);}
   }catch(e){console.warn("Black Water flyer match review unavailable: "+String(e.message||e));}
  }
- fs.writeFileSync(REPORT,report(result,error,matches));
+ fs.writeFileSync(REPORT,report(result,error,matches,highLimit));
  console.log("PDX//SUBVERT: "+(result?.records.length||0)+" original show listings; "+
   (result?.records.filter(x=>x.hold).length||0)+" holds; 0 published"+(error?" — source hold "+error:""));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={SOURCE,MAX_BYTES,getFlight,jsonObjectAfter,extractRecords,status,parse,report,fetchLeads,matchBlackWaterFlyers};
+module.exports={SOURCE,MAX_BYTES,getFlight,jsonObjectAfter,extractRecords,status,parse,report,fetchLeads,matchBlackWaterFlyers,highLimitWorklist,highLimitLines};

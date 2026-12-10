@@ -25,10 +25,10 @@ const sourceStatus=(venueId,sources,shared,runs)=>{
  const state=source.status==="pilot-enabled"?(run?.status||"not run"):source.status;
  return {label:state,sourceId:source.id,run};
 };
-function analyze({events=[],sourceRegistry={},venueRegistry={},found=[],reconciled={},sourceRuns=[],today}){
+function analyzeWindow({events=[],sourceRegistry={},venueRegistry={},found=[],reconciled={},sourceRuns=[],today,windowThrough,allVenues=false}){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(today||""))throw Error("Expected an explicit Portland YYYY-MM-DD");
  const groups=venueRegistry.editorialPreferenceGroups||{};
- const activeIds=[...new Set([...(groups.preferred||[]),...(groups.scene||[])])];
+ const activeIds=[...new Set(allVenues?(venueRegistry.venues||[]).map(v=>v.id):[...(groups.preferred||[]),...(groups.scene||[])])];
  const venues=venueRegistry.venues||[],sources=sourceRegistry.sources||[],shared=sourceRegistry.sharedSourceCoverage||{};
  const aliases=new Map();
  for(const venue of venues)for(const label of [venue.name,...(venue.aliases||[])])aliases.set(norm(label),venue.id);
@@ -40,8 +40,8 @@ function analyze({events=[],sourceRegistry={},venueRegistry={},found=[],reconcil
    unclassified:within.filter(e=>e.category==="Unclassified").length,
    musicWithoutStyles:within.filter(e=>e.category==="Music"&&!(e.musicStyles||[]).length).length};
  });
- const end=periods[1].end;
- const inWindow=e=>day(e)>=today&&day(e)<=end;
+ const end=windowThrough===undefined?periods[1].end:windowThrough;
+ const inWindow=e=>day(e)>=today&&(!end||day(e)<=end);
  const approved=events.filter(inWindow);
  const sourceCandidates=found.filter(x=>x.event&&inWindow(x.event)).map(x=>x.event);
  const accepted=reconciled.accepted||[],held=reconciled.held||[];
@@ -70,10 +70,10 @@ function analyze({events=[],sourceRegistry={},venueRegistry={},found=[],reconcil
   // Only date-specific holds can be placed in the 56-day window.
   // Unknown-date holds are tracked separately, NEVER counted as missing shows.
   const rawHolds=found.filter(x=>!x.event&&x.hold&&x.sourceId===s.sourceId);
-  const datedHolds=rawHolds.filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.date||"")&&x.date>=today&&x.date<=end).length;
+  const datedHolds=rawHolds.filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.date||"")&&x.date>=today&&(!end||x.date<=end)).length;
   const undatedHolds=rawHolds.filter(x=>!/^\d{4}-\d{2}-\d{2}$/.test(x.date||"")).length;
   return {
-   venueId,name:venue.name,group:(groups.preferred||[]).includes(venueId)?"preferred":"scene",
+   venueId,name:venue.name,group:(groups.preferred||[]).includes(venueId)?"preferred":(groups.scene||[]).includes(venueId)?"scene":"secondary/other",
    source:s.label,sourceId:s.sourceId,sourceItemsChecked:s.run?.examined??null,
    approved:prev.length,music:prev.filter(e=>e.category==="Music").length,
    unclassified:prev.filter(e=>e.category==="Unclassified").length,
@@ -82,8 +82,66 @@ function analyze({events=[],sourceRegistry={},venueRegistry={},found=[],reconcil
    unresolved:unresolved.length,datedHolds,undatedHolds,unresolvedExamples
   };
  });
+ // A new venue is an actionable discovery, not a dropped row. Keep evidence
+ // from both the approved snapshot and this run's original source records.
+ const discoveries=new Map();
+ for(const e of [...approved,...sourceUnique].filter(e=>!idOf(e)&&norm(e.venue))){
+  const key=norm(e.venue),r=discoveries.get(key)||{venue:e.venue,approved:0,observed:0,proposed:0,firstDate:day(e),examples:[]};
+  r.firstDate=day(e)<r.firstDate?day(e):r.firstDate;discoveries.set(key,r);
+ }
+ for(const e of approved.filter(e=>!idOf(e)&&norm(e.venue)))discoveries.get(norm(e.venue)).approved++;
+ for(const e of sourceUnique.filter(e=>!idOf(e)&&norm(e.venue))){
+  const r=discoveries.get(norm(e.venue));r.observed++;if(proposedIds.has(e.id))r.proposed++;
+  if(r.examples.length<3)r.examples.push({date:day(e),title:e.title,url:e.url,sourceId:e.discovery?.sourceId??null});
+ }
  return {today,end,periods,rows,sourceCandidateCount:sourceUnique.length,
+   discoveredVenues:[...discoveries.values()].sort((a,b)=>a.firstDate.localeCompare(b.firstDate)||a.venue.localeCompare(b.venue)),
    totalUnrepresented:rows.reduce((n,r)=>n+r.unresolved+r.proposed,0)};
+}
+// Join the existing source observation with actual prepared-record classifications.
+function priorityAudit(args){
+ const {priorityWindows,coverage,metrics,researchQueue}=require("./report-tag-coverage");
+ const venues=args.venueRegistry?.venues||[];
+ const alias=new Map(venues.flatMap(v=>[v.name,...(v.aliases||[])].map(n=>[norm(n),v.id])));
+ return priorityWindows(args.today).map(w=>{
+  const observation=analyzeWindow({...args,today:w.from,windowThrough:w.through,allVenues:true});
+  const c=coverage(args.events||[],w.from,w.through),m=metrics(c,w.from),q=researchQueue(c);
+  const rows=observation.rows.map(r=>{
+   const local=q.filter(e=>alias.get(norm(e.venue))===r.venueId);
+   const observed=r.source==="checked"||r.source==="empty";
+   return {...r,parsedOfficial:observed?r.parsedOfficial:null,represented:observed?r.represented:null,
+    proposed:observed?r.proposed:null,unresolved:observed?r.unresolved:null,
+    classificationGaps:local.length,classificationExamples:local,completeRoster:null};
+  });
+  return {...w,classification:m,distinctClassificationGaps:q.length,rows,discoveredVenues:observation.discoveredVenues,
+   unindexedClassificationGaps:q.filter(e=>!alias.has(norm(e.venue))),
+   unknownSourceVenues:rows.filter(r=>r.parsedOfficial===null).length,
+   observedParsed:rows.reduce((n,r)=>n+(r.parsedOfficial??0),0),
+   observedMatched:rows.reduce((n,r)=>n+(r.represented??0),0),
+   observedUnmatched:rows.reduce((n,r)=>n+(r.proposed??0)+(r.unresolved??0),0),
+   sourceCompleteness:null,classificationCorrectness:null,complete:false};
+ });
+}
+function analyze(args){
+ const baseline=analyzeWindow(args);
+ return {...baseline,priorities:priorityAudit(args)};
+}
+function priorityLines(a){
+ const out=["","## Date-first integrated coverage and classification","","P0–P2 are consecutive rolling Portland-local windows. Parsed source observations are partial; even zero unmatched records is not complete coverage. Failed/unconnected sources remain unknown; proposals are not published. Classification counts use prepared approved records. No window is certified complete.","",
+ "| Priority | Dates | Known listings | Meaningful | Genre tagged / known music | Distinct classification gaps | Parsed / matched | Unmatched parsed | Unknown source venues | Completeness |",
+ "|---|---|---:|---:|---:|---:|---:|---:|---:|---|"];
+ for(const w of a.priorities||[]){const c=w.classification;out.push("| "+[w.priority,w.from+" to "+(w.through||"horizon"),c.listings,c.withInterest+"/"+c.listings,c.withStyle+"/"+c.confirmedMusic,w.distinctClassificationGaps,w.observedParsed+"/"+w.observedMatched,w.observedUnmatched,w.unknownSourceVenues,"Unknown"].join(" | ")+" |");}
+ for(const w of (a.priorities||[]).filter(w=>w.priority!=="remaining")){
+  out.push("","### "+w.priority+" — venue reconciliation and classification worklist","","| Venue | Source state | Parsed | Matched | Proposed | Unmatched review | Dated holds | Undated holds | Classification gaps |","|---|---|---:|---:|---:|---:|---:|---:|---:|");
+  for(const r of w.rows.filter(r=>w.priority==="P0"||r.source!=="checked"||r.unresolved||r.proposed||r.datedHolds||r.undatedHolds||r.classificationGaps))out.push("| "+[safe(r.name),safe(r.source),r.parsedOfficial??"unknown",r.represented??"—",r.proposed??"—",r.unresolved??"—",r.datedHolds,r.undatedHolds,r.classificationGaps].join(" | ")+" |");
+  if(w.unindexedClassificationGaps.length){out.push("","Classification gaps at venues not in the registry: "+w.unindexedClassificationGaps.length+".");}
+  if(w.discoveredVenues?.length){
+   out.push("","New/unindexed venue inventory (source-backed event candidates do not require prior registry membership):","","| Venue | Approved events | Observed source records | Proposed | Earliest date |","|---|---:|---:|---:|---|");
+   for(const v of w.discoveredVenues)out.push("| "+[safe(v.venue),v.approved,v.observed,v.proposed,v.firstDate].join(" | ")+" |");
+  }
+  if(w.priority==="P0")for(const r of w.rows)for(const e of r.unresolvedExamples)out.push("- "+e.date+" · "+safe(r.name)+" · ["+safe(e.title)+"]("+e.url+") — "+e.status);
+ }
+ return out;
 }
 // Turn the same 56-day evidence into a continuously refreshed technical
 // worklist. These are observed needs and *unknown inventories*, not inferred
@@ -159,6 +217,7 @@ function report(a){
     (r.undatedHolds?"; "+r.undatedHolds+" held records without a parseable date":"")+
     ((r.source==="adapter-needed"||r.source==="No importer")?"; original published events remain unmeasured":"")+".");
  }
+ lines.push(...priorityLines(a));
  lines.push("","### Editorial rules","",
   "- Do not promote a same-day conflict, unclassified event, or secondary guide lead solely to increase totals.",
   "- Confirm primary original event URL, year/date, exact venue/room, cancellation status, and time semantics independently.",
@@ -176,4 +235,4 @@ if(require.main===module){
  const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now).map(x=>[x.type,x.value]));
  process.stdout.write(report(analyze({events:data,sourceRegistry,venueRegistry,today:p.year+"-"+p.month+"-"+p.day})));
 }
-module.exports={analyze,report,nextCoverageActions,coverageActionLines,addDays};
+module.exports={analyze,report,nextCoverageActions,coverageActionLines,addDays,priorityAudit};

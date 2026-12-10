@@ -1,0 +1,26 @@
+"use strict";
+const assert=require("node:assert/strict");
+const s=require("../scripts/high-limit-organizer-leads");
+const item=(id,text,extra={})=>({post:{uri:"at://"+s.DID+"/app.bsky.feed.post/"+id,author:{did:s.DID},record:{$type:"app.bsky.feed.post",text,createdAt:"2026-12-01T12:00:00.000Z",...extra}}});
+const original=item("one","Goth DJ night at High Limit Room on December 11, 2026");
+const alt=item("two","Tickets!",{embed:{$type:"app.bsky.embed.images",images:[{alt:"HIGH LIMIT ROOM — goth dance December 12"}]}});
+const foreign=item("foreign","High Limit Room show 2026-12-11");foreign.post.author.did="did:plc:other";
+const sample={feed:[original,original,alt,foreign,{...item("repost","High Limit Room show 2026-12-11"),reason:{$type:"app.bsky.feed.defs#reasonRepost"}},item("past","High Limit Room show 2026-12-09"),item("cancel","High Limit Room show 2026-12-17 canceled"),item("elsewhere","Concert at Black Water 2026-12-11"),item("reply","High Limit Room show 2026-12-11",{reply:{}})],cursor:"more"};
+const r=s.parse(sample,"2026-12-10");
+assert.deepEqual(r.rows.map(x=>x.priority),["P0","P2",null]);
+assert.equal(r.rows[0].date,"2026-12-11");assert(r.rows[0].url.startsWith("https://bsky.app/profile/"));
+assert.match(r.rows[1].hold,/Status\/change/);assert.match(r.rows[2].hold,/year\/date/);
+assert(r.rows.every(x=>!x.publishable));assert(r.cursorPresent);
+assert.deepEqual(s.dates("February 30, 2026 2026-02-31 2/30/2026"),[]);
+assert.deepEqual(s.dates("3/30/2026"),["2026-03-30"]);
+assert.match(r.rows[2].flyerText,/HIGH LIMIT ROOM/);
+assert.equal(r.rows[2].postedAt,"2026-12-01T12:00:00.000Z");
+assert.match(s.report(r,null),/flyer text: HIGH LIMIT ROOM/);
+assert.match(s.report(r,null),/posted: 2026-12-01/);
+assert.match(s.report(r,null),/not examined/);assert.match(s.report(null,"HTTP 403"),/Source hold/);
+(async()=>{
+ const request=async url=>{const u=new URL(url);assert.equal(u.origin,"https://public.api.bsky.app");assert.equal(u.searchParams.get("actor"),s.DID);return {ok:true,status:200,headers:{get:()=>"application/json"},body:new ReadableStream({start(c){c.enqueue(new TextEncoder().encode(JSON.stringify(sample)));c.close();}})}};
+ assert.equal((await s.fetchFeed({request,today:"2026-12-10"})).rows.length,3);
+ await assert.rejects(s.fetchFeed({request:async()=>({ok:false,status:403,headers:{get:()=>"text/html"}}),today:"2026-12-10"}),/HTTP 403/);
+ console.log("PASS — bounded organizer API, exact author, dated/undated leads, status holds and no publication");
+})().catch(e=>{console.error(e);process.exitCode=1});

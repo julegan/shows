@@ -2,6 +2,13 @@ const fs=require('node:fs');
 function render(m){
  const pct=(n,d)=>d?(100*n/d).toFixed(1)+'%':'Not applicable';
  const lines=['## Approved calendar classification — Portland from '+m.from,'','| Measure | Count | Coverage |','|---|---:|---:|','| Eligible upcoming listings | '+m.listings+' | — |','| Meaningful interest classification | '+m.withInterest+' | '+pct(m.withInterest,m.listings)+' |','| Missing specific interest | '+m.missingInterest+' | — |','| Listings with genre | '+m.withStyle+' | '+pct(m.withStyle,m.listings)+' |','| Known music listings | '+m.confirmedMusic+' | — |','| Known music with genre | '+m.withStyle+' | '+pct(m.withStyle,m.confirmedMusic)+' |','| Known music missing genre | '+m.missingMusicGenre+' | — |','','Known music excludes unresolved event types; research queues overlap. Approved SHOWS main snapshot only, not proof of deployed portfolio content.'];
+ if(Array.isArray(m.priorities)){
+  lines.push('', '### Rolling date priorities — classification of existing listings','',
+   '| Priority | Portland dates (inclusive) | Listings | Meaningful | Known music with genre | Distinct gaps | Source completeness |',
+   '|---|---|---:|---:|---:|---:|---|');
+  for(const w of m.priorities)lines.push('| '+[w.priority,w.from+' to '+(w.through??'end of published horizon'),w.listings,w.withInterest+'/'+w.listings,w.withStyle+'/'+w.confirmedMusic,w.distinctQueued,'Unknown (see discovery reconciliation)'].join(' | ')+' |');
+  lines.push('', 'Classification counts describe the inspected snapshot, not calendar completeness or independently verified tag correctness. Zero gaps alone cannot close a priority.');
+ }
  lines.push('', '### Artist evidence and research queues','',
   '- Known music occurrences with artist genre evidence: '+(m.musicWithArtistEvidence??0),
   '- Known music occurrences with structured performers: '+(m.structuredMusic??0),

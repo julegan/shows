@@ -37,7 +37,7 @@
       "name": "Soundcontrol PDX",
       "status": "pilot-enabled",
       "priority": "highest",
-      "reason": "Provider-supported TreeTix JSON feed supplies original Soundcontrol calendar events at verified Portland venues. 2026-11-02 runner found three current original promoter entries; never assume a promoter is the actual venue.",
+      "reason": "Provider-supported TreeTix original Soundcontrol calendar with exact per-event producer identity and explicit Portland, OR venue evidence. Known venue metadata is enriched; new Portland venues are review candidates.",
       "url": "https://api.treetix.com/events.json",
       "baseUrl": "https://www.treetix.com",
       "venue": null,
@@ -46,7 +46,8 @@
       "adapter": "treetix-public-json",
       "producerCalendar": "soundcontrol",
       "type": "promoter",
-      "enabledReason": "Original Soundcontrol calendar 3 dated events in provider API during November 2 2026 live GitHub Actions probe; validated per-event location and link; review-only."
+      "enabledReason": "Original Soundcontrol calendar 3 dated events in provider API during November 2 2026 live GitHub Actions probe; validated per-event location and link; review-only.",
+      "locationPolicy": "event-specific-portland"
     },
     {
       "id": "twilight",
@@ -329,8 +330,9 @@
       "address": "8440 N Interstate Ave, Portland, OR 97217",
       "neighborhood": "Kenton",
       "adapter": "offbeat-official-html",
-      "reason": "Venue-owned calendar linked by official Friends of Noise event-calendar embed. Verify roster and each original detail page; collect all future dated venue events and classify afterward. Review PRs only.",
-      "enabledReason": "Read-only GitHub Actions live probe 40973251804 verified nine original roster/detail records with event-specific posters; one inconsistent performance clock held. Review-only daily intake."
+      "reason": "Friends of Noise official calendar: validate roster and event-specific detail, including other named Portland rooms when source location agrees. The Off Beat address must never be inherited by another venue. Review-only.",
+      "enabledReason": "Read-only GitHub Actions live probe 40973251804 verified nine original roster/detail records with event-specific posters; one inconsistent performance clock held. Review-only daily intake.",
+      "locationPolicy": "event-specific-portland"
     },
     {
       "id": "aladdin-theater",
@@ -595,7 +597,7 @@
       "name": "Mammoth Northwest",
       "status": "pilot-enabled",
       "priority": "editorial-active",
-      "reason": "Original promoter's multi-venue calendar has 66 Portland-specific links but SHOWS enables only the 4 Hawthorne Theatre Lounge and 2 High Limit Room records verified in GitHub runner 41767633123; direct Roseland/Hawthorne Theatre importers already cover those main rooms. Dates, weekday, showtime, location and event URL are checked from each first-party detail. Read-only and review-only.",
+      "reason": "Original promoter: collect every explicit Portland event permalink with independently matching original room, date/year and show clock; reconcile overlapping direct venue feeds. Review-only. Existing coverageTargetIds identify original gap priorities, not an admission allowlist.",
       "url": "https://mammothnw.com/events/",
       "baseUrl": "https://mammothnw.com",
       "venue": null,
@@ -607,7 +609,8 @@
         "hawthorne-lounge",
         "high-limit-room"
       ],
-      "enabledReason": "Verified 2026-11-03 Pacific by live read-only GitHub Actions 41767633123: 6/6 valid dated, room-specific original Mammoth listings, 0 holds. Scope strictly two currently missing venue feeds; 39 Hawthorne main and 20 Roseland event pages intentionally not imported."
+      "enabledReason": "Prior live probe 41767633123 verified two original gap rooms. December 10 expansion to all verified Portland rooms is pending fresh live validation.",
+      "locationPolicy": "event-specific-portland"
     },
     {
       "id": "the-1905",
@@ -695,8 +698,9 @@
       "venue": null,
       "type": "original-organizer",
       "adapter": "a-beat-happening-squarespace",
-      "reason": "First-party dated Squarespace events, checked individually with original start/end timestamps and reviewed Portland location. New or remote venues remain explicit holds. Historic monthly programming does not generate future dates; empty upcoming dates are not failures. Pilot review-only pending runner confirmation of public JSON schema.",
-      "enabledReason": "Organizer publishes individually dated original public events with event-specific venue and local music programming; intake requires original JSON response validation and review."
+      "reason": "First-party dated Squarespace events, checked individually with original start/end timestamps and verified Portland location. New Portland venues with explicit city/state are eligible; ambiguous/remote locations remain holds. Review-only.",
+      "enabledReason": "Organizer publishes individually dated original public events with event-specific venue and local music programming; intake requires original JSON response validation and review.",
+      "locationPolicy": "event-specific-portland"
     },
     {
       "id": "atlantis-lounge",

@@ -4,6 +4,7 @@
  * Events are independently dated organizer announcements, never generated
  * from monthly programming or third-party social calendar estimates.
  */
+const {resolve:resolveLocation}=require("./venue-location");
 const SOURCE="https://abeathappening.org/events?format=json";
 const ORIGIN="https://abeathappening.org";
 const MAX_BYTES=2500000;
@@ -40,19 +41,21 @@ function record(raw){
  const loc=raw.location||{};
  const place=clean(loc.addressTitle||loc.name,140).replace(/[’‘]/g,"'");
  const street=clean(loc.addressLine1||loc.streetAddress,180);
- // The original ABH October 2026 calendar supplies this venue and address.
- // Different original venues must be reviewed before being mapped to Portland.
- if(!/^l'atelier yaffe$/i.test(place)||!/\b111\b.*\bmartin luther king\b/i.test(street))
-  return fail("New or unverified organizer venue/location; check city, street and original event page");
+ // Preserve the already verified venue; accept new venues when the source
+ // explicitly identifies Portland, Oregon. Unknown location stays a hold.
+ const city=loc.addressLocality||loc.city,state=loc.addressRegion||loc.state;
+ if((city&&String(city).toLowerCase().trim()!=="portland")||(state&&!/^(?:OR|Oregon)$/i.test(String(state).trim())))return fail("Organizer explicitly identifies a location outside Portland, Oregon");
+ const known=/^l'atelier yaffe$/i.test(place)&&/\b111\b.*\bmartin luther king\b/i.test(street);
+ if(/^l'atelier yaffe$/i.test(place)&&!known&&street)return fail("Original venue street conflicts with verified L'Atelier Yaffe location");
+ const verified=known?{venue:"L'Atelier Yaffe",address:"111 NE Martin Luther King Jr Blvd, Portland, OR 97232",neighborhood:"Central Eastside"}:resolveLocation({name:place,street,city:loc.addressLocality||loc.city,state:loc.addressRegion||loc.state,postalCode:loc.postalCode});
+ if(!verified)return {...fail("Organizer venue location not verified inside Portland; check original city/state and address"),venue:place};
  const detail=clean(raw.excerpt||raw.body,600);
  const explicitMusic=/\b(?:hip[\s-]?hop|rap(?:pers?|ping)?|r\s*&\s*b|beatmakers?|producer\s+(?:and|&)\s+DJ|DJ\s+(?:and|&)\s+producer|DJ\s+sets?|live\s+music|live\s+beats?|concert|music\s+showcase)\b/i.test(
    [title,clean(raw.body,1800),detail].join(" "));
  const sourceTags=[...(Array.isArray(raw.categories)?raw.categories:[]),
   ...(Array.isArray(raw.tags)?raw.tags:[])].filter(v=>typeof v==="string").map(x=>clean(x,70)).slice(0,10);
  const hints=(detail.match(/\b(?:hip[\s-]?hop|r\s*&\s*b|rnb|neo[\s-]?soul|rap|funk|jazz)\b/gi)||[]).slice(0,5);
- return {title,fullUrl:url,venue:"L'Atelier Yaffe",
-  address:"111 NE Martin Luther King Jr Blvd, Portland, OR 97232",
-  neighborhood:"Central Eastside",startDate:start,sourceEventId:String(raw.id||""),
+ return {title,fullUrl:url,...verified,startDate:start,sourceEventId:String(raw.id||""),
   sourceVerifiedMusic:explicitMusic,tags:[...new Set([...sourceTags,...hints])],
   description:"Original A Beat Happening event details: "+detail,
   timeEvidence:"Original organizer calendar specifies an individual dated event clock; doors versus performance start is not independently confirmed."};

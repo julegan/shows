@@ -6,6 +6,7 @@
  * Never delete/cancel a listed event based on absence from a snapshot.
  */
 const {time24,wallToPacific}=require("./priority-importers");
+const {resolve:resolveLocation}=require("./venue-location");
 const ENDPOINT="https://api.treetix.com/events.json";
 const MAX_BYTES=8*1024*1024;
 const providerCalendar=/^[a-z][a-z0-9_-]{0,80}$/;
@@ -13,7 +14,7 @@ const originalSources=require("../discovery/sources.json").sources;
 const venueRegistry=require("../discovery/venues.json").venues;
 const knownVenues=new Map();
 // Only sources whose Portland venue location and registry identity have been
-// independently curated can stage promoter bills. New provider venues hold.
+// independently curated supply canonical names/address metadata. New promoter venues may use original city/state evidence.
 for(const src of originalSources){
   if(!src.venue||!src.address||!src.neighborhood||src.type==="promoter")continue;
   // Older source records sometimes omit venueRegistryId. Require an exact
@@ -78,7 +79,7 @@ function parse(payload,source){
     }
     const verified=calendar==="highwatermark"&&venue===source.venue?
       {venue:source.venue,address:source.address,neighborhood:source.neighborhood}:
-      source.type==="promoter"?verifiedVenue(venue):null;
+      source.type==="promoter"?(verifiedVenue(venue)||resolveLocation({name:venue,city:entry.city,state:entry.state_abbr})):null;
     if(!verified){
       rows.push({...base,hold:"Unsupported or mismatched original Portland venue; verify manually"});continue;
     }
@@ -94,6 +95,7 @@ function parse(payload,source){
     const sourceArtworkUrl=artworkEvidence(entry.image_url,calendar);
     rows.push({
       title,fullUrl:identity.url,venue:verified.venue,address:verified.address,neighborhood:verified.neighborhood,startDate,
+      ...(verified.venueLocationEvidence?{venueLocationEvidence:verified.venueLocationEvidence}:{}),
       timeEvidence:"TreeTix published an event start clock; doors versus performance time still requires confirmation.",
       ...(sourceArtworkUrl?{sourceArtworkUrl}:{}),
       originalEventId:identity.id,originalCalendar:calendar,
