@@ -3,7 +3,7 @@
 // No discovery.sourceId or trust flag: these can never enter the trusted lane.
 const fs=require("node:fs");
 const {parseFile,localDay}=require("./discover-events");
-const batch="2026-12-10-coffin-primary-ticket-review";
+const batch="2026-12-10-coffin-primary-ticket-review"; // Historical batch ID retained for continuity; includes other verified venues.
 const make=({id,title,date,time,styles,basis,artistUrls,url,secondary,description,flyer,statusReview,price})=>({
  id,title,subtitle:"Original ticket listing · editorial review",category:"Music",tags:["Live music","21+"],
  musicStyles:styles,musicStyleEvidence:{basis,urls:artistUrls},eventFormat:"live",startTimeKind:"show",
@@ -40,9 +40,70 @@ const candidates=[
  url:"https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",secondary:"https://hitpdx.com/venue/coffin-club",
  flyer:"https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_58931e292839bfd24641cba8d55567f47b2ecefb61096e328b12da7682df787a.jpg",
  statusReview:"Showtime discrepancy: original flyer says 8:30 PM; ticket page says 9 PM. Confirm with venue.",
- description:"Altar De Fey and Deathcharge with DJs. Both original sources list 8 PM doors; ticket page lists 9 PM show while flyer lists 8:30 PM. Online tickets sold out at December 10 recheck; confirm current status and showtime with venue."})
+ description:"Altar De Fey and Deathcharge with DJs. Both original sources list 8 PM doors; ticket page lists 9 PM show while flyer lists 8:30 PM. Online tickets sold out at December 10 recheck; confirm current status and showtime with venue."}),
+ {
+  "id": "azoth-neon-wasteland-2026-12-12",
+  "title": "Neon Wasteland: Blacklight Madmax",
+  "subtitle": "Organizer-submitted event · editorial review",
+  "category": "Music",
+  "tags": [
+    "Live music",
+    "21+"
+  ],
+  "musicStyles": [
+    "Metal"
+  ],
+  "musicStyleEvidence": {
+    "basis": "These Cursed Hands' own Bandcamp bio identifies metalcore, deathcore and melodic death metal; organizer names four acts. Other genres not independently confirmed.",
+    "urls": [
+      "https://thesecursedhands.bandcamp.com/"
+    ]
+  },
+  "eventFormat": "live",
+  "startTimeKind": "doors",
+  "startsAt": "2026-12-12T20:00:00-08:00",
+  "doorsAt": "2026-12-12T20:00:00-08:00",
+  "endsAt": null,
+  "venue": "Azoth Space",
+  "address": "8654 NE Sandy Blvd, Portland, OR 97220",
+  "neighborhood": "Northeast Portland",
+  "price": "$20 at door",
+  "free": false,
+  "age": "21+",
+  "description": "Color and Sound presents live music by Grumble and the Ghost, The Eyes See You, Thrash Course and These Cursed Hands, plus visual art and performance. Doors 8 PM; confirm current showtime and admission with organizer.",
+  "source": "Color and Sound · organizer submission on Travel Portland",
+  "url": "https://www.travelportland.com/event/6b04271413e5df14b438e16d/",
+  "icon": "♫",
+  "sourceCheckedAt": "2026-12-10",
+  "verificationMethod": "Organizer-submitted Travel Portland listing confirms date, venue, address and roster; age and door price corroborated by dated show listing. Artist self-description confirms metal. No artwork copied.",
+  "sourceCategories": [],
+  "sources": [
+    {
+      "name": "Color and Sound · organizer-submitted event",
+      "url": "https://www.travelportland.com/event/6b04271413e5df14b438e16d/",
+      "kind": "organizer",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "These Cursed Hands artist profile",
+      "url": "https://thesecursedhands.bandcamp.com/",
+      "kind": "artist",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "Dated local show listing",
+      "url": "https://pc-pdx.com/show-detail/138901",
+      "kind": "supporting-reference",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    }
+  ],
+  "addedIn": "2026-12-10-coffin-primary-ticket-review"
+}
 ];
-const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"");
+const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"").replace(/^azoth(?: space)?$/,"azoth");
 function stage(input,today,baseline=input){
  const p=parseFile(input),accepted=[],held=[];
  for(const e of candidates){
@@ -73,7 +134,7 @@ if(require.main===module){
  if(!baselineFile)throw Error("Explicit approved baseline file required");
  const result=stage(fs.readFileSync(file,"utf8"),localDay(new Date()),fs.readFileSync(baselineFile,"utf8"));
  if(result.accepted.length)fs.writeFileSync(file,result.output);
- const lines=["","## Explicit editorial-only import candidates","",...result.accepted.map(e=>"- Proposed: "+e.title+" — "+e.url+" (original ticket rechecked Dec 10; artwork rights pending; check current availability)"),...result.held.map(e=>"- Not added: "+e.id+" — "+e.reason),""];
+ const lines=["","## Explicit editorial-only import candidates","",...result.accepted.map(e=>"- Proposed: "+e.title+" — "+e.url+" (source reviewed Dec 10; check current availability and any artwork rights)"),...result.held.map(e=>"- Not added: "+e.id+" — "+e.reason),""];
  fs.appendFileSync(report,lines.join("\n"));
  console.log("REVIEW-ONLY ADDITIONS: "+JSON.stringify({accepted:result.accepted.map(e=>e.id),held:result.held}));
 }
