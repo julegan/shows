@@ -1,10 +1,9 @@
 "use strict";
 /* Mammoth Northwest is a regional multi-venue promoter, NOT a venue.
- * This deliberately narrow source closes two uncovered Portland rooms only:
- * Hawthorne Theatre Lounge and High Limit Room. Larger Hawthorne Theatre
- * and Roseland already have direct primary feeds and are not duplicated here.
+ * Discover all explicit Portland event permalinks; reconcile overlaps with direct venue sources.
  */
 const {wallToPacific,time24,eventArtworkFromHtml}=require("./priority-importers");
+const {resolve:resolveLocation}=require("./venue-location");
 const BASE="https://mammothnw.com";
 const CALENDAR=BASE+"/events/";
 const ROOMS={
@@ -32,7 +31,7 @@ function safeUrl(raw){
   const u=new URL(String(raw||"").replace(/&amp;/g,"&"),BASE);
   if(u.protocol!=="https:"||!["mammothnw.com","www.mammothnw.com"].includes(u.hostname)||u.username||u.password||u.port||u.search||u.hash)return null;
   const m=/^\/event\/([a-z0-9][a-z0-9-]*)\/([a-z0-9-]+)\/portland-oregon\/?$/i.exec(u.pathname);
-  if(!m||!ROOMS[m[2]])return null;
+  if(!m)return null;
   return u.href;
  }catch(_){return null;}
 }
@@ -41,12 +40,12 @@ function links(html){
  for(const m of String(html).matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>/gi)){
   const url=safeUrl(m[1]);if(url)found.add(url);
  }
- if(found.size>30)throw Error("Mammoth room links unexpectedly exceed bounded review window");
+ if(found.size>110)throw Error("Mammoth Portland roster exceeds bounded review window; report partial coverage and review pagination");
  return [...found];
 }
 function detail(html,url){
  const official=safeUrl(url);
- if(!official)return {hold:"Not a verified promoter permalink for a supported Portland room",url};
+ if(!official)return {hold:"Not a verified original Portland promoter permalink",url};
  const roomId=new URL(official).pathname.split("/")[3],room=ROOMS[roomId];
  const page=String(html||"");
  const h1=/<h1\b[^>]*>([\s\S]*?)<\/h1>/i.exec(page);
@@ -64,16 +63,28 @@ function detail(html,url){
  const startDate=wallToPacific(year,month,day,clock);
  if(!startDate)return {hold:"Original showtime is invalid or has an ambiguous Pacific clock",title,url:official};
  const after=visible.slice(d.index+d[0].length,d.index+d[0].length+120);
- if(!room.label.test(after))return {hold:"Mammoth detail venue is not the URL's precise Portland room",title,url:official};
+ const slug=x=>String(x||"").toLowerCase().replace(/[’']/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+ // Require the room name in the original page immediately after the full dated clock.
+ // For an unfamiliar room, use a matching original visible HTML element, not a guessed slug label.
+ const fragments=[...page.matchAll(/<(?:p|a|div|span|h[2-6])\b[^>]*>([^<>]{1,160})<\/(?:p|a|div|span|h[2-6])>/gi)].map(m=>clean(m[1]));
+ const originalName=fragments.find(n=>slug(n)===roomId&&after.trim().startsWith(n));
+ let location;
+ if(room){
+  if(!room.label.test(after))return {hold:"Mammoth detail venue is not the URL's precise Portland room",title,url:official};
+  location={venue:room.venue,address:room.address,neighborhood:room.neighborhood};
+ }else{
+  if(!originalName)return {hold:"Mammoth original room label does not match Portland permalink; verify",title,url:official,date:startDate.slice(0,10)};
+  location=resolveLocation({name:originalName,city:"Portland",state:"OR"});
+  if(!location)return {hold:"Original Portland room identity ambiguous",title,url:official};
+ }
  const show=/\bShow\s*:\s*(\d{1,2}(?::\d{2})?\s*[ap]m)\b/i.exec(visible.slice(0,d.index));
  if(!show||time24(show[1])!==clock)return {hold:"Promoter showtime label missing or conflicts with full-year detail timestamp",title,url:official};
  if(/\b(?:cancelled|canceled|postponed|rescheduled|moved to)\b/i.test(visible.slice(0,d.index)))
    return {hold:"Promoter indicates status change in event header",title,url:official};
  const artwork=eventArtworkFromHtml(page,official,title);
- return {title,fullUrl:official,startDate,venue:room.venue,address:room.address,
-  neighborhood:room.neighborhood,
+ return {title,fullUrl:official,startDate,...location,
   timeEvidence:"Mammoth original promoter detail independently confirms weekday, full date/year, room, and Show clock; Doors is not used as start time",
-  description:"First-party Mammoth Northwest promoter listing for "+room.venue+". Verify status and event format before publication.",
+  description:"First-party Mammoth Northwest promoter listing for "+location.venue+". Verify status and event format before publication.",
   ...(artwork?{artwork}:{})
  };
 }
@@ -87,7 +98,7 @@ async function page(url,fetchFn=fetch){
 async function fetchEvents(fetchFn=fetch){
  const listing=await page(CALENDAR,fetchFn);
  const original=links(listing);
- if(!original.length)throw Error("No supported Portland room details in Mammoth promoter roster");
+ if(!original.length)throw Error("No Portland room details in Mammoth promoter roster");
  const found=[];
  for(let i=0;i<original.length;i+=3){
   const group=await Promise.all(original.slice(i,i+3).map(async u=>{
