@@ -9,7 +9,7 @@ Help people discover something worth attending in their local music and independ
 ## Principles
 
 - **Coverage is a continuing responsibility.** Venues, promoters, publishing channels and communities change; discover new sources, detect degradation, repair integrations and retire obsolete sources with evidence. A successful fetch is not proof of complete coverage.
-- **Collect first, classify second.** Include eligible source-listed events even when metadata is incomplete. Research every music event for evidence-supported genre tags and every non-music event for specific activity tags. Unknowns remain visible in the default feed; do not invent classifications.
+- **Coverage and classification together.** Reconcile original source rosters and accurately classify their events in the same date-prioritized workstream; follow the rolling priority windows in [ROADMAP.md](ROADMAP.md). Include eligible source-listed events even when metadata is incomplete. Research every music event for evidence-supported genre tags and every non-music event for specific activity tags. Unknowns remain visible in the default feed; do not invent classifications.
 - **Local discovery, inclusive default.** Make it easy to browse by date, venue, genre or activity without prescribing individual taste. Venue preferences are a research opportunity, not a requirement or reason to suppress venues globally.
 - **Evidence before convenience.** Prioritize relevant scenes and original sources even when a source is difficult to integrate. Preserve provenance, identity, uncertainty and artwork rights; respect access restrictions.
 - **Accessible, account-free, useful.** Maintain accessible controls, mobile and desktop usability, and calendar sharing/export. Avoid user accounts, attendance/social features and intentional collection of personal information. Keep personal preferences on-device if approved.
@@ -27,13 +27,13 @@ Measure within a defined region and future date window; report denominators and 
 | Measure | Definition / direction |
 | --- | --- |
 | Classification | Eligible upcoming events with a specific interest tag; target 100%. Track confirmed music with at least one evidenced genre separately; target 100%. Track unresolved event types and known music without genre. |
-| Source coverage | Verified dated listings against original source rosters where measurable; report uncovered venues, gaps and holds, not merely number of adapters. |
+| Source coverage | Verified eligible dated listings against independently established original source rosters; target 100% capture. Report uncovered venues, gaps, holds and unknown denominators, not merely number of adapters. |
 | Freshness | Time between verifiable source announcement/change and discovery or approved publication, where source timestamps exist. |
 | Resilience | Time to detect changed or failing sources and recover or establish replacements; track silent/empty responses and unresolved anomalies. |
 | Maintenance cost | Manual research, review and repair effort per region and per run; seek fewer routine interventions without reducing integrity. |
 | Usability | People can find events by relevant interests and venue, reach the original source, and export dates; test accessibility and collect real feedback. |
 
-Only classification has an explicit numeric target at present. Other measures are proposed operational metrics; establish baselines before setting thresholds. See [ROADMAP.md](ROADMAP.md) for priorities and [ARCHITECTURE.md](ARCHITECTURE.md) for implementation boundaries.
+Coverage and classification have explicit 100% targets and must be measured together by rolling date window; unresolved discrepancies and unknown source denominators preclude completion. Other measures require baselines before setting numeric thresholds. See [ROADMAP.md](ROADMAP.md) for priorities and [ARCHITECTURE.md](ARCHITECTURE.md) for implementation boundaries.
 
 ## Operational independence and continuous quality
 
