@@ -2,6 +2,116 @@
 (() => {
   "use strict";
   const bills = {
+  "indie-no-softgaze-greyhound-go-support-tba-2026-12-12": {
+    "title": "Softgaze • Greyhound Go • support TBA",
+    "venue": "No Fun",
+    "date": "2026-12-12",
+    "eventUrl": "https://www.nofunportland.com/events/softgaze-tba-tba",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.nofunportland.com/",
+    "basis": "Official No Fun calendar confirms Dec 12 Softgaze and Greyhound Go with music starting at 8 PM. Artist genre not independently confirmed."
+  },
+  "auto-revolution-hall-2026-12-15-205265c2a311": {
+    "title": "Criminal Presents: Don't Worry with Phoebe Judge",
+    "venue": "Revolution Hall",
+    "date": "2026-12-15",
+    "eventUrl": "https://www.etix.com/ticket/p/30185800/criminalpresentsdont-worry-with-phoebe-judge-portland-revolution-hall",
+    "styles": [],
+    "types": [
+      "Talks & tours"
+    ],
+    "url": "https://thisiscriminal.com/live/",
+    "basis": "Criminal's official tour confirms Dec 15 Revolution Hall and describes Phoebe Judge's live personal storytelling show, not a concert."
+  },
+  "auto-mississippi-polaris-2026-12-16-6e4c3fecb758": {
+    "title": "45th Parallel Holiday Variety Show II",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-16",
+    "eventUrl": "https://www.etix.com/ticket/p/66697949/45th-parallel-holiday-variety-show-ii-portland-mississippi-studios",
+    "styles": [
+      "Classical & chamber"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://45thparallelpdx.org/concerts/holiday-variety-show-2026",
+    "basis": "Original ensemble concert listing confirms Dec 16 Mississippi Chamber Music Holiday Variety Show II, with cello sextet, clarinets, vocalists and other guests. Mixed repertoire, not a complete artist genre roster."
+  },
+  "auto-mississippi-polaris-2026-12-17-4ac78a48971d": {
+    "title": "Portland Songwriters Guild: Holiday Hits Vol. 5",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-17",
+    "eventUrl": "https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://portlandsongwritersguild.com/events",
+    "basis": "Original organizer confirms Dec 17 Mississippi Studios and original seasonal music written and performed by Portland artists. Diverse roster/genre not independently confirmed."
+  },
+  "auto-black-water-2026-12-17-dac6bc5e7035": {
+    "title": "SAD GIRL : SOLSTICE DRAG",
+    "venue": "Black Water",
+    "date": "2026-12-17",
+    "eventUrl": "https://bar.blackwaterpdx.com/",
+    "styles": [],
+    "types": [
+      "Drag & burlesque"
+    ],
+    "url": "https://queersocialclub.com/events-portland",
+    "basis": "Dated community event listing names the hosts, original ticket URL https://sugarpill.ticketpill.com/sad-girl-solstice and Dec 17 Black Water drag performances; exact approved venue listing title independently identifies solstice drag."
+  },
+  "auto-alberta-rose-theatre-2027-02-24-b8cb2f325655": {
+    "title": "Science On Tap: A Rockhound’s Guide to Oregon & Washington",
+    "venue": "Alberta Rose Theatre",
+    "date": "2027-02-24",
+    "eventUrl": "https://albertarosetheatre.com/event/science-on-tap-a-rockhounds-guide-to-oregon-washington/alberta-rose-theatre/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Talks & tours"
+    ],
+    "url": "https://www.scienceontaporwa.org/events/",
+    "basis": "Original Science on Tap organizer's event archive confirms the exact topic, date and Alberta Rose Theatre location as an educational presentation."
+  },
+  "auto-alberta-rose-theatre-2027-03-24-117877ab6b92": {
+    "title": "Science On Tap: Meet the Bees in Your Garden",
+    "venue": "Alberta Rose Theatre",
+    "date": "2027-03-24",
+    "eventUrl": "https://albertarosetheatre.com/event/science-on-tap-meet-the-bees-in-your-garden/alberta-rose-theatre/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Talks & tours"
+    ],
+    "url": "https://www.scienceontaporwa.org/events/",
+    "basis": "Original Science on Tap organizer's event archive confirms the exact topic, date and Alberta Rose Theatre location as an educational presentation."
+  },
+  "auto-alberta-rose-theatre-2027-06-09-8c498506f838": {
+    "title": "Science On Tap – A Sea of Wealth: The Blue Economy & the Future of the Ocean",
+    "venue": "Alberta Rose Theatre",
+    "date": "2027-06-09",
+    "eventUrl": "https://albertarosetheatre.com/event/science-on-tap-a-sea-of-wealth-the-blue-economy-the-future-of-the-ocean/alberta-rose-theatre/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Talks & tours"
+    ],
+    "url": "https://www.scienceontaporwa.org/events/",
+    "basis": "Original Science on Tap organizer's event archive confirms the exact topic, date and Alberta Rose Theatre location as an educational presentation."
+  },
+  "auto-alberta-rose-theatre-2027-09-29-af2a6dca752d": {
+    "title": "Science On Tap – Cloudy with a Chance of Starships: Odds of Life in the Cosmos",
+    "venue": "Alberta Rose Theatre",
+    "date": "2027-09-29",
+    "eventUrl": "https://albertarosetheatre.com/event/science-on-tap-cloudy-with-a-chance-of-starships-odds-of-life-in-the-cosmos/alberta-rose-theatre/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Talks & tours"
+    ],
+    "url": "https://www.scienceontaporwa.org/events/",
+    "basis": "Original Science on Tap organizer's event archive confirms the exact topic, date and Alberta Rose Theatre location as an educational presentation."
+  },
   "auto-nova-pdx-2026-12-11-514802050a77": {
     "title": "CHUNK",
     "venue": "Nova PDX",
@@ -1318,6 +1428,87 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "ac-sapphire": {
+    "name": "AC Sapphire",
+    "styles": [
+      "Folk & bluegrass",
+      "Rock",
+      "Singer-songwriter"
+    ],
+    "url": "https://www.acsapphiremusic.com/bio",
+    "basis": "Artist biography explicitly describes folk-rock and singer-songwriter work. Exact approved original OpenDate lineup names AC Sapphire; provider recheck unavailable, so no new status or other performer claims."
+  },
+  "donna-jones-pdx": {
+    "name": "Donna Jones",
+    "styles": [
+      "Jazz",
+      "Blues",
+      "R&B & soul"
+    ],
+    "url": "https://www.donnajonesmusic.com/",
+    "basis": "Portland artist describes jazz, blues and soul repertoire; own show calendar confirms HOLLA-DAY SHOW at Alberta Street Pub, and original venue confirms Sunday Dec 13."
+  },
+  "cruise-control-pdx": {
+    "name": "Cruise Control",
+    "styles": [
+      "Country",
+      "Rock",
+      "Pop"
+    ],
+    "url": "https://503cruisecontrol.bandcamp.com/track/time-is-an-angel?action=download",
+    "basis": "Portland band's own release explicitly tags country rock, power pop, rock and roll. Exact original approved OpenDate bill names Cruise Control. Direct provider recheck unavailable."
+  },
+  "swervedriver-oxford": {
+    "name": "Swervedriver",
+    "styles": [
+      "Rock",
+      "Indie & alternative"
+    ],
+    "url": "https://swervedriver.bandcamp.com/community",
+    "basis": "Band's official release community tags rock and shoegaze; original venue roster confirms sold-out Dec 15 Raise anniversary show."
+  },
+  "sister-species-minneapolis": {
+    "name": "Sister Species",
+    "styles": [
+      "Pop"
+    ],
+    "url": "https://sisterspecies.bandcamp.com/music",
+    "basis": "Official artist biography identifies Minneapolis chamber-pop septet; exact approved OpenDate lineup identifies Sister Species (MPLS). Direct provider recheck unavailable."
+  },
+  "lucky-star-pdx": {
+    "name": "Lucky Star",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.holocene.org/event/lucky-star-album-release-show-grolixes-big-top-21/holocene/portland/",
+    "basis": "Original venue identifies Portland rock band Lucky Star and exact Dec 16 album release with Grolixes and Big Top."
+  },
+  "honey-revenge-la": {
+    "name": "Honey Revenge",
+    "styles": [
+      "Pop",
+      "Rock"
+    ],
+    "url": "https://thrillerrecords.com/pages/honey-revenge",
+    "basis": "Original label identifies Los Angeles pop-rock duo; Roseland's original Dec 17 rescheduled event confirms Honey Revenge, Dead Poet Society, HUNNY and BROADSIDE."
+  },
+  "eelke-kleijn": {
+    "name": "Eelke Kleijn",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.armadamusicpublishing.com/roster/eelke-kleijn",
+    "basis": "Artist's publisher identifies electronic producer/composer; original authorized ticketing listing confirms Dec 17 Hawthorne Theatre."
+  },
+  "water-shrews-pdx": {
+    "name": "Water Shrews",
+    "styles": [
+      "Folk & bluegrass",
+      "Noise & experimental"
+    ],
+    "url": "https://budtapes.bandcamp.com/album/floating-restless-clouds",
+    "basis": "Original label release explicitly describes Portland improvisation group playing free folk and drone; exact approved OpenDate bill names Water Shrews. Direct provider recheck unavailable."
+  },
   "quickly-quickly-pdx": {
     "name": "Quickly Quickly",
     "styles": [
@@ -2257,6 +2448,121 @@
   }
 };
   const artistBills = {
+  "auto-turn-turn-turn-2026-12-13-a1e96d89384c": {
+    "title": "Love Hiss (duo) + AC Sapphire + Elizabeth Veneble",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-13",
+    "url": "https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-veneble-december-13-2026-805028",
+    "artists": [
+      "ac-sapphire"
+    ],
+    "remaining": [
+      "Love Hiss (duo)",
+      "Elizabeth Veneble"
+    ]
+  },
+  "auto-alberta-street-pub-2026-12-13-041e2eef3560": {
+    "title": "Donna Jones - HOLLA-DAY SHOW",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-13",
+    "url": "https://www.albertastreetpub.com/music/2026/12/13/donna-jones-holla-day-show",
+    "artists": [
+      "donna-jones-pdx"
+    ],
+    "remaining": []
+  },
+  "auto-turn-turn-turn-2026-12-14-4660fa89135f": {
+    "title": "Cruise Control + Nighttime (LA) + Strange Pilgrim + DJ Jeffrey Silverstein",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-14",
+    "url": "https://app.opendate.io/e/cruise-control-nighttime-la-strange-pilgrim-dj-jeffrey-silverstein-december-14-2026-799010",
+    "artists": [
+      "cruise-control-pdx"
+    ],
+    "remaining": [
+      "Nighttime (LA)",
+      "Strange Pilgrim",
+      "DJ Jeffrey Silverstein"
+    ]
+  },
+  "auto-mississippi-polaris-2026-12-15-61eacd1cfe9c": {
+    "title": "SOLD OUT: Swervedriver raise at 35",
+    "venue": "Mississippi Studios",
+    "date": "2026-12-15",
+    "url": "https://www.etix.com/ticket/p/74993592/sold-outswervedriver-raise-at-35-portland-mississippi-studios",
+    "artists": [
+      "swervedriver-oxford"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-turn-turn-turn-2026-12-16-9da3fd567d3b": {
+    "title": "Hazel Ra + Sister Species (MPLS) + Marty Badov & Bailey Diemer",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-16",
+    "url": "https://app.opendate.io/e/hazel-ra-sister-species-mpls-marty-badov-bailey-diemer-december-16-2026-802071",
+    "artists": [
+      "sister-species-minneapolis"
+    ],
+    "remaining": [
+      "Hazel Ra",
+      "Marty Badov & Bailey Diemer"
+    ]
+  },
+  "auto-holocene-2026-12-16-ff9ebb4ec10d": {
+    "title": "Lucky Star (album release show) // Grolixes // Big Top",
+    "venue": "Holocene",
+    "date": "2026-12-16",
+    "url": "https://www.holocene.org/events/2026-12-16-lucky-star-album-release-show-grolixes-big-top",
+    "artists": [
+      "lucky-star-pdx"
+    ],
+    "remaining": [
+      "Grolixes",
+      "Big Top"
+    ]
+  },
+  "auto-roseland-2026-12-17-5f4f54b8c2c5": {
+    "title": "Honey Revenge x Dead Poet Society",
+    "venue": "Roseland Theater",
+    "date": "2026-12-17",
+    "url": "https://roselandpdx.com/event/honey-revenge-x-dead-poet-society/roseland-theater/portland-oregon/",
+    "artists": [
+      "honey-revenge-la"
+    ],
+    "remaining": [
+      "Dead Poet Society",
+      "HUNNY",
+      "BROADSIDE"
+    ]
+  },
+  "auto-hawthorne-theatre-2026-12-17-75f6b2d7f7e1": {
+    "title": "Eelke Kleijn",
+    "venue": "Hawthorne Theatre",
+    "date": "2026-12-17",
+    "url": "https://hawthornetheatre.com/event/eelke-kleijn/hawthorne-theatre/portland-oregon/",
+    "artists": [
+      "eelke-kleijn"
+    ],
+    "remaining": [
+      "Supporting lineup not independently confirmed"
+    ]
+  },
+  "auto-turn-turn-turn-2026-12-17-9f3a77662648": {
+    "title": "Water Shrews + V. Vecker (Fla) + Tom Scully (Sea) + PatrickMcCauley",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-17",
+    "url": "https://app.opendate.io/e/water-shrews-v-vecker-fla-tom-scully-sea-patrickmccauley-december-17-2026-806010",
+    "artists": [
+      "water-shrews-pdx"
+    ],
+    "remaining": [
+      "V. Vecker",
+      "Tom Scully",
+      "Patrick McCauley"
+    ]
+  },
   "auto-turn-turn-turn-2026-12-11-e49d423e372e": {
     "title": "Quickly Quickly + Swinging + Slipper Elm",
     "venue": "Turn! Turn! Turn!",
