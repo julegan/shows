@@ -1052,3 +1052,30 @@ assert.equal(dateFirstCoverage.withInterest,7);assert.equal(dateFirstCoverage.wi
 const dateFirstFull=metrics(coverage(approvedDougSnapshot,'2026-12-10'),'2026-12-10');
 const dateFirstWeek=metrics(coverage(approvedDougSnapshot,'2026-12-10','2026-12-16'),'2026-12-10');
 console.log('Date-first delivery observation '+JSON.stringify({through:'2026-12-16',week:{listings:dateFirstWeek.listings,withInterest:dateFirstWeek.withInterest,missingInterest:dateFirstWeek.missingInterest,confirmedMusic:dateFirstWeek.confirmedMusic,withStyle:dateFirstWeek.withStyle,missingMusicGenre:dateFirstWeek.missingMusicGenre},full:{listings:dateFirstFull.listings,withInterest:dateFirstFull.withInterest,missingInterest:dateFirstFull.missingInterest,confirmedMusic:dateFirstFull.confirmedMusic,withStyle:dateFirstFull.withStyle,missingMusicGenre:dateFirstFull.missingMusicGenre}}));
+
+// One queue row per exact occurrence, retaining both gap memberships.
+const {researchQueue,queueReport}=require('../scripts/report-tag-coverage');
+const queueFixtures=[
+ occurrence('late','2026-12-11',{musicStyles:[],startTimeKind:'show',startsAt:'2026-12-11T18:00:00-08:00'}),
+ occurrence('unknown','2026-12-10',{category:'Unclassified',musicStyles:[],startsAt:'2026-12-10T00:00:00-08:00',startTimeKind:'unknown'}),
+ occurrence('both','2026-12-10',{musicStyles:[],startTimeKind:'show',startsAt:'2026-12-10T19:00:00-08:00'}),
+ occurrence('genre-only','2026-12-10',{musicStyles:[],eventFormat:'dj',startTimeKind:'show',startsAt:'2026-12-10T17:00:00-08:00'}),
+ occurrence('expired','2026-12-09',{musicStyles:[]}),
+ occurrence('resolved','2026-12-10'),
+ occurrence('after-week','2026-12-18',{musicStyles:[]})
+];
+const queued=queueReport(queueFixtures,'2026-12-10');
+assert.deepEqual(queued.queue.map(e=>e.id),['genre-only','both','unknown','late','after-week']);
+assert.equal(queued.queue[0].missingMusicGenre,true);
+assert.equal(queued.queue[0].missingInterest,false);
+assert.equal(queued.queue[1].missingMusicGenre,true);
+assert.equal(queued.queue[1].missingInterest,true);
+assert.equal(queued.queue[2].missingMusicGenre,false);
+assert.equal(queued.queue[2].missingInterest,true);
+assert.equal(queued.nearThrough,'2026-12-17');
+assert.equal(queued.near.listings,5);
+assert.equal(queued.full.listings,6);
+assert.equal(queued.full.missingMusicGenre,4);
+assert.equal(queued.full.missingInterest,4);
+assert.equal(researchQueue(coverage([],day)).length,0);
+console.log('Date-first queue preserves overlapping gaps, exact dates, known clocks and rolling horizon');
