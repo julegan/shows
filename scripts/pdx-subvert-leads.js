@@ -126,6 +126,7 @@ function highLimitWorklist(records,events,today){
  }).sort((a,b)=>a.date.localeCompare(b.date)||a.id.localeCompare(b.id));
 }
 function highLimitLines(rows){
+ if(rows===null)return ["","## High Limit Room — source reconciliation unavailable","","Approved snapshot could not be parsed; no coverage assertion."];
  const lines=["","## High Limit Room — integrated date-first lead queue","","Scene-source leads are not the venue roster. No coverage denominator or new approved event is inferred. All rows require first-party date/venue, current status, lineup and classification verification.","","| Priority | Date | Bill | Reconciliation |","| --- | --- | --- | --- |"];
  for(const e of rows)lines.push("| "+clean(e.priority)+" | "+clean(e.date)+" | "+clean((e.bands||[]).join(" / "))+" | "+clean(e.disposition)+(e.hold?"; "+clean(e.hold):"")+(e.flyerReference?"; [source flyer (rights unknown)]("+e.flyerReference+")":"")+" |");
  if(!rows.length)lines.push("No dated High Limit Room leads in this scene-source response; actual venue coverage remains unknown.");
@@ -168,12 +169,12 @@ async function fetchLeads({request=fetch,now=new Date()}={}){
 }
 async function main(){
  let result=null,error=null;try{result=await fetchLeads();}catch(e){error=e?.message||String(e);}
- let matches=[],highLimit=[];
+ let matches=[],highLimit=null;
  if(result){
   try{
    const text=fs.readFileSync(path.join(__dirname,"../events.js"),"utf8");
    const eventsMatch=text.match(/window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/);
-   if(eventsMatch){const events=JSON.parse(eventsMatch[1]);matches=matchBlackWaterFlyers(result.records,events);const today=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());highLimit=highLimitWorklist(result.records,events,today);}
+   if(eventsMatch){const events=JSON.parse(eventsMatch[1]);matches=matchBlackWaterFlyers(result.records,events);const parts=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));const today=parts.year+"-"+parts.month+"-"+parts.day;highLimit=highLimitWorklist(result.records,events,today);}
   }catch(e){console.warn("Black Water flyer match review unavailable: "+String(e.message||e));}
  }
  fs.writeFileSync(REPORT,report(result,error,matches,highLimit));
