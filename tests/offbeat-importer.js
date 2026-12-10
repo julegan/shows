@@ -13,6 +13,14 @@ const page=(changes={},body='The Off Beat 8440 N Interstate Ave 6:30 Doors 7:00 
 const parsed=a.parseDetail(page(),item);assert(!parsed.hold);assert(parsed.sourceVerifiedMusic);assert(parsed.artwork);assert.equal(parsed.artwork.usageApproved,null);
 assert.equal(a.eventUrl(url+'/'),url);assert.equal(a.eventUrl(url+'?token=oops'),null);assert.equal(a.eventUrl(url.replace('calendar.friendsofnoise.org','evil.invalid')),null);
 assert(a.parseRoster(roster.replace('Venue: The Off Beat','Venue: Another Room'))[0].hold);
+const highLimitLead=a.parseRoster(roster.replace('Venue: The Off Beat','Venue: High Limit Room'))[0];
+assert.equal(highLimitLead.venue,'High Limit Room');
+assert.equal(highLimitLead.date,'2026-10-30');
+assert.equal(highLimitLead.url,url);
+assert.match(highLimitLead.hold,/Cross-venue/);
+assert.equal(highLimitLead.startDate,undefined,'Cross-venue lead must not enter the Off Beat importer');
+assert(a.parseRoster(roster.replace('Venue: The Off Beat Organized By:','Venue: High Limit Room'))[0].hold);
+
 assert(a.parseRoster(roster.replace('-07:00','-08:00'))[0].hold,'Wrong DST offset held');
 assert(a.parseRoster(roster+card)[1].hold,'Duplicate provider ID held');
 assert(a.validStart('2026-11-06T19:30:00-08:00'));assert(a.validStart('2027-03-26T18:30:00-07:00'));
