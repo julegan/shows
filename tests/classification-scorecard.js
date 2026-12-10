@@ -1831,3 +1831,48 @@ assert.equal(bleakReviewed.eventStatus,undefined);
 assert.equal(bleakReviewFixture.statusReview,undefined);
 for(const patch of [{id:"other"},{title:"Other title"},{venue:"Other venue"},{startsAt:"2027-01-01T18:30:00-08:00"},{url:"https://example.org/updated"},{sourceCheckedAt:"2026-12-10"},{eventStatus:"canceled"}])assert.equal(bleakProgram.prepare([{...bleakReviewFixture,...patch}])[0].statusReview,undefined);
 console.log("Bleakfest uncertainty identity and freshness safeguards passed");
+
+
+// Near-term original-artist evidence recovered in the sixth batch.
+const continuation6=[
+ ["auto-nova-pdx-2026-12-11-514802050a77","CHUNK","Nova PDX","2026-12-11","https://tixr.com/e/214348","Dr. Time",["Electronic & dance"]],
+ ["auto-showdown-2026-12-12-ad2222fdc14e","A Very Tradwife Christmas with Tradwife String Band and Special Guests","The Showdown","2026-12-12","https://www.showdownpdx.com/tm-event/a-very-tradwife-christmas-with-tradwife-string-band-and-special-guests/","Tradwife Stringband",["Folk & bluegrass"]],
+ ["auto-alberta-street-pub-2026-12-14-200c25149c64","Bradley Tucson // Lexie","Alberta Street Pub","2026-12-14","https://www.albertastreetpub.com/music/2026/12/14/bradley-tucson-lexie","Hannah Glavor",["Indie & alternative","Folk & bluegrass","Pop","Singer-songwriter"]],
+ ["auto-nova-pdx-2026-12-12-0e50b09df727","Lumina","Nova PDX","2026-12-12","https://tixr.com/e/208562","Häana",["Electronic & dance"]]
+];
+for(const [id,title,venue,date,url,artist,styles] of continuation6){
+ const e={id,title,venue,startsAt:date+"T20:00:00-08:00",url,category:"Unclassified",tags:[],musicStyles:[]};
+ const p=applyListingTags(e);
+ for(const style of styles)assert(p.musicStyles.includes(style),id+" "+style);
+ // The existing CHUNK program evidence and artist binding can coexist.
+ assert(p.artistGenreEvidence.some(a=>a.name===artist),id+" artist evidence");
+ for(const patch of [{title:"Changed bill"},{venue:"Other venue"},{startsAt:"2027-01-01T20:00:00-08:00"},{url:"https://example.org/changed"}]){
+  assert(!applyListingTags({...e,...patch}).artistGenreEvidence?.some(a=>a.name===artist),id+" identity guard");
+ }
+}
+console.log("Sixth recovery: four exact occurrence bindings with artist genre evidence");
+
+// The compact import stage never changes already approved records or auto-publishes.
+const stagedImport=require("../scripts/stage-reviewed-additions");
+const stageParser=require("../scripts/discover-events").parseFile;
+const stagePlan=require("../scripts/trusted-publication").plan;
+const stageOld={id:"fixture-approved",title:"Existing",venue:"Fixture venue",category:"Music",startsAt:"2026-12-20T20:00:00-08:00",url:"https://example.org/existing"};
+const stageFixture=events=>"window.SHOWS_DATASET = "+JSON.stringify({totalOccurrences:events.length,musicOccurrences:events.filter(e=>e.category==="Music").length,batchId:"fixture",addedOccurrences:events.length,sourceCheckedAt:"2026-12-10",previousBatches:[]})+";\nwindow.SHOWS_EVENTS = "+JSON.stringify(events)+";\n";
+const stageBaseline=stageFixture([stageOld]);
+const staged=stagedImport.stage(stageBaseline,"2026-12-10");
+assert.equal(staged.accepted.length,2);
+const stagedData=stageParser(staged.output);
+assert.equal(stagedData.meta.totalOccurrences,3);
+assert.equal(stagedData.meta.addedOccurrences,2);
+assert.equal(stagedData.meta.musicOccurrences,3);
+assert.deepEqual(stagedData.events.find(e=>e.id===stageOld.id),stageOld);
+assert.equal(stagedImport.stage(staged.output,"2026-12-10").output,staged.output);
+assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").output,stageBaseline);
+const stageConflict=stageFixture([stageOld,{...stageOld,id:"other",venue:"Coffin Club",startsAt:"2026-12-18T22:00:00-08:00"}]);
+assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,1);
+const stagePartition=stagePlan({baseline:stageBaseline,proposed:staged.output,now:new Date("2026-12-10T12:00:00-08:00")});
+assert.equal(stagePartition.trusted.length,0);
+assert.equal(stagePartition.current,stageBaseline);
+assert.equal(stagePartition.pending,staged.output);
+assert(staged.accepted.every(e=>e.musicStyles.includes("Goth & darkwave")&&e.sources.some(s=>s.url===e.url)&&!e.discovery&&!e.trustPublication));
+console.log("Coffin review stage: two candidates, idempotence, date/venue conflict guards and zero trusted publications verified");
