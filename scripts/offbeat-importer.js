@@ -23,7 +23,10 @@ function parseRoster(html){
  const c=m[1],heading=c.match(/<h2\b[^>]*>([\s\S]*?)<\/h2>/)?.[1]||'';
  const a=heading.match(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/);
  const url=a&&eventUrl(a[1]),title=a&&textOf(a[2]),start=c.match(/<time\b[^>]*datetime="([^"]+)"/)?.[1];
- if(!url||!title||title.length>300||!validStart(start)||!/Venue:\s*The Off Beat\s*Organized By:/i.test(textOf(c)))return {hold:'Off Beat card venue, title, URL or Pacific time cannot be verified',title,url};
+ if(!url||!title||title.length>300||!validStart(start))return {hold:'Friends of Noise card title, URL or Pacific time cannot be verified',title,url};
+ const venue=textOf(c).match(/Venue:\s*(.+?)\s*Organized By:/i)?.[1]?.trim();
+ if(!venue)return {hold:'Friends of Noise card venue cannot be verified',title,url,date:start.slice(0,10)};
+ if(!/^The Off Beat$/i.test(venue))return {hold:'Cross-venue Friends of Noise announcement at '+venue.slice(0,100)+' — verify original venue, event details and genre before proposing',title,url,date:start.slice(0,10),venue};
  if(seen.has(url))return {hold:'Duplicate Off Beat event permalink',title,url};seen.add(url);
  return {title,fullUrl:url,startDate:start,venue:VENUE,timeEvidence:'Venue-owned calendar publishes an explicit Pacific starting time; confirm show versus doors on the event detail.',description:'Venue-listed event; format and style require event-specific evidence.'};
  });
