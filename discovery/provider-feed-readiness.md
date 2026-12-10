@@ -51,3 +51,21 @@ High Limit Room's [official general contact](https://highlimitroompdx.com/contac
 ### Review-only safeguards
 
 Neither source was activated; no approved events, images or portfolio snapshot changed. The High Limit HTML diagnostic is manual-only after this check, with fixtures in regular CI. Source unavailability must never imply cancellation or zero upcoming events.
+
+### December 10, 2026 — High Limit Room source recovery
+
+The official venue /shows/ page still contains no readable dated roster in the static response. The official venue FAQ confirms Afton ticketing and explicitly notes that advance ticket links may be absent for incomplete lineups, door-only benefit shows and last-minute bookings. Seven original Afton event links recovered through public lead pages all returned a JavaScript robot-verification screen. No attempt to defeat that control was made; do not repeatedly request them automatically or treat them as cancellations. See #75.
+
+| Priority (Dec 10 baseline) | Lead | Original Afton link (access challenged) | Disposition |
+|---|---|---|---|
+| P0 Dec 10 | Sunday Cruise / Friend | https://aftontickets.com/event/buyticket/p79pplp39k | Artist-confirmed date and venue: https://www.friendtheband.com/tour and https://linktr.ee/sundaycruiseband; staged date-only with independently sourced punk/indie/rock genres. Complete roster, showtime and status unverified. |
+| P0 Dec 11 | Bleakhouse Winter Benefit for Palestine | https://aftontickets.com/event/buyticket/3rx7545291 | Multiple secondary leads; original organizer announcement still required. |
+| P0 Dec 11 | Midnight Creature | https://aftontickets.com/event/buyticket/gl9e7zeqx5 | Feral Kickz public organizer account identified, pilot API live verification pending. |
+| P1 Dec 12 | Nothing Less Than Angels | https://aftontickets.com/event/buyticket/1qjwwgnrj7 | First-party event verification outstanding. |
+| P1 Dec 15 | Hardcore Hell | https://aftontickets.com/event/buyticket/27x033p8xd | First-party event verification outstanding. |
+| P2 Dec 19 | Train Breaks Down | https://aftontickets.com/event/buyticket/z59rddvzjq | Original status inaccessible; do not infer sold out. |
+| P2 Dec 26 | Carny Cumm / Zap Pack / Assistant Manager / Fopo | https://aftontickets.com/event/buyticket/57jml1yr9v | First-party event verification outstanding. |
+
+Mammoth NW is already an enabled supplemental original-promoter source (Riley!, Caskets, Dying Fetus in the approved future inventory). It does not represent the venue's complete roster. The existing daily PDX//SUBVERT public scene-lead collector now emits a date-prioritized High Limit Room reconciliation queue without an extra request. In addition, a bounded read-only Feral Kickz organizer pilot uses the documented public Bluesky author feed (https://docs.bsky.app/docs/api/app-bsky-feed-get-author-feed), exact account DID confirmed on https://bsky.app/profile/feralkickz.bsky.social. It only reports relevant authored announcement leads, rejects reposts and unrelated posts, holds ambiguous dates and status language, and cannot publish events or fetch images. The live response was not accessible in the current research environment; PR-scoped GitHub runner probe and fixture tests are required before claiming reliable access. The existing discovery workflow retains source-hold or review evidence; no additional schedule. Do not enable high-limit as a full importer or alter trust policy on this evidence.
+
+For completeness, seek the venue's permissioned JSON/ICS calendar or documented Afton feed, and coverage of door-only/last-minute announcements; use the official general contact highlimitroompdx@gmail.com. No request has been sent. Ask for stable event IDs, start/door semantics, local time zone, update/cancellation indications, and rights to link artwork. The technical source and confirmation requirements in #75 remain open.
