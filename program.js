@@ -126,8 +126,11 @@
       const source="https://www.holocene.org/events/2026-12-10-postponed-daine-w-eilish-constance";
       return {...e,eventStatus:"postponed",statusReview:"Postponed — Holocene confirms illness; new date not announced. Original tickets will be honored.",sources:[...(e.sources||[]),{kind:"organizer",url:source,title:"Official postponement notice",checkedAt:"2026-12-10"}]};
     }
-    if(e.id!=="auto-the-off-beat-2026-12-12-ccaeaa88a3da")return e;
-    return {...e,statusReview:"Status unconfirmed — original listing could not be reverified December 9. Check with The Off Beat before making plans."};
+    // The original listing is inaccessible; absence from other calendars is not cancellation evidence.
+    // Match the dated occurrence so an organizer correction or reschedule cannot inherit this warning.
+    if(e.id!=="auto-the-off-beat-2026-12-12-ccaeaa88a3da" || e.title!=="12/12 Bleakfest" || e.venue!=="The Off Beat" || String(e.startsAt||"").slice(0,10)!=="2026-12-12" || e.url!=="https://calendar.friendsofnoise.org/shows/12-12-bleakfest-december-12-2026-756862")return e;
+    if(e.sourceCheckedAt>="2026-12-10" || /(?:cancel|postpon|reschedul|withdrawn)/i.test(String(e.eventStatus||e.status||"")))return e;
+    return {...e,statusReview:"Status unconfirmed — original listing could not be reverified December 10. Check with The Off Beat before making plans."};
   }
   const venues = {
     "jack-london-revue": {
