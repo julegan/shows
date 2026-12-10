@@ -1079,3 +1079,393 @@ assert.equal(queued.full.missingMusicGenre,4);
 assert.equal(queued.full.missingInterest,4);
 assert.equal(researchQueue(coverage([],day)).length,0);
 console.log('Date-first queue preserves overlapping gaps, exact dates, known clocks and rolling horizon');
+
+
+// Dec 10 date-first research cohort. Exact approved occurrence identities, source
+// evidence and unresolved musical support remain separate from mixed program types.
+const dec10ResearchBatch = [
+  {
+    "event": {
+      "id": "auto-starday-tavern-2026-12-10-c1ee6f599a9e",
+      "title": "Claes Almroth Trio",
+      "venue": "Starday Tavern",
+      "startsAt": "2026-12-10T17:30:00-08:00",
+      "url": "https://www.google.com/calendar/event?eid=NTlmbzc5ajVkMXNncjV1anJmODRlZnZoa2ZfMjAyNjEyMTFUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Blues",
+      "Rock"
+    ],
+    "types": [],
+    "names": [
+      "Claes Almroth Trio"
+    ],
+    "remaining": [
+      "Current supporting lineup, if any, not independently confirmed"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-mississippi-polaris-2026-12-10-5f6cbb8fd2fd",
+      "title": "The Duke Of Cello",
+      "venue": "Polaris Hall",
+      "startsAt": "2026-12-10T19:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/82870240/the-duke-of-cello-portland-polaris-hall",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Jazz",
+      "Classical & chamber"
+    ],
+    "types": [
+      "Live music"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-alberta-rose-theatre-2026-12-10-3630c71ea489",
+      "title": "White Album Xmas — 7:30 PM show",
+      "venue": "Alberta Rose Theatre",
+      "startsAt": "2026-12-10T19:30:00-08:00",
+      "url": "https://www.etix.com/ticket/p/93577056/white-album-xmas-portland-alberta-rose-theatre",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-revolution-hall-2026-12-10-9fef8420f6d9",
+      "title": "Live Wire with Luke Burbank",
+      "venue": "Revolution Hall",
+      "startsAt": "2026-12-10T19:30:00-08:00",
+      "url": "https://www.etix.com/ticket/p/32891845/live-wire-with-luke-burbank-portland-revolution-hall",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Punk"
+    ],
+    "types": [
+      "Talks & tours",
+      "Comedy"
+    ],
+    "names": [
+      "Team Dresch"
+    ],
+    "remaining": [
+      "Any additional musical guests not independently confirmed"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-dantes-2026-12-10-bc83eaf6d5f9",
+      "title": "TEMPER CITY ~ 94/7fm December 2 Remember",
+      "venue": "Dante's",
+      "startsAt": "2026-12-10T20:00:00-08:00",
+      "url": "https://www.danteslive.com/tm-event/temper-city-94-7fm-december-2-remember/",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Indie & alternative"
+    ],
+    "types": [],
+    "names": [
+      "Temper City"
+    ],
+    "remaining": [
+      "Pretty Deadly (genre and identity not independently confirmed)"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-starday-tavern-2026-12-10-c93640484f74",
+      "title": "Thee Honeybuds",
+      "venue": "Starday Tavern",
+      "startsAt": "2026-12-10T20:00:00-08:00",
+      "url": "https://www.google.com/calendar/event?eid=MmRibGdxMmo1bmFnMDBhZ3JqdnB2OW9mMDkgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Americana",
+      "Blues",
+      "Rock"
+    ],
+    "types": [],
+    "names": [
+      "Thee Honeybuds"
+    ],
+    "remaining": [
+      "Current supporting lineup, if any, not independently confirmed"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-turn-turn-turn-2026-12-10-2101bc495953",
+      "title": "Super Taken + Zwongr + Dan Lurie",
+      "venue": "Turn! Turn! Turn!",
+      "startsAt": "2026-12-10T20:00:00-08:00",
+      "url": "https://app.opendate.io/e/super-taken-zwongr-dan-lurie-december-10-2026-805026",
+      "category": "Music",
+      "tags": [
+        "Source-listed Music",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Indie & alternative",
+      "Folk & bluegrass",
+      "Pop"
+    ],
+    "types": [],
+    "names": [
+      "Dan Lurie"
+    ],
+    "remaining": [
+      "Super Taken",
+      "Zwongr"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-alberta-street-pub-2026-12-11-6d6757f2367b",
+      "title": "TITS UP",
+      "venue": "Alberta Street Pub",
+      "startsAt": "2026-12-11T17:00:00-08:00",
+      "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-htysp",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [],
+    "types": [
+      "Comedy"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-starday-tavern-2026-12-11-8d3031aa779e",
+      "title": "Heather Christie & The Starlettes",
+      "venue": "Starday Tavern",
+      "startsAt": "2026-12-11T17:30:00-08:00",
+      "url": "https://www.google.com/calendar/event?eid=NDA4YjcydWI4cHFmdGpwazZpZzhvczNlNDhfMjAyNjEyMTJUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Americana",
+      "Folk & bluegrass",
+      "Rock",
+      "Singer-songwriter"
+    ],
+    "types": [],
+    "names": [
+      "Heather Christie & The Starlettes"
+    ],
+    "remaining": [
+      "Current supporting lineup, if any, not independently confirmed"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-alberta-rose-theatre-2026-12-11-9544944e472d",
+      "title": "White Album Xmas — 7:30 PM show",
+      "venue": "Alberta Rose Theatre",
+      "startsAt": "2026-12-11T19:30:00-08:00",
+      "url": "https://www.etix.com/ticket/p/56163757/white-album-xmas-portland-alberta-rose-theatre",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-aladdin-theater-2026-12-11-6da4418c8c5b",
+      "title": "Pokey LaFarge",
+      "venue": "Aladdin Theater",
+      "startsAt": "2026-12-11T20:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/55334627/pokey-lafarge-portland-aladdin-theater",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Americana",
+      "Folk & bluegrass",
+      "Rock"
+    ],
+    "types": [],
+    "names": [
+      "Pokey LaFarge"
+    ],
+    "remaining": [
+      "Full supporting lineup not independently confirmed"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-alberta-rose-theatre-2026-12-12-b3a60b0e7c26",
+      "title": "White Album Xmas — 7:30 PM show",
+      "venue": "Alberta Rose Theatre",
+      "startsAt": "2026-12-12T19:30:00-08:00",
+      "url": "https://www.etix.com/ticket/p/82960769/white-album-xmas-portland-alberta-rose-theatre",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ]
+  },
+  {
+    "event": {
+      "id": "auto-alberta-rose-theatre-2026-12-13-edd12e0d35f0",
+      "title": "White Album Xmas — 4:00 PM show",
+      "venue": "Alberta Rose Theatre",
+      "startsAt": "2026-12-13T16:00:00-08:00",
+      "url": "https://www.etix.com/ticket/p/62225030/white-album-xmas-matinee-portland-alberta-rose-theatre",
+      "category": "Unclassified",
+      "tags": [
+        "Category needs review",
+        "Time needs confirmation",
+        "Format needs confirmation"
+      ],
+      "musicStyles": [],
+      "eventFormat": "unverified",
+      "startTimeKind": "listed"
+    },
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Circus",
+      "Tributes",
+      "Live music"
+    ]
+  }
+];
+for (const f of dec10ResearchBatch) {
+  const e=f.event, p=applyListingTags(e);
+  assert.deepEqual([...p.musicStyles].sort(),[...f.styles].sort(),e.id);
+  for (const type of f.types) assert(p.eventTypes.includes(type),e.id+" "+type);
+  if(f.names){
+    assert.deepEqual(p.artistGenreEvidence.map(a=>a.name),f.names,e.id);
+    assert.deepEqual(p.unreviewedArtists,f.remaining,e.id);
+    assert(p.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.basis));
+  }
+  for(const change of [{id:"different-"+e.id},{title:e.title+" (changed)"},{venue:"Unrelated Venue"},{startsAt:"2028-01-01T20:00:00-08:00"},{url:"https://example.org/unrelated"}]){
+    const other=applyListingTags({...e,...change});
+    assert.equal(other.artistGenreEvidence,undefined,e.id);
+    assert.equal(other.musicStyles.length,0,e.id);
+    if(e.title==="TITS UP") assert(!other.eventTypes.includes("Comedy"),e.id);
+  }
+  assert.deepEqual(e.musicStyles,[],e.id);
+}
+const dec10BatchCoverage=coverage(dec10ResearchBatch.map(f=>f.event),"2026-12-10","2026-12-17");
+assert.equal(dec10BatchCoverage.listings,13);
+assert.equal(dec10BatchCoverage.withInterest,13);
+assert.equal(dec10BatchCoverage.withStyle,12);
+assert.equal(dec10BatchCoverage.needStyle.length,0);
+console.log("Dec 10 date-first cohort: 13 exact occurrences, 12 genre repairs, mixed-program and identity guards");
