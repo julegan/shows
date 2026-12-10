@@ -120,6 +120,8 @@ jobs:
         run: node scripts/doomtown-leads.js
       - name: Collect PDX//SUBVERT original punk and metal show leads (research-only)
         run: node scripts/pdx-subvert-leads.js
+      - name: Collect High Limit Room public organizer announcements (research-only)
+        run: node scripts/high-limit-organizer-leads.js
       - name: Collect Wyrd secondary music leads (research-only)
         run: node scripts/wyrd-secondary-leads.js
       - name: Review Republic/Ming original organizer ticket leads
@@ -159,6 +161,7 @@ jobs:
           cat discovery/artwork-backfill-review.md >> "$GITHUB_STEP_SUMMARY"
           sed -n '1,6p' discovery/doomtown-leads-review.md >> "$GITHUB_STEP_SUMMARY"
           sed -n '1,8p' discovery/pdx-subvert-leads-review.md >> "$GITHUB_STEP_SUMMARY"
+          cat discovery/high-limit-organizer-leads-review.md >> "$GITHUB_STEP_SUMMARY"
           sed -n '1,8p' discovery/wyrd-secondary-leads-review.md >> "$GITHUB_STEP_SUMMARY"
           sed -n '1,8p' discovery/republic-organizer-leads-review.md >> "$GITHUB_STEP_SUMMARY"
           sed -n '1,8p' discovery/oregon-electronic-leads-review.md >> "$GITHUB_STEP_SUMMARY"
@@ -183,6 +186,7 @@ jobs:
             discovery/tag-coverage.md
             discovery/doomtown-leads-review.md
             discovery/pdx-subvert-leads-review.md
+            discovery/high-limit-organizer-leads-review.md
             discovery/wyrd-secondary-leads-review.md
             discovery/republic-organizer-leads-review.md
             discovery/oregon-electronic-leads-review.md
@@ -235,6 +239,7 @@ jobs:
           node tests/doomtown-leads.js
           node --check scripts/pdx-subvert-leads.js
           node tests/pdx-subvert-leads.js
+          node tests/high-limit-organizer-leads.js
           node --check scripts/wyrd-secondary-leads.js
           node tests/wyrd-secondary-leads.js
           node --check scripts/republic-organizer-leads.js
