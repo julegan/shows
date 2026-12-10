@@ -45,15 +45,16 @@ jobs:
       - name: Measure approved calendar classification
         run: |
           node scripts/report-tag-coverage.js --json > classification-scorecard.json
+          node scripts/report-tag-coverage.js --queue-json > classification-research-queue.json
           node scripts/classification-scorecard.js classification-scorecard.json > classification-scorecard.md
           cat classification-scorecard.md >> "$GITHUB_STEP_SUMMARY"
       - name: Retain classification observation
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: shows-classification-scorecard
           path: |
             classification-scorecard.json
             classification-scorecard.md
+            classification-research-queue.json
           retention-days: 90
           if-no-files-found: error
