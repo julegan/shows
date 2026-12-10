@@ -669,3 +669,90 @@ assert.equal(coverage(eastReviewed,'2026-12-08').withStyle,9);
 assert.equal(coverage(eastReviewed,'2026-12-08').needStyle.length,0);
 assert.equal(applyListingTags(eastReviewed[8]).artistGenreEvidence.length,2);
 console.log('45 East cohort: nine exact occurrences, mixed bill and identity guards passed');
+
+
+// Additional reviewed cohort: original performer/label and exact occurrence evidence.
+const additionalCohort=[
+  [
+    {
+      "id": "auto-doug-fir-2027-03-29-d13bf26e3656",
+      "title": "Delivery",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-29T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/delivery/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Punk",
+      "Post-punk",
+      "Rock"
+    ],
+    "Delivery"
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-03-25-15dc41734b3b",
+      "title": "Victor Jones – Broken Brain Tour",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-03-25T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/victor-jones-broken-brain-tour/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Punk",
+      "Rock",
+      "Pop"
+    ],
+    "Victor Jones"
+  ],
+  [
+    {
+      "id": "auto-doug-fir-2027-05-28-dad4c8f07686",
+      "title": "The Apricots",
+      "venue": "Doug Fir Lounge",
+      "startsAt": "2027-05-28T20:00:00-07:00",
+      "url": "https://dougfirlounge.com/event/the-apricots/doug-fir/portland-oregon/",
+      "category": "Unclassified",
+      "tags": []
+    },
+    [
+      "Indie & alternative",
+      "Folk & bluegrass",
+      "Rock"
+    ],
+    "The Apricots"
+  ],
+  [
+    {
+      "id": "auto-45-east-2027-04-17-891fa70afae4",
+      "title": "ANAMĒ",
+      "venue": "45 East",
+      "startsAt": "2027-04-17T00:00:00-07:00",
+      "url": "https://tixr.com/groups/45east/aname0116",
+      "category": "Music",
+      "tags": []
+    },
+    [
+      "Electronic & dance"
+    ],
+    "anamē"
+  ]
+];
+for (const [event, styles, name] of additionalCohort) {
+ const prepared=applyListingTags(event);
+ assert.deepEqual([...prepared.musicStyles].sort(),[...styles].sort(),event.id);
+ assert.deepEqual(prepared.artistGenreEvidence.map(a=>a.name),[name]);
+ assert(prepared.unreviewedArtists.length>0);
+ assert.equal(event.musicStyles,undefined);
+ for(const change of [{id:'other-'+event.id},{title:event.title+' (changed)'},{venue:'Other Venue'},{startsAt:'2028-01-01T20:00:00-08:00'},{url:'https://example.org/other'}]) {
+  const changed=applyListingTags({...event,...change});
+  assert.equal(changed.artistGenreEvidence,undefined);
+  assert.equal(changed.musicStyles.length,0);
+ }
+}
+const aprilAname=additionalCohort[3][0];
+assert.equal(applyListingTags({...aprilAname,id:'auto-45-east-2027-01-16-891fa70afae4',startsAt:'2027-01-16T22:00:00-08:00'}).musicStyles.length,0,'Do not transfer evidence to disputed January occurrence sharing URL');
+assert.equal(coverage(additionalCohort.map(([event])=>event),'2026-12-08').withStyle,4);
+console.log('Additional cohort: four exact genre bindings; disputed January anamē excluded from enrichment');
