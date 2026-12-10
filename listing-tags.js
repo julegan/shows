@@ -934,6 +934,44 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const artists = {
+  "delivery-melbourne": {
+    "name": "Delivery",
+    "styles": [
+      "Punk",
+      "Post-punk",
+      "Rock"
+    ],
+    "url": "https://heavenlyrecordings.com/delivery-announce-brand-new-album-zone-3/",
+    "basis": "Label identifies Melbourne five-piece and describes punk, post-punk and garage rock; March 29 Portland date corroborated by tour announcement and Monqui https://monqui.com/event/delivery/doug-fir-lounge/portland-oregon/."
+  },
+  "victor-jones-brooklyn": {
+    "name": "Victor Jones",
+    "styles": [
+      "Punk",
+      "Rock",
+      "Pop"
+    ],
+    "url": "https://www.therecordbar.com/shows/victor-jones-broken-brain-tour-17-mar",
+    "basis": "RecordBar's same Broken Brain tour biography describes dance punk, funk rock and synth pop; Portland occurrence confirmed by Monqui https://monqui.com/event/victor-jones-broken-brain-tour/doug-fir-lounge/portland-oregon/."
+  },
+  "the-apricots-pdx": {
+    "name": "The Apricots",
+    "styles": [
+      "Indie & alternative",
+      "Folk & bluegrass",
+      "Rock"
+    ],
+    "url": "https://www.theapricotsband.com/epk",
+    "basis": "Portland band's own press kit describes indie-folk-rock; May 28 Doug Fir bill confirmed by Monqui https://monqui.com/event/the-apricots/doug-fir-lounge/portland-oregon/."
+  },
+  "aname-nordic": {
+    "name": "anamē",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://anjunabeats.com/products/554026-malibu",
+    "basis": "Anjunabeats identifies the Nordic duo's melodic house and techno; original promoter https://www.redcubepresents.com/events/ lists April 17 Portland. Only the April occurrence is bound; January duplicate remains unresolved pending explicit correction evidence."
+  },
   "seth-david": {
     "name": "Seth David",
     "styles": [
@@ -1581,6 +1619,54 @@
   }
 };
   const artistBills = {
+  "auto-doug-fir-2027-03-29-d13bf26e3656": {
+    "title": "Delivery",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-29",
+    "url": "https://dougfirlounge.com/event/delivery/doug-fir/portland-oregon/",
+    "artists": [
+      "delivery-melbourne"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-03-25-15dc41734b3b": {
+    "title": "Victor Jones – Broken Brain Tour",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-03-25",
+    "url": "https://dougfirlounge.com/event/victor-jones-broken-brain-tour/doug-fir/portland-oregon/",
+    "artists": [
+      "victor-jones-brooklyn"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-doug-fir-2027-05-28-dad4c8f07686": {
+    "title": "The Apricots",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-05-28",
+    "url": "https://dougfirlounge.com/event/the-apricots/doug-fir/portland-oregon/",
+    "artists": [
+      "the-apricots-pdx"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
+  "auto-45-east-2027-04-17-891fa70afae4": {
+    "title": "ANAMĒ",
+    "venue": "45 East",
+    "date": "2027-04-17",
+    "url": "https://tixr.com/groups/45east/aname0116",
+    "artists": [
+      "aname-nordic"
+    ],
+    "remaining": [
+      "Full supporting lineup not verified"
+    ]
+  },
   "auto-45-east-2026-12-11-a212e6ef4892": {
     "title": "SETH DAVID + SCHMUX",
     "venue": "45 East",
