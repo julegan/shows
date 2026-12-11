@@ -24,5 +24,13 @@ No unique two-artist Black Water matches without existing artwork in the approve
 | 2026-12-16 03:00 | Pig City / FTC / Arsenal Mall | High Limit Room | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg |
 | 2027-01-08 03:00 | Giallo / Dry Socket / World IHate / Culprit / Chopping Block | Black Water 5115 NE Sandy Blvd | All ages (source claim) | **HOLD: Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses**; Notes: lmtd number of tickets available in-store at Black Water Records; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796425272/subvert/osmtkwoeynt4ej5kyhej.jpg |
 
+## High Limit Room — integrated date-first lead queue
+
+Scene-source leads are not the venue roster. No coverage denominator or new approved event is inferred. All rows require first-party date/venue, current status, lineup and classification verification.
+
+| Priority | Date | Bill | Reconciliation |
+| --- | --- | --- | --- |
+| P1 | 2026-12-16 | Pig City / FTC / Arsenal Mall | source hold; Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses; [source flyer (rights unknown)](https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg) |
+
 No source flyers are copied, downloaded, hotlinked, or deemed usable. Before adding any event, verify the original event-specific artist, venue, poster or ticket announcement, any cancellation or change, the timezone/time type, address, age-policy and duplicate against SHOWS. Event counts cannot be treated as venue-feed completeness.
 

@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-09",
+  "sourceCheckedAt": "2026-12-10",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2053,
-  "addedOccurrences": 3,
-  "batchId": "auto-discovery-2026-12-09-126",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2068,
+  "addedOccurrences": 15,
+  "batchId": "auto-discovery-2026-12-10-127",
+  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -280,11 +280,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-09-125",
       "addedOccurrences": 35
+    },
+    {
+      "batchId": "auto-discovery-2026-12-09-126",
+      "addedOccurrences": 3
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 637
+  "musicOccurrences": 647
 };
 window.SHOWS_EVENTS = [
   {
@@ -51392,6 +51396,85 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-sunday-cruise-friend-2026-12-10",
+    "title": "Sunday Cruise / Friend",
+    "subtitle": "Original artist tour · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Official artist tour",
+      "Start time unconfirmed"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Rock",
+      "Punk"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Duck Club's Sunday Cruise artist biography identifies indie/alternative rock; Friend's official site quotes garage punk and indie rock descriptions. Other lineup genres not independently verified.",
+      "urls": [
+        "https://theduckclub.com/artist/sunday-cruise/",
+        "https://www.friendtheband.com/"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2026-12-10T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "See organizer for this event's age policy",
+    "description": "Friend's official tour confirms Portland at High Limit Room on Dec 10; Sunday Cruise's 2026 tour links the same date to Afton. Secondary listings report 7 PM and additional acts, but original ticket page could not be reverified. Confirm showtime and complete lineup with organizer.",
+    "source": "Friend and Sunday Cruise · official artist tours",
+    "url": "https://www.friendtheband.com/tour",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Friend original tour page confirms venue/date; Sunday Cruise original 2026 artist tour confirms date and Afton ticket link. Provider access challenged; exact time, status and additional lineup held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Friend official tour",
+        "url": "https://www.friendtheband.com/tour",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Sunday Cruise official 2026 tour",
+        "url": "https://linktr.ee/sundaycruiseband",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist-linked Afton ticket (status and time unverified)",
+        "url": "https://aftontickets.com/event/buyticket/p79pplp39k",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Duck Club artist biography",
+        "url": "https://theduckclub.com/artist/sunday-cruise/",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Friend official biography/press",
+        "url": "https://www.friendtheband.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "statusReview": "Original ticket page could not be reverified December 10; confirm current status, complete lineup and showtime with organizer.",
+    "addedIn": "2026-12-10-coffin-primary-ticket-review"
+  },
+  {
     "id": "auto-mission-theater-2026-12-10-5e05f18476fd",
     "title": "Mission Theater History & Art Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -52018,6 +52101,53 @@ window.SHOWS_EVENTS = [
       "credit": "Official event page",
       "usageApproved": null
     }
+  },
+  {
+    "id": "the-goodfoot-night-school-2026-12-10",
+    "title": "Night School: Mr. Vale’s Math Class with Jay Si Proof",
+    "subtitle": "Official venue event · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "Blues"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Official venue describes the headliner as a funk band playing blues, funk and jam-oriented material.",
+      "urls": [
+        "https://thegoodfoot.com/events/night-school-featuring-mr-vales-math-class-with-jay-si-proof-8pm-doors/"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-10T20:00:00-08:00",
+    "doorsAt": "2026-12-10T20:00:00-08:00",
+    "endsAt": "2026-12-11T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$10",
+    "free": false,
+    "age": "See venue",
+    "description": "Live funk and blues with Mr. Vale’s Math Class and Jay Si Proof; $10, doors 8 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/night-school-featuring-mr-vales-math-class-with-jay-si-proof-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Original dated venue page confirms title, date, doors, end time, price and musical repertoire; age and exact performance start not confirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original venue event",
+        "url": "https://thegoodfoot.com/events/night-school-featuring-mr-vales-math-class-with-jay-si-proof-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-10-coffin-primary-ticket-review"
   },
   {
     "id": "auto-mississippi-polaris-2026-12-10-1c52a596b20a",
@@ -53629,6 +53759,54 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "the-goodfoot-soul-stew-2026-12-11",
+    "title": "Soul Stew with DJ Aquaman & Friends",
+    "subtitle": "Official venue event · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original venue describes funk, soul, disco and breakbeats played on vinyl.",
+      "urls": [
+        "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-4/"
+      ]
+    },
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-11T21:00:00-08:00",
+    "doorsAt": "2026-12-11T21:00:00-08:00",
+    "endsAt": "2026-12-12T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$10",
+    "free": false,
+    "age": "See venue",
+    "description": "Vinyl DJ night featuring funk, soul, disco and breakbeats; $10, doors 9 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-4/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Original dated venue page confirms title, date, doors, end time, price and musical repertoire; age and exact performance start not confirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original venue event",
+        "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-4/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-10-coffin-primary-ticket-review"
+  },
+  {
     "id": "auto-dantes-2026-12-11-33223a1014cb",
     "title": "HOTWAX disco~glam~metal~punk~hiphop",
     "subtitle": "Source-discovered venue event · details need review",
@@ -54592,6 +54770,67 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "azoth-neon-wasteland-2026-12-12",
+    "title": "Neon Wasteland: Blacklight Madmax",
+    "subtitle": "Organizer-submitted event · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "21+"
+    ],
+    "musicStyles": [
+      "Metal"
+    ],
+    "musicStyleEvidence": {
+      "basis": "These Cursed Hands' own Bandcamp bio identifies metalcore, deathcore and melodic death metal; organizer names four acts. Other genres not independently confirmed.",
+      "urls": [
+        "https://thesecursedhands.bandcamp.com/"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-12T20:00:00-08:00",
+    "doorsAt": "2026-12-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Azoth Space",
+    "address": "8654 NE Sandy Blvd, Portland, OR 97220",
+    "neighborhood": "Northeast Portland",
+    "price": "$20 at door",
+    "free": false,
+    "age": "21+",
+    "description": "Color and Sound presents live music by Grumble and the Ghost, The Eyes See You, Thrash Course and These Cursed Hands, plus visual art and performance. Doors 8 PM; confirm current showtime and admission with organizer.",
+    "source": "Color and Sound · organizer submission on Travel Portland",
+    "url": "https://www.travelportland.com/event/6b04271413e5df14b438e16d/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Organizer-submitted Travel Portland listing confirms date, venue, address and roster; age and door price corroborated by dated show listing. Artist self-description confirms metal. No artwork copied.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Color and Sound · organizer-submitted event",
+        "url": "https://www.travelportland.com/event/6b04271413e5df14b438e16d/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "These Cursed Hands artist profile",
+        "url": "https://thesecursedhands.bandcamp.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Dated local show listing",
+        "url": "https://pc-pdx.com/show-detail/138901",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-10-coffin-primary-ticket-review"
+  },
+  {
     "id": "auto-twilight-2026-12-12-c36ba72e546d",
     "title": "PUNKMAS 4! A Benefit for New Avenues for Youth w/ Systemic Collapse, The Seditionist, The Kops, Trans Panic",
     "subtitle": "Source-discovered venue event · details need review",
@@ -55026,6 +55265,86 @@ window.SHOWS_EVENTS = [
       "sourceId": "high-water",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "the-coffin-club-soriah-2026-12-12",
+    "title": "Soriah / Esses / Shield Maiden",
+    "subtitle": "Original ticket listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "21+"
+    ],
+    "musicStyles": [
+      "Noise & experimental",
+      "Electronic & dance",
+      "Goth & darkwave",
+      "Punk",
+      "Metal"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Soriah's artist release tags experimental electronic and ambient; Esses' own release tags deathrock, dark punk, gothic and doom metal. Shield Maiden's individual genre not independently verified.",
+      "urls": [
+        "https://soriah.bandcamp.com/album/between-breath-and-stone",
+        "https://essesmusic.bandcamp.com/album/pain-at-the-altar-of-jest"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-12T20:30:00-08:00",
+    "doorsAt": "2026-12-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$18.59 advance / $24.77 day of show (incl. fees)",
+    "free": null,
+    "age": "21+",
+    "description": "Live performances in the crypt with Soriah, Esses and Shield Maiden; flyer names DJs Just Dave and Aurora. Official ticket page confirms 8 PM doors and 8:30 PM show.",
+    "source": "The Coffin Club · official VenuePilot ticket",
+    "url": "https://tickets.venuepilot.com/e/soriah-2026-12-12-the-coffin-portland-ba4ea8",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Original VenuePilot date, venue, doors/show and lineup rechecked December 10; artist genres independently sourced. Original flyer linked for editorial rights review.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club · official VenuePilot ticket",
+        "url": "https://tickets.venuepilot.com/e/soriah-2026-12-12-the-coffin-portland-ba4ea8",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist genre evidence",
+        "url": "https://soriah.bandcamp.com/album/between-breath-and-stone",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist genre evidence",
+        "url": "https://essesmusic.bandcamp.com/album/pain-at-the-altar-of-jest",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Independent event corroboration",
+        "url": "https://rainorshows.com/show/2026-12-12-the-coffin-club-soriah-esses-shield-maiden/",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_f5ec300f03d5f812ad9eee4b0ba24cfb8af13a40d74c42c499ebfa4e09baa976.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/soriah-2026-12-12-the-coffin-portland-ba4ea8",
+      "origin": "official-event-page",
+      "credit": "The Coffin Club · original event flyer; rights not confirmed",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-10-coffin-primary-ticket-review"
   },
   {
     "id": "auto-the-1905-2026-12-12-0941b4924be8",
@@ -59704,6 +60023,86 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.treetix.com/event/204965/highwatermark"
   },
   {
+    "id": "the-coffin-club-krampus-nacht-2026-12-18",
+    "title": "Krampus Nacht: Fading Signals / Ghost Fetish",
+    "subtitle": "Original ticket listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "21+"
+    ],
+    "musicStyles": [
+      "Post-punk",
+      "Goth & darkwave",
+      "Industrial & EBM",
+      "Electronic & dance",
+      "Pop"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Fading Signals identifies as post-punk; Ghost Fetish describes synth-pop, new wave and goth; reviewed organizer listing identifies DJ Amargada's darkwave and EBM repertoire.",
+      "urls": [
+        "https://fadingsignals.bandcamp.com/album/fading-signals",
+        "https://ghostfetish.bandcamp.com/album/sculpture"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-18T20:30:00-08:00",
+    "doorsAt": "2026-12-18T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Live sets by Fading Signals and Ghost Fetish, darkwave/EBM DJs and burlesque. Original ticket page lists 8 PM doors, 8:30 PM show, and online sellout with limited tickets at the door. Check organizer before travel.",
+    "source": "The Coffin Club · official VenuePilot ticket",
+    "url": "https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Original VenuePilot date, venue, doors/show and lineup rechecked December 10; artist genres independently sourced. Original flyer linked for editorial rights review.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club · official VenuePilot ticket",
+        "url": "https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist genre evidence",
+        "url": "https://fadingsignals.bandcamp.com/album/fading-signals",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist genre evidence",
+        "url": "https://ghostfetish.bandcamp.com/album/sculpture",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Independent event corroboration",
+        "url": "https://hitpdx.com/events/35685-krampus-nacht",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_7c5424e52a963b3472bdb01737d98923ef9313d3c27060c93294fd9d1f5e3672.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d",
+      "origin": "official-event-page",
+      "credit": "The Coffin Club · original event flyer; rights not confirmed",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-10-coffin-primary-ticket-review"
+  },
+  {
     "id": "auto-dantes-2026-12-18-24b68fb01aac",
     "title": "THE PRIXIES (Pixies tribuite) with Radio Clash (The Clash tribute) & The Bright Lights (Interpol tribute)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -59854,6 +60253,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-11",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-star-theater-2026-12-18-49b1a4c8cb0d",
+    "title": "TWIRL",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-18T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/twirl-3/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/twirl-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/69/81/93_Original.jpg?v=2",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/twirl-3/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "star-theater",
       "method": "primary-source-collection"
     }
   },
@@ -67448,6 +67898,84 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "the-coffin-club-new-years-eve-ball-2026-12-31",
+    "title": "New Year's Eve Ball: Altar De Fey / Deathcharge",
+    "subtitle": "Original ticket listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "21+"
+    ],
+    "musicStyles": [
+      "Goth & darkwave",
+      "Punk"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Altar De Fey identifies as deathrock; Portland Deathcharge's own release tags include death rock, goth and punk.",
+      "urls": [
+        "https://altar-de-fey.bandcamp.com/music",
+        "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Altar De Fey and Deathcharge with DJs. Both original sources list 8 PM doors; ticket page lists 9 PM show while flyer lists 8:30 PM. Online tickets sold out at December 10 recheck; confirm current status and showtime with venue.",
+    "source": "The Coffin Club · official VenuePilot ticket",
+    "url": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Original VenuePilot date, venue, doors/show and lineup rechecked December 10; artist genres independently sourced. Original flyer linked for editorial rights review.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club · official VenuePilot ticket",
+        "url": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist genre evidence",
+        "url": "https://altar-de-fey.bandcamp.com/music",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist genre evidence",
+        "url": "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Independent event corroboration",
+        "url": "https://hitpdx.com/venue/coffin-club",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "statusReview": "Showtime discrepancy: original flyer says 8:30 PM; ticket page says 9 PM. Confirm with venue.",
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_58931e292839bfd24641cba8d55567f47b2ecefb61096e328b12da7682df787a.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
+      "origin": "official-event-page",
+      "credit": "The Coffin Club · original event flyer; rights not confirmed",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-10-coffin-primary-ticket-review"
+  },
+  {
     "id": "auto-mississippi-polaris-2026-12-31-bcf1616412f4",
     "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71780,6 +72308,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-revolution-hall-2027-01-13-e87d06a68fcc",
+    "title": "Lady Killers: Women-Centered Stand Up Comedy",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-13T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Show Bar at Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/51452892/lady-killerswomencentered-stand-up-comedy-portland-show-bar-at-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/51452892/lady-killerswomencentered-stand-up-comedy-portland-show-bar-at-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/2b08201a934fc9b6417f80531ab4f1b6.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-13-427534e97dec",
     "title": "Local Love Letter #32: Unspeakable Carnage",
     "subtitle": "Source-discovered venue event · details need review",
@@ -74499,6 +75078,60 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-holocene-2027-01-21-4950cc40bdad",
+    "title": "Winter Formal! featuring musical guest Bijoux Cone, and DJ Disco Bill",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-21T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-01-21-winter-formal-featuring-musical-guest-bijoux-cone-and-dj-disco-bill",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-01-21-winter-formal-featuring-musical-guest-bijoux-cone-and-dj-disco-bill",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/6592cda608f92b7a824e050768f98533.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-01-21-winter-formal-featuring-musical-guest-bijoux-cone-and-dj-disco-bill",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -84736,6 +85369,63 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-mammoth-nw-2027-02-25-b457893c8102",
+    "title": "COLD CAVE (Solo) Performing CREMATIONS",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-25T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Old Church Concert Hall",
+    "address": null,
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Mammoth original promoter detail independently confirms weekday, full date/year, room, and Show clock; Doors is not used as start time First-party Mammoth Northwest promoter listing for The Old Church Concert Hall. Verify status and event format before publication.",
+    "source": "Mammoth Northwest",
+    "url": "https://mammothnw.com/event/cold-cave-solo-performing-cremations/the-old-church-concert-hall/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "The Old Church Concert Hall",
+      "registered": false
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mammoth Northwest",
+        "url": "https://mammothnw.com/event/cold-cave-solo-performing-cremations/the-old-church-concert-hall/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://mammothnw.com/wp-content/uploads/2026/12/CREMATIONS-PROMO-PHOTO.jpg",
+      "sourceUrl": "https://mammothnw.com/event/cold-cave-solo-performing-cremations/the-old-church-concert-hall/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "mammoth-nw",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-02-25-860dc6c2f142",
     "title": "Gunhild Carling",
     "subtitle": "Source-discovered venue event · details need review",
@@ -86569,6 +87259,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-20",
     "discovery": {
       "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-aladdin-theater-2027-03-02-b2b9d2db70b5",
+    "title": "UPDATING",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-02T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Aladdin Theater",
+    "address": "3017 SE Milwaukie Ave, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Aladdin card independently matches its UTC doors date, printed Pacific doors/show clocks, full weekday/date (or source-backed relative label), and exact ticket event ID. Original Aladdin venue listing. Event type and genres require review.",
+    "source": "Aladdin Theater",
+    "url": "https://www.etix.com/ticket/p/51088531/updating-portland-aladdin-theater",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Aladdin Theater",
+        "url": "https://www.etix.com/ticket/p/51088531/updating-portland-aladdin-theater",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/8d29186321b6f2059d8b97055bf1fd79.jpg",
+      "sourceUrl": "https://www.etix.com/ticket/p/51088531/updating-portland-aladdin-theater",
+      "origin": "official-venue-calendar",
+      "credit": "Aladdin Theater event image via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "aladdin-theater",
       "method": "primary-source-collection"
     }
   },
@@ -91674,6 +92415,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-mississippi-polaris-2027-03-22-1a06de78efaa",
+    "title": "Bay Ledges",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-22T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Mississippi Studios",
+    "address": "3939 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/65192261/bay-ledges-portland-mississippi-studios",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/65192261/bay-ledges-portland-mississippi-studios",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/77f0c1511dfa28e32ee8b0149cc6352f.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
     "id": "auto-aladdin-theater-2027-03-22-95fa273ae7c1",
     "title": "Rickshaw Billie’s Burger Patrol - Ca$h Grab Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94673,6 +95466,57 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-holocene-2027-04-03-c438b91c2c80",
+    "title": "Martin Luke Brown",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-03T18:00:00-07:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-04-03-martin-luke-brown-early-show",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-04-03-martin-luke-brown-early-show",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/ac72e72823ad1c0e1b44a7c1e5b7ad38.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-04-03-martin-luke-brown-early-show",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -99245,6 +100089,56 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-hawthorne-theatre-2027-05-06-c5f639590bfa",
+    "title": "The Barbarians of California",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-05-06T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Hawthorne Theatre",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Hawthorne Theatre dated event page; verify the time, format and status before approval",
+    "source": "Hawthorne Theatre",
+    "url": "https://hawthornetheatre.com/event/the-barbarians-of-california/hawthorne-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Hawthorne Theatre",
+        "url": "https://hawthornetheatre.com/event/the-barbarians-of-california/hawthorne-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://hawthornetheatre.com/wp-content/uploads/2026/12/the-barbarians-of-california.jpeg",
+      "sourceUrl": "https://hawthornetheatre.com/event/the-barbarians-of-california/hawthorne-theatre/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
     }
   },
