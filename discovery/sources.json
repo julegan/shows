@@ -589,8 +589,8 @@
       "venueRegistryId": "the-six",
       "status": "adapter-needed",
       "priority": "editorial-active",
-      "url": null,
-      "reason": "Fully relevant additional venue, at full editorial research priority. No verified independent source connector yet. Inspect original source calendar/artist/organizer records; don't infer missing events or bypass access controls."
+      "url": "https://themidnightsocietypdx.net/the-sx/",
+      "reason": "Official public Midnight Society /the-sx/ event collection and five event-specific dated pages verified December 11, 2026. Event pages identify Portland address and original program evidence. Stage reviewed dark-scene bills now; automated adapter still needs runner verification of public calendar format and exact room mapping. Do not activate or infer recurrence."
     },
     {
       "id": "mammoth-nw",
