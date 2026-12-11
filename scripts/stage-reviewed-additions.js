@@ -18,7 +18,28 @@ const make=({id,title,date,time,styles,basis,artistUrls,url,secondary,descriptio
  artwork:{url:flyer,sourceUrl:url,origin:"official-event-page",credit:"The Coffin Club · original event flyer; rights not confirmed",usageApproved:null},
  addedIn:batch
 });
+
+// Event-specific original venue pages, checked December 11, 2026.
+// Separate DJ/live formats; never infer a clock or cover charge.
+const midnightBatch="2026-12-11-midnight-dark-scene-review";
+const midnight=({slug,path,title,date,time,doors,styles,format,basis,description,price,venue})=>{
+ const url="https://themidnightsocietypdx.net/the-sx/"+path;
+ return {id:"midnight-"+slug+"-"+date,title,subtitle:"Original venue event · editorial review",
+ category:"Music",tags:[format==="dj"?"DJ sets":"Live music","21+"],musicStyles:styles,
+ musicStyleEvidence:{basis,urls:[url]},eventFormat:format,startTimeKind:format==="dj"?"listed":"show",
+ startsAt:date+"T"+time+":00-08:00",...(doors?{doorsAt:date+"T"+doors+":00-08:00"}:{}),endsAt:null,
+ venue:venue||"The Six (Midnight PDX Bar)",address:"3341 SE Belmont St, Portland, OR 97214",neighborhood:"Sunnyside",
+ price:price||"See organizer for current admission",free:null,age:"21+",description,source:"The Midnight Society · official event",url,icon:"♫",
+ sourceCheckedAt:"2026-12-11",verificationMethod:"Event-specific original venue page confirms local date, time, age and music repertoire; price only where explicit. No artwork or ticket availability inferred.",
+ sourceCategories:[],sources:[{name:"The Midnight Society · original venue event",url,kind:"organizer",checkedAt:"2026-12-11",originalCategories:[]}],addedIn:midnightBatch};
+};
+
 const candidates=[
+ midnight({"slug":"asilo","path":"shzxc3kxz4tdd7a9cx4m4wbwnallab","title":"¡Asilo! Portland Goth Club","date":"2026-12-11","time":"21:00","styles":["Goth & darkwave","Post-punk","Industrial & EBM","Electronic & dance"],"format":"dj","basis":"The venue explicitly lists darkwave, post-punk, industrial, deathrock and dark electro DJ programming.","description":"DJs Chris Crisp and Edraxfate join Lissex and Lu for dark dance music. Listed start 9 PM; $10 cover; 21+.","price":"$10"}),
+ midnight({"slug":"dead-of-winter","path":"danbert-nobacon-w-hard-neutral-and-human-hollow-de-la-flor","title":"Dead of Winter: Danbert Nobacon / Hard Neutral / Human Hollow / De La Flor","date":"2026-12-13","time":"20:00","doors":"19:30","styles":["Goth & darkwave","Industrial & EBM","Post-punk","Punk","Folk & bluegrass","Noise & experimental","Indie & alternative","Pop"],"format":"live","basis":"Original venue lineup describes Human Hollow as darkwave with industrial synthpop and post-punk, Danbert as folk/punk, Hard Neutral as experimental rock, and De La Flor as indie/shoegaze.","description":"Four-act Dead of Winter bill. Doors 7:30 PM; music 8 PM."}),
+ midnight({"slug":"secret-light","path":"the-secret-light-with-mayray-and-dj-f","title":"The Secret Light / MayRay / DJ F","date":"2026-12-19","time":"21:00","doors":"21:00","styles":["Goth & darkwave","Post-punk","Pop","Electronic & dance"],"format":"live","basis":"Venue explicitly describes darkwave, synthpop and post-punk/electronic dance from the two live bands.","description":"Two live darkwave/post-punk bands plus DJ F. Doors and music 9 PM."}),
+ midnight({"slug":"nye","path":"undead-on-the-dancefloor-the-midnights-nye-celebration","title":"The Midnight’s NYE Celebration","date":"2026-12-31","time":"20:00","styles":["Goth & darkwave","Post-punk","Punk","Pop","Rock","R&B & soul"],"format":"dj","basis":"Venue describes two DJ floors including post-punk, goth, synthpop, rock and roll, soul and punk.","description":"Two floors of DJs: Lu and Lissex upstairs, Well & Good DJ crew downstairs. 8 PM start; 21+.","venue":"The Midnight Society"}),
+ midnight({"slug":"mirroreye-rayon","path":"share-like-mirroreye-presents-nick-normal-w-rayon-7-release-and-public-pleasure","title":"MirrorEye: Nick Normal / Rayon / Public Pleasure","date":"2027-01-09","time":"21:00","doors":"20:30","styles":["Post-punk","Punk","Noise & experimental"],"format":"live","basis":"Venue explicitly identifies Public Pleasure as punk, post-punk and noise rock.","description":"Rayon 7-inch release show presented by MirrorEye. Doors 8:30 PM; music 9 PM."}),
  make({id:"the-coffin-club-soriah-2026-12-12",title:"Soriah / Esses / Shield Maiden",date:"2026-12-12",time:"20:30",
  styles:["Noise & experimental","Electronic & dance","Goth & darkwave","Punk","Metal"],
  basis:"Soriah's artist release tags experimental electronic and ambient; Esses' own release tags deathrock, dark punk, gothic and doom metal. Shield Maiden's individual genre not independently verified.",
@@ -348,7 +369,7 @@ const candidates=[
   "addedIn": "2026-12-10-high-limit-artist-review"
 }
 ];
-const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"").replace(/^azoth(?: space)?$/,"azoth").replace(/^goodfoot(?: pub (?:&|and) lounge)?$/,"goodfoot");
+const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"").replace(/^azoth(?: space)?$/,"azoth").replace(/^goodfoot(?: pub (?:&|and) lounge)?$/,"goodfoot").replace(/^(?:six(?: below midnight| \(midnight pdx bar\))?|midnight society|midnight pdx bar)$/,"midnight-complex");
 function stage(input,today,baseline=input){
  const p=parseFile(input),accepted=[],held=[];
  for(const e of candidates){
@@ -379,7 +400,7 @@ if(require.main===module){
  if(!baselineFile)throw Error("Explicit approved baseline file required");
  const result=stage(fs.readFileSync(file,"utf8"),localDay(new Date()),fs.readFileSync(baselineFile,"utf8"));
  if(result.accepted.length)fs.writeFileSync(file,result.output);
- const lines=["","## Explicit editorial-only import candidates","",...result.accepted.map(e=>"- Proposed: "+e.title+" — "+e.url+" (source reviewed Dec 10; check current availability and any artwork rights)"),...result.held.map(e=>"- Not added: "+e.id+" — "+e.reason),""];
+ const lines=["","## Explicit editorial-only import candidates","",...result.accepted.map(e=>"- Proposed: "+e.title+" — "+e.url+" (source reviewed "+e.sourceCheckedAt+"; check current availability and any artwork rights)"),...result.held.map(e=>"- Not added: "+e.id+" — "+e.reason),""];
  fs.appendFileSync(report,lines.join("\n"));
  console.log("REVIEW-ONLY ADDITIONS: "+JSON.stringify({accepted:result.accepted.map(e=>e.id),held:result.held}));
 }
