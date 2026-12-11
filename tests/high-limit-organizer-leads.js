@@ -24,3 +24,21 @@ assert.match(s.report(r,null),/not examined/);assert.match(s.report(null,"HTTP 4
  await assert.rejects(s.fetchFeed({request:async()=>({ok:false,status:403,headers:{get:()=>"text/html"}}),today:"2026-12-10"}),/HTTP 403/);
  console.log("PASS — bounded organizer API, exact author, dated/undated leads, status holds and no publication");
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+const first=s.reconcile(null,r,"2026-12-10");
+assert.equal(first.rows.length,3);
+assert(first.rows.every(x=>x.firstSeen==="2026-12-10"&&x.observation==="observed"&&!x.publishable));
+const second=s.reconcile(first,{rows:[]},"2026-12-11");
+assert.equal(second.rows.length,3);assert(second.rows.every(x=>x.observation==="not_in_current_window"));
+const outage=s.reconcile(second,null,"2026-12-12");
+assert.equal(outage.rows.length,2);assert(outage.rows.every(x=>x.observation==="source_unavailable"));
+assert.equal(outage.rows.find(x=>x.date==="2026-12-17").priority,"P1");
+assert.match(s.historyReport(outage),/Prior absence is not cancellation/);
+const back=s.reconcile(outage,{rows:[r.rows[1]]},"2026-12-13");
+const row=back.rows.find(x=>x.date==="2026-12-17");
+assert.equal(row.firstSeen,"2026-12-10");assert.equal(row.lastSeen,"2026-12-13");assert.equal(row.observation,"observed");
+assert.equal(s.reconcile(back,{rows:[]},"2027-04-01").rows.length,0);
+assert.throws(()=>s.reconcile({version:2,rows:[]},r,"2026-12-10"),/Invalid prior/);
+assert.throws(()=>s.reconcile({version:1,rows:[{...first.rows[0],id:"at://foreign"}]},null,"2026-12-11"),/Invalid organizer history row/);
+assert(s.reconcile(first,null,"2026-12-11").rows.every(x=>x.publishable===false));
+console.log("PASS — rolling organizer lead history, expired events, outages, priority recalculation and provenance");

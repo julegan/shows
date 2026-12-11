@@ -275,6 +275,77 @@ const candidates=[
   ],
   "statusReview": "Original ticket page could not be reverified December 10; confirm current status, complete lineup and showtime with organizer.",
   "addedIn": "2026-12-10-coffin-primary-ticket-review"
+},
+{
+  "id": "high-limit-room-bleakhouse-benefit-2026-12-11",
+  "title": "Bleakhouse presents Winter Benefit for Palestine — Dancing Plague",
+  "subtitle": "Artist tour confirmation · editorial review",
+  "category": "Music",
+  "tags": [
+    "Live music",
+    "Benefit",
+    "Start time unconfirmed"
+  ],
+  "musicStyles": [
+    "Goth & darkwave",
+    "Industrial & EBM",
+    "Electronic & dance"
+  ],
+  "musicStyleEvidence": {
+    "basis": "Dancing Plague's official Bandcamp labels the artist's music darkwave, EBM, industrial and electronic; other bill members not independently classified.",
+    "urls": [
+      "https://dancingplague.bandcamp.com/track/heart-so-close"
+    ]
+  },
+  "eventFormat": "live",
+  "startTimeKind": "date-only",
+  "startsAt": "2026-12-11T00:00:00-08:00",
+  "endsAt": null,
+  "venue": "High Limit Room",
+  "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+  "neighborhood": "Central Eastside",
+  "price": "Confirm with organizer",
+  "free": null,
+  "age": "See organizer for event age policy",
+  "description": "Dancing Plague's artist-hosted tour listing confirms Dec 11 at High Limit Room. The GDP concert listing describes the Bleakhouse benefit and names Mannequin Twin, VTB, Possible Jumper, GDP, Insula, Teen Suicide and Dancing Plague; verify complete lineup and current status. Its time header conflicts with its description (6 PM doors, 6:30 PM music). Exact timing and admission remain unconfirmed.",
+  "source": "Dancing Plague · artist tour listing; GDP concert listing",
+  "url": "https://dancingplague.bandcamp.com/track/heart-so-close",
+  "icon": "♫",
+  "sourceCheckedAt": "2026-12-10",
+  "verificationMethod": "Artist-hosted Bandcamp shows section corroborated by dated music press and full-year GDP concert listing. Ticket access previously challenged; artist and supporting roster evidence do not prove availability. Retain date-only until timing is confirmed.",
+  "sourceCategories": [],
+  "sources": [
+    {
+      "name": "Dancing Plague artist tour and genre tags",
+      "url": "https://dancingplague.bandcamp.com/track/heart-so-close",
+      "kind": "artist",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "GDP concert listing — benefit roster and conflicting time fields",
+      "url": "https://www.bandsintown.com/e/109253160-gdp-at-high-limit-room?came_from=3110",
+      "kind": "supporting-reference",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "Post-Punk.com dated artist news",
+      "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/",
+      "kind": "supporting-reference",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    },
+    {
+      "name": "Reported original Afton ticket — current status unverified",
+      "url": "https://aftontickets.com/event/buyticket/3rx7545291",
+      "kind": "official-ticketing",
+      "checkedAt": "2026-12-10",
+      "originalCategories": []
+    }
+  ],
+  "statusReview": "Original ticket page could not be reverified; artist tour date corroborated; confirm current time, admission, and full lineup.",
+  "addedIn": "2026-12-10-high-limit-artist-review"
 }
 ];
 const venueKey=e=>String(e.venue||"").toLowerCase().replace(/^the\s+/,"").replace(/\s+club$/,"").replace(/^azoth(?: space)?$/,"azoth").replace(/^goodfoot(?: pub (?:&|and) lounge)?$/,"goodfoot");

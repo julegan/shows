@@ -64,12 +64,48 @@ function report(result,error){
  if(!result.rows.length)lines.push("No matching leads in this bounded response; actual venue inventory is unknown.");
  return lines.join("\n")+"\n";
 }
+// Carry unresolved original announcements across the bounded feed window.
+const MAX_HISTORY=500, UNDATED_DAYS=90;
+const validDay=v=>typeof v==="string"&&/^20\d{2}-\d{2}-\d{2}$/.test(v)&&dates(v)[0]===v;
+function reconcile(previous,result,today){
+ if(!validDay(today))throw Error("Invalid observation day");
+ if(previous&&(!Array.isArray(previous.rows)||previous.version!==1||previous.rows.length>MAX_HISTORY))throw Error("Invalid prior organizer history");
+ const windows=priorityWindows(today),rows=new Map();
+ const cutoff=new Date(Date.parse(today+"T12:00:00Z")-UNDATED_DAYS*86400000).toISOString().slice(0,10);
+ const prefix="at://"+DID+"/app.bsky.feed.post/";
+ function put(row,firstSeen,lastSeen,observation){
+  if(typeof row.id!=="string"||!row.id.startsWith(prefix)||!/^[a-zA-Z0-9_-]{1,80}$/.test(row.id.slice(prefix.length))||!validDay(firstSeen)||!validDay(lastSeen)||firstSeen>lastSeen||lastSeen>today)throw Error("Invalid organizer history row");
+  if(row.date!==null&&!validDay(row.date))throw Error("Invalid organizer history event date");
+  if(row.date?row.date<today:lastSeen<cutoff)return;
+  const date=row.date;
+  rows.set(row.id,{id:row.id,date,priority:date?priorityFor(date,windows):null,url:"https://bsky.app/profile/"+DID+"/post/"+row.id.slice(prefix.length),excerpt:clean(row.excerpt),flyerText:clean(row.flyerText),postedAt:/^20\d{2}-\d{2}-\d{2}T/.test(String(row.postedAt||""))?String(row.postedAt).slice(0,30):null,hold:clean(row.hold),firstSeen,lastSeen,observation,publishable:false});
+ }
+ for(const row of previous?.rows||[])put(row,row.firstSeen,row.lastSeen,result?"not_in_current_window":"source_unavailable");
+ for(const row of result?.rows||[])put(row,rows.get(row.id)?.firstSeen||today,today,"observed");
+ if(rows.size>MAX_HISTORY)throw Error("Organizer history exceeds bound; review retention before proceeding");
+ return {version:1,asOf:today,sourceStatus:result?"checked":"source-hold",complete:false,rows:[...rows.values()].sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999")||a.id.localeCompare(b.id))};
+}
+function historyReport(history){
+ const rows=history.rows;
+ const lines=["","## Retained original organizer leads","",rows.length+" retained; "+rows.filter(x=>x.observation==="observed").length+" observed in this fetch; "+rows.filter(x=>x.observation!=="observed").length+" carried forward. Prior absence is not cancellation or proof of current status. Undated leads retained for 90 days since last observation; dated past occurrences leave the active queue.","","| Priority | Date | Original post | First / last seen | Observation | Review |","|---|---|---|---|---|---|"];
+ for(const x of rows)lines.push("| "+(x.priority||"unknown")+" | "+(x.date||"unverified")+" | [Original post]("+x.url+") — "+x.excerpt+(x.flyerText?"; flyer text: "+x.flyerText:"")+" | "+x.firstSeen+" / "+x.lastSeen+" | "+x.observation+" | "+x.hold+" |");
+ return lines.join("\n")+"\n";
+}
 async function main(){
  const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
  let result=null,error=null;try{result=await fetchFeed({today:p.year+"-"+p.month+"-"+p.day});}catch(e){error=e?.message||String(e);}
- const output=report(result,error);fs.writeFileSync(path.join(__dirname,"../discovery/high-limit-organizer-leads-review.md"),output);
+ let output=report(result,error);
+ const historyPath=process.argv[2];
+ if(historyPath){
+  const previous=fs.existsSync(historyPath)?JSON.parse(fs.readFileSync(historyPath,"utf8")):null;
+  const history=reconcile(previous,result,p.year+"-"+p.month+"-"+p.day);
+  fs.writeFileSync(historyPath+".next",JSON.stringify(history,null,2)+"\n");
+  fs.renameSync(historyPath+".next",historyPath);
+  output+=historyReport(history);
+ }
+ fs.writeFileSync(path.join(__dirname,"../discovery/high-limit-organizer-leads-review.md"),output);
  console.log("High Limit organizer pilot: "+JSON.stringify({status:error?"source-hold":"checked",examined:result?.examined??null,leads:result?.rows.length??null,error:error?clean(error):null,complete:false}));
  // Explicit source hold is an observable outcome, never a zero inventory.
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={DID,URL_BASE,dates,parse,fetchFeed,report};
+module.exports={DID,URL_BASE,dates,parse,fetchFeed,report,reconcile,historyReport};

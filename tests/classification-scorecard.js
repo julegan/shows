@@ -1878,22 +1878,22 @@ const stageOld={id:"fixture-approved",title:"Existing",venue:"Fixture venue",cat
 const stageFixture=events=>"window.SHOWS_DATASET = "+JSON.stringify({totalOccurrences:events.length,musicOccurrences:events.filter(e=>e.category==="Music").length,batchId:"fixture",addedOccurrences:events.length,sourceCheckedAt:"2026-12-10",previousBatches:[]})+";\nwindow.SHOWS_EVENTS = "+JSON.stringify(events)+";\n";
 const stageBaseline=stageFixture([stageOld]);
 const staged=stagedImport.stage(stageBaseline,"2026-12-10");
-assert.equal(staged.accepted.length,7);
+assert.equal(staged.accepted.length,8);
 const stagedData=stageParser(staged.output);
-assert.equal(stagedData.meta.totalOccurrences,8);
-assert.equal(stagedData.meta.addedOccurrences,7);
-assert.equal(stagedData.meta.musicOccurrences,8);
+assert.equal(stagedData.meta.totalOccurrences,1+staged.accepted.length);
+assert.equal(stagedData.meta.addedOccurrences,staged.accepted.length);
+assert.equal(stagedData.meta.musicOccurrences,1+staged.accepted.filter(e=>e.category==="Music").length);
 assert.deepEqual(stagedData.events.find(e=>e.id===stageOld.id),stageOld);
 assert.equal(stagedImport.stage(staged.output,"2026-12-10").output,staged.output);
 assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").output,stageBaseline);
 const stageConflict=stageFixture([stageOld,{...stageOld,id:"other",venue:"Coffin Club",startsAt:"2026-12-18T22:00:00-08:00"}]);
-assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,6);
+assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,7);
 const stagePartition=stagePlan({baseline:stageBaseline,proposed:staged.output,now:new Date("2026-12-10T12:00:00-08:00")});
 assert.equal(stagePartition.trusted.length,0);
 assert.equal(stagePartition.current,stageBaseline);
 assert.equal(stagePartition.pending,staged.output);
 assert(staged.accepted.every(e=>e.sources.some(s=>s.url===e.url)&&!e.discovery&&!e.trustPublication));
-console.log("Coffin review stage: four candidates, idempotence, date/venue conflict guards and zero trusted publications verified");
+console.log("Editorial review stage: candidate counts, idempotence, date/venue conflict guards and zero trusted publications verified");
 
 // Seventh evidence recovery, with exact occurrence bindings.
 const continuation7=[
@@ -2092,3 +2092,6 @@ assert(!stagedImport.stage(goodfootConflict10,"2026-12-10").accepted.some(e=>e.i
 
 const hl11=staged.accepted.find(e=>e.id==="high-limit-room-sunday-cruise-friend-2026-12-10");
 assert.equal(hl11.startTimeKind,"date-only");assert.equal(hl11.startsAt,"2026-12-10T00:00:00-08:00");assert(hl11.musicStyles.includes("Punk"));assert.match(hl11.statusReview,/could not be reverified/);assert(!hl11.artwork);assert(!hl11.discovery);
+
+const hl12=staged.accepted.find(e=>e.id==="high-limit-room-bleakhouse-benefit-2026-12-11");
+assert.equal(hl12.startTimeKind,"date-only");assert(hl12.musicStyles.includes("Goth & darkwave"));assert(hl12.musicStyles.includes("Industrial & EBM"));assert(!hl12.artwork);assert(!hl12.discovery);assert.match(hl12.statusReview,/could not be reverified/);
