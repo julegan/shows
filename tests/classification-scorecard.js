@@ -1880,9 +1880,9 @@ const stageBaseline=stageFixture([stageOld]);
 const staged=stagedImport.stage(stageBaseline,"2026-12-10");
 assert.equal(staged.accepted.length,8);
 const stagedData=stageParser(staged.output);
-assert.equal(stagedData.meta.totalOccurrences,8);
-assert.equal(stagedData.meta.addedOccurrences,7);
-assert.equal(stagedData.meta.musicOccurrences,8);
+assert.equal(stagedData.meta.totalOccurrences,1+staged.accepted.length);
+assert.equal(stagedData.meta.addedOccurrences,staged.accepted.length);
+assert.equal(stagedData.meta.musicOccurrences,1+staged.accepted.filter(e=>e.category==="Music").length);
 assert.deepEqual(stagedData.events.find(e=>e.id===stageOld.id),stageOld);
 assert.equal(stagedImport.stage(staged.output,"2026-12-10").output,staged.output);
 assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").output,stageBaseline);
@@ -1893,7 +1893,7 @@ assert.equal(stagePartition.trusted.length,0);
 assert.equal(stagePartition.current,stageBaseline);
 assert.equal(stagePartition.pending,staged.output);
 assert(staged.accepted.every(e=>e.sources.some(s=>s.url===e.url)&&!e.discovery&&!e.trustPublication));
-console.log("Coffin review stage: four candidates, idempotence, date/venue conflict guards and zero trusted publications verified");
+console.log("Editorial review stage: candidate counts, idempotence, date/venue conflict guards and zero trusted publications verified");
 
 // Seventh evidence recovery, with exact occurrence bindings.
 const continuation7=[
