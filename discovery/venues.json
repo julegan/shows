@@ -331,12 +331,12 @@
       "name": "The Six (Midnight PDX Bar)",
       "tier": "core",
       "ingestionStatus": "adapter-needed",
-      "calendarUrl": null,
+      "calendarUrl": "https://themidnightsocietypdx.net/the-sx/",
       "aliases": [
         "The Six",
         "Midnight PDX Bar"
       ],
-      "notes": "Verify current program and address",
+      "notes": "Original Midnight Society calendar and event-specific pages verified December 11, 2026 at 3341 SE Belmont St. Six Below Midnight is the downstairs stage; retain shared two-floor Midnight events as complex-wide, not a separate duplicate. Reviewed dark-scene candidates staged; recurring source adapter not yet live-probed.",
       "editorialPreference": "scene"
     },
     {

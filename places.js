@@ -206,7 +206,7 @@ window.SHOWS_PLACES = [
       "The Six",
       "Midnight PDX Bar"
     ],
-    "calendarUrl": null
+    "calendarUrl": "https://themidnightsocietypdx.net/the-sx/"
   },
   {
     "id": "starthrow",

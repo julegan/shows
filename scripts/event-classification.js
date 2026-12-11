@@ -9,7 +9,7 @@ const STYLES=[
  {label:"Emo",rx:/\bemo (?:music|show|night|punk)\b/i},
  {label:"Singer-songwriter",rx:/\bsinger[ -]songwriter\b/i},
  {label:"Hardcore", rx:/\b(?:hardcore(?:\s+punk)?|powerviolence|power[ -]violence)\b/i},
- {label:"Goth & darkwave", rx:/\b(?:goth(?:ic)?|darkwave|coldwave)\b/i},
+ {label:"Goth & darkwave", rx:/\b(?:goth(?:ic)?|dark[ -]?wave|cold[ -]?wave|death[ -]?rock)\b/i},
  {label:"Industrial & EBM",rx:/\b(?:industrial\s+(?:music|DJ|night|dance|techno)|EBM|electronic body music)\b/i},
  {label:"Metal",rx:/\b(?:metal|metalcore|deathcore|grindcore|djent|doom metal|black metal|thrash metal|death metal|sludge metal)\b/i},
  {label:"Punk",rx:/\b(?:punk|crust[ -]punk|d[ -]beat)\b/i},

@@ -1878,16 +1878,26 @@ const stageOld={id:"fixture-approved",title:"Existing",venue:"Fixture venue",cat
 const stageFixture=events=>"window.SHOWS_DATASET = "+JSON.stringify({totalOccurrences:events.length,musicOccurrences:events.filter(e=>e.category==="Music").length,batchId:"fixture",addedOccurrences:events.length,sourceCheckedAt:"2026-12-10",previousBatches:[]})+";\nwindow.SHOWS_EVENTS = "+JSON.stringify(events)+";\n";
 const stageBaseline=stageFixture([stageOld]);
 const staged=stagedImport.stage(stageBaseline,"2026-12-10");
-assert.equal(staged.accepted.length,8);
+assert.equal(staged.accepted.length,13);
+const midnightStaged=staged.accepted.filter(e=>e.id.startsWith('midnight-'));
+assert.equal(midnightStaged.length,5);
+assert.deepEqual(midnightStaged.map(e=>e.id),['midnight-asilo-2026-12-11','midnight-dead-of-winter-2026-12-13','midnight-secret-light-2026-12-19','midnight-nye-2026-12-31','midnight-mirroreye-rayon-2027-01-09']);
+assert.equal(midnightStaged.filter(e=>e.eventFormat==='dj').length,2);
+assert.equal(midnightStaged.filter(e=>e.eventFormat==='live').length,3);
+assert(midnightStaged.every(e=>e.musicStyles.includes('Post-punk')&&e.url.startsWith('https://themidnightsocietypdx.net/the-sx/')&&!e.artwork));
 const stagedData=stageParser(staged.output);
 assert.equal(stagedData.meta.totalOccurrences,1+staged.accepted.length);
 assert.equal(stagedData.meta.addedOccurrences,staged.accepted.length);
 assert.equal(stagedData.meta.musicOccurrences,1+staged.accepted.filter(e=>e.category==="Music").length);
 assert.deepEqual(stagedData.events.find(e=>e.id===stageOld.id),stageOld);
 assert.equal(stagedImport.stage(staged.output,"2026-12-10").output,staged.output);
-assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").output,stageBaseline);
+assert.equal(stagedImport.stage(stageBaseline,"2027-01-10").output,stageBaseline);
 const stageConflict=stageFixture([stageOld,{...stageOld,id:"other",venue:"Coffin Club",startsAt:"2026-12-18T22:00:00-08:00"}]);
-assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,7);
+assert.equal(stagedImport.stage(stageConflict,"2026-12-10").accepted.length,12);
+const midnightConflict=stageFixture([stageOld,{...stageOld,id:"midnight-existing",venue:"Six Below Midnight",startsAt:"2026-12-19T22:00:00-08:00"}]);
+assert(!stagedImport.stage(midnightConflict,"2026-12-10").accepted.some(e=>e.id==="midnight-secret-light-2026-12-19"),"Same-date Midnight alias remains held for review");
+assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").accepted[0].id,"midnight-mirroreye-rayon-2027-01-09");
+assert.equal(stagedImport.stage(stageBaseline,"2027-01-01").accepted.length,1);
 const stagePartition=stagePlan({baseline:stageBaseline,proposed:staged.output,now:new Date("2026-12-10T12:00:00-08:00")});
 assert.equal(stagePartition.trusted.length,0);
 assert.equal(stagePartition.current,stageBaseline);
@@ -2052,7 +2062,7 @@ for(const f of continuation7){const e=f.event,p=applyListingTags(e);for(const st
 assert(staged.accepted.filter(e=>e.venue==="The Coffin Club").every(e=>e.musicStyles.includes("Goth & darkwave")&&e.artwork?.sourceUrl===e.url&&e.artwork?.usageApproved===null));
 assert.match(staged.accepted.find(e=>e.id.includes("new-years-eve")).statusReview,/8:30 PM.*9 PM/);
 assert.equal(staged.accepted.find(e=>e.id.includes("soriah")).startsAt,"2026-12-12T20:30:00-08:00");
-assert.equal(stagedImport.stage(stageBaseline,"2026-12-13").accepted.length,2);
+assert.equal(stagedImport.stage(stageBaseline,"2026-12-13").accepted.length,6);
 console.log("Seventh recovery: eight occurrence fixtures, Coffin official flyers and time discrepancy verified");
 
 // First-party lineup and date corrections must apply only to the exact stale occurrence.
