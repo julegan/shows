@@ -389,7 +389,7 @@ function stage(input,today,baseline=input){
  const existingBatch=p.meta.batchId!==base.meta.batchId;
  const meta={...p.meta,totalOccurrences:events.length,musicOccurrences:events.filter(e=>e.category==="Music").length,
   addedOccurrences:events.filter(e=>!baseIds.has(e.id)).length,coverageThrough:events.reduce((m,e)=>e.startsAt.slice(0,10)>m?e.startsAt.slice(0,10):m,"")};
- if(!existingBatch){meta.batchId=batch;meta.previousBatches=[...(p.meta.previousBatches||[]),{batchId:p.meta.batchId,addedOccurrences:p.meta.addedOccurrences}];}
+ if(!existingBatch){meta.batchId=accepted.some(e=>e.addedIn===midnightBatch)?midnightBatch:batch;meta.previousBatches=[...(p.meta.previousBatches||[]),{batchId:p.meta.batchId,addedOccurrences:p.meta.addedOccurrences}];}
  meta.editorialReview="Explicit reviewed additions require human PR approval; trusted-source policy is unchanged";
  const output=p.prefix+"window.SHOWS_DATASET = "+JSON.stringify(meta,null,2)+";\nwindow.SHOWS_EVENTS = "+JSON.stringify(events,null,2)+";\n";
  return {output,accepted,held};
