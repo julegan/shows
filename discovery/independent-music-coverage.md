@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-10
+# Independent original music source reconciliation — 2026-12-11
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -7,38 +7,38 @@ This audit covers observed first-party dated events at selected independent musi
 | Original source | Source status | Undated holds |
 | --- | --- | ---: |
 | The Off Beat / Friends of Noise | checked | 0 |
-| Jack London Revue | checked | 0 |
-| Alberta Street Pub | checked | 0 |
+| Jack London Revue | checked | 1 |
+| Alberta Street Pub | checked | 1 |
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | failed | 0 |
 
-## 30-day window through 2027-01-09
+## 30-day window through 2027-01-10
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 14 | 11 | 0 | 3 | 12 |
-| Jack London Revue | 21 | 20 | 0 | 1 | 19 |
-| Alberta Street Pub | 48 | 43 | 0 | 5 | 39 |
+| Jack London Revue | 20 | 19 | 0 | 1 | 18 |
+| Alberta Street Pub | 47 | 42 | 0 | 5 | 38 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 60-day window through 2027-02-08
+## 60-day window through 2027-02-09
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 17 | 11 | 0 | 6 | 15 |
-| Jack London Revue | 34 | 33 | 0 | 1 | 28 |
-| Alberta Street Pub | 48 | 43 | 0 | 5 | 39 |
+| Jack London Revue | 33 | 32 | 0 | 1 | 27 |
+| Alberta Street Pub | 47 | 42 | 0 | 5 | 38 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 90-day window through 2027-03-10
+## 90-day window through 2027-03-11
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 17 | 11 | 0 | 6 | 15 |
-| Jack London Revue | 50 | 49 | 0 | 1 | 41 |
-| Alberta Street Pub | 49 | 44 | 0 | 5 | 40 |
+| The Off Beat / Friends of Noise | 18 | 12 | 0 | 6 | 16 |
+| Jack London Revue | 49 | 48 | 0 | 1 | 40 |
+| Alberta Street Pub | 48 | 43 | 0 | 5 | 39 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
@@ -56,17 +56,19 @@ This audit covers observed first-party dated events at selected independent musi
 - 2027-01-12 · The Off Beat / Friends of Noise · 1/12 Perennial, The Mistons, She-pocalypse · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117
 - 2027-01-25 · The Off Beat / Friends of Noise · 1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band, Divers (Benefit Show) · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-divers-benefit-show-january-25-2027-799242
 - 2027-01-26 · The Off Beat / Friends of Noise · 1/26 SOLD OUT Fifteen, All Girl Summer Fun Band, Corner Office (Benefit Show) · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://calendar.friendsofnoise.org/shows/1-26-sold-out-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876
+- Date unverified · Jack London Revue · MEL BROWN B3 ORGAN GROUP - with special guests Sean Holmes on vocals and Chance Hayden on guitar. · **source-exclusion**: Outside review period · https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-11/
+- Date unverified · Alberta Street Pub · John Badger // Cosacci // Franco · **source-exclusion**: Outside review period · https://www.albertastreetpub.com/music/2026/12/10/john-badger-cosacci-franco
 
 ## Verified original match samples
 
-- 2026-12-10 · Jack London Revue · MEL BROWN B3 ORGAN GROUP - with special guests Sean Holmes on vocals and Chance Hayden on guitar. · published · Style not verified
-- 2026-12-10 · Alberta Street Pub · John Badger // Cosacci // Franco · published · Style not verified
 - 2026-12-11 · Jack London Revue · MARK GUILIANA · published · Style not verified
 - 2026-12-11 · Alberta Street Pub · TITS UP · published · Style not verified
 - 2026-12-11 · Alberta Street Pub · Jonny Cool // Mic Crenshaw · published · Style not verified
 - 2026-12-12 · Jack London Revue · THE ROYAL WE · published · Style not verified
 - 2026-12-12 · Jack London Revue · BURLY-Q REVUE · published · Style not verified
 - 2026-12-12 · Alberta Street Pub · Lunch & Soul with the Mel Brown Organ Trio · published · R&B & soul
+- 2026-12-12 · Alberta Street Pub · Tis the Season Drive with DJ Eddie · published · Style not verified
+- 2026-12-12 · Alberta Street Pub · The Holiday Jam - An Ugly Sweater Party · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 
