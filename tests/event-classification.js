@@ -9,6 +9,9 @@ const test=(title,category,styles=[])=>{
 test("Underground metal punk and hardcore show", "Music",["Hardcore","Metal","Punk"]);
 test("CRIMEWAVE: A GOTH, POST-PUNK, & DARKWAVE PARTY – 21+", "Music",["Post-punk","Goth & darkwave"]);
 test("Industrial EBM DJ set", "Music",["Industrial & EBM"]);
+test("Deathrock night", "Music",["Goth & darkwave"]);
+test("Cold wave / dark wave dance night", "Music",["Goth & darkwave"]);
+test("Deathrock record fair", "Markets");
 test("Experimental noise music with bands", "Music",["Noise & experimental"]);
 test("Live Rock Show", "Music",["Rock"]);
 test("Free jazz quartet live music", "Music",["Jazz"]);
