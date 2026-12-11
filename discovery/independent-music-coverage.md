@@ -7,7 +7,7 @@ This audit covers observed first-party dated events at selected independent musi
 | Original source | Source status | Undated holds |
 | --- | --- | ---: |
 | The Off Beat / Friends of Noise | checked | 0 |
-| Jack London Revue | checked | 32 |
+| Jack London Revue | checked | 0 |
 | Alberta Street Pub | checked | 0 |
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | failed | 0 |
@@ -17,7 +17,7 @@ This audit covers observed first-party dated events at selected independent musi
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 14 | 11 | 0 | 3 | 12 |
-| Jack London Revue | 11 | 10 | 0 | 1 | 10 |
+| Jack London Revue | 21 | 20 | 0 | 1 | 19 |
 | Alberta Street Pub | 48 | 43 | 0 | 5 | 39 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
@@ -26,8 +26,8 @@ This audit covers observed first-party dated events at selected independent musi
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 18 | 12 | 0 | 6 | 16 |
-| Jack London Revue | 15 | 14 | 0 | 1 | 13 |
+| The Off Beat / Friends of Noise | 17 | 11 | 0 | 6 | 15 |
+| Jack London Revue | 34 | 33 | 0 | 1 | 28 |
 | Alberta Street Pub | 48 | 43 | 0 | 5 | 39 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
@@ -36,8 +36,8 @@ This audit covers observed first-party dated events at selected independent musi
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 18 | 12 | 0 | 6 | 16 |
-| Jack London Revue | 18 | 17 | 0 | 1 | 16 |
+| The Off Beat / Friends of Noise | 17 | 11 | 0 | 6 | 15 |
+| Jack London Revue | 50 | 49 | 0 | 1 | 41 |
 | Alberta Street Pub | 49 | 44 | 0 | 5 | 40 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
@@ -56,38 +56,6 @@ This audit covers observed first-party dated events at selected independent musi
 - 2027-01-12 · The Off Beat / Friends of Noise · 1/12 Perennial, The Mistons, She-pocalypse · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117
 - 2027-01-25 · The Off Beat / Friends of Noise · 1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band, Divers (Benefit Show) · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-divers-benefit-show-january-25-2027-799242
 - 2027-01-26 · The Off Beat / Friends of Noise · 1/26 SOLD OUT Fifteen, All Girl Summer Fun Band, Corner Office (Benefit Show) · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://calendar.friendsofnoise.org/shows/1-26-sold-out-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876
-- Date unverified · Jack London Revue · The Sam Harris Band Performing Charlie Brown Christmas, and more · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/
-- Date unverified · Jack London Revue · The Three Ds – Nog Harder · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/the-three-ds/
-- Date unverified · Jack London Revue · HOLIDAY HANGOVER · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/holiday-hangover/
-- Date unverified · Jack London Revue · BURLY-Q REVUE · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/
-- Date unverified · Jack London Revue · The Sean Holmes Band · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/
-- Date unverified · Jack London Revue · JERRY JOSEPH & THE JACKMORMONS · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/jerry-joseph/
-- Date unverified · Jack London Revue · Kota Dosa with Special Guests TBA · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/kota-dosa-with-special-guests-tba/
-- Date unverified · Jack London Revue · The Mike Dillon Band Feat Brad Haas & Otto Schrang · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/the-mike-dillon-band-feat-brad-haas/
-- Date unverified · Jack London Revue · CHUCK ISRAELS JAZZ ORCH – Jazz Titan Thursdays · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-2/
-- Date unverified · Jack London Revue · GRANDIFOLIA · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/grandifolia/
-- Date unverified · Jack London Revue · MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-2/
-- Date unverified · Jack London Revue · KIMAYA DIGGS · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/kimaya-diggs/
-- Date unverified · Jack London Revue · LUIS J GOMEZ · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/luis-j-gomez/
-- Date unverified · Jack London Revue · MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-3/
-- Date unverified · Jack London Revue · BANG BANG EXPERIENCE · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/bang-bang-experience/
-- Date unverified · Jack London Revue · Late Show-Black Tie/White Noise: Low with The Christopher Brown Quartet · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/late-show-black-tie-white-noise-low-with-the-christopher-brown-quartet/
-- Date unverified · Jack London Revue · CHUCK ISRAELS JAZZ ORCH – Jazz Titan Thursdays · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-4/
-- Date unverified · Jack London Revue · IRON PROPHECY – BOB MARLEY B-DAY BASH · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/iron-prophecy-bob-marley-b-day-bash/
-- Date unverified · Jack London Revue · Kahil El'Zabar – Ethnic Heritage Ensemble – Black History Month Tour – EARLY SHOW · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/kahil-elzabar-ethnic-heritage-ensemble-black-history-month-tour-early-show/
-- Date unverified · Jack London Revue · MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-12/
-- Date unverified · Jack London Revue · VINCEN GARCIA · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/vincen-garcia/
-- Date unverified · Jack London Revue · Mouse Powell · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/mouse-powell/
-- Date unverified · Jack London Revue · REVEREND HORTON HEAT with Special Guest · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/reverend-horton-heat-with-special-guest/
-- Date unverified · Jack London Revue · An Evening With Trio Subtonic · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/an-evening-with-trio-subtonic/
-- Date unverified · Jack London Revue · Late Show – Delfeayo Marsalis · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/late-show-delfeayo-marsalis/
-- Date unverified · Jack London Revue · Tinsley Ellis · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/tinsley-ellis/
-- Date unverified · Jack London Revue · MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-13/
-- Date unverified · Jack London Revue · Hot 8 Brass Band · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/hot-8-brass-band/
-- Date unverified · Jack London Revue · CHUCK ISRAELS JAZZ ORCH – Jazz Titan Thursdays · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/chuck-israels-jazz-orch-jazz-titan-thursdays-3/
-- Date unverified · Jack London Revue · Kneebody – Early Show · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/kneebody-early-show/
-- Date unverified · Jack London Revue · Kneebody – Late Show · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/kneebody-late-show/
-- Date unverified · Jack London Revue · GATA GALACTICA w/ DJ PAPI · **source-hold**: JLR official event page unavailable: The operation was aborted due to timeout · https://www.jacklondonrevue.com/tm-event/gata-galactica-w-dj-papi/
 
 ## Verified original match samples
 

@@ -1,20 +1,20 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-10T21:02:33.638Z; Portland date: 2026-12-10. This workflow does not publish images.
+Generated 2026-12-11T00:57:58.929Z; Portland date: 2026-12-10. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **270**
-- Already have image references: **228**
-- Missing artwork: **42**
+- Upcoming music listings: **272**
+- Already have image references: **229**
+- Missing artwork: **43**
 - Missing listings with supported individual source pages: **9**
-- Missing listings needing another source or individual permalink: **33**
+- Missing listings needing another source or individual permalink: **34**
 - Highest priority: **2026-12-10 and 2026-12-11** (all event types, including unknown)
-- Near-term events: **48**; eligible source pages: **13**
+- Near-term events: **50**; eligible source pages: **13**
 - Near-term eligible source rechecks this run: **13** of **13** (never truncated by the backlog budget)
 - Missing music artwork beyond tomorrow: **1** in coming week, **6** beyond
-- Rotating older-art batch: **0** of **0** (requested 127; backlog budget 200; total requests include all eligible today/tomorrow)
+- Rotating older-art batch: **0** of **0** (requested 128; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
 - Total original event-page requests attempted: **20**; artwork proposed: **0**; other responses: **10**
 
@@ -53,6 +53,7 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Thee Honeybuds (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MmRibGdxMmo1bmFnMDBhZ3JqdnB2OW9mMDkgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
 | Night School: Mr. Vale’s Math Class with Jay Si Proof (The Goodfoot) | 2026-12-10 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/night-school-featuring-mr-vales-math-class-with-jay-si-proof-8pm-doors/ |
 | George Fludas Trio with George Colligan and Robert Rodriguez — 8:30 PM show (The 1905) | 2026-12-06 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13295/2026-12-10 |
+| Bleakhouse presents Winter Benefit for Palestine — Dancing Plague (High Limit Room) | 2026-12-10 | Source URL not eligible for original-page recheck | https://dancingplague.bandcamp.com/track/heart-so-close |
 | SETH DAVID + SCHMUX (45 East) | 2026-11-02 | Source URL not eligible for original-page recheck | https://tixr.com/groups/45east/sethdavid1211 |
 | Exploding Whales-Trouble Cuts Desert Shame (Kenton Club) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.kentonclub.com/ |
 | TITS UP (Alberta Street Pub) | 2026-11-15 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-htysp |
@@ -61,6 +62,7 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Zach Connolly Quartet - 'Season's Greetings' — 6:30 PM show (The 1905) | 2026-12-06 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13296/2026-12-11 |
 | White Album Xmas — 7:30 PM show (Alberta Rose Theatre) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/56163757/white-album-xmas-portland-alberta-rose-theatre |
 | DESI BANKS: YOUR FAVORITE COUSIN (Revolution Hall) | 2026-11-14 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/69921224/desi-banksyour-favorite-cousin-portland-revolution-hall |
+| Fluff and Gravy Records 15th Anniversary Celebration Night Two featuring Alela Diane, Anna Tivel, and more (The Showdown) | 2026-12-10 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/ |
 | Filthy Dyke! (High Water Mark Lounge) | 2026-11-27 | Source URL not eligible for original-page recheck | https://www.treetix.com/event/204967/highwatermark |
 | Pokey LaFarge (Aladdin Theater) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/55334627/pokey-lafarge-portland-aladdin-theater |
 | MARK GUILIANA (Jack London Revue) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/mark-guiliana/ |
@@ -70,8 +72,6 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Candi Pop Christmas Party: A Girly Pop Dance Party – 21+ (Holocene) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.holocene.org/event/candi-pop-christmas-party-a-girly-pop-dance-party-21/holocene/portland/ |
 | SOLD OUT: Willi Carlisle - The Universal Bubba Tour (Mississippi Studios) | 2026-11-22 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/93180478/sold-outwilli-carlisle-the-universal-bubba-tour-portland-mississippi-studios |
 | CHUNK (Nova PDX) | 2026-11-10 | Source URL not eligible for original-page recheck | https://tixr.com/e/214348 |
-| Birthday show for Violet Discord (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MW1xaHJzNnZybHUxYzRza2V2OTAwczhybGMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
-| Soul Stew with DJ Aquaman & Friends (The Goodfoot) | 2026-12-10 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-4/ |
 
 ## Event-specific original-page check outcomes
 
@@ -89,11 +89,11 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Jack London Revue | 7 | 0 |
 | Kenton Club | 6 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 6 | 0 |
+| High Limit Room | 2 | 0 |
 | The Goodfoot | 2 | 0 |
 | Alberta Street Pub | 1 | 0 |
 | Azoth Space | 1 | 0 |
 | Black Water | 1 | 0 |
-| High Limit Room | 1 | 0 |
 | Starday Tavern | 1 | 0 |
 
 ## Proposed source-linked artwork
@@ -102,8 +102,8 @@ No new verified images proposed in this batch. The action completed successfully
 
 ## Unsupported or unavailable source pages
 
-- Sang Bleu with support TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/sang-bleu-tba-tba
 - THE EMO NIGHT TOUR (Hawthorne Theatre) — TITLE_NOT_VERIFIED — https://hawthornetheatre.com/event/the-emo-night-tour-20/hawthorne-theatre/portland-oregon/
+- Sang Bleu with support TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/sang-bleu-tba-tba
 - Void Lord • support TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/void-lord-tba-tba
 - Softgaze • Greyhound Go • support TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/softgaze-tba-tba
 - You, The Audience • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/you-the-audience-tba-tba

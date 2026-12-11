@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-10",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2068,
-  "addedOccurrences": 15,
-  "batchId": "auto-discovery-2026-12-10-127",
+  "totalOccurrences": 2072,
+  "addedOccurrences": 4,
+  "batchId": "auto-discovery-2026-12-10-128",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -284,11 +284,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-09-126",
       "addedOccurrences": 3
+    },
+    {
+      "batchId": "auto-discovery-2026-12-10-127",
+      "addedOccurrences": 15
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 647
+  "musicOccurrences": 649
 };
 window.SHOWS_EVENTS = [
   {
@@ -52564,6 +52568,77 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-bleakhouse-benefit-2026-12-11",
+    "title": "Bleakhouse presents Winter Benefit for Palestine — Dancing Plague",
+    "subtitle": "Artist tour confirmation · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Benefit",
+      "Start time unconfirmed"
+    ],
+    "musicStyles": [
+      "Goth & darkwave",
+      "Industrial & EBM",
+      "Electronic & dance"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Dancing Plague's official Bandcamp labels the artist's music darkwave, EBM, industrial and electronic; other bill members not independently classified.",
+      "urls": [
+        "https://dancingplague.bandcamp.com/track/heart-so-close"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2026-12-11T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "Confirm with organizer",
+    "free": null,
+    "age": "See organizer for event age policy",
+    "description": "Dancing Plague's artist-hosted tour listing confirms Dec 11 at High Limit Room. The GDP concert listing describes the Bleakhouse benefit and names Mannequin Twin, VTB, Possible Jumper, GDP, Insula, Teen Suicide and Dancing Plague; verify complete lineup and current status. Its time header conflicts with its description (6 PM doors, 6:30 PM music). Exact timing and admission remain unconfirmed.",
+    "source": "Dancing Plague · artist tour listing; GDP concert listing",
+    "url": "https://dancingplague.bandcamp.com/track/heart-so-close",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Artist-hosted Bandcamp shows section corroborated by dated music press and full-year GDP concert listing. Ticket access previously challenged; artist and supporting roster evidence do not prove availability. Retain date-only until timing is confirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dancing Plague artist tour and genre tags",
+        "url": "https://dancingplague.bandcamp.com/track/heart-so-close",
+        "kind": "artist",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "GDP concert listing — benefit roster and conflicting time fields",
+        "url": "https://www.bandsintown.com/e/109253160-gdp-at-high-limit-room?came_from=3110",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Post-Punk.com dated artist news",
+        "url": "https://post-punk.com/portlands-dancing-plague-shares-video-for-romantic-synthpop-single-heart-so-close-new-album-endlessness-announced/",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      },
+      {
+        "name": "Reported original Afton ticket — current status unverified",
+        "url": "https://aftontickets.com/event/buyticket/3rx7545291",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "statusReview": "Original ticket page could not be reverified; artist tour date corroborated; confirm current time, admission, and full lineup.",
+    "addedIn": "2026-12-10-high-limit-artist-review"
+  },
+  {
     "id": "auto-kenton-club-2026-12-11-37bb69bce2a5",
     "title": "Exploding Whales-Trouble Cuts Desert Shame",
     "subtitle": "Source-discovered venue event · details need review",
@@ -52948,6 +53023,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-14",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-showdown-2026-12-11-fcba9daf0dd8",
+    "title": "Fluff and Gravy Records 15th Anniversary Celebration Night Two featuring Alela Diane, Anna Tivel, and more",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-11T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "The Showdown",
+    "address": "1195 SE Powell Blvd, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 19:30 (Doors 19:00); original event-specific Google Calendar confirms 2026 date and time. Official The Showdown event listing; editorially verify category and genre.",
+    "source": "The Showdown",
+    "url": "https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/11/84/94_Original.jpg",
+      "sourceUrl": "https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/",
+      "origin": "official-venue-calendar",
+      "credit": "Original Showdown event artwork, distributed by TicketWeb",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "showdown",
       "method": "primary-source-collection"
     }
   },
@@ -89566,6 +89692,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-off-beat-2027-03-11-2da84f631148",
+    "title": "3/11 Upon Your Dead Body",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-11T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Off Beat",
+    "address": "8440 N Interstate Ave, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When March 11, 2027 · 7:00 pm - 7:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $21.75 Get Tickets 3/11 Upon Your Dead Body The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $18 ADV /$22 DOS All Ages • All Access • No Booze • No Jerks Friends of N",
+    "source": "The Off Beat / Friends of Noise",
+    "url": "https://calendar.friendsofnoise.org/shows/3-11-upon-your-dead-body-march-11-2027-753951",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/3-11-upon-your-dead-body-march-11-2027-753951",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/753/951/compressed/GRID.jpg?1796946470",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/3-11-upon-your-dead-body-march-11-2027-753951",
+      "origin": "official-event-page",
+      "credit": "Friends of Noise / The Off Beat — source-provided event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "the-off-beat",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-high-water-2027-03-11-34afdc0b7a41",
     "title": "Hear You Loud & Queer!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -104308,6 +104485,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-alberta-rose-theatre-2027-09-17-860dc6c2f142",
+    "title": "Gunhild Carling",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-09-17T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/gunhild-carling-2/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-10",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/gunhild-carling-2/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-10",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://albertarosetheatre.com/wp-content/uploads/2025/01/etix-Gunhild_2970791737052771.jfif",
+      "sourceUrl": "https://albertarosetheatre.com/event/gunhild-carling-2/alberta-rose-theatre/portland-oregon/",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Rose Theatre original event artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-10",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
