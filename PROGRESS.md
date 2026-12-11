@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 11 dark-scene coverage slice (proposed)
+
+Five exact original Midnight Society event pages reviewed for December 11–January 9: two DJ nights and three live bills, with source-backed Goth & darkwave, Post-punk and related tags. No upcoming approved Midnight/Six records in the inspected main snapshot. Candidates staged through existing review-only workflow, not directly published; no inferred recurrence or copied flyers. Added deathrock and spaced dark/cold-wave source wording to classification. Coffin Club still requires provider-issued API access (#77); its three previously reviewed future live bills are already in main. Midnight first-party calendar identified; automated intake remains disabled pending runner proof and room mapping. No change in trust policy. CI and next discovery output pending.
+
 ## At a glance
 
 **December 9 delivery slice (proposed):** Replace the hardcoded feature with up to five weekly rotating bills (core-scene priority); Dec 18 Spirit Possession / Nightfell / Puerta Negra and Nasalrod release bills reviewed against original sources. Add full upcoming occurrence reconciliation to daily discovery, distinguish missing/held/failed/ambiguous observations, and explicitly count the seven-day exception queue. Extend near-term direct checks to The Off Beat; flag unresolved Bleakfest #288. Pending CI and coordinated Portfolio release; full event-detail revalidation and rights confirmation remain open.
