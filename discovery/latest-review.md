@@ -1,4 +1,4 @@
-# SHOWS automated discovery review — 2026-12-10
+# SHOWS automated discovery review — 2026-12-11
 
 Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.
 
@@ -11,42 +11,40 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Black Water | Checked | 6 | 0 | 0 | 0 | 0 | 0 | 6 |
 | High Water Mark | Checked | 60 | 0 | 0 | 0 | 0 | 0 | 60 |
 | Soundcontrol PDX | Checked | 5 | 0 | 0 | 0 | 0 | 3 | 2 |
-| Twilight Cafe and Bar | Checked | 21 | 0 | 0 | 0 | 0 | 1 | 20 |
-| Star Theater | Checked | 42 | 0 | 0 | 0 | 0 | 2 | 40 |
+| Twilight Cafe and Bar | Checked | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
+| Star Theater | Checked | 42 | 0 | 0 | 0 | 0 | 1 | 41 |
 | Dante's | Checked | 42 | 0 | 0 | 0 | 0 | 3 | 39 |
 | Roseland Theater | Checked | 36 | 0 | 0 | 0 | 0 | 2 | 34 |
 | Wonder Ballroom | Checked | 28 | 0 | 0 | 0 | 0 | 10 | 18 |
 | Hawthorne Theatre | Checked | 39 | 0 | 0 | 0 | 0 | 2 | 37 |
-| Crystal Ballroom | Checked | 51 | 0 | 0 | 0 | 0 | 4 | 47 |
-| Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 2 | 28 |
-| Turn! Turn! Turn! | Checked | 20 | 0 | 0 | 0 | 0 | 4 | 16 |
+| Crystal Ballroom | Checked | 50 | 0 | 0 | 0 | 0 | 3 | 47 |
+| Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 1 | 29 |
+| Turn! Turn! Turn! | Checked | 21 | 2 | 2 | 0 | 2 | 4 | 15 |
 | Kenton Club | Checked | 6 | 0 | 0 | 0 | 0 | 2 | 4 |
-| Mississippi Studios / Polaris Hall | Checked | 132 | 0 | 0 | 0 | 0 | 5 | 127 |
+| Mississippi Studios / Polaris Hall | Checked | 134 | 0 | 0 | 0 | 0 | 9 | 125 |
 | Holocene | Checked | 55 | 0 | 0 | 0 | 0 | 14 | 41 |
 | Starday Tavern | Checked | 1594 | 0 | 0 | 0 | 0 | 45 | 1549 |
-| The Off Beat / Friends of Noise | Checked | 19 | 1 | 1 | 0 | 1 | 6 | 12 |
+| The Off Beat / Friends of Noise | Checked | 19 | 0 | 0 | 0 | 0 | 6 | 13 |
 | Aladdin Theater | Checked | 82 | 0 | 0 | 0 | 0 | 4 | 78 |
-| Mission Theater | Checked | 56 | 0 | 0 | 0 | 0 | 2 | 54 |
+| Mission Theater | Checked | 54 | 0 | 0 | 0 | 0 | 2 | 52 |
 | Nova PDX | Checked | 13 | 0 | 0 | 0 | 0 | 0 | 13 |
 | Lola's Room | Checked | 15 | 0 | 0 | 0 | 0 | 1 | 14 |
-| The Showdown | Checked | 46 | 1 | 0 | 1 | 1 | 13 | 32 |
+| The Showdown | Checked | 46 | 0 | 0 | 0 | 0 | 14 | 32 |
 | 45 East | Checked | 19 | 0 | 0 | 0 | 0 | 0 | 19 |
 | Doug Fir Lounge | Checked | 34 | 0 | 0 | 0 | 0 | 2 | 32 |
 | Mammoth Northwest | Checked | 71 | 0 | 0 | 0 | 0 | 8 | 63 |
-| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
+| The 1905 | Checked | 8 | 2 | 2 | 0 | 2 | 0 | 6 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 1 | 49 |
 | Alberta Street Pub | Checked | 50 | 0 | 0 | 0 | 0 | 5 | 45 |
-| Alberta Rose Theatre | Checked | 58 | 1 | 0 | 1 | 1 | 9 | 48 |
+| Alberta Rose Theatre | Checked | 57 | 0 | 0 | 0 | 0 | 9 | 48 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ### Classification review
 
-New candidate categories: **Music** 1 · **Unclassified** 2.
-**2 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 4.
+**0 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- The Showdown: Fluff and Gravy Records 15th Anniversary Celebration Night Two featuring Alela Diane, Anna Tivel, and more — https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/
-- Alberta Rose Theatre: Gunhild Carling — https://albertarosetheatre.com/event/gunhild-carling-2/alberta-rose-theatre/portland-oregon/
 
 ### Connections requiring work
 
@@ -76,7 +74,7 @@ New candidate categories: **Music** 1 · **Unclassified** 2.
 
 Compared only **uniquely matched event-specific primary URLs** found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 6** · Ambiguous matching source URLs: 4.
+**Potential changes: 5** · Ambiguous matching source URLs: 4.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
@@ -85,7 +83,6 @@ Compared only **uniquely matched event-specific primary URLs** found again in th
 | Listed time changed | Starday Tavern — Ringer & The Bells | 20:00 → 19:00 | https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
 | Listed time changed | The Showdown — Tropical Latin Goth Club NYE Pari | 20:00 → 21:00 | https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/ |
 | Listed time changed | Hawthorne Theatre — CODEFENDANTS + Jakob Nowell and THE CASTLE | 20:00 → 19:00 | https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/ |
-| Date changed | Alberta Rose Theatre — Gunhild Carling | 2027-02-25 → 2027-09-17 | https://albertarosetheatre.com/event/gunhild-carling-2/alberta-rose-theatre/portland-oregon/ |
 
 The 4 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
 
@@ -95,7 +92,7 @@ Distinct valid source occurrences before reconciliation, including already-publi
 
 | Source | Status | Observed | Known music | Structured roster | Matched bills | Performer records | Matched | Unmatched | New genre on bill | Lineup unverified |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| twilight | checked | 15 | 15 | 15 | 0 | 15 | 0 | 15 | 0 | 15 |
+| twilight | checked | 14 | 14 | 14 | 0 | 14 | 0 | 14 | 0 | 14 |
 
 ### Unmatched artist identity diagnostics
 
@@ -103,13 +100,12 @@ Reasons are evidence gaps, not genre assertions. Name and URL candidate counts a
 
 | Source | Reason | Performer observations |
 | --- | --- | ---: |
-| twilight | missing-identity-link | 15 |
+| twilight | missing-identity-link | 14 |
 
 #### twilight — individual unresolved performers
 
 | Date | Event | Performer | Reason | Registry name candidates | Registry URL candidates | Source identity links | Original listing |
 | --- | --- | --- | --- | ---: | ---: | --- | --- |
-| 2026-12-10 | Ignite w/ Year of the Cobra, Berzerk, Witness The End | Ignite w/ Year of the Cobra, Berzerk, Witness The End | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/467469/ignite-w-year-of-the-cobra-berzerk-witness-the-end |
 | 2026-12-11 | Clyde McGee &amp; The Milltailers, Jesco Payne &amp; the Pain Killers, Brooklyn Del &amp; The Revelators | Clyde McGee &amp; The Milltailers, Jesco Payne &amp; the Pain Killers, Brooklyn Del &amp; The Revelators | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/468545/clyde-mcgee-the-milltailers-jesco-payne-the-pain-killers-brooklyn-del-the-revelators |
 | 2026-12-12 | PUNKMAS 4! A Benefit for New Avenues for Youth w/ Systemic Collapse, The Seditionist, The Kops, Trans Panic | PUNKMAS 4! A Benefit for New Avenues for Youth w/ Systemic Collapse, The Seditionist, The Kops, Trans Panic | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/468999/punkmas-4-a-benefit-for-new-avenues-for-youth-w-systemic-collapse-the-seditionist-the-kops-trans-panic |
 | 2026-12-13 | Drowsy (Record Release Show) w/ Rapid Eye, Deaf Dreamer | Drowsy (Record Release Show) w/ Rapid Eye, Deaf Dreamer | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/468883/drowsy-record-release-show-w-rapid-eye-deaf-dreamer |
@@ -131,11 +127,10 @@ These names are parsed from a source field that repeats the full event title wit
 
 | Source | Collapsed fields | Fields with candidates | Artist candidate observations | Unparsed fields |
 | --- | ---: | ---: | ---: | ---: |
-| twilight | 15 | 10 | 31 | 5 |
+| twilight | 14 | 9 | 27 | 5 |
 
 | Date | Original event title | Parsing status | Artist candidates (registry name candidates in parentheses) | Original listing |
 | --- | --- | --- | --- | --- |
-| 2026-12-10 | Ignite w/ Year of the Cobra, Berzerk, Witness The End | candidate-lineup | Ignite (1); Year of the Cobra (1); Berzerk (1); Witness The End (1) | https://www.twilightcafeandbar.com/event/467469/ignite-w-year-of-the-cobra-berzerk-witness-the-end |
 | 2026-12-11 | Clyde McGee &amp; The Milltailers, Jesco Payne &amp; the Pain Killers, Brooklyn Del &amp; The Revelators | candidate-lineup | Clyde McGee &amp; The Milltailers (1); Jesco Payne &amp; the Pain Killers (0); Brooklyn Del &amp; The Revelators (0) | https://www.twilightcafeandbar.com/event/468545/clyde-mcgee-the-milltailers-jesco-payne-the-pain-killers-brooklyn-del-the-revelators |
 | 2026-12-12 | PUNKMAS 4! A Benefit for New Avenues for Youth w/ Systemic Collapse, The Seditionist, The Kops, Trans Panic | candidate-lineup | Systemic Collapse (1); The Seditionist (0); The Kops (1); Trans Panic (1) | https://www.twilightcafeandbar.com/event/468999/punkmas-4-a-benefit-for-new-avenues-for-youth-w-systemic-collapse-the-seditionist-the-kops-trans-panic |
 | 2026-12-13 | Drowsy (Record Release Show) w/ Rapid Eye, Deaf Dreamer | candidate-lineup | Drowsy (1); Rapid Eye (0); Deaf Dreamer (0) | https://www.twilightcafeandbar.com/event/468883/drowsy-record-release-show-w-rapid-eye-deaf-dreamer |
@@ -158,25 +153,23 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 3
+## New candidates: 4
 
-- the-off-beat: 1 proposals
-- showdown: 1 proposals
-- alberta-rose-theatre: 1 proposals
+- turn-turn-turn: 2 proposals
+- the-1905: 2 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2027-03-11 | 3/11 Upon Your Dead Body | The Off Beat | 19:00 (doors/show unverified) | https://calendar.friendsofnoise.org/shows/3-11-upon-your-dead-body-march-11-2027-753951 |
-| 2026-12-11 | Fluff and Gravy Records 15th Anniversary Celebration Night Two featuring Alela Diane, Anna Tivel, and more | The Showdown | 19:30 (doors/show unverified) | https://www.showdownpdx.com/tm-event/fluff-gravy-records-15th-anniversary-2/ |
-| 2027-09-17 | Gunhild Carling | Alberta Rose Theatre | 20:00 (doors/show unverified) | https://albertarosetheatre.com/event/gunhild-carling-2/alberta-rose-theatre/portland-oregon/ |
+| 2026-12-31 | Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL | Turn! Turn! Turn! | 20:00 (doors/show unverified) | https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030 |
+| 2027-03-30 | American Culture (Denver) + Spiderling + Bory + How Strange It Is | Turn! Turn! Turn! | 20:00 (doors/show unverified) | https://app.opendate.io/e/american-culture-denver-spiderling-bory-how-strange-it-is-march-30-2027-816998 |
+| 2026-12-13 | Wyatt Button Trio — 5:30 PM show | The 1905 | 17:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13298/2026-12-13 |
+| 2026-12-13 | Wyatt Button Trio — 7:30 PM show | The 1905 | 19:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13298/2026-12-13 |
 
-## Held for review: 150
+## Held for review: 151
 
 - [soundcontrol-pdx] Mustard Plug, The Planet Smashers, The Venomous Pinks — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204952/soundcontrol
 - [soundcontrol-pdx] Western Standard Time, The Cascadians, Weekend Kids, Impact Sound! — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204960/soundcontrol
 - [soundcontrol-pdx] Wolves in the Throne Room, Stygian Bough, Spirit Possession — Same venue/date; different existing bill; manual comparison https://www.treetix.com/event/204942/soundcontrol
-- [twilight] Ignite w/ Year of the Cobra, Berzerk, Witness The End — Same venue/date; different existing bill; manual comparison https://www.twilightcafeandbar.com/event/467469/ignite-w-year-of-the-cobra-berzerk-witness-the-end
-- [star-theater] MISSIO: Love & Heartbreak Tour with Ryan Oakes & Wrung — Same venue/date; different existing bill; manual comparison https://www.startheaterportland.com/tm-event/missio-love-heartbreak-tour-with-fifteenoeight-and-kent-osborne/
 - [star-theater] JOS&Eacute; JAMES SINGS SINATRA — Same venue/date; different existing bill; manual comparison https://www.startheaterportland.com/tm-event/jose-james-sings-sinatra-2/
 - [dantes] RHEA C. ARACHNE followed by Sinferno Cabaret — Same venue/date; different existing bill; manual comparison https://www.danteslive.com/tm-event/rhea-c-arachne-followed-by-sinferno-cabaret/
 - [dantes] VACILANDO followed by Sinferno Cabaret — Same venue/date; different existing bill; manual comparison https://www.danteslive.com/tm-event/vacilando-followed-by-sinferno-cabaret/
@@ -195,19 +188,21 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [wonder-ballroom] Xana - Where Else Would I Go? | Wonder Ballroom — Primary event title does not publish a full dated year https://wonderballroom.com/event/xana-where-else-would-i-go/wonder-ballroom/portland-oregon/
 - [hawthorne-theatre] Taylor Fest *RESCHEDULED DATE* — Venue reports show moved, canceled or postponed https://hawthornetheatre.com/event/taylor-fest-rescheduled-date/hawthorne-theatre/portland-oregon/
 - [hawthorne-theatre] HEATED DANCE PARTY: The Ultimate Rivalry Night — Same venue/date; different existing bill; manual comparison https://hawthornetheatre.com/event/heated-dance-party-the-ultimate-rivalry-night/hawthorne-theatre/portland-oregon/
-- [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/277005-angine-de-poitrine/
 - [crystal-ballroom] Angine De Poitrine — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/276842-angine-de-poitrine/
 - [crystal-ballroom] 4th Annual Celebration of the 1968 Grateful Dead Concerts — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/
 - [crystal-ballroom] Line ’em Up – Queer Line Dancing — Same venue/date; different existing bill; manual comparison https://www.crystalballroompdx.com/events/280683-line-em-up-queer-line-dancing/
-- [revolution-hall] Live Wire with Luke Burbank — Missing full weekday/year or source-provided UTC date on official show card https://www.etix.com/ticket/p/32891845/live-wire-with-luke-burbank-portland-revolution-hall
 - [revolution-hall] SOLD OUT: The Disco Biscuits NYE — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall
-- [turn-turn-turn] Super Taken + The Legendary Mark Peter Savage + Dan Lurie — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/super-taken-the-legendary-mark-peter-savage-dan-lurie-december-10-2026-805026
 - [turn-turn-turn] Love Hiss (duo) + AC Sapphire + Elizabeth Venable (Fronjentress) — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-venable-fronjentress-december-13-2026-805028
 - [turn-turn-turn] Tracey Nelson + Joe Glass — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468
+- [turn-turn-turn] Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224
 - [turn-turn-turn] Junkface + Happy Sad Face (LA) + Sweet Treats — Same venue/date; different existing bill; manual comparison https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331
 - [kenton-club] (2026-12-12) The Trabants Holiday Review performing (The Ventures Christmas Album) Monovisions-The No Goes- Los Spooks-Cheex- — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
 - [kenton-club] (2026-12-26) NO Show New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Kenton roster already has a bill on this date; check for a lineup update or a separate event https://www.kentonclub.com/
+- [mississippi-polaris] Untitled — Source venue ID and original ticket room disagree 
+- [mississippi-polaris] Untitled — Source venue ID and original ticket room disagree 
 - [mississippi-polaris] SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE! — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios
+- [mississippi-polaris] Untitled — Source venue ID and original ticket room disagree 
+- [mississippi-polaris] Untitled — Source venue ID and original ticket room disagree 
 - [mississippi-polaris] Generación Suicida — Source venue ID and original ticket room disagree 
 - [mississippi-polaris] SOLD OUT: Danielle Ponder - Everything Has Changed: The Tour — Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/52316729/sold-outdanielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios
 - [mississippi-polaris] MOVED TO REVOLUTION HALL: Ruby Waters - Suppre$$ions North America Tour — Original listing indicates change or cancellation 
@@ -289,6 +284,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [showdown] Whiskey Wednesday with William Surly & the Barroom Gospel and Keston Brouillette & the Pickled Hearts — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-william-surly-the-barroom-gospel-and-keston-brouillette-the-pickled-hearts-7/
 - [showdown] Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction — Original event detail lacks unambiguous full-year Google Calendar date https://www.showdownpdx.com/tm-event/country-waltz-with-western-edition-and-dance-lessons-with-cjs-country-dance-instruction/
 - [showdown] Winter Solstice Celebration: Butterchurch/Sm&ouml;rkyrka with Scandi Dance Lessons and A Winter Song Circle — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/
+- [showdown] Whiskey Wednesday with Intermediate Two-Step Lessons and The James Sasser Quintet with TK's Four Dollars Short — Original event detail lacks unambiguous full-year Google Calendar date https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-james-sasser-quintet/
 - [showdown] JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/
 - [showdown] MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory — Original Showdown calendar title conflicts with event-specific detail https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/
 - [showdown] Two-Step Tuesday with Patsy's Decline and Two Step Lessons with Robbie — Original event detail lacks unambiguous full-year Google Calendar date https://www.showdownpdx.com/tm-event/two-step-tuesday-with-patsys-decline-and-two-step-lessons-with-robbie/
@@ -337,11 +333,11 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 
 ## Explicit editorial-only import candidates
 
-- Proposed: Bleakhouse presents Winter Benefit for Palestine — Dancing Plague — https://dancingplague.bandcamp.com/track/heart-so-close (source reviewed Dec 10; check current availability and any artwork rights)
 - Not added: the-coffin-club-soriah-2026-12-12 — Existing ID or original ticket URL
 - Not added: the-coffin-club-krampus-nacht-2026-12-18 — Existing ID or original ticket URL
 - Not added: the-coffin-club-new-years-eve-ball-2026-12-31 — Existing ID or original ticket URL
 - Not added: azoth-neon-wasteland-2026-12-12 — Existing ID or original ticket URL
-- Not added: the-goodfoot-night-school-2026-12-10 — Existing ID or original ticket URL
+- Not added: the-goodfoot-night-school-2026-12-10 — Past occurrence
 - Not added: the-goodfoot-soul-stew-2026-12-11 — Existing ID or original ticket URL
-- Not added: high-limit-room-sunday-cruise-friend-2026-12-10 — Existing ID or original ticket URL
+- Not added: high-limit-room-sunday-cruise-friend-2026-12-10 — Past occurrence
+- Not added: high-limit-room-bleakhouse-benefit-2026-12-11 — Existing ID or original ticket URL
