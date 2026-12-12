@@ -1,25 +1,26 @@
-# TreeTix provider-wide source reconciliation — 2026-12-10
+# TreeTix provider-wide source reconciliation — 2026-12-11
 
 **Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-10T17:36:43Z. No verified pagination or upstream total; coverage is limited to this response.
-**Scope:** publicly listed events with source dates from 2026-12-10 through 2028-01-14 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
+**Scope:** publicly listed events with source dates from 2026-12-11 through 2028-01-15 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
 **Safety:** this report does not import new producers, approve events, infer genres, or delete missing/rescheduled listings. Every source format is considered; unknown type is not an exclusion.
 
 ## Snapshot dispositions
 
-- Raw provider records: **85**; records not excluded for time/geography: **65**.
+- Raw provider records: **85**; records not excluded for time/geography: **64**.
 - Disposition is source-specific; a possible duplicate is **not** proof of an approved matching event.
 
 | Disposition | Records |
 | --- | ---: |
-| approved | 62 |
+| approved | 61 |
 | outside-geography | 20 |
+| outside-horizon | 1 |
 | possible-cross-source-match | 3 |
 
 ## Original producer calendars
 
 | Producer calendar | Source records in reporting scope | Approved by ID | Proposed by ID | Needs review |
 | --- | ---: | ---: | ---: | ---: |
-| highwatermark | 60 | 60 | 0 | 0 |
+| highwatermark | 59 | 59 | 0 | 0 |
 | soundcontrol | 5 | 2 | 0 | 3 |
 
 ## Near-term source denominator (30 / 60 / 90 days)
@@ -28,9 +29,9 @@ Counts describe the observed feed, not an expected quota. Missing upstream pages
 
 | Horizon | Through | Provider records in scope | Approved by ID | Proposed by ID | Exception / investigation |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 30 days | 2027-01-09 | 16 | 16 | 0 | 0 |
-| 60 days | 2027-02-08 | 24 | 22 | 0 | 2 |
-| 90 days | 2027-03-10 | 32 | 29 | 0 | 3 |
+| 30 days | 2027-01-10 | 15 | 15 | 0 | 0 |
+| 60 days | 2027-02-09 | 25 | 22 | 0 | 3 |
+| 90 days | 2027-03-11 | 32 | 29 | 0 | 3 |
 
 ## Event-by-event exceptions
 
@@ -46,7 +47,7 @@ Each feed row appears once below. Matching SHOWS IDs are references for investig
 
 | Feed row | Producer | TreeTix ID | Source date | Event | Location | Disposition | SHOWS ID(s) | Reason |
 | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | highwatermark | 204907 | 2026-12-10 | [Hear You Loud & Queer!](https://www.treetix.com/event/204907/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-10-363c772c683d | Exact original TreeTix event identity in approved SHOWS data |
+| 1 | highwatermark | 204907 | 2026-12-10 | [Hear You Loud & Queer!](https://www.treetix.com/event/204907/highwatermark) | High Water Mark Lounge · Portland, OR | outside-horizon |  | Past listing |
 | 2 | highwatermark | 204967 | 2026-12-11 | [Filthy Dyke!](https://www.treetix.com/event/204967/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-11-160c73f0a2a8 | Exact original TreeTix event identity in approved SHOWS data |
 | 3 | highwatermark | 204953 | 2026-12-12 | [Left Of The Dial, Hot Honey](https://www.treetix.com/event/204953/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-12-bb096780ab95 | Exact original TreeTix event identity in approved SHOWS data |
 | 4 | whatssofunnynetwork | 204847 | 2026-12-13 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204847/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |

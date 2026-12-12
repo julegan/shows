@@ -2,7 +2,7 @@
 
 Compared only **uniquely matched event-specific primary URLs** found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 6** · Ambiguous matching source URLs: 4.
+**Potential changes: 5** · Ambiguous matching source URLs: 4.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
@@ -11,6 +11,5 @@ Compared only **uniquely matched event-specific primary URLs** found again in th
 | Listed time changed | Starday Tavern — Ringer & The Bells | 20:00 → 19:00 | https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
 | Listed time changed | The Showdown — Tropical Latin Goth Club NYE Pari | 20:00 → 21:00 | https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/ |
 | Listed time changed | Hawthorne Theatre — CODEFENDANTS + Jakob Nowell and THE CASTLE | 20:00 → 19:00 | https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/ |
-| Date changed | Alberta Rose Theatre — Gunhild Carling | 2027-02-25 → 2027-09-17 | https://albertarosetheatre.com/event/gunhild-carling-2/alberta-rose-theatre/portland-oregon/ |
 
 The 4 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
