@@ -29,3 +29,7 @@ A zero denominator means unavailable, not zero retention. Keep a few complete we
 - No GA4 property access is implied by repo access. Report configuration, historical counts and live validation remain pending until verified in the property.
 
 References: [GA4 sessions](https://support.google.com/analytics/answer/9191807/), [user stickiness](https://support.google.com/analytics/answer/12993725), [dimensions and metrics](https://support.google.com/analytics/table/13948007), [BigQuery example queries](https://developers.google.com/analytics/bigquery/basic-queries).
+
+## Featured lineup pilot
+
+A listening offer is one `shows_music_impression` per playable artist rendered in an opened featured event sheet. The `shows_music_request` event records an intentional player load. Direct artist links generate `shows_artist_outbound`, and the existing `shows_outbound_click` captures the official listing action. An iframe error reported to SHOWS generates `shows_music_error`; this count is a lower bound because the browser may hide third-party failures. Bandcamp has no verified playback signal available to the site, so start, engaged listening and completion are unknown. Review counts and denominators over two to four featured cycles before setting targets or registering high-cardinality dimensions.
