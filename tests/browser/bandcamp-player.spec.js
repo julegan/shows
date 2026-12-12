@@ -7,6 +7,16 @@ test('featured artist embeds load on request and unload on switch and close', as
     window.musicEvents = [];
     window.portfolioAnalytics = {track: (name, params) => window.musicEvents.push({name, params})};
   });
+  const eventId = 'auto-black-water-2026-12-18-b020152f227a';
+  const fixture = {
+    id: eventId, title: 'NIGHTFELL / SPIRIT POSSESSION / PUERTA NEGRA', venue: 'Black Water',
+    category: 'Music', startsAt: '2026-12-18T19:00:00-08:00',
+    url: 'https://bar.blackwaterpdx.com/', sources: [], tags: []
+  };
+  await page.route('**/events.js*', route => route.fulfill({
+    contentType: 'application/javascript',
+    body: 'window.SHOWS_EVENTS = ' + JSON.stringify([fixture]) + ';'
+  }));
   const playerRequests = [];
   await page.route('https://bandcamp.com/EmbeddedPlayer/**', async route => {
     playerRequests.push(route.request().url());
@@ -54,11 +64,11 @@ test('featured artist embeds load on request and unload on switch and close', as
   ]);
   expect(signals.at(-1).params).toMatchObject({artist_id: 'nightfell-pdx', provider: 'bandcamp', featured: true});
 
-  await page.goto('http://127.0.0.1:8000/?event=auto-black-water-2026-12-18-b020152f227a');
+  await page.goto('http://127.0.0.1:8000/?event=' + eventId);
   await expect(lineup.getByRole('heading')).toBeVisible();
   await expect(dialog.locator('iframe')).toHaveCount(0);
   await page.clock.setFixedTime(new Date('2026-12-21T12:00:00-08:00'));
-  await page.goto('http://127.0.0.1:8000/?event=auto-black-water-2026-12-18-b020152f227a');
+  await page.goto('http://127.0.0.1:8000/?event=' + eventId);
   await expect(dialog).toBeVisible();
   await expect(lineup).toHaveCount(0);
 });
