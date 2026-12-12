@@ -16,15 +16,9 @@ For each date window: establish the expected eligible source roster independentl
 
 Use existing source reconciliation, discovery and classification reports together: [#158](https://github.com/julegan/shows/issues/158), [#100](https://github.com/julegan/shows/issues/100), source-specific issues, and the operational scorecard. Next instrumentation: date/venue-level joined coverage and classification evidence, source roster denominators, missing/held/stale/ambiguous records, unknown sources, classification quality and live parity. Keep independent denominators; do not average them into a reassuring composite score. Until implemented and measured, report these measures as unknown where necessary. Do not repeat completed audits or count unmerged proposals as live repairs.
 
-## Next: make coverage resilient
+## Next delivery: artist discovery MVP — listen to the lineup
 
-Permanent product responsibility, not a one-time milestone. Extend current per-run health diagnostics into historical anomaly detection and source lifecycle tracking; investigate empty or degraded sources, verify closures and moves, discover replacement channels, and retire obsolete integrations without destroying history. Preserve original evidence and authorized access. Social-first discovery remains a difficult but important research area ([#120](https://github.com/julegan/shows/issues/120)); alternate feeds, direct publisher relationships and source-owner cooperation are preferable to restricted scraping.
-
-Progressively move repeatable collection, evidence normalization, reporting and health checks into GitHub Actions so AI-assisted research focuses on exceptions and source changes. See [ARCHITECTURE.md](ARCHITECTURE.md) for the target design; implement in coherent, tested outcome-sized delivery packages; small commits may be grouped into one reviewed PR.
-
-## Planned feature: artist discovery MVP — listen to the lineup
-
-**Owner-aligned direction, December 12, 2026.** Reduce the friction between finding an unfamiliar live act and becoming a listener, attending a show or supporting the artist. Favor independent-artist-friendly channels without excluding widely adopted listening services; use the listener's preferred channel to help artists gain fans. This feature is agreed for the roadmap, not started; date-first calendar coverage and classification remain the highest priority. Implementation timing is a separate decision.
+**Owner-aligned direction, December 12, 2026.** Reduce the friction between finding an unfamiliar live act and becoming a listener, attending a show or supporting the artist. Favor independent-artist-friendly channels without excluding widely adopted listening services; use the listener's preferred channel to help artists gain fans. **Priority update (owner direction December 12, 2026):** make this bounded MVP the next discretionary development delivery, ahead of broader coverage-resilience enhancements and regional expansion. Do not wait for every calendar coverage gap to close before starting the MVP. Date-first coverage and accurate classification remain the highest ongoing operational responsibility: continue routine discovery, validation, publication and urgent corrections during feature delivery, preserve open coverage blockers and do not relax completion criteria. MVP implementation has not started.
 
 ### Initial scope and acceptance
 
@@ -40,6 +34,12 @@ Progressively move repeatable collection, evidence normalization, reporting and 
 Ordinary official embeds are the initial path; no new backend or audio hosting is intended. Automated Bandcamp catalog discovery, embed generation and usage limits at scale remain unverified. Confirm permitted access and any limits directly with Bandcamp before automating; do not scrape, bypass access controls, proxy or redistribute recordings, or rely on undocumented interfaces. An MVP using verified official embed references does not depend on a general-purpose catalog API. See [Bandcamp embedding help](https://get.bandcamp.help/hc/en-us/search?query=embed), [Bandcamp developer documentation](https://bandcamp.com/developer), [SoundCloud Widget API](https://developers.soundcloud.com/docs/api/html5-widget) and [Spotify Embeds](https://developer.spotify.com/documentation/embeds).
 
 Initial effort estimate: 9–15 engineering hours (roughly one to two development days), excluding PR review, provider permissions, GA4 configuration access and comprehensive coverage. Validate estimate during implementation. Out of scope: whole-calendar enrichment, automated Bandcamp extraction, accounts, playlists, persistent playback and audio hosting. Later research: artist/promoter submission of preferred recordings via the existing feedback mechanism; evaluate once the MVP provides evidence. Expand only after reviewing value, maintenance burden and provider permissions.
+
+## After the MVP: make coverage resilient
+
+Permanent product responsibility, not a one-time milestone. Extend current per-run health diagnostics into historical anomaly detection and source lifecycle tracking; investigate empty or degraded sources, verify closures and moves, discover replacement channels, and retire obsolete integrations without destroying history. Preserve original evidence and authorized access. Social-first discovery remains a difficult but important research area ([#120](https://github.com/julegan/shows/issues/120)); alternate feeds, direct publisher relationships and source-owner cooperation are preferable to restricted scraping.
+
+Progressively move repeatable collection, evidence normalization, reporting and health checks into GitHub Actions so AI-assisted research focuses on exceptions and source changes. See [ARCHITECTURE.md](ARCHITECTURE.md) for the target design; implement in coherent, tested outcome-sized delivery packages; small commits may be grouped into one reviewed PR.
 
 ## Later: region-ready operation
 
