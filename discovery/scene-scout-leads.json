@@ -701,6 +701,17 @@
       "firstSeenOn": "2026-11-06"
     },
     {
+      "url": "https://thisischlorine.bandcamp.com/",
+      "titleHint": "Chlorine",
+      "source": "registry-the-six",
+      "from": "https://themidnightsocietypdx.net/the-sx/",
+      "type": "possible-music-ticket-or-organizer-source",
+      "confidence": "research-only",
+      "why": "onent-id=\"d01c55c147fc48381ff0\" id=\"block-d01c55c147fc48381ff0\"> Chlorine - Portland grunge pop with punk roots, heard on singles like “Novocaine” and “Cruel Wo",
+      "rank": 3,
+      "firstSeenOn": "2026-12-12"
+    },
+    {
       "url": "https://wilfsrestaurant.com/event/1821/",
       "titleHint": "Ron Steen Jazz Vocal Showcase with Paula Byrne",
       "source": "music-wilfs",
