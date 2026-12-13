@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-11",
+  "sourceCheckedAt": "2026-12-12",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2076,
-  "addedOccurrences": 4,
-  "batchId": "auto-discovery-2026-12-11-129",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2077,
+  "addedOccurrences": 1,
+  "batchId": "trusted-original-2026-12-12",
+  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -71033,6 +71033,55 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "alberta-rose-theatre"
+    }
+  },
+  {
+    "id": "auto-jack-london-revue-2027-01-08-3ee497fb98b7",
+    "title": "HENRY IVIE-GARDNER",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-08T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Soul'd Out Presents - The Henry Ivie-Gardner Trio Doors: 7:00 Show: 8:00 21+ Henry Ivie-Gardner is a 23 year old guitarist, and composer from Bend, OR. His music blends elements of folk, jazz, ambient, and impressionism to create a nourishing tapestry of sou",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/henry-ivie-gardner/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-12",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/henry-ivie-gardner/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-12",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-12",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "jack-london-revue"
     }
   },
   {
