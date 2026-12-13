@@ -1,27 +1,27 @@
-# TreeTix provider-wide source reconciliation — 2026-12-11
+# TreeTix provider-wide source reconciliation — 2026-12-12
 
-**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-10T17:36:43Z. No verified pagination or upstream total; coverage is limited to this response.
-**Scope:** publicly listed events with source dates from 2026-12-11 through 2028-01-15 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
+**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-12T16:44:00Z. No verified pagination or upstream total; coverage is limited to this response.
+**Scope:** publicly listed events with source dates from 2026-12-12 through 2028-01-16 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
 **Safety:** this report does not import new producers, approve events, infer genres, or delete missing/rescheduled listings. Every source format is considered; unknown type is not an exclusion.
 
 ## Snapshot dispositions
 
-- Raw provider records: **85**; records not excluded for time/geography: **64**.
+- Raw provider records: **85**; records not excluded for time/geography: **65**.
 - Disposition is source-specific; a possible duplicate is **not** proof of an approved matching event.
 
 | Disposition | Records |
 | --- | ---: |
-| approved | 61 |
+| approved | 60 |
 | outside-geography | 20 |
-| outside-horizon | 1 |
 | possible-cross-source-match | 3 |
+| proposed | 2 |
 
 ## Original producer calendars
 
 | Producer calendar | Source records in reporting scope | Approved by ID | Proposed by ID | Needs review |
 | --- | ---: | ---: | ---: | ---: |
-| highwatermark | 59 | 59 | 0 | 0 |
-| soundcontrol | 5 | 2 | 0 | 3 |
+| highwatermark | 59 | 58 | 1 | 0 |
+| soundcontrol | 6 | 2 | 1 | 3 |
 
 ## Near-term source denominator (30 / 60 / 90 days)
 
@@ -29,15 +29,17 @@ Counts describe the observed feed, not an expected quota. Missing upstream pages
 
 | Horizon | Through | Provider records in scope | Approved by ID | Proposed by ID | Exception / investigation |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 30 days | 2027-01-10 | 15 | 15 | 0 | 0 |
-| 60 days | 2027-02-09 | 25 | 22 | 0 | 3 |
-| 90 days | 2027-03-11 | 32 | 29 | 0 | 3 |
+| 30 days | 2027-01-11 | 15 | 14 | 1 | 0 |
+| 60 days | 2027-02-10 | 26 | 21 | 2 | 3 |
+| 90 days | 2027-03-12 | 33 | 28 | 2 | 3 |
 
 ## Event-by-event exceptions
 
 This review queue shows pending and unresolved rows, with the nearest dated events first. Geographic and date exclusions are in the full inventory.
 
+- 2027-01-04 — [Lenny's 50TH Birthday!](https://www.treetix.com/event/204972/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-04-153f0732e652
 - 2027-01-15 — [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-15-994729e5f0a0
+- 2027-01-22 — [Great Falls, Lana del Rabies, Dry Wedding, Victory Over the Sun](https://www.treetix.com/event/204971/soundcontrol) · High Water Mark Lounge · producer soundcontrol · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-soundcontrol-pdx-2027-01-22-cbd3d172e62c
 - 2027-01-23 — [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-23-8e200ad20dfc
 - 2027-02-09 — [Wolves in the Throne Room, Stygian Bough, Spirit Possession](https://www.treetix.com/event/204942/soundcontrol) · Wonder Ballroom · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-wonder-ballroom-2027-02-09-cba3ae68a926
 
@@ -47,34 +49,34 @@ Each feed row appears once below. Matching SHOWS IDs are references for investig
 
 | Feed row | Producer | TreeTix ID | Source date | Event | Location | Disposition | SHOWS ID(s) | Reason |
 | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | highwatermark | 204907 | 2026-12-10 | [Hear You Loud & Queer!](https://www.treetix.com/event/204907/highwatermark) | High Water Mark Lounge · Portland, OR | outside-horizon |  | Past listing |
-| 2 | highwatermark | 204967 | 2026-12-11 | [Filthy Dyke!](https://www.treetix.com/event/204967/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-11-160c73f0a2a8 | Exact original TreeTix event identity in approved SHOWS data |
-| 3 | highwatermark | 204953 | 2026-12-12 | [Left Of The Dial, Hot Honey](https://www.treetix.com/event/204953/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-12-bb096780ab95 | Exact original TreeTix event identity in approved SHOWS data |
-| 4 | whatssofunnynetwork | 204847 | 2026-12-13 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204847/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 5 | highwatermark | 204726 | 2026-12-15 | [Karaoke Night - Free!](https://www.treetix.com/event/204726/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-15-32333ff2ce4d | Exact original TreeTix event identity in approved SHOWS data |
-| 6 | highwatermark | 204969 | 2026-12-17 | [Stroganoff, Slurrs, Found Found Footage](https://www.treetix.com/event/204969/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-17-eb11446f3e9f | Exact original TreeTix event identity in approved SHOWS data |
-| 7 | highwatermark | 204965 | 2026-12-18 | [All Worked Up, Witness the End, Lost Glory, Sidewalk Slam](https://www.treetix.com/event/204965/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-18-9ffa761be2ea | Exact original TreeTix event identity in approved SHOWS data |
-| 8 | highwatermark | 204944 | 2026-12-19 | [Kadabra, Moon Destroys, Death Parade](https://www.treetix.com/event/204944/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-19-e692685d1807 | Exact original TreeTix event identity in approved SHOWS data |
-| 9 | whatssofunnynetwork | 204848 | 2026-12-20 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204848/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 10 | soundcontrol | 204929 | 2026-12-20 | [Early Moods, H.O.G., Stainless](https://www.treetix.com/event/204929/soundcontrol) | High Water Mark Lounge · Portland, OR | approved | auto-soundcontrol-pdx-2026-12-20-7e9fe44c6451 | Exact original TreeTix event identity in approved SHOWS data |
-| 11 | highwatermark | 204727 | 2026-12-22 | [Karaoke Night - Free!](https://www.treetix.com/event/204727/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-22-51fb481de39b | Exact original TreeTix event identity in approved SHOWS data |
-| 12 | peacock | 204824 | 2026-12-25 | [Night Journey Rewind Presents](https://www.treetix.com/event/204824/peacock) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 13 | highwatermark | 204966 | 2026-12-26 | [DJ Autism Kitty](https://www.treetix.com/event/204966/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-26-5a7a8812c07a | Exact original TreeTix event identity in approved SHOWS data |
-| 14 | whatssofunnynetwork | 204849 | 2026-12-27 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204849/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 15 | peacock | 204945 | 2026-12-27 | [The Peacock Lounge hosts Destiny Muhammad](https://www.treetix.com/event/204945/peacock) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 16 | highwatermark | 204956 | 2026-12-27 | [Paint Fight! - Wrastle in the Castle](https://www.treetix.com/event/204956/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-27-d706d74caf6a | Exact original TreeTix event identity in approved SHOWS data |
-| 17 | highwatermark | 204728 | 2026-12-29 | [Karaoke Night - Free!](https://www.treetix.com/event/204728/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-29-7c563399179a | Exact original TreeTix event identity in approved SHOWS data |
-| 18 | highwatermark | 204968 | 2026-12-30 | [Free Show! Nate's birthday party!](https://www.treetix.com/event/204968/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-30-7d5660040c62 | Exact original TreeTix event identity in approved SHOWS data |
-| 19 | highwatermark | 204958 | 2027-01-02 | [Fixin to Die, Beast Parade, Heaper](https://www.treetix.com/event/204958/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-02-18beeb1320e0 | Exact original TreeTix event identity in approved SHOWS data |
-| 20 | whatssofunnynetwork | 204850 | 2027-01-03 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204850/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 21 | highwatermark | 204729 | 2027-01-05 | [Karaoke Night - Free!](https://www.treetix.com/event/204729/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-05-b5af73007ca2 | Exact original TreeTix event identity in approved SHOWS data |
-| 22 | highwatermark | 204963 | 2027-01-09 | [Less Light, Years of Sun, Smokeeater, World Three](https://www.treetix.com/event/204963/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-09-572effd458ea | Exact original TreeTix event identity in approved SHOWS data |
-| 23 | whatssofunnynetwork | 204851 | 2027-01-10 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204851/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 24 | highwatermark | 204730 | 2027-01-12 | [Karaoke Night - Free!](https://www.treetix.com/event/204730/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-12-e04539eaf485 | Exact original TreeTix event identity in approved SHOWS data |
-| 25 | highwatermark | 204908 | 2027-01-14 | [Hear You Loud & Queer!](https://www.treetix.com/event/204908/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-14-5be3ced904b9 | Exact original TreeTix event identity in approved SHOWS data |
-| 26 | soundcontrol | 204952 | 2027-01-15 | [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) | Dante's · Portland, OR | possible-cross-source-match | auto-dantes-2027-01-15-994729e5f0a0 | Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison |
-| 27 | whatssofunnynetwork | 204852 | 2027-01-17 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204852/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 28 | highwatermark | 204731 | 2027-01-19 | [Karaoke Night - Free!](https://www.treetix.com/event/204731/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-19-1fc717644e18 | Exact original TreeTix event identity in approved SHOWS data |
+| 1 | highwatermark | 204953 | 2026-12-12 | [Left Of The Dial, Hot Honey](https://www.treetix.com/event/204953/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-12-bb096780ab95 | Exact original TreeTix event identity in approved SHOWS data |
+| 2 | whatssofunnynetwork | 204847 | 2026-12-13 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204847/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 3 | highwatermark | 204726 | 2026-12-15 | [Karaoke Night - Free!](https://www.treetix.com/event/204726/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-15-32333ff2ce4d | Exact original TreeTix event identity in approved SHOWS data |
+| 4 | highwatermark | 204969 | 2026-12-17 | [Stroganoff, Slurrs, Found Found Footage](https://www.treetix.com/event/204969/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-17-eb11446f3e9f | Exact original TreeTix event identity in approved SHOWS data |
+| 5 | highwatermark | 204965 | 2026-12-18 | [All Worked Up, Witness the End, Lost Glory, Sidewalk Slam](https://www.treetix.com/event/204965/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-18-9ffa761be2ea | Exact original TreeTix event identity in approved SHOWS data |
+| 6 | highwatermark | 204944 | 2026-12-19 | [Kadabra, Moon Destroys, Death Parade](https://www.treetix.com/event/204944/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-19-e692685d1807 | Exact original TreeTix event identity in approved SHOWS data |
+| 7 | whatssofunnynetwork | 204848 | 2026-12-20 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204848/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 8 | soundcontrol | 204929 | 2026-12-20 | [Early Moods, H.O.G., Stainless](https://www.treetix.com/event/204929/soundcontrol) | High Water Mark Lounge · Portland, OR | approved | auto-soundcontrol-pdx-2026-12-20-7e9fe44c6451 | Exact original TreeTix event identity in approved SHOWS data |
+| 9 | highwatermark | 204727 | 2026-12-22 | [Karaoke Night - Free!](https://www.treetix.com/event/204727/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-22-51fb481de39b | Exact original TreeTix event identity in approved SHOWS data |
+| 10 | peacock | 204824 | 2026-12-25 | [Night Journey Rewind Presents](https://www.treetix.com/event/204824/peacock) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 11 | highwatermark | 204966 | 2026-12-26 | [DJ Autism Kitty](https://www.treetix.com/event/204966/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-26-5a7a8812c07a | Exact original TreeTix event identity in approved SHOWS data |
+| 12 | whatssofunnynetwork | 204849 | 2026-12-27 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204849/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 13 | peacock | 204945 | 2026-12-27 | [The Peacock Lounge hosts Destiny Muhammad](https://www.treetix.com/event/204945/peacock) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 14 | highwatermark | 204956 | 2026-12-27 | [Paint Fight! - Wrastle in the Castle](https://www.treetix.com/event/204956/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-27-d706d74caf6a | Exact original TreeTix event identity in approved SHOWS data |
+| 15 | highwatermark | 204728 | 2026-12-29 | [Karaoke Night - Free!](https://www.treetix.com/event/204728/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-29-7c563399179a | Exact original TreeTix event identity in approved SHOWS data |
+| 16 | highwatermark | 204968 | 2026-12-30 | [Free Show! Nate's birthday party!](https://www.treetix.com/event/204968/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-30-7d5660040c62 | Exact original TreeTix event identity in approved SHOWS data |
+| 17 | highwatermark | 204958 | 2027-01-02 | [Fixin to Die, Beast Parade, Heaper](https://www.treetix.com/event/204958/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-02-18beeb1320e0 | Exact original TreeTix event identity in approved SHOWS data |
+| 18 | whatssofunnynetwork | 204850 | 2027-01-03 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204850/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 19 | highwatermark | 204972 | 2027-01-04 | [Lenny's 50TH Birthday!](https://www.treetix.com/event/204972/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-04-153f0732e652 | Present in pending discovery dataset, not yet approved |
+| 20 | highwatermark | 204729 | 2027-01-05 | [Karaoke Night - Free!](https://www.treetix.com/event/204729/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-05-b5af73007ca2 | Exact original TreeTix event identity in approved SHOWS data |
+| 21 | highwatermark | 204963 | 2027-01-09 | [Less Light, Years of Sun, Smokeeater, World Three](https://www.treetix.com/event/204963/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-09-572effd458ea | Exact original TreeTix event identity in approved SHOWS data |
+| 22 | whatssofunnynetwork | 204851 | 2027-01-10 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204851/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 23 | highwatermark | 204730 | 2027-01-12 | [Karaoke Night - Free!](https://www.treetix.com/event/204730/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-12-e04539eaf485 | Exact original TreeTix event identity in approved SHOWS data |
+| 24 | highwatermark | 204908 | 2027-01-14 | [Hear You Loud & Queer!](https://www.treetix.com/event/204908/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-14-5be3ced904b9 | Exact original TreeTix event identity in approved SHOWS data |
+| 25 | soundcontrol | 204952 | 2027-01-15 | [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) | Dante's · Portland, OR | possible-cross-source-match | auto-dantes-2027-01-15-994729e5f0a0 | Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison |
+| 26 | whatssofunnynetwork | 204852 | 2027-01-17 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204852/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
+| 27 | highwatermark | 204731 | 2027-01-19 | [Karaoke Night - Free!](https://www.treetix.com/event/204731/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-19-1fc717644e18 | Exact original TreeTix event identity in approved SHOWS data |
+| 28 | soundcontrol | 204971 | 2027-01-22 | [Great Falls, Lana del Rabies, Dry Wedding, Victory Over the Sun](https://www.treetix.com/event/204971/soundcontrol) | High Water Mark Lounge · Portland, OR | proposed | auto-soundcontrol-pdx-2027-01-22-cbd3d172e62c | Present in pending discovery dataset, not yet approved |
 | 29 | soundcontrol | 204960 | 2027-01-23 | [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) | Dante's · Portland, OR | possible-cross-source-match | auto-dantes-2027-01-23-8e200ad20dfc | Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison |
 | 30 | whatssofunnynetwork | 204853 | 2027-01-24 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204853/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 31 | highwatermark | 204732 | 2027-01-26 | [Karaoke Night - Free!](https://www.treetix.com/event/204732/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-26-81ecf6dbb53f | Exact original TreeTix event identity in approved SHOWS data |
