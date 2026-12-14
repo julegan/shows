@@ -7,6 +7,7 @@ const text=fs.readFileSync(path.resolve(__dirname,"../.github/workflows/discover
 const required=[
  "Find one existing rolling discovery review",
  "Discover source-listed upcoming events",
+ "Reconcile PDX//SUBVERT shows and stage verified additions for review",
  "Propose official art for existing and newly discovered music listings",
  "Record source outcomes and monthly horizon",
  "Retain both review reports even on no-change days",
@@ -61,6 +62,14 @@ assert(text.includes('gh pr list --state open'),"Detect one existing generated r
 assert(text.includes('test("^automation/refresh-[0-9]{8}-[0-9]+$")'),"Only generated review PRs may be refreshed");
 assert(text.includes('Refusing to overwrite a non-bot-authored PR.'),"Human-owned PRs are protected");
 assert(text.includes('Pending review modifies unexpected files.'),"Non-dataset edits are protected");
+const allowedFiles=text.match(/grep -v -E '([^']+)' \|\| true\)" \]; then\s+echo "::error::Pending review modifies unexpected files\./);
+const generatedFiles=proposal.match(/^\s+git add -- (.+)$/m);
+assert(allowedFiles&&generatedFiles,"The discovery guard and proposal step must declare their file paths");
+const allowed=new RegExp(allowedFiles[1]);
+for(const filename of generatedFiles[1].split(/\s+/)){
+ assert(allowed.test(filename),`The next run must accept its own generated file ${filename}`);
+}
+assert(!allowed.test("scripts/discover-events.js"),"Workflow inputs stay outside the generated file allowlist");
 assert(/uses:\s*actions\/upload-artifact@[a-f0-9]{40}\b/.test(text),"Source reports remain available even on unchanged review days");
 const offset=proposal.indexOf("        run: |\n");
 assert(offset>=0,"Rolling discovery step must contain a shell script");
