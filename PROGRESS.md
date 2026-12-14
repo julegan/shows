@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 14 weekly feature update (proposed)
+
+The December 14–20 carousel puts YOB immediately before Nasalrod, following Spirit Possession / Nightfell / Puerta Negra and Wizzerd. The [Revolution Hall calendar](https://www.revolutionhall.com/) confirms YOB with Wayfarer on December 17, with 7 PM doors, an 8 PM show and all-ages admission. The existing listing and official flyer supply the featured card. On the current snapshot, the five-slot rotation gives the last slot to the Larry Yes bill. The update requires a Portfolio release.
+
 ## December 12 artist discovery MVP (proposed)
 
 The December 14–20 featured shortlist has eleven verified Bandcamp recording references across five bills at the December 14 baseline. Reviewed release links are reusable by stable artist ID and attach to verified bills. The three Black Water acts and three Mississippi Studios acts have equal player controls. Sandy Street Stompers, Myla King and Bosko still need separately verified recording references. Unavailable players do not block a listing. SHOWS can measure listening offers, requests, direct artist links and observable iframe errors. Confirmed Bandcamp playback and GA4 collection remain unverified. Owner review, Portfolio release and real-device checks are pending.

@@ -24,4 +24,25 @@ assert.equal(requested.startsAt,"2026-12-18T19:00:00-08:00");
 assert.equal(requested.startTimeKind,"listed");
 assert(requested.artwork.url.includes("fg9vm5yq9yrm3ywau4lj.jpg"));
 assert.equal(program.selectFeatured([requested,...rows],now)[0].id,requested.id);
-console.log("PASS — weekly five-slot selection, priority mix, freshness, expiration, official flyer and requested feature");
+
+const yobId="auto-revolution-hall-2026-12-17-30c067f000a2";
+const yobUrl="https://www.etix.com/ticket/p/50454498/yob-portland-revolution-hall";
+const yob=make(yobId,[],{
+ title:"YOB",venue:"Revolution Hall",category:"Unclassified",eventFormat:"unverified",startTimeKind:"listed",
+ startsAt:"2026-12-17T20:00:00-08:00",sourceCheckedAt:"2026-11-15",url:yobUrl,
+ sources:[{kind:"organizer",url:yobUrl,checkedAt:"2026-11-15"}]
+});
+const wizzerd=make("auto-twilight-2026-12-17-0e8fa286da6f",["Metal"],{startsAt:"2026-12-17T19:00:00-08:00"});
+const nasalrod=make("auto-mississippi-polaris-2026-12-18-2e5d18953a3c",["Punk"],{venue:"Mississippi Studios"});
+const curated=program.prepare([nasalrod,yob,requested,wizzerd,...rows]);
+const featured=program.selectFeatured(curated,now);
+assert.equal(featured.length,5);
+assert.deepEqual(featured.slice(0,4).map(e=>e.id),[requested.id,wizzerd.id,yobId,nasalrod.id]);
+assert.deepEqual(featured[2].musicStyles,["Metal"]);
+assert.equal(featured[2].subtitle,"With Wayfarer");
+assert.equal(featured[2].doorsAt,"2026-12-17T19:00:00-08:00");
+assert.equal(featured[2].startTimeKind,"show");
+assert(!program.selectFeatured(curated,new Date("2026-12-17T20:01:00-08:00")).some(e=>e.id===yobId));
+assert(!program.selectFeatured(program.prepare([{...yob,eventStatus:"cancelled"}]),now).length);
+assert.equal(program.prepare([{...yob,startsAt:"2026-12-18T20:00:00-08:00"}])[0].startTimeKind,"listed");
+console.log("PASS — weekly selection, ordered editorial picks, source evidence and expiration");
