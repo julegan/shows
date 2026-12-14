@@ -4,6 +4,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 14 PDX//SUBVERT calendar recovery
+
+The [previous rolling review](https://github.com/julegan/shows/pull/304) fetched ten public Subvert rows and held all ten because the report treated UTC clock components as local show times. The daily collector also had no path from its report into the review dataset. It now converts the submitted instant to Portland time, reconciles the lineup with approved and proposed listings, and stages corroborated additions through the existing editorial review. The refresh guard now recognizes the independent-music report that the workflow itself writes.
+
+Replaying the live source against canonical main found six additions with original flyer or venue evidence: December 15 Hardcore Hell (High Limit Room), January 2 Fake Dust, January 8 Sweat / Neighborhood Brats, January 16 Jonny Fest 2, January 22 The Crawlers (No Fun), and February 11 Home Front / Long Knife. Artist or label references support the applied genres. Home Front's flyer confirms the date and price, so the proposed listing leaves its start time unknown. Spirit Possession and Dante's All Out bill already exist. One Home Front row duplicates the other. Giallo stays held because the submitted Portland date is January 7 and the flyer gives January 17. Original flyer links provide provenance; the proposed listings do not embed the images. [PDX//SUBVERT](https://subvert.blackwaterpdx.com/) · [No Fun](https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin) · [Dante's](https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/)
+
 ## December 14 weekly feature update
 
 The December 14–20 carousel puts YOB immediately before Nasalrod, following Spirit Possession / Nightfell / Puerta Negra and Wizzerd. The [Revolution Hall calendar](https://www.revolutionhall.com/) confirms YOB with Wayfarer on December 17, with 7 PM doors, an 8 PM show and all-ages admission. The existing listing and official flyer supply the featured card. On the current snapshot, the five-slot rotation gives the last slot to the Larry Yes bill. [SHOWS #305](https://github.com/julegan/shows/pull/305) and [Portfolio #157](https://github.com/julegan/portfolio/pull/157) merged the carousel change.

@@ -78,7 +78,7 @@ jobs:
               exit 1
             fi
             changes="$(gh pr view "$number" --json files --jq '.files[].path')"
-            if [ "$(printf '%s\n' "$changes" | grep -v -E '^(events\.js|discovery/(latest-review|published-change-review|verified-corrections-review|priority-venue-gap-audit|artwork-backfill-review|doomtown-leads-review|pdx-subvert-leads-review|wyrd-secondary-leads-review|republic-organizer-leads-review|oregon-electronic-leads-review|treetix-coverage-review)\.md)$' || true)" ]; then
+            if [ "$(printf '%s\n' "$changes" | grep -v -E '^(events\.js|discovery/(latest-review|published-change-review|verified-corrections-review|priority-venue-gap-audit|artwork-backfill-review|doomtown-leads-review|pdx-subvert-leads-review|wyrd-secondary-leads-review|republic-organizer-leads-review|oregon-electronic-leads-review|treetix-coverage-review|independent-music-coverage)\.md)$' || true)" ]; then
               echo "::error::Pending review modifies unexpected files."
               exit 1
             fi
@@ -118,8 +118,10 @@ jobs:
           if-no-files-found: error
       - name: Collect original underground-show leads (review-only)
         run: node scripts/doomtown-leads.js
-      - name: Collect PDX//SUBVERT original punk and metal show leads (research-only)
-        run: node scripts/pdx-subvert-leads.js
+      - name: Reconcile PDX//SUBVERT shows and stage verified additions for review
+        run: |
+          git show HEAD:events.js > /tmp/shows-stage-approved-events.js
+          node scripts/pdx-subvert-leads.js events.js discovery/latest-review.md /tmp/shows-stage-approved-events.js
       - name: Collect High Limit Room public organizer announcements (research-only)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -147,9 +149,7 @@ jobs:
       - name: Review Portland underground electronic scene leads (secondary, no publishing)
         run: node scripts/19hz-scene-leads.js
       - name: Stage previously researched original-ticket additions for owner review
-        run: |
-          git show HEAD:events.js > /tmp/shows-stage-approved-events.js
-          node scripts/stage-reviewed-additions.js events.js discovery/latest-review.md /tmp/shows-stage-approved-events.js
+        run: node scripts/stage-reviewed-additions.js events.js discovery/latest-review.md /tmp/shows-stage-approved-events.js
       - name: Propose official art for existing and newly discovered music listings
         env:
           ARTWORK_BATCH: ${{ github.event.inputs.artwork_batch || github.run_number }}
@@ -404,7 +404,7 @@ jobs:
             echo "- [56-day first-party venue coverage and unresolved gaps](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/priority-venue-gap-audit.md)"
             echo "- [Original flyer proposals, attribution, and missing-image reasons](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/artwork-backfill-review.md)"
             echo "- [Doomtown primary-promoter leads (not confirmed event dates)](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/doomtown-leads-review.md)"
-            echo "- [PDX//SUBVERT original punk/metal leads (review only; timestamps unverified)](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/pdx-subvert-leads-review.md)"
+            echo "- [PDX//SUBVERT calendar reconciliation and review proposals](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/pdx-subvert-leads-review.md)"
             echo "- [Wyrd secondary artist leads (not approved shows)](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/wyrd-secondary-leads-review.md)"
             echo "- [Republic organizer original-ticket leads (not approved shows)](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/republic-organizer-leads-review.md)"
             echo "- [19hz Portland electronic scene leads (automated, unreviewed secondary listings)](https://github.com/$GITHUB_REPOSITORY/blob/$branch/discovery/oregon-electronic-leads-review.md)"
