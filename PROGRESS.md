@@ -4,9 +4,11 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
-## December 14 weekly feature update (proposed)
+## December 14 weekly feature update
 
-The December 14–20 carousel puts YOB immediately before Nasalrod, following Spirit Possession / Nightfell / Puerta Negra and Wizzerd. The [Revolution Hall calendar](https://www.revolutionhall.com/) confirms YOB with Wayfarer on December 17, with 7 PM doors, an 8 PM show and all-ages admission. The existing listing and official flyer supply the featured card. On the current snapshot, the five-slot rotation gives the last slot to the Larry Yes bill. The update requires a Portfolio release.
+The December 14–20 carousel puts YOB immediately before Nasalrod, following Spirit Possession / Nightfell / Puerta Negra and Wizzerd. The [Revolution Hall calendar](https://www.revolutionhall.com/) confirms YOB with Wayfarer on December 17, with 7 PM doors, an 8 PM show and all-ages admission. The existing listing and official flyer supply the featured card. On the current snapshot, the five-slot rotation gives the last slot to the Larry Yes bill. [SHOWS #305](https://github.com/julegan/shows/pull/305) and [Portfolio #157](https://github.com/julegan/portfolio/pull/157) merged the carousel change.
+
+The proposed listening update links the existing verified lineup to the artists’ published Bandcamp players for [YOB’s Our Raw Heart](https://yobislove.bandcamp.com/album/our-raw-heart) and [Wayfarer’s American Gothic](https://wayfarercolorado.bandcamp.com/album/american-gothic). Both use the existing click-to-load controls in the featured event details. The update requires a coordinated Portfolio release.
 
 ## December 12 artist discovery MVP (proposed)
 
