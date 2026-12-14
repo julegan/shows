@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-12
+# Independent original music source reconciliation — 2026-12-14
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -12,33 +12,33 @@ This audit covers observed first-party dated events at selected independent musi
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | failed | 0 |
 
-## 30-day window through 2027-01-11
+## 30-day window through 2027-01-13
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 14 | 11 | 0 | 3 | 12 |
-| Jack London Revue | 20 | 18 | 1 | 1 | 18 |
-| Alberta Street Pub | 43 | 38 | 0 | 5 | 35 |
+| The Off Beat / Friends of Noise | 15 | 11 | 0 | 4 | 13 |
+| Jack London Revue | 18 | 17 | 0 | 1 | 16 |
+| Alberta Street Pub | 39 | 34 | 0 | 5 | 31 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 60-day window through 2027-02-10
+## 60-day window through 2027-02-12
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 17 | 11 | 0 | 6 | 15 |
-| Jack London Revue | 33 | 31 | 1 | 1 | 27 |
-| Alberta Street Pub | 43 | 38 | 0 | 5 | 35 |
+| Jack London Revue | 33 | 32 | 0 | 1 | 26 |
+| Alberta Street Pub | 39 | 34 | 0 | 5 | 31 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
-## 90-day window through 2027-03-12
+## 90-day window through 2027-03-14
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 18 | 12 | 0 | 6 | 16 |
-| Jack London Revue | 50 | 48 | 1 | 1 | 40 |
-| Alberta Street Pub | 44 | 39 | 0 | 5 | 36 |
+| Jack London Revue | 50 | 49 | 0 | 1 | 40 |
+| Alberta Street Pub | 40 | 35 | 0 | 5 | 32 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
 
@@ -59,14 +59,14 @@ This audit covers observed first-party dated events at selected independent musi
 
 ## Verified original match samples
 
-- 2026-12-12 · Jack London Revue · THE ROYAL WE · published · Style not verified
-- 2026-12-12 · Jack London Revue · BURLY-Q REVUE · published · Style not verified
-- 2026-12-12 · Alberta Street Pub · The Holiday Jam - An Ugly Sweater Party · published · Style not verified
-- 2026-12-13 · Alberta Street Pub · Coffee & Cigar - Private Event Hosted By Smitty · published · Style not verified
-- 2026-12-13 · Alberta Street Pub · Donna Jones - HOLLA-DAY SHOW · published · Style not verified
-- 2026-12-13 · Alberta Street Pub · SUNDAY SESSIONS PRESENTS Madison Rose & Party After · published · Style not verified
 - 2026-12-14 · Alberta Street Pub · Comedy & Monday Night Football Hosted by Hazel Dell Hottie · published · Style not verified
 - 2026-12-15 · Alberta Street Pub · Bridgetown Trivia on the Heated Patio! · published · Style not verified
+- 2026-12-16 · Alberta Street Pub · The 2nd Annual POH-Hop Connect 4 Championship · published · Style not verified
+- 2026-12-17 · Jack London Revue · MEL BROWN B3 ORGAN GROUP - XMAS XTRAVAGANZA WITH ANDY STOKES · published · Style not verified
+- 2026-12-17 · Alberta Street Pub · FESTIVALE COOL NUTZ - NIGHT ONE · published · Style not verified
+- 2026-12-18 · Jack London Revue · Cyrus Nabipoor's Crescent City Christmas Card · published · Style not verified
+- 2026-12-18 · Alberta Street Pub · CLASSY BRASSY with Clodewerks Waffle Taco Couch Brass · published · Style not verified
+- 2026-12-18 · Alberta Street Pub · FESTIVALE COOL NUTZ - NIGHT TWO · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 

@@ -2,15 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**157 public table rows checked; 63 distinct relevant research leads (56 preferred-venue, 7 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**145 public table rows checked; 58 distinct relevant research leads (51 preferred-venue, 7 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-12 | [Soul'd Out Presents: The Royal We](https://www.ticketweb.com/event/the-royal-we-jack-london-revue-tickets/14347494) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
-| 2026-12-12 | [Santo Perreo](https://www.etix.com/ticket/p/99205532/santo-perreoreggaetondembowand-latin-hits-dance-party-21-portland-holocene) | Holocene | Not categorized / Noche De Vibras Sin Ti | Preferred SHOWS venue |
-| 2026-12-12 | [Tropitaal! Desi Latine Soundclash w/ DJ Anjali and The Incredible Kid](https://ra.co/events/2590472) | The Goodfoot | Not categorized / Not listed | Preferred SHOWS venue |
-| 2026-12-12 | [Bryce Alakai at 45 East](https://45east.tixr.com/brycealakai1212) | 45 East | house, EDM / Not listed | Preferred SHOWS venue |
-| 2026-12-13 | [Church Of Hive / Goth-Industrial-Darkwave / DJ O w/ E N (Bay Area) / Star Theater, 12-13 9Pm](https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14971853) | Star Theater | Not categorized / Church Of Hive Pdx | Preferred SHOWS venue + relevant music tag |
 | 2026-12-17 | [Eelke Kleijn](https://www.etix.com/ticket/p/81727442) | Hawthorne Theatre | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-17 | [Finger Heart (K Pop Night)](https://www.etix.com/ticket/p/62355048/finger-heartthe-kpop-night-21-portland-holocene) | Holocene | Not categorized / What The Dance | Preferred SHOWS venue |
 | 2026-12-18 | [Soul'd Out Presents: Cyrus Nabipoor's 3Rd Annual 'Crescent City Christmas Card'](https://www.ticketweb.com/event/cyrus-nabipoors-crescent-city-christmas-jack-london-revue-tickets/14397894) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |

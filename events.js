@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-12",
+  "sourceCheckedAt": "2026-12-14",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2110,
-  "addedOccurrences": 6,
-  "batchId": "2026-12-14-subvert-original-review",
-  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
+  "totalOccurrences": 2117,
+  "addedOccurrences": 7,
+  "batchId": "auto-discovery-2026-12-14-134",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -300,11 +300,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-12-132",
       "addedOccurrences": 27
+    },
+    {
+      "batchId": "2026-12-14-subvert-original-review",
+      "addedOccurrences": 6
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 672
+  "musicOccurrences": 674
 };
 window.SHOWS_EVENTS = [
   {
@@ -60028,6 +60032,70 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-1905-2026-12-18-2285c7f11f9f",
+    "title": "Austin Ford Quintet Featuring Noah Myers — 6:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-18T18:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 48495 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $35 - ALL AGES Austin Ford is an internationally acclaimed Jazz trumpet player from Portland, Oregon currently based in New York City. Austin attended the University of North Texas, where he was a two-year member, arranger, and composer for ",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13301/2026-12-18",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz",
+      "Blues"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13301/2026-12-18",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": [
+          "Jazz",
+          "Blues"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13301/austin_f.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13301/2026-12-18",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "48495",
+    "sourceShowId": "13301",
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-turn-turn-turn-2026-12-18-be1c61a7ee2a",
     "title": "A Solstice + Stevie Nicks Celebration",
     "subtitle": "Source-discovered venue event · details need review",
@@ -60704,6 +60772,71 @@ window.SHOWS_EVENTS = [
       }
     ],
     "classificationSourceUrl": "https://www.treetix.com/event/204965/highwatermark"
+  },
+  {
+    "id": "auto-the-1905-2026-12-18-bfb58cc7db03",
+    "title": "Austin Ford Quintet Featuring Noah Myers — 8:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-18T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 48496 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $35 - ALL AGES Austin Ford is an internationally acclaimed Jazz trumpet player from Portland, Oregon currently based in New York City. Austin attended the University of North Texas, where he was a two-year member, arranger, and composer for ",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13301/2026-12-18",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz",
+      "Blues"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13301/2026-12-18",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": [
+          "Jazz",
+          "Blues"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13301/austin_f.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13301/2026-12-18",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "48496",
+    "sourceShowId": "13301",
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "the-coffin-club-krampus-nacht-2026-12-18",
@@ -65944,6 +66077,58 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-19",
     "discovery": {
       "sourceId": "showdown",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-dantes-2026-12-26-6c81c800ae05",
+    "title": "CYPRESS JONES with The Westicana Collective",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/70/35/13_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "dantes",
       "method": "primary-source-collection"
     }
   },
@@ -71314,6 +71499,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-09",
     "discovery": {
       "sourceId": "showdown",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-dantes-2027-01-07-3a1dae316bd6",
+    "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-07T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/70/35/43_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "dantes",
       "method": "primary-source-collection"
     }
   },
@@ -84168,6 +84404,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-revolution-hall-2027-02-15-cabca8bc6bdb",
+    "title": "Andrea Gibson’s Love Letter from the Afterlife",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-15T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review. Supporting artists: with Megan Falley, the Goosebump Orchestra, and extremely special guests",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/41119896/andrea-gibsons-love-letter-from-the-afterlife-portland-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/41119896/andrea-gibsons-love-letter-from-the-afterlife-portland-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/a8116ae358103b2093a466921b9f485f.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-02-15-6092eaf96ab0",
     "title": "Aubory Bugg",
     "subtitle": "Source-discovered venue event · details need review",
@@ -93540,6 +93827,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-doug-fir-2027-03-19-89802ec011df",
+    "title": "Natalie Jinju – The Make Me Blush Tour",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-19T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Doug Fir Lounge",
+    "address": "301 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Doug Fir month/year and weekday agree with explicitly labeled SHOW time at the exact Portland room. Original Doug Fir event listing. Event format and details require editorial review.",
+    "source": "Doug Fir Lounge",
+    "url": "https://dougfirlounge.com/event/natalie-jinju-the-make-me-blush-tour/doug-fir/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Doug Fir Lounge",
+        "url": "https://dougfirlounge.com/event/natalie-jinju-the-make-me-blush-tour/doug-fir/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://dougfirlounge.com/wp-content/uploads/2026/12/natalie-jinju-the-make-me-blush-tour.jfif",
+      "sourceUrl": "https://dougfirlounge.com/event/natalie-jinju-the-make-me-blush-tour/doug-fir/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "doug-fir",
       "method": "primary-source-collection"
     }
   },
@@ -104317,6 +104655,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "aladdin-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-high-water-2027-05-24-8fa7e7fa9800",
+    "title": "Runner and Bobby",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-05-24T20:30:00-07:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204973/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204973/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-05-24-204973-1000019859.png",
+    "sourceEventId": 204973,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "high-water",
       "method": "primary-source-collection"
     }
   },
