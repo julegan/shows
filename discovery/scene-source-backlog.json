@@ -130,7 +130,7 @@
       "researchStatus": "original-public-review-only-lead-collector",
       "officialSourceUrl": "https://subvert.blackwaterpdx.com/",
       "evidenceUrl": "https://blackwaterpdx.com/store/",
-      "nextStep": "Public original subvert.blackwaterpdx.com homepage reachable by GitHub runner, renders three dated show records with band, venue, flyer references (verified live Actions 41520203569). Existing scripts/pdx-subvert-leads.js collects the original records as review-only daily evidence (1 ordinary lead, 2 holds on Nov 2 2026). Source UTC-encoded timestamps are rendered as wall clocks, NOT verified Pacific time; unusual 2 AM listing and mixed record fair/DJ program are held. Human checks original artist/venue/event-specific bill before any event PR. Do NOT auto-import or reuse flyers without rights."
+      "nextStep": "Daily reconciliation uses the public homepage and converts submitted instants to Portland local date and time. Exact flyer or venue corroboration allows a row to reach the rolling editorial calendar PR; changed or unverified rows remain in the dated review queue. Compare upcoming source leads across venues and verify missing or conflicting details. Original flyer links are evidence; artwork reuse and publication still require approval."
     },
     {
       "id": "doomtown-pdx",

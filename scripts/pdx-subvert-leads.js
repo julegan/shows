@@ -2,12 +2,14 @@
 "use strict";
 /* PDX//SUBVERT is Black Water Records' revived public show directory.
  * Read-only original public HTML: bounded Next.js Flight show records.
- * This is an editorial lead report, NEVER canonical SHOWS event ingestion.
- * The site's React timestamp is displayed using UTC wall-clock components,
- * so a $D...Z value cannot safely be assumed to mean Pacific local time.
+ * Render the serialized instant in Portland's timezone for reconciliation.
+ * These clocks are submitted by users and still need occurrence evidence.
  */
 const fs=require("node:fs");
 const path=require("node:path");
+const {localTime,localDay,parseFile}=require("./discover-events");
+const {stage}=require("./stage-reviewed-additions");
+const {batchId,reviewedOccurrence}=require("./pdx-subvert-reviewed");
 const SOURCE="https://subvert.blackwaterpdx.com/";
 const REPORT=path.join(__dirname,"../discovery/pdx-subvert-leads-review.md");
 const MAX_BYTES=400000;
@@ -60,24 +62,23 @@ function status(record,now=new Date()){
  if(!when||!venue||!bands.length)return {id,hold:"Original listing missing full date, venue or band/format identity"};
  const yr=+when[1],mo=+when[2],day=+when[3],hours=+when[4],mins=+when[5],seconds=+when[6];
  const dt=new Date(Date.UTC(yr,mo-1,day,hours,mins,seconds));
- if(dt.getUTCFullYear()!==yr||dt.getUTCMonth()!==mo-1||dt.getUTCDate()!==day||seconds!==0)
+ if(dt.getUTCFullYear()!==yr||dt.getUTCMonth()!==mo-1||dt.getUTCDate()!==day||hours>23||mins>59||seconds!==0)
   return {id,hold:"Invalid show date or clock"};
- const siteDate=when[1]+"-"+when[2]+"-"+when[3],siteClock=when[4]+":"+when[5];
- // A millisecond-UTC serialized date and a visual UTC-wall-clock are source
- // evidence, NOT a validated physical time in the venue's local timezone.
  const delta=(dt.getTime()-now.getTime())/86400000;
  if(delta<-3||delta>MAX_DAYS)return {id,hold:"Listing date outside upcoming review horizon"};
+ const localStartsAt=localTime(dt);
+ const siteDate=localStartsAt.slice(0,10),siteClock=localStartsAt.slice(11,16);
  const image=String(record.imageUrl||"");
  const hasArt=/^https:\/\/res\.cloudinary\.com\/gksbz5nt\/image\/upload\/v\d+\/subvert\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp)$/.test(image);
  const age=record.isAllAges===true?"All ages (source claim)":record.isAllAges===false?"Age policy not confirmed":"Age policy unavailable";
- const row={id,sourceUrl:SOURCE,date:siteDate,displayedClock:siteClock,bands,venue,age,
+ const row={id,sourceUrl:SOURCE,date:siteDate,displayedClock:siteClock,localStartsAt,bands,venue,age,
   cost:clean(record.cost),notes,other,flyerReference:hasArt?image:null,
   artRights:"Not approved; original Cloudinary flyer URL is research provenance, not a reuse license",
-  timeEvidence:"Original source embeds $D...Z and renders that UTC wall-clock as show time; Pacific time type and UTC offset are not independently confirmed",
+  timeEvidence:"Submitted UTC instant rendered in America/Los_Angeles; event date and doors/show semantics are not independently confirmed",
   publishable:false};
  if(record.isCancelled===true)row.hold="Source marks this show canceled; do NOT publish";
- else if(hours<8)row.hold="Unusual pre-8AM displayed show clock; manual confirmation needed, no timezone conversion guesses";
- else if(/\b(?:assum|maybe|unconfirm|guess|unsure|tba|cancel|reschedul)\b/i.test(notes+" "+other))
+ else if(siteClock<"08:00")row.hold="Unusual pre-8AM Portland clock; verify with the original flyer or organizer";
+ else if(/\b(?:assum\w*|maybe|unconfirm\w*|guess\w*|unsure|tba|cancel\w*|reschedul\w*)\b/i.test(notes+" "+other))
   row.hold="Original listing has explicit uncertainty/status note; check original flyer and organizer";
  else if(/\b(?:record fair|market|bazaar)\b/i.test(bands.join(" ")))
   row.hold="Mixed record fair/DJ program: music-first editorial classification required";
@@ -98,7 +99,7 @@ function matchBlackWaterFlyers(records,events){
   .replace(/[^a-z0-9]+/g," ").trim();
  const out=[];
  for(const lead of records){
-  if(norm(lead.venue)!=="black water"||!lead.flyerReference||lead.hold||!lead.date)continue;
+  if(venueKey(lead.venue)!=="black water"||!lead.flyerReference||lead.hold||reviewedOccurrence(lead)?.hold||!lead.date)continue;
   const artists=(lead.bands||[]).map(norm).filter(x=>x.length>=4);
   if(artists.length<2)continue;
   const candidates=events.filter(e=>e.venue==="Black Water"&&e.startsAt?.slice(0,10)===lead.date&&!e.artwork
@@ -132,13 +133,13 @@ function highLimitLines(rows){
  if(!rows.length)lines.push("No dated High Limit Room leads in this scene-source response; actual venue coverage remains unknown.");
  return lines;
 }
-function report(result,error,matches=[],highLimit=[]){
+function report(result,error,matches=[],highLimit=[],reconciled=[]){
  const lines=["# PDX//SUBVERT — Portland punk/metal original scene listings (review-only)","",
  "**Original source:** [PDX//SUBVERT](https://subvert.blackwaterpdx.com/), revived by Black Water Records in October 2026. These are **research leads**, not verified or approved SHOWS events. Source records are directly read from the public homepage's embedded show metadata; there is no login, private API or ticket checkout request.","",
- "The source serializes dates as UTC (\`$D...Z\`) while its UI displays the same clock components. This is **not proof of a Pacific-local show timestamp**: do not use the serialized offset or displayed clock as an approved show/doors time without original flyer/organizer corroboration. All-ages flags and possible locations remain source claims.",""];
+ "Submitted UTC instants are shown below in America/Los_Angeles. The date and doors/show label require original corroboration; submitted dates and flyers can disagree. All-ages flags and possible locations remain source claims.",""];
  if(error){lines.push("**Source hold:** "+clean(error)+". No existing SHOWS events changed or deleted.","");return lines.join("\n")+"\n";}
  const held=result.records.filter(x=>x.hold),review=result.records.filter(x=>!x.hold);
- const blackWater=result.records.filter(x=>clean(x.venue).toLowerCase()==="black water");
+ const blackWater=result.records.filter(x=>venueKey(x.venue)==="black water");
  const blackWithArt=blackWater.filter(x=>x.flyerReference);
  lines.push("**Black Water priority:** "+blackWater.length+" dated source leads; "+blackWithArt.length+" original flyer references available for rights and event-identity review. PDX//SUBVERT is a cross-venue scene guide, not the official calendar for every listed venue.","");
  lines.push("## Proposed Black Water matches to already listed SHOWS events","",
@@ -146,15 +147,17 @@ function report(result,error,matches=[],highLimit=[]){
  if(!matches.length)lines.push("No unique two-artist Black Water matches without existing artwork in the approved calendar. Review the source leads below; do not infer a missing or duplicate event.","");
  for(const x of matches)lines.push("- **"+clean(x.event.title)+"** ("+clean(x.source.date)+") — SHOWS id `"+clean(x.event.id)+"`; [original PDX//SUBVERT source]("+SOURCE+"); [view source flyer]("+x.source.flyerReference+"). **Rights not yet approved.**");
  lines.push("");
- lines.push("**"+result.total+" direct scene listings; "+review.length+" ordinary review leads, "+held.length+" explicit holds; 0 automatically approved.**","","| Source date and displayed clock (unverified) | Bands / format | Source venue | Age | Source holds and research |","| --- | --- | --- | --- | --- |");
- for(const x of [...result.records].sort((a,b)=>Number(clean(b.venue).toLowerCase()==="black water")-Number(clean(a.venue).toLowerCase()==="black water"))){
+ const outcomes=new Map(reconciled.map(x=>[x.id,x.disposition]));
+ const proposed=reconciled.filter(x=>x.disposition==="Proposed in rolling calendar PR").length;
+ lines.push("**"+result.total+" direct scene listings; "+review.length+" parsed leads, "+held.length+" source-field holds; "+proposed+" proposed additions; 0 automatically approved.**","","| Submitted Portland date and clock | Bands / format | Source venue | Age | Calendar reconciliation |","| --- | --- | --- | --- | --- |");
+ for(const x of [...result.records].sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999"))){
   if(!x.date){lines.push("| Unverified | Source id "+clean(x.id)+" | — | — | "+clean(x.hold)+" |");continue;}
-  const note=x.hold?"**HOLD: "+clean(x.hold)+"**":"Verify date/year, lineup, actual venue and Pacific show/doors time on original bill";
+  const note=outcomes.get(x.id)||(x.hold?"**HOLD: "+clean(x.hold)+"**":"Verify date/year, lineup, actual venue and Pacific show/doors time on original bill");
   const details=[note,x.notes&&"Notes: "+clean(x.notes),x.flyerReference&&"Original source flyer for manual review (reuse rights unverified): "+x.flyerReference].filter(Boolean).join("; ");
   lines.push("| "+clean(x.date+" "+x.displayedClock)+" | "+clean(x.bands.join(" / "))+" | "+clean(x.venue)+" | "+clean(x.age)+" | "+details+" |");
  }
  lines.push(...highLimitLines(highLimit));
- lines.push("","No source flyers are copied, downloaded, hotlinked, or deemed usable. Before adding any event, verify the original event-specific artist, venue, poster or ticket announcement, any cancellation or change, the timezone/time type, address, age-policy and duplicate against SHOWS. Event counts cannot be treated as venue-feed completeness.","");
+ lines.push("","Flyer links provide evidence for editorial review. This step does not embed or mirror source artwork. Event counts do not measure venue-feed completeness.","");
  return lines.join("\n")+"\n";
 }
 async function fetchLeads({request=fetch,now=new Date()}={}){
@@ -167,19 +170,66 @@ async function fetchLeads({request=fetch,now=new Date()}={}){
   if(n>MAX_BYTES){await reader.cancel();throw Error("PDX//SUBVERT response exceeds bound");}chunks.push(Buffer.from(value));}
  return parse(Buffer.concat(chunks).toString("utf8"),now);
 }
+function venueKey(value){
+ const key=clean(value).toLowerCase().replace(/[’‘]/g,"'").replace(/^the /,"");
+ if(/^black\s*water(?: bar)?(?: 5115 ne sandy blvd\.?)?$/.test(key))return "black water";
+ return key.split(",")[0];
+}
+const words=value=>clean(value).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"")
+ .replace(/\([^)]*\)/g," ").replace(/[^a-z0-9]+/g," ").trim();
+function overlaps(lead,event){
+ if(venueKey(lead.venue)!==venueKey(event.venue)||lead.date!==event.startsAt?.slice(0,10))return false;
+ const title=" "+words(event.title)+" ";
+ const acts=[...new Set(lead.bands.map(words).filter(x=>x.length>=3))];
+ return acts.length>0&&acts.filter(x=>title.includes(" "+x+" ")).length>=Math.min(2,acts.length);
+}
+function reconcile(records,input,today,baseline=input){
+ const approved=parseFile(baseline).events;
+ const pending=parseFile(input).events;
+ const candidates=[];
+ const rows=records.map(lead=>{
+  const row={id:lead.id};
+  const reviewed=reviewedOccurrence(lead);
+  if(lead.hold)return {...row,disposition:"Hold: "+lead.hold};
+  if(reviewed?.hold)return {...row,disposition:"Hold: "+reviewed.hold};
+  if(lead.date<today)return {...row,disposition:"Past occurrence"};
+  if(approved.some(e=>overlaps(lead,e)))return {...row,disposition:"Already in the approved calendar"};
+  if(pending.some(e=>overlaps(lead,e)))return {...row,disposition:"Already proposed by another source"};
+  if(reviewed?.event){
+   candidates.push(reviewed.event);
+   return {...row,eventId:reviewed.event.id};
+  }
+  return {...row,disposition:"Needs original flyer or venue confirmation before staging"};
+ });
+ const proposed=stage(input,today,baseline,{additions:candidates,batchId});
+ const staged=new Set(proposed.accepted.map(e=>e.id));
+ const blocked=new Map(proposed.held.map(e=>[e.id,e.reason]));
+ return {...proposed,rows:rows.map(row=>row.eventId?{...row,disposition:staged.has(row.eventId)?
+  "Proposed in rolling calendar PR":"Hold: "+blocked.get(row.eventId)}:row)};
+}
 async function main(){
  let result=null,error=null;try{result=await fetchLeads();}catch(e){error=e?.message||String(e);}
- let matches=[],highLimit=null;
+ let matches=[],highLimit=null,rows=[];
  if(result){
-  try{
-   const text=fs.readFileSync(path.join(__dirname,"../events.js"),"utf8");
-   const eventsMatch=text.match(/window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/);
-   if(eventsMatch){const events=JSON.parse(eventsMatch[1]);matches=matchBlackWaterFlyers(result.records,events);const parts=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));const today=parts.year+"-"+parts.month+"-"+parts.day;highLimit=highLimitWorklist(result.records,events,today);}
-  }catch(e){console.warn("Black Water flyer match review unavailable: "+String(e.message||e));}
+  const [file=path.join(__dirname,"../events.js"),reviewFile,baselineFile]=process.argv.slice(2);
+  const input=fs.readFileSync(file,"utf8"),today=localDay(new Date());
+  const baseline=baselineFile?fs.readFileSync(baselineFile,"utf8"):input;
+  const events=parseFile(baseline).events;
+  matches=matchBlackWaterFlyers(result.records,events);
+  const staging=reconcile(result.records,input,today,baseline);
+  rows=staging.rows;
+  if(reviewFile&&baselineFile&&staging.accepted.length){
+   fs.writeFileSync(file,staging.output);
+   fs.appendFileSync(reviewFile,"\n## PDX//SUBVERT — corroborated additions for review\n\n"+
+    staging.accepted.map(e=>"- "+e.startsAt.slice(0,10)+" · "+e.title+" · "+e.venue+" — "+e.url).join("\n")+"\n");
+  }else if(!reviewFile||!baselineFile){
+   rows=rows.map(row=>row.disposition==="Proposed in rolling calendar PR"?{...row,disposition:"Verified candidate; run the review staging step"}:row);
+  }
+  highLimit=highLimitWorklist(result.records,events,today).map(lead=>({...lead,disposition:rows.find(row=>row.id===lead.id)?.disposition||lead.disposition}));
  }
- fs.writeFileSync(REPORT,report(result,error,matches,highLimit));
+ fs.writeFileSync(REPORT,report(result,error,matches,highLimit,rows));
  console.log("PDX//SUBVERT: "+(result?.records.length||0)+" original show listings; "+
-  (result?.records.filter(x=>x.hold).length||0)+" holds; 0 published"+(error?" — source hold "+error:""));
+  rows.filter(x=>x.disposition==="Proposed in rolling calendar PR").length+" proposed; 0 published"+(error?" — source hold "+error:""));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={SOURCE,MAX_BYTES,getFlight,jsonObjectAfter,extractRecords,status,parse,report,fetchLeads,matchBlackWaterFlyers,highLimitWorklist,highLimitLines};
+module.exports={SOURCE,MAX_BYTES,getFlight,jsonObjectAfter,extractRecords,status,parse,report,fetchLeads,matchBlackWaterFlyers,highLimitWorklist,highLimitLines,reconcile};

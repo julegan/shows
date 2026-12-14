@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-12",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2104,
-  "addedOccurrences": 27,
-  "batchId": "auto-discovery-2026-12-12-132",
+  "totalOccurrences": 2110,
+  "addedOccurrences": 6,
+  "batchId": "2026-12-14-subvert-original-review",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -296,11 +296,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "trusted-original-2026-12-12",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "auto-discovery-2026-12-12-132",
+      "addedOccurrences": 27
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 666
+  "musicOccurrences": 672
 };
 window.SHOWS_EVENTS = [
   {
@@ -57796,6 +57800,79 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "pdx-subvert-6af911e3a0c677939de78fad",
+    "title": "Hardcore Hell: Pig City / Arsenal Mall / FTC / Ayoko Na",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Hardcore",
+      "Punk"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Pig City tags its recording hardcore punk and powerviolence.",
+      "urls": [
+        "https://pigcity.bandcamp.com/album/terminal-decline"
+      ]
+    },
+    "eventFormat": "live",
+    "startsAt": "2026-12-15T19:00:00-08:00",
+    "startTimeKind": "listed",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$15 listed",
+    "free": null,
+    "age": "All ages",
+    "description": "The original flyer lists all four bands, $15 and 7 PM. The flyer gives one time without distinguishing doors from showtime.",
+    "source": "PDX//SUBVERT · original event flyer",
+    "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Original dated event flyer and event-specific venue details where available",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "PDX//SUBVERT — dated submission",
+        "url": "https://subvert.blackwaterpdx.com/",
+        "kind": "original-scene-listing",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Original event flyer",
+        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label genre evidence",
+        "url": "https://pigcity.bandcamp.com/album/terminal-decline",
+        "kind": "artist",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room — venue information",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Original ticket link — availability unverified",
+        "url": "https://aftontickets.com/event/buyticket/27x033p8xd",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-14-subvert-original-review"
+  },
+  {
     "id": "auto-showdown-2026-12-15-ce8bb1530daf",
     "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
     "subtitle": "Source-discovered venue event · details need review",
@@ -69701,6 +69778,64 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "pdx-subvert-6b1f75a21a000ff53db909bd",
+    "title": "Fake Dust / Level / Verdant Force / Zero Sanity",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Metal"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Fake Dust tags its recording brutal death metal, deathgrind and grindcore.",
+      "urls": [
+        "https://fakedust1.bandcamp.com/album/demo-2022"
+      ]
+    },
+    "eventFormat": "live",
+    "startsAt": "2027-01-02T20:00:00-08:00",
+    "startTimeKind": "listed",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "$12",
+    "free": null,
+    "age": "All ages",
+    "description": "The original January 2 flyer lists all four bands, 8 PM, $12 and all-ages admission.",
+    "source": "PDX//SUBVERT · original event flyer",
+    "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Original dated event flyer and event-specific venue details where available",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "PDX//SUBVERT — dated submission",
+        "url": "https://subvert.blackwaterpdx.com/",
+        "kind": "original-scene-listing",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Original event flyer",
+        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label genre evidence",
+        "url": "https://fakedust1.bandcamp.com/album/demo-2022",
+        "kind": "artist",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-14-subvert-original-review"
+  },
+  {
     "id": "auto-star-theater-2027-01-02-b28ee40ab6dc",
     "title": "Jerry Joseph",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71488,6 +71623,64 @@ window.SHOWS_EVENTS = [
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "pdx-subvert-6b1dd30f95e25a5af83b2c2a",
+    "title": "Sweat / Neighborhood Brats / Sneer Brute / Pauses",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Neighborhood Brats identifies as a California punk band.",
+      "urls": [
+        "https://neighborhoodbrats.bandcamp.com/album/confines-of-life"
+      ]
+    },
+    "eventFormat": "live",
+    "startsAt": "2027-01-08T19:00:00-08:00",
+    "startTimeKind": "listed",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "$15",
+    "free": null,
+    "age": "All ages",
+    "description": "Sweat and Neighborhood Brats tour together from Los Angeles, joined by Sneer Brute and Pauses. The Friday January 8 flyer lists 7 PM, $15 and all-ages admission.",
+    "source": "PDX//SUBVERT · original event flyer",
+    "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Original dated event flyer and event-specific venue details where available",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "PDX//SUBVERT — dated submission",
+        "url": "https://subvert.blackwaterpdx.com/",
+        "kind": "original-scene-listing",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Original event flyer",
+        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label genre evidence",
+        "url": "https://neighborhoodbrats.bandcamp.com/album/confines-of-life",
+        "kind": "artist",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-14-subvert-original-review"
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-08-462fb9b8807f",
@@ -74472,6 +74665,64 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "pdx-subvert-6afb41fd1d6647febd8712f3",
+    "title": "Jonny Fest 2: Thee Cormans / Guantanamo Baywatch / Observers / Sloppy Kisses / Dark/Light / Rickets / Queens of Punk / Noxeema / DJ Truhn Juice",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Suicide Squeeze describes Guantanamo Baywatch's surf rock and rock-and-roll repertoire.",
+      "urls": [
+        "https://suicide-squeeze.myshopify.com/products/guantanamo-baywatch-darling-its-too-late"
+      ]
+    },
+    "eventFormat": "live",
+    "startsAt": "2027-01-16T16:00:00-08:00",
+    "startTimeKind": "listed",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "The Jonny Fest 2 flyer names the full bill and lists 4 PM at Black Water on Saturday, January 16.",
+    "source": "PDX//SUBVERT · original event flyer",
+    "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1794851168/subvert/tabz1bjrrli2qqdbrukt.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Original dated event flyer and event-specific venue details where available",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "PDX//SUBVERT — dated submission",
+        "url": "https://subvert.blackwaterpdx.com/",
+        "kind": "original-scene-listing",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Original event flyer",
+        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1794851168/subvert/tabz1bjrrli2qqdbrukt.jpg",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label genre evidence",
+        "url": "https://suicide-squeeze.myshopify.com/products/guantanamo-baywatch-darling-its-too-late",
+        "kind": "artist",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-14-subvert-original-review"
+  },
+  {
     "id": "auto-atlantis-lounge-2027-01-16-1e11684947f5",
     "title": "An Evening With: Mitch Whitaker",
     "subtitle": "Source-discovered venue event · details need review",
@@ -76595,6 +76846,72 @@ window.SHOWS_EVENTS = [
       "sourceId": "nova-pdx",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "pdx-subvert-6b1cc1a3bb17933880ecb462",
+    "title": "The Crawlers / No Red Flags / Velvet Merkin",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Portland's No Red Flags describes its music as rock and roll.",
+      "urls": [
+        "https://noredflags.bandcamp.com/"
+      ]
+    },
+    "eventFormat": "live",
+    "startsAt": "2027-01-22T20:00:00-08:00",
+    "startTimeKind": "show",
+    "doorsAt": "2027-01-22T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$10 at the door, cash only",
+    "free": null,
+    "age": "21+",
+    "description": "No Fun confirms the full lineup, 7 PM doors and 8 PM music.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Original dated event flyer and event-specific venue details where available",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "PDX//SUBVERT — dated submission",
+        "url": "https://subvert.blackwaterpdx.com/",
+        "kind": "original-scene-listing",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Original event flyer",
+        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797046603/subvert/gpz86fvlcnvpqnnxqdyr.jpg",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label genre evidence",
+        "url": "https://noredflags.bandcamp.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "No Fun — official event",
+        "url": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-14-subvert-original-review"
   },
   {
     "id": "auto-soundcontrol-pdx-2027-01-22-cbd3d172e62c",
@@ -82405,6 +82722,65 @@ window.SHOWS_EVENTS = [
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "pdx-subvert-6b13462eff81c22f9a654a51",
+    "title": "Home Front / Long Knife / Defiance / Baby Killer",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Hardcore",
+      "Punk"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Long Knife describes its roots in American hardcore.",
+      "urls": [
+        "https://longknife.bandcamp.com/"
+      ]
+    },
+    "eventFormat": "live",
+    "startsAt": "2027-02-11T00:00:00-08:00",
+    "startTimeKind": "date-only",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "$20 advance / $25 at the door",
+    "free": null,
+    "age": "Not published",
+    "description": "The February 11 flyer confirms the lineup and admission prices. The flyer does not give a start time.",
+    "source": "PDX//SUBVERT · original event flyer",
+    "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1796425138/subvert/xvv5gxewnwva0d4nmkri.png",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "Original dated event flyer and event-specific venue details where available",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "PDX//SUBVERT — dated submission",
+        "url": "https://subvert.blackwaterpdx.com/",
+        "kind": "original-scene-listing",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Original event flyer",
+        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1796425138/subvert/xvv5gxewnwva0d4nmkri.png",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label genre evidence",
+        "url": "https://longknife.bandcamp.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-14-subvert-original-review"
   },
   {
     "id": "auto-aladdin-theater-2027-02-11-f20938866404",
