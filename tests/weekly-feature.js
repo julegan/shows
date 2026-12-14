@@ -42,7 +42,11 @@ assert.deepEqual(featured[2].musicStyles,["Metal"]);
 assert.equal(featured[2].subtitle,"With Wayfarer");
 assert.equal(featured[2].doorsAt,"2026-12-17T19:00:00-08:00");
 assert.equal(featured[2].startTimeKind,"show");
+assert.deepEqual(featured[2].musicLineup.map(({artistId,provider,albumId})=>[artistId,provider,albumId]),[
+ ["yob-eugene","bandcamp","3416817803"],
+ ["wayfarer-denver","bandcamp","4154533619"]
+]);
 assert(!program.selectFeatured(curated,new Date("2026-12-17T20:01:00-08:00")).some(e=>e.id===yobId));
 assert(!program.selectFeatured(program.prepare([{...yob,eventStatus:"cancelled"}]),now).length);
 assert.equal(program.prepare([{...yob,startsAt:"2026-12-18T20:00:00-08:00"}])[0].startTimeKind,"listed");
-console.log("PASS — weekly selection, ordered editorial picks, source evidence and expiration");
+console.log("PASS — weekly selection, ordered editorial picks, featured artist recordings, source evidence and expiration");
