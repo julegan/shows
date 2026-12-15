@@ -715,6 +715,49 @@
       "baseUrl": "https://mississippipizza.com",
       "address": "3552 N Mississippi Ave, Portland, OR 97227",
       "neighborhood": "Mississippi"
+    },
+    {
+      "id": "realm-pdx",
+      "name": "REALM PDX",
+      "venue": "REALM PDX",
+      "venueRegistryId": "realm-pdx",
+      "status": "pilot-enabled",
+      "priority": "editorial-active",
+      "url": "https://realmpdx.com/events/",
+      "baseUrl": "https://realmpdx.com",
+      "address": "615 SE Alder St, Portland, OR 97214",
+      "neighborhood": "Buckman",
+      "adapter": "realm-calendar",
+      "reason": "Official dated REALM music calendar; review-only. Dates survive when the ticket page does not verify a clock."
+    },
+    {
+      "id": "oregon-convention-center",
+      "name": "Oregon Convention Center",
+      "venue": "Oregon Convention Center",
+      "venueRegistryId": "oregon-convention-center",
+      "status": "pilot-enabled",
+      "priority": "specialty",
+      "url": "https://www.oregoncc.org/attend/events/feed",
+      "baseUrl": "https://www.oregoncc.org",
+      "address": "777 NE Martin Luther King Jr Blvd, Portland, OR 97232",
+      "neighborhood": "Lloyd District",
+      "adapter": "occ-calendar",
+      "reason": "Official RSS review for oddities, craft, zine, tattoo and vintage events. The RSS times can reflect venue bookings; verify public hours separately."
+    },
+    {
+      "id": "sos-booking",
+      "name": "SOS Booking & Production",
+      "type": "promoter",
+      "venue": null,
+      "status": "pilot-enabled",
+      "priority": "editorial-active",
+      "url": "https://www.sosbookingandproduction.com/booking?format=json-pretty",
+      "baseUrl": "https://www.sosbookingandproduction.com",
+      "adapter": "sos-booking-calendar",
+      "reason": "Review-only original Portland postings, including confirmed past High Limit Room bookings. This is partial promoter coverage. Admission requires explicit Portland, Oregon location.",
+      "coverageTargetIds": [
+        "high-limit-room"
+      ]
     }
   ],
   "editorialPriority": [
@@ -762,7 +805,9 @@
     "Alberta Street Pub",
     "Alberta Rose Theatre",
     "Keys Lounge",
-    "Mississippi Pizza / Atlantis Lounge"
+    "Mississippi Pizza / Atlantis Lounge",
+    "REALM PDX",
+    "Oregon Convention Center"
   ],
   "discoveryPriority": "Full source-research priority includes BOTH canonical preferred venues and additional relevant scene venues, equally. These are editorially active even if their importer is blocked, not yet built, or a provider feed is missing. `sources` order and legacy twelve adapter baseline are only technical. New event publication requires human review.",
   "primaryVenuePriority": [
@@ -825,7 +870,9 @@
     "alberta-street-pub",
     "alberta-rose-theatre",
     "keys-lounge",
-    "atlantis-lounge"
+    "atlantis-lounge",
+    "realm-pdx",
+    "oregon-convention-center"
   ],
   "sharedSourceCoverage": {
     "mississippi": "mississippi-polaris",

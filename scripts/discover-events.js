@@ -34,6 +34,8 @@ const treetixCoverage=require("./treetix-coverage");
 const independentMusicCoverage=require("./independent-music-coverage");
 const mammoth=require("./mammoth-importer");
 const the1905=require("./the-1905-importer");
+const sceneCalendars=require("./scene-calendar-importers");
+const sceneAdapters=["realm-calendar","occ-calendar","sos-booking-calendar"];
 const {classifyEvent}=require("./event-classification");
 const {sourceArtistReview,diagnoseSourceArtist}=require("../listing-tags");
 const {collapsedLineup}=require("./lineup-candidates");
@@ -120,6 +122,7 @@ function urlOf(item,src){
    const room=item.venue==="Revolution Hall"?"revolution-hall":item.venue==="Show Bar at Revolution Hall"?"show-bar-at-revolution-hall":null;
    return room?revolution.validatedTicket(u.href,room)?.url||null:null;
   }
+  if(sceneAdapters.includes(src.adapter))return sceneCalendars.eventUrl(u.href,src.adapter);
   const primaryHost=u.hostname===new URL(src.baseUrl).hostname;
   const validPath=src.adapter==="squarespace-json"?u.pathname.startsWith("/events/"):src.adapter==="twilight-html"?u.pathname.startsWith("/event/"):src.adapter==="star-theater-html"?u.pathname.startsWith("/tm-event/"):false;
   const promoterLink=src.adapter==="promoter-list-html"&&u.hostname==="www.treetix.com"&&u.pathname==="/event"&&u.searchParams.get("cal")==="soundcontrol";
@@ -137,7 +140,7 @@ function extract(item,src,now){
  if(!title||!url)return {hold:"Missing title or primary event permalink",title};
  // Every dated venue event is eligible; classify rather than discard unrelated categories.
  const stamp=item.startDate??item.startTime??item.start;
- const dateOnly=["black-water-ics","kenton-official-html","nova-official-schema","45east-redcube-original","starday-google-html"].includes(src.adapter)&&item.sourceDateOnly===true&&/^\d{4}-\d{2}-\d{2}$/.test(item.dateOnly||"");
+ const dateOnly=["black-water-ics","kenton-official-html","nova-official-schema","45east-redcube-original","starday-google-html","realm-calendar","occ-calendar"].includes(src.adapter)&&item.sourceDateOnly===true&&/^\d{4}-\d{2}-\d{2}$/.test(item.dateOnly||"");
  if(stamp==null&&!dateOnly)return {hold:item.dateOnly?"Verified date "+item.dateOnly+" but no performance start or doors time"+(item.detailHold?"; "+item.detailHold:""):"Event time missing",title,url,date:item.dateOnly,venue:item.venue||src.venue};
  let start;
  if(dateOnly){
@@ -193,10 +196,11 @@ function extract(item,src,now){
  const identity=src.adapter==="turntable-1905-ssr"?url+"|performance:"+String(item.sourcePerformanceId||""):src.adapter==="black-water-ics"?String(item.uid||url)+"|"+date:src.adapter==="kenton-official-html"?url+"|"+norm(title):url;
  const id="auto-"+src.id+"-"+date+"-"+crypto.createHash("sha256").update(identity).digest("hex").slice(0,12);
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
+ const dj=src.adapter==="realm-calendar"&&item.sourceFormat==="dj";
  return {event:{
   id,title,subtitle:"Source-discovered venue event · details need review",category,
-  tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),"Time needs confirmation","Format needs confirmation"],
-  musicStyles,eventFormat:"unverified",
+  tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),"Time needs confirmation",dj?"Source-listed DJ set":"Format needs confirmation"],
+  musicStyles,eventFormat:dj?"dj":"unverified",
   ...(sourcePerformers?.length?{sourcePerformers}:{}),
   ...(artistReview?.evidence.length?{artistGenreEvidence:artistReview.evidence}:{}),
   classificationEvidence:classification.evidence,
@@ -210,12 +214,13 @@ function extract(item,src,now){
   ...(item.artwork?{artwork:item.artwork}:{}),
    ...(item.sourceArtworkUrl?{sourceArtworkUrl:item.sourceArtworkUrl}:{}),
    ...(item.originalEventId?{sourceEventId:item.originalEventId,sourceCalendar:item.originalCalendar}:{}),
+  ...(src.id==="dantes"&&item.sourceBilling?{sourceBilling:item.sourceBilling}:{}),
    ...(src.adapter==="turntable-1905-ssr"?{sourcePerformanceId:item.sourcePerformanceId,sourceShowId:item.sourceShowId}:{}),
    ...(src.adapter==="alberta-rose-original-html"&&item.sourceTicketId?{sourceTicketId:item.sourceTicketId}:{}) ,
   addedIn:"auto-discovery-"+asof,discovery:{sourceId:src.id,method:"primary-source-collection",
     ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
        {verifiedOriginalShowTime:true}:{})}
- }};
+ },...(item.sourceDates?{sourceDates:item.sourceDates}:{})};
 }
 function reconcile(existing,records){
  const accepted=[],held=[],skipped=[],seen=new Set();
@@ -232,6 +237,9 @@ function reconcile(existing,records){
    if(sourceId==="star-theater")valid=host==="startheaterportland.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="doug-fir")valid=event.venue==="Doug Fir Lounge"&&!!doug.eventUrl(u.href);
    if(sourceId==="dantes")valid=host==="danteslive.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
+   if(sourceId==="realm-pdx")valid=event.venue==="REALM PDX"&&!!sceneCalendars.eventUrl(u.href,"realm-calendar");
+   if(sourceId==="oregon-convention-center")valid=event.venue==="Oregon Convention Center"&&!!sceneCalendars.eventUrl(u.href,"occ-calendar");
+   if(sourceId==="sos-booking")valid=!!sceneCalendars.eventUrl(u.href,"sos-booking-calendar");
    if(sourceId==="showdown")valid=host==="showdownpdx.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="roseland")valid=host==="roselandpdx.com"&&/^\/event\/[^/]+\/roseland-theater\/portland-oregon\/?$/i.test(p)&&event.venue==="Roseland Theater";
    if(sourceId==="hawthorne-theatre")valid=host==="hawthornetheatre.com"&&/^\/event\/[^/]+\/hawthorne-theatre\/portland-oregon\/?$/i.test(p)&&event.venue==="Hawthorne Theatre";
@@ -291,6 +299,10 @@ function reconcile(existing,records){
   if(identity&&[...existing,...accepted].some(v=>sameDay(v,e)&&eventIdentity(v,source)===identity)){
    skipped.push({sourceId:source,skip:"Already present (same original event permalink)",title:e.title,url:e.url});continue;
   }
+  if(existing.some(v=>v.url===e.url&&v.startsAt.slice(0,10)!==day&&(new URL(v.url).pathname.includes("/events/")||source==="atlantis-lounge"||source==="realm-pdx")&&
+   !(["realm-pdx","oregon-convention-center"].includes(source)&&x.sourceDates?.includes(v.startsAt.slice(0,10))))){
+   held.push({sourceId:source,hold:"Potential reschedule of an existing event URL",title:e.title,url:e.url});continue;
+  }
   // Per-event original identity takes precedence over same-title/date batching;
   // two independent sessions with the same headliner must reach comparison.
   const key=identity?e.venue.toLowerCase()+"|"+day+"|"+identity:
@@ -298,9 +310,6 @@ function reconcile(existing,records){
   if(seen.has(key)||existing.some(v=>(((source==="aladdin-theater"&&aladdin.ticketUrl(e.url))||(source==="mission-theater"&&mission.eventUrl(e.url)))&&v.url===e.url&&v.venue===e.venue&&Date.parse(v.startsAt)===Date.parse(e.startsAt))||v.id===e.id||(sameDay(v,e)&&norm(v.title)===norm(e.title)&&!distinctTimedVenueShows(v,e)&&
     !(identity&&eventIdentity(v,source)&&identity!==eventIdentity(v,source))))){
    skipped.push({sourceId:source,skip:"Already present",title:e.title,url:e.url});continue;
-  }
-  if(existing.some(v=>v.url===e.url&&v.startsAt.slice(0,10)!==day&&(new URL(v.url).pathname.includes("/events/")||source==="atlantis-lounge"))){
-   held.push({sourceId:source,hold:"Potential reschedule of an existing event URL",title:e.title,url:e.url});continue;
   }
   const others=[...existing,...accepted].filter(v=>sameDay(v,e));
   if(source==="kenton-club"&&e.url===kenton.SOURCE_URL&&others.length){
@@ -319,6 +328,7 @@ function reconcile(existing,records){
  return {accepted,held,skipped};
 }
 async function fetchItems(source){
+ if(sceneAdapters.includes(source.adapter))return sceneCalendars.fetchEvents(source);
  if(source.adapter==="treetix-public-json")return treetix.fetchEvents(source);
  if(source.adapter==="mammoth-original-promoter")return mammoth.fetchEvents();
  if(source.adapter==="turntable-1905-ssr")return the1905.fetchEvents(source);
@@ -747,6 +757,7 @@ async function run(opts={}){
  // Source-evidence verification proposes only small, same-day edits to
  // existing bills. The corrections enter the normal owner-review dataset.
  const corrections=proposeCorrections(parsed.events,found,{today:localDay(now),sources:registry.sources});
+ const billing=dantes.proposeBilling(corrections.events,found,localDay(now));
  if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/verified-corrections-review.md"),renderVerifiedCorrections(corrections));
  console.log("VERIFIED CORRECTIONS: "+corrections.proposals.length+" source-confirmed edits prepared; "+
   corrections.heldBatch+" held as source drift. No historical data auto-published.");
@@ -773,10 +784,11 @@ async function run(opts={}){
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("SAMPLE HELDS "+JSON.stringify(result.held.slice(0,14)));
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("PROPOSED TITLES "+JSON.stringify(result.accepted.map(e=>({date:e.startsAt.slice(0,10),title:e.title,url:e.url}))));
  const artistPilot=artistPilotMetrics(found,sourceRuns,registry.sources,parsed.events);
- if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes,artistPilot));
- const reviewResult={...result,errors,sourceRuns,changes,corrections,treetixReview,independentMusicReview,artistPilot};
- if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length)return reviewResult;
- const newEvents=[...corrections.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
+ if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes,artistPilot)+
+  (billing.edits.length?"\n## Original Dante's billing updates for review\n\n"+billing.edits.map(e=>"- "+e.title.replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n":""));
+ const reviewResult={...result,errors,sourceRuns,changes,corrections,billingEdits:billing.edits,treetixReview,independentMusicReview,artistPilot};
+ if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length&&!billing.edits.length)return reviewResult;
+ const newEvents=[...billing.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
  const batch="auto-discovery-"+localDay(now)+"-"+(process.env.GITHUB_RUN_NUMBER||"local"),prev=[...(parsed.meta.previousBatches||[])];
  if(parsed.meta.batchId!==batch)prev.push({batchId:parsed.meta.batchId,addedOccurrences:parsed.meta.addedOccurrences});
  const meta={...parsed.meta,sourceCheckedAt:localDay(now),coverageThrough:newEvents.reduce((m,e)=>e.startsAt.slice(0,10)>m?e.startsAt.slice(0,10):m,""),

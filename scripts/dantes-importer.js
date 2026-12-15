@@ -39,7 +39,11 @@ function parseDantesDetail(html,detailUrl,source){
  const h1=page.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
  const meta=[...page.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).find(tag=>/\b(?:property|name)\s*=\s*(["'])og:title\1/i.test(tag));
  const metaTitle=meta?.match(/\bcontent\s*=\s*(["'])([\s\S]*?)\1/i)?.[2];
- const title=cleanText(h1?.[1]||metaTitle||"").replace(/\s+[-–—]\s+Dante's Live\s*$/i,"");
+ const headliner=cleanText(page.match(/<div\s+class=["']tw-name event-title["'][^>]*>([\s\S]*?)<\/div>/i)?.[1]);
+ const support=cleanText(page.match(/<div\s+class=["']tw-attractions["'][^>]*>([\s\S]*?)<\/div>/i)?.[1]);
+ const namedSupport=/^with\s+(?!guests?\b|special guests?\b|tba\b).+/i.test(support);
+ const billing=headliner&&namedSupport?{headliner,support}:null;
+ const title=billing?headliner+" "+support:cleanText(h1?.[1]||metaTitle||headliner).replace(/\s+[-–—]\s+Dante's Live\s*$/i,"");
  if(!title||/^Dante's|calendar|home$/i.test(title))return {hold:"No event-specific heading on primary event detail",url};
  if(/\b(moved to|postponed|cancelled|canceled|rescheduled)\b/i.test(title))return {hold:"Venue show canceled/moved/postponed",title,url};
  if(/\b(vip upgrade|upgrade only|ticket not included)\b/i.test(title))return {hold:"Add-on admission is not a standalone show",title,url};
@@ -55,8 +59,27 @@ function parseDantesDetail(html,detailUrl,source){
  if(!/\bDante's\b/i.test(text))return {hold:"Detail page does not identify Dante's as venue",title,url};
  const art=eventArtworkFromHtml(page,url);
  return {title,fullUrl:url,startDate,venue:source.venue,sourceVerifiedMusic:false,
+  ...(billing?{sourceBilling:billing}:{}),
   timeEvidence:"Primary Dante's event detail explicitly specifies showtime and Pacific date",
   description:"Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
   ...(art?{artwork:art}:{})};
 }
-module.exports={safeDantesUrl,parseDantesLinks,parseDantesDetail};
+function proposeBilling(approved,observations,today){
+ const placeholder=/\s+with\s+(?:special\s+)?guests?\s*$/i;
+ const cleanName=name=>cleanText(name).normalize("NFKC").toLowerCase();
+ const edits=[];
+ const events=approved.map(event=>{
+  if(event.venue!=="Dante's"||event.startsAt.slice(0,10)<today||!placeholder.test(event.title)||
+   /cancel|postpon|reschedul|withdrawn/i.test([event.status,event.eventStatus,event.statusReview].join(" ")))return event;
+  const matches=observations.map(o=>o.event).filter(e=>e?.sourceBilling&&e.discovery?.sourceId==="dantes"&&
+   e.url===event.url&&e.venue===event.venue&&e.startsAt.slice(0,10)===event.startsAt.slice(0,10)&&
+   cleanName(event.title.replace(placeholder,""))===cleanName(e.sourceBilling.headliner));
+  if(matches.length!==1)return event;
+  const [observed]=matches;
+  const update={...event,title:observed.title,sourceBilling:observed.sourceBilling,billingCheckedAt:observed.sourceCheckedAt};
+  edits.push(update);
+  return update;
+ });
+ return {events,edits};
+}
+module.exports={safeDantesUrl,parseDantesLinks,parseDantesDetail,proposeBilling};

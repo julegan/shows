@@ -553,6 +553,29 @@
       ],
       "notes": "Original venue event cards identify upcoming Portland local hip-hop and R&B showcases including Hungry Hungry Hip Hop on November 22, 2026. Different business from Mississippi Studios/Polaris Hall. Venue HTML and individual /event/ links need a validated importer; original source times, room and mixed event formats require verification. Do not infer recurrences.",
       "editorialPreference": "scene"
+    },
+    {
+      "id": "realm-pdx",
+      "name": "REALM PDX",
+      "tier": "core",
+      "ingestionStatus": "active-adapter",
+      "calendarUrl": "https://realmpdx.com/events/",
+      "aliases": [
+        "REALM",
+        "Realm Nightclub"
+      ],
+      "notes": "Official dated REALM music calendar; review-only. Dates survive when the ticket page does not verify a clock.",
+      "editorialPreference": "scene"
+    },
+    {
+      "id": "oregon-convention-center",
+      "name": "Oregon Convention Center",
+      "tier": "core",
+      "ingestionStatus": "active-adapter",
+      "calendarUrl": "https://www.oregoncc.org/attend/events",
+      "aliases": [],
+      "notes": "Official RSS review for oddities, craft, zine, tattoo and vintage events. The RSS times can reflect venue bookings; verify public hours separately.",
+      "editorialPreference": "scene"
     }
   ],
   "supplementaryDiscovery": [
@@ -616,7 +639,9 @@
     "alberta-street-pub",
     "alberta-rose-theatre",
     "keys-lounge",
-    "atlantis-lounge"
+    "atlantis-lounge",
+    "realm-pdx",
+    "oregon-convention-center"
   ],
   "editorialPreferenceGroups": {
     "preferred": [
@@ -666,7 +691,9 @@
       "alberta-street-pub",
       "alberta-rose-theatre",
       "keys-lounge",
-      "atlantis-lounge"
+      "atlantis-lounge",
+      "realm-pdx",
+      "oregon-convention-center"
     ],
     "secondary": [
       "the-fixin-to",
@@ -724,6 +751,8 @@
     "alberta-street-pub",
     "alberta-rose-theatre",
     "keys-lounge",
-    "atlantis-lounge"
+    "atlantis-lounge",
+    "realm-pdx",
+    "oregon-convention-center"
   ]
 }
