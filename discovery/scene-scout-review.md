@@ -1,10 +1,10 @@
-# Portland music & independent culture source scout — 2026-12-12
+# Portland music & independent culture source scout — 2026-12-14
 
 **Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.
 
 This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**30 source pages attempted; 4 inaccessible/changed; 1 newly discovered links; 223 total recorded research leads.**
+**30 source pages attempted; 4 inaccessible/changed; 1 newly discovered links; 224 total recorded research leads.**
 
 ## Source health
 
@@ -45,7 +45,7 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| registry-the-six | [Chlorine](https://thisischlorine.bandcamp.com/) | possible-music-ticket-or-organizer-source | onent-id="d01c55c147fc48381ff0" id="block-d01c55c147fc48381ff0"> Chlorine - Portland grunge pop with punk roots, heard on singles like “Novocaine” and “Cruel Wo |
+| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/44948042/come-onlets-gobuddy-holly-ritchie-valens-tribute-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | sm-3--> Buy Tickets |
 
 ## First-party venue connection watches
 
