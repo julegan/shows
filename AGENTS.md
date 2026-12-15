@@ -29,7 +29,7 @@ Preserve stable event/venue IDs, source categories and URLs, check dates, explic
 
 Maintain accessible date-first browsing, search, genre/activity filters, Places and Month, saved events, exports and the editable end-time placeholder. Run relevant existing tests; report checks not run. Do not weaken tests to pass a check.
 
-Canonical code/data lives here; the public site is deployed from `julegan/portfolio` at `dist/projects/shows/`. Coordinate UI, classification code and cache-version changes in the portfolio release and preserve the return link to `/projects/`. Do not create a separate deployment without approval.
+Canonical code and data live here. The owner-approved public beta target is `https://shows.city/`. Follow [RELEASE-BETA.md](RELEASE-BETA.md) for deployment approval, parity checks and rollback. Keep the legacy Portfolio snapshot and publication lane until their replacement is verified.
 
 ## Review and reporting
 

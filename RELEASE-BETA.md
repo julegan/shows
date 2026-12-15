@@ -1,0 +1,41 @@
+# Release SHOWS on shows.city
+
+The reviewed SHOWS `main` branch is the deployment source. Until the owner approves cutover, julieowens.me/projects/shows/ remains the calendar for existing visitors. Portland serves from `/` on the independent domain. Production releases require Julie’s approval through the normal merge and cutover process.
+
+## Establish the Worker and validate a preview
+
+1. On the review branch, run `node scripts/build-standalone.mjs` and `npx --yes wrangler@4.173.1 deploy --dry-run`. Run `npx --yes wrangler@4.173.1 dev` for local Worker smoke checks. The build allowlists the files served publicly. Repository sources, tests, documentation, and credentials stay out of the asset bundle.
+2. In the existing Cloudflare account, make a preview Worker named `shows-city-preview` using `npx --yes wrangler@4.173.1 deploy --name shows-city-preview`. Run `npx --yes wrangler@4.173.1 login` locally if needed. Leave its custom domains empty. It sends `X-Robots-Tag: noindex, nofollow` and skips live analytics. Test the calendar, shared event URLs including aliases, responsive masthead, keyboard navigation, policy pages and asset loading. Local fixture tests model feedback without generating public issues.
+3. Confirm Cloudflare shows `shows.city` active and DNSSEC validates externally. Leave the Porkbun mail MX, SPF, DKIM and DMARC entries as they are. Use **Workers & Pages → shows-city → Settings → Domains & Routes → Add → Custom domain** when ready to attach `shows.city`. The Worker needs only the `shows.city` apex. Keep the portfolio Worker and its DNS independent.
+
+## Configure isolated production services
+
+| Where | Name | Value |
+|---|---|---|
+| SHOWS Worker, plain text | `SHOWS_FEEDBACK_TURNSTILE_SITEKEY` | Public sitekey for the widget that permits `shows.city` |
+| SHOWS Worker, secret | `SHOWS_FEEDBACK_TURNSTILE_SECRET` | Matching private Turnstile secret |
+| SHOWS Worker, secret | `SHOWS_FEEDBACK_GITHUB_TOKEN` | Fine-grained GitHub token restricted to `julegan/shows`, **Issues: Read and write** |
+| SHOWS GitHub Actions variable | `CLOUDFLARE_ACCOUNT_ID` | Account ID of the Cloudflare account containing `shows.city` |
+| SHOWS GitHub Actions secret | `CLOUDFLARE_API_TOKEN` | API token scoped to that account with **Workers Scripts: Edit**. Add account read only if Wrangler requires account discovery. Domain configuration stays in the dashboard. |
+| SHOWS GitHub Actions variable | `SHOWS_DEPLOY_URL` | Initially `https://shows-city.<account-subdomain>.workers.dev`. After apex verification, `https://shows.city`. Use the origin without a trailing slash. |
+| SHOWS GitHub Actions variable | `SHOWS_DEPLOY_ENABLED` | `true` only when authorizing standalone publishing from merged SHOWS `main` |
+| SHOWS GitHub Actions variable | `SHOWS_GA4_MEASUREMENT_ID` | `G-…` from the independent SHOWS web stream, site URL `https://shows.city` |
+| SHOWS GitHub Actions variable | `SHOWS_LIVE_URL` | `https://shows.city/` after smoke and byte-parity verification. If absent, the existing monitor targets the portfolio alpha. |
+
+In **Cloudflare → Turnstile**, prefer the existing portfolio widget if it can include `shows.city` without removing its current hostnames or changing its mode and clearance settings. Add the apex hostname and copy the same public sitekey and matching secret into the independent Worker. If reusing that widget is unavailable, use a dedicated managed widget for `shows.city`. The receiver verifies the request origin, token, action `shows_feedback` and the exact host. It fails closed if configuration is missing. Keep preview service credentials separate from production. Use the standalone apex to verify the real challenge before redirecting alpha traffic.
+
+For GA4, use a SHOWS web property with reporting timezone **America/Los_Angeles**, web stream **SHOWS PDX**, URL `https://shows.city`, and USD if prompted. The existing portfolio data remains the historical baseline. Disable unnecessary enhanced measurement (especially site search and form interactions) and advertising features. Use [ANALYTICS.md](ANALYTICS.md) for comparable scorecards. Confirm real Page view and `shows_visit` in Realtime, then use a second browser with a privacy signal to verify the analytics script stays unloaded. Never put private tokens in repository code or chat.
+
+## Publish, verify and cut over
+
+1. Review the beta PR, including updated visual fixtures, and merge it after checks and preview review. Create the `shows-city` Worker on its Workers domain from the approved revision with `node scripts/build-standalone.mjs && npx --yes wrangler@4.173.1 deploy --keep-vars`. This bootstrap exposes the approved assets without a publication date. Set the production variables and enable standalone deploys when ready.
+2. From `main`, dispatch **Publish approved standalone SHOWS** with `bootstrap` enabled exactly once while `SHOWS_DEPLOY_URL` points at the production Workers URL. Verify the workflow’s byte comparison. Later runs preserve freshness when the calendar bytes match the previous deployment. Each new timestamp travels in the same deploy as the calendar data. It records the publication attempt that produced the currently served version, at minute resolution in the UI. Failed deployments don't expose their timestamps. Coverage and per-event verification are separate.
+3. Attach `shows.city`, then confirm HTTPS and the canonical homepage, `/about/`, `/privacy/`, `/accessibility/`, asset headers, noindex on the Workers URL, and representative `?event=`, `#event=`, `?date=` and `?view=places&venue=` links. Check native iOS Safari and Android Chrome. Verify dataset parity in the GitHub run, Days/Places/Month, search, filters, event details, saving, share/ICS, featured lineup and Bandcamp. Saving starts fresh on the new domain.
+4. Check `https://shows.city/api/shows/feedback/config` for `enabled:true` and the expected **public** sitekey. Submit one clearly marked, non-personal release test from the browser and confirm exactly one public issue with the expected category and event ID. Close that issue. Confirm GA4 Realtime. Point `SHOWS_DEPLOY_URL` and `SHOWS_LIVE_URL` at the verified apex.
+5. Get Julie’s approval to cut over. Merge the companion Portfolio PR, then set `SHOWS_STANDALONE_REDIRECTS=1` on `julieowens-portfolio` and deploy the binding change. Verify uncached 307 responses for both legacy path spellings and `/index.html`, with query parameters intact. Open a legacy fragment link in a browser to verify it reaches the matching event. Check other portfolio projects and the sitemap. Verify both a reviewed merge and a qualifying trusted append reach standalone before retiring legacy sync.
+6. Tag the verified deployed merge commit as `beta.1` and draft or publish the GitHub release with [CHANGELOG.md](CHANGELOG.md). Tagging a reviewed commit follows owner approval and production validation. Keep the prior portfolio snapshot and sync while observing the new publication path. Disable the obsolete Portfolio sync and revoke unused credentials through a subsequent reviewed change when rollback no longer relies on them.
+
+## Roll back
+
+1. Set `SHOWS_STANDALONE_REDIRECTS=0` on the portfolio Worker and apply the binding change. The old calendar path serves the existing alpha snapshot again. Revert the companion PR if the portfolio’s direct project links also need to point back. Validate a legacy shared event link and the old feedback configuration.
+2. If the standalone release is at fault, set `SHOWS_DEPLOY_ENABLED=false` before Cloudflare rollback so a scheduled run cannot redeploy it. Roll back only `shows-city` in **Workers & Pages → Deployments** to the last verified Worker version, or leave traffic on the portfolio alpha until the correction merges. Keep the domain registered and preserve all mail records. Resume standalone automation only after the corrected revision, calendar bytes, feedback and legacy links verify again.

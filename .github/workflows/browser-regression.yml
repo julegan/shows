@@ -64,12 +64,12 @@ jobs:
           overwrite: true
           if-no-files-found: error
       - name: Prepare candidate visual references
-        if: github.event_name == 'workflow_dispatch' && inputs.prepare_visual_references && github.ref == 'refs/heads/main'
+        if: (failure() && github.event_name == 'pull_request') || (github.event_name == 'workflow_dispatch' && inputs.prepare_visual_references)
         env:
           SHOWS_VISUAL_COMPARE: '1'
         run: npx playwright test --config playwright.config.cjs visual-review.spec.js --update-snapshots=all
       - name: Upload candidate references for review
-        if: github.event_name == 'workflow_dispatch' && inputs.prepare_visual_references && github.ref == 'refs/heads/main'
+        if: (failure() && github.event_name == 'pull_request') || (github.event_name == 'workflow_dispatch' && inputs.prepare_visual_references)
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: shows-visual-reference-candidates

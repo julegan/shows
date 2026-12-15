@@ -6,18 +6,32 @@
   <meta name="theme-color" content="#171717">
   <meta name="description" content="Portland’s calendar for live music, independent art, zines and DIY culture.">
   <title>SHOWS — Portland music and independent culture</title>
+  <link rel="canonical" href="https://shows.city/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SHOWS — Portland">
+  <meta property="og:title" content="SHOWS | PDX">
+  <meta property="og:description" content="Portland’s calendar for live music and independent culture.">
+  <meta property="og:url" content="https://shows.city/">
+  <meta property="og:image" content="https://shows.city/share-card.png">
+  <meta property="og:image:alt" content="SHOWS | PDX — Portland music and independent culture">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SHOWS | PDX">
+  <meta name="twitter:description" content="Portland’s calendar for live music and independent culture.">
+  <meta name="twitter:image" content="https://shows.city/share-card.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./preview.css">
   <link rel="stylesheet" href="./theme.css">
   <link rel="stylesheet" href="./handbill.css">
+  <link rel="stylesheet" href="./beta.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to events</a>
   <main class="frame preview-shell" id="main" tabindex="-1">
     <header class="handbill-masthead">
       <div class="masthead-line"><span>Portland, Oregon</span><span>Music, art &amp; independent culture</span></div>
-      <h1><a href="./" aria-label="SHOWS home"><img src="./shows-wordmark.svg" width="403" height="80" alt="SHOWS."></a></h1>
+      <h1><a class="shows-lockup" href="./" aria-label="SHOWS PDX – Portland calendar"><img src="./shows-wordmark.svg" width="402" height="80" alt="SHOWS"><span class="shows-edition" aria-hidden="true">PDX</span></a></h1>
       <nav class="handbill-nav" aria-label="Browse events">
         <button type="button" data-view="dates" aria-pressed="true">By date</button>
         <button type="button" data-view="places" aria-pressed="false">Places</button>
@@ -65,37 +79,54 @@
     <p class="preview-summary" id="summary" role="status" aria-live="polite"></p>
     <section id="results" aria-label="Event listings"></section>
     <button type="button" id="showMore" class="preview-more" hidden>Show more events ↓</button>
-    <section class="shows-feedback-invite" id="feedbackInvite" aria-labelledby="feedbackInviteTitle" hidden>
-      <div><h2 id="feedbackInviteTitle">Help make SHOWS better.</h2><p>Spot an incorrect listing, missing show or bug? Have an idea? Let me know.</p></div>
-      <button type="button" data-feedback-launch>Send feedback ↗</button>
-    </section>
-    <section id="about" class="preview-note" aria-label="About SHOWS">
-      <p><strong>SHOWS is a music-first calendar for Portland's independent scenes.</strong> The default list includes all approved upcoming events from our covered venues and sources, even when an event isn't music or its genre is unknown. Categories help with browsing, not admission. Routine farmers markets and venue-closure notices are excluded; this is not a comprehensive city events feed. Coverage is evolving, and inclusion is not endorsement.</p>
-      <p>Dates and times reflect published organizer details and can change. Open the source listing to confirm before attending. Times use Portland's Pacific Time zone; unknown start or end times are identified in calendar exports. There are no accounts or behavioral tracking. Saved events stay in this browser.</p>
-    </section>
   </main>
-  <footer class="footer"><div class="frame footer-inner"><span>SHOWS / PORTLAND</span><span>Curated discovery. Original organizers first.</span><a href="https://github.com/julegan/shows" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></footer>
+  <footer class="footer shows-footer">
+    <div class="frame shows-footer-grid">
+      <div class="shows-footer-identity">
+        <a class="shows-lockup" href="./" aria-label="SHOWS PDX – Portland calendar"><img src="./shows-wordmark.svg" width="402" height="80" alt="SHOWS"><span class="shows-edition" aria-hidden="true">PDX</span></a>
+        <p>Music, art &amp; independent culture in Portland, Oregon.</p>
+      </div>
+      <nav aria-label="About and policies">
+        <a href="./about/">About SHOWS</a>
+        <a href="./privacy/">Privacy</a>
+        <a href="./accessibility/">Accessibility</a>
+      </nav>
+      <nav aria-label="Participate and contact">
+        <a href="mailto:hello@shows.city?subject=Submit%20a%20show" data-feedback-launch="missing-event">Submit a show</a>
+        <a href="mailto:hello@shows.city?subject=Report%20a%20correction" data-feedback-launch="correction">Report a correction</a>
+        <a href="mailto:hello@shows.city?subject=SHOWS%20feedback" data-feedback-launch="idea">Send feedback</a>
+        <a href="mailto:hello@shows.city">Contact</a>
+      </nav>
+      <div class="shows-footer-note">
+        <p>Confirm event details with the original organizer before heading out.</p>
+        <p id="calendarFreshness" hidden>Calendar published <time></time></p>
+      </div>
+      <div class="shows-footer-credit"><span>© 2026 SHOWS</span><a href="https://julieowens.me/">Built by Julie Owens</a></div>
+    </div>
+  </footer>
   <dialog id="feedbackDialog" class="shows-feedback-dialog" aria-labelledby="feedbackTitle">
     <div class="shows-feedback-dialog-head">
       <h2 id="feedbackTitle">Send SHOWS feedback</h2>
       <button id="feedbackClose" type="button" aria-label="Close feedback form">×</button>
     </div>
-    <p class="shows-feedback-intro">Found a mistake or have an idea? I'd love to hear it.</p>
+    <p class="shows-feedback-intro">Reports go to SHOWS for review. Listing changes are checked against original sources.</p>
     <form id="feedbackForm">
-      <label for="feedbackCategory">What's this about?</label>
+      <label for="feedbackCategory">What are you reporting?</label>
       <select id="feedbackCategory" name="category" required>
         <option value="idea">An idea or suggestion</option>
-        <option value="correction">An incorrect or changed listing</option>
+        <option value="correction">A change to an existing listing</option>
+        <option value="cancellation">A cancellation</option>
         <option value="missing-event">A missing show or event</option>
         <option value="bug">Something isn't working</option>
       </select>
-      <label for="feedbackDetails">Tell me more</label>
-      <textarea id="feedbackDetails" name="details" rows="5" minlength="10" maxlength="2000" required placeholder="What happened? What would you like to see?"></textarea>
-      <label for="feedbackLink">Related event or source link (optional)</label>
+      <p id="feedbackEvent" hidden></p>
+      <label for="feedbackLink">Original event or announcement link (if available)</label>
       <input type="url" id="feedbackLink" name="link" maxlength="500" placeholder="https://">
-      <p class="shows-feedback-privacy">No account needed. Feedback creates a <strong>public GitHub issue</strong> for review, so please don't include personal information. Suggestions do not automatically change listings.</p>
+      <label for="feedbackDetails">Additional details</label>
+      <textarea id="feedbackDetails" name="details" rows="5" minlength="10" maxlength="2000" required></textarea>
+      <p class="shows-feedback-privacy">Your report will be public. Leave out names of private individuals, email addresses and other personal information. <a href="mailto:hello@shows.city">Email SHOWS</a> to contact us privately.</p>
       <div id="feedbackVerification" aria-label="Spam protection"></div>
-      <button id="feedbackSubmit" type="submit">Send feedback</button>
+      <button id="feedbackSubmit" type="submit">Send report</button>
     </form>
     <p id="feedbackStatus" role="status" aria-live="polite"></p>
     <button id="feedbackDone" type="button" hidden>Done</button>
@@ -107,5 +138,8 @@
   <script src="./events.js"></script>
   <script src="./app.js"></script>
   <script src="./feedback.js"></script>
+  <script src="./site-settings.js" defer></script>
+  <script src="./analytics.js" defer></script>
+  <script src="./calendar-publication.js" defer></script>
 </body>
 </html>

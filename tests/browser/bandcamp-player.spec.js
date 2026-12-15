@@ -5,7 +5,7 @@ test('featured artist embeds load on request and unload on switch and close', as
   await page.clock.setFixedTime(new Date('2026-12-14T12:00:00-08:00'));
   await page.addInitScript(() => {
     window.musicEvents = [];
-    window.portfolioAnalytics = {track: (name, params) => window.musicEvents.push({name, params})};
+    window.showsAnalytics = {track: (name, params) => window.musicEvents.push({name, params})};
   });
   const eventId = 'auto-black-water-2026-12-18-b020152f227a';
   const fixture = {

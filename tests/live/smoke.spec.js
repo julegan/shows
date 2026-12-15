@@ -1,7 +1,8 @@
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
 const {observe}=require('../../scripts/live-dataset');
-const url='https://julieowens.me/projects/shows/';
+const url=process.env.SHOWS_LIVE_URL || 'https://julieowens.me/projects/shows/';
+const eventsPath=new URL('events.js',url).pathname;
 test.use({timezoneId:'America/Los_Angeles',viewport:{width:390,height:844}});
 test.beforeEach(async ({page})=>{
   await page.context().setExtraHTTPHeaders({'Sec-GPC':'1'});
@@ -10,7 +11,7 @@ test.beforeEach(async ({page})=>{
 test('deployed calendar loads and core controls work',async({page})=>{
   const errors=[];
   let eventAsset;
-  page.on('response',r=>{if(new URL(r.url()).origin===new URL(url).origin&&new URL(r.url()).pathname==='/projects/shows/events.js')eventAsset=r;});
+  page.on('response',r=>{if(new URL(r.url()).origin===new URL(url).origin&&new URL(r.url()).pathname===eventsPath)eventAsset=r;});
   page.on('pageerror',e=>errors.push(e.message));
   const response=await page.goto(url,{waitUntil:'domcontentloaded'});
   expect(response.status()).toBe(200);

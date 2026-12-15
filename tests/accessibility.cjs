@@ -4,7 +4,7 @@ const { chromium }=require("playwright");
 const axePath=require.resolve("axe-core/axe.min.js");
 const isPortfolio=process.env.SHOWS_PORTFOLIO==="1";
 const origin="http://127.0.0.1:4173";
-const standards=["wcag2a","wcag2aa","wcag21a","wcag21aa"];
+const standards=["wcag2a","wcag2aa","wcag21a","wcag21aa","wcag22aa"];
 async function audit(page,label){
   await page.addScriptTag({path:axePath});
   const results=await page.evaluate(tags=>window.axe.run(document,{
@@ -34,7 +34,7 @@ async function showsViews(browser,viewport){
   const response=await page.goto(origin+(isPortfolio?"/projects/shows/":"/"),{waitUntil:"domcontentloaded"});
   assert.equal(response.status(),200,"SHOWS homepage must load");
   assert.equal(await page.locator("main h1").count(),1,"Event browsing page has one primary heading");
-  assert.equal(await page.locator("main h1 img").getAttribute("alt"),"SHOWS.","Wordmark has a text equivalent");
+  assert.equal(await page.locator("main h1 img").getAttribute("alt"),isPortfolio ? "SHOWS." : "SHOWS","Wordmark has a text equivalent");
   assert(await page.locator("main h1 img").evaluate(img=>img.complete && img.naturalWidth>0),"Wordmark loads");
   assert.equal(await page.locator("#filterPanel").isVisible(),false,"Listings lead on every screen size");
   assert.equal(await page.locator("#searchPanel").isVisible(),false,"Search opens on demand");
@@ -225,11 +225,21 @@ async function main(){
     await page.close();
    }
   }
-  for(const viewport of [{width:1440,height:900},{width:390,height:844}])issues.push(...await showsViews(browser,viewport));
+  for(const viewport of [{width:1440,height:900},{width:390,height:844}]) {
+   issues.push(...await showsViews(browser,viewport));
+   if (!isPortfolio) {
+    const page=await browser.newPage({viewport});
+    for (const route of ["about", "privacy", "accessibility"]) {
+     await page.goto(origin + "/" + route + "/");
+     issues.push(...await audit(page,route + " " + viewport.width));
+    }
+    await page.close();
+   }
+  }
  }finally{await browser.close();}
  if(issues.length){
-  console.error("WCAG 2.1 AA automated scan: "+issues.length+" violation types across states.");
+  console.error("WCAG 2.2 AA automated scan: "+issues.length+" violation types across states.");
   process.exitCode=1;
- }else console.log("WCAG 2.1 AA automated scan passed in all tested pages and states.");
+ }else console.log("WCAG 2.2 AA automated scan passed in all tested pages and states.");
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

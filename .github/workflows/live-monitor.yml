@@ -26,6 +26,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - id: smoke
         env:
+          SHOWS_LIVE_URL: ${{ vars.SHOWS_LIVE_URL }}
           SHOWS_LIVE_DATASET_OUT: /tmp/shows-live-dataset.json
         run: npx playwright test --config playwright.live.config.cjs
       - name: Report deployed dataset observation

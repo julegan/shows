@@ -1,0 +1,90 @@
+const {test, expect} = require('@playwright/test');
+const {day, events, dataset} = require('./fixtures/visual-calendar.cjs');
+const site = 'http://127.0.0.1:8000';
+
+test.beforeEach(async ({page}) => {
+  await page.clock.setFixedTime(new Date(day+'T12:00:00-08:00'));
+  await page.route('**/events.js*', route => route.fulfill({contentType:'application/javascript',
+    body:`window.SHOWS_DATASET=${JSON.stringify(dataset)};window.SHOWS_EVENTS=${JSON.stringify(events)};`}));
+  await page.route('**/api/shows/feedback/config', route => route.fulfill({json:{enabled:true,sitekey:'test-sitekey'}}));
+  await page.route('https://challenges.cloudflare.com/**', route => route.fulfill({contentType:'application/javascript',
+    body:'window.turnstile = {render:()=>0, reset:()=>{}, getResponse:()=>"fixture-token"};'}));
+  await page.route('**/calendar-publication.json', route => route.fulfill({json:{
+    datasetSha256:'d'.repeat(64),publishedAt:'2026-12-14T23:10:00Z'}}));
+});
+
+for (const width of [390,1440]) {
+  test('Portland remains visible in the expanded and sticky masthead at '+width, async ({page}) => {
+    await page.setViewportSize({width,height:844});
+    await page.goto(site);
+    const masthead = page.locator('.handbill-masthead');
+    await expect(masthead.getByText('PDX',{exact:true})).toBeVisible();
+    await expect(masthead).not.toHaveClass(/is-compact/);
+    const expanded = await masthead.boundingBox();
+    await page.locator('footer').scrollIntoViewIfNeeded();
+    await expect(masthead).toHaveClass(/is-compact/);
+    await expect(masthead.getByText('PDX',{exact:true})).toBeInViewport();
+    expect((await masthead.boundingBox()).height).toBeLessThan(expanded.height);
+    const published = page.locator('#calendarFreshness time');
+    await expect(published).toBeVisible();
+    await expect(published).toHaveAttribute('datetime','2026-12-14T23:10:00.000Z');
+  });
+}
+
+test('submission and event correction send only review data and restore focus', async ({page}) => {
+  const reports = [];
+  await page.route('**/api/shows/feedback', async route => {
+    reports.push(route.request().postDataJSON());
+    await route.fulfill({status:201,json:{success:true}});
+  });
+  await page.goto(site);
+  const submitShow = page.getByRole('link',{name:'Submit a show'});
+  await expect.poll(() => page.evaluate(()=>window.SHOWS_FEEDBACK_READY)).toBe(true);
+  await submitShow.click();
+  const dialog = page.locator('#feedbackDialog');
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByText('Your report will be public.',{exact:false})).toBeVisible();
+  await expect(dialog.locator('#feedbackCategory')).toHaveValue('missing-event');
+  await dialog.getByLabel('Original event or announcement link').fill('https://example.com/announcement');
+  await dialog.getByLabel('Additional details').fill('Fixture show missing from the test calendar.');
+  await dialog.getByRole('button',{name:'Send report'}).click();
+  await dialog.getByRole('button',{name:'Done'}).click();
+  await expect(submitShow).toBeFocused();
+  expect(reports[0]).toEqual({category:'missing-event',details:'Fixture show missing from the test calendar.',link:'https://example.com/announcement',eventId:'',token:'fixture-token'});
+
+  const card = page.locator('#results [data-event]').filter({hasText:'Punk showcase'}).first();
+  const id = await card.getAttribute('data-event');
+  await card.click();
+  const sheet = page.locator('#eventDialog');
+  await sheet.getByText('Sources & listing notes',{exact:true}).click();
+  const report = sheet.getByRole('button',{name:'Report a correction'});
+  await report.click();
+  await expect(dialog.getByText('Listing:',{exact:false})).toContainText('Punk showcase');
+  await expect(dialog.locator('#feedbackCategory')).toHaveValue('correction');
+  await dialog.locator('#feedbackCategory').selectOption('cancellation');
+  await dialog.getByLabel('Additional details').fill('The organizer announced this fixture show was canceled.');
+  await dialog.getByRole('button',{name:'Send report'}).click();
+  await dialog.getByRole('button',{name:'Done'}).click();
+  await expect(report).toBeFocused();
+  expect(reports[1].category).toBe('cancellation');
+  expect(reports[1].eventId).toBe(id);
+});
+
+test('standalone analytics sanitizes URLs and honors browser privacy signals', async ({page}) => {
+  const fs = require('node:fs');
+  const calls = [];
+  await page.route('https://shows.city/**', route => route.fulfill({contentType:'text/html',
+    body:'<!doctype html><main></main>'}));
+  await page.route('https://www.googletagmanager.com/**', route => { calls.push(route.request().url()); return route.fulfill({body:''}); });
+  await page.goto('https://shows.city/?event=fixture#event=fixture');
+  await page.evaluate(()=>{window.SHOWS_GA4_ID='G-TEST12345';});
+  await page.addScriptTag({content:fs.readFileSync('analytics.js','utf8')});
+  await expect.poll(()=>calls.length).toBe(1);
+  expect(await page.evaluate(()=>Array.from(window.dataLayer[2])[2].page_location)).toBe('https://shows.city/');
+  await page.addInitScript(()=>Object.defineProperty(navigator,'globalPrivacyControl',{value:true}));
+  await page.reload();
+  await page.evaluate(()=>{window.SHOWS_GA4_ID='G-TEST12345';});
+  await page.addScriptTag({content:fs.readFileSync('analytics.js','utf8')});
+  expect(await page.evaluate(()=>window.showsAnalytics.enabled)).toBe(false);
+  expect(calls.length).toBe(1);
+});

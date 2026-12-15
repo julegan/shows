@@ -24,6 +24,11 @@ Historical notes are useful evidence, not authority on whether a source is conne
 4. [Portfolio sync](https://github.com/julegan/portfolio/blob/main/.github/workflows/sync-shows.yml) runs every two hours at minute 47. It independently checks trusted append-only data changes; otherwise it proposes or refreshes the rolling publication PR. Cloudflare deploys portfolio main. UI, prepared classification code and configuration changes are separate, coordinated releases.
 5. Review code, new sources, policy changes, corrections and removals through owner-approved PRs. Never bypass an approval gate, force main or merge on behalf of the owner.
 
+
+### Standalone beta publication
+
+When Julie enables production deployment, the standalone Worker publishes the approved canonical app and event snapshot from main. The workflow checks the currently served publication and verifies deployed bytes after publication. Scheduled runs catch the existing independently verified trusted append lane. Discovery proposals, cancellations, edits and source trust changes stay under their current review requirements. Keep Portfolio sync active until verified cutover and rollback observation are complete. See the [release and rollback checklist](../RELEASE-BETA.md).
+
 ## Coverage and classification
 
 Collect every eligible future dated event from supported sources within configured geographic and date boundaries. Use the approved event identity and original category, keep unknowns visible, and distinguish show, doors and listed times. Do not generate future recurrence from a generic schedule. See [EDITORIAL.md](../EDITORIAL.md) for evidence and exclusions.

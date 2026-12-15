@@ -11,6 +11,11 @@ This document distinguishes current implementation from target architecture. It 
 - [Portfolio sync](https://github.com/julegan/portfolio/blob/main/.github/workflows/sync-shows.yml) deploys the approved canonical dataset through its own narrow trusted-additive check or rolling review PR. UI and classification-code changes must be coordinated separately; sync is not a general code deployment. The live site is https://julieowens.me/projects/shows/.
 - ChatGPT's scheduled coverage expansion researches gaps and proposes reviewable changes. It is not a GitHub Action or required runtime dependency. Its instructions should refer to these repository documents.
 
+
+## Standalone public beta
+
+The Cloudflare Worker serves an allowlisted static build and the same-origin feedback receiver. The reviewed canonical branch supplies both application code and event data. Event sharing uses the approved snapshot and preserves IDs and aliases. An enabled GitHub Actions deployment consumes only latest canonical main. Its periodic check catches eligible trusted pushes made with `GITHUB_TOKEN`, while discovery retains the existing review gate. The Worker serves a publication receipt with the build, carrying forward the prior timestamp when the calendar asset hashes match. See [RELEASE-BETA.md](RELEASE-BETA.md) for the preview, activation and fallback steps. Portfolio remains an independent deployment and keeps the legacy route during validation.
+
 ## Target: continuous source lifecycle
 
 Current per-run health and discrepancy reports provide a starting point, not a persistent historical health system. Evolve existing registries and reports rather than inventing a second source database.
