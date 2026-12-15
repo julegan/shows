@@ -10,6 +10,7 @@
   const verification = document.getElementById("feedbackVerification");
   const endpoint = "/api/shows/feedback";
   let sitekey = "";
+  let preview = false;
   let widgetId = null;
   let loader = null;
   const eventNotice = document.getElementById("feedbackEvent");
@@ -114,7 +115,7 @@
       }
       form.hidden = true;
       done.hidden = false;
-      message("Thank you — your feedback was sent for review.");
+      message(preview ? "Test complete. This report was discarded." : "Thank you — your feedback was sent for review.");
       done.focus();
     } catch (_) {
       if (currentSession === session && dialog.open) message("Couldn’t send your report. Please try again.");
@@ -132,6 +133,14 @@
     .then(config => {
       if (config.enabled !== true || typeof config.sitekey !== "string" || !config.sitekey) return;
       sitekey = config.sitekey;
+      preview = config.preview === true;
+      if (preview) {
+        const notice = document.createElement("p");
+        notice.className = "frame shows-review-notice";
+        notice.textContent = "Development preview · Test reports are discarded";
+        document.getElementById("main").before(notice);
+        form.querySelector(".shows-feedback-privacy").textContent = "This is a test report. It will be discarded. Use sample information.";
+      }
       window.SHOWS_FEEDBACK_READY = true;
       document.querySelectorAll("#eventDialog [data-report]").forEach(button => { button.hidden = false; });
     })

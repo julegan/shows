@@ -52,3 +52,9 @@ html:has(.handbill-masthead) { overflow-anchor: none; }
   .handbill-masthead h1 img { width: min(30vw, 9rem); }
   .handbill-masthead h1 .shows-edition { font-size: 1rem; }
 }
+
+.shows-review-notice {
+  margin-block: .7rem 0;
+  color: var(--sub);
+  font: .8rem/1.5 var(--mono);
+}

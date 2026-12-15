@@ -138,3 +138,31 @@ test('event previews use approved records and previews are excluded from indexin
   assert.equal(response.headers.get('cache-control'),'no-store');
   assert.match(await response.text(),/https:\/\/shows.city\/\?event=/);
 });
+
+test('review Worker accepts only test reports and stays isolated from live services', async () => {
+  const {default: reviewWorker} = await import('../src/review-worker.mjs');
+  const preview = 'https://shows-city-preview.account.workers.dev';
+  const endpoint = '/api/shows/feedback';
+  const prior = globalThis.fetch;
+  globalThis.fetch = () => assert.fail('Review must never contact a third party');
+  try {
+    const config = await reviewWorker.fetch(new Request(preview + endpoint + '/config'), enabled);
+    assert.deepEqual(await config.json(), { enabled:true, preview:true, sitekey:'1x00000000000000000000AA' });
+    assert.equal(config.headers.get('x-robots-tag'), 'noindex, nofollow');
+    const form = (token, origin = preview) => new Request(preview + endpoint, {
+      method:'POST', headers:{Origin:origin,'Content-Type':'application/json'},
+      body:JSON.stringify({category:'correction',details:'A sample listing correction.',eventId:'auto-example',token})
+    });
+    const result = await reviewWorker.fetch(form('XXXX.DUMMY.TOKEN.XXXX'), enabled);
+    assert.deepEqual(await result.json(), {success:true,preview:true});
+    assert.equal(result.status,201);
+    assert.equal((await reviewWorker.fetch(form('real-token'),enabled)).status,403);
+    assert.equal((await reviewWorker.fetch(form('XXXX.DUMMY.TOKEN.XXXX','https://shows.city'),enabled)).status,403);
+    assert.equal((await reviewWorker.fetch(new Request('https://shows.city'+endpoint+'/config'),enabled)).status,404);
+    assert.equal((await reviewWorker.fetch(new Request('https://unrelated.account.workers.dev'+endpoint+'/config'),enabled)).status,404);
+    assert.equal((await worker.fetch(new Request(preview+endpoint+'/config'),enabled)).status,200);
+    assert.equal((await (await worker.fetch(new Request(preview+endpoint+'/config'),enabled)).json()).enabled,false);
+  } finally {
+    globalThis.fetch = prior;
+  }
+});

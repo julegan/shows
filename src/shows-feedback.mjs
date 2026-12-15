@@ -6,6 +6,8 @@ const categories = {
   bug: "Bug report"
 };
 const TURNSTILE_ACTION = "shows_feedback";
+const REVIEW_SITEKEY = "1x00000000000000000000AA";
+const REVIEW_TOKEN = "XXXX.DUMMY.TOKEN.XXXX";
 const EVENT_ID = /^[A-Za-z0-9_.:-]{1,240}$/;
 const responseHeaders = {
   "Content-Type": "application/json; charset=utf-8",
@@ -24,16 +26,17 @@ function quote(value) {
   return value.replace(/@/g, "＠").split("\n").map(line => "> " + line).join("\n");
 }
 
-export async function handleFeedback(request, env) {
+export async function handleFeedback(request, env, { review = false } = {}) {
   const url = new URL(request.url);
-  const allowed = url.protocol === "https:" && url.hostname === (env.SHOWS_FEEDBACK_HOSTNAME || "shows.city");
+  const allowed = review || (url.protocol === "https:" && url.hostname === (env.SHOWS_FEEDBACK_HOSTNAME || "shows.city"));
+  const enabled = allowed && (review || configured(env));
   if (url.pathname === "/api/shows/feedback/config" && request.method === "GET") {
-    const enabled = configured(env) && allowed;
+    if (review) return json({ enabled, preview: true, sitekey: REVIEW_SITEKEY });
     return json({ enabled, ...(enabled ? { sitekey: env.SHOWS_FEEDBACK_TURNSTILE_SITEKEY } : {}) });
   }
   if (url.pathname !== "/api/shows/feedback") return json({ error: "Not found" }, 404);
   if (request.method !== "POST") return json({ error: "Method not allowed" }, 405);
-  if (!configured(env) || !allowed) return json({ error: "Feedback is not available yet" }, 503);
+  if (!enabled) return json({ error: "Feedback is not available yet" }, 503);
   if (request.headers.get("Origin") !== url.origin) return json({ error: "Origin not allowed" }, 403);
   if (!(request.headers.get("Content-Type") || "").toLowerCase().startsWith("application/json"))
     return json({ error: "Expected JSON" }, 415);
@@ -82,6 +85,13 @@ export async function handleFeedback(request, env) {
     } catch (_) {
       return json({ error: "Related link must be an HTTPS URL" }, 400);
     }
+  }
+  // The isolated review Worker exercises form validation without contacting
+  // Siteverify or GitHub. Only the production entry point uses those services.
+  if (review) {
+    return token === REVIEW_TOKEN
+      ? json({ success: true, preview: true }, 201)
+      : json({ error: "The review verification token was invalid." }, 403);
   }
   let verified = false;
   try {
