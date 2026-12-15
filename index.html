@@ -91,7 +91,7 @@
         <a href="./privacy/">Privacy</a>
         <a href="./accessibility/">Accessibility</a>
       </nav>
-      <nav aria-label="Participate and contact">
+      <nav id="participate" aria-label="Participate and contact">
         <a href="mailto:hello@shows.city?subject=Submit%20a%20show" data-feedback-launch="missing-event">Submit a show</a>
         <a href="mailto:hello@shows.city?subject=Report%20a%20correction" data-feedback-launch="correction">Report a correction</a>
         <a href="mailto:hello@shows.city?subject=SHOWS%20feedback" data-feedback-launch="idea">Send feedback</a>
@@ -109,9 +109,9 @@
       <h2 id="feedbackTitle">Send SHOWS feedback</h2>
       <button id="feedbackClose" type="button" aria-label="Close feedback form">×</button>
     </div>
-    <p class="shows-feedback-intro">Reports go to SHOWS for review. Listing changes are checked against original sources.</p>
+    <p class="shows-feedback-intro">We check new shows and changes against original announcements.</p>
     <form id="feedbackForm">
-      <label for="feedbackCategory">What are you reporting?</label>
+      <label for="feedbackCategory">Report type</label>
       <select id="feedbackCategory" name="category" required>
         <option value="idea">An idea or suggestion</option>
         <option value="correction">A change to an existing listing</option>
@@ -120,11 +120,12 @@
         <option value="bug">Something isn't working</option>
       </select>
       <p id="feedbackEvent" hidden></p>
-      <label for="feedbackLink">Original event or announcement link (if available)</label>
-      <input type="url" id="feedbackLink" name="link" maxlength="500" placeholder="https://">
-      <label for="feedbackDetails">Additional details</label>
-      <textarea id="feedbackDetails" name="details" rows="5" minlength="10" maxlength="2000" required></textarea>
-      <p class="shows-feedback-privacy">Your report will be public. Leave out names of private individuals, email addresses and other personal information. <a href="mailto:hello@shows.city">Email SHOWS</a> to contact us privately.</p>
+      <label for="feedbackLink">Original event or announcement link (optional)</label>
+      <input type="url" id="feedbackLink" name="link" maxlength="500" autocapitalize="none" spellcheck="false" placeholder="https://">
+      <label for="feedbackDetails">Details (required)</label>
+      <p id="feedbackHint"></p>
+      <textarea aria-describedby="feedbackHint feedbackPrivacy" id="feedbackDetails" name="details" rows="4" minlength="10" maxlength="2000" required></textarea>
+      <p class="shows-feedback-privacy" id="feedbackPrivacy"><strong>Your report will be public.</strong> Leave out email addresses and other personal information. <a href="mailto:hello@shows.city">Email SHOWS</a> to contact us privately.</p>
       <div id="feedbackVerification" aria-label="Spam protection"></div>
       <button id="feedbackSubmit" type="submit">Send report</button>
     </form>

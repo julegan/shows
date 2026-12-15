@@ -152,7 +152,7 @@ for(const style of ["Metal","Punk","Hardcore","Country","Americana","Country & A
   assert(visiblePlaceIds.every(id=>allMatchingIds.has(id)),
     "Places may not leak events outside the selected genre "+style);
   assert.equal(new Set(visiblePlaceIds).size,visiblePlaceIds.length,"A Place preview must not repeat events");
-  assert.equal(parseInt(el("summary").textContent.match(/· (\d+) matching listings/)?.[1],10),expected.length,
+  assert.equal(parseInt(el("summary").textContent.match(/· (\d+) matching listings?\b/)?.[1],10),expected.length,
     "Places summary accounts for all matching "+style+" events, not just visible previews");
   if(style==="Punk"){
     const markup=el("results").innerHTML;

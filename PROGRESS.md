@@ -2,7 +2,11 @@
 
 Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for durable requirements, [ROADMAP.md](ROADMAP.md) for priority and [AGENTS.md](AGENTS.md) for execution rules. This is the human-readable outcome ledger, not a second backlog. Use existing issues for actionable exceptions.
 
-**Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
+**Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
+
+## December 15 public beta refinement (proposed)
+
+The [Portland calendar](https://shows.city/) is live. This review covers featured typography, keyboard navigation, feedback form guidance and secondary pages. Acceptance includes following focus to the first newly loaded listing, opening the visible featured show by keyboard and correcting invalid submissions without losing entered text. No coverage, classification, source trust or fallback retirement decisions are implied.
 
 ## December 14 scene look-ahead reconciliation
 

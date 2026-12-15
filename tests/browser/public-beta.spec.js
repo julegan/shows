@@ -46,7 +46,7 @@ test('submission and event correction send only review data and restore focus', 
   await expect(dialog.getByText('Your report will be public.',{exact:false})).toBeVisible();
   await expect(dialog.locator('#feedbackCategory')).toHaveValue('missing-event');
   await dialog.getByLabel('Original event or announcement link').fill('https://example.com/announcement');
-  await dialog.getByLabel('Additional details').fill('Fixture show missing from the test calendar.');
+  await dialog.getByLabel('Details (required)').fill('Fixture show missing from the test calendar.');
   await dialog.getByRole('button',{name:'Send report'}).click();
   await dialog.getByRole('button',{name:'Done'}).click();
   await expect(submitShow).toBeFocused();
@@ -62,7 +62,7 @@ test('submission and event correction send only review data and restore focus', 
   await expect(dialog.getByText('Listing:',{exact:false})).toContainText('Punk showcase');
   await expect(dialog.locator('#feedbackCategory')).toHaveValue('correction');
   await dialog.locator('#feedbackCategory').selectOption('cancellation');
-  await dialog.getByLabel('Additional details').fill('The organizer announced this fixture show was canceled.');
+  await dialog.getByLabel('Details (required)').fill('The organizer announced this fixture show was canceled.');
   await dialog.getByRole('button',{name:'Send report'}).click();
   await dialog.getByRole('button',{name:'Done'}).click();
   await expect(report).toBeFocused();
@@ -87,4 +87,56 @@ test('standalone analytics sanitizes URLs and honors browser privacy signals', a
   await page.addScriptTag({content:fs.readFileSync('analytics.js','utf8')});
   expect(await page.evaluate(()=>window.showsAnalytics.enabled)).toBe(false);
   expect(calls.length).toBe(1);
+});
+
+test('small-screen reports explain requirements and keep input through errors', async ({page}) => {
+  await page.setViewportSize({width:320,height:568});
+  let sent = 0;
+  await page.route('**/api/shows/feedback', route => {
+    sent++;
+    return route.fulfill({status:201,json:{success:true}});
+  });
+  await page.goto(site);
+  await expect.poll(() => page.evaluate(()=>window.SHOWS_FEEDBACK_READY)).toBe(true);
+  await page.getByRole('link',{name:'Submit a show'}).click();
+  const dialog = page.locator('#feedbackDialog');
+  expect(await dialog.evaluate(el=>el.scrollWidth <= el.clientWidth)).toBe(true);
+  const details = dialog.getByLabel('Details (required)');
+  await expect(details).toHaveAccessibleDescription(/lineup.*10–2,000.*public/);
+  await details.fill('Fixture listing on Friday');
+  await dialog.getByLabel('Report type').selectOption('cancellation');
+  await expect(dialog).toHaveAccessibleName('Report a cancellation');
+  await expect(details).toHaveAccessibleDescription(/canceled/);
+  const link = dialog.locator('#feedbackLink');
+  await link.fill('http://example.com/event');
+  await dialog.locator('#feedbackSubmit').click();
+  await expect(link).toBeFocused();
+  expect(await link.evaluate(el=>el.validity.customError)).toBe(true);
+  await expect(details).toHaveValue('Fixture listing on Friday');
+  expect(sent).toBe(0);
+  await link.fill('https://example.com/event');
+  await dialog.locator('#feedbackSubmit').click();
+  await expect(dialog.locator('#feedbackDone')).toBeFocused();
+  expect(sent).toBe(1);
+});
+
+test('Escape returns to controls and more events continues at the next listing', async ({page}) => {
+  const rows = Array.from({length:61},(_,i)=>({...events[0],id:'show-'+i,title:'Punk show '+i}));
+  await page.route('**/events.js*',route=>route.fulfill({contentType:'application/javascript',
+    body:'window.SHOWS_EVENTS='+JSON.stringify(rows)+';'}));
+  await page.goto(site);
+  await page.locator('#searchToggle').click();
+  await page.locator('#search').fill('Punk');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#searchToggle')).toBeFocused();
+  await expect(page.locator('#search')).toHaveValue('Punk');
+  await page.locator('#filterToggle').click();
+  await page.locator('#freeOnly').press('Escape');
+  await expect(page.locator('#filterToggle')).toBeFocused();
+  await expect(page.locator('#filterPanel')).toBeHidden();
+  await page.getByRole('button',{name:'Show 1 more event ↓'}).press('Enter');
+  const last = page.locator('#results .preview-event').nth(60);
+  await expect(last).toBeFocused();
+  await expect(last).toBeInViewport();
+  await expect(page.locator('#showMore')).toBeHidden();
 });

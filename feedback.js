@@ -15,6 +15,33 @@
   let loader = null;
   const eventNotice = document.getElementById("feedbackEvent");
   const title = document.getElementById("feedbackTitle");
+  const category = document.getElementById("feedbackCategory");
+  const link = document.getElementById("feedbackLink");
+  const details = document.getElementById("feedbackDetails");
+  const prompts = {
+    "missing-event": ["Submit a show", "Include the lineup, date, time and venue if you know them."],
+    correction: ["Report a correction", "Tell us what changed and which details to update."],
+    cancellation: ["Report a cancellation", "Tell us which show was canceled and where it was announced."],
+    bug: ["Report a problem", "What were you trying to do, and what happened?"],
+    idea: ["Send feedback", "What would make SHOWS more useful to you?"]
+  };
+  function describeReport() {
+    const [heading, hint] = prompts[category.value];
+    title.textContent = heading;
+    document.getElementById("feedbackHint").textContent = hint + " (10–2,000 characters)";
+  }
+  category.addEventListener("change", describeReport);
+  for (const field of [link, details]) {
+    field.addEventListener("input", () => field.setCustomValidity(""));
+  }
+  function validSource(value) {
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" && !url.username && !url.password;
+    } catch {
+      return false;
+    }
+  }
   let previousFocus = null;
   let eventId = "";
   let session = 0;
@@ -41,16 +68,19 @@
     eventId = options.eventId || "";
     eventNotice.hidden = !eventId;
     eventNotice.textContent = eventId ? "Listing: " + options.eventTitle : "";
-    title.textContent = options.category === "missing-event" ? "Submit a show" :
-      options.category === "correction" ? "Report a correction" : "Send feedback";
     form.hidden = false;
     done.hidden = true;
     form.reset();
-    document.getElementById("feedbackCategory").value = options.category || "idea";
-    document.getElementById("feedbackLink").value = options.link || "";
+    category.value = options.category || "idea";
+    describeReport();
+    link.value = options.link || "";
+    link.setCustomValidity("");
+    details.setCustomValidity("");
     message("");
     dialog.showModal();
-    document.getElementById("feedbackCategory").focus();
+    category.focus();
+    dialog.scrollTop = 0;
+    submit.disabled = true;
     try {
       const turnstile = await loadVerification();
       if (!dialog.open || currentSession !== session) return;
@@ -59,8 +89,9 @@
       } else {
         turnstile.reset(widgetId);
       }
+      submit.disabled = false;
     } catch (_) {
-      if (dialog.open && currentSession === session) message("Verification couldn’t load. Please try again when you’re connected.");
+      if (dialog.open && currentSession === session) message("Verification couldn’t load. Reopen the form to try again or email SHOWS.");
     }
   }
 
@@ -83,18 +114,25 @@
   form.addEventListener("submit", async event => {
     event.preventDefault();
     if (submit.disabled) return;
+    if (link.value && !validSource(link.value)) {
+      link.setCustomValidity("Use an https:// link without login details, or leave this field blank.");
+      link.reportValidity();
+      return;
+    }
+    if (details.value.trim().length < 10) {
+      details.setCustomValidity("Enter at least 10 characters, excluding spaces at the beginning and end.");
+      details.reportValidity();
+      return;
+    }
     const token = widgetId === null ? "" : window.turnstile?.getResponse(widgetId);
     if (!token) { message("Complete the verification to send feedback."); return; }
     const payload = {
-      category: document.getElementById("feedbackCategory").value,
-      details: document.getElementById("feedbackDetails").value.trim(),
-      link: document.getElementById("feedbackLink").value.trim(),
+      category: category.value,
+      details: details.value.trim(),
+      link: link.value.trim(),
       eventId,
       token
     };
-    if (payload.details.length < 10 || payload.details.length > 2000) {
-      message("Please write between 10 and 2,000 characters."); return;
-    }
     const currentSession = session;
     submit.disabled = true;
     message("Sending…");
@@ -121,8 +159,10 @@
       if (currentSession === session && dialog.open) message("Couldn’t send your report. Please try again.");
     } finally {
       // Siteverify tokens are single-use. Reset after every AJAX submission.
-      if (currentSession === session && widgetId !== null) window.turnstile?.reset(widgetId);
-      submit.disabled = false;
+      if (currentSession === session) {
+        if (widgetId !== null) window.turnstile?.reset(widgetId);
+        submit.disabled = false;
+      }
     }
   });
 

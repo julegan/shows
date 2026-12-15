@@ -8,8 +8,8 @@ This document distinguishes current implementation from target architecture. It 
 - `discovery/venues.json` identifies venues and editorial priority groups; `discovery/sources.json` identifies source integrations. A venue, promoter, publisher and source URL are distinct concepts. A registered venue is not proof of active coverage.
 - [Daily discovery](.github/workflows/discover.yml) collects eligible records, artwork and reports; the canonical tag coverage report is generated from prepared records. Source scouting is review-only. See [discovery/README.md](discovery/README.md) for operations.
 - [Trusted publication policy](discovery/trusted-sources.json) permits only independently verified append-only records from explicitly authorized sources, subject to validation and bounds. Everything outside that lane is review-only. Code, configuration, trust changes, corrections and removals require owner review.
-- [Portfolio sync](https://github.com/julegan/portfolio/blob/main/.github/workflows/sync-shows.yml) deploys the approved canonical dataset through its own narrow trusted-additive check or rolling review PR. UI and classification-code changes must be coordinated separately; sync is not a general code deployment. The live site is https://julieowens.me/projects/shows/.
-- ChatGPT's scheduled coverage expansion researches gaps and proposes reviewable changes. It is not a GitHub Action or required runtime dependency. Its instructions should refer to these repository documents.
+- [Portfolio sync](https://github.com/julegan/portfolio/blob/main/.github/workflows/sync-shows.yml) deploys the approved canonical dataset through its own narrow trusted-additive check or rolling review PR. UI and classification-code changes must be coordinated separately; sync is not a general code deployment. This lane supports the legacy snapshot. The Portland public beta runs at https://shows.city/.
+- The optional ChatGPT coverage task can research gaps and propose reviewable changes when enabled. It is not a GitHub Action or required runtime dependency. Its instructions should refer to these repository documents.
 
 
 ## Standalone public beta

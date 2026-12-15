@@ -19,6 +19,15 @@ test('weekly featured shows rotate manually and honor active filters',async({pag
  await expect(feature.locator('.feature-counter')).toHaveText('2 / 5');
  await feature.getByRole('button',{name:'Previous featured show'}).click();
  await expect(feature.locator('.feature-counter')).toHaveText('1 / 5');
+ const slides=feature.locator('.feature-slide');
+ await slides.first().press('ArrowRight');
+ await expect(slides.nth(1)).toBeFocused();
+ await expect(feature.locator('.feature-slide[tabindex="0"]')).toHaveCount(1);
+ const title=await slides.nth(1).locator('strong').textContent();
+ await page.keyboard.press('Enter');
+ await expect(page.locator('#dialogTitle')).toContainText(title);
+ await page.keyboard.press('Escape');
+ await expect(slides.nth(1)).toBeFocused();
  await page.locator('#filterToggle').click();
  await page.locator('#styleChips button[data-style="Metal"]').click();
  await expect(feature.locator('.feature-slide')).toHaveCount(1);

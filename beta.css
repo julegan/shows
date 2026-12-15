@@ -58,3 +58,23 @@ html:has(.handbill-masthead) { overflow-anchor: none; }
   color: var(--sub);
   font: .8rem/1.5 var(--mono);
 }
+
+/* Carry the handbill typography and control sizes through secondary flows. */
+.shows-info h1 { overflow-wrap: anywhere; }
+.shows-info h2 { margin-block: 2rem .4rem; line-height: 1.25; }
+.shows-info p { text-wrap: pretty; }
+.shows-info #analyticsOptOut {
+  padding: .6rem .9rem;
+  min-height: 44px;
+  background: var(--paper);
+  border: 1px solid var(--sub);
+  border-radius: 4px;
+  font-weight: 650;
+}
+.shows-info #analyticsStatus:not(:empty) { display: block; margin-block: .5rem; }
+.shows-info button:focus-visible, .shows-feedback-dialog a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.preview-search-primary { font-size: .875rem; }
+.preview-search-primary input { font-weight: 400; font-size: 1rem; }
