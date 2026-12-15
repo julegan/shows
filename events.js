@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-14",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2123,
-  "addedOccurrences": 6,
-  "batchId": "2026-12-14-scene-lookahead-review",
-  "editorialReview": "Original source reconciliation and owner-reviewed scene look-ahead additions",
+  "totalOccurrences": 2125,
+  "addedOccurrences": 2,
+  "batchId": "trusted-original-2026-12-14",
+  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -75715,6 +75715,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-jack-london-revue-2027-01-17-8ecdbbdabcab",
+    "title": "Le Chat Nouveau",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-17T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Doors: 7pm Show: 8pm 21+ Join us for a night of glitz, glamour, and good times at Le Chat Nouveau Featuring an array of acts from some of the newest performers in the Pacific Northwest, including some of our talented Stage Kittens, a dynamic group of perform",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/le-chat-nouveau/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/le-chat-nouveau/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "jack-london-revue"
+    }
+  },
+  {
     "id": "auto-aladdin-theater-2027-01-17-2d8ccb59a881",
     "title": "True Widow",
     "subtitle": "Source-discovered venue event · details need review",
@@ -76985,6 +77034,55 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "alberta-rose-theatre"
+    }
+  },
+  {
+    "id": "auto-jack-london-revue-2027-01-22-adfe5459c23e",
+    "title": "Matt Mayhall / Aaron Arntz",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-22T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Doors: 7:00pm Show: 8:00pm 21+ Drummer Matt Mayhall and keyboardist Aaron Arntz connect for an improvisational collaboration rooted in deep listening, spontaneous interplay, and sonic exploration. Moving fluidly between groove, abstraction, atmosphere, and m",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/matt-mayhall-aaron-arntz/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-14",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/matt-mayhall-aaron-arntz/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-14",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-14",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "jack-london-revue"
     }
   },
   {
