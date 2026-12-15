@@ -1,22 +1,22 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-14T16:48:55.729Z; Portland date: 2026-12-14. This workflow does not publish images.
+Generated 2026-12-15T00:31:03.752Z; Portland date: 2026-12-14. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **250**
-- Already have image references: **210**
-- Missing artwork: **40**
-- Missing listings with supported individual source pages: **7**
-- Missing listings needing another source or individual permalink: **33**
+- Upcoming music listings: **288**
+- Already have image references: **215**
+- Missing artwork: **73**
+- Missing listings with supported individual source pages: **10**
+- Missing listings needing another source or individual permalink: **63**
 - Highest priority: **2026-12-14 and 2026-12-15** (all event types, including unknown)
 - Near-term events: **21**; eligible source pages: **4**
 - Near-term eligible source rechecks this run: **4** of **4** (never truncated by the backlog budget)
-- Missing music artwork beyond tomorrow: **1** in coming week, **6** beyond
-- Rotating older-art batch: **0** of **0** (requested 134; backlog budget 200; total requests include all eligible today/tomorrow)
+- Missing music artwork beyond tomorrow: **1** in coming week, **9** beyond
+- Rotating older-art batch: **0** of **0** (requested 135; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **11**; artwork proposed: **0**; other responses: **7**
+- Total original event-page requests attempted: **14**; artwork proposed: **0**; other responses: **10**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -50,21 +50,23 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 - HTTP_404: 6
 - SOURCE_TITLE_TOKEN_MATCH: 4
+- TITLE_NOT_VERIFIED: 3
 - NO_EVENT_IMAGE: 1
 
 ## Missing music artwork by venue
 
 | Venue | Missing | Eligible individual pages |
 | --- | ---: | ---: |
+| REALM PDX | 30 | 0 |
 | High Water Mark Lounge | 7 | 0 |
 | Jack London Revue | 7 | 0 |
 | No Fun | 7 | 7 |
 | Black Water | 5 | 0 |
+| High Limit Room | 4 | 3 |
 | Kenton Club | 4 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 4 | 0 |
 | The Six (Midnight PDX Bar) | 2 | 0 |
 | Alberta Street Pub | 1 | 0 |
-| High Limit Room | 1 | 0 |
 | Starday Tavern | 1 | 0 |
 | The Midnight Society | 1 | 0 |
 
@@ -74,7 +76,10 @@ No new verified images proposed in this batch. The action completed successfully
 
 ## Unsupported or unavailable source pages
 
+- Girl of Glass / Azshara / Surfaced (High Limit Room) — TITLE_NOT_VERIFIED — https://aftontickets.com/event/buyticket/38jyey77x7
+- Empty Shell Casing / Since My Beloved / Guilt (High Limit Room) — TITLE_NOT_VERIFIED — https://aftontickets.com/event/buyticket/7pj6g431xr
 - You, The Audience • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/you-the-audience-tba-tba
+- Madball / Brick by Brick / Cutthroat (High Limit Room) — TITLE_NOT_VERIFIED — https://aftontickets.com/event/buyticket/g3xlk1e5j6
 - Henry Ivie-Gardner • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
 - Etta Dean • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/etta-dean-tba-tba
 - Tito Padrino • 61TO16 • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/tito-padrino-61to16-tba

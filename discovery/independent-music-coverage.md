@@ -27,7 +27,7 @@ This audit covers observed first-party dated events at selected independent musi
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 17 | 11 | 0 | 6 | 15 |
-| Jack London Revue | 33 | 32 | 0 | 1 | 26 |
+| Jack London Revue | 35 | 32 | 2 | 1 | 28 |
 | Alberta Street Pub | 39 | 34 | 0 | 5 | 31 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
@@ -37,7 +37,7 @@ This audit covers observed first-party dated events at selected independent musi
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 18 | 12 | 0 | 6 | 16 |
-| Jack London Revue | 50 | 49 | 0 | 1 | 40 |
+| Jack London Revue | 50 | 47 | 2 | 1 | 40 |
 | Alberta Street Pub | 40 | 35 | 0 | 5 | 32 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 0 | 0 | 0 | 0 | 0 |
