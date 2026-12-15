@@ -68,6 +68,11 @@ async function showsViews(browser,viewport){
   await page.locator("#filterToggle").focus();
   await page.keyboard.press("Enter");
   assert.equal(await page.evaluate(()=>document.activeElement.id),"filterToggle","Opening Filters preserves keyboard focus");
+  const visibleChips = page.locator("#styleChips button:visible");
+  assert(await visibleChips.evaluateAll(chips=>chips.length > 0 && chips.every(chip=>{
+    const box=chip.getBoundingClientRect();
+    return box.width >= 24 && box.height >= 24;
+  })),"Music style targets meet the WCAG 2.2 minimum size");
   await page.keyboard.press("Tab");
   assert.equal(await page.evaluate(()=>document.activeElement.id),"fromDate","The date field remains first in the panel tab order");
   await page.locator("#searchToggle").click();
@@ -186,6 +191,10 @@ async function showsViews(browser,viewport){
     assert(id,"Every preview has a stable event id");
     await page.locator("#eventDialog [data-close]").click();
   }
+  // Audit the settled view at its entry point. A partial off-screen strip of
+  // a filter button at an arbitrary scroll offset is not its target size.
+  await page.evaluate(() => window.scrollTo(0,0));
+  await page.waitForFunction(() => window.scrollY === 0 && !document.querySelector(".handbill-masthead.is-compact"));
   errors.push(...await audit(page,"SHOWS optional month "+viewport.width));
   if(viewport.width<=680){
     const gridFits=await page.locator(".shows-month-grid").evaluate(el=>el.scrollWidth<=el.clientWidth+1);
