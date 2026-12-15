@@ -22,6 +22,8 @@ Until then, keep looking at original artist/promoter event pages and venue ticke
 
 ## High Limit Room — Afton Tickets
 
+The daily SOS Booking source recovers Portland dates that the organizer publishes, including its own High Limit Room bills. Its [past SPY / FEBRUARY bill](https://www.sosbookingandproduction.com/booking/2026/10/28/spy-february) confirms the relationship. The December 14 live roster had zero upcoming Portland items. Complete room coverage still depends on the authorized calendar tracked in [#75](https://github.com/julegan/shows/issues/75).
+
 - Official events: https://highlimitroompdx.com/shows/
 - Venue's website publicly identifies **Afton** as its ticketing provider. The official shows page embeds Afton Tickets' checkout widget; public first-response HTML does not include a dated event list.
 - No provider-documented, authorized read-only event listing API, ICS/RSS export, or stable venue-specific JSON source was verified. Its public widget configuration is not a general-purpose API credential.

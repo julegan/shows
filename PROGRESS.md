@@ -4,6 +4,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 14 scene look-ahead reconciliation
+
+The look-ahead audit found five missing events out of 22. This change adds six calendar dates for those five events, including both days of World Oddities Expo, and updates the existing Dante's record for The Drowns with My Life in Black & White. The three High Limit Room shows use date-only listings because their start times could not be independently verified.
+
+The daily collector now reads REALM's original dated calendar, the Oregon Convention Center's public RSS for relevant markets and expos, and SOS Booking's original events for confirmed Portland venues. Dante's intake now stages named support from the original listing when a published bill still says “with Guests” and the headliner, link, room and date agree. The live feed replay against the proposed snapshot found 29 other REALM dates for review, skipped the already-added Purity Ring and both Expo dates, and found zero current Portland dates from SOS. Full High Limit Room coverage still needs an approved venue or ticket-provider calendar. [High Limit Room feed access](https://github.com/julegan/shows/issues/75)
+
 ## December 14 PDX//SUBVERT calendar recovery
 
 The [previous rolling review](https://github.com/julegan/shows/pull/304) fetched ten public Subvert rows and held all ten because the report treated UTC clock components as local show times. The daily collector also had no path from its report into the review dataset. It now converts the submitted instant to Portland time, reconciles the lineup with approved and proposed listings, and stages corroborated additions through the existing editorial review. The refresh guard now recognizes the independent-music report that the workflow itself writes.

@@ -237,6 +237,7 @@ jobs:
           node tests/event-classification.js
           node tests/scene-source-backlog.js
           node tests/discovery.js
+          node tests/scene-calendar-importers.js
           node tests/artwork.js
           node tests/calendar-horizon.js
           node tests/source-priority.js

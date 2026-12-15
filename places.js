@@ -350,5 +350,20 @@ window.SHOWS_PLACES = [
       "Mississippi Pizza & Atlantis Lounge"
     ],
     "calendarUrl": "https://mississippipizza.com/events/"
+  },
+  {
+    "id": "realm-pdx",
+    "name": "REALM PDX",
+    "aliases": [
+      "REALM",
+      "Realm Nightclub"
+    ],
+    "calendarUrl": "https://realmpdx.com/events/"
+  },
+  {
+    "id": "oregon-convention-center",
+    "name": "Oregon Convention Center",
+    "aliases": [],
+    "calendarUrl": "https://www.oregoncc.org/attend/events"
   }
 ];

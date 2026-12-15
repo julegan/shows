@@ -1,6 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {safeDantesUrl,parseDantesLinks,parseDantesDetail}=require("../scripts/dantes-importer");
+const {safeDantesUrl,parseDantesLinks,parseDantesDetail,proposeBilling}=require("../scripts/dantes-importer");
+const {extract}=require("../scripts/discover-events");
 const src=require("../discovery/sources.json").sources.find(x=>x.id==="dantes");
 assert(src);
 const url="https://www.danteslive.com/tm-event/metal-church-armored-saint-with-livekill/";
@@ -27,4 +28,23 @@ assert.match(parseDantesDetail(page.replace("PST","PDT"),url,src).hold,/timezone
 assert.match(parseDantesDetail(page.replace("Show: 07:30 pm","Show: 07:30"),url,src).hold,/show time/);
 assert.match(parseDantesDetail(page.replace("METAL CHURCH / ARMORED SAINT with Livekill","MOVED TO ANOTHER VENUE"),url,src).hold,/canceled\/moved/);
 assert.match(parseDantesDetail(page.replace("Dante&#39;s","Different Venue"),url,src).hold,/identify Dante/);
+const billUrl="https://www.danteslive.com/tm-event/the-drowns-with-guests/";
+const billPage=page.replace(/<h1>.*?<\/h1>/,'<h1>THE DROWNS with Guests</h1>'+
+ '<div class="tw-name event-title">THE DROWNS</div><div class="tw-attractions">with MY LIFE IN BLACK &amp; WHITE</div>');
+const detail=parseDantesDetail(billPage,billUrl,src);
+assert.equal(detail.title,"THE DROWNS with MY LIFE IN BLACK & WHITE");
+const now=new Date("2026-11-01T20:00:00Z");
+const record=extract(detail,src,now);
+const existing={...record.event,id:"stable-drowns-id",title:"THE DROWNS with Guests",description:"Reviewed listing"};
+const today="2026-11-01";
+const revised=proposeBilling([existing],[record],today);
+assert.equal(revised.events[0].id,existing.id);
+assert.equal(revised.events[0].description,existing.description);
+assert.equal(revised.events[0].title,detail.title);
+assert.equal(revised.edits.length,1);
+assert.equal(proposeBilling(revised.events,[record],today).edits.length,0);
+assert.equal(proposeBilling([existing],[record,record],today).edits.length,0);
+assert.equal(proposeBilling([{...existing,startsAt:"2026-11-15T19:30:00-08:00"}],[record],today).edits.length,0);
+assert.equal(proposeBilling([{...existing,title:"THE DROWNS with Curated Support"}],[record],today).edits.length,0);
+assert.equal(parseDantesDetail(billPage.replace("MY LIFE IN BLACK &amp; WHITE","Special Guests"),billUrl,src).sourceBilling,undefined);
 console.log("PASS — Dante's official primary event links, year and Pacific showtime safeguards, source verification and changes");
