@@ -4,7 +4,7 @@ import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const output = 'public-build';
-const assets = [
+export const assets = [
   'index.html', 'about', 'privacy', 'accessibility', '_headers', 'robots.txt', 'sitemap.xml',
   'app.js', 'feedback.js', 'analytics.js', 'calendar-publication.js',
   'events.js', 'listing-tags.js', 'places.js', 'program.js', 'styles.css', 'preview.css',

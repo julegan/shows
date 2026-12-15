@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-08 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 15 Cloudflare PR previews (proposed)
+
+Every SHOWS PR should have a review link in GitHub. Acceptance requires the served preview to match the current head, isolate feedback and analytics, update one comment on pushes and retire the preview on close. The installation run picks up open PRs. Verify the first live link after the workflow reaches main.
+
 ## December 14 scene look-ahead reconciliation
 
 The look-ahead audit found five missing events out of 22. This change adds six calendar dates for those five events, including both days of World Oddities Expo, and updates the existing Dante's record for The Drowns with My Life in Black & White. The three High Limit Room shows use date-only listings because their start times could not be independently verified.

@@ -2,7 +2,18 @@
 
 The reviewed SHOWS `main` branch is the deployment source. Until the owner approves cutover, julieowens.me/projects/shows/ remains the calendar for existing visitors. Portland serves from `/` on the independent domain. Production releases require Julie’s approval through the normal merge and cutover process.
 
-## Establish the Worker and validate a preview
+## Review a pull request on Cloudflare
+
+Open the **Preview SHOWS on Cloudflare** link in the GitHub Actions bot comment. Check that the displayed commit matches the latest PR commit. Test reports are discarded and analytics is disabled. The URL is public and marked noindex. Keep private material out of the frontend.
+
+The [PR preview workflow](.github/workflows/pr-preview.yml) creates a separate Worker for each same-repository PR targeting main, including drafts. It refreshes the comment after a push, checks the served HTML, revision and feedback mode, and removes the Worker on close. It picks up existing PRs on installation and checks for bot-created PRs after the publishing and research workflows. Reserve `shows-city-preview-pr-<number>` for this automation. Each open preview uses one Worker.
+
+- Set the Actions variable `CLOUDFLARE_ACCOUNT_ID` and secret `CLOUDFLARE_API_TOKEN` as described below. Enable workers.dev on the account. Preview publishing is independent of the production deployment switch.
+- To retry, run **SHOWS Cloudflare PR preview** on main with the PR number. For a fork, review the proposed public assets first and supply the exact approved head SHA. Each new fork revision needs approval.
+- Only the allowlisted frontend files come from the PR. The build script, Worker logic, configuration and feedback test mode come from main. Review changes to backend code separately. If the workflow reports a cleanup error, check the run before removing the named preview in Cloudflare.
+- This workflow uses separate Worker names and requires no branch settings in Workers Builds. Keep the production domain and the shared manual review Worker separate.
+
+## Establish the Worker and validate a manual preview
 
 1. On the review branch, run `node scripts/build-standalone.mjs`. Start the isolated development Worker with `npx --yes wrangler@4.173.1 dev --config wrangler.preview.jsonc`. Open `http://localhost:8787`. The build allowlists the public assets. Repository sources, tests, documentation, and credentials stay out of the asset bundle.
 2. Deploy the same configuration into the existing Cloudflare account with `npx --yes wrangler@4.173.1 deploy --config wrangler.preview.jsonc`. Open the `shows-city-preview.<account-subdomain>.workers.dev` URL printed by Wrangler. Leave its custom domains empty. The development site is excluded from indexing, skips live analytics, and uses Cloudflare’s public Turnstile test widget. Test submissions exercise validation and are discarded before any call to Siteverify or GitHub. No GA4, Turnstile, or GitHub credentials are needed for preview. Test the calendar, shared event URLs including aliases, responsive masthead, keyboard navigation, policy pages, and report and correction flows. To rebuild the review Worker through Workers Builds, use the SHOWS branch under review, build command `node scripts/build-standalone.mjs`, and deploy command `npx --yes wrangler@4.173.1 deploy --config wrangler.preview.jsonc`.
