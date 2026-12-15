@@ -9,8 +9,11 @@ async function observe(response){
  if(!response||response.status()!==200)return {status:'unknown',reason:'No successful event asset response'};
  try{
   const live=await response.body();
-  const approved=await fetch('https://raw.githubusercontent.com/julegan/portfolio/main/dist/projects/shows/events.js',{signal:AbortSignal.timeout(10000),cache:'no-store',redirect:'error'});
-  if(!approved.ok)return {status:'unknown',reason:'Portfolio reference unavailable: HTTP '+approved.status};
+  const reference = new URL(response.url()).pathname === '/events.js'
+    ? 'https://raw.githubusercontent.com/julegan/shows/main/events.js'
+    : 'https://raw.githubusercontent.com/julegan/portfolio/main/dist/projects/shows/events.js';
+  const approved=await fetch(reference,{signal:AbortSignal.timeout(10000),cache:'no-store',redirect:'error'});
+  if(!approved.ok)return {status:'unknown',reason:'Approved reference unavailable: HTTP '+approved.status};
   return compare(live,Buffer.from(await approved.arrayBuffer()),response.url());
  }catch{return {status:'unknown',reason:'Event asset or approved reference could not be read'};}
 }

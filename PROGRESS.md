@@ -30,6 +30,11 @@ The December 14–20 featured shortlist has eleven verified Bandcamp recording r
 
 Five exact original Midnight Society event pages reviewed for December 11–January 9: two DJ nights and three live bills, with source-backed Goth & darkwave, Post-punk and related tags. No upcoming approved Midnight/Six records in the inspected main snapshot. Candidates staged through existing review-only workflow, not directly published; no inferred recurrence or copied flyers. Added deathrock and spaced dark/cold-wave source wording to classification. Coffin Club remains highest priority: core/preferred venue and highest source priority. Its three previously reviewed future live bills are already in main, but independent calendars indicate additional near-term DJ programming. Provider-issued API access (#77) remains a hard dependency for complete automated coverage. See the dated Coffin priority review for actionable first-party verification leads. Never infer recurrence or treat aggregator descriptions as first-party evidence. Midnight first-party calendar identified; automated intake remains disabled pending runner proof and room mapping. No change in trust policy. CI and next discovery output pending.
 
+
+## Public beta release candidate
+
+The standalone application and cutover are prepared for review in separate changes. The current calendar, source evidence, verified corrections and trust policy carry forward. Account setup, preview and apex verification, native-device review and owner-approved cutover are tracked in [RELEASE-BETA.md](RELEASE-BETA.md). Coffin Club and High Limit Room first-party access, source health and classification gaps remain active V1 work under the existing date-first objectives.
+
 ## At a glance
 
 **December 9 delivery slice (proposed):** Replace the hardcoded feature with up to five weekly rotating bills (core-scene priority); Dec 18 Spirit Possession / Nightfell / Puerta Negra and Nasalrod release bills reviewed against original sources. Add full upcoming occurrence reconciliation to daily discovery, distinguish missing/held/failed/ambiguous observations, and explicitly count the seven-day exception queue. Extend near-term direct checks to The Off Beat; flag unresolved Bleakfest #288. Pending CI and coordinated Portfolio release; full event-detail revalidation and rights confirmation remain open.

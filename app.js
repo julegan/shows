@@ -12,6 +12,28 @@
       document.documentElement.style.setProperty("--masthead-height", masthead.offsetHeight + "px");
     }).observe(masthead);
   }
+  const masthead = document.querySelector?.(".handbill-masthead");
+  let compactMasthead = false;
+  function fitMasthead() {
+    const scrollY = window.scrollY;
+    masthead.classList.remove("is-compact");
+    const expanded = masthead.offsetHeight;
+    masthead.classList.toggle("is-compact", compactMasthead);
+    // Hold the calendar's document position as the sticky header shrinks.
+    masthead.style.marginBlockEnd = compactMasthead ? Math.max(0, expanded - masthead.offsetHeight) + "px" : "";
+    if (window.scrollY !== scrollY) window.scrollTo(0, scrollY);
+  }
+  function syncMasthead() {
+    if (!masthead || document.body.classList.contains("shows-event-modal-open")) return;
+    const next = window.scrollY > (compactMasthead ? 32 : 250);
+    if (next === compactMasthead) return;
+    compactMasthead = next;
+    fitMasthead();
+  }
+  if (masthead && typeof window.addEventListener === "function") {
+    window.addEventListener("scroll", syncMasthead, {passive:true});
+    window.addEventListener("resize", () => { if (compactMasthead) fitMasthead(); });
+  }
   const dateLong = new Intl.DateTimeFormat("en-US", {timeZone: zone, weekday: "long", month: "long", day: "numeric"});
   const dateShort = new Intl.DateTimeFormat("en-US", {timeZone: zone, month: "short", day: "numeric"});
   const dateDisplayFormat = new Intl.DateTimeFormat("en-US", {timeZone: "UTC", month: "short", day: "numeric", year: "numeric"});
@@ -32,7 +54,7 @@
   let searchOpen = false;
   let filterPanelOpen = false;
   const savedKey = "shows-saved-v1";
-  const track = (name, params = {}) => window.portfolioAnalytics?.track?.(name, {project:"shows", ...params});
+  const track = (name, params = {}) => (window.showsAnalytics ?? window.portfolioAnalytics)?.track?.(name, {project:"shows", ...params});
   let saved = new Set();
   try { saved = new Set(JSON.parse(localStorage.getItem(savedKey) || "[]").map(id => program ? program.resolveId(id, events) : id)); } catch (_) {}
   // All source-listed events are discoverable regardless of category or genre.
@@ -527,6 +549,7 @@
   let eventOpener = null;
   function lockEventPage() {
     if (eventPageScrollY !== null) return;
+    syncMasthead();
     eventPageScrollY = window.scrollY || 0;
     document.body.style.setProperty("--shows-event-page-top", -eventPageScrollY + "px");
     document.documentElement.classList.add("shows-event-modal-open");
@@ -708,7 +731,7 @@
           ${importedSubtitle ? '<p>'+esc(e.subtitle)+'</p>' : ""}
           ${importedDescription ? '<p>'+esc(e.description)+'</p>' : ""}
           ${credit}
-          ${window.SHOWS_FEEDBACK_READY ? '<button class="sheet-report" type="button" data-report="'+id+'">Report listing issue</button>' : ""}
+          <button class="sheet-report" type="button" data-report="${id}" ${window.SHOWS_FEEDBACK_READY ? "" : "hidden"}>Report a correction</button>
         </div></details>
       </div>`;
     if (!dlg.open) dlg.showModal();
@@ -896,8 +919,7 @@
       if (state.onlySaved) render();
     }
     if(hit.dataset.report && window.SHOWS_OPEN_FEEDBACK){const e=events.find(x=>x.id===hit.dataset.report);if(!e)return;
-      const link = eventUrl(e);
-      closeDialog();window.SHOWS_OPEN_FEEDBACK({category:"correction",link});return;
+      window.SHOWS_OPEN_FEEDBACK({category:"correction",eventId:e.id,eventTitle:e.title});return;
     }
     if(hit.dataset.share){const e=events.find(x=>x.id===hit.dataset.share);if(!e)return;
       const url = eventUrl(e);
@@ -938,7 +960,7 @@
   },true);
   render();
   // A rendered visit is not a session: GA4 supplies session identity and timing.
-  // Wait for the shared deferred analytics loader; no additional visitor identifiers.
+  // Wait for the deferred analytics loader before reporting the rendered view.
   function reportVisit() {
     track("shows_visit",{interaction:"visit",component:"calendar_entry",
       view:$("eventDialog").open?"event_detail":state.view==="dates"&&state.start===today?"today":state.view});

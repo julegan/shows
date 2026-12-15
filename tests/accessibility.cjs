@@ -4,7 +4,7 @@ const { chromium }=require("playwright");
 const axePath=require.resolve("axe-core/axe.min.js");
 const isPortfolio=process.env.SHOWS_PORTFOLIO==="1";
 const origin="http://127.0.0.1:4173";
-const standards=["wcag2a","wcag2aa","wcag21a","wcag21aa"];
+const standards=["wcag2a","wcag2aa","wcag21a","wcag21aa","wcag22aa"];
 async function audit(page,label){
   await page.addScriptTag({path:axePath});
   const results=await page.evaluate(tags=>window.axe.run(document,{
@@ -34,7 +34,7 @@ async function showsViews(browser,viewport){
   const response=await page.goto(origin+(isPortfolio?"/projects/shows/":"/"),{waitUntil:"domcontentloaded"});
   assert.equal(response.status(),200,"SHOWS homepage must load");
   assert.equal(await page.locator("main h1").count(),1,"Event browsing page has one primary heading");
-  assert.equal(await page.locator("main h1 img").getAttribute("alt"),"SHOWS.","Wordmark has a text equivalent");
+  assert.equal(await page.locator("main h1 img").getAttribute("alt"),isPortfolio ? "SHOWS." : "SHOWS","Wordmark has a text equivalent");
   assert(await page.locator("main h1 img").evaluate(img=>img.complete && img.naturalWidth>0),"Wordmark loads");
   assert.equal(await page.locator("#filterPanel").isVisible(),false,"Listings lead on every screen size");
   assert.equal(await page.locator("#searchPanel").isVisible(),false,"Search opens on demand");
@@ -68,6 +68,11 @@ async function showsViews(browser,viewport){
   await page.locator("#filterToggle").focus();
   await page.keyboard.press("Enter");
   assert.equal(await page.evaluate(()=>document.activeElement.id),"filterToggle","Opening Filters preserves keyboard focus");
+  const visibleChips = page.locator("#styleChips button:visible");
+  assert(await visibleChips.evaluateAll(chips=>chips.length > 0 && chips.every(chip=>{
+    const box=chip.getBoundingClientRect();
+    return box.width >= 24 && box.height >= 24;
+  })),"Music style targets meet the WCAG 2.2 minimum size");
   await page.keyboard.press("Tab");
   assert.equal(await page.evaluate(()=>document.activeElement.id),"fromDate","The date field remains first in the panel tab order");
   await page.locator("#searchToggle").click();
@@ -186,6 +191,10 @@ async function showsViews(browser,viewport){
     assert(id,"Every preview has a stable event id");
     await page.locator("#eventDialog [data-close]").click();
   }
+  // Audit the settled view at its entry point. A partial off-screen strip of
+  // a filter button at an arbitrary scroll offset is not its target size.
+  await page.evaluate(() => window.scrollTo(0,0));
+  await page.waitForFunction(() => window.scrollY === 0 && !document.querySelector(".handbill-masthead.is-compact"));
   errors.push(...await audit(page,"SHOWS optional month "+viewport.width));
   if(viewport.width<=680){
     const gridFits=await page.locator(".shows-month-grid").evaluate(el=>el.scrollWidth<=el.clientWidth+1);
@@ -225,11 +234,21 @@ async function main(){
     await page.close();
    }
   }
-  for(const viewport of [{width:1440,height:900},{width:390,height:844}])issues.push(...await showsViews(browser,viewport));
+  for(const viewport of [{width:1440,height:900},{width:390,height:844}]) {
+   issues.push(...await showsViews(browser,viewport));
+   if (!isPortfolio) {
+    const page=await browser.newPage({viewport});
+    for (const route of ["about", "privacy", "accessibility"]) {
+     await page.goto(origin + "/" + route + "/");
+     issues.push(...await audit(page,route + " " + viewport.width));
+    }
+    await page.close();
+   }
+  }
  }finally{await browser.close();}
  if(issues.length){
-  console.error("WCAG 2.1 AA automated scan: "+issues.length+" violation types across states.");
+  console.error("WCAG 2.2 AA automated scan: "+issues.length+" violation types across states.");
   process.exitCode=1;
- }else console.log("WCAG 2.1 AA automated scan passed in all tested pages and states.");
+ }else console.log("WCAG 2.2 AA automated scan passed in all tested pages and states.");
 }
 main().catch(e=>{console.error(e);process.exitCode=1;});

@@ -27,8 +27,11 @@ Earlier source reviews ([EVENT-SOURCES.md](EVENT-SOURCES.md), [MUSIC-SOURCES.md]
 
 ## Repository and release model
 
+The public beta is prepared for [shows.city](https://shows.city/). The [live alpha](https://julieowens.me/projects/shows/) remains the production fallback before and during cutover. See the [release checklist](RELEASE-BETA.md) and [release notes](CHANGELOG.md).
+
+
 - This repository owns canonical app code, approved data, source adapters and editorial decisions.
-- [julegan/portfolio](https://github.com/julegan/portfolio) hosts the reviewed public copy in `dist/projects/shows/`. Do not create an independent deployment without an owner decision.
+- [julegan/portfolio](https://github.com/julegan/portfolio) hosts the reviewed public copy in `dist/projects/shows/`. Retain the snapshot as a migration fallback until standalone verification and owner-approved cutover are complete.
 - `events.js` is the canonical event snapshot. `program.js` and `listing-tags.js` prepare editorial and classification evidence; `app.js`, `index.html` and CSS render the experience. `preview.css` is production CSS despite its name.
 - `discovery/venues.json`, `discovery/sources.json` and `scripts/` define venue identities, source connections and importers.
 - The [daily discovery workflow](.github/workflows/discover.yml) collects records, artwork and reports. The reviewed [trusted-source policy](discovery/trusted-sources.json) permits only qualifying append-only originals; all other event changes and new code/configuration remain review-only.
@@ -56,6 +59,6 @@ See [CI](.github/workflows/check.yml) for more extensive checks. Automated WCAG 
 
 ## Feedback and contributions
 
-The deployed portfolio includes an optional account-free feedback form when its Cloudflare receiver is configured. Feedback becomes public GitHub issues, not approved events; do not include personal information. See the [portfolio feedback guide](https://github.com/julegan/portfolio/blob/main/SHOWS-FEEDBACK.md).
+The feedback form accepts missing shows, corrections, cancellations and general feedback. It creates public GitHub review issues when configured. Leave personal information out of reports. See the [release guide](RELEASE-BETA.md) for the independent receiver.
 
 Start with [AGENTS.md](AGENTS.md). Keep docs and issues current when decisions change. Preserve source evidence and diagnostic workflows that remain necessary. Do not restore the retired `preview-a/` or `preview-b/` routes or legacy renderer.

@@ -1,0 +1,96 @@
+name: Publish approved standalone SHOWS
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '31 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      bootstrap:
+        description: 'Allow first publication to the verified Worker URL only'
+        type: boolean
+        default: false
+      rebuild:
+        description: 'Republish the approved revision after changing a production variable'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: shows-standalone-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && vars.SHOWS_DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '22'
+      - id: publication
+        name: Read the currently served publication
+        env:
+          SHOWS_DEPLOY_URL: ${{ vars.SHOWS_DEPLOY_URL }}
+          SHOWS_BOOTSTRAP: ${{ github.event_name == 'workflow_dispatch' && inputs.bootstrap }}
+          SHOWS_REBUILD: ${{ github.event_name == 'workflow_dispatch' && inputs.rebuild }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$SHOWS_DEPLOY_URL" =~ ^https://(shows\.city|shows-city\.[a-z0-9-]+\.workers\.dev)$ ]]; then
+            echo 'Set SHOWS_DEPLOY_URL to the canonical origin or the production Worker URL.' >&2
+            exit 1
+          fi
+          prior="$RUNNER_TEMP/shows-last-publication.json"
+          if [[ "$SHOWS_BOOTSTRAP" == true && "$SHOWS_DEPLOY_URL" == https://shows-city.*.workers.dev ]]; then
+            status="$(curl --silent --show-error --max-time 20 --output "$prior" --write-out '%{http_code}' "$SHOWS_DEPLOY_URL/calendar-publication.json")"
+          else
+            status="$(curl --silent --show-error --fail --max-time 20 --output "$prior" --write-out '%{http_code}' "$SHOWS_DEPLOY_URL/calendar-publication.json")"
+          fi
+          if [[ "$status" == 404 && "$SHOWS_BOOTSTRAP" == true && "$SHOWS_DEPLOY_URL" == https://shows-city.*.workers.dev ]]; then
+            echo 'deploy=true' >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          [[ "$status" == 200 ]]
+          old_sha="$(node -p 'const p=require(process.argv[1]); if(!/^[a-f0-9]{64}$/.test(p.datasetSha256)||!/^[a-f0-9]{40}$/.test(p.releaseSha)||!Number.isFinite(Date.parse(p.publishedAt))) throw Error("Invalid publication metadata"); p.releaseSha' "$prior")"
+          if [[ "$old_sha" != "$(git rev-parse HEAD)" || "$SHOWS_REBUILD" == true ]]; then
+            echo 'deploy=true' >> "$GITHUB_OUTPUT"
+            echo "SHOWS_PREVIOUS_PUBLICATION=$prior" >> "$GITHUB_ENV"
+          fi
+      - name: Validate approved snapshot and deployment logic
+        if: steps.publication.outputs.deploy == 'true'
+        run: |
+          node tests/validate.js
+          node --test tests/standalone.test.mjs
+      - name: Prepare and publish same-version assets
+        if: steps.publication.outputs.deploy == 'true'
+        env:
+          SHOWS_GA4_MEASUREMENT_ID: ${{ vars.SHOWS_GA4_MEASUREMENT_ID }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          npm exec --yes --package wrangler@4.173.1 -- wrangler --version
+          SHOWS_PUBLISH=1 node scripts/build-standalone.mjs
+          npm exec --yes --package wrangler@4.173.1 -- wrangler deploy --keep-vars
+      - name: Verify published bytes and receipt
+        if: steps.publication.outputs.deploy == 'true'
+        env:
+          SHOWS_DEPLOY_URL: ${{ vars.SHOWS_DEPLOY_URL }}
+        run: |
+          set -euo pipefail
+          for attempt in {1..5}; do
+            if curl -fsS --max-time 15 "$SHOWS_DEPLOY_URL/calendar-publication.json" -o "$RUNNER_TEMP/shows-published.json" &&
+               cmp -s public-build/calendar-publication.json "$RUNNER_TEMP/shows-published.json" &&
+               curl -fsS --max-time 20 "$SHOWS_DEPLOY_URL/events.js" -o "$RUNNER_TEMP/shows-published-events.js" &&
+               cmp -s events.js "$RUNNER_TEMP/shows-published-events.js"; then
+              echo 'Publication receipt and canonical events match.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo 'The deployed calendar or publication receipt could not be verified.' >&2
+          exit 1

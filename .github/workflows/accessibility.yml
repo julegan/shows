@@ -1,4 +1,4 @@
-name: WCAG 2.1 AA browser checks
+name: WCAG 2.2 AA browser checks
 on:
   pull_request:
   push:
@@ -23,7 +23,7 @@ jobs:
           python3 -m http.server 4173 --bind 127.0.0.1 --directory . >/tmp/shows-site.log 2>&1 &
           for n in $(seq 1 15); do curl -fsS http://127.0.0.1:4173/ >/dev/null && exit 0 || sleep 1; done
           echo "Local site did not start"; exit 1
-      - name: Axe-core WCAG 2.1 AA across desktop and mobile
+      - name: Axe-core WCAG 2.2 AA across desktop and mobile
         env:
           SHOWS_PORTFOLIO: '0'
         run: node tests/accessibility.cjs

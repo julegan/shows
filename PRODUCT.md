@@ -20,6 +20,11 @@ Help people discover something worth attending in their local music and independ
 
 See [EDITORIAL.md](EDITORIAL.md) for precise inclusion, evidence and publication policy. SHOWS currently includes music of all genres and a selective layer of independent culture. Routine farmers markets and venue closure notices are explicit exclusions. It is not an endorsement of venues or events, a ticket seller, a social network, or a guarantee of complete or current listings. Do not expand the active geographic scope or introduce a multi-city UI without a product decision.
 
+
+## Release maturity
+
+Public beta establishes independent Portland hosting, the existing calendar experience and a reviewed community reporting channel. V1 depends on measured source coverage, dependable ingestion and publication, evidence-backed classification and ongoing verification. See [release acceptance](RELEASE-BETA.md). Calendar publication freshness describes the served dataset. Individual listings retain their own source and verification evidence.
+
 ## Success measures
 
 Measure within a defined region and future date window; report denominators and changes in the population. Counts alone are not evidence of coverage.

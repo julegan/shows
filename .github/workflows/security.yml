@@ -15,4 +15,4 @@ jobs:
         with:
           node-version: '22'
       - name: Check workflow permissions and action pins
-        run: node --test tests/security-baseline.test.mjs
+        run: node --test tests/security-baseline.test.mjs tests/standalone.test.mjs
