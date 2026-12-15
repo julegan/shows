@@ -1,6 +1,6 @@
 # TreeTix provider-wide source reconciliation — 2026-12-14
 
-**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-14T12:00:06Z. No verified pagination or upstream total; coverage is limited to this response.
+**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-14T19:09:44Z. No verified pagination or upstream total; coverage is limited to this response.
 **Scope:** publicly listed events with source dates from 2026-12-14 through 2028-01-18 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
 **Safety:** this report does not import new producers, approve events, infer genres, or delete missing/rescheduled listings. Every source format is considered; unknown type is not an exclusion.
 
@@ -11,16 +11,15 @@
 
 | Disposition | Records |
 | --- | ---: |
-| approved | 61 |
+| approved | 62 |
 | outside-geography | 19 |
 | possible-cross-source-match | 3 |
-| proposed | 1 |
 
 ## Original producer calendars
 
 | Producer calendar | Source records in reporting scope | Approved by ID | Proposed by ID | Needs review |
 | --- | ---: | ---: | ---: | ---: |
-| highwatermark | 59 | 58 | 1 | 0 |
+| highwatermark | 59 | 59 | 0 | 0 |
 | soundcontrol | 6 | 3 | 0 | 3 |
 
 ## Near-term source denominator (30 / 60 / 90 days)
@@ -40,7 +39,6 @@ This review queue shows pending and unresolved rows, with the nearest dated even
 - 2027-01-15 — [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-15-994729e5f0a0
 - 2027-01-23 — [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-23-8e200ad20dfc
 - 2027-02-09 — [Wolves in the Throne Room, Stygian Bough, Spirit Possession](https://www.treetix.com/event/204942/soundcontrol) · Wonder Ballroom · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-wonder-ballroom-2027-02-09-cba3ae68a926
-- 2027-05-24 — [Runner and Bobby](https://www.treetix.com/event/204973/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-05-24-8fa7e7fa9800
 
 ## Full source inventory
 
@@ -107,7 +105,7 @@ Each feed row appears once below. Matching SHOWS IDs are references for investig
 | 57 | highwatermark | 204887 | 2027-05-11 | [Karaoke Night - Free!](https://www.treetix.com/event/204887/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-05-11-207193c53f61 | Exact original TreeTix event identity in approved SHOWS data |
 | 58 | highwatermark | 204912 | 2027-05-13 | [Hear You Loud & Queer!](https://www.treetix.com/event/204912/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-05-13-7a37fe90b32f | Exact original TreeTix event identity in approved SHOWS data |
 | 59 | highwatermark | 204888 | 2027-05-18 | [Karaoke Night - Free!](https://www.treetix.com/event/204888/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-05-18-03d3cde43975 | Exact original TreeTix event identity in approved SHOWS data |
-| 60 | highwatermark | 204973 | 2027-05-24 | [Runner and Bobby](https://www.treetix.com/event/204973/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-05-24-8fa7e7fa9800 | Present in pending discovery dataset, not yet approved |
+| 60 | highwatermark | 204973 | 2027-05-24 | [Runner and Bobby](https://www.treetix.com/event/204973/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-05-24-8fa7e7fa9800 | Exact original TreeTix event identity in approved SHOWS data |
 | 61 | highwatermark | 204889 | 2027-05-25 | [Karaoke Night - Free!](https://www.treetix.com/event/204889/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-05-25-652687f26533 | Exact original TreeTix event identity in approved SHOWS data |
 | 62 | peacock | 204829 | 2027-05-28 | [Night Journey Rewind Presents](https://www.treetix.com/event/204829/peacock) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 63 | highwatermark | 204890 | 2027-06-01 | [Karaoke Night - Free!](https://www.treetix.com/event/204890/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-06-01-3f8b60d8d590 | Exact original TreeTix event identity in approved SHOWS data |
