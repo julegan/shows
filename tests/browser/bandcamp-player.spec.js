@@ -7,6 +7,7 @@ test('featured artist embeds load on request and unload on switch and close', as
     window.musicEvents = [];
     window.showsAnalytics = {track: (name, params) => window.musicEvents.push({name, params})};
   });
+  await page.route('**/analytics.js*', route => route.fulfill({contentType:'application/javascript',body:''}));
   const eventId = 'auto-black-water-2026-12-18-b020152f227a';
   const fixture = {
     id: eventId, title: 'NIGHTFELL / SPIRIT POSSESSION / PUERTA NEGRA', venue: 'Black Water',

@@ -13,16 +13,26 @@
     }).observe(masthead);
   }
   const masthead = document.querySelector?.(".handbill-masthead");
+  let compactMasthead = false;
+  function fitMasthead() {
+    const scrollY = window.scrollY;
+    masthead.classList.remove("is-compact");
+    const expanded = masthead.offsetHeight;
+    masthead.classList.toggle("is-compact", compactMasthead);
+    // Hold the calendar's document position as the sticky header shrinks.
+    masthead.style.marginBlockEnd = compactMasthead ? Math.max(0, expanded - masthead.offsetHeight) + "px" : "";
+    if (window.scrollY !== scrollY) window.scrollTo(0, scrollY);
+  }
+  function syncMasthead() {
+    if (!masthead || document.body.classList.contains("shows-event-modal-open")) return;
+    const next = window.scrollY > (compactMasthead ? 32 : 250);
+    if (next === compactMasthead) return;
+    compactMasthead = next;
+    fitMasthead();
+  }
   if (masthead && typeof window.addEventListener === "function") {
-    let compact = false;
-    window.addEventListener("scroll", () => {
-      if (document.body.classList.contains("shows-event-modal-open")) return;
-      // Let scroll anchoring settle when the masthead changes height.
-      const next = window.scrollY > (compact ? 32 : 250);
-      if (next === compact) return;
-      compact = next;
-      masthead.classList.toggle("is-compact", compact);
-    }, {passive:true});
+    window.addEventListener("scroll", syncMasthead, {passive:true});
+    window.addEventListener("resize", () => { if (compactMasthead) fitMasthead(); });
   }
   const dateLong = new Intl.DateTimeFormat("en-US", {timeZone: zone, weekday: "long", month: "long", day: "numeric"});
   const dateShort = new Intl.DateTimeFormat("en-US", {timeZone: zone, month: "short", day: "numeric"});
@@ -539,6 +549,7 @@
   let eventOpener = null;
   function lockEventPage() {
     if (eventPageScrollY !== null) return;
+    syncMasthead();
     eventPageScrollY = window.scrollY || 0;
     document.body.style.setProperty("--shows-event-page-top", -eventPageScrollY + "px");
     document.documentElement.classList.add("shows-event-modal-open");

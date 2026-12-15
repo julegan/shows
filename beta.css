@@ -15,7 +15,8 @@
   font: 800 clamp(1.4rem, 3.6vw, 3.25rem)/1 system-ui, sans-serif;
   letter-spacing: -.055em;
 }
-.handbill-masthead { overflow-anchor: none; }
+/* The calendar preserves its own list position when the sticky header and dialogs resize. */
+html:has(.handbill-masthead) { overflow-anchor: none; }
 .handbill-masthead.is-compact .masthead-line { display: none; }
 .handbill-masthead.is-compact h1 { margin-block: .5rem; }
 .handbill-masthead.is-compact h1 img { width: min(28vw, 10rem); }
