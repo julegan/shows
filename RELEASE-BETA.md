@@ -6,12 +6,12 @@ The reviewed SHOWS `main` branch is the deployment source. Until the owner appro
 
 Open the **Preview SHOWS on Cloudflare** link in the GitHub Actions bot comment. Check that the displayed commit matches the latest PR commit. Test reports are discarded and analytics is disabled. The URL is public and marked noindex. Keep private material out of the frontend.
 
-The [PR preview workflow](.github/workflows/pr-preview.yml) creates a separate Worker for each same-repository PR targeting main, including drafts. It refreshes the comment after a push, checks the served HTML, revision and feedback mode, and removes the Worker on close. It picks up existing PRs on installation and checks for bot-created PRs after the publishing and research workflows. Reserve `shows-city-preview-pr-<number>` for this automation. Each open preview uses one Worker.
+The [PR preview workflow](.github/workflows/pr-preview.yml) creates a native Preview under the existing `shows-city` Worker for each same-repository PR targeting main, including drafts. It refreshes the comment after a push, checks the served HTML, revision and feedback mode, and removes only the named Preview on close. Successful main publication and bot workflows also pick up missing previews. Reserve `pr-<number>` on `shows-city` for this automation.
 
-- Set the Actions variable `CLOUDFLARE_ACCOUNT_ID` and secret `CLOUDFLARE_API_TOKEN` as described below. Enable workers.dev on the account. Preview publishing is independent of the production deployment switch.
+- Set the Actions variable `CLOUDFLARE_ACCOUNT_ID` and secret `CLOUDFLARE_API_TOKEN` as described below. The token needs access to manage Previews on the existing Worker. Enable workers.dev and publish main with `preview_urls: true` for Cloudflare to serve public preview URLs. This also enables public version URLs. Subsequent PR updates use `wrangler preview` with the isolated review entry point and ignore the remote base configuration.
 - To retry, run **SHOWS Cloudflare PR preview** on main with the PR number. For a fork, review the proposed public assets first and supply the exact approved head SHA. Each new fork revision needs approval.
 - Only the allowlisted frontend files come from the PR. The build script, Worker logic, configuration and feedback test mode come from main. Review changes to backend code separately. If the workflow reports a cleanup error, check the run before removing the named preview in Cloudflare.
-- This workflow uses separate Worker names and requires no branch settings in Workers Builds. Keep the production domain and the shared manual review Worker separate.
+- This workflow requires no branch settings in Workers Builds. Keep the production domain and the shared manual review Worker separate.
 
 ## Establish the Worker and validate a manual preview
 

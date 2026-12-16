@@ -3,13 +3,11 @@ on:
   pull_request_target:
     branches: [main]
     types: [opened, reopened, synchronize, closed]
-  # On installation, pick up PRs already awaiting review.
-  push:
-    branches: [main]
-    paths: ['.github/workflows/pr-preview.yml', 'scripts/pr-preview.mjs', 'src/review-worker.mjs']
+  # Wait for the parent Worker to publish URL settings before backfilling open PRs.
   # PRs written with GITHUB_TOKEN may not emit a pull_request event.
   workflow_run:
     workflows:
+      - Publish approved standalone SHOWS
       - '01 · Refresh SHOWS listings and flyers (review-only)'
       - '02 · Scout original Portland music and DIY sources (review-only)'
       - 'Propose SHOWS visual baseline references'
@@ -29,7 +27,9 @@ permissions:
   pull-requests: read
 jobs:
   select:
-    if: github.repository == 'julegan/shows' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'julegan/shows' && github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-24.04
     outputs:
       numbers: ${{ steps.list.outputs.numbers }}

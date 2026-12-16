@@ -9,17 +9,22 @@ const marker = '<!-- shows-cloudflare-review -->';
 const { GITHUB_REPOSITORY: repo, PR_NUMBER: number, GITHUB_EVENT_NAME: event,
   CLOUDFLARE_ACCOUNT_ID: account, CLOUDFLARE_API_TOKEN: token } = process.env;
 
-export function workerName(n) {
+const parentWorker = 'shows-city';
+
+export function previewName(n) {
   if (!/^[1-9][0-9]{0,9}$/.test(n)) throw Error('Invalid PR number');
-  return 'shows-city-preview-pr-' + n;
+  return 'pr-' + n;
 }
 
 export function previewURL(output, name) {
   const entries = output.trim().split('\n').map(line => JSON.parse(line));
-  const deployment = entries.find(item => item.type === 'deploy' && item.worker_name === name);
-  for (const target of deployment?.targets || []) {
+  const deployment = entries.find(item => item.type === 'preview' &&
+    item.worker_name === parentWorker && item.preview_name === name);
+  if (!deployment?.preview_urls?.length)
+    throw Error('No native Preview URL. Check workers.dev and preview_urls on the deployed shows-city Worker.');
+  for (const target of deployment.preview_urls) {
     const host = target.replace(/^https:\/\//, '').replace(/\/$/, '');
-    if (host.startsWith(name + '.') && /^[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev$/.test(host))
+    if (host.startsWith(name + '-' + parentWorker + '.') && /^[a-z0-9-]+\.[a-z0-9-]+\.workers\.dev$/.test(host))
       return 'https://' + host;
   }
   throw Error('Wrangler did not return the expected workers.dev URL');
@@ -62,7 +67,7 @@ export async function verify(url, sha, output = 'public-build') {
 }
 
 async function run() {
-  const name = workerName(number);
+  const name = previewName(number);
   const api = (...args) => execFileSync('gh',['api',...args],{encoding:'utf8'}).trim();
   const pr = () => JSON.parse(api('repos/'+repo+'/pulls/'+number));
   const current = pr();
@@ -88,8 +93,8 @@ async function run() {
   try {
     if (!account || !token) throw Error('Set CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN in GitHub Actions');
     if (closed) {
-      // The only deletion target is the reserved numeric PR Worker.
-      const response = await fetch('https://api.cloudflare.com/client/v4/accounts/'+account+'/workers/scripts/'+name,
+      // Only delete the named Preview. Never delete a Worker script.
+      const response = await fetch('https://api.cloudflare.com/client/v4/accounts/'+account+'/workers/workers/'+parentWorker+'/previews/'+name,
         {method:'DELETE', headers:{Authorization:'Bearer '+token},redirect:'error'});
       if (!response.ok && response.status!==404) throw Error('Preview cleanup failed: '+response.status);
       if (existing) update('Cloudflare preview retired when this PR closed.');
@@ -103,8 +108,9 @@ async function run() {
     const output = resolve(process.env.RUNNER_TEMP,'wrangler-output.jsonl');
     const env = {...process.env, WRANGLER_OUTPUT_FILE_PATH:output};
     delete env.GH_TOKEN;
-    execFileSync('npm',['exec','--yes','--package','wrangler@4.173.1','--','wrangler','deploy',
-      '--config','wrangler.preview.jsonc','--name',name], {stdio:'inherit',env});
+    execFileSync('npm',['exec','--yes','--package','wrangler@4.173.1','--','wrangler','preview',
+      '--config','wrangler.preview.jsonc','--worker-name',parentWorker,'--name',name,
+      '--ignore-base-config','--message','SHOWS PR #'+number+' '+sha], {stdio:'inherit',env});
     const url = previewURL(readFileSync(output,'utf8'),name);
     for(let attempt=1; ; attempt++) {
       try { await verify(url,sha); break; }
@@ -114,7 +120,11 @@ async function run() {
     if (latest.state!=='open' || latest.head.sha!==sha) return;
     update('### [Preview SHOWS on Cloudflare ↗]('+url+')\n\nVerified commit `'+sha.slice(0,8)+'`. Test reports are discarded. This link updates with the PR and expires when it closes.\n<!-- verified '+sha+' -->');
   } catch(error) {
-    update('Cloudflare '+(closed?'cleanup':'preview')+' failed for `'+sha.slice(0,8)+'`. [View the workflow run]('+log+').');
+    const reason = !account || !token ? 'Missing GitHub Actions credentials.' :
+      error.message.startsWith('No native Preview URL') ? 'No workers.dev URL returned for this preview.' :
+      error.message.startsWith('Unexpected preview response') ? 'The served revision or test settings did not match.' :
+      closed ? 'Cloudflare could not retire this preview.' : 'Check the build and Cloudflare access in the job log.';
+    update('Cloudflare '+(closed?'cleanup':'preview')+' failed for `'+sha.slice(0,8)+'`. '+reason+' [View the workflow run]('+log+').');
     throw error;
   }
 }
