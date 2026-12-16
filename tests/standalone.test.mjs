@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/worker.mjs";
+import "./flyer-intake.test.mjs";
 
 const address = "https://shows.city/api/shows/feedback";
 const enabled = {
