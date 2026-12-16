@@ -64,6 +64,8 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
    change={kind:"Venue changed",detail:previous.venue+" → "+entry.venue};
   }else if(found.event&&oldDate&&newDate&&oldDate!==newDate){
    change={kind:"Date changed",detail:oldDate+" → "+newDate};
+  }else if(found.event&&sourceId==="the-off-beat"&&oldDate===newDate&&previous.startTimeKind!=="date-only"&&entry.startTimeKind==="date-only"){
+   change={kind:"Performance clock unconfirmed",detail:"Source date still matches; original performance clock is missing or contradictory. Review existing time."};
   }else if(found.event&&oldDate===newDate&&previous.startsAt!==entry.startsAt&&
    ((previous.startTimeKind==="listed"&&entry.startTimeKind==="listed")||
     (previous.startTimeKind==="show"&&entry.discovery?.verifiedOriginalShowTime===true))){
@@ -84,7 +86,7 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
   const a=previous[0],b=field(incoming[0]);
   if(!incoming[0].event||a.title===b.title&&a.url===b.url)continue;
   changes.push({sourceId:"the-off-beat",venue:a.venue,title:a.title,url:b.url,kind:"Billing / permalink changed",
-   detail:a.title+" → "+b.title+(a.url!==b.url?" (original event ID retained; updated permalink)":""),approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
+   detail:a.title+" → "+b.title+(a.url!==b.url?" (original event ID retained; updated permalink)":"")+(b.startTimeKind==="date-only"&&a.startTimeKind!=="date-only"?"; performance clock unconfirmed":""),approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
  }
  return {changes,ambiguous};
 }
@@ -133,6 +135,7 @@ function validatePublished(approved,observations,sourceRuns,{today=nowDate()}={}
    const m=matches[0],v=field(m);
    if(m.hold||m.skip){status="held";reason=String(m.hold||m.skip);}
    else if(v.venue!==e.venue||v.startsAt?.slice(0,10)!==e.startsAt.slice(0,10)){status="changed";reason="Venue or date differs from published occurrence";}
+   else if(offbeatKey&&offbeatOccurrence(m)===offbeatKey&&e.startTimeKind!=="date-only"&&v.startTimeKind==="date-only"){status="held";reason="Original Off Beat date remains verified; published performance clock is now unconfirmed";}
    else if(offbeatKey&&offbeatOccurrence(m)===offbeatKey&&(v.title!==e.title||v.url!==e.url)){status="changed";reason="Original Off Beat provider occurrence billing or permalink differs";}
    else if(v.startTimeKind===e.startTimeKind&&v.startsAt!==e.startsAt){status="changed";reason="Same-labeled clock differs from published occurrence";}
    else {status="observed";reason="Matching source occurrence seen; other fields not independently verified";}
