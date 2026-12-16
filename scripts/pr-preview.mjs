@@ -66,6 +66,10 @@ export async function verify(url, sha, output = 'public-build') {
   }
 }
 
+export function previousPreview(encoded) {
+  return encoded ? JSON.parse(Buffer.from(encoded,'base64').toString()) : null;
+}
+
 async function run() {
   const name = previewName(number);
   const api = (...args) => execFileSync('gh',['api',...args],{encoding:'utf8'}).trim();
@@ -76,7 +80,7 @@ async function run() {
   const comments = 'repos/'+repo+'/issues/'+number+'/comments';
   const previous = api('--paginate',comments,'--jq',
     '.[] | select(.user.login == "github-actions[bot]" and (.body | startswith("'+marker+'"))) | @base64').split('\n')[0];
-  const prior = previous && JSON.parse(Buffer.from(previous,'base64').toString());
+  const prior = previousPreview(previous);
   const existing = prior?.id;
   function update(text) {
     const path = existing ? 'repos/'+repo+'/issues/comments/'+existing : comments;
@@ -88,7 +92,7 @@ async function run() {
     update('Cloudflare preview pending maintainer review of this fork. Run **SHOWS Cloudflare PR preview** from main with the PR number and reviewed commit.');
     return;
   }
-  if (!closed && event==='workflow_run' && prior?.body.includes('<!-- verified '+sha+' -->')) return;
+  if (!closed && event==='workflow_run' && prior?.body?.includes('<!-- verified '+sha+' -->')) return;
   const log = process.env.GITHUB_SERVER_URL+'/'+repo+'/actions/runs/'+process.env.GITHUB_RUN_ID;
   try {
     if (!account || !token) throw Error('Set CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN in GitHub Actions');
