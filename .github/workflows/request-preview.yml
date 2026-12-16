@@ -1,0 +1,15 @@
+name: Request SHOWS preview
+run-name: SHOWS PR ${{ github.event.pull_request.number }}
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, closed]
+permissions:
+  contents: read
+jobs:
+  request:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      # No checkout, artifacts, secrets or writes. The default branch handles deployment.
+      - run: echo "Preview request recorded."

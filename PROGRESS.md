@@ -6,7 +6,7 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 ## December 15 Cloudflare PR preview repair (proposed)
 
-[Run 49680405749](https://github.com/julegan/shows/actions/runs/49680405749) was denied access to new Worker scripts for #312 and #314. Production deployment to the existing Worker succeeded. Use native named Previews under that Worker and retry open PRs after successful publication. Hosted verification remains pending.
+[Run 49680405749](https://github.com/julegan/shows/actions/runs/49680405749) was denied access to new Worker scripts for #312 and #314. Production deployment to the existing Worker succeeded. [Run 49681121946](https://github.com/julegan/shows/actions/runs/49681121946) also confirmed the public repository blocks the original event. Keep that restriction and use a read-only pull request signal followed by a main-branch workflow. Use native named Previews under that Worker and retry open PRs after successful publication. Hosted verification remains pending.
 
 ## December 15 Cloudflare PR previews (initial implementation)
 
