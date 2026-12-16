@@ -69613,7 +69613,6 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-mentioned Goth & darkwave",
-      "Time needs confirmation",
       "Format needs confirmation"
     ],
     "musicStyles": [
@@ -69621,8 +69620,8 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "unverified",
     "classificationEvidence": "Event-specific source genre wording",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-31T20:00:00-08:00",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
     "venue": "The Showdown",
     "address": "1195 SE Powell Blvd, Portland, OR 97202",
@@ -69630,19 +69629,26 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 20:00 (Doors 19:00); original event-specific Google Calendar confirms 2026 date and time. Official The Showdown event listing; editorially verify category and genre.",
+    "description": "The Showdown and its linked TicketWeb listing confirm the December 31, 2026 event starts at 9 p.m., with doors at 8 p.m. Pacific.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-16",
+    "verificationMethod": "December 31 date, showtime and doors verified against The Showdown and its linked TicketWeb listing; event format not reviewed.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Showdown",
         "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
         "kind": "organizer",
-        "checkedAt": "2026-11-09",
+        "checkedAt": "2026-12-16",
+        "originalCategories": []
+      },
+      {
+        "name": "TicketWeb",
+        "url": "https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074?REFID=clientsitewp&pl=showdown",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-16",
         "originalCategories": []
       }
     ],
@@ -69657,7 +69663,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2026-12-31T20:00:00-08:00"
   },
   {
     "id": "auto-crystal-ballroom-2026-12-31-7b14a6bb573a",
