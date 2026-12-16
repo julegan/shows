@@ -31,6 +31,10 @@ Maintain accessible date-first browsing, search, genre/activity filters, Places 
 
 Canonical code and data live here. The owner-approved public beta target is `https://shows.city/`. Follow [RELEASE-BETA.md](RELEASE-BETA.md) for deployment approval, parity checks and rollback. Keep the legacy Portfolio snapshot and publication lane until their replacement is verified.
 
+## Preview before approval
+
+For each PR, provide the verified Cloudflare link from the GitHub Actions bot comment alongside the PR link. Check the commit matches. If unavailable, diagnose the preview workflow and report the blocker. Keep review browser-based. See [RELEASE-BETA.md](RELEASE-BETA.md).
+
 ## Review and reporting
 
 Never bypass source restrictions, leak secrets, invent artwork or use an image URL as permission to mirror it. New sources, trust changes, edits/removals of approved events and UI/code changes require reviewed PRs. Scheduled trusted append-only publication fails closed into the rolling review path if its checks or push fail. Preserve historic records and evidence, and distinguish proposed, merged and publicly deployed changes. Report only substantive progress and explicit blockers.
