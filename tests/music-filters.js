@@ -31,7 +31,8 @@ class FixedDate extends NativeDate {constructor(...args){super(...(args.length?a
 class TestURL extends URL {static createObjectURL(blob){downloads.push(blob);return "blob:calendar";}static revokeObjectURL(){}}
 const context={window:{},document,Date:FixedDate,Intl,URL:TestURL,Blob:class{constructor(parts){this.text=parts.join("");}},
  localStorage:{getItem:()=>null,setItem(){}},
- location:new URL("https://example.test/"),history:{replaceState(){}},
+ // The temporary review parameter must not switch the production calendar.
+ location:new URL("https://shows.city/?recurring=text"),history:{replaceState(){}},
  setTimeout(){},clearTimeout(){},HTMLImageElement:class{}
 };
 vm.createContext(context);
@@ -70,6 +71,7 @@ for (let n=0;n<4;n++){
   context.window.SHOWS_EVENTS.push({...fixtureBase,id:"fixture-weekly-karaoke-"+n,
     title:"Karaoke from Hell",category:"Karaoke",venue:"Fixture Karaoke",musicStyles:[],
     sources:[{kind:"organizer",url:"https://example.test/karaoke",checkedAt:"2026-10-18"}],
+    artwork:{url:"https://example.test/karaoke.png",sourceUrl:"https://example.test/karaoke",origin:"official-event-page"},
     startsAt:"2026-11-"+day+"T20:00:00-08:00"});
 }
 context.window.SHOWS_EVENTS.push({...fixtureBase,id:"fixture-special-karaoke",
@@ -208,6 +210,9 @@ for(let n=0;n<4;n++)assert(renderedIds().includes("fixture-weekly-karaoke-"+n),
 const compactMarkup=el("results").innerHTML;
 assert.equal((compactMarkup.match(/class="preview-event preview-event-compact" data-event="fixture-weekly-karaoke-/g)||[]).length,4,
   "Source-backed weekly occurrences render compact in the date timeline");
+for (const row of compactMarkup.matchAll(/<button type="button" class="preview-event preview-event-compact" data-event="fixture-weekly-karaoke-[^"]+">([\s\S]*?)<\/button>/g)) {
+  assert.match(row[1],/class="preview-art"><img/, "A text comparison query cannot remove the approved thumbnail on shows.city");
+}
 assert.match(compactMarkup,/class="preview-event" data-event="fixture-special-karaoke"/,
   "A special edition of the same event type keeps the full-size treatment");
 assert(!compactMarkup.includes("Regular programming"),"By date does not split programming into sections");

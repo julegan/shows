@@ -20,7 +20,13 @@
   const dayFormat = new Intl.DateTimeFormat("en-US", {timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit"});
   const state = {view: "dates", start: ymdDate(new Date()), month: ymdDate(new Date()).slice(0,7), search: "", neighborhood: "", eventType: "", styles: new Set(), onlyFree: false, onlySaved: false, limit: 60};
   const today = state.start;
-  const params = new URL(location.href).searchParams;
+  const pageUrl = new URL(location.href);
+  const params = pageUrl.searchParams;
+  // Review-only side-by-side comparison; canonical SHOWS uses thumbnails.
+  // Keep this temporary experiment out of the production navigation and shares.
+  const reviewHost = ["localhost","127.0.0.1"].includes(pageUrl.hostname) ||
+    (pageUrl.protocol === "https:" && /^(?:shows-city-preview|pr-[1-9][0-9]*-shows-city)\.[a-z0-9-]+\.workers\.dev$/.test(pageUrl.hostname));
+  const compactArtwork = !(reviewHost && params.get("recurring") === "text");
   const initialDate = params.get("date");
   if (/^\d{4}-\d{2}-\d{2}$/.test(initialDate) && Number.isFinite(Date.parse(initialDate)) &&
       new Date(initialDate).toISOString().slice(0,10) === initialDate) {
@@ -173,7 +179,7 @@
       (e.movedFrom ? '<strong class="bill-notice">Moved to '+esc(e.venue)+'</strong>' : "") +
       (e.statusReview ? '<strong class="bill-notice">'+esc(e.statusReview)+'</strong>' : "") +
       '<span class="preview-meta">'+esc(e.movedFrom ? "Formerly "+e.movedFrom : e.venue)+(e.startTimeKind === "date-only" ? "" : " · "+timeLabel(e))+(frequency ? ' · <span class="bill-frequency">'+esc(frequency)+'</span>' : "")+'</span>' +
-      (detail && !frequency ? '<span class="bill-note">'+esc(detail)+'</span>' : "") + '</span>' + (frequency ? "" : art(e, false)) +
+      (detail && !frequency ? '<span class="bill-note">'+esc(detail)+'</span>' : "") + '</span>' + (frequency && !compactArtwork ? "" : art(e, false)) +
       '<span class="bill-arrow"><span class="sr-only">View details</span><span aria-hidden="true">→</span></span></button>';
   }
   let featuredOffset=0,featuredCurrent="",featuredVisit=0;

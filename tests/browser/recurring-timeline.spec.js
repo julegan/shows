@@ -8,7 +8,7 @@ function listing(id,title,date,hour,extra={}) {
     venue:'Fixture Hall',startTimeKind:'show',musicStyles:['Electronic & dance'],artwork,...extra};
 }
 const weekly = ['2026-12-01','2026-12-08',day].map((date,i)=>listing('weekly-'+i,'Resident DJ',date,20));
-const monthly = ['2026-10-15','2026-11-15',day].map((date,i)=>listing('monthly-'+i,'Record Night',date,12));
+const monthly = ['2026-10-15','2026-11-15',day].map((date,i)=>listing('monthly-'+i,'Record Night',date,12,{artwork:{...artwork,usageApproved:false}}));
 const unconfirmed = ['2026-12-01','2026-12-08',day].map((date,i)=>listing('unconfirmed-'+i,'Unconfirmed recurrence',date,22,{sources:[]}));
 const differentBill = ['2026-12-01','2026-12-08',day].map((date,i)=>listing('varied-'+i,'Guest showcase',date,23,{sourcePerformers:[{name:'Guest '+i}]}));
 const events = [...weekly,...monthly,...unconfirmed,...differentBill,
@@ -31,10 +31,10 @@ test.beforeEach(async ({page}) => {
   });
 });
 
-for (const width of [320,390,1280]) {
-  test('mixed timeline, details and stable recurrence at '+width, async ({page}, info) => {
+for (const width of [320,390,1280]) for (const mode of ['thumbnail','text']) {
+  test('mixed timeline ('+mode+'), details and stable recurrence at '+width, async ({page}, info) => {
     await page.setViewportSize({width,height:844});
-    await page.goto(site);
+    await page.goto(site+(mode==="text"?"?recurring=text":""));
     const rows=page.locator('.handbill-list > .preview-event');
     await expect(rows).toHaveCount(10);
     expect(await rows.evaluateAll(els=>els.map(el=>el.dataset.event))).toEqual([
@@ -45,7 +45,19 @@ for (const width of [320,390,1280]) {
     const guest=page.locator('.preview-event[data-event="one-off"]');
     await expect(resident).toHaveAccessibleName(/8:00 PM.*Resident DJ.*Fixture Hall.*Weekly.*View details/i);
     await expect(page.locator('.preview-event[data-event="monthly-2"]')).toContainText('Monthly');
-    await expect(page.locator('.preview-event-compact img')).toHaveCount(0);
+    await expect(page.locator('.preview-event-compact img')).toHaveCount(mode==='thumbnail'?1:0);
+    await expect(page.locator('.preview-event[data-event="monthly-2"] .preview-art')).toHaveCount(0);
+    if (mode==='thumbnail') {
+      const thumbnail=resident.locator('.preview-art');
+      await thumbnail.scrollIntoViewIfNeeded();
+      await expect(thumbnail.locator('img')).toHaveJSProperty('complete',true);
+      await expect.poll(()=>thumbnail.locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+      const compactArt=await thumbnail.boundingBox(), fullArt=await guest.locator('.preview-art').boundingBox();
+      expect(compactArt.width).toBeLessThan(fullArt.width);
+      expect(compactArt.height).toBeLessThan(fullArt.height);
+      expect(await thumbnail.locator('img').evaluate(img=>getComputedStyle(img).objectFit)).toBe('contain');
+      await expect(thumbnail).toHaveAttribute('aria-hidden','true');
+    }
     await expect(guest.locator('img')).toHaveCount(1);
     await expect(page.locator('[data-event="moved"].preview-event .bill-notice')).toHaveText('Moved to Another Hall');
     await expect(page.locator('[data-event="uncertain"].preview-event .bill-notice')).toContainText('Postponed');
@@ -57,7 +69,7 @@ for (const width of [320,390,1280]) {
     expect(new Set(clocks).size).toBe(1);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.getByText('Resident DJ',{exact:true}).first().scrollIntoViewIfNeeded();
-    await info.attach('mixed-timeline-'+width,{body:await page.screenshot(),contentType:'image/png'});
+    await info.attach('mixed-timeline-'+mode+'-'+width,{body:await page.screenshot(),contentType:'image/png'});
 
     await resident.focus();
     await page.keyboard.press('Enter');
@@ -71,6 +83,7 @@ for (const width of [320,390,1280]) {
     await page.locator('#searchToggle').click();
     await page.locator('#search').fill('Resident DJ');
     await expect(resident).toHaveClass(/preview-event-compact/);
+    await expect(resident.locator('img')).toHaveCount(mode==='thumbnail'?1:0);
     await expect(guest).toHaveCount(0);
   });
 }

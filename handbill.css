@@ -498,8 +498,8 @@ html {
   outline-offset: 2px;
 }
 
-/* Recurring programming stays in the same chronological column. No artwork
-   request in the compact row; the original full flyer remains in event details. */
+/* Recurring programming stays in the same chronological column. Use a
+   subordinate, uncropped thumbnail; the original flyer remains in details. */
 .preview-event.preview-event-compact {
   min-height: 52px;
   padding-block: .4rem;
@@ -511,3 +511,10 @@ html {
   letter-spacing: -.015em;
 }
 .preview-event-compact .bill-frequency { white-space: nowrap; }
+
+/* Small enough to keep the compact pattern distinct even on narrow phones. */
+.preview-event.preview-event-compact .preview-art {
+  width: 2.25rem;
+  height: 2.5rem;
+  aspect-ratio: auto;
+}
