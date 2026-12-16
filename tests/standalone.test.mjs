@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/worker.mjs";
 import "./flyer-intake.test.mjs";
+import "./flyer-submissions.test.mjs";
 
 const address = "https://shows.city/api/shows/feedback";
 const enabled = {
@@ -195,4 +196,21 @@ test('calendar and event cards have distinct, consistent social metadata', async
   const approved = await render({...event,artwork:{...event.artwork,socialSharingApproved:true}});
   assert.match(approved,/https:\/\/example.org\/art.png/);
   assert.doesNotMatch(approved,/og:image:width|og:image:height/);
+});
+
+
+test("public text reports escape user-supplied Markdown and HTML image embeds", async () => {
+  const prior=globalThis.fetch;
+  let issue;
+  globalThis.fetch=async(url,options)=>{
+    if(url.includes("siteverify")) return Response.json({success:true,hostname:"shows.city",action:"shows_feedback"});
+    issue=JSON.parse(options.body);
+    return new Response("{}",{status:201});
+  };
+  try {
+    const res=await worker.fetch(submission({details:'Example report ![unreviewed](https://example.org/bogus.png) <img src="https://example.org/bogus.png">'}),enabled);
+    assert.equal(res.status,201);
+    assert.ok(issue.body.includes('\\!\\[unreviewed\\]'));
+    assert.ok(issue.body.includes('\\<img'));
+  } finally {globalThis.fetch=prior;}
 });

@@ -1,3 +1,4 @@
+import { flyersConfigured } from './shows-flyers.mjs';
 const categories = {
   idea: "Idea",
   correction: "Listing correction",
@@ -22,8 +23,10 @@ function configured(env) {
   env.SHOWS_FEEDBACK_TURNSTILE_SECRET && /^[A-Za-z0-9_-]{10,100}$/.test(env.SHOWS_FEEDBACK_TURNSTILE_SITEKEY ?? ""));
 }
 function quote(value) {
-  // GitHub issues are public. Avoid accidental mention notifications.
-  return value.replace(/@/g, "＠").split("\n").map(line => "> " + line).join("\n");
+  // Public reports are untrusted text, not Markdown/HTML attachments.
+  // Prevent image embeds and mentions in GitHub's Markdown rendering.
+  return value.replace(/@/g, "＠").replace(/[\\!\[\]<>`]/g, "\\$&")
+    .split("\n").map(line => "> " + line).join("\n");
 }
 
 export async function handleFeedback(request, env, { review = false } = {}) {
@@ -32,7 +35,7 @@ export async function handleFeedback(request, env, { review = false } = {}) {
   const enabled = allowed && (review || configured(env));
   if (url.pathname === "/api/shows/feedback/config" && request.method === "GET") {
     if (review) return json({ enabled, preview: true, sitekey: REVIEW_SITEKEY });
-    return json({ enabled, ...(enabled ? { sitekey: env.SHOWS_FEEDBACK_TURNSTILE_SITEKEY } : {}) });
+    return json({ enabled, ...(enabled ? { sitekey: env.SHOWS_FEEDBACK_TURNSTILE_SITEKEY, ...(url.origin === "https://shows.city" && flyersConfigured(env) ? { flyersEnabled: true } : {}) } : {}) });
   }
   if (url.pathname !== "/api/shows/feedback") return json({ error: "Not found" }, 404);
   if (request.method !== "POST") return json({ error: "Method not allowed" }, 405);

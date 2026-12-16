@@ -1,11 +1,15 @@
 import { handleFeedback } from './shows-feedback.mjs';
 import { serveEventPreview } from './shows-share.mjs';
+import { handleFlyers } from './shows-flyers.mjs';
+export { FlyerAdmission } from './flyer-admission.mjs';
 
 export async function serveShows(request, env, { review = false } = {}) {
   const url = new URL(request.url);
   let response;
   if (url.pathname.startsWith('/api/shows/feedback')) {
     response = await handleFeedback(request, env, { review });
+  } else if (url.pathname.startsWith('/api/shows/flyers')) {
+    response = await handleFlyers(request, env, { review });
   } else if (url.pathname === '/' && request.method === 'GET' && url.searchParams.has('event')) {
     response = await serveEventPreview(request, env);
   } else {

@@ -167,6 +167,17 @@ dialog::backdrop { background: rgb(0 0 0 / .76); }
 .shows-feedback-dialog form > label:not(:first-child) { margin-top: .65rem; }
 .shows-feedback-dialog .shows-feedback-privacy { color: var(--sub); margin: 5px 0; }
 .shows-feedback-dialog .shows-feedback-privacy strong { color: var(--ink); }
+/* Optional attachment: the native file picker stays keyboard and mobile accessible. */
+.feedback-flyer-section { display:grid; gap:.45rem; min-width:0; margin-top:.65rem; }
+.feedback-flyer-section p { font-size:.875rem; line-height:1.45; margin:0; color:var(--sub); }
+#feedbackFlyer { padding:8px; font-size:.875rem; }
+#feedbackFlyer::file-selector-button { background:var(--surface-raised); color:var(--ink); font:inherit; font-weight:700; border:1px solid var(--control-border); border-radius:3px; padding:6px 8px; margin-right:8px; min-height:32px; cursor:pointer; }
+#feedbackFlyerError:empty { display:none; }
+#feedbackFlyerSelected { display:grid; gap:.65rem; }
+.shows-feedback-dialog #feedbackFlyerRemove { justify-self:start; color:var(--ink); background:var(--surface-raised); border-color:var(--control-border); font-size:.875rem; }
+.shows-feedback-dialog .feedback-flyer-rights { display:flex; align-items:start; gap:8px; font-weight:400; }
+.shows-feedback-dialog #feedbackFlyerRights { appearance:auto; accent-color:var(--selected); min-height:24px; min-width:24px; width:24px; height:24px; flex:none; padding:0; margin:0; }
+.feedback-flyer-rights span { align-self:center; }
 .shows-feedback-dialog #feedbackVerification { min-height: 2px; }
 .shows-feedback-dialog #feedbackSubmit:disabled { opacity: .6; cursor: progress; }
 .shows-feedback-dialog #feedbackStatus:empty { margin: 0; }

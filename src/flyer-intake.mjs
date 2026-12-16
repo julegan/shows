@@ -5,7 +5,7 @@ export const FLYER_LIMITS = Object.freeze({
   bytes: 5_000_000,
   pixels: 20_000_000,
   longestSide: 2000,
-  readTimeoutMs: 10_000,
+  readTimeoutMs: 30_000,
   containerChunks: 4096,
   streamChunks: 16_384,
 });
