@@ -27,7 +27,11 @@ function eventUrl(raw){
   const u=new URL(raw,BASE+"/");
   if(u.protocol!=="https:"||u.hostname!=="mississippipizza.com"||u.username||u.password||u.port||
      u.search||u.hash||u.href.length>450)return null;
-  return /^\/event\/[a-z0-9][a-z0-9-]{1,180}\/$/i.test(u.pathname)?u.href:null;
+  // WordPress publishes accented artist names as percent-encoded slugs.
+  // Decode once and accept exactly one letter/number/hyphen segment; encoded
+  // separators, punctuation, control characters and other hosts remain rejected.
+  const decoded=decodeURIComponent(u.pathname);
+  return /^\/event\/[\p{L}\p{N}][\p{L}\p{N}\p{M}-]{1,180}\/$/u.test(decoded)?u.href:null;
  }catch(_){return null;}
 }
 function links(html){
@@ -63,7 +67,9 @@ function detail(html,url){
  if(localDay.getUTCFullYear()!==year||localDay.getUTCMonth()!==month-1||localDay.getUTCDate()!==day||
     DAYS[localDay.getUTCDay()].toLowerCase()!==dayName.toLowerCase())return fail("Invalid or weekday-conflicting original date");
  const after=body.slice(m.index+m[0].length, m.index+m[0].length+120);
- const clock=/^\s*(\d{1,2}(?::\d\d)?\s*(?:a\.?m\.?|p\.?m\.?))\b/i.exec(after);
+ // Current detail template inserts its Add to Calendar control between the
+ // full date and the listed clock. Permit only that known marker, not arbitrary text.
+ const clock=/^\s*(?:Add to Calendar\s+)?(\d{1,2}(?::\d\d)?\s*(?:a\.?m\.?|p\.?m\.?))\b/i.exec(after);
  const t=clock?time24(clock[1].replace(/\./g,"")):null;
  if(!t)return fail("Original event detail lacks a verified start clock");
  const startDate=wallToPacific(year,month,day,t);
