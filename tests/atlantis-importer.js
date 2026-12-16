@@ -12,6 +12,9 @@ const hiphop="https://mississippipizza.com/event/hungry-hungry-hip-hop-10/";
 const soul="https://mississippipizza.com/event/mellow-rebels-soul-rose/";
 const trivia="https://mississippipizza.com/event/free-trivia-sippi/";
 assert.equal(eventUrl(hiphop),hiphop);
+const accented="https://mississippipizza.com/event/m%C3%A9nage-%C3%A0h-twats/";
+assert.equal(eventUrl(accented),accented,"Original accented artist slug remains eligible");
+for(const invalid of ["https://mississippipizza.com/event/foo%2Fbar/","https://mississippipizza.com/event/foo%252Fbar/","https://mississippipizza.com/event/foo%00bar/","https://mississippipizza.com/event/%2e%2e/"])assert.equal(eventUrl(invalid),null);
 for(const unsafe of ["https://other.example.com/event/hungry-hungry-hip-hop-10/",
  "http://mississippipizza.com/event/hungry-hungry-hip-hop-10/",
  "https://mississippipizza.com/events/",
@@ -53,6 +56,18 @@ assert.equal(detail(page("No clock","Sunday, November 22, 2026","","music"),hiph
  "Original event detail lacks a verified start clock");
 assert.equal(detail(page("Invalid date","Sunday, November 32, 2026","8pm","music"),hiphop).hold,
  "Invalid or weekday-conflicting original date");
+// Dec 15 original detail pages place this exact marker between date and clock.
+const updatedTemplate=page("Mango Twist- Live Music & Dancing!","Wednesday, December 16, 2026","Add to Calendar 8:30 pm","A collective playing tropical Latin music.").replace("<p>Add to Calendar 8:30 pm</p>","<div>Add to Calendar</div><p>8:30 pm</p>");
+const mangoUrl="https://mississippipizza.com/event/mango-twist-live-music-dancing/";
+const mango=detail(updatedTemplate,mangoUrl);
+assert.equal(mango.startDate,"2026-12-17T04:30:00.000Z");
+assert(mango.sourceVerifiedMusic);
+assert.equal(extract(mango,source,new Date("2026-12-15T12:00:00-08:00")).event.startTimeKind,"listed");
+const accentedDetail=detail(page("Ménage Àh Twats","Thursday, December 17, 2026","Add to Calendar 8 pm","A Portland musical comedy trio"),accented);
+assert.equal(accentedDetail.startDate,"2026-12-18T04:00:00.000Z");
+assert.equal(urlOf(accentedDetail,source),accented);
+assert(detail(page("Unknown clock","Wednesday, December 16, 2026","Something unrelated 8:30 pm","music"),mangoUrl).hold,"Never skip arbitrary unverified date/clock content");
+assert(detail(page("Wrong weekday","Thursday, December 16, 2026","Add to Calendar 8:30 pm","music"),mangoUrl).hold);
 const nonMusic=detail(page("FREE! Trivia-sippi! Weekly Quiz Night!","Wednesday, November 25, 2026","6pm","Bring a team!"),trivia);
 assert.equal(extract(nonMusic,source,new Date("2026-11-08T12:00:00-08:00")).event?.category,"Other",
  "A nonmusic venue entry must not be mislabeled hip-hop");
