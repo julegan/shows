@@ -20,13 +20,7 @@
   const dayFormat = new Intl.DateTimeFormat("en-US", {timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit"});
   const state = {view: "dates", start: ymdDate(new Date()), month: ymdDate(new Date()).slice(0,7), search: "", neighborhood: "", eventType: "", styles: new Set(), onlyFree: false, onlySaved: false, limit: 60};
   const today = state.start;
-  const pageUrl = new URL(location.href);
-  const params = pageUrl.searchParams;
-  // Review-only side-by-side comparison; canonical SHOWS uses thumbnails.
-  // Keep this temporary experiment out of the production navigation and shares.
-  const reviewHost = ["localhost","127.0.0.1"].includes(pageUrl.hostname) ||
-    (pageUrl.protocol === "https:" && /^(?:shows-city-preview|pr-[1-9][0-9]*-shows-city)\.[a-z0-9-]+\.workers\.dev$/.test(pageUrl.hostname));
-  const compactArtwork = !(reviewHost && params.get("recurring") === "text");
+  const params = new URL(location.href).searchParams;
   const initialDate = params.get("date");
   if (/^\d{4}-\d{2}-\d{2}$/.test(initialDate) && Number.isFinite(Date.parse(initialDate)) &&
       new Date(initialDate).toISOString().slice(0,10) === initialDate) {
@@ -173,13 +167,13 @@
     const age = /\d+\+|all ages/i.test(e.age || "") ? e.age : "";
     const detail = e.accessibility || [price,age].filter(Boolean).join(" · ") || (e.musicStyles || []).slice(0,2).join(" / ");
     const time = e.startTimeKind === "date-only" ? "Time TBA" : timeFormat.format(new Date(e.startsAt));
-    return '<button type="button" class="preview-event'+(frequency?' preview-event-compact':'')+'" data-event="' + esc(e.id) + '">' +
+    return '<button type="button" class="preview-event" data-event="' + esc(e.id) + '">' +
       '<span class="bill-clock">' + esc(time) + '</span>' +
       '<span class="preview-event-text"><span class="preview-event-title">' + esc(e.title) + '</span>' +
       (e.movedFrom ? '<strong class="bill-notice">Moved to '+esc(e.venue)+'</strong>' : "") +
       (e.statusReview ? '<strong class="bill-notice">'+esc(e.statusReview)+'</strong>' : "") +
       '<span class="preview-meta">'+esc(e.movedFrom ? "Formerly "+e.movedFrom : e.venue)+(e.startTimeKind === "date-only" ? "" : " · "+timeLabel(e))+(frequency ? ' · <span class="bill-frequency">'+esc(frequency)+'</span>' : "")+'</span>' +
-      (detail && !frequency ? '<span class="bill-note">'+esc(detail)+'</span>' : "") + '</span>' + (frequency && !compactArtwork ? "" : art(e, false)) +
+      (detail ? '<span class="bill-note">'+esc(detail)+'</span>' : "") + '</span>' + art(e, false) +
       '<span class="bill-arrow"><span class="sr-only">View details</span><span aria-hidden="true">→</span></span></button>';
   }
   let featuredOffset=0,featuredCurrent="",featuredVisit=0;
@@ -316,7 +310,7 @@
     const possible = new Map();
     for (const event of items) {
       // Only independently source-backed dates count as recurrence evidence for
-      // the compact timeline. Keep changed/uncertain occurrences prominent.
+      // the timeline indicator. Never label changed/uncertain occurrences.
       if (forTimeline && (event.movedFrom || event.statusReview ||
           /cancel|postpon|reschedul|unconfirmed|withdrawn/i.test(String(event.status||event.eventStatus||"")) ||
           !event.sources?.some(source=>source.kind==="organizer" && /^https:\/\//i.test(source.url||"") &&
@@ -340,7 +334,7 @@
         return month(ymd(event))-month(ymd(list[i]))===1;
       }));
       // Differing explicit lineups under an otherwise shared title can be
-      // special editions; do not demote them on cadence alone.
+      // special editions; do not label them as recurring on cadence alone.
       if (forTimeline && new Set(list.map(event=>JSON.stringify(event.sourceBilling || event.sourcePerformers || null)).filter(value=>value!=="null")).size>1) continue;
       if (!weekly && !monthly) continue;
       list.forEach(event=>repeating.add(event.id));

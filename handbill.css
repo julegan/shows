@@ -497,24 +497,3 @@ html {
   outline: 3px solid var(--sheet-ink);
   outline-offset: 2px;
 }
-
-/* Recurring programming stays in the same chronological column. Use a
-   subordinate, uncropped thumbnail; the original flyer remains in details. */
-.preview-event.preview-event-compact {
-  min-height: 52px;
-  padding-block: .4rem;
-}
-.preview-event-compact .preview-event-text { gap: .1rem; }
-.preview-event-compact .preview-event-title {
-  font-size: clamp(1rem, 1.4vw, 1.15rem);
-  line-height: 1.2;
-  letter-spacing: -.015em;
-}
-.preview-event-compact .bill-frequency { white-space: nowrap; }
-
-/* Small enough to keep the compact pattern distinct even on narrow phones. */
-.preview-event.preview-event-compact .preview-art {
-  width: 2.25rem;
-  height: 2.5rem;
-  aspect-ratio: auto;
-}

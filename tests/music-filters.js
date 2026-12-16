@@ -31,8 +31,7 @@ class FixedDate extends NativeDate {constructor(...args){super(...(args.length?a
 class TestURL extends URL {static createObjectURL(blob){downloads.push(blob);return "blob:calendar";}static revokeObjectURL(){}}
 const context={window:{},document,Date:FixedDate,Intl,URL:TestURL,Blob:class{constructor(parts){this.text=parts.join("");}},
  localStorage:{getItem:()=>null,setItem(){}},
- // The temporary review parameter must not switch the production calendar.
- location:new URL("https://shows.city/?recurring=text"),history:{replaceState(){}},
+ location:new URL("https://shows.city/"),history:{replaceState(){}},
  setTimeout(){},clearTimeout(){},HTMLImageElement:class{}
 };
 vm.createContext(context);
@@ -207,17 +206,20 @@ views.find(v=>v.dataset.view==="dates").click();
 el("search").input("Karaoke from Hell");
 for(let n=0;n<4;n++)assert(renderedIds().includes("fixture-weekly-karaoke-"+n),
   "By date never hides instances of recurring shows");
-const compactMarkup=el("results").innerHTML;
-assert.equal((compactMarkup.match(/class="preview-event preview-event-compact" data-event="fixture-weekly-karaoke-/g)||[]).length,4,
-  "Source-backed weekly occurrences render compact in the date timeline");
-for (const row of compactMarkup.matchAll(/<button type="button" class="preview-event preview-event-compact" data-event="fixture-weekly-karaoke-[^"]+">([\s\S]*?)<\/button>/g)) {
-  assert.match(row[1],/class="preview-art"><img/, "A text comparison query cannot remove the approved thumbnail on shows.city");
+const timelineMarkup=el("results").innerHTML;
+const recurringRows=[...timelineMarkup.matchAll(/<button type="button" class="preview-event" data-event="fixture-weekly-karaoke-[^"]+">([\s\S]*?)<\/button>/g)];
+assert.equal(recurringRows.length,4,"All source-backed weekly occurrences retain normal row treatment");
+for (const row of recurringRows) {
+  assert.match(row[1],/class="bill-frequency">Weekly<\/span>/,"Source-backed recurrence is visible alongside time metadata");
+  assert.match(row[1],/class="preview-art"><img/, "Recurring rows retain original approved artwork");
 }
-assert.match(compactMarkup,/class="preview-event" data-event="fixture-special-karaoke"/,
-  "A special edition of the same event type keeps the full-size treatment");
-assert(!compactMarkup.includes("Regular programming"),"By date does not split programming into sections");
+const specialRow=timelineMarkup.match(/class="preview-event" data-event="fixture-special-karaoke">([\s\S]*?)<\/button>/);
+assert(specialRow,"A special edition remains in the chronological timeline");
+assert(!specialRow[1].includes("bill-frequency"),"Unknown recurrence is not labeled");
+assert(!timelineMarkup.includes("preview-event-compact"),"All timeline rows have the existing normal treatment");
+assert(!timelineMarkup.includes("Regular programming"),"By date does not split programming into sections");
 el("fromDate").change("2026-11-24");
-assert.match(el("results").innerHTML,/class="preview-event preview-event-compact" data-event="fixture-weekly-karaoke-3"/,
+assert.match(el("results").innerHTML,/class="preview-event" data-event="fixture-weekly-karaoke-3">[\s\S]*?class="bill-frequency">Weekly<\/span>/,
   "Changing date range does not reclassify a known recurrence");
 el("fromDate").change("2026-11-01");
 el("clearFilters").click();

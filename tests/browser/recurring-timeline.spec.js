@@ -31,45 +31,52 @@ test.beforeEach(async ({page}) => {
   });
 });
 
-for (const width of [320,390,1280]) for (const mode of ['thumbnail','text']) {
-  test('mixed timeline ('+mode+'), details and stable recurrence at '+width, async ({page}, info) => {
+for (const width of [320,390,1280]) {
+  test('recurrence indicator, standard row and stable chronology at '+width, async ({page}, info) => {
     await page.setViewportSize({width,height:844});
-    await page.goto(site+(mode==="text"?"?recurring=text":""));
+    // Even an old comparison URL must use the standard row now.
+    await page.goto(site+(width===320?"?recurring=text":""));
     const rows=page.locator('.handbill-list > .preview-event');
     await expect(rows).toHaveCount(10);
     expect(await rows.evaluateAll(els=>els.map(el=>el.dataset.event))).toEqual([
       'no-time','monthly-2','moved','other-venue','only-two-b','uncertain','weekly-2','one-off','unconfirmed-2','varied-2'
     ]);
-    await expect(page.locator('.preview-event-compact')).toHaveCount(2);
+    await expect(page.locator('.preview-event-compact')).toHaveCount(0);
+    await expect(rows.locator('.bill-frequency')).toHaveCount(2);
     const resident=page.locator('.preview-event[data-event="weekly-2"]');
     const guest=page.locator('.preview-event[data-event="one-off"]');
     await expect(resident).toHaveAccessibleName(/8:00 PM.*Resident DJ.*Fixture Hall.*Weekly.*View details/i);
-    await expect(page.locator('.preview-event[data-event="monthly-2"]')).toContainText('Monthly');
-    await expect(page.locator('.preview-event-compact img')).toHaveCount(mode==='thumbnail'?1:0);
+    await expect(resident.locator('.preview-meta .bill-frequency')).toHaveText('Weekly');
+    await expect(page.locator('.preview-event[data-event="monthly-2"] .bill-frequency')).toHaveText('Monthly');
     await expect(page.locator('.preview-event[data-event="monthly-2"] .preview-art')).toHaveCount(0);
-    if (mode==='thumbnail') {
-      const thumbnail=resident.locator('.preview-art');
-      await thumbnail.scrollIntoViewIfNeeded();
-      await expect(thumbnail.locator('img')).toHaveJSProperty('complete',true);
-      await expect.poll(()=>thumbnail.locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
-      const compactArt=await thumbnail.boundingBox(), fullArt=await guest.locator('.preview-art').boundingBox();
-      expect(compactArt.width).toBeLessThan(fullArt.width);
-      expect(compactArt.height).toBeLessThan(fullArt.height);
-      expect(await thumbnail.locator('img').evaluate(img=>getComputedStyle(img).objectFit)).toBe('contain');
-      await expect(thumbnail).toHaveAttribute('aria-hidden','true');
-    }
+    await expect(guest.locator('.bill-frequency')).toHaveCount(0);
+    await expect(resident.locator('.bill-note')).toHaveText('$15 · 21+');
+    const residentArt=resident.locator('.preview-art'), guestArt=guest.locator('.preview-art');
+    await residentArt.scrollIntoViewIfNeeded();
+    await expect.poll(()=>residentArt.locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+    const a=await residentArt.boundingBox(), b=await guestArt.boundingBox();
+    expect([a.width,a.height]).toEqual([b.width,b.height]);
+    expect(await residentArt.locator('img').evaluate(img=>getComputedStyle(img).objectFit)).toBe('contain');
+    await expect(residentArt).toHaveAttribute('aria-hidden','true');
+    // Exact matching style rules for recurring and one-off listings. Content
+    // may wrap to different heights, but typography and row density are equal.
+    const styles=row=>row.evaluate(el=>{
+      const rowStyle=getComputedStyle(el),titleStyle=getComputedStyle(el.querySelector('.preview-event-title'));
+      return [rowStyle.minHeight,rowStyle.paddingBlockStart,rowStyle.paddingBlockEnd,
+        titleStyle.fontSize,titleStyle.fontWeight,titleStyle.lineHeight,titleStyle.letterSpacing];
+    });
+    expect(await styles(resident)).toEqual(await styles(guest));
     await expect(guest.locator('img')).toHaveCount(1);
     await expect(page.locator('[data-event="moved"].preview-event .bill-notice')).toHaveText('Moved to Another Hall');
     await expect(page.locator('[data-event="uncertain"].preview-event .bill-notice')).toContainText('Postponed');
     await expect(page.locator('.handbill-list .preview-day-heading')).toHaveCount(1);
     await expect(page.locator('.preview-day-heading')).toContainText('10 listings');
     expect((await resident.boundingBox()).height).toBeGreaterThanOrEqual(44);
-    expect((await resident.boundingBox()).height).toBeLessThan((await guest.boundingBox()).height);
     const clocks=await rows.locator('.bill-clock').evaluateAll(els=>els.map(el=>el.getBoundingClientRect().x));
     expect(new Set(clocks).size).toBe(1);
     expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.getByText('Resident DJ',{exact:true}).first().scrollIntoViewIfNeeded();
-    await info.attach('mixed-timeline-'+mode+'-'+width,{body:await page.screenshot(),contentType:'image/png'});
+    await info.attach('recurrence-indicator-'+width,{body:await page.screenshot(),contentType:'image/png'});
 
     await resident.focus();
     await page.keyboard.press('Enter');
@@ -82,8 +89,9 @@ for (const width of [320,390,1280]) for (const mode of ['thumbnail','text']) {
     await expect(resident).toBeFocused();
     await page.locator('#searchToggle').click();
     await page.locator('#search').fill('Resident DJ');
-    await expect(resident).toHaveClass(/preview-event-compact/);
-    await expect(resident.locator('img')).toHaveCount(mode==='thumbnail'?1:0);
+    await expect(resident).toHaveClass('preview-event');
+    await expect(resident.locator('.bill-frequency')).toHaveText('Weekly');
+    await expect(resident.locator('img')).toHaveCount(1);
     await expect(guest).toHaveCount(0);
   });
 }
