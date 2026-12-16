@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## Coffin Club VenuePilot acceptance check (proposed)
+
+VenuePilot approved public-event access for account 3434. The probe requires the owner-managed Actions secret. Before any activation, review and merge the manual-only probe, then the owner can open **Actions → Coffin Club VenuePilot coverage (read-only) → Run workflow** on `main`. The report counts distinct provider IDs, repeated/conflicting rows, and active events with missing or unusable ticket links separately. Missing links are coverage leads, not proof of door admission. Offline fixtures verify those distinctions; live results and coverage remain unverified. The daily importer, trust registry and publication are unchanged. Follow-up: [#77](https://github.com/julegan/shows/issues/77).
+
 ## December 15 date-first source and classification reconciliation (proposed)
 
 [Main publication for #312](https://github.com/julegan/shows/actions/runs/49700955579) succeeded including byte/receipt verification at `4fab953e`; this is not an independent browser observation. The exact-head scorecard reported P0 3, P1 21, P2 63 distinct queued occurrences; all source completeness remains unknown. The proposed snapshot replay at the same Dec 15 cutoff reports 1,040 eligible upcoming dates, 490 with meaningful interests, 315 with genre among 446 known music, and 566 distinct unresolved occurrences (down from 575). P0 remains 3 distinct (specific interest 21→22 of 24); P1 drops 21→16 (specific interest 85/105→91/106; known music missing genre 10→5); P2 remains 63. These are proposal counts, not deployed results or proof of complete source coverage.
