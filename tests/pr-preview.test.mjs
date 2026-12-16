@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, mkdtempSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { previewName, previewURL, verify, buildReview } from '../scripts/pr-preview.mjs';
+import { previousPreview, previewName, previewURL, verify, buildReview } from '../scripts/pr-preview.mjs';
 import review from '../src/review-worker.mjs';
 
 test('numeric PR names and matching Cloudflare deployment URLs only', () => {
@@ -40,4 +40,10 @@ test('trusted asset builder and isolated Worker verify the actual PR revision',a
   await assert.rejects(verify(url,'0'.repeat(40),output));
   await assert.rejects(verify('https://shows.city',sha,output));
   await assert.rejects(verify('https://pr-main-shows-city.account.workers.dev',sha,output));
+});
+
+test('first preview has no bot comment and later runs can reuse one', () => {
+  assert.equal(previousPreview(''), null);
+  const verified = {id:123, body:'<!-- verified abc -->'};
+  assert.deepEqual(previousPreview(Buffer.from(JSON.stringify(verified)).toString('base64')),verified);
 });
