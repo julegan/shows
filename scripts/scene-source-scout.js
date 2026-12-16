@@ -17,6 +17,8 @@ const MUSIC_RX=/\b(?:jazz|blues|hip[\s-]?hop|rap(?:pers?|ping)?|emcees?|boom[\s-
 // Explicit music-style labels are sufficient scene evidence for secondary discovery.
 // Avoid generic words such as "house", "world", "roots", or "experimental" alone.
 const STYLE_RX=/\b(?:jazz|blues|funk|soul|neo[\s-]?soul|gospel|afrobeat|afro[\s-]?fusion|highlife|soukous|cumbia|salsa|bachata|reggae|dub|ska|bluegrass|americana|folk[\s-]?music|folk[\s-]?concert|traditional[\s-]?music|global[\s-]?music|world[\s-]?music|electronic[\s-]?music|experimental[\s-]?music|noise[\s-]?music|ambient[\s-]?music|techno|drum[\s-]?(?:and|&)\s*bass|dnb|jungle[\s-]?music|breakcore|footwork[\s-]?music)\b/i;
+const RUNWAY_RX=/\b(?:fashion[\s-]+(?:show|week|presentation)|runway|catwalk|collection[\s-]+(?:showcase|presentation))\b/i;
+const NON_RUNWAY_RX=/\b(?:apply|application|audition|casting|call\s+for|designer\s+package|vendor|class(?:es)?|workshop|sale|market|shopping|boutique|after[\s-]*party|recap|profile|portfolio|sponsor|press|volunteering)\b/i;
 const FALSE_URL=/\.(?:jpg|jpeg|png|webp|gif|svg|pdf|woff|css|js|mp3|mp4|ics)(?:$|[?#])/i;
 const TRACKING=/^(?:utm_.+|fbclid|gclid|mc_cid|mc_eid)$/i;
 const LIMIT=2_600_000,MAX_ANCHORS=1800,MAX_PER_SEED=20,MAX_NEW=100;
@@ -64,6 +66,13 @@ function inspect(seed,html,knownUrls=new Set()){
   const parsed=new URL(url),origin=new URL(seed.url),external=parsed.hostname!==origin.hostname;
   const title=a.label||new URL(url).pathname.split("/").filter(Boolean).pop()?.replace(/[-_]/g," ")||"";
   const hint=(title+" "+parsed.pathname.replace(/[-_/]/g," ")).slice(0,500);
+  if(seed.discoveryFocus==="fashion-runway"){
+   if(external||/^\/(?:home|upnxt)?\/?$/i.test(parsed.pathname)||!RUNWAY_RX.test(hint)||NON_RUNWAY_RX.test(hint)||
+      /(?:^|\/)(?:products?|collections?|shop|applications?|designers?|about|gallery|sponsors?)(?:\/|$)/i.test(parsed.pathname))continue;
+   results.set(url,{url,titleHint:short(title),source:seed.id,from:seed.url,
+    type:"possible-public-runway",confidence:"research-only",why:short(a.context),rank:5});
+   continue;
+  }
   const e=EVENT_RX.test(hint),scene=STRONG_RX.test(hint)||STYLE_RX.test(hint);
   const near=SCENE_RX.test(a.context)||STYLE_RX.test(a.context);
   const music=MUSIC_RX.test(hint)||STYLE_RX.test(hint),nearMusic=MUSIC_RX.test(a.context)||STYLE_RX.test(a.context);
@@ -178,7 +187,7 @@ function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],witho
  "- Distinguish one-time announcements and repeating market series; do not turn a posted date or a vendor application deadline into an event date.",
  "- Deduplicate against canonical SHOWS by exact event permalink, venue/date and identity. Keep multiple independent events when genuinely separate.",
  "- Don't scrape private Instagram, bypass blocks, mirror flyers without rights, or automatically enable new event source adapters.",
- "- Prioritize actual concerts across genres, independent venues and organizers, music-specific posters, zines and unusual DIY markets. Generic farmers markets and routine bazaars are not the goal.",
+ "- Prioritize actual concerts across genres, independent venues and organizers, public fashion runway shows, music-specific posters, zines and unusual DIY markets. Generic farmers markets and routine bazaars are not the goal.",
  "");
  return out.join("\n")+"\n";
 }

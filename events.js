@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-15",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2205,
-  "addedOccurrences": 19,
-  "batchId": "auto-discovery-2026-12-15-139",
+  "totalOccurrences": 2206,
+  "addedOccurrences": 1,
+  "batchId": "2026-12-15-fashion-runway-review",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -324,6 +324,10 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-15-offbeat-reconciliation",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "auto-discovery-2026-12-15-139",
+      "addedOccurrences": 19
     }
   ],
   "newLiveBills": 0,
@@ -96405,6 +96409,47 @@ window.SHOWS_EVENTS = [
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "muse-behavior-runway-2027-03-13",
+    "title": "Muse Behavior Runway",
+    "subtitle": "Independent designer runway · start time TBA",
+    "category": "Arts & DIY",
+    "tags": [
+      "Fashion / runway",
+      "Design"
+    ],
+    "eventFormat": "unverified",
+    "startsAt": "2027-03-13T00:00:00-08:00",
+    "startTimeKind": "date-only",
+    "endsAt": null,
+    "venue": "Crystal Ballroom",
+    "address": "1332 W Burnside St, Portland, OR 97209",
+    "neighborhood": "West End",
+    "price": "Ticket price not announced",
+    "free": null,
+    "age": "Not published",
+    "description": "The Portland runway producer plans to present five designer collections at the Crystal Ballroom. Announced designers include Sloane White Couture, Iris of Athena and Devonation. Tickets are expected in 2027; the organizer has not published a showtime or price.",
+    "source": "Muse Behavior Runway",
+    "url": "https://www.musebehaviorrunway.com/home",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Original Portland runway producer announcement confirms date, year, public program and venue; time and admission unverified.",
+    "sourceCategories": [
+      "Public runway show"
+    ],
+    "sources": [
+      {
+        "name": "Muse Behavior Runway — original announcement",
+        "url": "https://www.musebehaviorrunway.com/home",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": [
+          "Public runway show"
+        ]
+      }
+    ],
+    "addedIn": "2026-12-15-fashion-runway-review"
   },
   {
     "id": "auto-roseland-2027-03-13-9a21b6f0c218",
