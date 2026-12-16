@@ -69,6 +69,7 @@ for (let n=0;n<4;n++){
   const day=String(4+7*n).padStart(2,"0");
   context.window.SHOWS_EVENTS.push({...fixtureBase,id:"fixture-weekly-karaoke-"+n,
     title:"Karaoke from Hell",category:"Karaoke",venue:"Fixture Karaoke",musicStyles:[],
+    sources:[{kind:"organizer",url:"https://example.test/karaoke",checkedAt:"2026-10-18"}],
     startsAt:"2026-11-"+day+"T20:00:00-08:00"});
 }
 context.window.SHOWS_EVENTS.push({...fixtureBase,id:"fixture-special-karaoke",
@@ -204,6 +205,16 @@ views.find(v=>v.dataset.view==="dates").click();
 el("search").input("Karaoke from Hell");
 for(let n=0;n<4;n++)assert(renderedIds().includes("fixture-weekly-karaoke-"+n),
   "By date never hides instances of recurring shows");
+const compactMarkup=el("results").innerHTML;
+assert.equal((compactMarkup.match(/class="preview-event preview-event-compact" data-event="fixture-weekly-karaoke-/g)||[]).length,4,
+  "Source-backed weekly occurrences render compact in the date timeline");
+assert.match(compactMarkup,/class="preview-event" data-event="fixture-special-karaoke"/,
+  "A special edition of the same event type keeps the full-size treatment");
+assert(!compactMarkup.includes("Regular programming"),"By date does not split programming into sections");
+el("fromDate").change("2026-11-24");
+assert.match(el("results").innerHTML,/class="preview-event preview-event-compact" data-event="fixture-weekly-karaoke-3"/,
+  "Changing date range does not reclassify a known recurrence");
+el("fromDate").change("2026-11-01");
 el("clearFilters").click();
 assert(chips.every(chip=>chip.attrs["aria-pressed"]==="false"),"Clear resets all style buttons");
 clickStyle("Country");

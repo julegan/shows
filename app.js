@@ -162,18 +162,18 @@
       '<img alt="" loading="' + (detail ? "eager" : "lazy") + '" decoding="async" referrerpolicy="strict-origin-when-cross-origin" src="' +
       esc(e.artwork.url) + '"></span>';
   }
-  function card(e) {
+  function card(e, frequency) {
     const price = /\$|^free\b|^donation/i.test(e.price || "") ? e.price : "";
     const age = /\d+\+|all ages/i.test(e.age || "") ? e.age : "";
     const detail = e.accessibility || [price,age].filter(Boolean).join(" · ") || (e.musicStyles || []).slice(0,2).join(" / ");
     const time = e.startTimeKind === "date-only" ? "Time TBA" : timeFormat.format(new Date(e.startsAt));
-    return '<button type="button" class="preview-event" data-event="' + esc(e.id) + '">' +
+    return '<button type="button" class="preview-event'+(frequency?' preview-event-compact':'')+'" data-event="' + esc(e.id) + '">' +
       '<span class="bill-clock">' + esc(time) + '</span>' +
       '<span class="preview-event-text"><span class="preview-event-title">' + esc(e.title) + '</span>' +
       (e.movedFrom ? '<strong class="bill-notice">Moved to '+esc(e.venue)+'</strong>' : "") +
       (e.statusReview ? '<strong class="bill-notice">'+esc(e.statusReview)+'</strong>' : "") +
-      '<span class="preview-meta">'+esc(e.movedFrom ? "Formerly "+e.movedFrom : e.venue)+(e.startTimeKind === "date-only" ? "" : " · "+timeLabel(e))+'</span>' +
-      (detail ? '<span class="bill-note">'+esc(detail)+'</span>' : "") + '</span>' + art(e, false) +
+      '<span class="preview-meta">'+esc(e.movedFrom ? "Formerly "+e.movedFrom : e.venue)+(e.startTimeKind === "date-only" ? "" : " · "+timeLabel(e))+(frequency ? ' · <span class="bill-frequency">'+esc(frequency)+'</span>' : "")+'</span>' +
+      (detail && !frequency ? '<span class="bill-note">'+esc(detail)+'</span>' : "") + '</span>' + (frequency ? "" : art(e, false)) +
       '<span class="bill-arrow"><span class="sr-only">View details</span><span aria-hidden="true">→</span></span></button>';
   }
   let featuredOffset=0,featuredCurrent="",featuredVisit=0;
@@ -255,7 +255,7 @@
       const date = new Date(list[0].startsAt);
       const weekday = weekdayFormat.format(date);
       const count = totals.get(day);
-      const rows = list.map(card);
+      const rows = list.map(event=>card(event, timelineRecurrence.get(event.id)));
       if (feature) rows.splice(Math.min(2, rows.length),0,feature);
       html += '<section class="preview-day'+(feature ? ' with-feature' : '')+'"><div class="handbill-list" style="--listing-rows:'+ (list.length+1) +'">'+
         '<header class="preview-day-heading"><h2>'+esc(weekday)+'<small>'+esc(dateDisplayFormat.format(new Date(day+"T12:00:00Z")))+'</small></h2>'+
@@ -295,11 +295,26 @@
     }
     return [...groups.values()].sort((a,b)=>a.name.localeCompare(b.name));
   }
-  function recurringPrograms(items) {
+  // Build once from the complete canonical calendar, not the current date,
+  // filtered results or the first page. No new occurrences are synthesized.
+  const timelineRecurrence = new Map();
+  for (const place of placeGroups(eligible)) {
+    const {programs} = recurringPrograms(place.events, true);
+    for (const program of programs) {
+      for (const event of program.events) timelineRecurrence.set(event.id, program.frequency);
+    }
+  }
+  function recurringPrograms(items, forTimeline=false) {
     // Do not call a series weekly/monthly based on a title or a single listing.
     // Require at least three verified occurrences at a consistent cadence.
     const possible = new Map();
     for (const event of items) {
+      // Only independently source-backed dates count as recurrence evidence for
+      // the compact timeline. Keep changed/uncertain occurrences prominent.
+      if (forTimeline && (event.movedFrom || event.statusReview ||
+          /cancel|postpon|reschedul|unconfirmed|withdrawn/i.test(String(event.status||event.eventStatus||"")) ||
+          !event.sources?.some(source=>source.kind==="organizer" && /^https:\/\//i.test(source.url||"") &&
+            /^\d{4}-\d{2}-\d{2}$/.test(source.checkedAt||"")))) continue;
       const title = String(event.title || "").trim().toLowerCase().replace(/\s+/g," ");
       const key = title + "|" + event.category;
       if (!possible.has(key)) possible.set(key,[]);
@@ -308,10 +323,19 @@
     const programs = [], repeating = new Set();
     for (const list of possible.values()) {
       if (list.length < 3) continue;
+      // Use Portland calendar dates for the timeline so DST or different
+      // start clocks cannot manufacture or break a weekly cadence.
+      const dateMs = event=>forTimeline ? Date.parse(ymd(event)) : Date.parse(event.startsAt);
       const gaps = list.slice(1).map((event,i)=>
-        Math.round((Date.parse(event.startsAt)-Date.parse(list[i].startsAt))/86400000));
-      const weekly = gaps.every(n=>n>=6&&n<=8);
-      const monthly = gaps.every(n=>n>=27&&n<=35);
+        Math.round((dateMs(event)-dateMs(list[i]))/86400000));
+      const weekly = gaps.every(n=>forTimeline ? n===7 : n>=6&&n<=8);
+      const monthly = gaps.every(n=>n>=27&&n<=35) && (!forTimeline || list.slice(1).every((event,i)=>{
+        const month = day=>Number(day.slice(0,4))*12+Number(day.slice(5,7));
+        return month(ymd(event))-month(ymd(list[i]))===1;
+      }));
+      // Differing explicit lineups under an otherwise shared title can be
+      // special editions; do not demote them on cadence alone.
+      if (forTimeline && new Set(list.map(event=>JSON.stringify(event.sourceBilling || event.sourcePerformers || null)).filter(value=>value!=="null")).size>1) continue;
       if (!weekly && !monthly) continue;
       list.forEach(event=>repeating.add(event.id));
       programs.push({title:list[0].title,events:list,frequency:weekly?"Weekly":"Monthly"});

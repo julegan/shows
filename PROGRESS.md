@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## By Date recurring rows — #330 (proposed December 16)
+
+Keep the Handbill calendar as one chronological timeline per date: source-backed weekly/monthly programs use compact text-only buttons in their existing time slots; special bills and unknown recurrence retain the full-size row and eligible flyer. Use at least three same-title/category occurrences at the same canonical venue, with checked original organizer evidence and consistent Portland-local weekly or monthly cadence. Differing explicit lineups and status/venue changes remain full-size. Compute once from the complete eligible dataset so filtering, date range and pagination do not reclassify a row. No new dates are generated or records excluded; details, artwork inside the detail sheet, shares, filters, export, Places/Month and the weekly feature are unchanged. The individual Weekly/Monthly cue follows the selected one-list wireframe; there are no separate groups. Local calendar, filtering, sharing, feature and preview-builder tests pass; browser regression suite and exact-revision Cloudflare preview remain required for review. No production publication requested.
+
 ## High Limit Room flyer and original-ticket fallback (proposed)
 
 The Hardcore Hell listing already had the original PDX//SUBVERT flyer as its evidence link, but no artwork reference. Attach the verified full-size remote image to that one record. The routine review can now use a single allowlisted Afton event page already cited as official ticketing on a High Limit Room record when its primary link is not an eligible event page. Require a matching bill, Portland venue, Pacific date and scheduled status from event data; do not auto-publish or copy image bytes.
