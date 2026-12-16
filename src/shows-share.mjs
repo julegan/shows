@@ -3,7 +3,7 @@
 import program from "../program.js";
 
 const PATH = "/";
-const CARD = "https://shows.city/share-card.png";
+const CARD = "https://shows.city/share-card.png?v=2";
 const CANONICAL = "https://shows.city" + PATH;
 const ZONE = "America/Los_Angeles";
 const dateFmt = new Intl.DateTimeFormat("en-US", {
@@ -62,14 +62,24 @@ export function eventMetadata(event) {
     title: truncate(event.title, 150) + " — SHOWS",
     description,
     url: CANONICAL + "?event=" + encodeURIComponent(event.id),
-    image: approvedImage(event)
+    image: approvedImage(event),
+    card: {name: truncate(event.title, 160), venue, day: dateFmt.format(date), time}
   };
+}
+
+// Both the publisher and Worker derive the same safe, content-specific asset path.
+export async function eventCardPath(card) {
+  const data = new TextEncoder().encode(JSON.stringify(card));
+  const bytes = new Uint8Array(await crypto.subtle.digest("SHA-256", data));
+  const hash = Array.from(bytes.slice(0, 12), b => b.toString(16).padStart(2, "0")).join("");
+  return "/flyers/bill-v1-" + hash + ".png";
 }
 
 export function addEventMetadata(html, metadata) {
   if (!metadata || !/<\/head>/i.test(html)) return html;
   const title = entity(metadata.title), description = entity(metadata.description);
   const url = entity(metadata.url), img = entity(metadata.image);
+  const alt = entity(metadata.imageAlt || metadata.title);
   const tags = [
     '<link rel="canonical" href="' + url + '">',
     '<meta property="og:type" content="website">',
@@ -78,15 +88,20 @@ export function addEventMetadata(html, metadata) {
     '<meta property="og:description" content="' + description + '">',
     '<meta property="og:url" content="' + url + '">',
     '<meta property="og:image" content="' + img + '">',
-    '<meta property="og:image:alt" content="SHOWS — Portland music and independent culture">',
+    ...(metadata.imageAlt ? [
+      '<meta property="og:image:width" content="1200">',
+      '<meta property="og:image:height" content="630">'
+    ] : []),
+    '<meta property="og:image:alt" content="' + alt + '">',
     '<meta name="twitter:card" content="summary_large_image">',
     '<meta name="twitter:title" content="' + title + '">',
     '<meta name="twitter:description" content="' + description + '">',
-    '<meta name="twitter:image" content="' + img + '">'
+    '<meta name="twitter:image" content="' + img + '">',
+    '<meta name="twitter:image:alt" content="' + alt + '">'
   ].join("\n  ");
   return html
     .replace(/<link\b[^>]*\brel=["']canonical["'][^>]*>/gi, "")
-    .replace(/<meta\b[^>]*\b(?:property|name)=["'](?:og:(?:type|site_name|title|description|url|image(?::alt)?)|twitter:(?:card|title|description|image))["'][^>]*>/gi, "")
+    .replace(/<meta\b[^>]*\b(?:property|name)=["'](?:og:(?:type|site_name|title|description|url|image(?::alt|:width|:height)?)|twitter:(?:card|title|description|image(?::alt)?))["'][^>]*>/gi, "")
     .replace(/<title>[\s\S]*?<\/title>/i, '<title>' + title + '</title>')
     .replace(/<meta name="description" content="[^"]*">/i,
       '<meta name="description" content="' + description + '">')
@@ -110,7 +125,13 @@ export async function serveEventPreview(request, env) {
     const info = eventMetadata(record);
     if (!info) return page;
 
-    const html = addEventMetadata(await page.text(), info);
+    const source = await page.text();
+    if (info.image === CARD && source.includes("<!-- event cards published -->")) {
+      info.image = "https://shows.city" + await eventCardPath(info.card);
+      const {name, venue, day, time} = info.card;
+      info.imageAlt = [name, venue, day, time, "SHOWS | PDX"].join(" · ");
+    }
+    const html = addEventMetadata(source, info);
     const headers = new Headers(page.headers);
     headers.set("Content-Type", "text/html; charset=utf-8");
     headers.set("Cache-Control", "no-store");

@@ -53,6 +53,7 @@ html {
 }
 .handbill-nav button:is([aria-pressed=true],[aria-expanded=true]) { border-color: var(--ink); color: var(--ink); font-weight: 760; }
 .handbill-nav button:hover { color: var(--ink); }
+#searchPanel input { font-size: max(1rem, 16px); }
 #searchPanel, #filterPanel { padding-block: 1rem; border-bottom: 1px solid var(--hair); }
 #filterPanel:not([hidden]) { display: block; }
 /* Keep removable filters within the sticky masthead, without adding rows as tags accumulate. */
@@ -472,10 +473,27 @@ html {
   padding: 0;
   cursor: pointer;
 }
+.sheet-player {
+  width: min(100%, 400px);
+  aspect-ratio: 400 / 120;
+  position: relative;
+  overflow: hidden;
+  overflow: clip;
+}
+/* Preserve the native 400 × 120 horizontal artwork + controls layout.
+   Scale the complete embed down only when the available space is narrower. */
 .sheet-player iframe {
   display: block;
-  width: 100%;
-  max-width: 400px;
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 400px;
   height: 120px;
+  max-width: none;
   border: 0;
+  transform: scale(var(--bandcamp-player-scale, 1));
+  transform-origin: top left;
+}
+.sheet-player:focus-within {
+  outline: 3px solid var(--sheet-ink);
+  outline-offset: 2px;
 }

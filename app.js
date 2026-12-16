@@ -12,28 +12,6 @@
       document.documentElement.style.setProperty("--masthead-height", masthead.offsetHeight + "px");
     }).observe(masthead);
   }
-  const masthead = document.querySelector?.(".handbill-masthead");
-  let compactMasthead = false;
-  function fitMasthead() {
-    const scrollY = window.scrollY;
-    masthead.classList.remove("is-compact");
-    const expanded = masthead.offsetHeight;
-    masthead.classList.toggle("is-compact", compactMasthead);
-    // Hold the calendar's document position as the sticky header shrinks.
-    masthead.style.marginBlockEnd = compactMasthead ? Math.max(0, expanded - masthead.offsetHeight) + "px" : "";
-    if (window.scrollY !== scrollY) window.scrollTo(0, scrollY);
-  }
-  function syncMasthead() {
-    if (!masthead || document.body.classList.contains("shows-event-modal-open")) return;
-    const next = window.scrollY > (compactMasthead ? 32 : 250);
-    if (next === compactMasthead) return;
-    compactMasthead = next;
-    fitMasthead();
-  }
-  if (masthead && typeof window.addEventListener === "function") {
-    window.addEventListener("scroll", syncMasthead, {passive:true});
-    window.addEventListener("resize", () => { if (compactMasthead) fitMasthead(); });
-  }
   const dateLong = new Intl.DateTimeFormat("en-US", {timeZone: zone, weekday: "long", month: "long", day: "numeric"});
   const dateShort = new Intl.DateTimeFormat("en-US", {timeZone: zone, month: "short", day: "numeric"});
   const dateDisplayFormat = new Intl.DateTimeFormat("en-US", {timeZone: "UTC", month: "short", day: "numeric", year: "numeric"});
@@ -555,7 +533,6 @@
   let eventOpener = null;
   function lockEventPage() {
     if (eventPageScrollY !== null) return;
-    syncMasthead();
     eventPageScrollY = window.scrollY || 0;
     document.body.style.setProperty("--shows-event-page-top", -eventPageScrollY + "px");
     document.documentElement.classList.add("shows-event-modal-open");
@@ -576,12 +553,30 @@
     return '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+" "+externalArrow+"</a>";
   }
   let activePlayer = null;
+  // Bandcamp's full horizontal embed hides the cover below 400px internally.
+  // Keep that viewport intact and fit the whole iframe, not its contents.
+  function fitBandcampPlayer(mount) {
+    const fit = () => {
+      const width = mount.getBoundingClientRect().width;
+      if (width > 0) mount.style.setProperty("--bandcamp-player-scale", Math.min(1, width / 400));
+    };
+    fit();
+    if (window.ResizeObserver) {
+      const observer = new ResizeObserver(fit);
+      observer.observe(mount);
+      return () => observer.disconnect();
+    }
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }
   function unloadPlayer() {
     if (!activePlayer) return;
-    const {button, player, mount} = activePlayer;
+    const {button, player, mount, stopFitting} = activePlayer;
     activePlayer = null;
+    stopFitting();
     player.remove();
     mount.hidden = true;
+    mount.style.removeProperty("--bandcamp-player-scale");
     button.setAttribute("aria-expanded", "false");
     button.textContent = "Load player";
     button.setAttribute("aria-label", "Load player for " + button.dataset.artistName);
@@ -640,9 +635,9 @@
           status.textContent = "Player unavailable. Use the Bandcamp link.";
           trackArtist("shows_music_error", act);
         });
-        activePlayer = {button, player, mount};
-        mount.append(player);
         mount.hidden = false;
+        activePlayer = {button, player, mount, stopFitting: fitBandcampPlayer(mount)};
+        mount.append(player);
         button.setAttribute("aria-expanded", "true");
         button.textContent = "Close player";
         button.setAttribute("aria-label", "Close player for " + act.name);
@@ -814,7 +809,7 @@
     $("searchToggle").setAttribute("aria-expanded",String(searchOpen));
     if (searchOpen) {
       $("searchPanel").scrollIntoView({block:"nearest"});
-      $("search").focus();
+      $("search").focus({preventScroll:true});
     }
   });
   $("search").addEventListener("keydown",event=>{

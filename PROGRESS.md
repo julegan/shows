@@ -16,6 +16,12 @@ The bot verified the hosted preview on #314. [Run 49693382756](https://github.co
 
 [Run 49680405749](https://github.com/julegan/shows/actions/runs/49680405749) was denied access to new Worker scripts for #312 and #314. Production deployment to the existing Worker succeeded. [Run 49681121946](https://github.com/julegan/shows/actions/runs/49681121946) also confirmed the public repository blocks the original event. Keep that restriction and use a read-only pull request signal followed by a main-branch workflow. Use native named Previews under that Worker and retry open PRs after successful publication. Hosted verification remains pending.
 
+## December 15 browsing and sharing follow-up (proposed)
+
+The full SHOWS | PDX masthead stays in place while scrolling. Search uses at least 16px text and retains browser zoom controls. Owner rejected the compact player after preview review: restore Bandcamp's full horizontal 400 × 120 artwork-and-controls embed (large, small artwork, no tracklist), including square cover, seek bar, play/pause and previous/next. Since Bandcamp hides artwork below 400px of internal viewport width, retain that internal size and proportionally fit the entire iframe only when the containing sheet is narrower. Keep the full-size direct Bandcamp link. Check fit at 320px, 390px, 430px and desktop widths with no clipping, stacking or resize-driven reload. Loading remains opt-in, one artist at a time. Owner visual review of the actual provider remains required.
+
+The calendar card restores the large wordmark and single rule. Shared bills use the published title, Portland date, time label and venue. Verify both PNGs on the PR preview and check a fresh share on a phone after deployment. Source permissions and artist playback policy are unchanged.
+
 ## December 15 Cloudflare PR previews (initial implementation)
 
 Every SHOWS PR should have a review link in GitHub. Acceptance requires the served preview to match the current head, isolate feedback and analytics, update one comment on pushes and retire the preview on close. The installation run picks up open PRs. Verify the first live link after the workflow reaches main.

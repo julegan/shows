@@ -13,8 +13,8 @@ test.beforeEach(async ({page}) => {
     datasetSha256:'d'.repeat(64),publishedAt:'2026-12-14T23:10:00Z'}}));
 });
 
-for (const width of [390,1440]) {
-  test('Portland remains visible in the expanded and sticky masthead at '+width, async ({page}) => {
+for (const width of [320,390,1440]) {
+  test('The full masthead stays in place during browsing and search at '+width, async ({page}) => {
     await page.setViewportSize({width,height:844});
     await page.goto(site);
     const masthead = page.locator('.handbill-masthead');
@@ -22,11 +22,16 @@ for (const width of [390,1440]) {
     await expect(masthead).not.toHaveClass(/is-compact/);
     const expanded = await masthead.boundingBox();
     await page.locator('footer').scrollIntoViewIfNeeded();
-    await expect(masthead).toHaveClass(/is-compact/);
+    await expect(masthead.locator('.masthead-line')).toBeInViewport();
     await expect(masthead.getByText('PDX',{exact:true})).toBeInViewport();
-    expect((await masthead.boundingBox()).height).toBeLessThan(expanded.height);
+    expect((await masthead.boundingBox()).height).toBe(expanded.height);
     const published = page.locator('#calendarFreshness time');
     await expect(published).toBeVisible();
+    await page.locator('#searchToggle').click();
+    const field = page.locator('#search');
+    await expect(field).toBeFocused();
+    expect(await field.evaluate(node => parseFloat(getComputedStyle(node).fontSize))).toBeGreaterThanOrEqual(16);
+    await expect.poll(async () => (await field.boundingBox()).y).toBeGreaterThanOrEqual(expanded.height);
     await expect(published).toHaveAttribute('datetime','2026-12-14T23:10:00.000Z');
   });
 }
