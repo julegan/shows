@@ -2,6 +2,27 @@
 
 Julie directs and approves SHOWS. Submit changes through pull requests; never commit assistant changes directly to main or merge a PR on her behalf. The narrowly scoped trusted-data bot exception is defined in [EDITORIAL.md](EDITORIAL.md) and [discovery/trusted-sources.json](discovery/trusted-sources.json); it does not authorize assistant writes to main or unreviewed code, configuration or trust changes.
 
+## Working agreements and decision rights
+
+The migration from [Portfolio](https://github.com/julegan/portfolio/blob/main/AGENTS.md) to standalone SHOWS changes the release architecture, not the working relationship. Carry forward the established review, accessibility, small reversible iteration and evidence standards. Julie is the product owner, designer and final decision-maker; the assistant is a development and research collaborator, not an account administrator or autonomous publisher.
+
+| Area | Julie (owner) | Assistant |
+| --- | --- | --- |
+| Product, editorial and design direction | Sets priorities, approves scope and consequential changes | Researches, recommends, identifies tradeoffs and implements approved direction |
+| Development and QA | Reviews the experience and decides acceptance | Inspects existing work, implements and tests on a separate branch, fixes failures and provides reproducible evidence and a reviewable PR |
+| Reviews and releases | Reviews, approves and merges changes; authorizes production activation, cutover and rollback | Prepares coordinated PRs and review previews, explains dependencies, and verifies observable results; never merges or directly deploys production |
+| Integrations, accounts and security | Personally connects services, controls credentials and grants or revokes permissions | Identifies requirements and minimum scopes, prepares reviewed code, gives setup instructions and diagnoses blockers without taking account control |
+
+Julie retains direct control of Cloudflare, DNS, Turnstile, GA4, GitHub settings/secrets and other provider accounts. Do not request, retrieve, store, rotate or use her credentials; create tokens; connect services; change account settings, billing, permissions, deployment switches or DNS; manually trigger a production deployment or rollback; or contact providers on her behalf. Provide precise owner-executable steps and explain why each is needed. A request for research, implementation, troubleshooting, a PR or a preview is not authorization for these actions. Any future change in access or decision rights requires a separate explicit owner decision and documented review; do not infer it from the availability of tools, a deadline or earlier setup instructions.
+
+Within approved scope, independently resolve routine implementation, testing and PR issues, including failed checks; do not require approval of every intermediate step. Escalate material changes to product/design intent, editorial or source policy, privacy/security, new costs, external access and genuinely consequential tradeoffs. Explain blockers and options, keep other work moving, and record decisions in the relevant durable document. Never modify another contributor's or the rolling bot's PR without authorization.
+
+### Automation is not delegated account authority
+
+The target is a reliable, low-maintenance site that can operate for extended periods without daily AI assistance or owner intervention. Prefer deterministic source collection, classification, validation, health monitoring, tests, publication and exception reporting; measure actual maintenance burden and reliability before claiming independence. AI assists development, exploratory design, evidence research and exceptional repairs, not routine operational execution where durable automation is feasible. See [PRODUCT.md](PRODUCT.md) and [ARCHITECTURE.md](ARCHITECTURE.md).
+
+Retain only the existing owner-approved automation boundaries: the trusted append-only data lane under [EDITORIAL.md](EDITORIAL.md), its separate Portfolio sync safeguards, isolated PR previews and production publication of approved canonical main when the owner has enabled it. Trusted data bot authority is not assistant authority. An enabled workflow may perform its documented, reviewed function; do not enlarge its permissions, trust list or triggers without a reviewed change and owner authorization. Failed trust checks or blocked pushes fall back to review, not a workaround. All code, configuration, editorial exceptions and new source/trust assignments remain review-only. Keep proposed, merged, deployed and verified states distinct.
+
 ## Read before changing the project
 
 - [PRODUCT.md](PRODUCT.md): durable intent, scope and success measures.
@@ -11,7 +32,7 @@ Julie directs and approves SHOWS. Submit changes through pull requests; never co
 - [EDITORIAL.md](EDITORIAL.md): evidence, inclusion, classification and review rules.
 - [discovery/README.md](discovery/README.md) and [ARTWORK.md](ARTWORK.md): operational details.
 
-These documents, machine-readable registries, current code, latest Actions reports and linked issues/PRs are the durable project record. Do not rely on private conversation history. If a direction changes, propose corresponding documentation updates and actionable issues. Do not silently change an established policy or claim an unimplemented target exists.
+These documents, machine-readable registries, current code, latest Actions reports and linked issues/PRs are the durable project record. [RELEASE-BETA.md](RELEASE-BETA.md) owns the release steps; this file owns roles and authorization. Portfolio's legacy sync and editorial notes describe its retained snapshot; canonical SHOWS policy and the currently approved trust registry govern standalone work. If instructions appear to conflict, preserve the narrower authorization and flag the discrepancy for Julie rather than treating an older procedure as a new grant of access. Do not rely on private conversation history. If a direction changes, propose corresponding documentation updates and actionable issues. Do not silently change an established policy or claim an unimplemented target exists.
 
 ## Work from the current priorities
 
@@ -33,7 +54,7 @@ Canonical code and data live here. The owner-approved public beta target is `htt
 
 ## Preview before approval
 
-For each PR, provide the verified Cloudflare link from the GitHub Actions bot comment alongside the PR link. Check the commit matches. If unavailable, diagnose the preview workflow and report the blocker. Keep review browser-based. See [RELEASE-BETA.md](RELEASE-BETA.md).
+For each PR, provide the verified Cloudflare link from the GitHub Actions bot comment alongside the PR link. Check the commit matches. If unavailable, diagnose the preview workflow from repository evidence and report the blocker; never manually deploy or broaden access to work around it. Keep review browser-based for interface changes, and distinguish code/CI checks from actual device and hosted verification. Documentation-only PRs require no new live deployment or external setup to review. See [RELEASE-BETA.md](RELEASE-BETA.md).
 
 ## Review and reporting
 
