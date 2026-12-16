@@ -3,7 +3,7 @@
 // Review-only artwork collection. Only fetch known public, event-specific source pages.
 const fs = require("node:fs");
 const path = require("node:path");
-const {eventArtworkFromHtml} = require("./priority-importers");
+const {artworkCandidate,eventArtworkFromHtml} = require("./priority-importers");
 const root = path.resolve(__dirname,"..");
 const eventsFile = path.join(root,"events.js");
 const reportFile = path.join(root,"discovery/artwork-backfill-review.md");
@@ -33,9 +33,9 @@ const venuePriority = ["Black Water","High Water Mark Lounge","Twilight Cafe and
  "Wonder Ballroom","Roseland Theater","Crystal Ballroom","Turn! Turn! Turn!",
  "High Limit Room","Moda Center","No Fun"];
 const priority = name => {const i=venuePriority.indexOf(name);return i<0?999:i;};
-function originalUrl(event) {
+function supportedUrl(raw,venue) {
  try {
-  const u=new URL(event.url);
+  const u=new URL(raw);
   if(u.protocol!=="https:"||u.username||u.password||u.hash)return null;
   // Ticket platform adds a known tracking hint; remove it before fetching.
   if(u.hostname==="tickets.venuepilot.com" && u.searchParams.get("direct")==="true" &&
@@ -44,9 +44,20 @@ function originalUrl(event) {
       /^\d+$/.test(u.searchParams.get("id")||"") &&
       u.searchParams.get("cal")==="highwatermark" && [...u.searchParams.keys()].length===2;
   if(u.search&&!treetix)return null;
-  if(!permitted.some(x=>u.hostname===x.host&&x.route.test(u.pathname)&&x.venues.includes(event.venue)))return null;
+  if(!permitted.some(x=>u.hostname===x.host&&x.route.test(u.pathname)&&x.venues.includes(venue)))return null;
   return u.href;
  }catch(_){return null;}
+}
+function originalUrl(event) {
+ const primary=supportedUrl(event.url,event.venue);
+ if(primary||event.venue!=="High Limit Room")return primary;
+ // A reviewed source record can carry the ticket page even when the public
+ // listing points directly to a flyer. Don't crawl generic or ambiguous links.
+ const urls=[...new Set((Array.isArray(event.sources)?event.sources:[])
+  .filter(s=>s?.kind==="official-ticketing")
+  .map(s=>supportedUrl(s.url,event.venue))
+  .filter(u=>u&&new URL(u).hostname==="aftontickets.com"))];
+ return urls.length===1?urls[0]:null;
 }
 function pacificDay(now=new Date()) {
  const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now);
@@ -126,6 +137,41 @@ function titleMatches(html,event) {
  // headliner/title token in event-specific title evidence (not the full site body).
  return !!tokens.length&&candidates.some(title=>tokens.some(token=>title.split(" ").includes(token)));
 }
+function aftonArtwork(html,url,event) {
+ const tokens=[...new Set(clean(event.title).split(" ").filter(t=>t.length>=4&&!["with","live","show","tour","room","high","limit","the"].includes(t)))];
+ if(tokens.length<2)return {outcome:"TITLE_NOT_VERIFIED"};
+ const rows=[];
+ for(const m of String(html).matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+  try{
+   const data=JSON.parse(m[1]);
+   for(const entry of Array.isArray(data)?data:[data]){
+    for(const item of Array.isArray(entry?.["@graph"])?entry["@graph"]:[entry]){
+     if(!/Event$/.test(String(item?.["@type"]||"")))continue;
+     const date=String(item.startDate||"");
+     if(!/(?:Z|[+-]\d{2}:\d{2})$/i.test(date)||!Number.isFinite(Date.parse(date))||
+       pacificDay(new Date(date))!==event.startsAt?.slice(0,10))continue;
+     if(clean(item.location?.name)!=="high limit room"||clean(item.location?.address?.addressLocality)!=="portland"||
+       !/^(?:or|oregon)$/.test(clean(item.location?.address?.addressRegion)))continue;
+     const words=new Set(clean(item.name).split(" "));
+     if(tokens.filter(t=>words.has(t)).length<2)continue;
+     rows.push(item);
+    }
+   }
+  }catch(_){}
+ }
+ if(rows.length!==1)return {outcome:"AFTON_EVENT_NOT_CORROBORATED"};
+ const item=rows[0];
+ if(!/(?:^|\/)EventScheduled$/.test(String(item.eventStatus||"")))return {outcome:"SOURCE_STATUS_REVIEW"};
+ if(event.artwork)return {outcome:"SOURCE_TITLE_TOKEN_MATCH"};
+ const img=(Array.isArray(item.image)?item.image:[item.image]).flatMap(value=>{
+  const candidate=artworkCandidate(value,url);
+  if(!candidate)return [];
+  const parsed=new URL(candidate);
+  return parsed.hostname==="cdn2.aftontickets.com"&&parsed.pathname.startsWith("/event_images/")?[candidate]:[];
+ })[0];
+ return img?{outcome:"PROPOSED",artwork:{url:img,sourceUrl:url,origin:"official-event-page",credit:"High Limit Room via Afton Tickets",usageApproved:null}}:
+  {outcome:"NO_EVENT_IMAGE"};
+}
 function reason(error) {
  const s=String(error?.message||error||"Fetch failed");
  if(/^HTTP \d+/.test(s))return s.replace(" ","_");
@@ -189,7 +235,9 @@ async function main(){
     cache.set(url,body);
    }
    const html=cache.get(url);
-   if(!titleMatches(html,e))outcome="TITLE_NOT_VERIFIED";
+   if(new URL(url).hostname==="aftontickets.com"&&url!==supportedUrl(e.url,e.venue)){
+    ({outcome,artwork}=aftonArtwork(html,url,e));
+   }else if(!titleMatches(html,e))outcome="TITLE_NOT_VERIFIED";
    else if(titleEvidence(html).some(t=>/\b(?:cancelled|canceled|postponed|rescheduled|moved)\b/i.test(t)))
      outcome="SOURCE_STATUS_REVIEW";
    else if(e.artwork)outcome="SOURCE_TITLE_TOKEN_MATCH";
@@ -279,4 +327,4 @@ async function main(){
   reasons:Object.fromEntries(count)},null,2));
 }
 if(require.main===module)main().catch(error=>{console.error(error);process.exitCode=1;});
-module.exports={originalUrl,pendingForArtwork,planLookups,addDays,pacificDay,titleEvidence,titleMatches,summarize};
+module.exports={originalUrl,pendingForArtwork,planLookups,addDays,pacificDay,titleEvidence,titleMatches,summarize,aftonArtwork};
