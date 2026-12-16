@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## By Date recurrence indicator — #330 / PR #332 (proposed December 16)
+
+After reviewing separate-list, mixed compact text-only and compact thumbnail treatments, Julie selected the simplest option: preserve the single chronological Handbill timeline, original row styling, artwork size and all listing metadata. Add only the understated Weekly/Monthly cue alongside time semantics on source-backed recurring listings. Remove the temporary review query and compact styles; no distinction in visual prominence or detail availability. Use at least three same-title/category occurrences at the same canonical venue with checked original organizer evidence and consistent Portland-local weekly/monthly cadence. Do not label unknowns, differing explicit lineups or changed/uncertain occurrences. Compute from the complete eligible dataset so search, date range and pagination do not change the indicator. No new dates, events, hidden listings, source policies or changes to Places/Month, featured bills, sharing, saving or export. The two earlier experiments passed checks; the simplified revision requires exact-head verification and Cloudflare review. No production publication requested.
+
 ## High Limit Room flyer and original-ticket fallback (proposed)
 
 The Hardcore Hell listing already had the original PDX//SUBVERT flyer as its evidence link, but no artwork reference. Attach the verified full-size remote image to that one record. The routine review can now use a single allowlisted Afton event page already cited as official ticketing on a High Limit Room record when its primary link is not an eligible event page. Require a matching bill, Portland venue, Pacific date and scheduled status from event data; do not auto-publish or copy image bytes.

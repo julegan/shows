@@ -31,7 +31,7 @@ class FixedDate extends NativeDate {constructor(...args){super(...(args.length?a
 class TestURL extends URL {static createObjectURL(blob){downloads.push(blob);return "blob:calendar";}static revokeObjectURL(){}}
 const context={window:{},document,Date:FixedDate,Intl,URL:TestURL,Blob:class{constructor(parts){this.text=parts.join("");}},
  localStorage:{getItem:()=>null,setItem(){}},
- location:new URL("https://example.test/"),history:{replaceState(){}},
+ location:new URL("https://shows.city/"),history:{replaceState(){}},
  setTimeout(){},clearTimeout(){},HTMLImageElement:class{}
 };
 vm.createContext(context);
@@ -69,6 +69,8 @@ for (let n=0;n<4;n++){
   const day=String(4+7*n).padStart(2,"0");
   context.window.SHOWS_EVENTS.push({...fixtureBase,id:"fixture-weekly-karaoke-"+n,
     title:"Karaoke from Hell",category:"Karaoke",venue:"Fixture Karaoke",musicStyles:[],
+    sources:[{kind:"organizer",url:"https://example.test/karaoke",checkedAt:"2026-10-18"}],
+    artwork:{url:"https://example.test/karaoke.png",sourceUrl:"https://example.test/karaoke",origin:"official-event-page"},
     startsAt:"2026-11-"+day+"T20:00:00-08:00"});
 }
 context.window.SHOWS_EVENTS.push({...fixtureBase,id:"fixture-special-karaoke",
@@ -204,6 +206,22 @@ views.find(v=>v.dataset.view==="dates").click();
 el("search").input("Karaoke from Hell");
 for(let n=0;n<4;n++)assert(renderedIds().includes("fixture-weekly-karaoke-"+n),
   "By date never hides instances of recurring shows");
+const timelineMarkup=el("results").innerHTML;
+const recurringRows=[...timelineMarkup.matchAll(/<button type="button" class="preview-event" data-event="fixture-weekly-karaoke-[^"]+">([\s\S]*?)<\/button>/g)];
+assert.equal(recurringRows.length,4,"All source-backed weekly occurrences retain normal row treatment");
+for (const row of recurringRows) {
+  assert.match(row[1],/class="bill-frequency">Weekly<\/span>/,"Source-backed recurrence is visible alongside time metadata");
+  assert.match(row[1],/class="preview-art"><img/, "Recurring rows retain original approved artwork");
+}
+const specialRow=timelineMarkup.match(/class="preview-event" data-event="fixture-special-karaoke">([\s\S]*?)<\/button>/);
+assert(specialRow,"A special edition remains in the chronological timeline");
+assert(!specialRow[1].includes("bill-frequency"),"Unknown recurrence is not labeled");
+assert(!timelineMarkup.includes("preview-event-compact"),"All timeline rows have the existing normal treatment");
+assert(!timelineMarkup.includes("Regular programming"),"By date does not split programming into sections");
+el("fromDate").change("2026-11-24");
+assert.match(el("results").innerHTML,/class="preview-event" data-event="fixture-weekly-karaoke-3">[\s\S]*?class="bill-frequency">Weekly<\/span>/,
+  "Changing date range does not reclassify a known recurrence");
+el("fromDate").change("2026-11-01");
 el("clearFilters").click();
 assert(chips.every(chip=>chip.attrs["aria-pressed"]==="false"),"Clear resets all style buttons");
 clickStyle("Country");
