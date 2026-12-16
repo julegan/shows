@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-14",
+  "sourceCheckedAt": "2026-12-15",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2159,
-  "addedOccurrences": 34,
-  "batchId": "auto-discovery-2026-12-14-135",
+  "totalOccurrences": 2185,
+  "addedOccurrences": 26,
+  "batchId": "auto-discovery-2026-12-15-137",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -312,11 +312,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "trusted-original-2026-12-14",
       "addedOccurrences": 2
+    },
+    {
+      "batchId": "auto-discovery-2026-12-14-135",
+      "addedOccurrences": 34
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 712
+  "musicOccurrences": 722
 };
 window.SHOWS_EVENTS = [
   {
@@ -61727,6 +61731,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-1905-2026-12-19-047d5065ca51",
+    "title": "Charlie Brown III Holiday Show — 6:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-19T18:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 48500 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $30 - ALL AGES Details to come! Original tickets currently display sold out.",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13302/IMG_1743.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "48500",
+    "sourceShowId": "13302",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-the-off-beat-2026-12-19-31c5b51ea705",
     "title": "12/19 Almost November, Jean Wilder, Afraid of Women, and Screenshot",
     "subtitle": "Source-discovered venue event · details need review",
@@ -62380,6 +62437,60 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-the-1905-2026-12-19-9a54e89f200c",
+    "title": "Charlie Brown III Holiday Show — 8:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-19T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 48501 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $30 - ALL AGES Details to come! Original tickets currently display sold out.",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13302/IMG_1743.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "48501",
+    "sourceShowId": "13302",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -65733,6 +65844,51 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "kenton-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-starday-tavern-2026-12-26-f283b878f00a",
+    "title": "Josh mckoswky band",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T16:00:00-08:00",
+    "endsAt": null,
+    "venue": "Starday Tavern",
+    "address": "6517 SE Foster Rd, Portland, OR 97206",
+    "neighborhood": "Foster-Powell",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "source": "Starday Tavern",
+    "url": "https://www.google.com/calendar/event?eid=ZnR2OTlkYWhldWV0bGEycDFlcDE3bWw0NnMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Starday Tavern",
+        "url": "https://www.google.com/calendar/event?eid=ZnR2OTlkYWhldWV0bGEycDFlcDE3bWw0NnMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "starday-tavern",
       "method": "primary-source-collection"
     }
   },
@@ -70062,6 +70218,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-09",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-off-beat-2027-01-02-4b5311710b38",
+    "title": "1/2 Icebreaker",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Off Beat",
+    "address": "8440 N Interstate Ave, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 2, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $10.00 Get Tickets 1/2 GORED Swiggle Mandela HOGZ Adnauseam Frenzi The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $10 ADV / $15 DOS All Ages • All Access • No Boo",
+    "source": "The Off Beat / Friends of Noise",
+    "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/750/234/compressed/Icebreaker_26.jpg?1797295867",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+      "origin": "official-event-page",
+      "credit": "Friends of Noise / The Off Beat — source-provided event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "the-off-beat",
       "method": "primary-source-collection"
     }
   },
@@ -75791,6 +75998,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-crystal-ballroom-2027-01-16-2ad24ac9bd35",
+    "title": "Decadent 80s Dance Party",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Crystal Ballroom",
+    "address": "1332 W Burnside St, Portland, OR 97209",
+    "neighborhood": "West End",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Crystal Ballroom Event structured data publishes exact Pacific date/year and starting time Original Crystal Ballroom event page; verify doors versus event start, lineup, event status and artwork rights before approval",
+    "source": "Crystal Ballroom",
+    "url": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Crystal Ballroom",
+        "url": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://www.crystalballroompdx.com/wp-content/uploads/2024/05/og-image.jpg",
+      "sourceUrl": "https://www.crystalballroompdx.com/events/281002-decadent-80s-dance-party/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "crystal-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-01-16-8bf5f4a6761a",
     "title": "Garcia Birthday Band",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80598,6 +80856,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-hawthorne-theatre-2027-01-29-0b23ae9d3677",
+    "title": "Gimme Gimme Disco",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-29T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "Hawthorne Theatre",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Hawthorne Theatre dated event page; verify the time, format and status before approval",
+    "source": "Hawthorne Theatre",
+    "url": "https://hawthornetheatre.com/event/gimme-gimme-disco-22/hawthorne-theatre/portland-oregon/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Hawthorne Theatre",
+        "url": "https://hawthornetheatre.com/event/gimme-gimme-disco-22/hawthorne-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://hawthornetheatre.com/wp-content/uploads/2026/12/gimme-gimme-disco.jpeg",
+      "sourceUrl": "https://hawthornetheatre.com/event/gimme-gimme-disco-22/hawthorne-theatre/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "hawthorne-theatre",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-dantes-2027-01-29-a2aba6636b68",
     "title": "TRH&Auml; with Saidan & Barbelith",
     "subtitle": "Source-discovered venue event · details need review",
@@ -81814,6 +82125,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2027-02-01-330f4a8c9cbf",
+    "title": "The Moth StorySLAM: LOVE HURTS",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-01T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-02-01-the-moth-storyslam-love-hurts",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-02-01-the-moth-storyslam-love-hurts",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/de572230ed67e1acece34dd4becf95dc.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-02-01-the-moth-storyslam-love-hurts",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-02-02-fb8135e16892",
     "title": "OMSI Science Pub",
     "subtitle": "Source-discovered venue event · details need review",
@@ -82632,6 +82994,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-dantes-2027-02-04-fb2650ed17ef",
+    "title": "The Briefs with The Darts (US) , The Upkeeps",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-04T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/the-briefs-with-the-darts-the-upkeeps/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/the-briefs-with-the-darts-the-upkeeps/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/70/91/23_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/the-briefs-with-the-darts-the-upkeeps/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "sourceBilling": {
+      "headliner": "The Briefs",
+      "support": "with The Darts (US) , The Upkeeps"
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-02-05-3b231ffa64ee",
     "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
     "subtitle": "Source-discovered venue event · details need review",
@@ -82882,6 +83299,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "wonder-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a",
+    "title": "Eight Bells, Esses, Semuta",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-05T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "Soundcontrol PDX",
+    "url": "https://www.treetix.com/event/204974/soundcontrol",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Soundcontrol PDX",
+        "url": "https://www.treetix.com/event/204974/soundcontrol",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/soundcontrol/images/events/2027-02-05-204974-eight-bells-2026.jpg",
+    "sourceEventId": 204974,
+    "sourceCalendar": "soundcontrol",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "soundcontrol-pdx",
       "method": "primary-source-collection"
     }
   },
@@ -84829,6 +85293,57 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-rose-theatre",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-doug-fir-2027-02-12-422cfa4fcd33",
+    "title": "Forty Feet Tall",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Doug Fir Lounge",
+    "address": "301 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Doug Fir month/year and weekday agree with explicitly labeled SHOW time at the exact Portland room. Original Doug Fir event listing. Event format and details require editorial review.",
+    "source": "Doug Fir Lounge",
+    "url": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Doug Fir Lounge",
+        "url": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://dougfirlounge.com/wp-content/uploads/2026/12/forty-feet-tall.jfif",
+      "sourceUrl": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "doug-fir",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -87521,6 +88036,56 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-roseland-2027-02-20-0de9f55035d2",
+    "title": "Rumble At The Roseland #137",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-20T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Roseland Theater",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Roseland Theater dated event page; verify the time, format and status before approval",
+    "source": "Roseland Theater",
+    "url": "https://roselandpdx.com/event/rumble-at-the-roseland-137/roseland-theater/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Roseland Theater",
+        "url": "https://roselandpdx.com/event/rumble-at-the-roseland-137/roseland-theater/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://roselandpdx.com/wp-content/uploads/2021/08/Rumble_3580.jpeg",
+      "sourceUrl": "https://roselandpdx.com/event/rumble-at-the-roseland-137/roseland-theater/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-02-20-f80ce1e422b9",
     "title": "Alt Bloom",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88596,6 +89161,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-doug-fir-2027-02-23-c36f3f738c43",
+    "title": "Sylvan Esso (DJ Set)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-23T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Doug Fir Lounge",
+    "address": "301 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Doug Fir month/year and weekday agree with explicitly labeled SHOW time at the exact Portland room. Original Doug Fir event listing. Event format and details require editorial review.",
+    "source": "Doug Fir Lounge",
+    "url": "https://dougfirlounge.com/event/sylvan-esso-dj-set-2/doug-fir/portland-oregon/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Doug Fir Lounge",
+        "url": "https://dougfirlounge.com/event/sylvan-esso-dj-set-2/doug-fir/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://dougfirlounge.com/wp-content/uploads/2026/12/sylvan-esso-dj-set.jfif",
+      "sourceUrl": "https://dougfirlounge.com/event/sylvan-esso-dj-set-2/doug-fir/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "doug-fir",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "high-limit-room-madball-2027-02-24",
     "tags": [
       "Live music"
@@ -88823,6 +89439,56 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-05",
     "discovery": {
       "sourceId": "doug-fir",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-hawthorne-theatre-2027-02-24-32c80dc59a04",
+    "title": "Lady Radiator",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-24T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Hawthorne Theatre",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Hawthorne Theatre dated event page; verify the time, format and status before approval",
+    "source": "Hawthorne Theatre",
+    "url": "https://hawthornetheatre.com/event/lady-radiator-2/hawthorne-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Hawthorne Theatre",
+        "url": "https://hawthornetheatre.com/event/lady-radiator-2/hawthorne-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://hawthornetheatre.com/wp-content/uploads/2026/12/lady-radiator.jpeg",
+      "sourceUrl": "https://hawthornetheatre.com/event/lady-radiator-2/hawthorne-theatre/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
     }
   },
@@ -93972,6 +94638,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-realm-pdx-2027-03-12-ccb78eb99c1c",
+    "title": "RAVENSCOON: SANCTUARY TOUR",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Electronic & dance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-03-12T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "REALM PDX",
+    "address": "615 SE Alder St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. REALM calendar confirms the date. Confirm doors and set times on the linked ticket page. ",
+    "source": "REALM PDX",
+    "url": "https://realmpdx.com/ravenscoon/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "REALM PDX",
+        "url": "https://realmpdx.com/ravenscoon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "realm-pdx",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-roseland-2027-03-12-11e798f19360",
     "title": "CLUTCH: Give the People What They Want!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94535,6 +95248,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-45-east-2027-03-13-4ee7657c6817",
+    "title": "OPEN HOUSE: AR/CO",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-03-13T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "45 East",
+    "address": "315 SE 3rd Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Red Cube Presents confirms the full date and 45 East venue. Event show/doors start clock is NOT published on this card; no clock was inferred. Original Red Cube Presents 45 East show; music style, doors, show start, admission, cancellation and flyer permission need editorial review.",
+    "source": "45 East",
+    "url": "https://tixr.com/groups/45east/arco0313",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "45 East",
+        "url": "https://tixr.com/groups/45east/arco0313",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://www.redcubepresents.com/wp-content/uploads/2026/12/45-AR-sizes640-%C3%97-359-640x359-1.png",
+      "sourceUrl": "https://www.redcubepresents.com/events/",
+      "origin": "organizer-published-promo-art",
+      "credit": "Red Cube Presents original event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "45-east",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-realm-pdx-2027-03-13-69b16de3da03",
     "title": "SILVA BUMPA",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94884,6 +95648,63 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "lolas-room",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-mississippi-polaris-2027-03-13-4a0387102d7a",
+    "title": "Bungalow Collect Presents Disco Rap: Disco Never Died Tour",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Hip-hop & rap",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Hip-hop & rap",
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-13T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Studios",
+    "address": "3939 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/fb5a28a5f740cac518c79da395ee7dd5.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -95596,6 +96417,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "roseland",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-mississippi-polaris-2027-03-18-a05f4e5732c4",
+    "title": "S. Carey",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-18T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Mississippi Studios",
+    "address": "3939 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Hrishikesh Hirway",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/09869901e1764208737f950c80e195f7.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -99702,6 +100575,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2027-04-02-bbf7f93553c2",
+    "title": "Orca: Shed Tour",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-02T18:00:00-07:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-04-02-orca-shed-tour-w-lace-early-show",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-04-02-orca-shed-tour-w-lace-early-show",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/279620a9c8f541613661758e49f86e75.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-04-02-orca-shed-tour-w-lace-early-show",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-04-02-f16e9ff39c70",
     "title": "The Elovaters",
     "subtitle": "Source-discovered venue event · details need review",
@@ -101427,6 +102351,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-mississippi-polaris-2027-04-09-178c9feb5c2e",
+    "title": "Matthew Logan Vasquez",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-09T21:00:00-07:00",
+    "endsAt": null,
+    "venue": "Mississippi Studios",
+    "address": "3939 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/89139963/matthew-logan-vasquez-portland-mississippi-studios",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/89139963/matthew-logan-vasquez-portland-mississippi-studios",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/dc430bba05ed098179ef1c4d2ce10f5f.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-04-10-a2a1419e7bc5",
     "title": "Enter Shikari: 2027 Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -102231,6 +103207,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "crystal-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-mission-theater-2027-04-16-b3e1dbcdc44a",
+    "title": "Under The Rug",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-16T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Mission Theater",
+    "address": "1624 NW Glisan St, Portland, OR 97209",
+    "neighborhood": "Northwest District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official venue card and year-bearing event search data agree on event identity, title and weekday/date. Published starting-time label: show. Original Mission Theater event card; review format and genres. Doors remain distinct; a show label alone does not establish a concert.",
+    "source": "Mission Theater",
+    "url": "https://www.mcmenamins.com/events/280996-under-the-rug",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mission Theater",
+        "url": "https://www.mcmenamins.com/events/280996-under-the-rug",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/UnderTheRug26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280996-under-the-rug",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins Mission Theater event-card image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "mission-theater",
       "method": "primary-source-collection"
     }
   },
@@ -104016,6 +105043,56 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-roseland-2027-04-29-dbda0bc56384",
+    "title": "Mayday Parade",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-29T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Roseland Theater",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Roseland Theater dated event page; verify the time, format and status before approval",
+    "source": "Roseland Theater",
+    "url": "https://roselandpdx.com/event/mayday-parade/roseland-theater/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Roseland Theater",
+        "url": "https://roselandpdx.com/event/mayday-parade/roseland-theater/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://roselandpdx.com/wp-content/uploads/2026/12/mayday-parade.jpeg",
+      "sourceUrl": "https://roselandpdx.com/event/mayday-parade/roseland-theater/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-aladdin-theater-2027-04-29-381cae0e7839",
     "title": "Snotty Nose Rez Kids - Daddy’s Home Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -104063,6 +105140,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-14",
     "discovery": {
       "sourceId": "aladdin-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-dantes-2027-04-30-80a63d9f929d",
+    "title": "Korpiklaani with Trollfest , Nine Treasures",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-30T18:30:00-07:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/korpiklaani-with-trollfest-nine-treasures/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/korpiklaani-with-trollfest-nine-treasures/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/70/57/83_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/korpiklaani-with-trollfest-nine-treasures/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "sourceBilling": {
+      "headliner": "Korpiklaani",
+      "support": "with Trollfest , Nine Treasures"
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "dantes",
       "method": "primary-source-collection"
     }
   },
@@ -105188,6 +106320,57 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-doug-fir-2027-05-11-4a4473d09e2c",
+    "title": "Rehash",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-05-11T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Doug Fir Lounge",
+    "address": "301 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Doug Fir month/year and weekday agree with explicitly labeled SHOW time at the exact Portland room. Original Doug Fir event listing. Event format and details require editorial review.",
+    "source": "Doug Fir Lounge",
+    "url": "https://dougfirlounge.com/event/rehash/doug-fir/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Doug Fir Lounge",
+        "url": "https://dougfirlounge.com/event/rehash/doug-fir/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://dougfirlounge.com/wp-content/uploads/2026/12/rehash.jfif",
+      "sourceUrl": "https://dougfirlounge.com/event/rehash/doug-fir/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "doug-fir",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -106911,6 +108094,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-rose-theatre-2027-05-26-e0cac4ba89ec",
+    "title": "Science on Tap – The Nature Record: a U.S. Assessment of Nature’s Benefits",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-05-26T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/science-on-tap-the-nature-record-a-u-s-assessment-of-natures-benefits/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/science-on-tap-the-nature-record-a-u-s-assessment-of-natures-benefits/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://albertarosetheatre.com/wp-content/uploads/2026/12/science-on-tap-the-nature-record-a-u-s-assessment-of-natures-benefits.jfif",
+      "sourceUrl": "https://albertarosetheatre.com/event/science-on-tap-the-nature-record-a-u-s-assessment-of-natures-benefits/alberta-rose-theatre/portland-oregon/",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Rose Theatre original event artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
     "id": "auto-aladdin-theater-2027-05-27-15bd49af93d2",
     "title": "John Splithoff 2027 Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -107213,6 +108448,56 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "crystal-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-hawthorne-theatre-2027-06-05-ab0967981cb8",
+    "title": "TX2",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-06-05T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Hawthorne Theatre",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Hawthorne Theatre dated event page; verify the time, format and status before approval",
+    "source": "Hawthorne Theatre",
+    "url": "https://hawthornetheatre.com/event/tx2-2/hawthorne-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Hawthorne Theatre",
+        "url": "https://hawthornetheatre.com/event/tx2-2/hawthorne-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://hawthornetheatre.com/wp-content/uploads/2026/12/tx2.jpeg",
+      "sourceUrl": "https://hawthornetheatre.com/event/tx2-2/hawthorne-theatre/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
     }
   },
@@ -107862,6 +109147,56 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-roseland-2027-06-22-a79d05cc2556",
+    "title": "A Heartwell Ending",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-06-22T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Roseland Theater",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Roseland Theater dated event page; verify the time, format and status before approval",
+    "source": "Roseland Theater",
+    "url": "https://roselandpdx.com/event/a-heartwell-ending/roseland-theater/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Roseland Theater",
+        "url": "https://roselandpdx.com/event/a-heartwell-ending/roseland-theater/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://roselandpdx.com/wp-content/uploads/2026/12/a-heartwell-ending.jpeg",
+      "sourceUrl": "https://roselandpdx.com/event/a-heartwell-ending/roseland-theater/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "roseland",
+      "method": "primary-source-collection"
     }
   },
   {
