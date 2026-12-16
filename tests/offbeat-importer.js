@@ -36,7 +36,19 @@ assert(!a.validStart('2026-03-08T02:30:00-08:00'),'Nonexistent Pacific time reje
 assert(a.parseDetail(page({startDate:'2026-10-31T03:00:00.000Z'}),item).hold);
 assert(a.parseDetail(page({name:'Other Band'}),item).hold);
 assert(a.parseDetail(page({location:{name:'Other Room',address:'Portland, OR'}}),item).hold);
-assert(a.parseDetail(page({},'8440 N Interstate Ave 6:30 Doors 8:00 Show'),item).hold);
+const clockConflict=a.parseDetail(page({},'8440 N Interstate Ave 6:30 Doors 8:00 Show'),item);
+assert(!clockConflict.hold);
+assert.equal(clockConflict.sourceDateOnly,true);
+assert.equal(clockConflict.dateOnly,'2026-10-30');
+assert.equal(clockConflict.startDate,undefined);
+assert.match(clockConflict.timeEvidence,/contradictory/);
+const dateOnly=extract(clockConflict,src,new Date('2026-10-29T12:00:00-07:00')).event;
+assert.equal(dateOnly.startsAt,'2026-10-30T00:00:00-07:00');
+assert.equal(dateOnly.startTimeKind,'date-only');
+assert.equal(dateOnly.endsAt,null);
+assert.equal(reconcile([], [{event:dateOnly}]).accepted.length,1);
+assert(a.parseDetail(page({},'8440 N Interstate Ave 6:30 Doors 8:00 Show').replace(slug+'?utm','other-event-2026-778013?utm'),item).hold,'Clock conflict does not waive ticket identity');
+assert(a.parseDetail(page({eventStatus:'https://schema.org/EventCancelled'},'8440 N Interstate Ave'),item).hold,'Clock uncertainty never waives cancellation hold');
 assert(a.parseDetail(page().replace(slug+'?utm','other-event-2026-778013?utm'),item).hold);
 assert(!a.parseDetail(page({image:['https://evil.invalid/poster.jpg']}),item).artwork);
 assert(!a.parseDetail(page({image:[schema.image[0].replace('778/012','778/013')]}),item).artwork,'Another event image rejected');
@@ -45,6 +57,12 @@ assert(a.parseDetail(page({eventStatus:null}),item).hold);
 assert(!a.parseDetail(page({'@type':'Event'}),item).sourceVerifiedMusic,'Venue does not establish music format');
 const transformed=extract(parsed,src,new Date('2026-10-29T12:00:00-07:00'));assert(transformed.event);assert.equal(transformed.event.category,'Music');assert.deepEqual(transformed.event.musicStyles,[],'No invented genres');
 assert.equal(transformed.event.endsAt,null);assert.equal(reconcile([transformed.event],[transformed]).accepted.length,0);
+const renamed={...transformed.event,id:"new-slug-id",title:"Kill Michael with support",url:url.replace('kill-michael-beautiful-freaks-starly-kind-hound','kill-michael-with-support')};
+const review=reconcile([transformed.event],[{event:renamed}]);
+assert.equal(review.accepted.length,0);assert.match(review.held[0].hold,/billing\/permalink changed/);
+const moved=reconcile([transformed.event],[{event:{...renamed,startsAt:"2026-10-31T19:00:00-07:00"}}]);
+assert.equal(moved.accepted.length,0);assert.match(moved.held[0].hold,/date\/room differs/);
+assert.equal(reconcile([],[{event:transformed.event},{event:renamed}]).accepted.length,1);
 (async()=>{
  const original=global.fetch;const headers={get:k=>k==='content-type'?'text/html':null};
  try{
