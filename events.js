@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-15",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2185,
-  "addedOccurrences": 26,
-  "batchId": "auto-discovery-2026-12-15-137",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2186,
+  "addedOccurrences": 1,
+  "batchId": "2026-12-15-offbeat-reconciliation",
+  "editorialReview": "Review-only original-source reconciliation; requires explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -316,11 +316,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-14-135",
       "addedOccurrences": 34
+    },
+    {
+      "batchId": "auto-discovery-2026-12-15-137",
+      "addedOccurrences": 26
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 722
+  "musicOccurrences": 724
 };
 window.SHOWS_EVENTS = [
   {
@@ -59996,6 +60000,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-off-beat-2026-12-18-313a4740b464",
+    "title": "12/18 The Slightest Bits, Amy Beth and Thee Creeps, Ashby Bison, Coco",
+    "subtitle": "Start time unconfirmed · check organizer",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Artist/organizer-evidenced Indie & alternative",
+      "Artist/organizer-evidenced Rock"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "The organizer lists four billed acts; The Slightest Bits' own Portland artist page identifies its alternative rock.",
+    "classificationSourceUrl": "https://theslightestbits.bandcamp.com/",
+    "startTimeKind": "date-only",
+    "startsAt": "2026-12-18T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Off Beat",
+    "address": "8440 N Interstate Ave, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All ages",
+    "description": "The organizer confirms the December 18 lineup and venue. Its ticket header and event description disagree on doors and show times; no start clock is verified. Confirm with the organizer.",
+    "source": "The Off Beat / Friends of Noise",
+    "url": "https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "December 15 original calendar scan and organizer Opendate ticket page agree on date, venue and lineup; time intentionally unresolved.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      },
+      {
+        "name": "Friends of Noise original ticket listing",
+        "url": "https://app.opendate.io/e/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-15-offbeat-reconciliation",
+    "discovery": {
+      "sourceId": "the-off-beat",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-starday-tavern-2026-12-18-10bdd54888d0",
     "title": "Which Dave",
     "subtitle": "Source-discovered venue event · details need review",
@@ -61139,11 +61199,16 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Funk & disco",
+      "Artist/organizer-evidenced Electronic & dance"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Funk & disco",
+      "Electronic & dance"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "Original Dec 18 venue event page specifies guest vinyl DJ Connie Kway-Lewd and resident LéMix, disco, funk, boogie and house; donations benefit Rose Haven.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-18T21:00:00-08:00",
     "endsAt": null,
@@ -61180,7 +61245,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/twirl-3/"
   },
   {
     "id": "auto-dantes-2026-12-18-dfe206f6fda5",
@@ -61738,11 +61804,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Jazz"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Jazz"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "PDX Jazz's artist showcase bio establishes the Portland jazz keyboardist. Original The 1905 Dec 19 ticket listing explicitly names this artist in two separate shows; other musicians and repertoire remain unknown.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-19T18:30:00-08:00",
     "endsAt": null,
@@ -61781,7 +61850,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-1905",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.pdxjazz.org/charlie-brown-iii"
   },
   {
     "id": "auto-the-off-beat-2026-12-19-31c5b51ea705",
@@ -61791,11 +61861,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Emo"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Emo"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "The Las Vegas artist self-identifies as emo; organizer's Dec 19 ticket detail names Almost November with three supporting artists (https://app.opendate.io/e/12-19-almost-november-jean-wilder-afraid-of-women-and-screenshot-december-19-2026-812249). Adjacent San Francisco venue show Dec 18 corroborates touring identity; support genres remain unknown.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-19T19:00:00-08:00",
     "endsAt": null,
@@ -61832,7 +61905,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://almostnovember.bandcamp.com/"
   },
   {
     "id": "auto-no-fun-2026-12-19-3b12f0ac9099",
@@ -62448,11 +62522,14 @@ window.SHOWS_EVENTS = [
       "Source-listed Music",
       "Time needs confirmation",
       "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Separate same-day source listing; review bill and room",
+      "Artist/organizer-evidenced Jazz"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Jazz"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "PDX Jazz's artist showcase bio establishes the Portland jazz keyboardist. Original The 1905 Dec 19 ticket listing explicitly names this artist in two separate shows; other musicians and repertoire remain unknown.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-19T20:30:00-08:00",
     "endsAt": null,
@@ -62491,7 +62568,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-1905",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.pdxjazz.org/charlie-brown-iii"
   },
   {
     "id": "auto-showdown-2026-12-19-bacddc67d43c",
@@ -63231,6 +63309,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2026-12-20-c93e88590fa5",
+    "title": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-20T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Three darkwave tribute bands perform. The original Holocene detail explicitly labels 6 PM as doors; a performance start is not confirmed.",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Original Holocene dated event page confirms the 6 PM doors label; show start unverified.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/32196f6d7a061e7be6c0713a35ec00bd.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-11-06",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-the-off-beat-2026-12-20-cb442ab1dd88",
     "title": "12/20 Larry Yes, Sandy Street Stompers, Myla King",
     "subtitle": "Source-discovered venue event · details need review",
@@ -63278,57 +63407,6 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-04",
     "discovery": {
       "sourceId": "the-off-beat",
-      "method": "primary-source-collection"
-    }
-  },
-  {
-    "id": "auto-holocene-2026-12-20-c93e88590fa5",
-    "title": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-20T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Holocene",
-    "address": "1001 SE Morrison St, Portland, OR 97214",
-    "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
-    "source": "Holocene",
-    "url": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Holocene",
-        "url": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
-        "kind": "organizer",
-        "checkedAt": "2026-11-06",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/32196f6d7a061e7be6c0713a35ec00bd.jpg",
-      "sourceUrl": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-11-06",
-    "discovery": {
-      "sourceId": "holocene",
       "method": "primary-source-collection"
     }
   },
@@ -63990,11 +64068,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Metal"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Metal"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Sevared Records identifies the Rotting Carcass recording as goregrind; the specialist Metal Archives identifies the Houston act and its Miss March member connection. The original Off Beat bill names both. Other performer genres and current band status are not independently confirmed; do not infer cancellation.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T19:00:00-08:00",
     "endsAt": null,
@@ -64031,7 +64112,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://sevared.bandcamp.com/album/necro-erotic-pie"
   },
   {
     "id": "auto-no-fun-2026-12-21-51bb53eba14d",
@@ -65945,7 +66027,7 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-the-off-beat-2026-12-26-2924605b8c5f",
-    "title": "12/26 Chipps, Charli Cheek, gu4fy",
+    "title": "12/26 Charli Cheek, NORIO, gu4fy",
     "subtitle": "Source-discovered venue event · details need review",
     "category": "Music",
     "tags": [
@@ -65965,14 +66047,21 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 26, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $12.68 Get Tickets 12/26 Chipps Charli Cheek gu4fy The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $10 ADV /$15 DOS All Ages • All Access • No Booze • No Jerks F",
+    "description": "Original Friends of Noise calendar updated the billing or status wording on this same dated provider event. Previously listed start time retained; check current organizer details and ticket availability.",
     "source": "The Off Beat / Friends of Noise",
-    "url": "https://calendar.friendsofnoise.org/shows/12-26-chipps-charli-cheek-gu4fy-december-26-2026-805744",
+    "url": "https://calendar.friendsofnoise.org/shows/12-26-charli-cheek-norio-gu4fy-december-26-2026-805744",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "December 15 original collector observed the same date, Portland venue and original numeric event ID with updated billing/permalink; prior published clock not independently checked.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/12-26-charli-cheek-norio-gu4fy-december-26-2026-805744",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      },
       {
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/12-26-chipps-charli-cheek-gu4fy-december-26-2026-805744",
@@ -74035,17 +74124,20 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-the-off-beat-2027-01-12-2aaa80e79f3a",
-    "title": "1/12 Perennial",
+    "title": "1/12 Perennial, The Mistons, She-pocalypse",
     "subtitle": "Source-discovered venue event · details need review",
     "category": "Music",
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Punk"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Punk"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Perennial self-identifies as modernist punk and lists its tour; December 15 Friends of Noise original collector identifies Perennial with The Mistons and She-pocalypse. Support styles not reviewed.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-12T19:00:00-08:00",
     "endsAt": null,
@@ -74055,14 +74147,21 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 12, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $18.35 Get Tickets 1/12 Perennial The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $15 ADV /$20 DOS All Ages • All Access • No Booze • No Jerks Friends of Noise / ",
+    "description": "Original Friends of Noise calendar updated the billing or status wording on this same dated provider event. Previously listed start time retained; check current organizer details and ticket availability.",
     "source": "The Off Beat / Friends of Noise",
-    "url": "https://calendar.friendsofnoise.org/shows/1-12-perennial-january-12-2027-758117",
+    "url": "https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "December 15 original collector observed the same date, Portland venue and original numeric event ID with updated billing/permalink; prior published clock not independently checked.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      },
       {
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/1-12-perennial-january-12-2027-758117",
@@ -74082,7 +74181,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://perennialtheband.bandcamp.com/"
   },
   {
     "id": "auto-mission-theater-2027-01-12-6ab06d3bf2db",
@@ -79210,17 +79310,22 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-the-off-beat-2027-01-25-9525ae173c54",
-    "title": "1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band (Benefit Show)",
+    "title": "1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band, Divers (Benefit Show)",
     "subtitle": "Source-discovered venue event · details need review",
     "category": "Music",
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Indie & alternative",
+      "Artist/organizer-evidenced Pop"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Indie & alternative",
+      "Pop"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-25T19:30:00-08:00",
     "endsAt": null,
@@ -79230,14 +79335,21 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 25, 2027 · 7:30 pm - 11:30 pm Doors 7:00 pm Where The Off Beat Portland, OR Ages All Ages Get Tickets 1/25 - SECOND SHOW ADDED! Fifteen All Girl Summer Fun Band The Off Beat 8440 N Interstate Ave, 7:00 Doors 7:30 Show $20 ADV /$25 DOS All Ages • All Access • No Booze",
+    "description": "Original Friends of Noise calendar updated the billing or status wording on this same dated provider event. Previously listed start time retained; check current organizer details and ticket availability.",
     "source": "The Off Beat / Friends of Noise",
-    "url": "https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-benefit-show-january-25-2027-799242",
+    "url": "https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-divers-benefit-show-january-25-2027-799242",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "December 15 original collector observed the same date, Portland venue and original numeric event ID with updated billing/permalink; prior published clock not independently checked.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-divers-benefit-show-january-25-2027-799242",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      },
       {
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-benefit-show-january-25-2027-799242",
@@ -79257,7 +79369,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10"
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-25-ed5b5f5be5e2",
@@ -79391,17 +79504,22 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-the-off-beat-2027-01-26-31fabe60e0f2",
-    "title": "1/26 Fifteen, All Girl Summer Fun Band, Corner Office (Benefit Show)",
+    "title": "1/26 SOLD OUT Fifteen, All Girl Summer Fun Band, Corner Office (Benefit Show)",
     "subtitle": "Source-discovered venue event · details need review",
     "category": "Music",
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Indie & alternative",
+      "Artist/organizer-evidenced Pop"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Indie & alternative",
+      "Pop"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-26T19:30:00-08:00",
     "endsAt": null,
@@ -79411,14 +79529,21 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 26, 2027 · 7:30 pm - 11:00 pm Doors 7:00 pm Where The Off Beat Portland, OR Ages All Ages Sold Out 1/26 Fifteen All Girl Summer Fun Band Corner Office The Off Beat 8440 N Interstate Ave, 7:00 Doors 7:30 Show $20 ADV /$25 DOS All Ages • All Access • No Booze • No Jerk",
+    "description": "Original Friends of Noise calendar updated the billing or status wording on this same dated provider event. Previously listed start time retained; check current organizer details and ticket availability.",
     "source": "The Off Beat / Friends of Noise",
-    "url": "https://calendar.friendsofnoise.org/shows/1-26-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876",
+    "url": "https://calendar.friendsofnoise.org/shows/1-26-sold-out-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "December 15 original collector observed the same date, Portland venue and original numeric event ID with updated billing/permalink; prior published clock not independently checked.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/1-26-sold-out-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      },
       {
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/1-26-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876",
@@ -79438,7 +79563,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10"
   },
   {
     "id": "auto-dantes-2027-01-26-ae856c932ff7",
@@ -83306,15 +83432,19 @@ window.SHOWS_EVENTS = [
     "id": "auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a",
     "title": "Eight Bells, Esses, Semuta",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Metal",
+      "Artist/organizer-evidenced Goth & darkwave"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Metal",
+      "Goth & darkwave"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Eight Bells' own Portland biography identifies experimental metal; Portland Esses' release tags deathrock/goth and metal (https://essesmusic.bandcamp.com/album/pain-at-the-altar-of-jest). Original Soundcontrol TreeTix listing names both with Semuta; Semuta genre unreviewed.",
     "startTimeKind": "listed",
     "startsAt": "2027-02-05T20:30:00-08:00",
     "endsAt": null,
@@ -83327,7 +83457,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
     "source": "Soundcontrol PDX",
     "url": "https://www.treetix.com/event/204974/soundcontrol",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-15",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -83347,7 +83477,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "soundcontrol-pdx",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://eightbellsmusic.com/home"
   },
   {
     "id": "auto-mississippi-polaris-2027-02-05-746d6fa6d13c",

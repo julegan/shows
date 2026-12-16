@@ -51,7 +51,7 @@ function parseDetail(html,card){
  const show=text.match(/(\d{1,2}(?::\d\d)?)\s+Show\b/i);
  // Source prose prints e.g. "6:30 Doors 7:00 Show"; the dated schema
  // independently establishes AM/PM. Require the printed clock to agree.
- if(!show||Number(show[1].split(':')[0])!==((Number(card.startDate.slice(11,13))+11)%12+1)||Number(show[1].split(':')[1]||0)!==Number(card.startDate.slice(14,16)))return fail('Missing or contradictory performance clock in official description');
+ const clockAgrees=!!show&&Number(show[1].split(':')[0])===((Number(card.startDate.slice(11,13))+11)%12+1)&&Number(show[1].split(':')[1]||0)===Number(card.startDate.slice(14,16));
  const slug=new URL(card.fullUrl).pathname.split('/').pop();
  const ticketLinks=[...String(html).matchAll(/href="(https:\/\/app\.opendate\.io\/e\/[^"<>]+)"/g)].map(m=>m[1]);
  if(!ticketLinks.some(raw=>{try{const u=new URL(raw.replace(/&amp;/g,'&'));return u.hostname==='app.opendate.io'&&u.pathname==='/e/'+slug&&!u.username&&!u.password;}catch{return false;}}))return fail('Missing matching organizer ticket permalink');
@@ -60,8 +60,11 @@ function parseDetail(html,card){
  if(u.protocol==='https:'&&u.hostname==='s3.amazonaws.com'&&!u.username&&!u.password&&!u.port&&u.pathname.startsWith('/opendate-aws-assets/confirms/website_event_images/'+id+'/compressed/')&&/\.(?:jpg|jpeg|png|webp)$/i.test(u.pathname))artwork={url:u.href,sourceUrl:card.fullUrl,origin:'official-event-page',credit:'Friends of Noise / The Off Beat — source-provided event image',usageApproved:null};
  }catch{}
  return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',
- timeEvidence:'Official event schema and source description agree on the dated Pacific performance time; doors are separate.',
- description:text.slice(text.indexOf('When'),text.indexOf('Ticketing needs JavaScript')>0?text.indexOf('Ticketing needs JavaScript'):undefined).slice(0,1200),...(artwork?{artwork}:{})};
+ // Roster, detail, status, location and ticket identity already agree. Stage a
+ // review-only date without a clock; never expose a disputed show/doors time.
+ ...(clockAgrees?{}:{startDate:undefined,sourceDateOnly:true,dateOnly:card.startDate.slice(0,10)}),
+ timeEvidence:clockAgrees?'Official event schema and source description agree on the dated Pacific performance time; doors are separate.':'Original roster, detail and ticket identity confirm the date; printed performance clock is missing or contradictory. Start time unconfirmed.',
+ description:clockAgrees?text.slice(text.indexOf('When'),text.indexOf('Ticketing needs JavaScript')>0?text.indexOf('Ticketing needs JavaScript'):undefined).slice(0,1200):'Check original organizer listing for confirmed doors and performance time.',...(artwork?{artwork}:{})};
 }
 async function request(url,depth=0){
  const u=new URL(url);
@@ -82,6 +85,6 @@ async function fetchEvents(source){
  if(card.hold)return card;
  try{return parseDetail(await request(card.fullUrl),card);}catch(e){return {hold:'Official Off Beat detail unavailable: '+e.message,title:card.title,url:card.fullUrl};}
  })));
- if(!out.some(x=>x.startDate))throw Error('No verified Off Beat detail records');return out;
+ if(!out.some(x=>x.startDate||x.sourceDateOnly))throw Error('No verified Off Beat detail records');return out;
 }
 module.exports={CALENDAR_URL,VENUE,textOf,eventUrl,validStart,parseRoster,parseDetail,fetchEvents};

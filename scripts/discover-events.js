@@ -43,7 +43,7 @@ const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
 const {errorCode}=require("./source-diagnostics");
-const {detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
+const {offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
 const root=path.resolve(__dirname,"..");
@@ -140,7 +140,7 @@ function extract(item,src,now){
  if(!title||!url)return {hold:"Missing title or primary event permalink",title};
  // Every dated venue event is eligible; classify rather than discard unrelated categories.
  const stamp=item.startDate??item.startTime??item.start;
- const dateOnly=["black-water-ics","kenton-official-html","nova-official-schema","45east-redcube-original","starday-google-html","realm-calendar","occ-calendar"].includes(src.adapter)&&item.sourceDateOnly===true&&/^\d{4}-\d{2}-\d{2}$/.test(item.dateOnly||"");
+ const dateOnly=["black-water-ics","kenton-official-html","nova-official-schema","45east-redcube-original","starday-google-html","realm-calendar","occ-calendar","offbeat-official-html"].includes(src.adapter)&&item.sourceDateOnly===true&&/^\d{4}-\d{2}-\d{2}$/.test(item.dateOnly||"");
  if(stamp==null&&!dateOnly)return {hold:item.dateOnly?"Verified date "+item.dateOnly+" but no performance start or doors time"+(item.detailHold?"; "+item.detailHold:""):"Event time missing",title,url,date:item.dateOnly,venue:item.venue||src.venue};
  let start;
  if(dateOnly){
@@ -244,7 +244,7 @@ function reconcile(existing,records){
    if(sourceId==="roseland")valid=host==="roselandpdx.com"&&/^\/event\/[^/]+\/roseland-theater\/portland-oregon\/?$/i.test(p)&&event.venue==="Roseland Theater";
    if(sourceId==="hawthorne-theatre")valid=host==="hawthornetheatre.com"&&/^\/event\/[^/]+\/hawthorne-theatre\/portland-oregon\/?$/i.test(p)&&event.venue==="Hawthorne Theatre";
    if(sourceId==="the-1905")valid=host==="the1905.turntabletickets.com"&&/^\/shows\/[1-9]\d{2,8}\/20\d\d-\d\d-\d\d$/.test(p)&&event.venue==="The 1905"&&/^\d+$/.test(String(event.sourcePerformanceId||""));
-   if(sourceId==="atlantis-lounge")valid=host==="mississippipizza.com"&&/^\/event\/[a-z0-9][a-z0-9-]{1,180}\/?$/i.test(p)&&event.venue==="Mississippi Pizza / Atlantis Lounge";
+   if(sourceId==="atlantis-lounge")valid=!!atlantis.eventUrl(u.href)&&event.venue==="Mississippi Pizza / Atlantis Lounge";
     if(sourceId==="jack-london-revue")valid=host==="jacklondonrevue.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]{1,180}\/?$/i.test(p)&&event.venue==="Jack London Revue";
    if(sourceId==="alberta-rose-theatre")valid=event.venue==="Alberta Rose Theatre"&&((host==="albertarosetheatre.com"&&/^\/event\/[a-z0-9][a-z0-9-]{1,220}\/alberta-rose-theatre\/portland-oregon\/?$/i.test(p))||(host==="etix.com"&&/^\/ticket\/p\/\d{5,12}\/[a-z0-9-]+-portland-alberta-rose-theatre\/?$/i.test(p)));
    if(sourceId==="alberta-street-pub")valid=host==="albertastreetpub.com"&&/^\/music\/20\d\d\/(?:[1-9]|1[0-2])\/(?:[1-9]|[12]\d|3[01])\/[a-z0-9][a-z0-9-]{1,220}\/?$/i.test(p)&&event.venue==="Alberta Street Pub";
@@ -294,6 +294,17 @@ function reconcile(existing,records){
   if(!x.event){(x.hold?held:skipped).push(x);continue;}
   const e=x.event,day=e.startsAt.slice(0,10),source=e.discovery?.sourceId;
   const identity=eventIdentity(e,source);
+  const offbeatId=offbeatIdentity(e);
+  if(offbeatId){
+   const previous=[...existing,...accepted].filter(v=>offbeatIdentity(v)===offbeatId);
+   if(previous.length){
+    const same=previous.length===1&&offbeatOccurrence(previous[0])===offbeatOccurrence(e);
+    if(same&&previous[0].title===e.title&&previous[0].url===e.url){
+     skipped.push({sourceId:source,skip:"Already present (same original Off Beat event)",title:e.title,url:e.url});continue;
+    }
+    held.push({sourceId:source,hold:same?"Original Off Beat provider ID matches published occurrence; billing/permalink changed; review existing listing":"Off Beat provider ID reused or date/room differs; review identity",title:e.title,url:e.url,date:day,venue:e.venue});continue;
+   }
+  }
   // A reworded lineup at the SAME original event URL is an existing bill,
   // rather than a mystery duplicate that stalls review on every refresh.
   if(identity&&[...existing,...accepted].some(v=>sameDay(v,e)&&eventIdentity(v,source)===identity)){

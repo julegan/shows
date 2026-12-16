@@ -55,3 +55,27 @@ v=validatePublished(week,[{event:{...bleak,startsAt:"2026-12-13T18:30:00-08:00"}
 assert.equal(v.counts.changed,1);assert.equal(v.urgent.length,1);
 v=validatePublished(week,[],[],{today:"2026-12-09"});assert.equal(v.counts["not-covered"],2);
 console.log("PASS — every upcoming occurrence gets a disposition; next-seven-day missing and source failures are explicit.");
+
+const oldBill={...bleak,id:"perennial",title:"1/12 Perennial",url:"https://calendar.friendsofnoise.org/shows/1-12-perennial-january-12-2027-758117",startsAt:"2027-01-12T19:00:00-08:00",startTimeKind:"listed"};
+const updated={...oldBill,id:"new-slug",title:"1/12 Perennial, The Mistons, She-pocalypse",url:"https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117"};
+const checkOptions={today:"2026-12-15"};
+const checkRun=[{id:"the-off-beat",status:"checked"}];
+const change=detectPublishedChanges([oldBill],observed(updated),checkOptions);
+assert.equal(change.changes.length,1);
+assert.equal(change.changes[0].kind,"Billing / permalink changed");
+assert.equal(change.changes[0].url,updated.url);
+assert.equal(validatePublished([oldBill],observed(updated),checkRun,checkOptions).counts.changed,1);
+assert.equal(detectPublishedChanges([oldBill],observed({...updated,venue:"Other room"}),checkOptions).changes.length,0);
+assert.equal(detectPublishedChanges([oldBill],observed({...updated,startsAt:"2027-01-13T19:00:00-08:00"}),checkOptions).changes.length,0);
+assert.equal(detectPublishedChanges([oldBill],observed({...updated,url:updated.url.replace("calendar.friendsofnoise.org","other.example")}),checkOptions).changes.length,0);
+assert.equal(detectPublishedChanges([oldBill],observed({...updated,discovery:{sourceId:"other-source"}}),checkOptions).changes.length,0);
+assert.equal(detectPublishedChanges([oldBill],[{event:updated},{event:updated}],checkOptions).ambiguous.length,1);
+assert.equal(validatePublished([oldBill],[{event:updated},{event:updated}],checkRun,checkOptions).counts.ambiguous,1);
+assert.equal(detectPublishedChanges([oldBill],observed(oldBill),checkOptions).changes.length,0);
+console.log("PASS — Off Beat renamed billing retains occurrence identity; duplicate, foreign, moved or mismatched source IDs are not inferred as updates.");
+
+const conflict={...oldBill,startTimeKind:"date-only",startsAt:"2027-01-12T00:00:00-08:00"};
+assert.equal(detectPublishedChanges([oldBill],observed(conflict),checkOptions).changes[0].kind,"Performance clock unconfirmed");
+assert.equal(validatePublished([oldBill],observed(conflict),checkRun,checkOptions).counts.held,1);
+assert.equal(detectPublishedChanges([conflict],observed(conflict),checkOptions).changes.length,0);
+assert.match(detectPublishedChanges([oldBill],observed({...updated,startTimeKind:conflict.startTimeKind,startsAt:conflict.startsAt}),checkOptions).changes[0].detail,/clock unconfirmed/);

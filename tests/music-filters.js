@@ -270,3 +270,37 @@ el("clearFilters").click();
 assert.equal(el("eventType").value,"");
 
 console.log("PASS — music and event-type filters, dates, Places, free/saved, exclusions and exports.");
+
+ // December 15 review: exact venue/date/title/source binding, including an
+ // independently verified date-only listing and two distinct same-date sets.
+ const reviewIds=[
+  "auto-holocene-2026-12-15-d32ebc8c623a",
+  "auto-star-theater-2026-12-18-49b1a4c8cb0d",
+  "auto-the-1905-2026-12-19-047d5065ca51",
+  "auto-the-1905-2026-12-19-9a54e89f200c",
+  "auto-the-off-beat-2026-12-19-31c5b51ea705",
+  "auto-the-off-beat-2026-12-21-064fe0f81f04",
+  "auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a",
+  "auto-the-off-beat-2027-01-12-2aaa80e79f3a",
+  "auto-the-off-beat-2027-01-25-9525ae173c54",
+  "auto-the-off-beat-2027-01-26-31fabe60e0f2"
+];
+ for(const id of reviewIds){
+  const raw=events.find(e=>e.id===id);assert(raw,"Reviewed occurrence remains present: "+id);
+  const reviewed=context.window.SHOWS_TAGS.apply({...raw,musicStyles:[],eventTypes:[]});
+  assert(reviewed.tagReview,"Exact reviewed evidence present: "+id);
+  const changed=context.window.SHOWS_TAGS.apply({...raw,venue:"Different venue",musicStyles:[],eventTypes:[]});
+  assert(!changed.tagReview,"Evidence cannot transfer to another room: "+id);
+ }
+ const missingShow=eById.get("auto-the-off-beat-2026-12-18-313a4740b464");
+ assert(missingShow&&missingShow.startTimeKind==="date-only"&&missingShow.startsAt==="2026-12-18T00:00:00-08:00");
+ assert(missingShow.musicStyles.includes("Indie & alternative"));
+ const gothmas=eById.get("auto-holocene-2026-12-20-c93e88590fa5");
+ assert.equal(gothmas.startTimeKind,"doors");assert.equal(gothmas.startsAt,"2026-12-20T18:00:00-08:00");
+ const revisedPerennial=eById.get("auto-the-off-beat-2027-01-12-2aaa80e79f3a");
+ assert(revisedPerennial.title.includes("The Mistons")&&revisedPerennial.musicStyles.includes("Punk"));
+ assert.equal(events.filter(e=>e.url.endsWith("-758117")).length,1);
+ assert.equal(events.filter(e=>e.url.endsWith("-805744")).length,1);
+ assert.equal(events.filter(e=>e.url.endsWith("-799242")).length,1);
+ assert.equal(events.filter(e=>e.url.endsWith("-796876")).length,1);
+ console.log("PASS — December 15 reviewed genre evidence, distinct jazz sets, date-only recovery, doors label and unchanged source occurrence IDs");

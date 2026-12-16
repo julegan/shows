@@ -13,6 +13,22 @@ const normalizeUrl=(value)=>{
 };
 const field=record=>record?.event||record;
 const idOf=record=>field(record)?.discovery?.sourceId||record?.sourceId||null;
+// Opendate keeps the numeric event ID when an organizer edits the billing slug.
+ // Require the original Friends of Noise adapter, HTTPS event permalink, same
+ // Portland occurrence date and exact room. Never use an ID from another host.
+function offbeatIdentity(record){
+ const e=field(record);
+ if(idOf(record)!=="the-off-beat")return null;
+ try{
+  const u=new URL(e?.url);
+  if(u.origin!=="https://calendar.friendsofnoise.org"||u.username||u.password||u.search||u.hash)return null;
+  return u.pathname.match(/^\/shows\/[a-z0-9-]+-(20\d{2})-(\d{5,12})\/?$/)?.[2]||null;
+ }catch(_){return null;}
+}
+function offbeatOccurrence(record){
+ const e=field(record),id=offbeatIdentity(record),date=e?.startsAt?.slice(0,10);
+ return id&&date&&e.venue?JSON.stringify([id,date,e.venue]):null;
+}
 const nowDate=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 function uniqueMatches(items,get){
  const counts=new Map();
@@ -48,6 +64,8 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
    change={kind:"Venue changed",detail:previous.venue+" → "+entry.venue};
   }else if(found.event&&oldDate&&newDate&&oldDate!==newDate){
    change={kind:"Date changed",detail:oldDate+" → "+newDate};
+  }else if(found.event&&sourceId==="the-off-beat"&&oldDate===newDate&&previous.startTimeKind!=="date-only"&&entry.startTimeKind==="date-only"){
+   change={kind:"Performance clock unconfirmed",detail:"Source date still matches; original performance clock is missing or contradictory. Review existing time."};
   }else if(found.event&&oldDate===newDate&&previous.startsAt!==entry.startsAt&&
    ((previous.startTimeKind==="listed"&&entry.startTimeKind==="listed")||
     (previous.startTimeKind==="show"&&entry.discovery?.verifiedOriginalShowTime===true))){
@@ -56,12 +74,26 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
   }
   if(change)changes.push({sourceId,venue:previous.venue,title:previous.title,url,kind:change.kind,detail:change.detail,approvedStartsAt:previous.startsAt,observedStartsAt:entry.startsAt||null});
  }
+ // Renamed Off Beat permalinks are not fresh shows. Report, do not edit.
+ const oldOffbeat=uniqueMatches(approved.filter(e=>e.startsAt?.slice(0,10)>=today),offbeatOccurrence);
+ const newOffbeat=uniqueMatches(observations,offbeatOccurrence);
+ for(const [key,previous] of oldOffbeat){
+  const incoming=newOffbeat.get(key);
+  if(!incoming)continue;
+  if(previous.length!==1||incoming.length!==1){
+   ambiguous.push({url:previous[0].url,reason:"Reused Off Beat provider occurrence ID"});continue;
+  }
+  const a=previous[0],b=field(incoming[0]);
+  if(!incoming[0].event||a.title===b.title&&a.url===b.url)continue;
+  changes.push({sourceId:"the-off-beat",venue:a.venue,title:a.title,url:b.url,kind:"Billing / permalink changed",
+   detail:a.title+" → "+b.title+(a.url!==b.url?" (original event ID retained; updated permalink)":"")+(b.startTimeKind==="date-only"&&a.startTimeKind!=="date-only"?"; performance clock unconfirmed":""),approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
+ }
  return {changes,ambiguous};
 }
 function renderChangeReview(review){
  const items=review?.changes||[],ambiguous=review?.ambiguous||[];
  const lines=["## Changes to previously published events (review only)","",
-  "Compared only **uniquely matched event-specific primary URLs** found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**","",
+  "Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**","",
   "**Potential changes: "+items.length+"** · Ambiguous matching source URLs: "+ambiguous.length+".",""];
  if(items.length){
   lines.push("| Change | Venue and event | Approved → observed | Official event evidence |","| --- | --- | --- | --- |");
@@ -81,23 +113,30 @@ function validatePublished(approved,observations,sourceRuns,{today=nowDate()}={}
  const key=e=>[e.venue,e.title,e.startsAt?.slice(0,10)].map(v=>String(v||"").trim().toLowerCase()).join("|");
  const byId=uniqueMatches(observations,x=>field(x)?.id);
  const byUrl=uniqueMatches(observations,x=>normalizeUrl(field(x)?.url));
+ const byOffbeat=uniqueMatches(observations,offbeatOccurrence);
  const byBill=uniqueMatches(observations,x=>field(x)?.title&&field(x)?.venue&&field(x)?.startsAt?key(field(x)):null);
  const upcoming=approved.filter(e=>e.startsAt?.slice(0,10)>=today);
  const approvedUrls=uniqueMatches(upcoming,e=>normalizeUrl(e.url));
+ const approvedOffbeat=uniqueMatches(upcoming,offbeatOccurrence);
  const rows=upcoming.map(e=>{
   const sourceId=e.discovery?.sourceId||null;
   const url=normalizeUrl(e.url);
   const sameSource=xs=>(xs||[]).filter(x=>!sourceId||idOf(x)===sourceId);
   let matches=sameSource(byId.get(e.id));
   if(!matches.length&&url&&approvedUrls.get(url)?.length===1)matches=sameSource(byUrl.get(url));
+  const offbeatKey=offbeatOccurrence(e);
+  if(!matches.length&&offbeatKey&&approvedOffbeat.get(offbeatKey)?.length===1)matches=sameSource(byOffbeat.get(offbeatKey));
   if(!matches.length)matches=sameSource(byBill.get(key(e)));
   const run=sourceStatus.get(sourceId)||"not-run";
   let status,reason;
-  if(matches.length>1){status="ambiguous";reason="Multiple matching source observations";}
+  if(offbeatKey&&((approvedOffbeat.get(offbeatKey)?.length||0)>1||(byOffbeat.get(offbeatKey)?.length||0)>1)){status="ambiguous";reason="Reused Off Beat provider occurrence ID";}
+  else if(matches.length>1){status="ambiguous";reason="Multiple matching source observations";}
   else if(matches.length===1){
    const m=matches[0],v=field(m);
    if(m.hold||m.skip){status="held";reason=String(m.hold||m.skip);}
    else if(v.venue!==e.venue||v.startsAt?.slice(0,10)!==e.startsAt.slice(0,10)){status="changed";reason="Venue or date differs from published occurrence";}
+   else if(offbeatKey&&offbeatOccurrence(m)===offbeatKey&&e.startTimeKind!=="date-only"&&v.startTimeKind==="date-only"){status="held";reason="Original Off Beat date remains verified; published performance clock is now unconfirmed";}
+   else if(offbeatKey&&offbeatOccurrence(m)===offbeatKey&&(v.title!==e.title||v.url!==e.url)){status="changed";reason="Original Off Beat provider occurrence billing or permalink differs";}
    else if(v.startTimeKind===e.startTimeKind&&v.startsAt!==e.startsAt){status="changed";reason="Same-labeled clock differs from published occurrence";}
    else {status="observed";reason="Matching source occurrence seen; other fields not independently verified";}
   }else if(run==="checked"){status="missing";reason="Source returned listings but this occurrence was not matched";}
@@ -117,4 +156,4 @@ function renderValidation(review){
   "| Date | Event | Source result | Reason | Original link |","| --- | --- | --- | --- | --- |",
   ...rows.map(r=>"| "+[r.date,r.title+" — "+r.venue,r.status,r.reason,r.url].map(cell).join(" | ")+" |")].join("\n")+"\n";
 }
-module.exports={normalizeUrl,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation};
+module.exports={offbeatIdentity,offbeatOccurrence,normalizeUrl,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation};
