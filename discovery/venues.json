@@ -56,13 +56,13 @@
       "id": "coffin-club",
       "name": "The Coffin Club",
       "tier": "core",
-      "ingestionStatus": "adapter-needed",
+      "ingestionStatus": "active-adapter",
       "calendarUrl": "https://thecoffinclubpdx.com/",
       "aliases": [
         "Coffin Club",
         "The Coffin"
       ],
-      "notes": "Official site embeds VenuePilot events (public account reference verified). Connector is written and tested against synthetic official API responses; awaits vendor-issued application ID for authorized live read and activation.",
+      "notes": "Official VenuePilot account 3434 passed a live read-only check. Daily importer stages corroborated public listings for editorial review; feed coverage may be partial.",
       "editorialPreference": "preferred"
     },
     {

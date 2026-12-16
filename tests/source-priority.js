@@ -34,11 +34,16 @@ assert.equal(byId["no-fun"].priority,"secondary");
 assert.equal(byId["no-fun"].status,"paused-secondary","No Fun must not dominate scheduled discovery");
 assert.equal(byVenue["no-fun"].tier,"expansion","No Fun is secondary, not a top core source");
 const enabled=sources.filter(s=>s.status==="pilot-enabled");
-assert.deepEqual(enabled.map(s=>s.id),["black-water","high-water","soundcontrol-pdx","twilight","star-theater","dantes","roseland","wonder-ballroom","hawthorne-theatre","crystal-ballroom","revolution-hall","turn-turn-turn","kenton-club","mississippi-polaris","holocene","starday-tavern","the-off-beat","aladdin-theater","mission-theater","nova-pdx","lolas-room","showdown","45-east","doug-fir","mammoth-nw","the-1905","jack-london-revue","alberta-street-pub","alberta-rose-theatre","a-beat-happening","atlantis-lounge","realm-pdx","oregon-convention-center","sos-booking"]);
-assert(enabled.every(s=>["black-water-ics","treetix-public-json","promoter-list-html","twilight-html","star-theater-html","hosted-venue-html","dantes-live-html","wonder-ballroom-html","revolution-events-html","crystal-official-html","mississippi-polaris-html","holocene-event-html","starday-google-html","kenton-official-html","turnturnturn-opendate","offbeat-official-html","aladdin-official-html","mission-official-html","nova-official-schema","lolas-mcmenamins-html","showdown-original-html","45east-redcube-original","mammoth-original-promoter","turntable-1905-ssr","alberta-squarespace-json","jack-london-original-html","alberta-rose-original-html","doug-fir-original-html","a-beat-happening-squarespace","atlantis-original-html","realm-calendar","occ-calendar","sos-booking-calendar"].includes(s.adapter)),"Never run unverified adapters");
-for(const id of ["coffin-club","high-limit"]){
-  assert.equal(byId[id].status,"adapter-needed",id+" is research/implementation work, not a working importer");
-}
+assert.deepEqual(enabled.map(s=>s.id),["black-water","high-water","soundcontrol-pdx","twilight","coffin-club","star-theater","dantes","roseland","wonder-ballroom","hawthorne-theatre","crystal-ballroom","revolution-hall","turn-turn-turn","kenton-club","mississippi-polaris","holocene","starday-tavern","the-off-beat","aladdin-theater","mission-theater","nova-pdx","lolas-room","showdown","45-east","doug-fir","mammoth-nw","the-1905","jack-london-revue","alberta-street-pub","alberta-rose-theatre","a-beat-happening","atlantis-lounge","realm-pdx","oregon-convention-center","sos-booking"]);
+assert(enabled.every(s=>["venuepilot-public-api","black-water-ics","treetix-public-json","promoter-list-html","twilight-html","star-theater-html","hosted-venue-html","dantes-live-html","wonder-ballroom-html","revolution-events-html","crystal-official-html","mississippi-polaris-html","holocene-event-html","starday-google-html","kenton-official-html","turnturnturn-opendate","offbeat-official-html","aladdin-official-html","mission-official-html","nova-official-schema","lolas-mcmenamins-html","showdown-original-html","45east-redcube-original","mammoth-original-promoter","turntable-1905-ssr","alberta-squarespace-json","jack-london-original-html","alberta-rose-original-html","doug-fir-original-html","a-beat-happening-squarespace","atlantis-original-html","realm-calendar","occ-calendar","sos-booking-calendar"].includes(s.adapter)),"Never run unverified adapters");
+assert.equal(byId["high-limit"].status,"adapter-needed","High Limit is research/implementation work, not a working importer");
+assert.equal(byId["coffin-club"].status,"pilot-enabled");
+assert.equal(byId["coffin-club"].adapter,"venuepilot-public-api");
+assert.equal(byId["coffin-club"].officialAccountId,3434,"Coffin Club intake is venue-scoped");
+assert.match(byId["coffin-club"].enabledReason,/49708440700/,"Activation must cite the live read-only probe");
+assert.equal(byVenue["coffin-club"].ingestionStatus,"active-adapter");
+assert(!require("../discovery/trusted-sources.json").sources.some(s=>s.id==="coffin-club"),
+ "Coffin Club can propose listings but never enter the auto-publication lane");
 const {reportPriorityCoverage}=require("../scripts/report-priority-coverage");
 const {audit}=require("../scripts/audit-venue-coverage");
 const summary=reportPriorityCoverage(audit("2026-10-21"));
