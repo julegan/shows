@@ -475,12 +475,25 @@ html {
 }
 .sheet-player {
   width: min(100%, 400px);
+  aspect-ratio: 400 / 120;
+  position: relative;
+  overflow: hidden;
+  overflow: clip;
 }
+/* Preserve the native 400 × 120 horizontal artwork + controls layout.
+   Scale the complete embed down only when the available space is narrower. */
 .sheet-player iframe {
   display: block;
-  width: 100%;
-  /* Bandcamp's native compact horizontal player keeps the cover thumbnail
-     at narrow widths, unlike its large horizontal layout below 400px. */
-  height: 42px;
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 400px;
+  height: 120px;
+  max-width: none;
   border: 0;
+  transform: scale(var(--bandcamp-player-scale, 1));
+  transform-origin: top left;
+}
+.sheet-player:focus-within {
+  outline: 3px solid var(--sheet-ink);
+  outline-offset: 2px;
 }

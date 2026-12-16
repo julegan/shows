@@ -21,7 +21,23 @@ test('featured artist embeds load on request and unload on switch and close', as
   const playerRequests = [];
   await page.route('https://bandcamp.com/EmbeddedPlayer/**', async route => {
     playerRequests.push(route.request().url());
-    await route.fulfill({contentType: 'text/html', body: '<button>Play preview</button>'});
+    // Simulate the provider's width-dependent cover visibility; this is not
+    // a live provider-rendering test. A genuinely narrow iframe hides the art.
+    await route.fulfill({contentType: 'text/html', body: `<!doctype html>
+      <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        main { display: flex; height: 120px; }
+        [role="img"] { flex: 0 0 120px; background: #8e8575; }
+        section { flex: 1; padding: 8px; display: grid; align-content: space-between; }
+        @media (max-width: 399px) { [role="img"] { display: none; } }
+      </style>
+      <main><div role="img" aria-label="Album cover"></div>
+        <section><div>Release title</div>
+          <div><button>Play preview</button> <button>Previous track</button> <button>Next track</button></div>
+          <input type="range" aria-label="Seek">
+        </section>
+      </main>`});
   });
   await page.route('https://**/*', route => {
     if (route.request().url().startsWith('https://bandcamp.com/EmbeddedPlayer/')) return route.fallback();
@@ -45,14 +61,38 @@ test('featured artist embeds load on request and unload on switch and close', as
   await expect(frame).toHaveAttribute('title', /Spirit Possession/);
   await expect(lineup.getByRole('button', {name: 'Close player for Spirit Possession'})).toBeFocused();
   await expect(lineup.frameLocator('iframe').getByRole('button', {name: 'Play preview'})).toBeVisible();
-  await expect(frame).toHaveAttribute('src', /size=small\/tracklist=false\/artwork=small\/$/);
+  await expect(frame).toHaveAttribute('src', /size=large\/tracklist=false\/artwork=small\/$/);
+  const mount = lineup.locator('.sheet-player:not([hidden])');
+  const provider = lineup.frameLocator('iframe');
+  const cover = provider.getByRole('img', {name:'Album cover'});
   for (const width of [320, 390, 430, 1024, 390]) {
     await page.setViewportSize({width, height: 844});
+    // ResizeObserver runs after layout. Check the whole frame fits its mount.
+    await expect.poll(async () => {
+      const [box, slot] = await Promise.all([frame.boundingBox(), mount.boundingBox()]);
+      return Math.max(Math.abs(box.width-slot.width), Math.abs(box.height-slot.height));
+    }).toBeLessThan(0.75);
     const box = await frame.boundingBox();
     expect(box.x).toBeGreaterThanOrEqual(0);
-    expect(box.x + box.width).toBeLessThanOrEqual(width);
-    expect(box.width).toBeGreaterThanOrEqual(170); // Bandcamp's compact minimum width
-    expect(box.height).toBeCloseTo(42, 0);
+    expect(box.x + box.width).toBeLessThanOrEqual(width + 0.75);
+    expect(box.height).toBeCloseTo(box.width * 120 / 400, 0);
+    expect(await frame.evaluate(node => [node.offsetWidth, node.offsetHeight])).toEqual([400, 120]);
+    await expect(cover).toBeVisible();
+    const artwork = await cover.boundingBox();
+    expect(artwork.width).toBeCloseTo(artwork.height, 0);
+    expect(artwork.width).toBeCloseTo(box.width * 120 / 400, 0);
+    // Check all the full-layout controls, including the last one on the right,
+    // remain inside the visible transformed iframe rather than being clipped.
+    for (const control of [provider.getByRole('button', {name:'Play preview'}),
+      provider.getByRole('button', {name:'Previous track'}), provider.getByRole('button', {name:'Next track'}),
+      provider.getByRole('slider', {name:'Seek'})]) {
+      await expect(control).toBeVisible();
+      const c = await control.boundingBox();
+      expect(c.x).toBeGreaterThanOrEqual(box.x - 0.75);
+      expect(c.y).toBeGreaterThanOrEqual(box.y - 0.75);
+      expect(c.x+c.width).toBeLessThanOrEqual(box.x+box.width+0.75);
+      expect(c.y+c.height).toBeLessThanOrEqual(box.y+box.height+0.75);
+    }
   }
   expect(playerRequests).toHaveLength(1);
 

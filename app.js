@@ -547,12 +547,30 @@
     return '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+" "+externalArrow+"</a>";
   }
   let activePlayer = null;
+  // Bandcamp's full horizontal embed hides the cover below 400px internally.
+  // Keep that viewport intact and fit the whole iframe, not its contents.
+  function fitBandcampPlayer(mount) {
+    const fit = () => {
+      const width = mount.getBoundingClientRect().width;
+      if (width > 0) mount.style.setProperty("--bandcamp-player-scale", Math.min(1, width / 400));
+    };
+    fit();
+    if (window.ResizeObserver) {
+      const observer = new ResizeObserver(fit);
+      observer.observe(mount);
+      return () => observer.disconnect();
+    }
+    window.addEventListener("resize", fit);
+    return () => window.removeEventListener("resize", fit);
+  }
   function unloadPlayer() {
     if (!activePlayer) return;
-    const {button, player, mount} = activePlayer;
+    const {button, player, mount, stopFitting} = activePlayer;
     activePlayer = null;
+    stopFitting();
     player.remove();
     mount.hidden = true;
+    mount.style.removeProperty("--bandcamp-player-scale");
     button.setAttribute("aria-expanded", "false");
     button.textContent = "Load player";
     button.setAttribute("aria-label", "Load player for " + button.dataset.artistName);
@@ -604,16 +622,16 @@
         player.title = "Bandcamp player for " + act.name + " — " + act.release;
         player.referrerPolicy = "no-referrer";
         player.src = "https://bandcamp.com/EmbeddedPlayer/v=2/album=" + act.albumId +
-          "/size=small/tracklist=false/artwork=small/";
+          "/size=large/tracklist=false/artwork=small/";
         player.addEventListener("error", () => {
           if (activePlayer?.player !== player) return;
           unloadPlayer();
           status.textContent = "Player unavailable. Use the Bandcamp link.";
           trackArtist("shows_music_error", act);
         });
-        activePlayer = {button, player, mount};
-        mount.append(player);
         mount.hidden = false;
+        activePlayer = {button, player, mount, stopFitting: fitBandcampPlayer(mount)};
+        mount.append(player);
         button.setAttribute("aria-expanded", "true");
         button.textContent = "Close player";
         button.setAttribute("aria-label", "Close player for " + act.name);
