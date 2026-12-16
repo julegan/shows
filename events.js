@@ -324,7 +324,7 @@ window.SHOWS_DATASET = {
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 723
+  "musicOccurrences": 724
 };
 window.SHOWS_EVENTS = [
   {
@@ -60006,7 +60006,9 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation"
+      "Time needs confirmation",
+      "Artist/organizer-evidenced Indie & alternative",
+      "Artist/organizer-evidenced Rock"
     ],
     "musicStyles": [
       "Indie & alternative",
@@ -61197,11 +61199,16 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Funk & disco",
+      "Artist/organizer-evidenced Electronic & dance"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Funk & disco",
+      "Electronic & dance"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "Original Dec 18 venue event page specifies guest vinyl DJ Connie Kway-Lewd and resident LéMix, disco, funk, boogie and house; donations benefit Rose Haven.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-18T21:00:00-08:00",
     "endsAt": null,
@@ -61238,7 +61245,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/twirl-3/"
   },
   {
     "id": "auto-dantes-2026-12-18-dfe206f6fda5",
@@ -61796,11 +61804,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Jazz"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Jazz"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "PDX Jazz's artist showcase bio establishes the Portland jazz keyboardist. Original The 1905 Dec 19 ticket listing explicitly names this artist in two separate shows; other musicians and repertoire remain unknown.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-19T18:30:00-08:00",
     "endsAt": null,
@@ -61839,7 +61850,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-1905",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.pdxjazz.org/charlie-brown-iii"
   },
   {
     "id": "auto-the-off-beat-2026-12-19-31c5b51ea705",
@@ -61849,11 +61861,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Emo"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Emo"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "The Las Vegas artist self-identifies as emo; organizer's Dec 19 ticket detail names Almost November with three supporting artists (https://app.opendate.io/e/12-19-almost-november-jean-wilder-afraid-of-women-and-screenshot-december-19-2026-812249). Adjacent San Francisco venue show Dec 18 corroborates touring identity; support genres remain unknown.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-19T19:00:00-08:00",
     "endsAt": null,
@@ -61890,7 +61905,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://almostnovember.bandcamp.com/"
   },
   {
     "id": "auto-no-fun-2026-12-19-3b12f0ac9099",
@@ -62506,11 +62522,14 @@ window.SHOWS_EVENTS = [
       "Source-listed Music",
       "Time needs confirmation",
       "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Separate same-day source listing; review bill and room",
+      "Artist/organizer-evidenced Jazz"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Jazz"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "PDX Jazz's artist showcase bio establishes the Portland jazz keyboardist. Original The 1905 Dec 19 ticket listing explicitly names this artist in two separate shows; other musicians and repertoire remain unknown.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-19T20:30:00-08:00",
     "endsAt": null,
@@ -62549,7 +62568,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-1905",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.pdxjazz.org/charlie-brown-iii"
   },
   {
     "id": "auto-showdown-2026-12-19-bacddc67d43c",
@@ -64048,11 +64068,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Metal"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Metal"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Sevared Records identifies the Rotting Carcass recording as goregrind; the specialist Metal Archives identifies the Houston act and its Miss March member connection. The original Off Beat bill names both. Other performer genres and current band status are not independently confirmed; do not infer cancellation.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T19:00:00-08:00",
     "endsAt": null,
@@ -64089,7 +64112,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://sevared.bandcamp.com/album/necro-erotic-pie"
   },
   {
     "id": "auto-no-fun-2026-12-21-51bb53eba14d",
@@ -74106,11 +74130,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Punk"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Punk"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Perennial self-identifies as modernist punk and lists its tour; December 15 Friends of Noise original collector identifies Perennial with The Mistons and She-pocalypse. Support styles not reviewed.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-12T19:00:00-08:00",
     "endsAt": null,
@@ -74154,7 +74181,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://perennialtheband.bandcamp.com/"
   },
   {
     "id": "auto-mission-theater-2027-01-12-6ab06d3bf2db",
@@ -79288,11 +79316,16 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Indie & alternative",
+      "Artist/organizer-evidenced Pop"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Indie & alternative",
+      "Pop"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-25T19:30:00-08:00",
     "endsAt": null,
@@ -79336,7 +79369,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10"
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-25-ed5b5f5be5e2",
@@ -79476,11 +79510,16 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Indie & alternative",
+      "Artist/organizer-evidenced Pop"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Indie & alternative",
+      "Pop"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-26T19:30:00-08:00",
     "endsAt": null,
@@ -79524,7 +79563,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10"
   },
   {
     "id": "auto-dantes-2027-01-26-ae856c932ff7",
@@ -83392,15 +83432,19 @@ window.SHOWS_EVENTS = [
     "id": "auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a",
     "title": "Eight Bells, Esses, Semuta",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Artist/organizer-evidenced Metal",
+      "Artist/organizer-evidenced Goth & darkwave"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Metal",
+      "Goth & darkwave"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Eight Bells' own Portland biography identifies experimental metal; Portland Esses' release tags deathrock/goth and metal (https://essesmusic.bandcamp.com/album/pain-at-the-altar-of-jest). Original Soundcontrol TreeTix listing names both with Semuta; Semuta genre unreviewed.",
     "startTimeKind": "listed",
     "startsAt": "2027-02-05T20:30:00-08:00",
     "endsAt": null,
@@ -83413,7 +83457,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
     "source": "Soundcontrol PDX",
     "url": "https://www.treetix.com/event/204974/soundcontrol",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-15",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -83433,7 +83477,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "soundcontrol-pdx",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://eightbellsmusic.com/home"
   },
   {
     "id": "auto-mississippi-polaris-2027-02-05-746d6fa6d13c",
