@@ -101,3 +101,11 @@ assert.match(toEvent({...unticketed,ticketsUrl:"https://example.org/e/invalid"},
  assert.equal(reconcile([{...record.event,sourceEventId:"999"}],[record]).held.length,1);
  console.log("PASS — Coffin Club no-ticket pages, provider IDs, clocks, scope and review staging");
 })().catch(e=>{console.error(e);process.exitCode=1;});
+
+// VenuePilot can mark operational calendar cards public, even though they
+// are not events. Keep closure handling narrow and hold bare holiday greetings.
+assert.match(toEvent({...unticketed,name:"CLOSED for XMAS EVE"}).skip,/closure notice/);
+assert.match(toEvent({...unticketed,name:"HAPPY NEW YEAR!",description:"<p>&nbsp;</p>"}).hold,/Holiday greeting/);
+assert(toEvent({...raw,name:"Closed Casket"}).fullUrl,"Do not suppress a band or bill with Closed in the name");
+assert(toEvent({...raw,name:"HAPPY NEW YEAR!",description:"DJ show, doors at 8"}).fullUrl,
+ "Do not conflate real holiday programming with an empty greeting");
