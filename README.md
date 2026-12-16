@@ -1,6 +1,6 @@
 # SHOWS — local music and independent culture
 
-**Canonical source repository** for [SHOWS](https://julieowens.me/projects/shows/), a music-first, genre-inclusive event calendar. Portland is the first operating region. SHOWS combines automated discovery with evidence-backed classification, reviewed changes and a narrowly authorized trusted-original publication lane.
+**Canonical source repository** for [SHOWS](https://shows.city/), a music-first, genre-inclusive event calendar. Portland is the first operating region. SHOWS combines automated discovery with evidence-backed classification, reviewed changes and a narrowly authorized trusted-original publication lane.
 
 Browse by date (the default), Places or Month; search and filter events; save listings locally and export to a personal calendar. No account is required. Source-listed events are not endorsements or guarantees of availability.
 
@@ -27,11 +27,11 @@ Earlier source reviews ([EVENT-SOURCES.md](EVENT-SOURCES.md), [MUSIC-SOURCES.md]
 
 ## Repository and release model
 
-The public beta is prepared for [shows.city](https://shows.city/). The [live alpha](https://julieowens.me/projects/shows/) remains the production fallback before and during cutover. See the [release checklist](RELEASE-BETA.md) and [release notes](CHANGELOG.md).
+The Portland public beta is live at [shows.city](https://shows.city/). The standalone Worker serves a reviewed build of this repository. Verify the deployed version separately after merging. See the [release checklist](RELEASE-BETA.md) and [release notes](CHANGELOG.md).
 
 
 - This repository owns canonical app code, approved data, source adapters and editorial decisions.
-- [julegan/portfolio](https://github.com/julegan/portfolio) hosts the reviewed public copy in `dist/projects/shows/`. Retain the snapshot as a migration fallback until standalone verification and owner-approved cutover are complete.
+- [julegan/portfolio](https://github.com/julegan/portfolio) retains the legacy snapshot in `dist/projects/shows/`. Retain the snapshot as a migration fallback until standalone verification and owner-approved cutover are complete.
 - `events.js` is the canonical event snapshot. `program.js` and `listing-tags.js` prepare editorial and classification evidence; `app.js`, `index.html` and CSS render the experience. `preview.css` is production CSS despite its name.
 - `discovery/venues.json`, `discovery/sources.json` and `scripts/` define venue identities, source connections and importers.
 - The [daily discovery workflow](.github/workflows/discover.yml) collects records, artwork and reports. The reviewed [trusted-source policy](discovery/trusted-sources.json) permits only qualifying append-only originals; all other event changes and new code/configuration remain review-only.

@@ -213,14 +213,14 @@
     featuredCurrent=shortlist[featuredOffset].id;
     return '<section class="weekly-bill" aria-label="On the bill this week">'+
       '<div class="feature-top"><h2>On the bill this week</h2><span class="feature-counter" aria-live="polite">'+(featuredOffset+1)+' / '+shortlist.length+'</span></div>'+
-      '<div class="feature-deck" tabindex="0" aria-label="Featured shows; swipe or use arrow keys">'+
+      '<div class="feature-deck" role="group" aria-label="Featured shows">'+
       shortlist.map((e,i)=>'<button type="button" class="feature-slide" data-feature-index="'+i+'" data-event="'+esc(e.id)+'">'+
       '<span class="feature-art-wrap"><img class="feature-art" src="'+esc(e.artwork.url)+'" alt="" loading="lazy" decoding="async" referrerpolicy="strict-origin-when-cross-origin"></span>'+
-      '<span class="feature-copy"><span class="feature-genre">'+esc((e.musicStyles||[]).join(" / "))+'</span><strong>'+esc(e.title)+'</strong>'+
+      '<span class="feature-copy"><span class="feature-genre">'+esc((e.musicStyles||[]).join(" / "))+'</span><strong>'+esc(e.title).replaceAll(' / ', '&nbsp;/ ')+'</strong>'+
       '<span class="feature-facts">'+esc(dateShort.format(new Date(e.startsAt)))+' · '+esc(e.venue)+' · '+esc(clock(e))+(e.age?' · '+esc(e.age):'')+'</span>'+
       '<span class="feature-link">Event details →</span></span></button>').join("")+'</div>'+
       (shortlist.length>1?'<div class="feature-controls"><button type="button" data-feature-step="-1" aria-label="Previous featured show">←</button>'+
-      '<span>Swipe or browse featured bills</span><button type="button" data-feature-step="1" aria-label="Next featured show">→</button></div>':'')+'</section>';
+      '<span>Browse featured shows</span><button type="button" data-feature-step="1" aria-label="Next featured show">→</button></div>':'')+'</section>';
   }
   function syncFeaturedDeck() {
     const deck=$("results").querySelector?.(".feature-deck");
@@ -230,6 +230,7 @@
     function update(index){
       featuredOffset=Math.max(0,Math.min(slides.length-1,index));
       featuredCurrent=slides[featuredOffset].dataset.event;
+      slides.forEach((slide,i)=>{slide.tabIndex=i===featuredOffset?0:-1;});
       deck.closest(".weekly-bill").querySelector(".feature-counter").textContent=(featuredOffset+1)+" / "+slides.length;
     }
     function go(index){update((index+slides.length)%slides.length);deck.scrollLeft=slides[featuredOffset].offsetLeft;}
@@ -241,7 +242,9 @@
     },{passive:true});
     deck.addEventListener("keydown",event=>{
       if(event.key!=="ArrowLeft"&&event.key!=="ArrowRight")return;
-      event.preventDefault();go(featuredOffset+(event.key==="ArrowRight"?1:-1));
+      event.preventDefault();
+      go(featuredOffset+(event.key==="ArrowRight"?1:-1));
+      slides[featuredOffset].focus({preventScroll:true});
     });
     deck.closest(".weekly-bill").querySelectorAll("[data-feature-step]").forEach(b=>b.addEventListener("click",()=>go(featuredOffset+Number(b.dataset.featureStep))));
     deck.querySelectorAll("img").forEach(img=>img.addEventListener("error",()=>{img.closest(".feature-art-wrap").hidden=true;}));
@@ -465,15 +468,18 @@
     const items = filtered(candidates);
     $("summary").className = state.view === "dates" && !state.search && !state.neighborhood && !state.eventType && !state.styles.size && !state.onlyFree && !state.onlySaved ? "sr-only" : "preview-summary";
     const monthLabel = new Intl.DateTimeFormat("en-US",{timeZone:"UTC",month:"long",year:"numeric"}).format(new Date(state.month+"-01T12:00:00Z"));
+    const placeCount = state.view === "places" && !venueKey ? placeGroups(items).length : 0;
+    const startLabel = $("fromDateDisplay").textContent;
     $("summary").textContent = state.view === "places" ?
-      (venueKey ? "Venue profile" : placeGroups(items).length + " places") + " · " + items.length + " matching listings from " + state.start + " onward" :
+      (venueKey ? "Venue profile" : placeCount + (placeCount === 1 ? " place" : " places")) + " · " + items.length + " matching listing" + (items.length === 1 ? "" : "s") + " from " + state.start + " onward" :
       items.length + " matching event listing" + (items.length === 1 ? "" : "s") +
-      (state.view === "month" ? " in "+monthLabel : " from "+state.start+" onward · ordered by date");
+      (state.view === "month" ? " in "+monthLabel : " from "+startLabel);
     $("results").innerHTML = state.view === "dates" ? renderDates(items) :
       state.view === "places" ? renderPlaces(items) : (state.onlySaved && !items.length ? emptyListings("") : "") + renderMonth(items);
     syncFeaturedDeck();
     $("showMore").hidden = state.view !== "dates" || items.length <= state.limit;
-    $("showMore").textContent = "Show more events (" + Math.min(60, items.length - state.limit) + " next) ↓";
+    const nextCount = Math.max(0, Math.min(60, items.length - state.limit));
+    $("showMore").textContent = "Show " + nextCount + " more event" + (nextCount === 1 ? "" : "s") + " ↓";
     $("exportVisible").disabled = !items.length;
     $("monthControls").hidden = state.view !== "month";
     $("fromDateLabel").hidden = state.view === "month";
@@ -796,6 +802,12 @@
       $("filterPanel").scrollIntoView({block:"start"});
     }
   });
+  $("filterPanel").addEventListener("keydown",event=>{
+    if(event.key!=="Escape" || event.isComposing || event.defaultPrevented)return;
+    event.preventDefault();
+    $("filterToggle").click();
+    $("filterToggle").focus();
+  });
   $("searchToggle").addEventListener("click",()=>{
     searchOpen = !searchOpen;
     $("searchPanel").hidden = !searchOpen;
@@ -804,6 +816,12 @@
       $("searchPanel").scrollIntoView({block:"nearest"});
       $("search").focus();
     }
+  });
+  $("search").addEventListener("keydown",event=>{
+    if(event.key!=="Escape" || event.isComposing)return;
+    event.preventDefault();
+    $("searchToggle").click();
+    $("searchToggle").focus();
   });
   $("results").addEventListener("change", event => {
     if (event.target.id !== "venueJump" || !event.target.value) return;
@@ -876,7 +894,17 @@
       else if(a.right>b.right)strip.scrollLeft+=a.right-b.right+4;
     }
   });
-  $("showMore").addEventListener("click",() => {state.limit+=60;render();});
+  $("showMore").addEventListener("click",() => {
+    const firstNew = state.limit;
+    state.limit += 60;
+    render();
+    // Featured bills repeat listings, so count only chronological rows.
+    const row = $("results").querySelectorAll?.(".preview-event")[firstNew];
+    if (row) {
+      row.focus({preventScroll:true});
+      row.scrollIntoView({block:"center"});
+    }
+  });
   $("exportVisible").addEventListener("click",() => download(filtered(),"shows-"+(state.view==="month"?state.month:state.start)+"-events","visible"));
   $("results").addEventListener("click",event => {
     if (event.target.closest("[data-leave-saved]")) {
