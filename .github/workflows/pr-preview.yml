@@ -1,20 +1,15 @@
 name: SHOWS Cloudflare PR preview
 on:
-  pull_request_target:
-    branches: [main]
-    types: [opened, reopened, synchronize, closed]
-  # On installation, pick up PRs already awaiting review.
-  push:
-    branches: [main]
-    paths: ['.github/workflows/pr-preview.yml', 'scripts/pr-preview.mjs', 'src/review-worker.mjs']
+  # Wait for the parent Worker to publish URL settings before backfilling open PRs.
   # PRs written with GITHUB_TOKEN may not emit a pull_request event.
   workflow_run:
     workflows:
+      - Request SHOWS preview
+      - Publish approved standalone SHOWS
       - '01 · Refresh SHOWS listings and flyers (review-only)'
       - '02 · Scout original Portland music and DIY sources (review-only)'
       - 'Propose SHOWS visual baseline references'
     types: [completed]
-    branches: [main]
   workflow_dispatch:
     inputs:
       number:
@@ -29,7 +24,12 @@ permissions:
   pull-requests: read
 jobs:
   select:
-    if: github.repository == 'julegan/shows' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'julegan/shows' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        (github.event.workflow_run.path == '.github/workflows/request-preview.yml' ||
+         github.event.workflow_run.head_branch == 'main')))
     runs-on: ubuntu-24.04
     outputs:
       numbers: ${{ steps.list.outputs.numbers }}
@@ -37,9 +37,16 @@ jobs:
       - id: list
         env:
           GH_TOKEN: ${{ github.token }}
-          NUMBER: ${{ github.event.pull_request.number || inputs.number }}
+          NUMBER: ${{ inputs.number }}
+          UPSTREAM: ${{ github.event.workflow_run.path }}
+          REQUEST: ${{ github.event.workflow_run.display_title }}
         run: |
           set -euo pipefail
+          # Accept only a numeric hint. Re-read PR state, repository and head from GitHub.
+          if [[ "$UPSTREAM" == '.github/workflows/request-preview.yml' ]]; then
+            [[ "$REQUEST" =~ ^SHOWS\ PR\ ([1-9][0-9]{0,9})$ ]]
+            NUMBER="${BASH_REMATCH[1]}"
+          fi
           if [[ -n "$NUMBER" ]]; then
             [[ "$NUMBER" =~ ^[1-9][0-9]*$ ]]
             echo "numbers=[$NUMBER]" >> "$GITHUB_OUTPUT"
