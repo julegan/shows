@@ -4,8 +4,8 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-15",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2207,
-  "addedOccurrences": 21,
+  "totalOccurrences": 2205,
+  "addedOccurrences": 19,
   "batchId": "auto-discovery-2026-12-15-139",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
@@ -65774,59 +65774,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-coffin-club-2026-12-24-336add2d6cce",
-    "title": "CLOSED for XMAS EVE",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-24T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "The Coffin Club",
-    "address": "421 SE Grand Ave, Portland, OR",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
-    "source": "The Coffin Club",
-    "url": "https://tickets.venuepilot.com/e/closed-for-xmas-eve-2026-12-24-the-coffin-portland-d1ffd9",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Coffin Club",
-        "url": "https://tickets.venuepilot.com/e/closed-for-xmas-eve-2026-12-24-the-coffin-portland-d1ffd9",
-        "kind": "organizer",
-        "checkedAt": "2026-12-15",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_6211eb2d38ed7ae510538ed79e32b327756dc5ac53589179958033fae471527e.jpg",
-      "sourceUrl": "https://tickets.venuepilot.com/e/closed-for-xmas-eve-2026-12-24-the-coffin-portland-d1ffd9",
-      "origin": "official-event-page",
-      "credit": "The Coffin",
-      "usageApproved": null
-    },
-    "sourceEventId": "208341",
-    "sourceCalendar": "venuepilot-3434",
-    "addedIn": "auto-discovery-2026-12-15",
-    "discovery": {
-      "sourceId": "coffin-club",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "auto-kenton-club-2026-12-25-7e2033ecae37",
     "title": "Closed Merry Christmas",
     "subtitle": "Source-discovered venue event · details need review",
@@ -70386,59 +70333,6 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
       "sourceId": "realm-pdx",
-      "method": "primary-source-collection"
-    }
-  },
-  {
-    "id": "auto-coffin-club-2027-01-01-2bc9a595a558",
-    "title": "HAPPY NEW YEAR!",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-01T12:00:00-08:00",
-    "endsAt": null,
-    "venue": "The Coffin Club",
-    "address": "421 SE Grand Ave, Portland, OR",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
-    "source": "The Coffin Club",
-    "url": "https://tickets.venuepilot.com/e/happy-new-year-2027-01-01-the-coffin-portland-85542c",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Coffin Club",
-        "url": "https://tickets.venuepilot.com/e/happy-new-year-2027-01-01-the-coffin-portland-85542c",
-        "kind": "organizer",
-        "checkedAt": "2026-12-15",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_6211eb2d38ed7ae510538ed79e32b327756dc5ac53589179958033fae471527e.jpg",
-      "sourceUrl": "https://tickets.venuepilot.com/e/happy-new-year-2027-01-01-the-coffin-portland-85542c",
-      "origin": "official-event-page",
-      "credit": "The Coffin",
-      "usageApproved": null
-    },
-    "sourceEventId": "209165",
-    "sourceCalendar": "venuepilot-3434",
-    "addedIn": "auto-discovery-2026-12-15",
-    "discovery": {
-      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },

@@ -77,6 +77,15 @@ function publicPageMatches(html,item,url){
   primaryTicketUrl(description.match(/https:\/\/tickets\.venuepilot\.com\/e\/[a-z0-9-]+/i)?.[0])===url&&
   !/data-testid="[^"]*(?:cancelled|canceled)[^"]*"/i.test(html);
 }
+function nonEventNotice(title,description,missingLink){
+ const label=title.toLowerCase().replace(/[.!]+$/,"").trim();
+ if(/^(?:(?:the )?coffin(?: club)? (?:is )?|we(?: are|'re) )?closed(?:[.!]|$|\s+(?:for\s+)?(?:xmas|christmas|thanksgiving|new year(?:'s)?|holidays?|maintenance|private event)\b)/i.test(label))
+  return {skip:"Explicit venue closure notice; not a public event"};
+ const body=String(description||"").replace(/<[^>]*>/g," ").replace(/&nbsp;|&#160;/gi," ").trim();
+ if(missingLink&&!body&&/^(?:happy new year|merry christmas|happy holidays)$/.test(label))
+  return {hold:"Holiday greeting only; no public program or ticket details verified"};
+ return null;
+}
 function toEvent(item,verifiedPage=null){
  if(!item||typeof item!=="object")return {hold:"Unusable event record"};
  const title=typeof item.name==="string"?item.name.replace(/\s+/g," ").trim().slice(0,280):"";
@@ -95,6 +104,8 @@ function toEvent(item,verifiedPage=null){
  if(typeof item.startTime!=="string"||!/(?:Z|[+-]\d{2}:\d{2})$/i.test(item.startTime)||!Number.isFinite(Date.parse(item.startTime)))return {hold:"Event has no valid official start time",title,url};
  if(item.doorTime&&(!Number.isFinite(Date.parse(item.doorTime))||Date.parse(item.startTime)<Date.parse(item.doorTime)))
   return {hold:"Event begins before its published door time",title,url};
+ const notice=nonEventNotice(title,item.description,missingLink);
+ if(notice)return {...notice,title,url};
  if(!url)return {hold:missingLink?"No ticket link; verify the event-specific public page":"Unusable original VenuePilot ticket URL",title,detailCandidate:missingLink?slugPage(item.slug):null};
  const artwork=getArtwork(item.images,url);
  return {title,fullUrl:url,venue:"The Coffin Club",startDate:item.startTime,originalEventId:id,originalCalendar:SOURCE_CALENDAR,
