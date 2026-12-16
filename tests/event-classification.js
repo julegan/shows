@@ -127,7 +127,8 @@ assert.equal(current.meta.musicOccurrences,approvedMusic+newlyRecognized,
  "Dry-run proposed Music count equals approved Music plus only newly source-recognized listings; never silently publish");
 assert.equal(current.meta.totalOccurrences,objects.length,
  "Classification never adds or removes calendar events");
-assert.equal(registry.entries.length,13,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
+assert.equal(registry.entries.length,23,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
+assert.equal(new Set(registry.entries.map(e=>JSON.stringify([e.url,e.title,e.venue,e.date]))).size,registry.entries.length,"Every reviewed occurrence binding is unique");
 // Keep the unrelated activities in the original High Water Mark calendar out of music.
 for(const title of ["Karaoke Night - Free!","Shady Pines Open Mic!","Kink Nite! Market and party!"]){
  const classified=classifyEvent({title});
@@ -141,6 +142,7 @@ for(const item of registry.entries){
  assert.equal(got.evidenceUrl,item.evidenceUrl);
  assert.equal(reviewed.forEvent({...item,url:"https://example.com/unverified"}),null,"Different original event URL cannot inherit classification");
  assert.equal(reviewed.forEvent({...item,venue:"Other Stage"}),null,"Wrong venue cannot inherit classification");
+ assert.equal(reviewed.forEvent({...item,title:item.title+" (unverified replacement)"}),null,"Changed bill cannot inherit exact reviewed classification");
  assert.equal(reviewed.forEvent({...item,date:"2027-12-31"}),null,"Wrong date cannot inherit classification");
 }
 
