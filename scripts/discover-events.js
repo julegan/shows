@@ -244,7 +244,7 @@ function reconcile(existing,records){
    if(sourceId==="roseland")valid=host==="roselandpdx.com"&&/^\/event\/[^/]+\/roseland-theater\/portland-oregon\/?$/i.test(p)&&event.venue==="Roseland Theater";
    if(sourceId==="hawthorne-theatre")valid=host==="hawthornetheatre.com"&&/^\/event\/[^/]+\/hawthorne-theatre\/portland-oregon\/?$/i.test(p)&&event.venue==="Hawthorne Theatre";
    if(sourceId==="the-1905")valid=host==="the1905.turntabletickets.com"&&/^\/shows\/[1-9]\d{2,8}\/20\d\d-\d\d-\d\d$/.test(p)&&event.venue==="The 1905"&&/^\d+$/.test(String(event.sourcePerformanceId||""));
-   if(sourceId==="atlantis-lounge")valid=host==="mississippipizza.com"&&/^\/event\/[a-z0-9][a-z0-9-]{1,180}\/?$/i.test(p)&&event.venue==="Mississippi Pizza / Atlantis Lounge";
+   if(sourceId==="atlantis-lounge")valid=!!atlantis.eventUrl(u.href)&&event.venue==="Mississippi Pizza / Atlantis Lounge";
     if(sourceId==="jack-london-revue")valid=host==="jacklondonrevue.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]{1,180}\/?$/i.test(p)&&event.venue==="Jack London Revue";
    if(sourceId==="alberta-rose-theatre")valid=event.venue==="Alberta Rose Theatre"&&((host==="albertarosetheatre.com"&&/^\/event\/[a-z0-9][a-z0-9-]{1,220}\/alberta-rose-theatre\/portland-oregon\/?$/i.test(p))||(host==="etix.com"&&/^\/ticket\/p\/\d{5,12}\/[a-z0-9-]+-portland-alberta-rose-theatre\/?$/i.test(p)));
    if(sourceId==="alberta-street-pub")valid=host==="albertastreetpub.com"&&/^\/music\/20\d\d\/(?:[1-9]|1[0-2])\/(?:[1-9]|[12]\d|3[01])\/[a-z0-9][a-z0-9-]{1,220}\/?$/i.test(p)&&event.venue==="Alberta Street Pub";
