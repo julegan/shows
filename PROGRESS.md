@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## High Limit Room flyer and original-ticket fallback (proposed)
+
+The Hardcore Hell listing already had the original PDX//SUBVERT flyer as its evidence link, but no artwork reference. Attach the verified full-size remote image to that one record. The routine review can now use a single allowlisted Afton event page already cited as official ticketing on a High Limit Room record when its primary link is not an eligible event page. Require a matching bill, Portland venue, Pacific date and scheduled status from event data; do not auto-publish or copy image bytes.
+
 ## Coffin Club first-run editorial correction (proposed)
 
 The [first intake run](https://github.com/julegan/shows/actions/runs/49709859774) checked 27 account-3434 rows, staged 19, and held eight. SHOWS #322 merged the staged set. Two public cards are not verified programming: [December 24 is explicitly a closure](https://tickets.venuepilot.com/e/closed-for-xmas-eve-2026-12-24-the-coffin-portland-d1ffd9), while [January 1 is a bare holiday greeting](https://tickets.venuepilot.com/e/happy-new-year-2027-01-01-the-coffin-portland-85542c) without program or ticket details. Remove only those two records from the public event snapshot, keep the January card held pending program evidence, and keep the other 17 Coffin additions unchanged. Tests preserve real holiday bills and acts with “Closed” in their name.

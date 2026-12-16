@@ -172,3 +172,32 @@ console.log("PASS — verified event photos, official venue match, missing-image
 
 assert(same("The Off Beat","https://calendar.friendsofnoise.org/shows/12-12-bleakfest-december-12-2026-756862"),"Off Beat original show pages receive near-term rechecks");
 assert(same("The Off Beat","https://app.opendate.io/e/12-12-bleakfest-december-12-2026-756862"));
+
+const {aftonArtwork}=require("../scripts/backfill-artwork");
+const ticket="https://aftontickets.com/event/buyticket/27x033p8xd";
+const flyer="https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg";
+const hlr={id:"pdx-subvert-6af911e3a0c677939de78fad",title:"Hardcore Hell: Pig City / Arsenal Mall / FTC / Ayoko Na",
+ venue:"High Limit Room",category:"Music",url:flyer,startsAt:"2026-12-15T19:00:00-08:00",
+ sources:[{kind:"organizer",url:flyer},{kind:"official-ticketing",url:ticket}]};
+const poster="https://cdn2.aftontickets.com/event_images/29339_701x397.60651793645227.jpg?v=1793645227";
+const afton={ "@type":"Event", name:"Hardcore Hell @ HLR with Pig City, Arsenal Mall, FTC & Ayoko Na",
+ startDate:"2026-12-16T03:00:00+00:00", eventStatus:"https://schema.org/EventScheduled",
+ location:{name:"High Limit Room",address:{addressLocality:"Portland",addressRegion:"Oregon"}},image:poster};
+const schemaPage=(...nodes)=>'<script type="application/ld+json">'+JSON.stringify(nodes)+'</script>';
+assert.equal(originalUrl(hlr),ticket,"Use the already-cited official event page, not the direct flyer URL");
+assert.equal(originalUrl({...hlr,venue:"Another Venue"}),null);
+assert.equal(originalUrl({...hlr,sources:[...hlr.sources,{kind:"official-ticketing",url:"https://aftontickets.com/event/buyticket/abcdef"}]}),null);
+assert.equal(originalUrl({...hlr,sources:[{kind:"organizer",url:ticket}]}),null);
+assert.equal(originalUrl({...hlr,sources:[{kind:"official-ticketing",url:ticket+"?token=x"}]}),null);
+assert(planLookups([hlr],{today:"2026-12-15",max:0}).urgent.includes(hlr));
+assert.equal(aftonArtwork(schemaPage(afton),ticket,hlr).artwork.url,poster);
+assert.equal(aftonArtwork(schemaPage(afton),ticket,hlr).artwork.usageApproved,null);
+for(const other of [
+ {...afton,startDate:"2026-12-17T03:00:00+00:00"},
+ {...afton,location:{...afton.location,address:{addressLocality:"Seattle",addressRegion:"WA"}}},
+ {...afton,name:"Hardcore show unrelated to this event"},
+ {...afton,eventStatus:"https://schema.org/EventCancelled"},
+ {...afton,image:"https://example.org/unrelated-photo.jpg"},
+])assert.equal(aftonArtwork(schemaPage(other),ticket,hlr).artwork,undefined);
+assert.equal(aftonArtwork(schemaPage(afton,afton),ticket,hlr).artwork,undefined);
+console.log("PASS — reviewed High Limit Room Afton fallback, Pacific date and venue identity, status, and missing artwork review.");

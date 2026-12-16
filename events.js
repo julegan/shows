@@ -57894,6 +57894,13 @@ window.SHOWS_EVENTS = [
         "originalCategories": []
       }
     ],
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original Hardcore Hell flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
+    },
     "addedIn": "2026-12-14-subvert-original-review"
   },
   {
