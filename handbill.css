@@ -474,17 +474,13 @@ html {
   cursor: pointer;
 }
 .sheet-player {
-  container-type: inline-size;
   width: min(100%, 400px);
 }
 .sheet-player iframe {
   display: block;
   width: 100%;
-  /* Bandcamp stacks its square cover above a fixed control strip. */
-  height: calc(100cqi + 120px);
+  /* Bandcamp's native compact horizontal player keeps the cover thumbnail
+     at narrow widths, unlike its large horizontal layout below 400px. */
+  height: 42px;
   border: 0;
-}
-/* Below 300px Bandcamp moves its purchase and sharing links to another row. */
-@container (width < 300px) {
-  .sheet-player iframe { height: calc(100cqi + 150px); }
 }

@@ -45,13 +45,14 @@ test('featured artist embeds load on request and unload on switch and close', as
   await expect(frame).toHaveAttribute('title', /Spirit Possession/);
   await expect(lineup.getByRole('button', {name: 'Close player for Spirit Possession'})).toBeFocused();
   await expect(lineup.frameLocator('iframe').getByRole('button', {name: 'Play preview'})).toBeVisible();
-  await expect(frame).toHaveAttribute('src', /size=large\/tracklist=false\/$/);
+  await expect(frame).toHaveAttribute('src', /size=small\/tracklist=false\/artwork=small\/$/);
   for (const width of [320, 390, 430, 1024, 390]) {
     await page.setViewportSize({width, height: 844});
     const box = await frame.boundingBox();
     expect(box.x).toBeGreaterThanOrEqual(0);
     expect(box.x + box.width).toBeLessThanOrEqual(width);
-    expect(box.height).toBeCloseTo(box.width + (box.width < 300 ? 150 : 120), 0);
+    expect(box.width).toBeGreaterThanOrEqual(170); // Bandcamp's compact minimum width
+    expect(box.height).toBeCloseTo(42, 0);
   }
   expect(playerRequests).toHaveLength(1);
 

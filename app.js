@@ -604,7 +604,7 @@
         player.title = "Bandcamp player for " + act.name + " — " + act.release;
         player.referrerPolicy = "no-referrer";
         player.src = "https://bandcamp.com/EmbeddedPlayer/v=2/album=" + act.albumId +
-          "/size=large/tracklist=false/";
+          "/size=small/tracklist=false/artwork=small/";
         player.addEventListener("error", () => {
           if (activePlayer?.player !== player) return;
           unloadPlayer();

@@ -10,7 +10,7 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 ## December 15 browsing and sharing follow-up (proposed)
 
-The full SHOWS | PDX masthead stays in place while scrolling. Search uses at least 16px text and retains browser zoom controls. At 320px and 390px the requested Bandcamp player must show the full cover and controls. Loading remains opt-in, one artist at a time.
+The full SHOWS | PDX masthead stays in place while scrolling. Search uses at least 16px text and retains browser zoom controls. Use Bandcamp's native compact horizontal player with a cover thumbnail and play/pause control; the large horizontal player hides artwork below 400px of embed width. Keep the direct Bandcamp link for the full tracklist and richer playback controls. Check fit at 320px, 390px, 430px and desktop widths. Loading remains opt-in, one artist at a time, without reloading on resize.
 
 The calendar card restores the large wordmark and single rule. Shared bills use the published title, Portland date, time label and venue. Verify both PNGs on the PR preview and check a fresh share on a phone after deployment. Source permissions and artist playback policy are unchanged.
 
