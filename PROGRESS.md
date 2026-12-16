@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## The Showdown NYE set time (proposed December 16)
+
+Correct one existing occurrence, Tropical Latin Goth Club NYE Pari on December 31, to 9 p.m. show / 8 p.m. doors Pacific. [The Showdown](https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/) and its [official ticket listing](https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074?REFID=clientsitewp&pl=showdown) agree. Keep the stable ID, artwork and classification; no additions or removals. The rolling review #329 flagged the change but did not apply it. Check the exact event deep link after an approved release.
+
 ## By Date recurrence indicator — #330 / PR #332 (proposed December 16)
 
 After reviewing separate-list, mixed compact text-only and compact thumbnail treatments, Julie selected the simplest option: preserve the single chronological Handbill timeline, original row styling, artwork size and all listing metadata. Add only the understated Weekly/Monthly cue alongside time semantics on source-backed recurring listings. Remove the temporary review query and compact styles; no distinction in visual prominence or detail availability. Use at least three same-title/category occurrences at the same canonical venue with checked original organizer evidence and consistent Portland-local weekly/monthly cadence. Do not label unknowns, differing explicit lineups or changed/uncertain occurrences. Compute from the complete eligible dataset so search, date range and pagination do not change the indicator. No new dates, events, hidden listings, source policies or changes to Places/Month, featured bills, sharing, saving or export. The two earlier experiments passed checks; the simplified revision requires exact-head verification and Cloudflare review. No production publication requested.
