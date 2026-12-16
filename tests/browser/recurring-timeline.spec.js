@@ -55,7 +55,9 @@ for (const width of [320,390,1280]) {
     await residentArt.scrollIntoViewIfNeeded();
     await expect.poll(()=>residentArt.locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
     const a=await residentArt.boundingBox(), b=await guestArt.boundingBox();
-    expect([a.width,a.height]).toEqual([b.width,b.height]);
+    // Browsers may report fractional geometry with tiny floating-point differences.
+    expect(a.width).toBeCloseTo(b.width,2);
+    expect(a.height).toBeCloseTo(b.height,2);
     expect(await residentArt.locator('img').evaluate(img=>getComputedStyle(img).objectFit)).toBe('contain');
     await expect(residentArt).toHaveAttribute('aria-hidden','true');
     // Exact matching style rules for recurring and one-off listings. Content
