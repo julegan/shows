@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Curated original music venues, independent organizers, and unusual culture sources for discovering NEW candidate event/source links. Research only; not enabled importers.",
-  "updatedOn": "2026-12-03",
+  "updatedOn": "2026-12-15",
   "rules": [
     "During November through early January, elevate distinctive holiday and winter markets (queer makers, oddities, occult/witchy, zines/print, vintage/records, DIY art and community exchange) as a seasonal first-class discovery priority without turning SHOWS into a generic holiday calendar.",
     "Prioritize original venue/ticket calendars and independent organizers across music genres, plus artist/vendor touring pages and selective underground or local indexes.",
@@ -11,6 +11,33 @@
     "Research all music styles including jazz, blues, soul, hip-hop, R&B, funk, folk, global, electronic and underground rock/punk/metal, plus relevant independent zines, record fairs, markets and art. Do not crawl generic nonmusic calendars just to inflate volume."
   ],
   "seeds": [
+    {
+      "id": "fashion-muse-behavior",
+      "label": "Muse Behavior Runway — Portland",
+      "url": "https://www.musebehaviorrunway.com/home",
+      "kind": "original-event",
+      "discoveryFocus": "fashion-runway",
+      "focus": "Independent, public designer collection presentation. Producer confirms Crystal Ballroom PDX on March 13, 2027; leave showtime and admission unknown until announced.",
+      "relevance": "high"
+    },
+    {
+      "id": "fashion-fashionxt",
+      "label": "FashioNXT — original tickets and schedule",
+      "url": "https://fashionxt.com/tickets/",
+      "kind": "original-organizer",
+      "discoveryFocus": "fashion-runway",
+      "focus": "Public designer runway sessions only. October 7–9, 2027 is announced, but older schedule blocks must not supply this year's venue or clocks.",
+      "relevance": "high"
+    },
+    {
+      "id": "fashion-le-pasefika",
+      "label": "Le Pasefika Runway — original producer site",
+      "url": "https://www.lepasefikarunway.com/index.html",
+      "kind": "original-organizer",
+      "discoveryFocus": "fashion-runway",
+      "focus": "Independent public runway presentations; verify original event year and Portland venue. October 24, 2026 event is historical, not inferred to recur.",
+      "relevance": "high"
+    },
     {
       "id": "queer-social-club-portland",
       "label": "Queer Social Club Portland events",

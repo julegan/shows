@@ -185,3 +185,34 @@ assert(workflow.includes("actions/upload-artifact@"),"Retain a source-health rep
  console.log("PASS — end-to-end registry-backed daily source scout retains approval boundaries");
 })().catch(e=>{console.error(e);process.exitCode=1});
 console.log("PASS — seeded source scouting, niche filtering, vendor graph discovery, HTTPS safety, no event publication");
+
+const fashionSeeds=seeds.seeds.filter(s=>s.discoveryFocus==="fashion-runway");
+assert.deepEqual(fashionSeeds.map(x=>x.id),["fashion-muse-behavior","fashion-fashionxt","fashion-le-pasefika"]);
+const runway={
+ id:"fashion-fixture", label:"Independent runway", kind:"original-organizer",
+ discoveryFocus:"fashion-runway", url:"https://example.org/calendar", focus:"Public runway shows"
+};
+const runwayResults=scout.inspect(runway,
+ '<a href="/events/spring-runway-show">Spring Runway Show</a>'+
+ '<a href="/events/fall-collection-presentation">Fall Collection Presentation</a>'+
+ '<a href="/events/runway-application">Runway Designer Application</a>'+
+ '<a href="/events/fashion-week-vendor-market">Fashion Week Vendor Market</a>'+
+ '<a href="/events/runway-class">Runway Modeling Class</a>'+
+ '<a href="/events/fashion-week-afterparty">Fashion Week Afterparty</a>'+
+ '<a href="/shop/fashion-runway">Fashion Runway Merch</a>'+
+ '<a href="https://social.example.net/company/fashion-runway">Fashion Runway Profile</a>'+
+ '<a href="/upnxt/">UpNXT Runway</a>'+
+ '<a href="/events/holiday-shopping">Holiday Shopping</a>');
+assert.deepEqual(runwayResults.filter(row=>row.url!==runway.url).map(row=>row.url).sort(),[
+ "https://example.org/events/fall-collection-presentation",
+ "https://example.org/events/spring-runway-show"
+]);
+assert(runwayResults.every(row=>row.confidence==="research-only"&&!row.startsAt&&!row.artwork));
+const snapshot=fs.readFileSync(path.join(__dirname,"../events.js"),"utf8");
+const published=JSON.parse(snapshot.match(/window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/)[1]);
+const muse=published.find(e=>e.id==="muse-behavior-runway-2027-03-13");
+assert.equal(muse?.category,"Arts & DIY");
+assert.equal(muse?.startTimeKind,"date-only");
+assert.equal(muse?.startsAt,"2027-03-13T00:00:00-08:00");
+assert.equal(muse?.free,null);
+assert.equal(muse?.venue,"Crystal Ballroom");
