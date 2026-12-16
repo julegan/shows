@@ -67,9 +67,10 @@
     {
       "id": "coffin-club",
       "name": "The Coffin Club",
-      "status": "adapter-needed",
+      "status": "pilot-enabled",
       "priority": "highest",
-      "reason": "Official Coffin website embeds VenuePilot calendar account 3434. Vendor documents read-only GraphQL event API, but access requires a separate app id issued to SHOWS; source must remain disabled until the id is provisioned, stored in GitHub Actions secrets and live-probed. Public widget settings are not API credentials.",
+      "reason": "Approved VenuePilot public API for Coffin Club account 3434, with a bounded verification pass for events without ticket links. Stage through editorial review; no trusted auto-publication.",
+      "enabledReason": "Owner-run read-only Actions probe 49708440700 returned 27 distinct records: 2 with ticket links, 23 without, and 2 unverified. No-ticket rows require an event-specific public page confirming title, Portland venue and local clock.",
       "venueRegistryId": "coffin-club",
       "url": "https://thecoffinclubpdx.com/",
       "baseUrl": "https://thecoffinclubpdx.com",

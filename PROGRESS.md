@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## Coffin Club listings via VenuePilot (proposed)
+
+The [owner-run probe](https://github.com/julegan/shows/actions/runs/49708440700) returned 27 distinct provider records for account 3434: two with ticket links, 23 without, and two unverified. This PR proposes daily intake through the existing editorial review lane only. The adapter deduplicates by provider ID and corroborates no-ticket rows against an event-specific public page before proposing a listing. A missing ticket link does not establish door admission. First merged discovery run still needs measured accepted/held/already-listed totals; this PR does not publish events or change the trusted-source allowlist.
+
 ## Coffin Club VenuePilot acceptance check (proposed)
 
 VenuePilot approved public-event access for account 3434. The probe requires the owner-managed Actions secret. Before any activation, review and merge the manual-only probe, then the owner can open **Actions → Coffin Club VenuePilot coverage (read-only) → Run workflow** on `main`. The report counts distinct provider IDs, repeated/conflicting rows, and active events with missing or unusable ticket links separately. Missing links are coverage leads, not proof of door admission. Offline fixtures verify those distinctions; live results and coverage remain unverified. The daily importer, trust registry and publication are unchanged. Follow-up: [#77](https://github.com/julegan/shows/issues/77).

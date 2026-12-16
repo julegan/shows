@@ -43,3 +43,61 @@ assert.throws(()=>parsePage({errors:[{message:"denied"}]}),/valid events connect
  await assert.rejects(fetchCoffinEvents({appId,request:async()=>({ok:false,status:500}),startDate:"2026-10-21"}),/API HTTP 500/);
  console.log("PASS — VenuePilot Coffin primary account, pagination, showtime, cancellation, venue identity, artwork and secret isolation");
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+// Public event pages can exist without a configured ticket link. Validate
+// the exact year, town/room, and official local show or doors clock first.
+const {SOURCE_CALENDAR,slugPage,publicPageMatches}=require("../scripts/coffin-venuepilot");
+const {extract,reconcile}=require("../scripts/discover-events");
+const source=require("../discovery/sources.json").sources.find(s=>s.id==="coffin-club");
+const trust=require("../discovery/trusted-sources.json");
+const unticketed={...raw,id:553,slug:"church-of-sound-2026-12-20-the-coffin-portland-abcdef",name:"Church of Sound & Friends",
+ startTime:"2026-12-21T05:00:00Z",doorTime:"2026-12-21T04:30:00Z",ticketsUrl:null,images:[]};
+const publicUrl=slugPage(unticketed.slug);
+const detail='<add-to-calendar-button data-testid="header-add-to-calendar" name="Church of Sound &amp; Friends" description="Purchase tickets or view event details here: '+publicUrl+'" startDate="2026-12-20" startTime="20:30" timezone="America/Los_Angeles" location="The Coffin, 421 SE Grand Ave, Portland, OR"></add-to-calendar-button><p>No tickets are currently configured for this event</p>';
+assert.equal(source.status,"pilot-enabled");
+assert.equal(trust.sources.some(s=>s.id===source.id),false);
+assert.equal(slugPage("../../bad"),null);
+assert.equal(publicPageMatches(detail,unticketed,publicUrl),true);
+assert.equal(publicPageMatches(detail.replace("20:30","21:00"),unticketed,publicUrl),true);
+assert.equal(publicPageMatches(detail.replace("20:30","19:00"),unticketed,publicUrl),false);
+assert.equal(publicPageMatches(detail.replace("2026-12-20","2025-12-20"),unticketed,publicUrl),false);
+assert.equal(publicPageMatches(detail.replace("Portland, OR","Seattle, WA"),unticketed,publicUrl),false);
+assert.equal(publicPageMatches(detail.replace("Church of Sound","Different Show"),unticketed,publicUrl),false);
+assert.equal(publicPageMatches(detail+'<div data-testid="event-canceled">Canceled</div>',unticketed,publicUrl),false);
+assert.match(toEvent(unticketed).hold,/verify the event-specific/);
+assert.match(toEvent({...unticketed,ticketsUrl:"https://example.org/e/invalid"},publicUrl).hold,/Unusable/);
+
+(async()=>{
+ const calls=[];
+ const request=async()=>({ok:true,json:async()=>({data:{events:{nodes:[
+  unticketed,{...unticketed,id:"553"},
+  {...unticketed,id:554,slug:"different-2026-12-20-the-coffin-portland-abc"},
+  {...unticketed,id:555,slug:"canceled-2026-12-20-the-coffin-portland-abc",canceled:true},
+  {...unticketed,id:556,slug:"conflicting-2026-12-20-the-coffin-portland-abc"},
+  {...unticketed,id:556,slug:"conflict-2026-12-20-the-coffin-portland-abc",name:"Mismatch"}
+ ],pageInfo:{hasNextPage:false}}}})});
+ const rows=await fetchCoffinEvents({appId:"b".repeat(64),request,detailRequest:async(url,options)=>{
+  calls.push(url);
+  assert.deepEqual(Object.keys(options.headers).sort(),["Accept","User-Agent"]);
+  assert.equal(options.redirect,"error");
+  return {ok:true,text:async()=>detail};
+ }});
+ assert.equal(rows.length,4);
+ assert.equal(calls.length,2,"Only valid, unique no-link rows trigger public page checks");
+ assert.equal(rows.find(x=>x.originalEventId==="553")?.fullUrl,publicUrl);
+ assert.equal(rows.filter(x=>x.hold).length,3);
+ assert(rows.some(x=>/Conflicting records/.test(x.hold||"")));
+ assert(rows.some(x=>/did not corroborate/.test(x.hold||"")));
+ const now=new Date("2026-12-16T00:00:00Z");
+ const record=extract(rows.find(x=>x.originalEventId==="553"),source,now);
+ assert.equal(record.event.sourceEventId,"553");
+ assert.equal(record.event.sourceCalendar,SOURCE_CALENDAR);
+ assert.equal(record.event.price,"See organizer for current admission");
+ assert.equal(record.event.free,null);
+ assert.equal(record.event.startsAt.slice(0,16),"2026-12-20T21:00","Do not substitute the earlier doors time");
+ assert.equal(reconcile([], [record]).accepted.length,1);
+ assert.equal(reconcile([record.event], [record]).skipped.length,1);
+ assert.equal(reconcile([{...record.event,startsAt:"2026-12-21T21:00:00-08:00"}],[record]).held.length,1);
+ assert.equal(reconcile([{...record.event,sourceEventId:"999"}],[record]).held.length,1);
+ console.log("PASS — Coffin Club no-ticket pages, provider IDs, clocks, scope and review staging");
+})().catch(e=>{console.error(e);process.exitCode=1;});

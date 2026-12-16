@@ -25,7 +25,11 @@ assert.equal(scout.canon("https://example.com/market/?utm_source=ig#photos","htt
 assert.equal(scout.canon("https://example.com/?event_id=0123","https://example.com/"),"https://example.com/?event_id=0123",
   "Event identity query parameters must not be dropped");
 const registryWatch=scout.registryVenueSeeds(sourceRegistry,venueRegistry,seeds.seeds);
-assert(registryWatch.seeds.some(x=>x.id==="registry-coffin-club"),"Coffin's existing official URL should be auto-checked");
+assert(!registryWatch.seeds.some(x=>x.id==="registry-coffin-club"),"Daily Coffin Club VenuePilot intake must not be duplicated by the gap scout");
+const coffinBeforeActivation={...sourceRegistry,sources:sourceRegistry.sources.map(s=>s.id==="coffin-club"?{...s,status:"adapter-needed"}:s)};
+const venueBeforeActivation={...venueRegistry,venues:venueRegistry.venues.map(v=>v.id==="coffin-club"?{...v,ingestionStatus:"adapter-needed"}:v)};
+assert(scout.registryVenueSeeds(coffinBeforeActivation,venueBeforeActivation,seeds.seeds).seeds.some(x=>x.id==="registry-coffin-club"),
+ "The official site remains a gap-scout fallback if the Coffin Club feed is disabled");
 assert(registryWatch.seeds.some(x=>x.id==="registry-high-limit-room"),"High Limit's official show URL should be auto-checked");
 assert(registryWatch.seeds.some(x=>x.id==="registry-moda-center"),"Preferred arena is not excluded from venue watch");
 assert(!registryWatch.seeds.some(x=>x.id==="registry-doug-fir"),"Connected Doug Fir must not be duplicated by research-only watches");
