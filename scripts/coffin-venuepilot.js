@@ -6,6 +6,8 @@
  */
 const ACCOUNT_ID=3434; // Published in The Coffin's own public widget.
 const ENDPOINT="https://public.api.venuepilot.com/graphql";
+const DETAIL_LIMIT=36;
+const SOURCE_CALENDAR="venuepilot-3434";
 const QUERY=`query SHOWSCoffinEvents($filter: EventSearchArguments!, $after: String) {
  events(filter: $filter, first: 60, after: $after) {
   nodes { id slug name description startTime doorTime canceled ticketsUrl
@@ -41,49 +43,115 @@ function getArtwork(images,pageUrl){
  }
  return null;
 }
-function toEvent(item){
+function providerId(id){
+ if(typeof id==="number"&&Number.isSafeInteger(id)&&id>0)id=String(id);
+ return typeof id==="string"&&/^[1-9][0-9]{0,19}$/.test(id)?id:null;
+}
+function slugPage(slug){
+ return typeof slug==="string"&&/^[a-z0-9][a-z0-9-]{1,220}$/.test(slug)?primaryTicketUrl("https://tickets.venuepilot.com/e/"+slug):null;
+}
+const pacificClock=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+function publicPageMatches(html,item,url){
+ if(typeof html!=="string"||html.length>1000000||!url||url!==slugPage(item.slug))return false;
+ const decode=s=>String(s||"").replace(/&(?:#(x[0-9a-f]+|[0-9]+)|(amp|quot|apos|lt|gt|nbsp));/gi,(_,num,name)=>{
+  if(name)return {amp:"&",quot:'"',apos:"'",lt:"<",gt:">",nbsp:" "}[name.toLowerCase()];
+  const n=/^x/i.test(num)?parseInt(num.slice(1),16):Number(num);
+  return n>0&&n<=0x10ffff?String.fromCodePoint(n):"";
+ });
+ const key=s=>decode(s).normalize("NFKC").replace(/\s+/g," ").trim().toLowerCase();
+ const tag=[...html.matchAll(/<add-to-calendar-button\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi)]
+  .map(m=>m[0]).filter(value=>/\bdata-testid="header-add-to-calendar"/i.test(value));
+ if(tag.length!==1||!Number.isFinite(Date.parse(item.startTime)))return false;
+ const attrs=Object.fromEntries([...tag[0].matchAll(/\s([\w-]+)="([^"]*)"/g)].map(m=>[m[1].toLowerCase(),m[2]]));
+ const localParts=stamp=>{
+  const pt=Object.fromEntries(pacificClock.formatToParts(new Date(stamp)).map(p=>[p.type,p.value]));
+  return {date:[pt.year,pt.month,pt.day].join("-"),clock:pt.hour+":"+pt.minute};
+ };
+ const show=localParts(item.startTime);
+ const doors=Number.isFinite(Date.parse(item.doorTime))?localParts(item.doorTime):null;
+ const sameClock=attrs.starttime===show.clock||(doors?.date===show.date&&attrs.starttime===doors.clock);
+ const description=decode(attrs.description);
+ return key(attrs.name)===key(item.name)&&attrs.startdate===show.date&&sameClock&&
+  attrs.timezone==="America/Los_Angeles"&&
+  /^(?:the )?coffin(?: club)?,\s*421\s+(?:se|southeast)\s+grand\b[^,]*,\s*portland,\s*or\b/i.test(decode(attrs.location))&&
+  primaryTicketUrl(description.match(/https:\/\/tickets\.venuepilot\.com\/e\/[a-z0-9-]+/i)?.[0])===url&&
+  !/data-testid="[^"]*(?:cancelled|canceled)[^"]*"/i.test(html);
+}
+function toEvent(item,verifiedPage=null){
  if(!item||typeof item!=="object")return {hold:"Unusable event record"};
- const title=String(item.name||"").replace(/\s+/g," ").trim().slice(0,280);
- const venue=item.venue||{},url=primaryTicketUrl(item.ticketsUrl);
+ const title=typeof item.name==="string"?item.name.replace(/\s+/g," ").trim().slice(0,280):"";
+ const venue=item.venue||{},ticketLink=primaryTicketUrl(item.ticketsUrl),id=providerId(item.id);
+ const missingLink=item.ticketsUrl==null||typeof item.ticketsUrl==="string"&&!item.ticketsUrl.trim();
+ const url=ticketLink||(missingLink&&verifiedPage===slugPage(item.slug)?verifiedPage:null);
  if(item.canceled)return {hold:"Official ticketing record is canceled",title,url};
- if(!title||!url)return {hold:"No title or allowlisted original VenuePilot event ticket URL",title};
+ if(!title||!id)return {hold:"Missing title or stable VenuePilot event ID",title};
+ if(item.canceled!==false)return {hold:"VenuePilot cancellation status is unverified",title,url};
  if(!/^(?:the )?coffin(?: club)?$/i.test(String(venue.name||"").trim())||
-    !/portland/i.test(String(venue.city||""))||
+    !/^portland$/i.test(String(venue.city||"").trim())||
     !/^(?:or|oregon)$/i.test(String(venue.state||"").trim())||
     !/^421\s+(?:s(?:e|outheast)\s+)?grand\b/i.test(String(venue.street1||"").trim()))
    return {hold:"Ticketing venue identity/address not verified as The Coffin Portland",title,url};
  if(venue.timezone&&venue.timezone!=="America/Los_Angeles")return {hold:"Ticketing venue timezone conflicts with Portland",title,url};
- if(!item.startTime||!Number.isFinite(Date.parse(item.startTime)))return {hold:"Event has no valid official start time",title,url};
- if(item.doorTime&&Number.isFinite(Date.parse(item.doorTime))&&Date.parse(item.startTime)<Date.parse(item.doorTime))
+ if(typeof item.startTime!=="string"||!/(?:Z|[+-]\d{2}:\d{2})$/i.test(item.startTime)||!Number.isFinite(Date.parse(item.startTime)))return {hold:"Event has no valid official start time",title,url};
+ if(item.doorTime&&(!Number.isFinite(Date.parse(item.doorTime))||Date.parse(item.startTime)<Date.parse(item.doorTime)))
   return {hold:"Event begins before its published door time",title,url};
+ if(!url)return {hold:missingLink?"No ticket link; verify the event-specific public page":"Unusable original VenuePilot ticket URL",title,detailCandidate:missingLink?slugPage(item.slug):null};
  const artwork=getArtwork(item.images,url);
- return {title,fullUrl:url,venue:"The Coffin Club",startDate:item.startTime,
+ return {title,fullUrl:url,venue:"The Coffin Club",startDate:item.startTime,originalEventId:id,originalCalendar:SOURCE_CALENDAR,
   timeEvidence:"VenuePilot official announced-event API startTime; editorial show/doors confirmation required",
-  sourceVerifiedMusic:false,description:"VenuePilot account-approved official The Coffin ticket listing. "+String(item.description||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim().slice(0,450),
+  sourceVerifiedMusic:false,description:(ticketLink?"Official VenuePilot event listing. ":"Official public event page verified; ticket and door admission details need review. ")+String(item.description||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim().slice(0,450),
   ...(artwork?{artwork}:{})};
 }
 function parsePage(body){
  if(!body||typeof body!=="object"||!body.data?.events||Array.isArray(body.errors)&&body.errors.length)throw Error("Official VenuePilot API did not return a valid events connection");
  const e=body.data.events,p=e.pageInfo;
  if(!Array.isArray(e.nodes)||!p||typeof p.hasNextPage!=="boolean")throw Error("VenuePilot event schema changed; stop collection");
- return {events:e.nodes.map(toEvent),next:p.hasNextPage?p.endCursor:null,hasNext:p.hasNextPage};
+ if(e.nodes.length>60)throw Error("VenuePilot returned more than 60 events in one page");
+ return {events:e.nodes.map(item=>toEvent(item)),raw:e.nodes,next:p.hasNextPage?p.endCursor:null,hasNext:p.hasNextPage};
 }
-async function fetchCoffinEvents({appId=process.env.COFFIN_VENUEPILOT_APP_ID,request=fetch,startDate=localDay()}={}){
+async function fetchCoffinEvents({appId=process.env.COFFIN_VENUEPILOT_APP_ID,request=fetch,detailRequest=fetch,startDate=localDay()}={}){
  if(typeof appId!=="string"||!/^[0-9a-f]{64}$/.test(appId))throw Error("VenuePilot app ID missing or invalid. Provision integration and store COFFIN_VENUEPILOT_APP_ID in GitHub Actions secrets.");
  if(!/^\d{4}-\d\d-\d\d$/.test(startDate))throw Error("Invalid startDate");
- const all=[],seen=new Set();
- let after=null;
+ const byId=new Map(),unidentified=[],cursors=new Set();
+ let after=null,complete=false;
  for(let page=0;page<4;page++){
   const response=await request(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json","x-vp-app-id":appId,"User-Agent":"SHOWS-event-review/0.1"},
     body:JSON.stringify({operationName:"SHOWSCoffinEvents",query:QUERY,variables:{filter:{accountIds:[ACCOUNT_ID],startDate},after}}),
     signal:AbortSignal.timeout(16000),redirect:"error"});
   if(!response.ok)throw Error("VenuePilot public API HTTP "+response.status+"; verify integration access (credentials never logged)");
-  const data=await response.json(),batch=parsePage(data);
-  for(const e of batch.events){const key=e.fullUrl||e.title+"|"+e.hold;if(!seen.has(key)){seen.add(key);all.push(e)}}
-  if(!batch.hasNext)return all;
-  if(typeof batch.next!=="string"||!batch.next)throw Error("VenuePilot pagination cursor missing");
-  after=batch.next;
+  const batch=parsePage(await response.json());
+  for(const item of batch.raw){
+   const id=providerId(item?.id);
+   if(!id){unidentified.push(toEvent(item));continue;}
+   const v=item.venue||{}, key=JSON.stringify([item.name,item.slug,item.startTime,item.doorTime,item.canceled,item.ticketsUrl,v.name,v.street1,v.city,v.state,v.timezone]);
+   const prior=byId.get(id);
+   if(!prior)byId.set(id,{item,key,conflict:false});
+   else if(prior.key!==key)prior.conflict=true;
+  }
+  if(!batch.hasNext){complete=true;break;}
+  if(typeof batch.next!=="string"||!batch.next.trim()||cursors.has(batch.next))throw Error("VenuePilot pagination cursor missing or repeated");
+  after=batch.next;cursors.add(after);
  }
- throw Error("VenuePilot event pagination exceeds bounded 240-event window; adapter needs review");
+ if(!complete)throw Error("VenuePilot event pagination exceeds bounded 240-event window; adapter needs review");
+ const entries=[...byId.values()].sort((a,b)=>String(a.item.startTime||"").localeCompare(String(b.item.startTime||"")));
+ const results=entries.map(({item,conflict})=>conflict?{hold:"Conflicting records for one VenuePilot event ID",title:String(item.name||"").slice(0,280)}:toEvent(item));
+ const needs=results.map((row,i)=>({row,i})).filter(({row})=>row.detailCandidate);
+ for(const {row,i} of needs.slice(DETAIL_LIMIT)){
+  results[i]={hold:"Public detail check cap reached; nearer records prioritized",title:row.title,url:row.detailCandidate};
+ }
+ for(let offset=0;offset<Math.min(needs.length,DETAIL_LIMIT);offset+=4){
+  await Promise.all(needs.slice(offset,Math.min(offset+4,DETAIL_LIMIT)).map(async({row,i})=>{
+   const item=entries[i].item,url=row.detailCandidate;
+   try{
+    const response=await detailRequest(url,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},
+     redirect:"error",signal:AbortSignal.timeout(10000)});
+    if(response.ok&&publicPageMatches(await response.text(),item,url)){
+     results[i]=toEvent(item,url);return;
+    }
+   }catch(_){}
+   results[i]={hold:"Event-specific public page did not corroborate VenuePilot title, Portland room and local start",title:row.title,url};
+  }));
+ }
+ return [...results,...unidentified];
 }
-module.exports={ACCOUNT_ID,ENDPOINT,QUERY,primaryTicketUrl,toEvent,parsePage,fetchCoffinEvents};
+module.exports={ACCOUNT_ID,ENDPOINT,QUERY,SOURCE_CALENDAR,providerId,primaryTicketUrl,slugPage,publicPageMatches,toEvent,parsePage,fetchCoffinEvents};

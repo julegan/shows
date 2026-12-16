@@ -233,6 +233,7 @@ function reconcile(existing,records){
    if(u.protocol!=="https:"||u.username||u.password||u.port||u.search||u.hash)return null;
    const host=u.hostname.replace(/^www\./,"").toLowerCase(),p=u.pathname;
    let valid=false;
+   if(sourceId==="coffin-club")valid=event.venue==="The Coffin Club"&&!!coffin.primaryTicketUrl(u.href);
    if(sourceId==="twilight")valid=host==="twilightcafeandbar.com"&&/^\/event\/\d{4,}(?:\/[^/]+)?\/?$/i.test(p);
    if(sourceId==="star-theater")valid=host==="startheaterportland.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="doug-fir")valid=event.venue==="Doug Fir Lounge"&&!!doug.eventUrl(u.href);
@@ -294,6 +295,17 @@ function reconcile(existing,records){
   if(!x.event){(x.hold?held:skipped).push(x);continue;}
   const e=x.event,day=e.startsAt.slice(0,10),source=e.discovery?.sourceId;
   const identity=eventIdentity(e,source);
+  if(source==="coffin-club"&&e.sourceCalendar===coffin.SOURCE_CALENDAR){
+   const previous=[...existing,...accepted].filter(v=>v.venue===e.venue&&(
+    (v.sourceCalendar===coffin.SOURCE_CALENDAR&&v.sourceEventId===e.sourceEventId)||
+    (identity&&eventIdentity(v,source)===identity)));
+   if(previous.length){
+    const same=previous.length===1&&(!previous[0].sourceEventId||previous[0].sourceEventId===e.sourceEventId)&&Date.parse(previous[0].startsAt)===Date.parse(e.startsAt)&&norm(previous[0].title)===norm(e.title)&&eventIdentity(previous[0],source)===identity;
+    if(same)skipped.push({sourceId:source,skip:"Already present (same Coffin Club occurrence)",title:e.title,url:e.url});
+    else held.push({sourceId:source,hold:"Coffin Club provider ID or permalink matches another occurrence; review title, link and time",title:e.title,url:e.url,date:day,venue:e.venue});
+    continue;
+   }
+  }
   const offbeatId=offbeatIdentity(e);
   if(offbeatId){
    const previous=[...existing,...accepted].filter(v=>offbeatIdentity(v)===offbeatId);
@@ -344,8 +356,6 @@ async function fetchItems(source){
  if(source.adapter==="mammoth-original-promoter")return mammoth.fetchEvents();
  if(source.adapter==="turntable-1905-ssr")return the1905.fetchEvents(source);
  if(source.adapter==="nova-official-schema")return nova.fetchNovaEvents();
- // Official read-only GraphQL connection requires a separate, provisioned app id.
- // This adapter is intentionally disabled until an authorized integration exists.
  if(source.adapter==="mission-official-html")return mission.fetchEvents(source);
  if(source.adapter==="lolas-mcmenamins-html")return lola.fetchEvents(source);
  if(source.adapter==="showdown-original-html")return showdown.fetchEvents(source);
