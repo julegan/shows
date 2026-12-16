@@ -45,7 +45,15 @@ test('featured artist embeds load on request and unload on switch and close', as
   await expect(frame).toHaveAttribute('title', /Spirit Possession/);
   await expect(lineup.getByRole('button', {name: 'Close player for Spirit Possession'})).toBeFocused();
   await expect(lineup.frameLocator('iframe').getByRole('button', {name: 'Play preview'})).toBeVisible();
-  expect(await frame.evaluate(node => node.getBoundingClientRect().right)).toBeLessThanOrEqual(390);
+  await expect(frame).toHaveAttribute('src', /size=large\/tracklist=false\/$/);
+  for (const width of [320, 390, 430, 1024, 390]) {
+    await page.setViewportSize({width, height: 844});
+    const box = await frame.boundingBox();
+    expect(box.x).toBeGreaterThanOrEqual(0);
+    expect(box.x + box.width).toBeLessThanOrEqual(width);
+    expect(box.height).toBeCloseTo(box.width + (box.width < 300 ? 150 : 120), 0);
+  }
+  expect(playerRequests).toHaveLength(1);
 
   await lineup.getByRole('button', {name: 'Load player for Nightfell'}).click();
   await expect(frame).toHaveCount(1);

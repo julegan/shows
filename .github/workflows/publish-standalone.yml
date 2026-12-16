@@ -65,16 +65,22 @@ jobs:
         run: |
           node tests/validate.js
           node --test tests/standalone.test.mjs
-      - name: Prepare and publish same-version assets
+      - name: Build calendar and event share cards
         if: steps.publication.outputs.deploy == 'true'
         env:
           SHOWS_GA4_MEASUREMENT_ID: ${{ vars.SHOWS_GA4_MEASUREMENT_ID }}
+        run: |
+          SHOWS_PUBLISH=1 node scripts/build-standalone.mjs
+          npm install --prefix "$RUNNER_TEMP/cards" --ignore-scripts --no-save --package-lock=false @napi-rs/canvas@0.1.80
+          NODE_PATH="$RUNNER_TEMP/cards/node_modules" node scripts/build-event-cards.mjs
+      - name: Publish same-version assets
+        if: steps.publication.outputs.deploy == 'true'
+        env:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
           set -euo pipefail
           npm exec --yes --package wrangler@4.173.1 -- wrangler --version
-          SHOWS_PUBLISH=1 node scripts/build-standalone.mjs
           npm exec --yes --package wrangler@4.173.1 -- wrangler deploy --keep-vars
       - name: Verify published bytes and receipt
         if: steps.publication.outputs.deploy == 'true'

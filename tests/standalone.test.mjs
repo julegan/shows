@@ -166,3 +166,32 @@ test('review Worker accepts only test reports and stays isolated from live servi
     globalThis.fetch = prior;
   }
 });
+
+test('calendar and event cards have distinct, consistent social metadata', async () => {
+  const {readFile} = await import('node:fs/promises');
+  const {eventCardPath,eventMetadata} = await import('../src/shows-share.mjs');
+  const home = await readFile('index.html','utf8');
+  const event = {id:'fixture',title:'A & B',venue:'Portland Hall',startsAt:'2026-12-18T20:00:00-08:00',
+    startTimeKind:'doors', artwork:{usageApproved:true,url:'https://example.org/art.png',sourceUrl:'https://example.org/show'}};
+  async function render(record, built=true) {
+    const data = 'window.SHOWS_DATASET = {"totalOccurrences":1}; window.SHOWS_EVENTS = '+JSON.stringify([record])+';';
+    const html = built ? home.replace('</head>','<!-- event cards published -->\n</head>') : home;
+    const env = {ASSETS:{fetch:async req=>new Response(new URL(req.url).pathname==='/events.js'?data:html)}};
+    return (await worker.fetch(new Request('https://shows.city/?event=fixture'),env)).text();
+  }
+  const html = await render(event);
+  const src = 'https://shows.city'+await eventCardPath(eventMetadata(event).card);
+  for (const tag of ['og:image','twitter:image']) {
+    assert.ok(home.includes('"'+tag+'" content="https://shows.city/share-card.png?v=2"'));
+    assert.equal(html.split('"'+tag+'"').length,2);
+    assert.ok(html.includes('"'+tag+'" content="'+src+'"'));
+    assert.ok(html.includes('"'+tag+':alt" content="A &amp; B · Portland Hall · Fri, Dec 18 · Doors 8:00 PM'));
+  }
+  assert.doesNotMatch(html,/example.org|share-card.png/);
+  assert.equal(html.split('"og:image:width"').length,2);
+  assert.ok(!(await render({...event,venue:'New Room'})).includes(src));
+  assert.match(await render(event,false),/share-card.png/);
+  const approved = await render({...event,artwork:{...event.artwork,socialSharingApproved:true}});
+  assert.match(approved,/https:\/\/example.org\/art.png/);
+  assert.doesNotMatch(approved,/og:image:width|og:image:height/);
+});

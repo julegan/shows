@@ -8,6 +8,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 [Run 49680405749](https://github.com/julegan/shows/actions/runs/49680405749) was denied access to new Worker scripts for #312 and #314. Production deployment to the existing Worker succeeded. [Run 49681121946](https://github.com/julegan/shows/actions/runs/49681121946) also confirmed the public repository blocks the original event. Keep that restriction and use a read-only pull request signal followed by a main-branch workflow. Use native named Previews under that Worker and retry open PRs after successful publication. Hosted verification remains pending.
 
+## December 15 browsing and sharing follow-up (proposed)
+
+The full SHOWS | PDX masthead stays in place while scrolling. Search uses at least 16px text and retains browser zoom controls. At 320px and 390px the requested Bandcamp player must show the full cover and controls. Loading remains opt-in, one artist at a time.
+
+The calendar card restores the large wordmark and single rule. Shared bills use the published title, Portland date, time label and venue. Verify both PNGs on the PR preview and check a fresh share on a phone after deployment. Source permissions and artist playback policy are unchanged.
+
 ## December 15 Cloudflare PR previews (initial implementation)
 
 Every SHOWS PR should have a review link in GitHub. Acceptance requires the served preview to match the current head, isolate feedback and analytics, update one comment on pushes and retire the preview on close. The installation run picks up open PRs. Verify the first live link after the workflow reaches main.

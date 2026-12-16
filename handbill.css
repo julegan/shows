@@ -53,6 +53,7 @@ html {
 }
 .handbill-nav button:is([aria-pressed=true],[aria-expanded=true]) { border-color: var(--ink); color: var(--ink); font-weight: 760; }
 .handbill-nav button:hover { color: var(--ink); }
+#searchPanel input { font-size: max(1rem, 16px); }
 #searchPanel, #filterPanel { padding-block: 1rem; border-bottom: 1px solid var(--hair); }
 #filterPanel:not([hidden]) { display: block; }
 /* Keep removable filters within the sticky masthead, without adding rows as tags accumulate. */
@@ -472,10 +473,18 @@ html {
   padding: 0;
   cursor: pointer;
 }
+.sheet-player {
+  container-type: inline-size;
+  width: min(100%, 400px);
+}
 .sheet-player iframe {
   display: block;
   width: 100%;
-  max-width: 400px;
-  height: 120px;
+  /* Bandcamp stacks its square cover above a fixed control strip. */
+  height: calc(100cqi + 120px);
   border: 0;
+}
+/* Below 300px Bandcamp moves its purchase and sharing links to another row. */
+@container (width < 300px) {
+  .sheet-player iframe { height: calc(100cqi + 150px); }
 }

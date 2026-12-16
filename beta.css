@@ -17,10 +17,6 @@
 }
 /* The calendar preserves its own list position when the sticky header and dialogs resize. */
 html:has(.handbill-masthead) { overflow-anchor: none; }
-.handbill-masthead.is-compact .masthead-line { display: none; }
-.handbill-masthead.is-compact h1 { margin-block: .5rem; }
-.handbill-masthead.is-compact h1 img { width: min(28vw, 10rem); }
-.handbill-masthead.is-compact .shows-edition { font-size: clamp(1rem, 2vw, 1.5rem); }
 .shows-footer { margin-top: clamp(2rem, 6vw, 5rem); background: var(--cream); }
 .shows-footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1.4rem 2rem; padding-block: 2rem 1.25rem; }
 .shows-footer-grid p { margin: .6rem 0 0; line-height: 1.5; }
@@ -44,7 +40,6 @@ html:has(.handbill-masthead) { overflow-anchor: none; }
 @media (max-width: 680px) {
   .handbill-masthead h1 img { width: min(61vw, 25rem); }
   .handbill-masthead h1 .shows-edition { font-size: clamp(1.4rem, 6vw, 2.6rem); }
-  .handbill-masthead.is-compact h1 .shows-edition { font-size: 1rem; }
   .shows-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   .shows-footer-identity { grid-column: 1 / -1; }
 }

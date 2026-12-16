@@ -16,6 +16,12 @@ This document distinguishes current implementation from target architecture. It 
 
 The Cloudflare Worker serves an allowlisted static build and the same-origin feedback receiver. The reviewed canonical branch supplies both application code and event data. Event sharing uses the approved snapshot and preserves IDs and aliases. An enabled GitHub Actions deployment consumes only latest canonical main. Its periodic check catches eligible trusted pushes made with `GITHUB_TOKEN`, while discovery retains the existing review gate. The Worker serves a publication receipt with the build, carrying forward the prior timestamp when the calendar asset hashes match. See [RELEASE-BETA.md](RELEASE-BETA.md) for the preview, activation and fallback steps. Portfolio remains an independent deployment and keeps the legacy route during validation.
 
+### Sharing a show
+
+The production build runs `node scripts/build-event-cards.mjs` after the standalone build, with the pinned canvas package from the publish workflow. It paints 1200 × 630 PNGs using local type and the existing SHOWS mark. No artist assets are fetched. The Worker uses the same prepared event and content hash to select a card, preserving separately approved social artwork. Increment the version in `eventCardPath` for layout changes. The calendar uses `share-card.png`, rendered from `share-card.svg` at native size.
+
+The build marks the HTML only after every card is written. Builds without the marker retain the calendar fallback. PR previews serve reviewed static paths using the trusted Worker from main. The [short bill](flyers/bill-v1-bc7d2da012df85ce3b47c329.png) and [multi-act bill](flyers/bill-v1-8cd971dbca01cbcac8446753.png) are visual examples from the initial build. Production regenerates matching paths on each release.
+
 ## Target: continuous source lifecycle
 
 Current per-run health and discrepancy reports provide a starting point, not a persistent historical health system. Evolve existing registries and reports rather than inventing a second source database.

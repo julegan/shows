@@ -12,28 +12,6 @@
       document.documentElement.style.setProperty("--masthead-height", masthead.offsetHeight + "px");
     }).observe(masthead);
   }
-  const masthead = document.querySelector?.(".handbill-masthead");
-  let compactMasthead = false;
-  function fitMasthead() {
-    const scrollY = window.scrollY;
-    masthead.classList.remove("is-compact");
-    const expanded = masthead.offsetHeight;
-    masthead.classList.toggle("is-compact", compactMasthead);
-    // Hold the calendar's document position as the sticky header shrinks.
-    masthead.style.marginBlockEnd = compactMasthead ? Math.max(0, expanded - masthead.offsetHeight) + "px" : "";
-    if (window.scrollY !== scrollY) window.scrollTo(0, scrollY);
-  }
-  function syncMasthead() {
-    if (!masthead || document.body.classList.contains("shows-event-modal-open")) return;
-    const next = window.scrollY > (compactMasthead ? 32 : 250);
-    if (next === compactMasthead) return;
-    compactMasthead = next;
-    fitMasthead();
-  }
-  if (masthead && typeof window.addEventListener === "function") {
-    window.addEventListener("scroll", syncMasthead, {passive:true});
-    window.addEventListener("resize", () => { if (compactMasthead) fitMasthead(); });
-  }
   const dateLong = new Intl.DateTimeFormat("en-US", {timeZone: zone, weekday: "long", month: "long", day: "numeric"});
   const dateShort = new Intl.DateTimeFormat("en-US", {timeZone: zone, month: "short", day: "numeric"});
   const dateDisplayFormat = new Intl.DateTimeFormat("en-US", {timeZone: "UTC", month: "short", day: "numeric", year: "numeric"});
@@ -549,7 +527,6 @@
   let eventOpener = null;
   function lockEventPage() {
     if (eventPageScrollY !== null) return;
-    syncMasthead();
     eventPageScrollY = window.scrollY || 0;
     document.body.style.setProperty("--shows-event-page-top", -eventPageScrollY + "px");
     document.documentElement.classList.add("shows-event-modal-open");
@@ -627,7 +604,7 @@
         player.title = "Bandcamp player for " + act.name + " — " + act.release;
         player.referrerPolicy = "no-referrer";
         player.src = "https://bandcamp.com/EmbeddedPlayer/v=2/album=" + act.albumId +
-          "/size=large/tracklist=false/artwork=small/";
+          "/size=large/tracklist=false/";
         player.addEventListener("error", () => {
           if (activePlayer?.player !== player) return;
           unloadPlayer();
@@ -802,7 +779,7 @@
     $("searchToggle").setAttribute("aria-expanded",String(searchOpen));
     if (searchOpen) {
       $("searchPanel").scrollIntoView({block:"nearest"});
-      $("search").focus();
+      $("search").focus({preventScroll:true});
     }
   });
   $("results").addEventListener("change", event => {
