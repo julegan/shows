@@ -139,6 +139,131 @@
       "musicStyles": [],
       "evidenceUrl": "https://www.bandslate.com/band/early-moods",
       "note": "Artist concert profile lists full three-act High Water Mark performance on December 20; source is the Soundcontrol promoter calendar; no automatic genre inference."
+    },
+    {
+      "title": "TWIRL",
+      "venue": "Star Theater",
+      "date": "2026-12-18",
+      "url": "https://www.startheaterportland.com/tm-event/twirl-3/",
+      "category": "Music",
+      "musicStyles": [
+        "Funk & disco",
+        "Electronic & dance"
+      ],
+      "evidenceUrl": "https://www.startheaterportland.com/tm-event/twirl-3/",
+      "note": "Original Dec 18 venue event page specifies guest vinyl DJ Connie Kway-Lewd and resident LéMix, disco, funk, boogie and house; donations benefit Rose Haven."
+    },
+    {
+      "title": "Charlie Brown III Holiday Show — 6:30 PM show",
+      "venue": "The 1905",
+      "date": "2026-12-19",
+      "url": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+      "category": "Music",
+      "musicStyles": [
+        "Jazz"
+      ],
+      "evidenceUrl": "https://www.pdxjazz.org/charlie-brown-iii",
+      "note": "PDX Jazz's artist showcase bio establishes the Portland jazz keyboardist. Original The 1905 Dec 19 ticket listing explicitly names this artist in two separate shows; other musicians and repertoire remain unknown."
+    },
+    {
+      "title": "Charlie Brown III Holiday Show — 8:30 PM show",
+      "venue": "The 1905",
+      "date": "2026-12-19",
+      "url": "https://the1905.turntabletickets.com/shows/13302/2026-12-19",
+      "category": "Music",
+      "musicStyles": [
+        "Jazz"
+      ],
+      "evidenceUrl": "https://www.pdxjazz.org/charlie-brown-iii",
+      "note": "PDX Jazz's artist showcase bio establishes the Portland jazz keyboardist. Original The 1905 Dec 19 ticket listing explicitly names this artist in two separate shows; other musicians and repertoire remain unknown."
+    },
+    {
+      "title": "12/19 Almost November, Jean Wilder, Afraid of Women, and Screenshot",
+      "venue": "The Off Beat",
+      "date": "2026-12-19",
+      "url": "https://calendar.friendsofnoise.org/shows/12-19-almost-november-jean-wilder-afraid-of-women-and-screenshot-december-19-2026-812249",
+      "category": "Music",
+      "musicStyles": [
+        "Emo"
+      ],
+      "evidenceUrl": "https://almostnovember.bandcamp.com/",
+      "note": "The Las Vegas artist self-identifies as emo; organizer's Dec 19 ticket detail names Almost November with three supporting artists (https://app.opendate.io/e/12-19-almost-november-jean-wilder-afraid-of-women-and-screenshot-december-19-2026-812249). Adjacent San Francisco venue show Dec 18 corroborates touring identity; support genres remain unknown."
+    },
+    {
+      "title": "12/21 Rotting Carcass, Miss March, Crazy Ben",
+      "venue": "The Off Beat",
+      "date": "2026-12-21",
+      "url": "https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233",
+      "category": "Music",
+      "musicStyles": [
+        "Metal"
+      ],
+      "evidenceUrl": "https://sevared.bandcamp.com/album/necro-erotic-pie",
+      "note": "Sevared Records identifies the Rotting Carcass recording as goregrind; the specialist Metal Archives identifies the Houston act and its Miss March member connection. The original Off Beat bill names both. Other performer genres and current band status are not independently confirmed; do not infer cancellation."
+    },
+    {
+      "title": "Eight Bells, Esses, Semuta",
+      "venue": "High Water Mark Lounge",
+      "date": "2027-02-05",
+      "url": "https://www.treetix.com/event/204974/soundcontrol",
+      "category": "Music",
+      "musicStyles": [
+        "Metal",
+        "Goth & darkwave"
+      ],
+      "evidenceUrl": "https://eightbellsmusic.com/home",
+      "note": "Eight Bells' own Portland biography identifies experimental metal; Portland Esses' release tags deathrock/goth and metal (https://essesmusic.bandcamp.com/album/pain-at-the-altar-of-jest). Original Soundcontrol TreeTix listing names both with Semuta; Semuta genre unreviewed."
+    },
+    {
+      "title": "1/12 Perennial, The Mistons, She-pocalypse",
+      "venue": "The Off Beat",
+      "date": "2027-01-12",
+      "url": "https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117",
+      "category": "Music",
+      "musicStyles": [
+        "Punk"
+      ],
+      "evidenceUrl": "https://perennialtheband.bandcamp.com/",
+      "note": "Perennial self-identifies as modernist punk and lists its tour; December 15 Friends of Noise original collector identifies Perennial with The Mistons and She-pocalypse. Support styles not reviewed."
+    },
+    {
+      "title": "1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band, Divers (Benefit Show)",
+      "venue": "The Off Beat",
+      "date": "2027-01-25",
+      "url": "https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-divers-benefit-show-january-25-2027-799242",
+      "category": "Music",
+      "musicStyles": [
+        "Indie & alternative",
+        "Pop"
+      ],
+      "evidenceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10",
+      "note": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding."
+    },
+    {
+      "title": "1/26 SOLD OUT Fifteen, All Girl Summer Fun Band, Corner Office (Benefit Show)",
+      "venue": "The Off Beat",
+      "date": "2027-01-26",
+      "url": "https://calendar.friendsofnoise.org/shows/1-26-sold-out-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876",
+      "category": "Music",
+      "musicStyles": [
+        "Indie & alternative",
+        "Pop"
+      ],
+      "evidenceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10",
+      "note": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding."
+    },
+    {
+      "title": "12/18 The Slightest Bits, Amy Beth and Thee Creeps, Ashby Bison, Coco",
+      "venue": "The Off Beat",
+      "date": "2026-12-18",
+      "url": "https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
+      "category": "Music",
+      "musicStyles": [
+        "Indie & alternative",
+        "Rock"
+      ],
+      "evidenceUrl": "https://theslightestbits.bandcamp.com/",
+      "note": "The organizer lists four billed acts; The Slightest Bits' own Portland artist page identifies its alternative rock."
     }
   ]
 }
