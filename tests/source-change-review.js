@@ -73,3 +73,9 @@ assert.equal(detectPublishedChanges([oldBill],[{event:updated},{event:updated}],
 assert.equal(validatePublished([oldBill],[{event:updated},{event:updated}],checkRun,checkOptions).counts.ambiguous,1);
 assert.equal(detectPublishedChanges([oldBill],observed(oldBill),checkOptions).changes.length,0);
 console.log("PASS — Off Beat renamed billing retains occurrence identity; duplicate, foreign, moved or mismatched source IDs are not inferred as updates.");
+
+const conflict={...oldBill,startTimeKind:"date-only",startsAt:"2027-01-12T00:00:00-08:00"};
+assert.equal(detectPublishedChanges([oldBill],observed(conflict),checkOptions).changes[0].kind,"Performance clock unconfirmed");
+assert.equal(validatePublished([oldBill],observed(conflict),checkRun,checkOptions).counts.held,1);
+assert.equal(detectPublishedChanges([conflict],observed(conflict),checkOptions).changes.length,0);
+assert.match(detectPublishedChanges([oldBill],observed({...updated,startTimeKind:conflict.startTimeKind,startsAt:conflict.startsAt}),checkOptions).changes[0].detail,/clock unconfirmed/);
