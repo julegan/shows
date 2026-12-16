@@ -11,17 +11,16 @@
 
 | Disposition | Records |
 | --- | ---: |
-| approved | 62 |
+| approved | 63 |
 | outside-geography | 19 |
 | possible-cross-source-match | 3 |
-| proposed | 1 |
 
 ## Original producer calendars
 
 | Producer calendar | Source records in reporting scope | Approved by ID | Proposed by ID | Needs review |
 | --- | ---: | ---: | ---: | ---: |
 | highwatermark | 59 | 59 | 0 | 0 |
-| soundcontrol | 7 | 3 | 1 | 3 |
+| soundcontrol | 7 | 4 | 0 | 3 |
 
 ## Near-term source denominator (30 / 60 / 90 days)
 
@@ -30,8 +29,8 @@ Counts describe the observed feed, not an expected quota. Missing upstream pages
 | Horizon | Through | Provider records in scope | Approved by ID | Proposed by ID | Exception / investigation |
 | --- | --- | ---: | ---: | ---: | ---: |
 | 30 days | 2027-01-14 | 16 | 16 | 0 | 0 |
-| 60 days | 2027-02-13 | 27 | 23 | 1 | 3 |
-| 90 days | 2027-03-15 | 33 | 29 | 1 | 3 |
+| 60 days | 2027-02-13 | 27 | 24 | 0 | 3 |
+| 90 days | 2027-03-15 | 33 | 30 | 0 | 3 |
 
 ## Event-by-event exceptions
 
@@ -39,7 +38,6 @@ This review queue shows pending and unresolved rows, with the nearest dated even
 
 - 2027-01-15 — [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-15-994729e5f0a0
 - 2027-01-23 — [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-23-8e200ad20dfc
-- 2027-02-05 — [Eight Bells, Esses, Semuta](https://www.treetix.com/event/204974/soundcontrol) · High Water Mark Lounge · producer soundcontrol · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a
 - 2027-02-09 — [Wolves in the Throne Room, Stygian Bough, Spirit Possession](https://www.treetix.com/event/204942/soundcontrol) · Wonder Ballroom · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-wonder-ballroom-2027-02-09-cba3ae68a926
 
 ## Full source inventory
@@ -81,7 +79,7 @@ Each feed row appears once below. Matching SHOWS IDs are references for investig
 | 31 | highwatermark | 204970 | 2027-01-30 | [Kill Michael, Ember Vale, Sonnam](https://www.treetix.com/event/204970/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-30-ba45aa038420 | Exact original TreeTix event identity in approved SHOWS data |
 | 32 | whatssofunnynetwork | 204854 | 2027-01-31 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204854/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 33 | highwatermark | 204733 | 2027-02-02 | [Karaoke Night - Free!](https://www.treetix.com/event/204733/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-02-02-adb0d066f6a9 | Exact original TreeTix event identity in approved SHOWS data |
-| 34 | soundcontrol | 204974 | 2027-02-05 | [Eight Bells, Esses, Semuta](https://www.treetix.com/event/204974/soundcontrol) | High Water Mark Lounge · Portland, OR | proposed | auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a | Present in pending discovery dataset, not yet approved |
+| 34 | soundcontrol | 204974 | 2027-02-05 | [Eight Bells, Esses, Semuta](https://www.treetix.com/event/204974/soundcontrol) | High Water Mark Lounge · Portland, OR | approved | auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a | Exact original TreeTix event identity in approved SHOWS data |
 | 35 | whatssofunnynetwork | 204855 | 2027-02-07 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204855/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 36 | soundcontrol | 204942 | 2027-02-09 | [Wolves in the Throne Room, Stygian Bough, Spirit Possession](https://www.treetix.com/event/204942/soundcontrol) | Wonder Ballroom · Portland, OR | possible-cross-source-match | auto-wonder-ballroom-2027-02-09-cba3ae68a926 | Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison |
 | 37 | highwatermark | 204734 | 2027-02-09 | [Karaoke Night - Free!](https://www.treetix.com/event/204734/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-02-09-525c5151fccb | Exact original TreeTix event identity in approved SHOWS data |

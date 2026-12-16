@@ -16,11 +16,10 @@ These links are **review-only**, not approved for embedding. Match checks compar
 - **Jonny Fest 2: Thee Cormans / Guantanamo Baywatch / Observers / Sloppy Kisses / Dark/Light / Rickets / Queens of Punk / Noxeema / DJ Truhn Juice** (2027-01-16) — SHOWS id `pdx-subvert-6afb41fd1d6647febd8712f3`; [original PDX//SUBVERT source](https://subvert.blackwaterpdx.com/); [view source flyer](https://res.cloudinary.com/gksbz5nt/image/upload/v1794851168/subvert/tabz1bjrrli2qqdbrukt.jpg). **Rights not yet approved.**
 - **Home Front / Long Knife / Defiance / Baby Killer** (2027-02-11) — SHOWS id `pdx-subvert-6b13462eff81c22f9a654a51`; [original PDX//SUBVERT source](https://subvert.blackwaterpdx.com/); [view source flyer](https://res.cloudinary.com/gksbz5nt/image/upload/v1796425138/subvert/xvv5gxewnwva0d4nmkri.png). **Rights not yet approved.**
 
-**10 direct scene listings; 10 parsed leads, 0 source-field holds; 0 proposed additions; 0 automatically approved.**
+**9 direct scene listings; 9 parsed leads, 0 source-field holds; 0 proposed additions; 0 automatically approved.**
 
 | Submitted Portland date and clock | Bands / format | Source venue | Age | Calendar reconciliation |
 | --- | --- | --- | --- | --- |
-| 2026-12-15 19:00 | Pig City / FTC / Arsenal Mall | High Limit Room | All ages (source claim) | Already in the approved calendar; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg |
 | 2026-12-18 19:00 | Spirit Possession (record release) / Nightfell / Puerta Negra | Black Water | All ages (source claim) | Already in the approved calendar; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1795236334/subvert/fg9vm5yq9yrm3ywau4lj.jpg |
 | 2027-01-02 20:00 | Fake Dust / Level / Verdant Force / Zero Sanity | Blackwater | All ages (source claim) | Already in the approved calendar; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg |
 | 2027-01-07 19:00 | Giallo / Dry Socket / World IHate / Culprit / Chopping Block | Black Water 5115 NE Sandy Blvd | All ages (source claim) | Hold: Submitted Portland date is January 7. The original flyer says January 17, 7 PM doors and 8 PM music. Confirm the date with Black Water before adding.; Notes: lmtd number of tickets available in-store at Black Water Records; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796425272/subvert/osmtkwoeynt4ej5kyhej.jpg |
@@ -37,7 +36,7 @@ Scene-source leads are not the venue roster. No coverage denominator or new appr
 
 | Priority | Date | Bill | Reconciliation |
 | --- | --- | --- | --- |
-| P0 | 2026-12-15 | Pig City / FTC / Arsenal Mall | Already in the approved calendar; [source flyer (rights unknown)](https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg) |
+No dated High Limit Room leads in this scene-source response; actual venue coverage remains unknown.
 
 Flyer links provide evidence for editorial review. This step does not embed or mirror source artwork. Event counts do not measure venue-feed completeness.
 

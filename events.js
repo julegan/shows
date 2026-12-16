@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-15",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2186,
-  "addedOccurrences": 1,
-  "batchId": "2026-12-15-offbeat-reconciliation",
-  "editorialReview": "Review-only original-source reconciliation; requires explicit human PR approval",
+  "totalOccurrences": 2207,
+  "addedOccurrences": 21,
+  "batchId": "auto-discovery-2026-12-15-139",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -320,11 +320,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-15-137",
       "addedOccurrences": 26
+    },
+    {
+      "batchId": "2026-12-15-offbeat-reconciliation",
+      "addedOccurrences": 1
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 724
+  "musicOccurrences": 728
 };
 window.SHOWS_EVENTS = [
   {
@@ -58919,6 +58923,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2026-12-16-830a20802e6d",
+    "title": "Collision",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-16T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. darkwave, EDM, industrial, hard beat dance. All genres and decades!",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/collision-2026-12-16-the-coffin-portland-7300e0",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/collision-2026-12-16-the-coffin-portland-7300e0",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_1a2cd6849fc5957eca4f516e6126e011955236a2eb2c8618c969d8bbbb764d51.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/collision-2026-12-16-the-coffin-portland-7300e0",
+      "origin": "official-event-page",
+      "credit": "20c4615a-3667-490c-ba8d-0e1beac0f6cf.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "206922",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-black-water-2026-12-17-dac6bc5e7035",
     "title": "SAD GIRL : SOLSTICE DRAG",
     "subtitle": "Source-discovered venue event · details need review",
@@ -59814,6 +59871,115 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.treetix.com/event/204969/highwatermark"
   },
   {
+    "id": "auto-coffin-club-2026-12-17-40b57a8dd272",
+    "title": "SHADOWPLAY",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-17T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. DJ Crankenstein brings you an evening of goth darkwave and industrial",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/shadowplay-2026-12-17-the-coffin-portland-340619",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/shadowplay-2026-12-17-the-coffin-portland-340619",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_e69f9c7ec3ca036afe0c6d5ddc08335d7f74929d025e8f0ccd2a682f74efeca5.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/shadowplay-2026-12-17-the-coffin-portland-340619",
+      "origin": "official-event-page",
+      "credit": "Shadow_website.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "206914",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-off-beat-2026-12-18-313a4740b464",
+    "title": "12/18 The Slightest Bits, Amy Beth and Thee Creeps, Ashby Bison, Coco",
+    "subtitle": "Start time unconfirmed · check organizer",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Artist/organizer-evidenced Indie & alternative",
+      "Artist/organizer-evidenced Rock"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "The organizer lists four billed acts; The Slightest Bits' own Portland artist page identifies its alternative rock.",
+    "classificationSourceUrl": "https://theslightestbits.bandcamp.com/",
+    "startTimeKind": "date-only",
+    "startsAt": "2026-12-18T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Off Beat",
+    "address": "8440 N Interstate Ave, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All ages",
+    "description": "The organizer confirms the December 18 lineup and venue. Its ticket header and event description disagree on doors and show times; no start clock is verified. Confirm with the organizer.",
+    "source": "The Off Beat / Friends of Noise",
+    "url": "https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "December 15 original calendar scan and organizer Opendate ticket page agree on date, venue and lineup; time intentionally unresolved.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      },
+      {
+        "name": "Friends of Noise original ticket listing",
+        "url": "https://app.opendate.io/e/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-15-offbeat-reconciliation",
+    "discovery": {
+      "sourceId": "the-off-beat",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-kenton-club-2026-12-18-f5be9166fd60",
     "title": "Achemondo-Vista House-Generifus",
     "subtitle": "Source-discovered venue event · details need review",
@@ -59996,62 +60162,6 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-24",
     "discovery": {
       "sourceId": "black-water",
-      "method": "primary-source-collection"
-    }
-  },
-  {
-    "id": "auto-the-off-beat-2026-12-18-313a4740b464",
-    "title": "12/18 The Slightest Bits, Amy Beth and Thee Creeps, Ashby Bison, Coco",
-    "subtitle": "Start time unconfirmed · check organizer",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Artist/organizer-evidenced Indie & alternative",
-      "Artist/organizer-evidenced Rock"
-    ],
-    "musicStyles": [
-      "Indie & alternative",
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "classificationEvidence": "The organizer lists four billed acts; The Slightest Bits' own Portland artist page identifies its alternative rock.",
-    "classificationSourceUrl": "https://theslightestbits.bandcamp.com/",
-    "startTimeKind": "date-only",
-    "startsAt": "2026-12-18T00:00:00-08:00",
-    "endsAt": null,
-    "venue": "The Off Beat",
-    "address": "8440 N Interstate Ave, Portland, OR 97217",
-    "neighborhood": "Kenton",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "All ages",
-    "description": "The organizer confirms the December 18 lineup and venue. Its ticket header and event description disagree on doors and show times; no start clock is verified. Confirm with the organizer.",
-    "source": "The Off Beat / Friends of Noise",
-    "url": "https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "December 15 original calendar scan and organizer Opendate ticket page agree on date, venue and lineup; time intentionally unresolved.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Off Beat / Friends of Noise",
-        "url": "https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
-        "kind": "organizer",
-        "checkedAt": "2026-12-15",
-        "originalCategories": []
-      },
-      {
-        "name": "Friends of Noise original ticket listing",
-        "url": "https://app.opendate.io/e/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-15",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-15-offbeat-reconciliation",
-    "discovery": {
-      "sourceId": "the-off-beat",
       "method": "primary-source-collection"
     }
   },
@@ -62831,6 +62941,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2026-12-19-afe5bab28926",
+    "title": "Cummunion",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-19T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Cummunion: Fuck the Holidays The holidays can be hard for queer folks. That being said, spending time with your chosen family can make everything better. So come to Cummunion, celebrate being quee",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/cummunion-2026-12-19-the-coffin-portland-dca91f",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/cummunion-2026-12-19-the-coffin-portland-dca91f",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_b6573a1ed8cf339d84d6ca17132746c50253266e5e65771ba784e386f2bf521c.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/cummunion-2026-12-19-the-coffin-portland-dca91f",
+      "origin": "official-event-page",
+      "credit": "1000002198.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "206924",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-holocene-2026-12-19-e14602356ac2",
     "title": "Laffy Taffy: Nice and Naughty Edition",
     "subtitle": "Source-discovered venue event · details need review",
@@ -63816,6 +63979,62 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-24",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2026-12-20-9bf3fde62978",
+    "title": "Now that's what I call goth",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Goth & darkwave",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Goth & darkwave"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-20T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. NOW THAT'S WHAT I CALL GOTH! ------------------------------------------------ Dj F brings the doom and boom out from the shadows. --------------- Gothix Classix Waves Dark & Cold Definitive Post-P",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_2f367823656225851a9bc41d4f165d2eaf3f276489c83d07cf075df7c33339ca.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24",
+      "origin": "official-event-page",
+      "credit": "mail.google.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "202707",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -65312,6 +65531,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2026-12-23-369e4655b1a5",
+    "title": "NIGHT CREATURES",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-23T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. DJ SHDWLF and guest DJ goth industrial darkwave deathrock, post punk, EBM synthpop witchhouse dark electro",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_1c1acd39ae09c020a6daee5aead6b7dfaf5cab55e5508a589620eb79ca7ffe16.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
+      "origin": "official-event-page",
+      "credit": "1000025297.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "208339",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-no-fun-2026-12-24-2d391355e748",
     "title": "CLOSED",
     "subtitle": "Source-discovered venue event · details need review",
@@ -65498,6 +65770,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2026-12-24-336add2d6cce",
+    "title": "CLOSED for XMAS EVE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-24T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/closed-for-xmas-eve-2026-12-24-the-coffin-portland-d1ffd9",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/closed-for-xmas-eve-2026-12-24-the-coffin-portland-d1ffd9",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_6211eb2d38ed7ae510538ed79e32b327756dc5ac53589179958033fae471527e.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/closed-for-xmas-eve-2026-12-24-the-coffin-portland-d1ffd9",
+      "origin": "official-event-page",
+      "credit": "The Coffin",
+      "usageApproved": null
+    },
+    "sourceEventId": "208341",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -65778,6 +66103,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2026-12-25-ee0abcdfcf34",
+    "title": "GOTHMAS",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-25T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Haunt the dancefloor with your chosen family DJ Sinead spinning darkwave goth and industrial 10- the witching hour Dress to kill - join us for a black Christmas",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_1c0a2c3f2e20b4daaf46644231fce95dae5f48ff8d32711cb8644d2d08e43c44.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
+      "origin": "official-event-page",
+      "credit": "gothmas2_IN.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "208617",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -66485,6 +66863,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2026-12-26-46293df65c93",
+    "title": "DEADWAVE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_92ad1fdb63a07cf2852079485689858e84cf505fabac8539ae679c78c1045958.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
+      "origin": "official-event-page",
+      "credit": "DEADWAVE_12_26_PSTR_V3.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "208804",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2026-12-26-9128dcc602c2",
     "title": "BURLY-Q REVUE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -66976,6 +67407,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-01",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2026-12-27-164d098fcf1e",
+    "title": "Genesis",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-27T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. GENESIS: All new Dark dance music only! DJ DARK DUCHESS + guest Dj each month Come dance to current artists and the best new releases from up and coming bands, curated by DJ Dark Duchess and speca",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_4cbfafad0c5bb4d6c7bd3dee97c599709a25e9880ec64ad7afc0c902f65ccf90.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+      "origin": "official-event-page",
+      "credit": "Genesis 12-27-26 (1).png",
+      "usageApproved": null
+    },
+    "sourceEventId": "202711",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -67521,6 +68005,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-01",
     "discovery": {
       "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-off-beat-2026-12-29-14a5e906769f",
+    "title": "12/29 Melt The Sound, Melt The System",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "date-only",
+    "startsAt": "2026-12-29T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Off Beat",
+    "address": "8440 N Interstate Ave, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original roster, detail and ticket identity confirm the date; printed performance clock is missing or contradictory. Start time unconfirmed. Check original organizer listing for confirmed doors and performance time.",
+    "source": "The Off Beat / Friends of Noise",
+    "url": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/812/283/compressed/Final_Slide1.jpg?1796246362",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
+      "origin": "official-event-page",
+      "credit": "Friends of Noise / The Off Beat — source-provided event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "the-off-beat",
       "method": "primary-source-collection"
     }
   },
@@ -68213,6 +68748,59 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationEvidence": "Event-specific source wording"
+  },
+  {
+    "id": "auto-coffin-club-2026-12-30-a3aae1c23784",
+    "title": "Return to the Coffin - Batcave Edition",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-30T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Dark Future Presents DJ AGITIATOR, Return to the Coffin Bat Cave Special TRADITIONAL GOTH ROCK BAT CAVE SELECTIONS CLASSIC DARKWAVE & POST PUNK",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_2155af649aed79659eebd013a1c1e97bf0844451c9ad9426b7eeeea658764dbd.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+      "origin": "official-event-page",
+      "credit": "COFFIN CLUB 12-30-2026 INSTAGRAM.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "209857",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-showdown-2026-12-30-fa5ea73db433",
@@ -69802,6 +70390,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-01-2bc9a595a558",
+    "title": "HAPPY NEW YEAR!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T12:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/happy-new-year-2027-01-01-the-coffin-portland-85542c",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/happy-new-year-2027-01-01-the-coffin-portland-85542c",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_6211eb2d38ed7ae510538ed79e32b327756dc5ac53589179958033fae471527e.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/happy-new-year-2027-01-01-the-coffin-portland-85542c",
+      "origin": "official-event-page",
+      "credit": "The Coffin",
+      "usageApproved": null
+    },
+    "sourceEventId": "209165",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
     "title": "1/1 Verde Babii & MGM Flash + Friends",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71274,6 +71915,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-03-3e69a521541d",
+    "title": "Church of Sound",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. CHURCH OF SOUND DJs Art Of Hot & Poncho 1980's Synth Pop / New wave / Industrial / Electro / Alternative 1st SUNDAYS: NO COVER 9-1am",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_bc327f75bd153eeb421647f2f5002e20cc83715164612f6d547d150759257a01.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
+      "origin": "official-event-page",
+      "credit": "JAN 3 2027.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209404",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-03-e4c24d519ed0",
     "title": "SUNDAY SESSIONS FEATURING CHARLIE BROWN III",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71890,6 +72584,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-06-42dfa4e1592e",
+    "title": "Italo Disco",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-06T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. ITALO DISCO at the Coffin! Come spin in the fog, pout in the lights, and pretend you’re the main character in a doomed Euro-club romance. Djs Tobias, Glittery Ghoul and Queen Amygdala spinning all",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/italo-disco-2027-01-06-the-coffin-portland-386eef",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/italo-disco-2027-01-06-the-coffin-portland-386eef",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_3ee775108c39438a8fed9ab57156ddf3fb194557f7444fda863d460c6d98a100.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/italo-disco-2027-01-06-the-coffin-portland-386eef",
+      "origin": "official-event-page",
+      "credit": "disco_IN.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "209920",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-01-07-b4fed93e832a",
     "title": "Mission Theater History & Art Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -72197,6 +72947,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-04",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-07-99a8100a453e",
+    "title": "SHADOWPLAY",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-07T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. DJ Crankenstein brings you an evening of goth darkwave and industrial",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/shadowplay-2027-01-07-the-coffin-portland-8c1ae5",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/shadowplay-2027-01-07-the-coffin-portland-8c1ae5",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_e69f9c7ec3ca036afe0c6d5ddc08335d7f74929d025e8f0ccd2a682f74efeca5.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/shadowplay-2027-01-07-the-coffin-portland-8c1ae5",
+      "origin": "official-event-page",
+      "credit": "Shadow_website.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209921",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -73870,6 +74673,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-11-midnight-dark-scene-review"
   },
   {
+    "id": "auto-coffin-club-2027-01-09-0a8962d6a004",
+    "title": "Sarcophagus Saloon",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. DJ Just Dave spinning an amalgamation of deep dark rhythmic anthems culled from vaults both old and new",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/sarcophagus-saloon-2027-01-09-the-coffin-portland-4c50c8",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/sarcophagus-saloon-2027-01-09-the-coffin-portland-4c50c8",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_0f5027cf99a284b1d3ef9c12e168f308064e0ef247445f936e7c5e844c571c88.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/sarcophagus-saloon-2027-01-09-the-coffin-portland-4c50c8",
+      "origin": "official-event-page",
+      "credit": "8b4dd24c39572c43b75adc78e0f43b9c53c83ad6af2edc755a98fe538a2f6a9c.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209741",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-holocene-2027-01-09-1b3ca563f54d",
     "title": "Spend The Night Presents: Portland Loves UK Garage",
     "subtitle": "Source-discovered venue event · details need review",
@@ -74019,6 +74875,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-10-b18b78780276",
+    "title": "Mausoleum",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-10T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/mausoleum-2027-01-10-the-coffin-portland-51e60a",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/mausoleum-2027-01-10-the-coffin-portland-51e60a",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_e163e1ec19379187b105378f688f87332538a0a03eb54b3c36fc66329f971579.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/mausoleum-2027-01-10-the-coffin-portland-51e60a",
+      "origin": "official-event-page",
+      "credit": "CrankMaus_IN.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209930",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -75042,6 +75951,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-14-14d541215169",
+    "title": "SHADOWPLAY",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-14T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. DJ Crankenstein brings you an evening of goth darkwave and industrial",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/shadowplay-2027-01-14-the-coffin-portland-71e14e",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/shadowplay-2027-01-14-the-coffin-portland-71e14e",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_e69f9c7ec3ca036afe0c6d5ddc08335d7f74929d025e8f0ccd2a682f74efeca5.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/shadowplay-2027-01-14-the-coffin-portland-71e14e",
+      "origin": "official-event-page",
+      "credit": "Shadow_website.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209923",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -79208,6 +80170,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-23-799ef293bb60",
+    "title": "SHUT UP AND DANCE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. SHUTUP&DANCE the darkness danceness never pandering but always pondering the atomic nucleus of the crowd that sways, slurs, and swerves towards the alternative and underground 80’s, 90’s, and 00’s",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/shut-up-and-dance-2027-01-23-the-coffin-portland-465b4e",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/shut-up-and-dance-2027-01-23-the-coffin-portland-465b4e",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_553bc7ed476da7f7d73a9afdf8ebdc53697b4d1b272ab1fca5faa1994213bf9f.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/shut-up-and-dance-2027-01-23-the-coffin-portland-465b4e",
+      "origin": "official-event-page",
+      "credit": "01.23.27 COFFIN WEB SU&D.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "206620",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-oregon-convention-center-2027-01-24-51bbac598810",
     "tags": [
       "Oddities market",
@@ -79500,7 +80515,14 @@ window.SHOWS_EVENTS = [
         "checkedAt": "2026-12-14",
         "originalCategories": []
       }
-    ]
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29801_701x397.69471796063032.jpg?v=1796063033",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/38jyey77x7",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-the-off-beat-2027-01-26-31fabe60e0f2",
@@ -80097,7 +81119,14 @@ window.SHOWS_EVENTS = [
         "checkedAt": "2026-12-14",
         "originalCategories": []
       }
-    ]
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29802_701x397.74931796845024.jpg?v=1796845024",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/7pj6g431xr",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-mission-theater-2027-01-28-c61de5f1a48c",
@@ -89419,7 +90448,14 @@ window.SHOWS_EVENTS = [
         "checkedAt": "2026-12-14",
         "originalCategories": []
       }
-    ]
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29872_701x397.72091797129563.jpg?v=1797129564",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/g3xlk1e5j6",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-alberta-rose-theatre-2027-02-24-b8cb2f325655",
@@ -102888,6 +103924,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-star-theater-2027-04-13-2b15599ddfce",
+    "title": "Shabaka",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-13T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/shabaka/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/shabaka/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/69/63/53_Original.jpg?v=2",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/shabaka/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-roseland-2027-04-13-38ac77a58016",
     "title": "The HU x Apocalyptica",
     "subtitle": "Source-discovered venue event · details need review",
@@ -104510,6 +105597,59 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-04-24-19b0804a8e6e",
+    "title": "AURELIO VOLTAIRE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-24T21:00:00-07:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official VenuePilot event listing.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/aurelio-voltaire-2027-04-24-the-coffin-portland-cd151f",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/aurelio-voltaire-2027-04-24-the-coffin-portland-cd151f",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_c6d0d8a1b7e634e2aa461d2d4ec569513a23e1107f212669c3df615214cfdec0.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/aurelio-voltaire-2027-04-24-the-coffin-portland-cd151f",
+      "origin": "official-event-page",
+      "credit": "AurelioVoltaireFliers_2027_PortlandOR.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209692",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
     }
   },
   {
