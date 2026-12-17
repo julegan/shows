@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## Minimal analytics footer disclosure (proposed December 17)
+
+Owner direction: use the same understated disclosure as Portfolio for analytics-enabled projects. Add the short sentence and an underlined “Google Analytics opt-out” link at the bottom of SHOWS. Link directly to the existing privacy-page Analytics section and native browser opt-out (instead of requiring an extension); display the disabled state on return and inactive state in previews. Acceptance: the link is accessible at narrow and wide widths, the browser refusal is persisted, and subsequent visits do not load the vendor tag. No new tracking, analytics setting, banner, or account configuration change.
+
 ## Community-facing attribution (proposed December 17)
 
 Owner-approved direction: keep the existing About SHOWS footer entry, remove the named credit from the calendar footer, explain the motivation on About, and link from its quiet project acknowledgment to the independent portfolio case study at `https://julieowens.me/projects/shows-case-study/`. The portfolio route is a separate review; publish that page before releasing the outbound link. The About page retains the public beta description and repository link. Acceptance: footer has no personal credit, its existing About link works, About names the project owner and offers the case study link. No change to calendar data, feedback, editorial policy, or automation.
