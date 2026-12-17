@@ -5,6 +5,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## Community-facing attribution (proposed December 17)
+
+Owner-approved direction: keep the existing About SHOWS footer entry, remove the named credit from the calendar footer, explain the motivation on About, and link from its quiet project acknowledgment to the independent portfolio case study at `https://julieowens.me/projects/shows-case-study/`. The portfolio route is a separate review; publish that page before releasing the outbound link. The About page retains the public beta description and repository link. Acceptance: footer has no personal credit, its existing About link works, About names the project owner and offers the case study link. No change to calendar data, feedback, editorial policy, or automation.
+
 ## The Showdown NYE set time (proposed December 16)
 
 Correct one existing occurrence, Tropical Latin Goth Club NYE Pari on December 31, to 9 p.m. show / 8 p.m. doors Pacific. [The Showdown](https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/) and its [official ticket listing](https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074?REFID=clientsitewp&pl=showdown) agree. Keep the stable ID, artwork and classification; no additions or removals. The rolling review #329 flagged the change but did not apply it. Check the exact event deep link after an approved release.

@@ -36,6 +36,20 @@ for (const width of [320,390,1440]) {
   });
 }
 
+test('the calendar links to About without a named footer credit', async ({page}) => {
+  await page.goto(site);
+  const footer = page.locator('footer');
+  await expect(footer.getByText(/Julie Owens|Built by/i)).toHaveCount(0);
+  const about = footer.getByRole('link', {name:'About SHOWS'});
+  await expect(about).toBeVisible();
+  await about.click();
+  await expect(page).toHaveURL(site+'/about/');
+  await expect(page.getByRole('heading',{name:'Why SHOWS exists'})).toBeVisible();
+  await expect(page.getByRole('link',{name:'Read the story behind SHOWS'})).toHaveAttribute('href','https://julieowens.me/projects/shows-case-study/');
+  await expect(page.getByText(/independent project by Julie Owens/)).toBeVisible();
+  await expect(page.getByRole('link',{name:'explore the public source code on GitHub'})).toHaveAttribute('href','https://github.com/julegan/shows');
+});
+
 test('submission and event correction send only review data and restore focus', async ({page}) => {
   const reports = [];
   await page.route('**/api/shows/feedback', async route => {
