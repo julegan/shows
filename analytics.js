@@ -48,6 +48,8 @@
   if (optOut) {
     const status = document.getElementById("analyticsStatus");
     optOut.hidden = !isProduction || browserOptOut || previouslyDeclined;
+    if (!isProduction) status.textContent = "Analytics is not active on this version of SHOWS.";
+    else if (browserOptOut || previouslyDeclined) status.textContent = "Analytics is off in this browser.";
     optOut.addEventListener("click", () => {
       window[optOutKey] = true;
       window.showsAnalytics.enabled = false;

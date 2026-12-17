@@ -50,6 +50,55 @@ test('the calendar links to About without a named footer credit', async ({page})
   await expect(page.getByRole('link',{name:'explore the public source code on GitHub'})).toHaveAttribute('href','https://github.com/julegan/shows');
 });
 
+for (const width of [320, 1440]) {
+  test('quiet footer analytics disclosure leads to the local opt-out at '+width, async ({page}) => {
+    await page.setViewportSize({width,height:844});
+    await page.goto(site);
+    const notice = page.locator('footer .shows-analytics-notice');
+    await expect(notice).toHaveText('This site uses Google Analytics. Google Analytics opt-out');
+    await expect(notice).toBeVisible();
+    expect(await notice.evaluate(el=>el.scrollWidth <= el.clientWidth+1)).toBe(true);
+    await notice.getByRole('link',{name:'Google Analytics opt-out'}).click();
+    await expect(page).toHaveURL(site+'/privacy/#analytics');
+    await expect(page.getByRole('heading',{name:'Analytics',exact:true})).toBeVisible();
+    await expect(page.locator('#analyticsStatus')).toHaveText('Analytics is not active on this version of SHOWS.');
+    await expect(page.locator('#analyticsOptOut')).toBeHidden();
+  });
+}
+
+test('standalone analytics opt-out persists across visits without loading the vendor tag again', async ({page}) => {
+  const fs = require('node:fs');
+  const calls = [];
+  // Simulate the production hostname using real local HTML and loader; no live analytics traffic.
+  await page.route('https://shows.city/**', route => {
+    const path = new URL(route.request().url()).pathname;
+    if (path === '/privacy/') return route.fulfill({contentType:'text/html',body:fs.readFileSync('privacy/index.html','utf8')});
+    if (path === '/site-settings.js') return route.fulfill({contentType:'application/javascript',body:"window.SHOWS_GA4_ID='G-TEST12345';"});
+    if (path === '/analytics.js') return route.fulfill({contentType:'application/javascript',body:fs.readFileSync('analytics.js','utf8')});
+    if (path.endsWith('.css')) return route.fulfill({contentType:'text/css',body:''});
+    return route.fulfill({status:404,body:''});
+  });
+  await page.route('https://www.googletagmanager.com/**', route => {
+    calls.push(route.request().url());
+    return route.fulfill({contentType:'application/javascript',body:''});
+  });
+  await page.goto('https://shows.city/privacy/#analytics');
+  const control = page.getByRole('button',{name:'Turn off analytics in this browser'});
+  await expect(control).toBeVisible();
+  await expect.poll(()=>calls.length).toBe(1);
+  await control.click();
+  await expect(page.locator('#analyticsStatus')).toHaveText('Analytics is off in this browser.');
+  await expect(control).toBeHidden();
+  expect(await page.evaluate(()=>localStorage.getItem('shows.analytics.choice.v1'))).toBe('deny');
+  expect(await page.evaluate(()=>window['ga-disable-G-TEST12345'] && !window.showsAnalytics.enabled)).toBe(true);
+  await page.reload();
+  await expect(page.locator('#analyticsStatus')).toHaveText('Analytics is off in this browser.');
+  await expect(control).toBeHidden();
+  expect(await page.evaluate(()=>window.showsAnalytics.enabled)).toBe(false);
+  await expect(page.locator('#shows-google-tag')).toHaveCount(0);
+  expect(calls.length).toBe(1);
+});
+
 test('submission and event correction send only review data and restore focus', async ({page}) => {
   const reports = [];
   await page.route('**/api/shows/feedback', async route => {

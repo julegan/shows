@@ -7,6 +7,10 @@ Owner direction, December 10, 2026: Portland first. A small dedicated audience i
 
 Configure an independent SHOWS GA4 property with a `shows.city` web stream as described in [RELEASE-BETA.md](RELEASE-BETA.md). Keep the same custom event names and reporting definitions, the Portland timezone and Monday–Sunday weeks. Compare historical portfolio figures filtered to `/projects/shows/` with new figures scoped to the standalone calendar root `/`. Archive complete pre-cutover weeks and annotate the launch week. Browser cookies and identities reset across domains, so cross-launch cohort retention is unavailable. Analytics honors GPC, DNT and the local browser choice, excludes previews, suppresses ad storage and omits URL query strings and fragments. Verify configuration and collection in the real property before release.
 
+## Minimal public disclosure and opt-out
+
+Use the same understated sentence as the Portfolio footer: “This site uses Google Analytics. Google Analytics opt-out”. On SHOWS, the link opens the Analytics section of its privacy page, where the existing first-party browser-level opt-out works without installing a browser extension. Confirm the off state for visitors already opted out or using browser privacy signals; previews make clear analytics is inactive. A saved refusal suppresses subsequent tracking in that browser; it does not erase prior analytics data or change settings on other devices. No banner, new tracking, change to the default behavior, or assertion of legal compliance is implied.
+
 ## Weekly scorecard
 
 Use completed Monday–Sunday weeks in the GA4 property's configured timezone; verify it is America/Los_Angeles before comparing with Portland event dates. Always display counts with ratios. Use the standalone root path after cutover and SHOWS-only portfolio page paths (`/projects/shows/` and the path without a trailing slash) for historical data. Use consistent identity, device, date and filter settings. Exclude test/preview traffic; separately review owner/internal traffic filters before changing property configuration. For a small audience, avoid identifying or publishing individual users, locations or behavior.
