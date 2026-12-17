@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-15",
+  "sourceCheckedAt": "2026-12-17",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2206,
-  "addedOccurrences": 1,
-  "batchId": "2026-12-15-fashion-runway-review",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2212,
+  "addedOccurrences": 6,
+  "batchId": "trusted-original-2026-12-17",
+  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -69606,67 +69606,6 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-11-midnight-dark-scene-review"
   },
   {
-    "id": "auto-showdown-2026-12-31-bc329fec9475",
-    "title": "Tropical Latin Goth Club NYE Pari",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Source-mentioned Goth & darkwave",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [
-      "Goth & darkwave"
-    ],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
-    "startTimeKind": "show",
-    "startsAt": "2026-12-31T21:00:00-08:00",
-    "endsAt": null,
-    "venue": "The Showdown",
-    "address": "1195 SE Powell Blvd, Portland, OR 97202",
-    "neighborhood": "Brooklyn",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "The Showdown and its linked TicketWeb listing confirm the December 31, 2026 event starts at 9 p.m., with doors at 8 p.m. Pacific.",
-    "source": "The Showdown",
-    "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-16",
-    "verificationMethod": "December 31 date, showtime and doors verified against The Showdown and its linked TicketWeb listing; event format not reviewed.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Showdown",
-        "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-16",
-        "originalCategories": []
-      },
-      {
-        "name": "TicketWeb",
-        "url": "https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074?REFID=clientsitewp&pl=showdown",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-16",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/13/79/34_Original.jpg",
-      "sourceUrl": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
-      "origin": "official-venue-calendar",
-      "credit": "Original Showdown event artwork, distributed by TicketWeb",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-11-09",
-    "discovery": {
-      "sourceId": "showdown",
-      "method": "primary-source-collection"
-    },
-    "doorsAt": "2026-12-31T20:00:00-08:00"
-  },
-  {
     "id": "auto-crystal-ballroom-2026-12-31-7b14a6bb573a",
     "title": "2000s New Year’s Eve Y2K Ball",
     "subtitle": "Source-discovered venue event · details need review",
@@ -70201,6 +70140,67 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     }
+  },
+  {
+    "id": "auto-showdown-2026-12-31-bc329fec9475",
+    "title": "Tropical Latin Goth Club NYE Pari",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Goth & darkwave",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Goth & darkwave"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Showdown",
+    "address": "1195 SE Powell Blvd, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "The Showdown and its linked TicketWeb listing confirm the December 31, 2026 event starts at 9 p.m., with doors at 8 p.m. Pacific.",
+    "source": "The Showdown",
+    "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-16",
+    "verificationMethod": "December 31 date, showtime and doors verified against The Showdown and its linked TicketWeb listing; event format not reviewed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-16",
+        "originalCategories": []
+      },
+      {
+        "name": "TicketWeb",
+        "url": "https://www.ticketweb.com/event/tropical-latin-goth-club-nye-showdown-saloon-tickets/14429074?REFID=clientsitewp&pl=showdown",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-16",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/13/79/34_Original.jpg",
+      "sourceUrl": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+      "origin": "official-venue-calendar",
+      "credit": "Original Showdown event artwork, distributed by TicketWeb",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-11-09",
+    "discovery": {
+      "sourceId": "showdown",
+      "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-31T20:00:00-08:00"
   },
   {
     "id": "auto-twilight-2026-12-31-1cf0ae228586",
@@ -80236,6 +80236,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-rose-theatre-2027-01-24-1da6e7a59f02",
+    "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-24T15:30:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-5/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-17",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-5/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-17",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-17",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "alberta-rose-theatre"
+    }
+  },
+  {
     "id": "auto-the-off-beat-2027-01-25-9525ae173c54",
     "title": "1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band, Divers (Benefit Show)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80808,6 +80857,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-jack-london-revue-2027-01-27-87376c330cb8",
+    "title": "Olli Soikkeli - Django Trio",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-27T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Soul'd Out Presents : Olli Soikkeli - Django Tour Doors: 7:00pm Show: 8:00pm Ages 21+ A RIVETING FINNISH GUITARIST WHO COMBINES ASTONISHING DEXTERITY AND SPEED WITH PURE SOUL IN A WAY THAT PLACES HIM AMONG THE WORTHIEST CURRENT DAY SUCCESSORS TO THE LEGACY O",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/olli-soikkeli-django-trio/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-17",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/olli-soikkeli-django-trio/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-17",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-17",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "jack-london-revue"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-27-42fbbff76c9d",
     "title": "Pocket",
     "subtitle": "Source-discovered venue event · details need review",
@@ -81244,6 +81342,55 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-alberta-rose-theatre-2027-01-28-84004824d614",
+    "title": "Low Bar Chorale",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-28T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/low-bar-chorale-2/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-17",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/low-bar-chorale-2/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-17",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-17",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "alberta-rose-theatre"
     }
   },
   {
@@ -84116,6 +84263,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-rose-theatre-2027-02-05-0c6c87d6b47d",
+    "title": "BOOKLOVER’S BURLESQUE: Erotica Edition",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-05T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/booklovers-burlesque-erotica-edition-5/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-17",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/booklovers-burlesque-erotica-edition-5/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-17",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-17",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "alberta-rose-theatre"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-02-05-3b231ffa64ee",
     "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
     "subtitle": "Source-discovered venue event · details need review",
@@ -85549,6 +85745,55 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-alberta-rose-theatre-2027-02-10-6237b1ab8a37",
+    "title": "Alash",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-10T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/alash/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-17",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/alash/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-17",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-17",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "alberta-rose-theatre"
     }
   },
   {
@@ -96327,6 +96572,47 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "muse-behavior-runway-2027-03-13",
+    "title": "Muse Behavior Runway",
+    "subtitle": "Independent designer runway · start time TBA",
+    "category": "Arts & DIY",
+    "tags": [
+      "Fashion / runway",
+      "Design"
+    ],
+    "eventFormat": "unverified",
+    "startsAt": "2027-03-13T00:00:00-08:00",
+    "startTimeKind": "date-only",
+    "endsAt": null,
+    "venue": "Crystal Ballroom",
+    "address": "1332 W Burnside St, Portland, OR 97209",
+    "neighborhood": "West End",
+    "price": "Ticket price not announced",
+    "free": null,
+    "age": "Not published",
+    "description": "The Portland runway producer plans to present five designer collections at the Crystal Ballroom. Announced designers include Sloane White Couture, Iris of Athena and Devonation. Tickets are expected in 2027; the organizer has not published a showtime or price.",
+    "source": "Muse Behavior Runway",
+    "url": "https://www.musebehaviorrunway.com/home",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-15",
+    "verificationMethod": "Original Portland runway producer announcement confirms date, year, public program and venue; time and admission unverified.",
+    "sourceCategories": [
+      "Public runway show"
+    ],
+    "sources": [
+      {
+        "name": "Muse Behavior Runway — original announcement",
+        "url": "https://www.musebehaviorrunway.com/home",
+        "kind": "organizer",
+        "checkedAt": "2026-12-15",
+        "originalCategories": [
+          "Public runway show"
+        ]
+      }
+    ],
+    "addedIn": "2026-12-15-fashion-runway-review"
+  },
+  {
     "id": "auto-45-east-2027-03-13-4ee7657c6817",
     "title": "OPEN HOUSE: AR/CO",
     "subtitle": "Source-discovered venue event · details need review",
@@ -96423,47 +96709,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "muse-behavior-runway-2027-03-13",
-    "title": "Muse Behavior Runway",
-    "subtitle": "Independent designer runway · start time TBA",
-    "category": "Arts & DIY",
-    "tags": [
-      "Fashion / runway",
-      "Design"
-    ],
-    "eventFormat": "unverified",
-    "startsAt": "2027-03-13T00:00:00-08:00",
-    "startTimeKind": "date-only",
-    "endsAt": null,
-    "venue": "Crystal Ballroom",
-    "address": "1332 W Burnside St, Portland, OR 97209",
-    "neighborhood": "West End",
-    "price": "Ticket price not announced",
-    "free": null,
-    "age": "Not published",
-    "description": "The Portland runway producer plans to present five designer collections at the Crystal Ballroom. Announced designers include Sloane White Couture, Iris of Athena and Devonation. Tickets are expected in 2027; the organizer has not published a showtime or price.",
-    "source": "Muse Behavior Runway",
-    "url": "https://www.musebehaviorrunway.com/home",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Original Portland runway producer announcement confirms date, year, public program and venue; time and admission unverified.",
-    "sourceCategories": [
-      "Public runway show"
-    ],
-    "sources": [
-      {
-        "name": "Muse Behavior Runway — original announcement",
-        "url": "https://www.musebehaviorrunway.com/home",
-        "kind": "organizer",
-        "checkedAt": "2026-12-15",
-        "originalCategories": [
-          "Public runway show"
-        ]
-      }
-    ],
-    "addedIn": "2026-12-15-fashion-runway-review"
   },
   {
     "id": "auto-roseland-2027-03-13-9a21b6f0c218",
@@ -99346,6 +99591,55 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-alberta-rose-theatre-2027-03-25-6cd7e9c847bb",
+    "title": "Consider This with Danielle Lee Tomson",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-25T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/consider-this-with-danielle-lee-tomson/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-17",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/consider-this-with-danielle-lee-tomson/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-17",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-17",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "alberta-rose-theatre"
     }
   },
   {
