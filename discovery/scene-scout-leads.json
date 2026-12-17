@@ -265,6 +265,16 @@
       "firstSeenOn": "2026-12-11"
     },
     {
+      "url": "https://fashionxt.com/tickets/",
+      "titleHint": "FashioNXT — original tickets and schedule",
+      "source": "fashion-fashionxt",
+      "from": "https://fashionxt.com/tickets/",
+      "type": "original-organizer-or-vendor-source",
+      "confidence": "research-only",
+      "why": "Public designer runway sessions only. October 7–9, 2027 is announced, but older schedule blocks must not supply this year's venue or clocks.",
+      "firstSeenOn": "2026-12-15"
+    },
+    {
       "url": "https://feverup.com/m/188755",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -963,6 +973,17 @@
       "firstSeenOn": "2026-11-08"
     },
     {
+      "url": "https://www.etix.com/ticket/p/33805811/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-17"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/34006854/late-lyrics-portland-atlantis-lounge",
       "titleHint": "Get Tickets",
       "source": "music-late-lyrics",
@@ -1049,6 +1070,17 @@
       "why": "PRE SALE STARTS 12/3 <div class=",
       "rank": 5,
       "firstSeenOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/38414049/alash-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-16"
     },
     {
       "url": "https://www.etix.com/ticket/p/38566977/deerhoof-masks-requested-by-artist-portland-doug-fir?partner_id=100",
@@ -1414,6 +1446,17 @@
       "firstSeenOn": "2026-11-09"
     },
     {
+      "url": "https://www.etix.com/ticket/p/55965285/valentine-a-night-of-circusmusic-and-love-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-16"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/56048997/dark-side-a-piece-for-assorted-lunatics-portland-alberta-rose-theatre?partner_id=100",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -1423,6 +1466,17 @@
       "why": "-sm-3--> Buy Tickets",
       "rank": 7,
       "firstSeenOn": "2026-11-29"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/56141431/low-bar-chorale-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-17"
     },
     {
       "url": "https://www.etix.com/ticket/p/56163757/white-album-xmas-portland-alberta-rose-theatre?partner_id=100",
@@ -2037,6 +2091,16 @@
       "confidence": "research-only",
       "why": "Independent Portland hip-hop and R&B performer showcases and open mics. Last dated 2026 event listed as October 29: do not fabricate later 2026 dates",
       "firstSeenOn": "2026-11-08"
+    },
+    {
+      "url": "https://www.lepasefikarunway.com/index.html",
+      "titleHint": "Le Pasefika Runway — original producer site",
+      "source": "fashion-le-pasefika",
+      "from": "https://www.lepasefikarunway.com/index.html",
+      "type": "original-organizer-or-vendor-source",
+      "confidence": "research-only",
+      "why": "Independent public runway presentations; verify original event year and Portland venue. October 24, 2026 event is historical, not inferred to recur.",
+      "firstSeenOn": "2026-12-15"
     },
     {
       "url": "https://www.pastlives.space/events",

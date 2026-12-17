@@ -1,15 +1,18 @@
-# Portland music & independent culture source scout — 2026-12-14
+# Portland music & independent culture source scout — 2026-12-17
 
 **Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.
 
 This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**30 source pages attempted; 4 inaccessible/changed; 1 newly discovered links; 224 total recorded research leads.**
+**32 source pages attempted; 4 inaccessible/changed; 2 newly discovered links; 230 total recorded research leads.**
 
 ## Source health
 
 | Page | Result | Candidate links |
 | --- | --- | ---: |
+| Muse Behavior Runway — Portland | Read-only check succeeded | 0 |
+| FashioNXT — original tickets and schedule | Read-only check succeeded | 1 |
+| Le Pasefika Runway — original producer site | Read-only check succeeded | 1 |
 | Queer Social Club Portland events | Error — Seed source exceeded size cap | 0 |
 | Rae Loft public event calendar | Read-only check succeeded | 20 |
 | Past Lives Makerspace events | Read-only check succeeded | 5 |
@@ -35,7 +38,6 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 | PDX Hip Hop Week original organizer calendar | Read-only check succeeded | 1 |
 | L’Atelier Yaffe local music collaborators | Read-only check succeeded | 4 |
 | Wilfs Restaurant & Jazz Bar original entertainment calendar | Read-only check succeeded | 8 |
-| The Coffin Club — official source watch | Read-only check succeeded | 0 |
 | High Limit Room — official source watch | Read-only check succeeded | 0 |
 | Moda Center — official source watch | Error — Seed source returned non-HTML or HTTP 404 | 0 |
 | Shanghai Tunnel — official source watch | Read-only check succeeded | 14 |
@@ -45,11 +47,12 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/44948042/come-onlets-gobuddy-holly-ritchie-valens-tribute-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | sm-3--> Buy Tickets |
+| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/33805811/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | sm-3--> Buy Tickets |
+| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/56141431/low-bar-chorale-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | sm-3--> Buy Tickets |
 
 ## First-party venue connection watches
 
-**5** additional official pages for unconnected preferred or scene venues were inspected; some are already included in the curated scout seeds. **8** active venues still lack an original URL in the registry. Neither count proves there are any or no future shows.
+**4** additional official pages for unconnected preferred or scene venues were inspected; some are already included in the curated scout seeds. **8** active venues still lack an original URL in the registry. Neither count proves there are any or no future shows.
 
 | Venue | Registry status | Next step |
 | --- | --- | --- |
@@ -69,5 +72,5 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 - Distinguish one-time announcements and repeating market series; do not turn a posted date or a vendor application deadline into an event date.
 - Deduplicate against canonical SHOWS by exact event permalink, venue/date and identity. Keep multiple independent events when genuinely separate.
 - Don't scrape private Instagram, bypass blocks, mirror flyers without rights, or automatically enable new event source adapters.
-- Prioritize actual concerts across genres, independent venues and organizers, music-specific posters, zines and unusual DIY markets. Generic farmers markets and routine bazaars are not the goal.
+- Prioritize actual concerts across genres, independent venues and organizers, public fashion runway shows, music-specific posters, zines and unusual DIY markets. Generic farmers markets and routine bazaars are not the goal.
 
