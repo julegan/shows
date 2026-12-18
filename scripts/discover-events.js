@@ -496,7 +496,7 @@ async function fetchItems(source){
   return rows;
  }
  if(source.adapter==="wonder-ballroom-html"){
-  const links=wonder.parseWonderLinks(body,source),rows=[];
+  const {links,evidence}=wonder.parseWonderCalendar(body,source),rows=[];
   for(let i=0;i<links.length;i+=4){
    const group=await Promise.all(links.slice(i,i+4).map(async link=>{
     try{
@@ -505,7 +505,7 @@ async function fetchItems(source){
      if(!detail.headers.get("content-type")?.includes("text/html"))return {hold:"Wonder Ballroom detail did not return HTML",url:link};
      const page=await detail.text();
      if(page.length>1000000)return {hold:"Wonder Ballroom detail exceeds size limit",url:link};
-     return wonder.parseWonderDetail(page,link,source);
+     return wonder.parseWonderDetail(page,link,source,evidence.get(link));
     }catch(e){return {hold:"Wonder Ballroom detail unavailable: "+String(e.message||e),url:link};}
    }));
    rows.push(...group);

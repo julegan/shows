@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {safeWonderUrl,parseWonderLinks,parseWonderDetail}=require("../scripts/wonder-importer");
+const {safeWonderUrl,parseWonderLinks,parseWonderCalendar,parseWonderDetail}=require("../scripts/wonder-importer");
 const src=require("../discovery/sources.json").sources.find(s=>s.id==="wonder-ballroom");
 assert(src);
 const url="https://wonderballroom.com/event/slift-2/wonder-ballroom/portland-oregon/";
@@ -26,6 +26,20 @@ assert.match(parseWonderDetail(page.replace("<h1>SLIFT</h1>","<h1>MOVED TO ROSEL
 assert.match(parseWonderDetail(page.replace("<h1>SLIFT</h1>","<h1>*Postponed* SLIFT</h1>"),url,src).hold,/postponed/);
 const future=page.replace("Oct 21, 2026","Feb 9, 2027").replace("Wednesday, October 21","Tuesday, February 9");
 assert.equal(parseWonderDetail(future,url,src).startDate,"2027-02-10T04:00:00.000Z");
+// The current calendar publishes its year in a month heading and the exact
+// event link carries the weekday and date; the detail independently agrees.
+const calendar='<h3>February 2027</h3><a href="'+url+'"><span>Tue, Feb 09</span></a><a href="'+url+'">SLIFT</a><h3>March 2027</h3><a href="'+other+'">Tue, Mar 02</a>';
+const proof=parseWonderCalendar(calendar,src);
+assert.deepEqual(proof.evidence.get(url),{year:2027,month:2,day:9,url});
+const yearless=future.replace("Feb 9, 2027","Feb 9");
+assert.equal(parseWonderDetail(yearless,url,src,proof.evidence.get(url)).startDate,"2027-02-10T04:00:00.000Z");
+assert.match(parseWonderDetail(yearless.replace("Tuesday, February 9","Wednesday, February 9"),url,src,proof.evidence.get(url)).hold,/weekday/);
+assert.match(parseWonderDetail(page,url,src,proof.evidence.get(url)).hold,/conflicting dates/);
+assert.match(parseWonderDetail(yearless,url,src,proof.evidence.get(other)).hold,/full dated year/);
+assert(!parseWonderCalendar(calendar.replace("Tue, Feb 09","Mon, Feb 09"),src).evidence.has(url));
+const conflict=parseWonderCalendar(calendar+'<h3>April 2027</h3><a href="'+url+'">Tue, Apr 06</a>',src);
+assert(conflict.evidence.get(url).conflict);
+assert.match(parseWonderDetail(yearless,url,src,conflict.evidence.get(url)).hold,/conflicting dates/);
 const {extract,reconcile}=require("../scripts/discover-events");
 const now=new Date("2026-10-21T20:00:00-07:00");
 const first={...e,title:"NICE AS F*#K",fullUrl:"https://wonderballroom.com/event/nice-af-early/wonder-ballroom/portland-oregon/",startDate:"2026-10-23T00:00:00.000Z"};

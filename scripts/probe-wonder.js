@@ -3,7 +3,7 @@
 /* Read-only primary venue probe: extracts official Wonder Ballroom page titles,
    date/year/showtime and confirms the event links are still accessible. */
 const assert=require("node:assert/strict");
-const {parseWonderLinks,parseWonderDetail}=require("./wonder-importer");
+const {parseWonderCalendar,parseWonderDetail}=require("./wonder-importer");
 const source=require("../discovery/sources.json").sources.find(s=>s.id==="wonder-ballroom");
 async function get(url){
  const res=await fetch(url,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},signal:AbortSignal.timeout(16000),redirect:"error"});
@@ -15,13 +15,13 @@ async function get(url){
 }
 async function main(){
  assert(source?.adapter==="wonder-ballroom-html","Wonder source must register reviewed parser");
- const links=parseWonderLinks(await get(source.url),source);
+ const {links,evidence}=parseWonderCalendar(await get(source.url),source);
  const sample=await Promise.all(links.slice(0,12).map(async url=>{
-  try{return parseWonderDetail(await get(url),url,source)}
+  try{return parseWonderDetail(await get(url),url,source,evidence.get(url))}
   catch(e){return {url,hold:String(e.message||e)}}
  }));
  const valid=sample.filter(x=>x.startDate),held=sample.filter(x=>x.hold);
- console.log(JSON.stringify({source:source.id,eventLinks:links.length,sampled:sample.length,valid:valid.length,held:held.length,samples:valid.slice(0,5).map(x=>({title:x.title,when:x.startDate})),holds:held.slice(0,5).map(x=>({url:x.url,reason:x.hold}))}));
+ console.log(JSON.stringify({source:source.id,eventLinks:links.length,datedCalendarLinks:evidence.size,sampled:sample.length,valid:valid.length,held:held.length,samples:valid.slice(0,5).map(x=>({title:x.title,when:x.startDate})),holds:held.slice(0,5).map(x=>({url:x.url,reason:x.hold}))}));
  if(links.length<8||valid.length<5)throw Error("Not enough verified Wonder Ballroom events to enable the scheduled adapter");
  console.log("PASS — Wonder Ballroom official event pages contain independent dated-year and showtime evidence");
 }

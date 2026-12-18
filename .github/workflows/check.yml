@@ -145,6 +145,16 @@ jobs:
         run: |
           node -e 'const m=require("./scripts/atlantis-importer");const s=require("./discovery/sources.json").sources.find(s=>s.id==="atlantis-lounge");m.fetchEvents(s,fetch,{maxEvents:9}).then(rows=>{const valid=rows.filter(r=>r.startDate);console.log("LIVE ATLANTIS "+JSON.stringify({checked:rows.length,verified:valid.length,held:rows.length-valid.length}));if(valid.length<3)throw Error("Under three verified original event details");}).catch(e=>{console.error("::warning::Atlantis original-source unavailable or changed: "+String(e.message||e)+"; track https://github.com/julegan/shows/issues/179");process.exitCode=1})'
 
+      - name: Observe Wonder Ballroom public source health (external warning only)
+        continue-on-error: true
+        run: |
+          node scripts/probe-wonder.js
+      - name: Check Coffin public event page against published title, date and clocks (external warning only)
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        run: |
+          node -e 'const m=require("./scripts/coffin-venuepilot");const item={slug:"night-creatures-2026-12-23-the-coffin-portland-85d804",name:"NIGHT CREATURES",startTime:"2026-12-24T06:00:00Z",doorTime:"2026-12-24T04:00:00Z"};const url=m.slugPage(item.slug);if(new Date()>new Date("2026-12-24T12:00:00Z")){console.log("Coffin dated public fixture expired");process.exit(0)}fetch(url,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},redirect:"error",signal:AbortSignal.timeout(10000)}).then(async r=>{if(!r.ok)throw Error("HTTP "+r.status);const html=await r.text();const reason=m.publicPageFailure(html,item,url);console.log("LIVE COFFIN PUBLIC DETAIL "+JSON.stringify({checked:1,verified:reason===null?1:0,reason,controlCount:[...html.matchAll(/<add-to-calendar-button\b/gi)].length,heroDate:html.includes("event-hero-chip-date"),heroTimes:html.includes("event-hero-chip-times")}));if(reason)process.exitCode=1;}).catch(e=>{console.error("LIVE COFFIN PUBLIC DETAIL FAILED: "+e.message);process.exitCode=1})'
+
       - name: Validate The Get Down first-party calendar diagnostic (offline fixtures)
         run: |
           node --check scripts/get-down-source-diagnostic.js
