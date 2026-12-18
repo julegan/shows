@@ -33,6 +33,7 @@ const proof=parseWonderCalendar(calendar,src);
 assert.deepEqual(proof.evidence.get(url),{year:2027,month:2,day:9,url});
 const yearless=future.replace("Feb 9, 2027","Feb 9");
 assert.equal(parseWonderDetail(yearless,url,src,proof.evidence.get(url)).startDate,"2027-02-10T04:00:00.000Z");
+assert.equal(parseWonderDetail(yearless.replace("February 9","February 09"),url,src,proof.evidence.get(url)).startDate,"2027-02-10T04:00:00.000Z");
 assert.match(parseWonderDetail(yearless.replace("Tuesday, February 9","Wednesday, February 9"),url,src,proof.evidence.get(url)).hold,/weekday/);
 assert.match(parseWonderDetail(page,url,src,proof.evidence.get(url)).hold,/conflicting dates/);
 assert.match(parseWonderDetail(yearless,url,src,proof.evidence.get(other)).hold,/full dated year/);

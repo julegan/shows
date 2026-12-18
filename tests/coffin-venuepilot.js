@@ -69,6 +69,27 @@ assert.equal(publicPageMatches(detail.replace("2026-12-20","2025-12-20"),unticke
 assert.equal(publicPageMatches(detail.replace("Portland, OR","Seattle, WA"),unticketed,publicUrl),false);
 assert.equal(publicPageMatches(detail.replace("Church of Sound","Different Show"),unticketed,publicUrl),false);
 assert.equal(publicPageMatches(detail+'<div data-testid="event-canceled">Canceled</div>',unticketed,publicUrl),false);
+// Observed server-rendered public hero: the JS calendar control is absent.
+const hero='<a data-testid="checkout-breadcrumb-tickets" aria-current="page" href="/e/'+unticketed.slug+'">Tickets</a>'+
+ '<div data-testid="event-hero-text"><p>The Coffin presents:</p><div><h2>Church of Sound &amp; Friends</h2>'+
+ '<ul><li data-testid="event-hero-chip-date"><span>Sun, Dec 20, 2026</span></li>'+
+ '<li data-testid="event-hero-chip-times"><span>8:30 PM Doors, 9:00 PM Show</span></li></ul>'+
+ '<address data-testid="event-hero-venue"><span>The Coffin, </span><span>421 SE Grand Ave, Portland, OR</span></address></div></div>';
+assert.equal(publicPageFailure(hero,unticketed,publicUrl),null,"The original public hero independently confirms the API when the calendar control is absent");
+assert.match(publicPageFailure(hero.replace("9:00 PM Show","9:30 PM Show"),unticketed,publicUrl),/show clock differs/);
+assert.match(publicPageFailure(hero.replace("8:30 PM Doors","7:30 PM Doors"),unticketed,publicUrl),/doors clock differs/);
+assert.equal(publicPageFailure(hero,{...unticketed,doorTime:null},publicUrl),null,"An exact show clock is sufficient when API does not supply a doors clock");
+assert.match(publicPageFailure(hero.replace(", 9:00 PM Show",""),{...unticketed,doorTime:null},publicUrl),/doors clock lacks/);
+assert.match(publicPageFailure(hero.replace("Sun, Dec 20, 2026","Sun, Dec 20, 2027"),unticketed,publicUrl),/local date differs/);
+assert.match(publicPageFailure(hero.replace("Portland, OR","Seattle, WA"),unticketed,publicUrl),/room\/address/);
+assert.match(publicPageFailure(hero.replace("Church of Sound","Another event"),unticketed,publicUrl),/title differs/);
+assert.match(publicPageFailure(hero.replace(unticketed.slug,"wrong"),unticketed,publicUrl),/breadcrumb permalink/);
+assert.match(publicPageFailure(hero.replace('aria-current="page"','aria-current="step"'),unticketed,publicUrl),/breadcrumb permalink/);
+assert.match(publicPageFailure(hero,{...unticketed,venue:{...unticketed.venue,timezone:null}},publicUrl),/timezone unverified/);
+assert.match(publicPageFailure(hero+'<div data-testid="event-canceled">Canceled</div>',unticketed,publicUrl),/cancellation/);
+assert.match(publicPageFailure(hero.replace('data-testid="event-hero-chip-date"','data-testid="event-hero-chip-date" data-testid="duplicate"'),unticketed,publicUrl),/ambiguous or missing/);
+assert.match(publicPageFailure(hero+detail.replace("20:30","19:00"),unticketed,publicUrl),/clock differs/,"Do not use the alternative hero to bypass a contradictory calendar control");
+
 assert.match(toEvent(unticketed).hold,/verify the event-specific/);
 assert.equal(toEvent(unticketed).date,"2026-12-20","API date is preserved on a review hold, not treated as published evidence");
 assert.match(toEvent({...unticketed,ticketsUrl:"https://example.org/e/invalid"},publicUrl).hold,/Unusable/);

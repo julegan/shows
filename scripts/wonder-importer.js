@@ -76,7 +76,7 @@ function parseWonderDetail(html,detailUrl,source,calendarDate=null){
  const date=titleDate||linkedDate;
  if(!date)return {hold:"Primary event title does not publish a full dated year and no exact calendar date link verifies it",title,url};
  const {month,day,year}=date;
- const text=clean(page),dateRx=new RegExp("\\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\\s+"+fullMonths[month-1]+"\\s+"+day+"\\b","i");
+ const text=clean(page),dateRx=new RegExp("\\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\\s+"+fullMonths[month-1]+"\\s+"+(day<10?"0?"+day:day)+"\\b","i");
  const visibleDate=dateRx.exec(text);
  if(!visibleDate)return {hold:"Event body date does not match the official title date",title,url};
  const expected=new Intl.DateTimeFormat("en-US",{timeZone:"UTC",weekday:"long"}).format(new Date(Date.UTC(year,month-1,day)));
