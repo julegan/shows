@@ -17,6 +17,7 @@ const holocene=require("./holocene-importer");
 const starday=require("./starday-importer");
 const kenton=require("./kenton-importer");
 const turn=require("./turnturnturn-opendate");
+const turnBilling=require("./turn-billing-review");
 const offbeat=require("./offbeat-importer");
 const aladdin=require("./aladdin-importer");
 const alberta=require("./alberta-street-pub-importer");
@@ -42,8 +43,9 @@ const {collapsedLineup}=require("./lineup-candidates");
 const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
+const intakeReview=require("./intake-review");
 const {errorCode,DetailBatchError}=require("./source-diagnostics");
-const {coffinIdentity,offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
+const {turnIdentity,coffinIdentity,offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
 const root=path.resolve(__dirname,"..");
@@ -305,8 +307,20 @@ function reconcile(existing,records){
     (identity&&eventIdentity(v,source)===identity)));
    if(previous.length){
     const same=previous.length===1&&(!previous[0].sourceEventId||previous[0].sourceEventId===e.sourceEventId)&&Date.parse(previous[0].startsAt)===Date.parse(e.startsAt)&&norm(previous[0].title)===norm(e.title)&&previous[0].url===e.url&&eventIdentity(previous[0],source)===identity;
-    if(same)skipped.push({sourceId:source,skip:"Already present (same Coffin Club occurrence)",title:e.title,url:e.url});
-    else held.push({sourceId:source,hold:"Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing",title:e.title,url:e.url,date:day,venue:e.venue});
+    if(same)skipped.push({sourceId:source,skip:"Already present (same Coffin Club occurrence)",title:e.title,url:e.url,date:day,venue:e.venue});
+    else held.push({sourceId:source,hold:"Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing",title:e.title,url:e.url,date:day,venue:e.venue,...(previous.length===1&&existing.includes(previous[0])?{approvedMatchId:previous[0].id}:{})});
+    continue;
+   }
+  }
+  const turnId=turnIdentity(e);
+  if(turnId){
+   const previous=[...existing,...accepted].filter(v=>turnIdentity(v)===turnId);
+   if(previous.length){
+    const same=previous.length===1&&Date.parse(previous[0].startsAt)===Date.parse(e.startsAt)&&
+      previous[0].title===e.title&&previous[0].url===e.url;
+    if(same)skipped.push({sourceId:source,skip:"Already present (same original Turn OpenDate event)",title:e.title,url:e.url,date:day,venue:e.venue});
+    else held.push({sourceId:source,hold:"Original Turn OpenDate event ID matches an existing listing; review billing, link, date and time",
+     title:e.title,url:e.url,date:day,venue:e.venue,...(previous.length===1&&existing.includes(previous[0])?{approvedMatchId:previous[0].id}:{})});
     continue;
    }
   }
@@ -316,19 +330,19 @@ function reconcile(existing,records){
    if(previous.length){
     const same=previous.length===1&&offbeatOccurrence(previous[0])===offbeatOccurrence(e);
     if(same&&previous[0].title===e.title&&previous[0].url===e.url){
-     skipped.push({sourceId:source,skip:"Already present (same original Off Beat event)",title:e.title,url:e.url});continue;
+     skipped.push({sourceId:source,skip:"Already present (same original Off Beat event)",title:e.title,url:e.url,date:day,venue:e.venue});continue;
     }
-    held.push({sourceId:source,hold:same?"Original Off Beat provider ID matches published occurrence; billing/permalink changed; review existing listing":"Off Beat provider ID reused or date/room differs; review identity",title:e.title,url:e.url,date:day,venue:e.venue});continue;
+    held.push({sourceId:source,hold:same?"Original Off Beat provider ID matches published occurrence; billing/permalink changed; review existing listing":"Off Beat provider ID reused or date/room differs; review identity",title:e.title,url:e.url,date:day,venue:e.venue,...(previous.length===1&&existing.includes(previous[0])?{approvedMatchId:previous[0].id}:{})});continue;
    }
   }
   // A reworded lineup at the SAME original event URL is an existing bill,
   // rather than a mystery duplicate that stalls review on every refresh.
   if(identity&&[...existing,...accepted].some(v=>sameDay(v,e)&&eventIdentity(v,source)===identity)){
-   skipped.push({sourceId:source,skip:"Already present (same original event permalink)",title:e.title,url:e.url});continue;
+   skipped.push({sourceId:source,skip:"Already present (same original event permalink)",title:e.title,url:e.url,date:day,venue:e.venue});continue;
   }
   if(existing.some(v=>v.url===e.url&&v.startsAt.slice(0,10)!==day&&(new URL(v.url).pathname.includes("/events/")||source==="atlantis-lounge"||source==="realm-pdx")&&
    !(["realm-pdx","oregon-convention-center"].includes(source)&&x.sourceDates?.includes(v.startsAt.slice(0,10))))){
-   held.push({sourceId:source,hold:"Potential reschedule of an existing event URL",title:e.title,url:e.url});continue;
+   held.push({sourceId:source,hold:"Potential reschedule of an existing event URL",title:e.title,url:e.url,date:day,venue:e.venue});continue;
   }
   // Per-event original identity takes precedence over same-title/date batching;
   // two independent sessions with the same headliner must reach comparison.
@@ -336,7 +350,7 @@ function reconcile(existing,records){
     e.venue.toLowerCase()+"|"+day+"|"+norm(e.title)+"|"+(["wonder-ballroom","mississippi-polaris","starday-tavern","turn-turn-turn","the-off-beat","aladdin-theater","mission-theater"].includes(source)?e.startsAt.slice(11,16):"");
   if(seen.has(key)||existing.some(v=>(((source==="aladdin-theater"&&aladdin.ticketUrl(e.url))||(source==="mission-theater"&&mission.eventUrl(e.url)))&&v.url===e.url&&v.venue===e.venue&&Date.parse(v.startsAt)===Date.parse(e.startsAt))||v.id===e.id||(sameDay(v,e)&&norm(v.title)===norm(e.title)&&!distinctTimedVenueShows(v,e)&&
     !(identity&&eventIdentity(v,source)&&identity!==eventIdentity(v,source))))){
-   skipped.push({sourceId:source,skip:"Already present",title:e.title,url:e.url});continue;
+   skipped.push({sourceId:source,skip:"Already present",title:e.title,url:e.url,date:day,venue:e.venue});continue;
   }
   const others=[...existing,...accepted].filter(v=>sameDay(v,e));
   if(source==="kenton-club"&&e.url===kenton.SOURCE_URL&&others.length){
@@ -345,7 +359,7 @@ function reconcile(existing,records){
   // Preserve prior date-only handling: distinct official untimed venue entries
   // are separately reviewed, never manufactured into a fake shared clock.
   if(others.some(v=>!(v.startTimeKind==="date-only"&&e.startTimeKind==="date-only")&&!distinctTimedVenueShows(v,e))){
-   held.push({sourceId:source,hold:"Same venue/date; different existing bill; manual comparison",title:e.title,url:e.url});continue;
+   held.push({sourceId:source,hold:"Same venue/date; different existing bill; manual comparison",title:e.title,url:e.url,date:day,venue:e.venue});continue;
   }
   if(others.length){
    e.tags=[...new Set([...(e.tags||[]),"Separate same-day source listing; review bill and room"])];
@@ -707,9 +721,11 @@ function renderArtistPilot(rows){
  for(const r of rows)for(const row of r.lineupResearch||[])for(const a of row.candidates)for(const p of a.priorEvidence||[])lines.push("| "+[row.title,a.name,p.artistUrl,p.eventUrl,p.styles.join(", ")].map(cell).join(" | ")+" |");
  return lines.join("\n")+"\n";
 }
-function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,artistPilot=[]){
+function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,artistPilot=[],triage=null){
  const lines=["# SHOWS automated discovery review — "+localDay(now),"",
   "Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.","",
+  intakeReview.renderSummary(triage),
+  intakeReview.renderImmediate(triage),
   sourceHealthSummary({sourceRuns,sourceRegistry,accepted:r.accepted,held:r.held,skipped:r.skipped,errors}),
   renderChangeReview(changeReview),
   renderArtistPilot(artistPilot),
@@ -719,7 +735,7 @@ function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,a
   "| --- | --- | --- | --- | --- |"];
  for(const e of r.accepted)lines.push("| "+e.startsAt.slice(0,10)+" | "+e.title.replace(/\|/g,"/")+" | "+e.venue+" | "+e.startsAt.slice(11,16)+" (doors/show unverified) | "+e.url+" |");
  lines.push("","## Held for review: "+r.held.length,"");
- for(const e of r.held)lines.push("- "+(e.sourceId?"["+e.sourceId+"] ":"")+(e.date?"("+e.date+") ":"")+(e.title||"Untitled")+" — "+e.hold+" "+(e.url||""));
+ for(const line of intakeReview.renderHeld(triage))lines.push(line);
  lines.push("","## Source errors: "+errors.length,"");
  for(const x of errors)lines.push("- "+x.source+": "+x.error);
  lines.push("","## Required editorial checks","",
@@ -735,6 +751,7 @@ async function run(opts={}){
  const parsed=parseFile(fs.readFileSync(path.join(root,"events.js"),"utf8"));
  // Apply only source-title-confirmed karaoke category corrections to the local
  // reviewed proposal; the published main dataset is unchanged until PR merge.
+ const approvedEvents=parsed.events;
  const karaoke=reclassifyKaraoke(parsed.events);
  parsed.events=karaoke.events;
  const sources=registry.sources.filter(s=>s.status==="pilot-enabled");
@@ -786,10 +803,12 @@ async function run(opts={}){
  if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/published-change-review.md"),renderChangeReview(changes));
  console.log("PUBLISHED EVENT CHANGE WATCH: "+changes.changes.length+" unique source-backed changes; "+changes.ambiguous.length+" ambiguous event URL identities; no published data updated automatically.");
  const result=reconcile(parsed.events,found);
+ const triage=intakeReview.analyze({today:localDay(now),approved:approvedEvents,accepted:result.accepted,held:result.held,validation,sourceRuns,sourceRegistry:registry.sources});
  // Source-evidence verification proposes only small, same-day edits to
  // existing bills. The corrections enter the normal owner-review dataset.
  const corrections=proposeCorrections(parsed.events,found,{today:localDay(now),sources:registry.sources});
  const billing=dantes.proposeBilling(corrections.events,found,localDay(now));
+ const turnUpdates=turnBilling.propose(billing.events,found,localDay(now));
  if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/verified-corrections-review.md"),renderVerifiedCorrections(corrections));
  console.log("VERIFIED CORRECTIONS: "+corrections.proposals.length+" source-confirmed edits prepared; "+
   corrections.heldBatch+" held as source drift. No historical data auto-published.");
@@ -816,11 +835,12 @@ async function run(opts={}){
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("SAMPLE HELDS "+JSON.stringify(result.held.slice(0,14)));
  if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("PROPOSED TITLES "+JSON.stringify(result.accepted.map(e=>({date:e.startsAt.slice(0,10),title:e.title,url:e.url}))));
  const artistPilot=artistPilotMetrics(found,sourceRuns,registry.sources,parsed.events);
- if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes,artistPilot)+
-  (billing.edits.length?"\n## Original Dante's billing updates for review\n\n"+billing.edits.map(e=>"- "+e.title.replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n":""));
- const reviewResult={...result,errors,sourceRuns,changes,corrections,billingEdits:billing.edits,treetixReview,independentMusicReview,artistPilot};
- if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length&&!billing.edits.length)return reviewResult;
- const newEvents=[...billing.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
+ if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes,artistPilot,triage)+
+  (billing.edits.length?"\n## Original Dante's billing updates for review\n\n"+billing.edits.map(e=>"- "+e.title.replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n":"")+
+  "\n## Original Turn OpenDate billing updates for review\n\n"+turnUpdates.edits.length+" prepared corrections; "+turnUpdates.heldBatch+" held as bulk drift. Same provider ID, room, date and clock required; curated/ambiguous changes stay held.\n"+turnUpdates.edits.map(e=>"- "+(e.previousTitle+" → "+e.title).replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n");
+ const reviewResult={...result,errors,sourceRuns,changes,triage,corrections,billingEdits:billing.edits,turnBillingEdits:turnUpdates.edits,treetixReview,independentMusicReview,artistPilot};
+ if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length&&!billing.edits.length&&!turnUpdates.edits.length)return reviewResult;
+ const newEvents=[...turnUpdates.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
  const batch="auto-discovery-"+localDay(now)+"-"+(process.env.GITHUB_RUN_NUMBER||"local"),prev=[...(parsed.meta.previousBatches||[])];
  if(parsed.meta.batchId!==batch)prev.push({batchId:parsed.meta.batchId,addedOccurrences:parsed.meta.addedOccurrences});
  const meta={...parsed.meta,sourceCheckedAt:localDay(now),coverageThrough:newEvents.reduce((m,e)=>e.startsAt.slice(0,10)>m?e.startsAt.slice(0,10):m,""),

@@ -177,20 +177,25 @@ function toEvent(item,verifiedPage=null){
  const venue=item.venue||{},ticketLink=primaryTicketUrl(item.ticketsUrl),id=providerId(item.id);
  const missingLink=item.ticketsUrl==null||typeof item.ticketsUrl==="string"&&!item.ticketsUrl.trim();
  const url=ticketLink||(missingLink&&verifiedPage===slugPage(item.slug)?verifiedPage:null);
- if(item.canceled)return {hold:"Official ticketing record is canceled",title,url};
- if(!title||!id)return {hold:"Missing title or stable VenuePilot event ID",title};
- if(item.canceled!==false)return {hold:"VenuePilot cancellation status is unverified",title,url};
+ // Preserve the provider's reported Pacific-local calendar day for triage,
+ // even when title, status, or room validation fails. Never infer it from
+ // the ticket slug or from an offset-less clock.
+ const reportedDate=typeof item.startTime==="string"&&/(?:Z|[+-]\d{2}:\d{2})$/i.test(item.startTime)&&Number.isFinite(Date.parse(item.startTime))&&venue.timezone==="America/Los_Angeles"?{date:localParts(item.startTime).date}:{};
+
+ if(item.canceled)return {hold:"Official ticketing record is canceled",title,url,...reportedDate};
+ if(!title||!id)return {hold:"Missing title or stable VenuePilot event ID",title,...reportedDate};
+ if(item.canceled!==false)return {hold:"VenuePilot cancellation status is unverified",title,url,...reportedDate};
  if(!/^(?:the )?coffin(?: club)?$/i.test(String(venue.name||"").trim())||
     !/^portland$/i.test(String(venue.city||"").trim())||
     !/^(?:or|oregon)$/i.test(String(venue.state||"").trim())||
     !/^421\s+(?:s(?:e|outheast)\s+)?grand\b/i.test(String(venue.street1||"").trim()))
-   return {hold:"Ticketing venue identity/address not verified as The Coffin Portland",title,url};
- if(venue.timezone&&venue.timezone!=="America/Los_Angeles")return {hold:"Ticketing venue timezone conflicts with Portland",title,url};
- if(typeof item.startTime!=="string"||!/(?:Z|[+-]\d{2}:\d{2})$/i.test(item.startTime)||!Number.isFinite(Date.parse(item.startTime)))return {hold:"Event has no valid official start time",title,url};
+   return {hold:"Ticketing venue identity/address not verified as The Coffin Portland",title,url,...reportedDate};
+ if(venue.timezone&&venue.timezone!=="America/Los_Angeles")return {hold:"Ticketing venue timezone conflicts with Portland",title,url,...reportedDate};
+ if(typeof item.startTime!=="string"||!/(?:Z|[+-]\d{2}:\d{2})$/i.test(item.startTime)||!Number.isFinite(Date.parse(item.startTime)))return {hold:"Event has no valid official start time",title,url,...reportedDate};
  if(item.doorTime&&(!Number.isFinite(Date.parse(item.doorTime))||Date.parse(item.startTime)<Date.parse(item.doorTime)))
-  return {hold:"Event begins before its published door time",title,url};
+  return {hold:"Event begins before its published door time",title,url,...reportedDate};
  const notice=nonEventNotice(title,item.description,missingLink);
- if(notice)return {...notice,title,url};
+ if(notice)return {...notice,title,url,...reportedDate};
  if(!url)return {hold:missingLink?"No ticket link; verify the event-specific public page":"Unusable original VenuePilot ticket URL",title,date:localParts(item.startTime).date,detailCandidate:missingLink?slugPage(item.slug):null};
  const artwork=getArtwork(item.images,url);
  return {title,fullUrl:url,venue:"The Coffin Club",startDate:item.startTime,originalEventId:id,originalCalendar:SOURCE_CALENDAR,

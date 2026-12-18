@@ -53,6 +53,9 @@ for(const name of ["Partition verified original additions from editorial review"
 const proposalStart=text.indexOf("      - name: Create or refresh a single rolling SHOWS review PR");
 // Stop at the next step or job, rather than treating later YAML as shell.
 const proposal=text.slice(proposalStart).split(/\n(?= {2}\S| {6}- )/)[0];
+assert(proposal.includes("## Plain-language summary"),"Rolling review opens with plain-language context");
+assert(proposal.includes("shows-discovery-outcomes.json")&&proposal.includes("m.canonicalAutoAccepted"),"Report actually accepted additions, not merely trust eligibility");
+assert(proposal.includes("Calendar trust: review priorities"),"Priority triage appears in the rolling review description");
 assert(proposal.includes('gh pr edit "$number" --body-file'),"Rolling PR body must be updated with current source evidence");
 assert(proposal.includes('git push --force-with-lease='),"Pending bot branch cannot be force-updated without a lease");
 assert(proposal.includes('gh pr create --title'),"A new reviewed PR is opened when needed");
