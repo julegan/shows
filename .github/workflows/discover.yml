@@ -374,15 +374,20 @@ jobs:
             git push --set-upstream origin "$branch"
           fi
           {
-            echo "# Combined SHOWS discovery + artwork review"
+            echo "## Plain-language summary"
             echo
-            echo "Outside the trusted-original lane, all discoveries and published-event changes remain staged for editorial review. Confirm event identity, year/date, venue, show vs doors and artwork rights. **No published events are automatically modified or removed.**"
+            echo "**Why:** Keep SHOWS current and useful by picking up new Portland events, correcting changed listings, and adding original artwork where verified."
             echo
-            echo "## Trusted-original publication outcome"
-            cat /tmp/shows-trust-summary.json
+            node -e 'const m=require("/tmp/shows-discovery-outcomes.json");console.log("**What changes:** "+m.remainingNewProposals+" new event records are proposed for your review, alongside any evidence-backed changes or artwork proposals in this branch. "+m.canonicalAutoAccepted+" new records were accepted by the existing narrowly approved automated lane during this run (canonical main, not confirmed deployment).")'
             echo
-            echo "## Discovery snapshot"
-            sed -n '1,20p' discovery/latest-review.md
+            echo "**What it achieves:** The proposed records can fill gaps in the calendar when approved. A successful source scan does not prove complete coverage, and held records can be duplicates, already listed events with changed details, or possible missing shows."
+            echo
+            echo "**Review:** Start with today's and tomorrow's listings below. Verify event identity, date, venue, time label, changed details and artwork rights; use the original listings and links in the full reports. No automatic updates or removals to prior approved events."
+            echo
+            sed -n '/^## Calendar trust: review priorities$/,/^### Known listing details/p' discovery/latest-review.md | sed '$d'
+            echo
+            echo "## Run evidence"
+            echo "The full per-source outcomes and trusted-lane decisions are in the linked action run; the counts above reflect actual canonical acceptance, not planned trust eligibility."
             echo
             echo "## Actionable verified corrections (included as event edits)"
             sed -n '1,13p' discovery/verified-corrections-review.md
