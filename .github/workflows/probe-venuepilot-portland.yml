@@ -14,7 +14,7 @@ jobs:
   discover:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -25,7 +25,7 @@ jobs:
           package-manager-cache: false
       - name: Verify offline fixtures before accessing the provider
         run: node --test tests/venuepilot-portland-probe.js
-      - name: Compare account 3434 with the documented wildcard for seven Portland dates
+      - name: Compare account 3434 with the documented wildcard across 90 Portland dates in weekly windows
         env:
           COFFIN_VENUEPILOT_APP_ID: ${{ secrets.COFFIN_VENUEPILOT_APP_ID }}
         run: node scripts/probe-venuepilot-portland.js
