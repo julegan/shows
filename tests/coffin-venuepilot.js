@@ -70,6 +70,7 @@ assert.equal(publicPageMatches(detail.replace("Portland, OR","Seattle, WA"),unti
 assert.equal(publicPageMatches(detail.replace("Church of Sound","Different Show"),unticketed,publicUrl),false);
 assert.equal(publicPageMatches(detail+'<div data-testid="event-canceled">Canceled</div>',unticketed,publicUrl),false);
 assert.match(toEvent(unticketed).hold,/verify the event-specific/);
+assert.equal(toEvent(unticketed).date,"2026-12-20","API date is preserved on a review hold, not treated as published evidence");
 assert.match(toEvent({...unticketed,ticketsUrl:"https://example.org/e/invalid"},publicUrl).hold,/Unusable/);
 
 (async()=>{
@@ -95,6 +96,7 @@ assert.match(toEvent({...unticketed,ticketsUrl:"https://example.org/e/invalid"},
  assert(rows.some(x=>/did not corroborate.*permalink differs/.test(x.hold||"")));
  const denied=await fetchCoffinEvents({appId:"b".repeat(64),request,detailRequest:async()=>({ok:false,status:403})});
  assert.equal(denied.filter(x=>/HTTP 403/.test(x.hold||"")).length,2,"Access denial is distinguishable from mismatched evidence");
+ assert(denied.filter(x=>/HTTP 403/.test(x.hold||"")).every(x=>x.date==="2026-12-20"),"Portland-local source date remains available for date-first review");
  assert.equal(denied.filter(x=>x.startDate).length,0,"An access failure never authorizes an unticketed record");
  const now=new Date("2026-12-16T00:00:00Z");
  const record=extract(rows.find(x=>x.originalEventId==="553"),source,now);

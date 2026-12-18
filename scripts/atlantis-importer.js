@@ -74,12 +74,17 @@ function detail(html,url){
  const localDay=new Date(Date.UTC(year,month-1,day));
  if(localDay.getUTCFullYear()!==year||localDay.getUTCMonth()!==month-1||localDay.getUTCDate()!==day||
     DAYS[localDay.getUTCDay()].toLowerCase()!==dayName.toLowerCase())return fail("Invalid or weekday-conflicting original date");
- const after=body.slice(m.index+m[0].length, m.index+m[0].length+120);
- // Current detail template inserts its Add to Calendar control between the
- // full date and the listed clock. Permit only that known marker, not arbitrary text.
- const clock=/^\s*(?:Add to Calendar\s+)?(\d{1,2}(?::\d\d)?\s*(?:a\.?m\.?|p\.?m\.?))\b/i.exec(after);
+ const after=body.slice(m.index+m[0].length, m.index+m[0].length+420);
+ // The visible event detail's Add to Calendar control can expose its hidden
+ // provider-menu labels in raw HTML. Only consume the finite, explicit menu
+ // vocabulary, after the known control marker; arbitrary intervening text,
+ // other dates, and unrelated clocks still fail closed.
+ const calendarProvider="(?:Add to )?(?:Google(?: Calendar)?|Apple(?: Calendar)?|Yahoo(?: Calendar)?|Outlook(?: (?:Calendar|Live|365|Online))?|Microsoft (?:365|Outlook)|Office 365|iCal(?:endar)?|ICS(?: File)?|Download (?:ICS|iCal)|Copy (?:Link|Calendar Link))";
+ const clock=new RegExp("^\\s*(?:Add to Calendar\\s+(?:"+calendarProvider+"\\s+){0,12})?(\\d{1,2}(?::\\d\\d)?\\s*(?:a\\.?m\\.?|p\\.?m\\.?))\\b","i").exec(after);
  const t=clock?time24(clock[1].replace(/\./g,"")):null;
- if(!t)return fail("Original event detail lacks a verified start clock");
+ if(!t)return {...fail("Original event detail lacks a verified start clock"),
+  // A small, single-line public-template snippet is diagnostic only.
+  clockContext:after.replace(/[\r\n\t|]/g," ").trim().slice(0,140)};
  const startDate=wallToPacific(year,month,day,t);
  if(!startDate)return fail("Invalid Pacific venue start clock");
  const description=body.slice(m.index+m[0].length+(clock?.[0].length||0))

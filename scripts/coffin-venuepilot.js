@@ -51,6 +51,10 @@ function slugPage(slug){
  return typeof slug==="string"&&/^[a-z0-9][a-z0-9-]{1,220}$/.test(slug)?primaryTicketUrl("https://tickets.venuepilot.com/e/"+slug):null;
 }
 const pacificClock=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
+function localParts(stamp){
+ const pt=Object.fromEntries(pacificClock.formatToParts(new Date(stamp)).map(p=>[p.type,p.value]));
+ return {date:[pt.year,pt.month,pt.day].join("-"),clock:pt.hour+":"+pt.minute};
+}
 function publicPageFailure(html,item,url){
  if(typeof html!=="string"||html.length>1000000)return "missing or oversized HTML";
  if(!url||url!==slugPage(item.slug))return "event-specific permalink mismatch";
@@ -70,10 +74,6 @@ function publicPageFailure(html,item,url){
   if(Object.hasOwn(attrs,name))return "duplicate calendar attributes";
   attrs[name]=m[2]??m[3];
  }
- const localParts=stamp=>{
-  const pt=Object.fromEntries(pacificClock.formatToParts(new Date(stamp)).map(p=>[p.type,p.value]));
-  return {date:[pt.year,pt.month,pt.day].join("-"),clock:pt.hour+":"+pt.minute};
- };
  const show=localParts(item.startTime);
  const doors=Number.isFinite(Date.parse(item.doorTime))?localParts(item.doorTime):null;
  const sameClock=attrs.starttime===show.clock||(doors?.date===show.date&&attrs.starttime===doors.clock);
@@ -117,7 +117,7 @@ function toEvent(item,verifiedPage=null){
   return {hold:"Event begins before its published door time",title,url};
  const notice=nonEventNotice(title,item.description,missingLink);
  if(notice)return {...notice,title,url};
- if(!url)return {hold:missingLink?"No ticket link; verify the event-specific public page":"Unusable original VenuePilot ticket URL",title,detailCandidate:missingLink?slugPage(item.slug):null};
+ if(!url)return {hold:missingLink?"No ticket link; verify the event-specific public page":"Unusable original VenuePilot ticket URL",title,date:localParts(item.startTime).date,detailCandidate:missingLink?slugPage(item.slug):null};
  const artwork=getArtwork(item.images,url);
  return {title,fullUrl:url,venue:"The Coffin Club",startDate:item.startTime,originalEventId:id,originalCalendar:SOURCE_CALENDAR,
   timeEvidence:"VenuePilot official announced-event API startTime; editorial show/doors confirmation required",
@@ -159,7 +159,7 @@ async function fetchCoffinEvents({appId=process.env.COFFIN_VENUEPILOT_APP_ID,req
  const results=entries.map(({item,conflict})=>conflict?{hold:"Conflicting records for one VenuePilot event ID",title:String(item.name||"").slice(0,280)}:toEvent(item));
  const needs=results.map((row,i)=>({row,i})).filter(({row})=>row.detailCandidate);
  for(const {row,i} of needs.slice(DETAIL_LIMIT)){
-  results[i]={hold:"Public detail check cap reached; nearer records prioritized",title:row.title,url:row.detailCandidate};
+  results[i]={hold:"Public detail check cap reached; nearer records prioritized",title:row.title,date:row.date,url:row.detailCandidate};
  }
  for(let offset=0;offset<Math.min(needs.length,DETAIL_LIMIT);offset+=4){
   await Promise.all(needs.slice(offset,Math.min(offset+4,DETAIL_LIMIT)).map(async({row,i})=>{
@@ -172,7 +172,7 @@ async function fetchCoffinEvents({appId=process.env.COFFIN_VENUEPILOT_APP_ID,req
     else reason=publicPageFailure(await response.text(),item,url);
     if(reason===null){results[i]=toEvent(item,url);return;}
    }catch(e){reason=/timeout|abort/i.test(String(e?.name||""))?"request timeout":"request failed or redirect rejected";}
-   results[i]={hold:"Event-specific public page did not corroborate VenuePilot title, Portland room and local start: "+reason,title:row.title,url};
+   results[i]={hold:"Event-specific public page did not corroborate VenuePilot title, Portland room and local start: "+reason,title:row.title,date:row.date,url};
   }));
  }
  return [...results,...unidentified];

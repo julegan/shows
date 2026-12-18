@@ -41,7 +41,9 @@ class DetailBatchError extends Error {
   }
   const summary=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,5)
    .map(([reason,n])=>n+" × "+reason).join("; ");
-  super(message+" ("+held.length+" detail holds"+(summary?": "+summary:"")+")");
+  const context=held.find(r=>typeof r.clockContext==="string"&&r.clockContext)?.clockContext;
+  const template=context?"; public date/clock context: "+context.replace(/[\r\n|]/g," ").slice(0,140):"";
+  super(message+" ("+held.length+" detail holds"+(summary?": "+summary:"")+template+")");
   this.name="DetailBatchError";
   this.held=held;
   this.examined=rows.length;

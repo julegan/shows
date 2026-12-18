@@ -61,6 +61,10 @@ const updatedTemplate=page("Mango Twist- Live Music & Dancing!","Wednesday, Dece
 const mangoUrl="https://mississippipizza.com/event/mango-twist-live-music-dancing/";
 const mango=detail(updatedTemplate,mangoUrl);
 assert.equal(mango.startDate,"2026-12-17T04:30:00.000Z");
+const menuTemplate=updatedTemplate.replace("</div><p>8:30 pm</p>","</div><ul><li>Google Calendar</li><li>Apple Calendar</li><li>Outlook 365</li><li>Outlook Live</li><li>Yahoo Calendar</li><li>iCalendar</li></ul><p>8:30 pm</p>");
+assert.equal(detail(menuTemplate,mangoUrl).startDate,"2026-12-17T04:30:00.000Z","A finite calendar-provider menu does not obscure the dated listed clock");
+assert(detail(menuTemplate.replace("Yahoo Calendar","Next show starts"),mangoUrl).hold,"An unrelated text token is not skipped");
+assert(detail(menuTemplate.replace("Add to Calendar","Upcoming shows"),mangoUrl).hold,"The known control marker is required");
 assert(mango.sourceVerifiedMusic);
 assert.equal(extract(mango,source,new Date("2026-12-15T12:00:00-08:00")).event.startTimeKind,"listed");
 const accentedDetail=detail(page("Ménage Àh Twats","Thursday, December 17, 2026","Add to Calendar 8 pm","A Portland musical comedy trio"),accented);
