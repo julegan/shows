@@ -140,3 +140,32 @@ assert.match(toEvent({...unticketed,name:"HAPPY NEW YEAR!",description:"<p>&nbsp
 assert(toEvent({...raw,name:"Closed Casket"}).fullUrl,"Do not suppress a band or bill with Closed in the name");
 assert(toEvent({...raw,name:"HAPPY NEW YEAR!",description:"DJ show, doors at 8"}).fullUrl,
  "Do not conflate real holiday programming with an empty greeting");
+
+// A renamed ticket link on a manually curated bill is not a new show.
+const {coffinIdentity,detectPublishedChanges,validatePublished}=require("../scripts/source-change-review");
+const current={id:"auto-coffin-current",title:"KRAMPUS NACHT",venue:"The Coffin Club",
+ startsAt:"2026-12-18T20:30:00-08:00",startTimeKind:"listed",
+ url:"https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d",
+ sourceCalendar:SOURCE_CALENDAR,sourceEventId:"987",discovery:{sourceId:"coffin-club"}};
+const previous={id:"manually-curated",title:"Krampus Nacht: Earlier Lineup",venue:current.venue,
+ startsAt:current.startsAt,startTimeKind:"show",url:current.url.replace("krampus-nacht","krampus-ball")};
+const observation={event:current,sourceId:"coffin-club"};
+assert.equal(coffinIdentity(previous),"96812d");
+assert.equal(coffinIdentity(observation),"96812d");
+assert.equal(coffinIdentity({...previous,venue:"Other Room"}),null);
+assert.equal(coffinIdentity({...previous,url:previous.url.replace("tickets.venuepilot.com","example.com")}),null);
+assert.equal(coffinIdentity({...previous,url:previous.url+"?unsafe=1"}),null);
+assert.equal(coffinIdentity({...previous,url:previous.url.replace("96812d","96812d-extra")}),null);
+const renamed=reconcile([previous],[observation]);
+assert.equal(renamed.accepted.length,0);
+assert.equal(renamed.held.length,1);
+assert.match(renamed.held[0].hold,/matches an existing event/);
+const opts={today:"2026-12-18"};
+assert.equal(detectPublishedChanges([previous],[observation],opts).changes[0].kind,"Original Coffin ticket link changed");
+assert.equal(validatePublished([previous],[observation],[],opts).rows[0].status,"changed");
+assert.equal(validatePublished([previous],[observation,observation],[],opts).rows[0].status,"ambiguous");
+assert.equal(detectPublishedChanges([previous],[observation,observation],opts).changes.length,0);
+const corrected={...previous,url:current.url,title:"Krampus Nacht: Current Lineup"};
+assert.equal(validatePublished([corrected],[observation],[],opts).rows[0].status,"observed");
+assert.equal(detectPublishedChanges([corrected],[observation],opts).changes.length,0);
+console.log("PASS — Coffin renamed permalink is linked to existing listing and flagged for review, not added again");
