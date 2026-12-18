@@ -52,6 +52,17 @@ Maintain accessible date-first browsing, search, genre/activity filters, Places 
 
 Canonical code and data live here. The owner-approved public beta target is `https://shows.city/`. Follow [RELEASE-BETA.md](RELEASE-BETA.md) for deployment approval, parity checks and rollback. Keep the legacy Portfolio snapshot and publication lane until their replacement is verified.
 
+## Plain-language ticket and pull request summaries
+
+Every issue and pull request created or updated by the assistant must begin its description with a short, plain-language summary that Julie can understand without reading the diff, commit history, logs or technical explanation. Use a clear, outcome-focused title. Answer these questions in ordinary language:
+
+- **Why:** What problem or opportunity prompted the work, and who or what is affected?
+- **What changes:** What will the proposed work or commits effectively do? Describe visible behavior or operational changes, not just implementation steps.
+- **What it achieves:** What outcome is intended, and what has actually been demonstrated? State significant limitations, outstanding work and what is not changing when relevant.
+- **Review:** What does Julie need to check or decide? For PRs, distinguish verified results from expected outcomes, report any checks not run, and link the relevant evidence or preview.
+
+Keep the opening summary concise; use examples or before/after results where they clarify the impact. Put engineering details, implementation terminology, commit references and detailed test evidence below it rather than making them the explanation. For issues, describe the intended outcome and acceptance criteria without claiming it has already been delivered. Update the PR summary as commits and verification results change, before requesting review. Passing automated checks alone must not be presented as proof of a live outcome.
+
 ## Preview before approval
 
 For each PR, provide the verified Cloudflare link from the GitHub Actions bot comment alongside the PR link. Check the commit matches. If unavailable, diagnose the preview workflow from repository evidence and report the blocker; never manually deploy or broaden access to work around it. Keep review browser-based for interface changes, and distinguish code/CI checks from actual device and hosted verification. Documentation-only PRs require no new live deployment or external setup to review. See [RELEASE-BETA.md](RELEASE-BETA.md).
