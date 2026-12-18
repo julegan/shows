@@ -1,22 +1,22 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-18T18:45:13.895Z; Portland date: 2026-12-18. This workflow does not publish images.
+Generated 2026-12-18T19:46:33.850Z; Portland date: 2026-12-18. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
 - Upcoming music listings: **331**
-- Already have image references: **235**
-- Missing artwork: **96**
-- Missing listings with supported individual source pages: **9**
+- Already have image references: **236**
+- Missing artwork: **95**
+- Missing listings with supported individual source pages: **8**
 - Missing listings needing another source or individual permalink: **87**
 - Highest priority: **2026-12-18 and 2026-12-19** (all event types, including unknown)
 - Near-term events: **66**; eligible source pages: **16**
 - Near-term eligible source rechecks this run: **16** of **16** (never truncated by the backlog budget)
 - Missing music artwork beyond tomorrow: **0** in coming week, **6** beyond
-- Rotating older-art batch: **0** of **0** (requested 146; backlog budget 200; total requests include all eligible today/tomorrow)
+- Rotating older-art batch: **0** of **0** (requested 147; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **22**; artwork proposed: **1**; other responses: **10**
+- Total original event-page requests attempted: **22**; artwork proposed: **0**; other responses: **10**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -28,14 +28,14 @@ A source title match confirms the linked page still mentions this bill; it does 
 | A Solstice + Stevie Nicks Celebration (Turn! Turn! Turn!) | 2026-11-03 | HTTP_404 | https://app.opendate.io/e/a-solstice-stevie-nicks-celebration-december-18-2026-796890 |
 | Simple Shapes w/ Blister, Slender Gems, Mr. Boy (Twilight Cafe and Bar) | 2026-11-19 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/469098/simple-shapes-w-blister-slender-gems-mr-boy |
 | Icecaps + Afraid Of Women + All This At Hometown Prices + Billy Cracraft (Turn! Turn! Turn!) | 2026-12-17 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/icecaps-afraid-of-women-all-this-at-hometown-prices-billy-cracraft-december-18-2026-820218 |
-| Krampus Nacht: Ghost Fetish / Nightsister / Mourning Service (The Coffin Club) | 2026-12-18 | PROPOSED | https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d |
+| Krampus Nacht: Ghost Fetish / Nightsister / Mourning Service (The Coffin Club) | 2026-12-18 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d |
 | THE PRIXIES (Pixies tribuite) with Radio Clash (The Clash tribute) & The Bright Lights (Interpol tribute) (Dante's) | 2026-12-01 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/the-prixies-pixies-tribuite-with-radio-clash-the-clash-tribute-the-bright-lights-interpol-tribute/ |
 | TWIRL (Star Theater) | 2026-12-10 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/twirl-3/ |
 | HOTWAX disco~glam~metal~punk~hiphop (Dante's) | 2026-12-01 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-30/ |
 | FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more (Star Theater) | 2026-12-06 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/ |
 | You, The Audience • TBA • TBA (No Fun) | 2026-10-18 | HTTP_404 | https://www.nofunportland.com/events/you-the-audience-tba-tba |
 | 12/19 Almost November, Jean Wilder, Afraid of Women, and Screenshot (The Off Beat) | 2026-12-04 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-19-almost-november-jean-wilder-afraid-of-women-and-screenshot-december-19-2026-812249 |
-| Xmas Party w/ The Neon Prairie Dogs + Black Shelton (Turn! Turn! Turn!) | 2026-12-07 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/xmas-party-w-the-neon-prairie-dogs-black-shelton-december-19-2026-814224 |
+| Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton (Turn! Turn! Turn!) | 2026-12-18 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224 |
 | Cumbia Night! (Twilight Cafe and Bar) | 2026-12-05 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/469751/cumbia-night |
 | Cummunion (The Coffin Club) | 2026-12-15 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/cummunion-2026-12-19-the-coffin-portland-dca91f |
 | Magenta Wave with Marble (Dante's) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/magenta-wave-with-guests/ |
@@ -78,10 +78,9 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 ## Event-specific original-page check outcomes
 
-- SOURCE_TITLE_TOKEN_MATCH: 11
+- SOURCE_TITLE_TOKEN_MATCH: 12
 - HTTP_404: 7
 - FETCH_ERROR: 2
-- PROPOSED: 1
 - NO_EVENT_IMAGE: 1
 
 ## Missing music artwork by venue
@@ -99,13 +98,12 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Alberta Street Pub | 1 | 0 |
 | High Limit Room | 1 | 0 |
 | Starday Tavern | 1 | 0 |
-| The Coffin Club | 1 | 1 |
 | The Midnight Society | 1 | 0 |
 | The Off Beat | 1 | 1 |
 
 ## Proposed source-linked artwork
 
-- **Krampus Nacht: Ghost Fetish / Nightsister / Mourning Service** (The Coffin Club): https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d — image: https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87767-3f829bcbcc43fb39c361b4bf59dba48721b25422063127e5a5e2655ff4ea4b62.jpg
+No new verified images proposed in this batch. The action completed successfully but created no PR.
 
 ## Unsupported or unavailable source pages
 
