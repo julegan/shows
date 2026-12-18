@@ -1,6 +1,6 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-18T19:46:33.850Z; Portland date: 2026-12-18. This workflow does not publish images.
+Generated 2026-12-18T20:41:42.489Z; Portland date: 2026-12-18. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
@@ -14,7 +14,7 @@ Image URLs must be reviewed for event identity, attribution, suitability and usa
 - Near-term events: **66**; eligible source pages: **16**
 - Near-term eligible source rechecks this run: **16** of **16** (never truncated by the backlog budget)
 - Missing music artwork beyond tomorrow: **0** in coming week, **6** beyond
-- Rotating older-art batch: **0** of **0** (requested 147; backlog budget 200; total requests include all eligible today/tomorrow)
+- Rotating older-art batch: **0** of **0** (requested 148; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
 - Total original event-page requests attempted: **22**; artwork proposed: **0**; other responses: **10**
 

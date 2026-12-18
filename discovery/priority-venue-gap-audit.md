@@ -19,9 +19,9 @@ Both groups have equal editorial priority. **Approved** counts all categories, n
 | preferred | Black Water | checked (4 raw) | 8 | 5 | 3 | 1 | 4 | 4 | 0 | 0 |
 | preferred | High Water Mark Lounge | checked (57 raw) | 22 | 7 | 7 | 2 | 22 | 22 | 0 | 0 |
 | preferred | Twilight Cafe and Bar | checked (24 raw) | 10 | 9 | 0 | 7 | 10 | 10 | 0 | 0 |
-| preferred | The Coffin Club | checked (26 raw) | 17 | 5 | 12 | 0 | 21 | 17 | 0 | 4 |
+| preferred | The Coffin Club | checked (26 raw) | 17 | 5 | 12 | 0 | 19 | 14 | 1 | 4 |
 | preferred | Star Theater | checked (42 raw) | 14 | 14 | 0 | 13 | 14 | 14 | 0 | 0 |
-| preferred | Dante's | checked (41 raw) | 28 | 8 | 18 | 1 | 32 | 28 | 0 | 4 |
+| preferred | Dante's | checked (42 raw) | 28 | 8 | 18 | 1 | 32 | 28 | 0 | 4 |
 | preferred | Roseland Theater | checked (37 raw) | 5 | 0 | 5 | 0 | 10 | 9 | 0 | 1 |
 | preferred | Wonder Ballroom | checked (28 raw) | 6 | 0 | 6 | 0 | 7 | 5 | 0 | 2 |
 | preferred | Hawthorne Theatre | checked (40 raw) | 9 | 4 | 5 | 2 | 18 | 18 | 0 | 0 |
@@ -42,7 +42,7 @@ Both groups have equal editorial priority. **Approved** counts all categories, n
 | preferred | Moda Center | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | preferred | Kenton Club | checked (14 raw) | 14 | 14 | 0 | 13 | 14 | 14 | 0 | 0 |
 | preferred | Shanghai Tunnel | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
-| preferred | Turn! Turn! Turn! | checked (20 raw) | 16 | 12 | 2 | 12 | 15 | 12 | 0 | 3 |
+| preferred | Turn! Turn! Turn! | checked (20 raw) | 16 | 12 | 2 | 12 | 15 | 15 | 0 | 0 |
 | preferred | Starday Tavern | checked (1595 raw) | 21 | 1 | 19 | 0 | 17 | 16 | 0 | 1 |
 | preferred | The Off Beat | checked (21 raw) | 19 | 19 | 0 | 13 | 18 | 18 | 0 | 0 |
 | scene | The Alleyway | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
@@ -112,9 +112,8 @@ No cases identified in this run.
 | Roseland Theater | review needed | 1 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
 | Show Bar at Revolution Hall | review needed | 1 source records not conservatively matched to approved events; 3 held original records (0 dated, 3 undated). Verif |
 | Starday Tavern | review needed | 1 source records not conservatively matched to approved events; 44 held original records (0 dated, 44 undated). Ver |
-| The Coffin Club | review needed | 4 source records not conservatively matched to approved events; 1 held original records (1 dated, 0 undated). Verif |
+| The Coffin Club | review needed | 5 source records not conservatively matched to approved events; 4 held original records (4 dated, 0 undated). Verif |
 | The Showdown | review needed | 1 source records not conservatively matched to approved events; 11 held original records (0 dated, 11 undated). Ver |
-| Turn! Turn! Turn! | review needed | 3 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Wonder Ballroom | review needed | 2 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
 
 ### Research event-specific genre evidence (not automatic tagging)
@@ -158,10 +157,6 @@ These items were parsable from a connected first-party source and were **not** m
 - 2027-01-15 — [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) — held for reconciliation
 - 2027-01-23 — [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) — held for reconciliation
 - 2026-12-20 — [VACILANDO followed by Sinferno Cabaret](https://www.danteslive.com/tm-event/vacilando-followed-by-sinferno-cabaret/) — held for reconciliation
-### Turn! Turn! Turn! (3 review)
-- 2026-12-19 — [Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton](https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224) — held for reconciliation
-- 2026-12-20 — [Junkface + Happy Sad Face (LA) + Sweet Treats](https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331) — held for reconciliation
-- 2026-12-21 — [The Windshields (Wipers) w/ Karaoke After](https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228) — held for reconciliation
 ### Alberta Street Pub (3 review)
 - 2026-12-22 — [Bridgetown Trivia on the Heated Patio!](https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx) — held for reconciliation
 - 2026-12-26 — [Ms Vee](https://www.albertastreetpub.com/music/2026/12/26/ms-vee) — held for reconciliation
@@ -197,7 +192,7 @@ These items were parsable from a connected first-party source and were **not** m
 
 Connected parsers can miss listings, dates, and some rooms. Investigate these gaps instead of using event-count growth as a proxy for completeness.
 
-- **The Coffin Club**: checked; 1 held records with a date in this window.
+- **The Coffin Club**: checked; 4 held records with a date in this window.
 - **Roseland Theater**: checked; 2 held records without a parseable date.
 - **Wonder Ballroom**: checked; 1 held records without a parseable date.
 - **Hawthorne Theatre**: checked; 1 held records without a parseable date.
@@ -236,10 +231,10 @@ P0–P2 are consecutive rolling Portland-local windows. Parsed source observatio
 
 | Priority | Dates | Known listings | Meaningful | Genre tagged / known music | Distinct classification gaps | Parsed / matched | Unmatched parsed | Unknown source venues | Completeness |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| P0 | 2026-12-18 to 2026-12-19 | 66 | 55/66 | 42/46 | 12 | 61/56 | 5 | 16 | Unknown |
-| P1 | 2026-12-20 to 2026-12-24 | 55 | 37/55 | 23/28 | 18 | 50/45 | 5 | 16 | Unknown |
-| P2 | 2026-12-25 to 2027-01-05 | 142 | 76/142 | 43/72 | 75 | 139/133 | 6 | 16 | Unknown |
-| remaining | 2027-01-06 to horizon | 869 | 321/869 | 204/324 | 557 | 902/868 | 34 | 16 | Unknown |
+| P0 | 2026-12-18 to 2026-12-19 | 66 | 55/66 | 42/46 | 12 | 61/57 | 4 | 16 | Unknown |
+| P1 | 2026-12-20 to 2026-12-24 | 55 | 37/55 | 23/28 | 18 | 51/47 | 4 | 16 | Unknown |
+| P2 | 2026-12-25 to 2027-01-05 | 142 | 76/142 | 43/72 | 75 | 138/132 | 6 | 16 | Unknown |
+| remaining | 2027-01-06 to horizon | 869 | 321/869 | 204/324 | 557 | 901/866 | 35 | 16 | Unknown |
 
 ### P0 — venue reconciliation and classification worklist
 
@@ -257,7 +252,7 @@ P0–P2 are consecutive rolling Portland-local windows. Parsed source observatio
 | High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Kenton Club | checked | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Shanghai Tunnel | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
-| Turn! Turn! Turn! | checked | 2 | 1 | 0 | 1 | 0 | 0 | 3 |
+| Turn! Turn! Turn! | checked | 2 | 2 | 0 | 0 | 0 | 0 | 3 |
 | The Fixin' To | No importer | unknown | — | — | — | 0 | 0 | 0 |
 | Starday Tavern | checked | 3 | 3 | 0 | 0 | 0 | 44 | 3 |
 | B-Side Tavern | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
@@ -303,7 +298,6 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 - 2026-12-18 · The Coffin Club · [DJ Amargada](https://tickets.venuepilot.com/e/dj-amargada-2026-12-18-the-coffin-portland-ac5057) — held for reconciliation
 - 2026-12-18 · The Coffin Club · [Dj Danse du Corspe](https://tickets.venuepilot.com/e/dj-danse-du-corspe-2026-12-18-the-coffin-portland-e2ae6b) — held for reconciliation
 - 2026-12-19 · The Coffin Club · [DJ Dark Duchess](https://tickets.venuepilot.com/e/dj-dark-duchess-2026-12-19-the-coffin-portland-8441bb) — held for reconciliation
-- 2026-12-19 · Turn! Turn! Turn! · [Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton](https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224) — held for reconciliation
 - 2026-12-19 · Revolution Hall · [SOLD OUT: Snow Bar Chorale](https://www.etix.com/ticket/p/57263739/sold-outsnow-bar-chorale-portland-revolution-hall) — held for reconciliation
 
 ### P1 — venue reconciliation and classification worklist
@@ -311,14 +305,14 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Venue | Source state | Parsed | Matched | Proposed | Unmatched review | Dated holds | Undated holds | Classification gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | Twilight Cafe and Bar | checked | 2 | 2 | 0 | 0 | 0 | 0 | 1 |
-| The Coffin Club | checked | 2 | 2 | 0 | 0 | 0 | 0 | 1 |
+| The Coffin Club | checked | 3 | 2 | 1 | 0 | 0 | 0 | 1 |
 | Dante's | checked | 3 | 2 | 0 | 1 | 0 | 0 | 0 |
 | Roseland Theater | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Wonder Ballroom | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Hawthorne Theatre | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Shanghai Tunnel | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
-| Turn! Turn! Turn! | checked | 3 | 1 | 0 | 2 | 0 | 0 | 1 |
+| Turn! Turn! Turn! | checked | 3 | 3 | 0 | 0 | 0 | 0 | 1 |
 | The Fixin' To | No importer | unknown | — | — | — | 0 | 0 | 0 |
 | Starday Tavern | checked | 7 | 6 | 0 | 1 | 0 | 44 | 5 |
 | B-Side Tavern | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
@@ -363,7 +357,7 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Black Water | checked | 2 | 2 | 0 | 0 | 0 | 0 | 2 |
 | High Water Mark Lounge | checked | 7 | 7 | 0 | 0 | 0 | 0 | 5 |
 | Twilight Cafe and Bar | checked | 4 | 4 | 0 | 0 | 0 | 0 | 2 |
-| The Coffin Club | checked | 6 | 6 | 0 | 0 | 1 | 0 | 5 |
+| The Coffin Club | checked | 5 | 5 | 0 | 0 | 2 | 0 | 5 |
 | Star Theater | checked | 4 | 4 | 0 | 0 | 0 | 0 | 2 |
 | Dante's | checked | 8 | 7 | 0 | 1 | 0 | 0 | 3 |
 | Roseland Theater | checked | 4 | 4 | 0 | 0 | 0 | 2 | 0 |
