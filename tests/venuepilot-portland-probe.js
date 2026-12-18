@@ -1,7 +1,7 @@
 "use strict";
 const {test} = require("node:test");
 const assert = require("node:assert/strict");
-const {run, windowFor, windowsFor, summary, MAX_PAGES, MAX_REQUESTS} = require("../scripts/probe-venuepilot-portland");
+const {run, windowFor, windowsFor, requestedWindow, summary, MAX_PAGES, MAX_REQUESTS} = require("../scripts/probe-venuepilot-portland");
 const {ENDPOINT} = require("../scripts/coffin-venuepilot");
 const appId = "a".repeat(64);
 const now = new Date("2026-12-19T02:00:00Z"); // Dec 18 in Portland.
@@ -185,4 +185,78 @@ test("conflicting provider identity across weeks is excluded from combined leads
   assert.equal(report.wildcard.conflictingIds,1);
   assert.equal(report.wildcard.portlandCandidates,0);
   assert.equal(report.venues.length,0);
+});
+
+test("resume just the remaining dates; reject partial, malformed, past or out-of-horizon inputs before requests", async () => {
+  const startDate="2027-03-05", endDate="2027-03-17", requests=[];
+  const report=await run({appId,now,startDate,endDate,request:mock(()=>page([]),requests)});
+  assert.deepEqual(report.window,{startDate,endDate});
+  assert.deepEqual(report.windows.map(w=>[w.startDate,w.endDate]),[
+    ["2027-03-05","2027-03-11"],["2027-03-12","2027-03-17"]]);
+  assert.equal(requests.length,4);
+  assert.ok(requests.every(r=>r.filter.startDate>=startDate && r.filter.endDate<=endDate));
+  assert.equal(report.wildcard.status,"complete");
+  for (const dates of [
+    [startDate,undefined],[undefined,endDate],["2027-02-30",endDate],
+    ["2026-12-17",endDate],[startDate,"2027-03-18"],[endDate,startDate],
+    ["2027-03-05; echo bad",endDate]
+  ]) {
+    await assert.rejects(run({appId,now,startDate:dates[0],endDate:dates[1],request:()=>assert.fail("invalid dates accessed provider")}),/Select both Portland dates/);
+  }
+  assert.deepEqual(requestedWindow(now,"",""),windowFor(now));
+});
+test("transient timeout retries same cursor after backoff without double counting", async () => {
+  const calls=[],pauses=[];
+  let timeout=true;
+  const request=async(url,options)=>{
+    const vars=JSON.parse(options.body).variables;calls.push(vars);
+    if (vars.after==="p1" && timeout) {timeout=false;throw Object.assign(new Error(appId),{name:"TimeoutError"});}
+    return {ok:true,json:async()=> vars.filter.accountIds[0]===3434 ? page([event(1)]) :
+      vars.after===null ? page([event(1)],true,"p1") : page([event(2)])};
+  };
+  const report=await run({...input,request,pause:async ms=>pauses.push(ms)});
+  assert.equal(report.wildcard.status,"complete");
+  assert.equal(report.wildcard.pages,2);
+  assert.equal(report.wildcard.portlandCandidates,2);
+  assert.equal(report.requestBudget.used,4);
+  assert.equal(report.transientRetries,1);
+  assert.deepEqual(calls.at(-1),calls.at(-2));
+  assert.deepEqual(pauses,[500,500,4000]);
+  assert.ok(!JSON.stringify(report).includes(appId));
+});
+test("known repeated transient failures stop after one retry of a page; no future windows searched", async () => {
+  let calls=0;
+  const report=await run({appId,now,request:async()=>{calls++;throw Object.assign(new Error(appId),{cause:{code:"ECONNRESET"}});}});
+  assert.equal(calls,2);
+  assert.equal(report.transientRetries,1);
+  assert.equal(report.stopped,"transient connection failure");
+  assert.equal(report.windows[1].baseline.status,"not-run");
+  assert.ok(!JSON.stringify(report).includes(appId));
+});
+test("total retry cap and request cap preserve partial results; no third transport retry", async () => {
+  let attempts=0;
+  const report=await run({appId,now,request:async()=>{
+    if (++attempts%2===1) throw Object.assign(new Error("PRIVATE"),{name:"TimeoutError"});
+    return {ok:true,json:async()=>page(attempts===2?[event(1)]:[event(1)])};
+  }});
+  assert.equal(attempts,5);
+  assert.equal(report.transientRetries,2);
+  assert.equal(report.windows[0].wildcard.status,"complete");
+  assert.equal(report.windows[1].baseline.reason,"request timed out");
+  assert.equal(report.wildcard.portlandCandidates,1);
+  const limited=await run({appId,now,maxRequests:1,request:async()=>{throw Object.assign(new Error("PRIVATE"),{name:"TimeoutError"});}});
+  assert.equal(limited.requestBudget.used,1);
+  assert.equal(limited.transientRetries,0);
+});
+test("malformed JSON does not trigger retry or leak body", async () => {
+  let calls=0;
+  const report=await run({appId,now,request:async()=>{calls++;return {ok:true,json:async()=>{throw new SyntaxError("PRIVATE "+appId);}};}});
+  assert.equal(calls,1);
+  assert.equal(report.stopped,"invalid JSON response");
+  assert.ok(!JSON.stringify(report).includes("PRIVATE"));
+});
+test("two VenuePilot IDs matching one known venue are presented as IDs, not distinct physical venues", async()=>{
+  const report=await run({...input,venues:{venues:[{id:"coffin-club",name:"The Coffin"}]},request:mock(({filter})=>filter.accountIds[0]===3434?page([event(1)]):page([event(1),event(2,{venue:{...venue,id:51}})]))});
+  assert.equal(report.venues.length,2);
+  assert.match(summary(report),/VenuePilot venue IDs: 2; 1 distinct matched SHOWS venues/);
 });

@@ -12,6 +12,8 @@ const DAYS = 90;
 const WINDOW_DAYS = 7;
 const MAX_REQUESTS = 160; // Total across both filters, including failed requests.
 const REQUEST_SPACING_MS = 500;
+const RETRY_BACKOFF_MS = 4000;
+const MAX_TRANSIENT_RETRIES = 2;
 const QUERY = `query SHOWSPortlandCandidates($filter: EventSearchArguments!, $after: String) {
   events(filter: $filter, first: ${PAGE_SIZE}, after: $after) {
     nodes { id slug name startTime canceled ticketsUrl venue { id name city state street1 timezone } }
@@ -35,14 +37,26 @@ function windowFor(now, days = DAYS) {
   const startDate = portlandDay(now);
   return {startDate, endDate: addDays(startDate, days - 1)};
 }
-function windowsFor(now, days = DAYS) {
-  const {startDate} = windowFor(now, days);
+function requestedWindow(now, startDate, endDate, days = DAYS) {
+  const full = windowFor(now, days);
+  if (!startDate && !endDate) return full;
+  const valid = date => typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date) &&
+    Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0,10) === date;
+  if (!valid(startDate) || !valid(endDate) || startDate > endDate ||
+      startDate < full.startDate || endDate > full.endDate) {
+    throw Error("Select both Portland dates within the next 90 days, in chronological order");
+  }
+  return {startDate, endDate};
+}
+function slicesFor({startDate, endDate}) {
   const windows = [];
-  for (let offset = 0; offset < days; offset += WINDOW_DAYS) {
-    windows.push({startDate: addDays(startDate, offset),
-      endDate: addDays(startDate, Math.min(offset + WINDOW_DAYS, days) - 1)});
+  for (let start = startDate; start <= endDate; start = addDays(start, WINDOW_DAYS)) {
+    windows.push({startDate: start, endDate: [addDays(start, WINDOW_DAYS - 1), endDate].sort()[0]});
   }
   return windows;
+}
+function windowsFor(now, days = DAYS) {
+  return slicesFor(windowFor(now, days));
 }
 const norm = v => String(v ?? "").trim().toLowerCase().replace(/\s+/g, " ");
 const safeText = v => typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, 240) : "";
@@ -54,27 +68,57 @@ function emptyScan(accountId, status = "not-run", reason = null) {
   return {accountFilter: accountId, ...Object.fromEntries(countKeys.map(k => [k, 0])),
     conflictingIds: 0, status, reason, events: [], conflictingEventIds: []};
 }
-async function scan({appId, request, accountId, window, maxPages, budget = {used: 0, limit: MAX_REQUESTS}, pause = async () => {}}) {
-  const result = emptyScan(accountId, "incomplete");
-  const byId = new Map(), conflicts = new Set(), cursors = new Set();
-  let after = null;
-  while (result.pages < maxPages) {
-    if (budget.used >= budget.limit) { result.reason = "total request limit reached"; break; }
-    let response, payload;
+// Do not emit error messages/cause details from a credentialed request. Only
+// explicitly recognized transient transport failures qualify for one delayed
+// retry of the same read-only page; HTTP responses and GraphQL errors never do.
+function requestFailure(error, signal, readingBody = false) {
+  if (error?.name === "TimeoutError" || signal.reason?.name === "TimeoutError") {
+    return {reason: "request timed out", retryable: true};
+  }
+  const code = error?.cause?.code || error?.code;
+  if (["ECONNRESET", "ETIMEDOUT", "EAI_AGAIN", "UND_ERR_CONNECT_TIMEOUT",
+       "UND_ERR_HEADERS_TIMEOUT", "UND_ERR_BODY_TIMEOUT", "UND_ERR_SOCKET"].includes(code)) {
+    return {reason: "transient connection failure", retryable: true};
+  }
+  if (readingBody && error?.name === "SyntaxError") return {reason: "invalid JSON response", retryable: false};
+  return {reason: "request or response unavailable", retryable: false};
+}
+async function requestPage({appId, request, accountId, window, after, budget, pause}) {
+  let retry = false;
+  while (budget.used < budget.limit) {
+    if (budget.used) await pause(retry ? RETRY_BACKOFF_MS : REQUEST_SPACING_MS);
+    budget.used++;
+    const signal = AbortSignal.timeout(10000);
+    let response, failure;
     try {
-      if (budget.used) await pause();
-      budget.used++;
       response = await request(ENDPOINT, {
-        method: "POST", redirect: "error", signal: AbortSignal.timeout(10000),
+        method: "POST", redirect: "error", signal,
         headers: {"Content-Type": "application/json", Accept: "application/json",
           "x-vp-app-id": appId, "User-Agent": "SHOWS-venuepilot-discovery/0.1"},
         body: JSON.stringify({query: QUERY, variables: {
           filter: {accountIds: [accountId], ...window}, after
         }})
       });
-      if (!response.ok) { result.reason = "HTTP " + (Number.isInteger(response.status) ? response.status : "error"); break; }
-      payload = await response.json();
-    } catch (_) { result.reason = "request or response unavailable"; break; }
+    } catch (error) { failure = requestFailure(error, signal); }
+    if (!failure) {
+      if (!response.ok) return {reason: "HTTP " + (Number.isInteger(response.status) ? response.status : "error")};
+      try { return {payload: await response.json()}; }
+      catch (error) { failure = requestFailure(error, signal, true); }
+    }
+    if (!failure.retryable || retry || budget.retries >= MAX_TRANSIENT_RETRIES ||
+        budget.used >= budget.limit) return {reason: failure.reason};
+    budget.retries++;
+    retry = true;
+  }
+  return {reason: "total request limit reached"};
+}
+async function scan({appId, request, accountId, window, maxPages, budget = {used: 0, limit: MAX_REQUESTS, retries: 0}, pause = async () => {}}) {
+  const result = emptyScan(accountId, "incomplete");
+  const byId = new Map(), conflicts = new Set(), cursors = new Set();
+  let after = null;
+  while (result.pages < maxPages) {
+    const {payload, reason} = await requestPage({appId, request, accountId, window, after, budget, pause});
+    if (reason) { result.reason = reason; break; }
     if (payload?.errors?.length) { result.reason = "GraphQL returned errors; no partial page accepted"; break; }
     const conn = payload?.data?.events;
     if (!Array.isArray(conn?.nodes) || conn.nodes.length > PAGE_SIZE ||
@@ -209,20 +253,20 @@ function summarizeScan(scan) {
 }
 function haltReason(scan) {
   // Stop on transport/provider errors (including rate limiting and the
-  // provider's documented HTTP 500 auth failure). Never retry or bypass them.
+  // provider's documented HTTP 500 auth failure). After bounded transport-only retry, stop.
   if (scan.status === "incomplete" &&
       !["page limit reached", "pagination did not advance"].includes(scan.reason)) return scan.reason;
   return null;
 }
 async function run({appId, request = fetch, now = new Date(), events = [], venues = {}, sources = {},
-  days = DAYS, maxRequests = MAX_REQUESTS, pause = async () => {}}) {
+  days = DAYS, startDate, endDate, maxRequests = MAX_REQUESTS, pause = async () => {}}) {
   if (!/^[a-f0-9]{64}$/i.test(appId || "")) throw Error("Missing or invalid owner-configured VenuePilot app ID");
   if (!Number.isInteger(maxRequests) || maxRequests < 1 || maxRequests > MAX_REQUESTS) throw Error("Invalid request budget");
-  const window = windowFor(now, days);
-  const budget = {used: 0, limit: maxRequests};
+  const window = requestedWindow(now, startDate, endDate, days);
+  const budget = {used: 0, limit: maxRequests, retries: 0};
   const baselines = [], wildcards = [], windows = [];
   let stopped = null;
-  for (const slice of windowsFor(now, days)) {
+  for (const slice of slicesFor(window)) {
     if (!stopped && budget.used >= budget.limit) stopped = "total request limit reached";
     const baseline = stopped ? emptyScan(ACCOUNT_ID, "not-run", stopped)
       : await scan({appId, request, accountId: ACCOUNT_ID, window: slice,
@@ -241,7 +285,7 @@ async function run({appId, request = fetch, now = new Date(), events = [], venue
   const baseline = combineScans(baselines, ACCOUNT_ID);
   const wildcard = combineScans(wildcards, -1);
   return {...compare({wildcard, baseline, events, venues, sources, window}),
-    requestBudget: {used: budget.used, limit: budget.limit}, stopped,
+    requestBudget: {used: budget.used, limit: budget.limit}, transientRetries: budget.retries, stopped,
     windows};
 }
 function summary(report) {
@@ -250,10 +294,11 @@ function summary(report) {
     "## VenuePilot Portland discovery — review only",
     "", `Portland dates: ${report.window.startDate} through ${report.window.endDate}.`,
     "", `- Completed windows (both filters): ${report.windows.filter(w => w.baseline.status === "complete" && w.wildcard.status === "complete").length}/${report.windows.length}.`,
-    `- Provider requests: ${report.requestBudget.used}/${report.requestBudget.limit}.`,
+    `- Provider requests: ${report.requestBudget.used}/${report.requestBudget.limit}; transient retries: ${report.transientRetries}.`,
     `- Account 3434 control: ${report.baseline.status}; ${report.baseline.portlandCandidates} Portland candidates across ${report.baseline.pages} pages.`,
     `- Wildcard query: ${report.wildcard.status}; ${report.wildcard.received} rows examined across ${report.wildcard.pages} pages; ${report.wildcard.portlandCandidates} Portland candidates.`,
-    `- Venue leads: ${report.venues.length}; ${report.venues.filter(v => !v.registryMatch).length} without a unique existing venue-name match.`,
+    `- VenuePilot venue IDs: ${report.venues.length}; ${new Set(report.venues.map(v => v.registryMatch).filter(Boolean)).size} distinct matched SHOWS venues; ${report.venues.filter(v => !v.registryMatch).length} IDs without a unique existing venue-name match.`,
+    `- Additional account leads: ${report.venues.flatMap(v => v.events).filter(e => !e.account3434EventObserved).length} candidate events not observed in account 3434 (not proof of another account ID).`,
     `- Candidate events needing calendar reconciliation: ${candidates.filter(e => e.calendarComparison !== "likely-listed").length} (not confirmed missing).`,
     `- Account 3434 control events not observed in wildcard: ${report.baselineNotObservedInWildcard} (not proof of absence).`,
     "", ...(!report.baseline.portlandCandidates ? ["No usable account 3434 control events were found; wildcard coverage cannot be checked against a positive control."] : []),
@@ -272,8 +317,17 @@ if (require.main === module) {
     const events = JSON.parse(raw.match(/window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/)?.[1] || "null");
     if (!Array.isArray(events)) throw Error("Approved dataset unavailable");
     const venues = require("../discovery/venues.json"), sources = require("../discovery/sources.json");
-    const report = await run({appId: process.env.COFFIN_VENUEPILOT_APP_ID, events, venues, sources,
-      pause: () => new Promise(resolve => setTimeout(resolve, REQUEST_SPACING_MS))});
+    const now = new Date();
+    const startDate = process.env.VENUEPILOT_START_DATE || undefined;
+    const endDate = process.env.VENUEPILOT_END_DATE || undefined;
+    try { requestedWindow(now, startDate, endDate); }
+    catch (_) {
+      console.error("Select both Portland dates (YYYY-MM-DD) within the next 90 days, or leave both blank for the entire horizon.");
+      process.exitCode = 1;
+      return;
+    }
+    const report = await run({appId: process.env.COFFIN_VENUEPILOT_APP_ID, events, venues, sources, now, startDate, endDate,
+      pause: ms => new Promise(resolve => setTimeout(resolve, ms))});
     fs.writeFileSync("venuepilot-portland-report.json", JSON.stringify(report, null, 2) + "\n");
     const message = summary(report);
     if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, message);
@@ -283,4 +337,4 @@ if (require.main === module) {
         report.baseline.conflictingIds || report.baselineNotObservedInWildcard) process.exitCode = 1;
   })().catch(() => { console.error("VenuePilot experiment could not produce a report; check owner configuration and repository inputs."); process.exitCode = 1; });
 }
-module.exports = {run, scan, compare, windowFor, windowsFor, summary, MAX_PAGES, BASELINE_MAX_PAGES, MAX_REQUESTS};
+module.exports = {run, scan, compare, windowFor, windowsFor, requestedWindow, summary, MAX_PAGES, BASELINE_MAX_PAGES, MAX_REQUESTS};

@@ -2,6 +2,15 @@ name: VenuePilot Portland account discovery (read-only)
 
 on:
   workflow_dispatch:
+    inputs:
+      start_date:
+        description: 'Optional first Portland date (YYYY-MM-DD); leave both dates blank for 90 days'
+        required: false
+        type: string
+      end_date:
+        description: 'Optional last Portland date (YYYY-MM-DD), inclusive'
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -25,8 +34,10 @@ jobs:
           package-manager-cache: false
       - name: Verify offline fixtures before accessing the provider
         run: node --test tests/venuepilot-portland-probe.js
-      - name: Compare account 3434 with the documented wildcard across 90 Portland dates in weekly windows
+      - name: Compare account 3434 with the documented wildcard across selected Portland dates
         env:
+          VENUEPILOT_START_DATE: ${{ inputs.start_date }}
+          VENUEPILOT_END_DATE: ${{ inputs.end_date }}
           COFFIN_VENUEPILOT_APP_ID: ${{ secrets.COFFIN_VENUEPILOT_APP_ID }}
         run: node scripts/probe-venuepilot-portland.js
       - name: Retain Portland-only report including bounded partial results
