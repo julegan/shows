@@ -7,6 +7,7 @@
  */
 const fs=require("node:fs");
 const path=require("node:path");
+const {revolutionIdentity,revolutionOccurrence}=require("./source-change-review");
 const norm=value=>String(value||"").toLowerCase().normalize("NFKD")
   .replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const day=e=>String(e?.startsAt||"").slice(0,10);
@@ -50,6 +51,19 @@ function analyzeWindow({events=[],sourceRegistry={},venueRegistry={},found=[],re
  const titleAndDate=e=>[idOf(e)||norm(e.venue),day(e),norm(e.title)].join("|");
  const approvedUrls=new Set(approved.map(e=>[idOf(e)||norm(e.venue),day(e),e.url].join("|")));
  const approvedTitles=new Set(approved.map(titleAndDate));
+ // A title or URL alone can misrepresent a different Etix performance.
+ // Count stable ID matches only when both inventories have one such ID
+ // and the exact room and date agree; retain conflicts for comparison.
+ const etixIndex=items=>{
+  const index=new Map();
+  for(const e of items){
+   const id=revolutionIdentity(e);
+   if(id)index.set(id,[...(index.get(id)||[]),e]);
+  }
+  return index;
+ };
+ const approvedEtix=etixIndex(events),observedEtix=etixIndex(found.filter(x=>x.event?.discovery?.sourceId==="revolution-hall").map(x=>x.event));
+
  const proposedIds=new Set(accepted.map(e=>e.id));
  const heldKeys=new Set(held.map(e=>[e.sourceId||"",e.url||"",norm(e.title)].join("|")));
  const rows=activeIds.map(venueId=>{
@@ -57,7 +71,14 @@ function analyzeWindow({events=[],sourceRegistry={},venueRegistry={},found=[],re
   if(!venue)throw Error("Unknown editorial venue "+venueId);
   const prev=approved.filter(e=>idOf(e)===venueId);
   const direct=sourceUnique.filter(e=>idOf(e)===venueId);
-  const represented=e=>approvedUrls.has([venueId,day(e),e.url].join("|"))||approvedTitles.has(titleAndDate(e));
+  const represented=e=>{
+   const id=e.discovery?.sourceId==="revolution-hall"?revolutionIdentity(e):null;
+   if(id){
+    const prior=approvedEtix.get(id),seen=observedEtix.get(id);
+    return prior?.length===1&&seen?.length===1&&revolutionOccurrence(prior[0])===revolutionOccurrence(e);
+   }
+   return approvedUrls.has([venueId,day(e),e.url].join("|"))||approvedTitles.has(titleAndDate(e));
+  };
   const representedCount=direct.filter(represented).length;
   const unrepresented=direct.filter(e=>!represented(e));
   const proposed=unrepresented.filter(e=>proposedIds.has(e.id));
@@ -187,7 +208,7 @@ function coverageActionLines(a){
 function report(a){
  const lines=[
   "# SHOWS — priority venue source coverage audit ("+a.today+" to "+a.end+")","",
-  "**What this measures:** approved SHOWS listings and events independently parsed from currently connected first-party source feeds. The parsed subset is **not an exhaustive inventory** of a venue; an empty/failed feed is not evidence that a venue has no shows. Proposed and held rows have not been approved. Comparisons by original link or exact venue/date/title are conservative and may undercount representation when different first-party links describe the same bill.","",
+  "**What this measures:** approved SHOWS listings and events independently parsed from currently connected first-party source feeds. The parsed subset is **not an exhaustive inventory** of a venue; an empty/failed feed is not evidence that a venue has no shows. Proposed and held rows have not been approved. Comparisons by original link, unique Revolution Hall Etix ID with matching date/room, or exact venue/date/title are conservative and may undercount representation when different first-party links describe the same bill.","",
   "## Forward calendar health","",
   "| Next days | Through | All approved | Music | Type unconfirmed | Music without style evidence |",
   "| ---: | --- | ---: | ---: | ---: | ---: |"];

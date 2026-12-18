@@ -45,7 +45,7 @@ const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
 const intakeReview=require("./intake-review");
 const {errorCode,DetailBatchError}=require("./source-diagnostics");
-const {turnIdentity,coffinIdentity,offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
+const {revolutionIdentity,revolutionOccurrence,soldOutLabel,turnIdentity,coffinIdentity,offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
 const root=path.resolve(__dirname,"..");
@@ -222,10 +222,18 @@ function extract(item,src,now){
   addedIn:"auto-discovery-"+asof,discovery:{sourceId:src.id,method:"primary-source-collection",
     ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
        {verifiedOriginalShowTime:true}:{})}
- },...(item.sourceDates?{sourceDates:item.sourceDates}:{})};
+ },...(item.sourceDates?{sourceDates:item.sourceDates}:{}),
+ ...(src.id==="coffin-club"&&item.description?{sourceContext:tidy(item.description,400)}:{})};
 }
 function reconcile(existing,records){
  const accepted=[],held=[],skipped=[],seen=new Set();
+ // Reused Etix IDs should never make either observation a clean candidate.
+ const observedEtix=new Map();
+ for(const record of records){
+  if(!record.event||record.event.discovery?.sourceId!=="revolution-hall")continue;
+  const id=revolutionIdentity(record.event);
+  if(id)observedEtix.set(id,(observedEtix.get(id)||0)+1);
+ }
  const sameDay=(a,b)=>a.venue.toLowerCase()===b.venue.toLowerCase()&&a.startsAt.slice(0,10)===b.startsAt.slice(0,10);
  // Only a uniquely identifiable original event link counts as a bill ID.
  // Shared venue calendars, generic homepages and offsite links do not qualify.
@@ -256,8 +264,8 @@ function reconcile(existing,records){
    if(sourceId==="alberta-rose-theatre")valid=event.venue==="Alberta Rose Theatre"&&((host==="albertarosetheatre.com"&&/^\/event\/[a-z0-9][a-z0-9-]{1,220}\/alberta-rose-theatre\/portland-oregon\/?$/i.test(p))||(host==="etix.com"&&/^\/ticket\/p\/\d{5,12}\/[a-z0-9-]+-portland-alberta-rose-theatre\/?$/i.test(p)));
    if(sourceId==="alberta-street-pub")valid=host==="albertastreetpub.com"&&/^\/music\/20\d\d\/(?:[1-9]|1[0-2])\/(?:[1-9]|[12]\d|3[01])\/[a-z0-9][a-z0-9-]{1,220}\/?$/i.test(p)&&event.venue==="Alberta Street Pub";
    if(sourceId==="revolution-hall"){
-    const room=event.venue==="Revolution Hall"?"revolution-hall":event.venue==="Show Bar at Revolution Hall"?"show-bar-at-revolution-hall":null;
-    valid=!!room&&host==="etix.com"&&new RegExp("^/ticket/p/\\d{5,12}/[a-z0-9-]+-portland-"+room+"/?$","i").test(p);
+    const id=revolutionIdentity(event);
+    return id?host+"|etix:"+id:null;
    }
    return valid?host+p.toLowerCase().replace(/\/$/,"")+(sourceId==="the-1905"?"|performance:"+String(event.sourcePerformanceId):""):null;
   }catch(_){return null;}
@@ -312,6 +320,25 @@ function reconcile(existing,records){
     continue;
    }
   }
+  const etixId=source==="revolution-hall"?revolutionIdentity(e):null;
+  if(etixId){
+   const previous=[...existing,...accepted].filter(v=>revolutionIdentity(v)===etixId);
+   const sameOccurrence=previous.length===1&&revolutionOccurrence(previous[0])===revolutionOccurrence(e);
+   if(observedEtix.get(etixId)>1||previous.length>1||previous.length&&!sameOccurrence){
+    held.push({sourceId:source,hold:"Etix event ID reused or date/room differs; review identity",title:e.title,url:e.url,date:day,venue:e.venue});continue;
+   }
+   if(sameOccurrence){
+    const a=previous[0];
+    if(a.url===e.url&&a.title===e.title&&Date.parse(a.startsAt)===Date.parse(e.startsAt)){
+     skipped.push({sourceId:source,skip:"Already present (same original Revolution Hall Etix occurrence)",title:e.title,url:e.url,date:day,venue:e.venue});
+    }else{
+     held.push({sourceId:source,hold:"Original Revolution Hall Etix ID, date and room match an existing listing; review title, link, time and availability"+
+      (soldOutLabel(e.title)&&!soldOutLabel(a.title)?"; sold-out label observed; verify current availability":""),
+      title:e.title,url:e.url,date:day,venue:e.venue,...(existing.includes(a)?{approvedMatchId:a.id}:{})});
+    }
+    continue;
+   }
+  }
   const turnId=turnIdentity(e);
   if(turnId){
    const previous=[...existing,...accepted].filter(v=>turnIdentity(v)===turnId);
@@ -359,7 +386,8 @@ function reconcile(existing,records){
   // Preserve prior date-only handling: distinct official untimed venue entries
   // are separately reviewed, never manufactured into a fake shared clock.
   if(others.some(v=>!(v.startTimeKind==="date-only"&&e.startTimeKind==="date-only")&&!distinctTimedVenueShows(v,e))){
-   held.push({sourceId:source,hold:"Same venue/date; different existing bill; manual comparison",title:e.title,url:e.url,date:day,venue:e.venue});continue;
+   held.push({sourceId:source,hold:"Same venue/date; different existing bill; manual comparison",title:e.title,url:e.url,date:day,venue:e.venue,
+    ...(source==="coffin-club"&&x.sourceContext?{sourceContext:x.sourceContext}:{})});continue;
   }
   if(others.length){
    e.tags=[...new Set([...(e.tags||[]),"Separate same-day source listing; review bill and room"])];

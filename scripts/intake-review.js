@@ -2,7 +2,7 @@
 // Operator-facing triage. These are separate measures, not a completeness
 // score. A source observation or a proposed row is not proof of live coverage.
 const {priorityWindows}=require("./report-tag-coverage");
-const {normalizeUrl}=require("./source-change-review");
+const {normalizeUrl,coffinIdentity}=require("./source-change-review");
 const date=value=>{
  if(typeof value!=="string"||!/^\d{4}-\d{2}-\d{2}$/.test(value))return null;
  const d=new Date(value+"T12:00:00Z");
@@ -11,8 +11,42 @@ const date=value=>{
 const day=e=>date(e?.startsAt?.slice(0,10));
 const norm=s=>String(s||"").trim().toLowerCase().replace(/\s+/g," ");
 const cell=s=>String(s??"").replace(/[\r\n|]/g," ");
+const excerpt=s=>s?" — Source description (unverified room/admission): "+cell(s).replace(/[<>\[\]`]/g,"").slice(0,400):"";
 const inWindow=(d,w)=>d&&d>=w.from&&(!w.through||d<=w.through);
 
+// Review-only clue: a separate verified Coffin DJ listing may belong to an
+// already-approved bill that actually names that DJ. This is NOT an event ID
+// match, and never alters the reconciler's hold or permits admission/removal.
+// Recognize one adjacent letter transposition in a longer word (e.g. the
+// observed Corspe/Corpse typo); no general fuzzy name or title matching.
+const words=s=>String(s||"").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").match(/[a-z0-9]+/g)||[];
+function adjacentSwap(a,b){
+ if(a.length!==b.length||a.length<5||a===b)return false;
+ const mismatches=[...a].map((c,i)=>c!==b[i]?i:-1).filter(i=>i>=0);
+ return mismatches.length===2&&mismatches[1]===mismatches[0]+1&&a[mismatches[0]]===b[mismatches[1]]&&a[mismatches[1]]===b[mismatches[0]];
+}
+function componentClue(hold,approved){
+ if(hold.sourceId!=="coffin-club"||hold.hold!=="Same venue/date; different existing bill; manual comparison"||
+    !date(hold.date)||!coffinIdentity(hold))return null;
+ const name=words(hold.title);
+ if(name[0]!=="dj"||name.length<2||name.length>6||name.slice(1).join("").length<4||
+    /^(?:dj (?:set|sets|night|nights|dance|music|party|tba|guest|guests))$/.test(name.join(" ")))return null;
+ const possible=[];
+ for(const e of approved){
+  if(!coffinIdentity(e)||e.venue!==hold.venue||day(e)!==hold.date||coffinIdentity(e)===coffinIdentity(hold))continue;
+  const wordsInBill=words(e.description);
+  let basis=null;
+  for(let i=0;i<=wordsInBill.length-name.length;i++){
+   if(wordsInBill[i]!=="dj")continue;
+   const observed=wordsInBill.slice(i,i+name.length);
+   const differences=name.map((w,j)=>w===observed[j]?-1:j).filter(j=>j>=0);
+   if(!differences.length){basis="exact DJ name mentioned";break;}
+   if(differences.length===1&&adjacentSwap(name[differences[0]],observed[differences[0]]))basis="DJ name mentioned with one adjacent-letter spelling difference";
+  }
+  if(basis)possible.push({id:e.id,title:e.title,date:day(e),venue:e.venue,basis});
+ }
+ return possible.length===1?possible[0]:null;
+}
 function analyze({today,approved=[],accepted=[],held=[],validation={rows:[]},sourceRuns=[],sourceRegistry=[]}){
  const windows=priorityWindows(today);
  const ids=new Map(),urls=new Map();
@@ -43,13 +77,14 @@ function analyze({today,approved=[],accepted=[],held=[],validation={rows:[]},sou
  };
  const rows=held.map(h=>{
   const existing=related(h),sourceDate=date(h.date);
+  const component=existing?null:componentClue(h,approved);
   // An existing approved date is useful for urgency, not a claim the
   // source confirmed the date. Choose the earlier date for a possible move.
   const approvedDate=day(existing);
   const dates=[sourceDate,approvedDate].filter(Boolean).sort();
   const reviewDate=dates.find(d=>d>=today)||dates[0]||null;
   return {...h,sourceDate,approvedDate,reviewDate:reviewDate||null,
-   match:existing?{id:existing.id,title:existing.title,date:approvedDate,venue:existing.venue}:null};
+   match:existing?{id:existing.id,title:existing.title,date:approvedDate,venue:existing.venue}:null,componentMatch:component};
  }).sort((a,b)=>(a.reviewDate||"9999-99-99").localeCompare(b.reviewDate||"9999-99-99")||
    String(a.sourceId||"").localeCompare(String(b.sourceId||""))||String(a.title||"").localeCompare(String(b.title||"")));
  const unresolved=validation.rows.filter(r=>r.status!=="observed");
@@ -59,7 +94,7 @@ function analyze({today,approved=[],accepted=[],held=[],validation={rows:[]},sou
   const pending=rows.filter(e=>inWindow(e.reviewDate,w));
   const uncertain=unresolved.filter(e=>inWindow(date(e.date),w));
   return {...w,approved:existing.length,newProposals:proposals.length,
-   relatedHolds:pending.filter(e=>e.match).length,unresolvedHolds:pending.filter(e=>!e.match).length,
+   relatedHolds:pending.filter(e=>e.match).length,possibleComponentHolds:pending.filter(e=>e.componentMatch).length,unresolvedHolds:pending.filter(e=>!e.match&&!e.componentMatch).length,
    approvedUnresolved:uncertain.length,
    dateOnly:existing.filter(e=>e.startTimeKind==="date-only").length,
    listedOrDoors:existing.filter(e=>["listed","doors"].includes(e.startTimeKind)).length,
@@ -76,16 +111,16 @@ function analyze({today,approved=[],accepted=[],held=[],validation={rows:[]},sou
   held:rows.filter(e=>inWindow(e.reviewDate,p0)),
   approvedRechecks:unresolved.filter(e=>inWindow(date(e.date),p0))};
  return {today,metrics,rows,unavailable,unknownDate,past,immediate,
-  totalHolds:rows.length,relatedHolds:rows.filter(r=>r.match).length};
+  totalHolds:rows.length,relatedHolds:rows.filter(r=>r.match).length,possibleComponentHolds:rows.filter(r=>r.componentMatch).length};
 }
 function renderSummary(r){
  if(!r)return "";
  const out=["## Calendar trust: review priorities","",
   "Counts describe the approved dataset at the start of collection and the current source observations—not the deployed calendar or every booking. New candidates are not published yet.",
-  "A hold connected to an approved listing needs detail/status review; an unmatched hold may be a missing event, a duplicate, or a non-event. Neither is proof of a missing show. The approved-source recheck and hold columns can overlap.","",
-  "| Window | Approved events | New candidates | Holds tied to approved events | Holds needing identity/date review | Approved source rechecks unresolved |",
-  "| --- | ---: | ---: | ---: | ---: | ---: |"];
- for(const w of r.metrics)out.push("| "+[w.priority+" ("+w.from+" – "+(w.through||"horizon")+")",w.approved,w.newProposals,w.relatedHolds,w.unresolvedHolds,w.approvedUnresolved].join(" | ")+" |");
+  "A hold connected to an approved listing needs detail/status review; a possible component needs confirmation that it is part of an existing bill rather than a separately attendable event. An unmatched hold may be a missing event, a duplicate, or a non-event. Neither is proof of a missing show. All holds remain visible; the approved-source recheck and hold columns can overlap.","",
+  "| Window | Approved events | New candidates | Holds tied to approved events | Possible components of existing bills | Holds needing identity/date review | Approved source rechecks unresolved |",
+  "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"];
+ for(const w of r.metrics)out.push("| "+[w.priority+" ("+w.from+" – "+(w.through||"horizon")+")",w.approved,w.newProposals,w.relatedHolds,w.possibleComponentHolds,w.unresolvedHolds,w.approvedUnresolved].join(" | ")+" |");
  out.push("","**"+r.unknownDate.length+" holds lack a usable review date** (inspect separately; don't assume they are far away). "+
   r.past.length+" holds relate to an earlier date. "+r.unavailable.length+" enabled sources returned empty, failed, or were not checked; their inventory is unknown.",
   "","### Known listing details (not missing events)","",
@@ -100,7 +135,7 @@ function renderImmediate(r){
  const {proposals,held,approvedRechecks}=r.immediate;
  const groups=[
   ["New candidates awaiting approval",proposals,e=>day(e)+" · "+cell(e.venue)+" · "+cell(e.title)+" — "+e.url],
-  ["Source holds to investigate",held,e=>(e.sourceDate||"source date unknown") +" · "+cell(e.title)+" — "+(e.match?"Review existing listing":"Check identity / possible gap")+"; "+cell(e.hold)+" "+(e.url||"")],
+  ["Source holds to investigate",held,e=>(e.sourceDate||"source date unknown") +" · "+cell(e.title)+" — "+(e.match?"Review existing listing":e.componentMatch?"Review possible component of "+cell(e.componentMatch.title)+" ("+cell(e.componentMatch.basis)+"); independent listing not ruled out":"Check identity / possible gap")+"; "+cell(e.hold)+" "+(e.url||"")+excerpt(e.sourceContext)],
   ["Previously approved listings needing source recheck",approvedRechecks,e=>e.date+" · "+cell(e.venue)+" · "+cell(e.title)+" — "+cell(e.reason)+" "+e.url]
  ];
  const out=["### Today and tomorrow — review first","","Review original links and resolve urgent records first. These examples are capped; see the full candidate, hold, and published-validation reports for all records.",""];
@@ -117,7 +152,7 @@ function renderHeld(r){
  return r.rows.map(h=>"- "+(h.sourceId?"["+cell(h.sourceId)+"] ":"")+
   (h.sourceDate?"("+h.sourceDate+") ":h.approvedDate?"(source date unknown; approved "+h.approvedDate+") ":"(date unknown) ")+
   cell(h.title||"Untitled")+" — "+cell(h.hold)+
-  (h.match?" [Related approved listing: "+cell(h.match.title)+", "+h.match.date+"; review details]":" [No unique approved match established; check identity]")+
-  " "+(h.url||""));
+  (h.match?" [Related approved listing: "+cell(h.match.title)+", "+h.match.date+"; review details]":h.componentMatch?" [Possible component of "+cell(h.componentMatch.title)+": "+cell(h.componentMatch.basis)+"; separate event not ruled out]":" [No unique approved match established; check identity]")+
+  " "+(h.url||"")+excerpt(h.sourceContext));
 }
 module.exports={analyze,renderSummary,renderImmediate,renderHeld};

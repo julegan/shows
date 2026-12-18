@@ -11,6 +11,7 @@ const normalizeUrl=(value)=>{
   return u.href;
  }catch(_){return null;}
 };
+const {ROOM,validatedTicket}=require("./revolution-importer");
 const field=record=>record?.event||record;
 const idOf=record=>field(record)?.discovery?.sourceId||record?.sourceId||null;
 // Opendate keeps the numeric event ID when an organizer edits the billing slug.
@@ -54,6 +55,20 @@ function turnIdentity(record){
   return u.pathname.match(/^\/e\/[a-z0-9][a-z0-9-]*-20\d{2}-(\d{5,12})$/i)?.[1]||null;
  }catch(_){return null;}
 }
+// Etix ticket IDs survive title/status changes on Revolution Hall's public
+// roster. The room-specific URL and exact adapter are mandatory; the numeric
+// ID alone never establishes a match to another room/date or provider.
+function revolutionIdentity(record){
+ const e=field(record),source=idOf(record);
+ if(source&&source!=="revolution-hall")return null;
+ const room=Object.keys(ROOM).find(k=>ROOM[k].venue===e?.venue);
+ return room?validatedTicket(e.url,room)?.eventId||null:null;
+}
+function revolutionOccurrence(record){
+ const e=field(record),id=revolutionIdentity(record),date=e?.startsAt?.slice(0,10);
+ return id&&/^\d{4}-\d{2}-\d{2}$/.test(date||"")?JSON.stringify([id,date,e.venue]):null;
+}
+const soldOutLabel=title=>/^sold\s+out\s*[:—–-]/i.test(String(title||"").trim());
 const nowDate=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 function uniqueMatches(items,get){
  const counts=new Map();
@@ -67,6 +82,8 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
  const old=uniqueMatches(approved.filter(e=>e.startsAt?.slice(0,10)>=today),e=>normalizeUrl(e.url));
  const live=uniqueMatches(observations,x=>normalizeUrl(field(x)?.url));
  const changes=[],ambiguous=[];
+ const oldEtix=uniqueMatches(approved.filter(e=>e.startsAt?.slice(0,10)>=today),revolutionIdentity);
+ const newEtix=uniqueMatches(observations.filter(x=>x.event&&idOf(x)==="revolution-hall"),revolutionIdentity);
  for(const [url,matched] of old){
   if(!live.has(url))continue; // Missing from a feed is NOT an event cancellation.
   const incoming=live.get(url);
@@ -75,6 +92,8 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
    continue;
   }
   const previous=matched[0],found=incoming[0],entry=field(found),sourceId=idOf(found);
+  const etixId=revolutionIdentity(previous);
+  if(etixId&&newEtix.has(etixId)&&(oldEtix.get(etixId)?.length!==1||newEtix.get(etixId).length!==1||revolutionOccurrence(previous)!==revolutionOccurrence(newEtix.get(etixId)[0])))continue;
   const oldVenue=String(previous.venue||"").trim().toLowerCase();
   const newVenue=String(entry.venue||"").trim().toLowerCase();
   const oldDate=previous.startsAt?.slice(0,10);
@@ -144,12 +163,31 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
   changes.push({sourceId:"turn-turn-turn",venue:a.venue,title:a.title,url:b.url,kind:"Original Turn billing / ticket link changed",
    detail:a.title+" → "+b.title+" (same OpenDate event ID; review billing, date and time)",approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
  }
+ // A renamed Etix slug (including a sold-out prefix) may describe the
+ // same approved occurrence. Keep availability, date and clock for review.
+ for(const [id,previous] of oldEtix){
+  const incoming=newEtix.get(id);
+  if(!incoming)continue;
+  if(previous.length!==1||incoming.length!==1){
+   ambiguous.push({url:previous[0].url,reason:"Reused Revolution Hall Etix event ID"});continue;
+  }
+  const a=previous[0],b=field(incoming[0]);
+  if(revolutionOccurrence(a)!==revolutionOccurrence(b)){
+   ambiguous.push({url:b.url,reason:"Same Etix ID, but date or room differs; review identity"});continue;
+  }
+  if(a.url===b.url&&a.title===b.title)continue;
+  changes.push({sourceId:"revolution-hall",venue:a.venue,title:a.title,url:b.url,
+   kind:"Original Revolution Hall ticket title / link changed",
+   detail:a.title+" → "+b.title+" (same Etix event ID, date and room; review details)"+
+    (soldOutLabel(b.title)&&!soldOutLabel(a.title)?"; sold-out label observed, verify current availability":""),
+   approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
+ }
  return {changes,ambiguous};
 }
 function renderChangeReview(review){
  const items=review?.changes||[],ambiguous=review?.ambiguous||[];
  const lines=["## Changes to previously published events (review only)","",
-  "Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix or Turn OpenDate event ID found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**","",
+  "Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix or Turn OpenDate event ID or Revolution Hall Etix ID (same room/date) found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**","",
   "**Potential changes: "+items.length+"** · Ambiguous matching source URLs: "+ambiguous.length+".",""];
  if(items.length){
   lines.push("| Change | Venue and event | Approved → observed | Official event evidence |","| --- | --- | --- | --- |");
@@ -172,12 +210,14 @@ function validatePublished(approved,observations,sourceRuns,{today=nowDate()}={}
  const byOffbeat=uniqueMatches(observations,offbeatOccurrence);
  const byTurn=uniqueMatches(observations.filter(x=>x.event),turnIdentity);
  const byCoffin=uniqueMatches(observations.filter(x=>idOf(x)==="coffin-club"&&x.event),coffinIdentity);
+ const byEtix=uniqueMatches(observations.filter(x=>idOf(x)==="revolution-hall"&&x.event),revolutionIdentity);
  const byBill=uniqueMatches(observations,x=>field(x)?.title&&field(x)?.venue&&field(x)?.startsAt?key(field(x)):null);
  const upcoming=approved.filter(e=>e.startsAt?.slice(0,10)>=today);
  const approvedUrls=uniqueMatches(upcoming,e=>normalizeUrl(e.url));
  const approvedOffbeat=uniqueMatches(upcoming,offbeatOccurrence);
  const approvedTurn=uniqueMatches(upcoming,turnIdentity);
  const approvedCoffin=uniqueMatches(upcoming,coffinIdentity);
+ const approvedEtix=uniqueMatches(upcoming,revolutionIdentity);
  const rows=upcoming.map(e=>{
   const sourceId=e.discovery?.sourceId||null;
   const url=normalizeUrl(e.url);
@@ -190,17 +230,22 @@ function validatePublished(approved,observations,sourceRuns,{today=nowDate()}={}
   if(!matches.length&&coffinKey&&approvedCoffin.get(coffinKey)?.length===1)matches=sameSource(byCoffin.get(coffinKey));
   const turnKey=turnIdentity(e);
   if(!matches.length&&turnKey&&approvedTurn.get(turnKey)?.length===1)matches=sameSource(byTurn.get(turnKey));
-  if(!matches.length)matches=sameSource(byBill.get(key(e)));
+  const etixKey=revolutionIdentity(e);
+  if(!matches.length&&etixKey&&approvedEtix.get(etixKey)?.length===1)matches=sameSource(byEtix.get(etixKey));
+  if(!matches.length&&!etixKey)matches=sameSource(byBill.get(key(e)));
   const run=sourceStatus.get(sourceId)||"not-run";
   let status,reason;
   if(offbeatKey&&((approvedOffbeat.get(offbeatKey)?.length||0)>1||(byOffbeat.get(offbeatKey)?.length||0)>1)){status="ambiguous";reason="Reused Off Beat provider occurrence ID";}
   else if(coffinKey&&((approvedCoffin.get(coffinKey)?.length||0)>1||(byCoffin.get(coffinKey)?.length||0)>1)){status="ambiguous";reason="Reused Coffin VenuePilot event suffix";}
   else if(turnKey&&((approvedTurn.get(turnKey)?.length||0)>1||(byTurn.get(turnKey)?.length||0)>1)){status="ambiguous";reason="Reused Turn OpenDate event ID";}
+  else if(etixKey&&((approvedEtix.get(etixKey)?.length||0)>1||(byEtix.get(etixKey)?.length||0)>1)){status="ambiguous";reason="Reused Revolution Hall Etix event ID";}
+  else if(etixKey&&byEtix.get(etixKey)?.length===1&&revolutionOccurrence(byEtix.get(etixKey)[0])!==revolutionOccurrence(e)){status="ambiguous";reason="Same Etix ID, but date or room differs; review identity";}
   else if(matches.length>1){status="ambiguous";reason="Multiple matching source observations";}
   else if(matches.length===1){
    const m=matches[0],v=field(m);
    if(m.hold||m.skip){status="held";reason=String(m.hold||m.skip);}
    else if(v.venue!==e.venue||v.startsAt?.slice(0,10)!==e.startsAt.slice(0,10)){status="changed";reason="Venue or date differs from published occurrence";}
+   else if(etixKey&&revolutionOccurrence(m)===revolutionOccurrence(e)&&(v.url!==e.url||v.title!==e.title)){status="changed";reason="Original Revolution Hall ticket title or link changed; review billing, time and availability";}
    else if(turnKey&&turnIdentity(m)===turnKey&&(v.url!==e.url||v.title!==e.title)){status="changed";reason="Original Turn billing or ticket link changed; review date and time";}
    else if(coffinKey&&coffinIdentity(m)===coffinKey&&v.url!==e.url){status="changed";reason="Original Coffin ticket link changed; review billing, date and time";}
    else if(offbeatKey&&offbeatOccurrence(m)===offbeatKey&&e.startTimeKind!=="date-only"&&v.startTimeKind==="date-only"){status="held";reason="Original Off Beat date remains verified; published performance clock is now unconfirmed";}
@@ -224,4 +269,4 @@ function renderValidation(review){
   "| Date | Event | Source result | Reason | Original link |","| --- | --- | --- | --- | --- |",
   ...rows.map(r=>"| "+[r.date,r.title+" — "+r.venue,r.status,r.reason,r.url].map(cell).join(" | ")+" |")].join("\n")+"\n";
 }
-module.exports={turnIdentity,coffinIdentity,offbeatIdentity,offbeatOccurrence,normalizeUrl,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation};
+module.exports={revolutionIdentity,revolutionOccurrence,soldOutLabel,turnIdentity,coffinIdentity,offbeatIdentity,offbeatOccurrence,normalizeUrl,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation};
