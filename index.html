@@ -115,7 +115,7 @@
       <h2 id="feedbackTitle">Send SHOWS feedback</h2>
       <button id="feedbackClose" type="button" aria-label="Close feedback form">×</button>
     </div>
-    <p class="shows-feedback-intro">We check new shows and changes against original announcements.</p>
+    <p class="shows-feedback-intro">We check new shows and changes against original announcements. Submission does not guarantee publication.</p>
     <form id="feedbackForm">
       <label for="feedbackCategory">Report type</label>
       <select id="feedbackCategory" name="category" required>
@@ -131,6 +131,20 @@
       <label for="feedbackDetails">Details (required)</label>
       <p id="feedbackHint"></p>
       <textarea aria-describedby="feedbackHint feedbackPrivacy" id="feedbackDetails" name="details" rows="4" minlength="10" maxlength="2000" required></textarea>
+      <div id="feedbackFlyerSection" class="feedback-flyer-section" hidden>
+        <label for="feedbackFlyer">Event flyer (optional)</label>
+        <p id="feedbackFlyerHint">JPG, PNG or WebP · One image, up to 5 MB.</p>
+        <input type="file" id="feedbackFlyer" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" aria-describedby="feedbackFlyerHint feedbackFlyerError" disabled>
+        <p id="feedbackFlyerError" role="status" aria-live="polite"></p>
+        <div id="feedbackFlyerSelected" hidden>
+          <button id="feedbackFlyerRemove" type="button">Remove flyer</button>
+          <label class="feedback-flyer-rights" for="feedbackFlyerRights">
+            <input type="checkbox" id="feedbackFlyerRights" disabled>
+            <span>I have permission to share this artwork and authorize SHOWS to display it with this event.</span>
+          </label>
+        </div>
+      </div>
+      <p class="shows-feedback-privacy" id="feedbackFlyerPrivacy" hidden><strong>Your flyer submission is held privately for review.</strong> Leave out personal contact information. Submitting does not guarantee publication.</p>
       <p class="shows-feedback-privacy" id="feedbackPrivacy"><strong>Your report will be public.</strong> Leave out email addresses and other personal information. <a href="mailto:hello@shows.city">Email SHOWS</a> to contact us privately.</p>
       <div id="feedbackVerification" role="group" aria-label="Spam protection"></div>
       <button id="feedbackSubmit" type="submit">Send report</button>

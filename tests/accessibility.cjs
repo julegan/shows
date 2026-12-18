@@ -243,15 +243,18 @@ async function main(){
      issues.push(...await audit(page,route + " " + viewport.width));
     }
     // The static server has no receiver. Exercise the real dialog without a live challenge.
-    await page.route("**/api/shows/feedback/config", route=>route.fulfill({json:{enabled:true,sitekey:"fixture"}}));
+    await page.route("**/api/shows/feedback/config", route=>route.fulfill({json:{enabled:true,sitekey:"fixture",flyersEnabled:true}}));
     await page.route("https://challenges.cloudflare.com/**", route=>route.fulfill({
-      contentType:"application/javascript",body:"window.turnstile={render:()=>0,reset:()=>{}};"
+      contentType:"application/javascript",body:"window.turnstile={render:()=>0,reset:()=>{},remove:()=>{}};"
     }));
     await page.goto(origin+"/",{waitUntil:"domcontentloaded"});
     await page.waitForFunction(()=>window.SHOWS_FEEDBACK_READY);
     await page.getByRole("link",{name:"Submit a show"}).click();
     await page.locator("#feedbackDialog[open] #feedbackSubmit:enabled").waitFor();
     issues.push(...await audit(page,"SHOWS submission form "+viewport.width));
+    await page.locator("#feedbackFlyer").setInputFiles({name:"fixture.png",mimeType:"image/png",buffer:Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAgAAAAMCAIAAADQ/GvKAAAAFElEQVR4nGPUMLJhwAaYsIqOaAkAvcQArqG8n1EAAAAASUVORK5CYII=","base64")});
+    await page.locator("#feedbackFlyerRights").waitFor({state:"visible"});
+    issues.push(...await audit(page,"SHOWS submission with flyer "+viewport.width));
     await page.close();
    }
   }
