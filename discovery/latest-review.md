@@ -9,10 +9,10 @@ A hold connected to an approved listing needs detail/status review; an unmatched
 
 | Window | Approved events | New candidates | Holds tied to approved events | Holds needing identity/date review | Approved source rechecks unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| P0 (2026-12-18 – 2026-12-19) | 66 | 0 | 2 | 4 | 10 |
-| P1 (2026-12-20 – 2026-12-24) | 56 | 0 | 2 | 3 | 11 |
-| P2 (2026-12-25 – 2027-01-05) | 144 | 0 | 1 | 8 | 16 |
-| remaining (2027-01-06 – horizon) | 869 | 0 | 0 | 40 | 55 |
+| P0 (2026-12-18 – 2026-12-19) | 66 | 0 | 1 | 4 | 9 |
+| P1 (2026-12-20 – 2026-12-24) | 56 | 1 | 0 | 3 | 9 |
+| P2 (2026-12-25 – 2027-01-05) | 144 | 0 | 0 | 9 | 17 |
+| remaining (2027-01-06 – horizon) | 869 | 1 | 2 | 40 | 57 |
 
 **85 holds lack a usable review date** (inspect separately; don't assume they are far away). 0 holds relate to an earlier date. 1 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
 
@@ -33,21 +33,20 @@ Review original links and resolve urgent records first. These examples are cappe
 
 **New candidates awaiting approval (0)**
 
-**Source holds to investigate (6)**
+**Source holds to investigate (5)**
 - 2026-12-18 · DJ Amargada — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://tickets.venuepilot.com/e/dj-amargada-2026-12-18-the-coffin-portland-ac5057
 - 2026-12-18 · Dj Danse du Corspe — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://tickets.venuepilot.com/e/dj-danse-du-corspe-2026-12-18-the-coffin-portland-e2ae6b
 - 2026-12-18 · KRAMPUS NACHT — Review existing listing; Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d
 - 2026-12-19 · DJ Dark Duchess — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://tickets.venuepilot.com/e/dj-dark-duchess-2026-12-19-the-coffin-portland-8441bb
 - 2026-12-19 · SOLD OUT: Snow Bar Chorale — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://www.etix.com/ticket/p/57263739/sold-outsnow-bar-chorale-portland-revolution-hall
-- 1 more in the full report.
 
-**Previously approved listings needing source recheck (10)**
+**Previously approved listings needing source recheck (9)**
 - 2026-12-18 · Mission Theater · Dr. Brady Smith — Mission card lacks event identity, date or unambiguous published start https://www.mcmenamins.com/events/278043-dr-brady-smith
 - 2026-12-18 · Revolution Hall · Mohanad Elshieky: Green Books — Missing full weekday/year or source-provided UTC date on official show card https://www.etix.com/ticket/p/57958333/mohanad-elshiekygreen-books-portland-revolution-hall
 - 2026-12-18 · Turn! Turn! Turn! · A Solstice + Stevie Nicks Celebration — Source returned listings but this occurrence was not matched https://app.opendate.io/e/a-solstice-stevie-nicks-celebration-december-18-2026-796890
 - 2026-12-19 · Mission Theater · Holiday Cabaret: Featuring James Rossi & The Christmas Island Band — Source returned listings but this occurrence was not matched https://www.mcmenamins.com/events/279231-holiday-cabaret-featuring-james-rossi-the-christmas-island-band
 - 2026-12-19 · No Fun · You, The Audience • TBA • TBA — No active source observation for this occurrence https://www.nofunportland.com/events/you-the-audience-tba-tba
-- 5 more in the full report.
+- 4 more in the full report.
 
 ## Source health (this run)
 
@@ -59,15 +58,15 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | High Water Mark | Checked | 57 | 0 | 0 | 0 | 0 | 0 | 57 |
 | Soundcontrol PDX | Checked | 7 | 0 | 0 | 0 | 0 | 3 | 4 |
 | Twilight Cafe and Bar | Checked | 24 | 0 | 0 | 0 | 0 | 0 | 24 |
-| The Coffin Club | Checked | 26 | 0 | 0 | 0 | 0 | 9 | 17 |
+| The Coffin Club | Checked | 26 | 1 | 0 | 1 | 1 | 11 | 14 |
 | Star Theater | Checked | 42 | 0 | 0 | 0 | 0 | 1 | 41 |
-| Dante's | Checked | 41 | 0 | 0 | 0 | 0 | 2 | 39 |
+| Dante's | Checked | 42 | 1 | 0 | 1 | 1 | 2 | 39 |
 | Roseland Theater | Checked | 37 | 0 | 0 | 0 | 0 | 2 | 35 |
 | Wonder Ballroom | Checked | 28 | 0 | 0 | 0 | 0 | 1 | 27 |
 | Hawthorne Theatre | Checked | 40 | 0 | 0 | 0 | 0 | 2 | 38 |
 | Crystal Ballroom | Checked | 50 | 0 | 0 | 0 | 0 | 3 | 47 |
 | Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 6 | 24 |
-| Turn! Turn! Turn! | Checked | 20 | 0 | 0 | 0 | 0 | 3 | 17 |
+| Turn! Turn! Turn! | Checked | 20 | 0 | 0 | 0 | 0 | 0 | 20 |
 | Kenton Club | Checked | 14 | 0 | 0 | 0 | 0 | 1 | 13 |
 | Mississippi Studios / Polaris Hall | Checked | 129 | 0 | 0 | 0 | 0 | 5 | 124 |
 | Holocene | Checked | 57 | 0 | 0 | 0 | 0 | 10 | 47 |
@@ -93,9 +92,11 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 ### Classification review
 
-New candidate categories: none.
-**0 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Unclassified** 2.
+**2 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
+- The Coffin Club: The Night Before — https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9
+- Dante's: JASON JOSHUA with special guest — https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/
 
 ### Connections requiring work
 
@@ -120,7 +121,7 @@ New candidate categories: none.
 
 Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix or Turn OpenDate event ID found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 7** · Ambiguous matching source URLs: 9.
+**Potential changes: 4** · Ambiguous matching source URLs: 9.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
@@ -128,9 +129,6 @@ Compared only **uniquely matched event-specific primary URLs** or the same verif
 | Listed time changed | Starday Tavern — Ringer & The Bells | 20:00 → 19:00 | https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
 | Listed time changed | Star Theater — Midwinter Indulgence | 18:00 → 19:00 | https://www.startheaterportland.com/tm-event/midwinter-indulgence/ |
 | Listed time changed | Hawthorne Theatre — CODEFENDANTS + Jakob Nowell and THE CASTLE | 20:00 → 19:00 | https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/ |
-| Original Turn billing / ticket link changed | Turn! Turn! Turn! — Xmas Party w/ The Neon Prairie Dogs + Black Shelton | Xmas Party w/ The Neon Prairie Dogs + Black Shelton → Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton (same OpenDate event ID; review billing, date and time) | https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224 |
-| Original Turn billing / ticket link changed | Turn! Turn! Turn! — Junkface + Happy Sad Face (LA) | Junkface + Happy Sad Face (LA) → Junkface + Happy Sad Face (LA) + Sweet Treats (same OpenDate event ID; review billing, date and time) | https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331 |
-| Original Turn billing / ticket link changed | Turn! Turn! Turn! — The Windshields (Wipers) w/ Karaoke | The Windshields (Wipers) w/ Karaoke → The Windshields (Wipers) w/ Karaoke After (same OpenDate event ID; review billing, date and time) | https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228 |
 
 The 9 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
 
@@ -195,34 +193,37 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 0
+## New candidates: 2
 
+- coffin-club: 1 proposals
+- dantes: 1 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | The Night Before | The Coffin Club | 22:00 (doors/show unverified) | https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9 |
+| 2027-03-12 | JASON JOSHUA with special guest | Dante's | 21:00 (doors/show unverified) | https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/ |
 
-## Held for review: 145
+## Held for review: 144
 
 - [coffin-club] (2026-12-18) DJ Amargada — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/dj-amargada-2026-12-18-the-coffin-portland-ac5057
 - [coffin-club] (2026-12-18) Dj Danse du Corspe — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/dj-danse-du-corspe-2026-12-18-the-coffin-portland-e2ae6b
 - [coffin-club] (2026-12-18) KRAMPUS NACHT — Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing [Related approved listing: Krampus Nacht: Ghost Fetish / Nightsister / Mourning Service, 2026-12-18; review details] https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d
 - [coffin-club] (2026-12-19) DJ Dark Duchess — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/dj-dark-duchess-2026-12-19-the-coffin-portland-8441bb
 - [revolution-hall] (2026-12-19) SOLD OUT: Snow Bar Chorale — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.etix.com/ticket/p/57263739/sold-outsnow-bar-chorale-portland-revolution-hall
-- [turn-turn-turn] (2026-12-19) Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton — Original Turn OpenDate event ID matches an existing listing; review billing, link, date and time [Related approved listing: Xmas Party w/ The Neon Prairie Dogs + Black Shelton, 2026-12-19; review details] https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224
 - [dantes] (2026-12-20) VACILANDO followed by Sinferno Cabaret — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.danteslive.com/tm-event/vacilando-followed-by-sinferno-cabaret/
-- [turn-turn-turn] (2026-12-20) Junkface + Happy Sad Face (LA) + Sweet Treats — Original Turn OpenDate event ID matches an existing listing; review billing, link, date and time [Related approved listing: Junkface + Happy Sad Face (LA), 2026-12-20; review details] https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331
-- [turn-turn-turn] (2026-12-21) The Windshields (Wipers) w/ Karaoke After — Original Turn OpenDate event ID matches an existing listing; review billing, link, date and time [Related approved listing: The Windshields (Wipers) w/ Karaoke, 2026-12-21; review details] https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228
 - [alberta-street-pub] (2026-12-22) Bridgetown Trivia on the Heated Patio! — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx
 - [starday-tavern] (2026-12-24) Elvis' Christmas Eve Special! — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
 - [alberta-street-pub] (2026-12-26) Ms Vee — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.albertastreetpub.com/music/2026/12/26/ms-vee
 - [kenton-club] (2026-12-26) NO Show New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Kenton roster already has a bill on this date; check for a lineup update or a separate event [No unique approved match established; check identity] https://www.kentonclub.com/
 - [dantes] (2026-12-27) BAZ MOTO followed by Sinferbno Cabaret — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/
 - [alberta-street-pub] (2026-12-29) Bridgetown Trivia on the Heated Patio! — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn
-- [coffin-club] (2026-12-31) New Year's Eve Ball — Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing [Related approved listing: New Year's Eve Ball: Altar De Fey / Deathcharge, 2026-12-31; review details] https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a
+- [coffin-club] (2026-12-31) New Year's Eve Ball — Event-specific public page did not corroborate VenuePilot title, Portland room and local start: HTTP 500 [No unique approved match established; check identity] https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a
 - [jack-london-revue] (2026-12-31) STORYVILLE CONFIDENTIAL "WEST COAST" NYE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
 - [revolution-hall] (2026-12-31) SOLD OUT: The Disco Biscuits NYE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall
 - [coffin-club] (2027-01-01) HAPPY NEW YEAR! — Holiday greeting only; no public program or ticket details verified [No unique approved match established; check identity] 
 - [holocene] (2027-01-03) The Hugs // Brites // Tradie — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie
+- [coffin-club] (2027-01-06) Italo Disco — Event-specific public page did not corroborate VenuePilot title, Portland room and local start: HTTP 500 [Related approved listing: Italo Disco, 2027-01-06; review details] https://tickets.venuepilot.com/e/italo-disco-2027-01-06-the-coffin-portland-386eef
+- [coffin-club] (2027-01-07) SHADOWPLAY — Event-specific public page did not corroborate VenuePilot title, Portland room and local start: HTTP 500 [Related approved listing: SHADOWPLAY, 2027-01-07; review details] https://tickets.venuepilot.com/e/shadowplay-2027-01-07-the-coffin-portland-8c1ae5
 - [alberta-rose-theatre] (2027-01-09) Fernando Viciconte – The Lucky House Album Release with special guest Luther Russell — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/fernando-viciconte-the-lucky-house-album-release-with-special-guest-luther-russell/alberta-rose-theatre/portland-oregon/
 - [mission-theater] (2027-01-12) OMSI Science Pub: Volcanos, Earthquakes, and Catastrophic Floods: The Geology of the Portland Under Our Feet OMSI Science Pub — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.mcmenamins.com/events/280310-omsi-science-pub-volcanos-earthquakes-and-catastrophic-floods-the-geology-of-the-portland-under-our-feet
 - [showdown] (2027-01-13) Whiskey Wednesday with Intermediate Two-Step Lessons and J. Killen — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-j-killen/
@@ -362,10 +363,8 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 
 ## Original Turn OpenDate billing updates for review
 
-3 prepared corrections; 0 held as bulk drift. Same provider ID, room, date and clock required; curated/ambiguous changes stay held.
-- Xmas Party w/ The Neon Prairie Dogs + Black Shelton → Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton — https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224
-- Junkface + Happy Sad Face (LA) → Junkface + Happy Sad Face (LA) + Sweet Treats — https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331
-- The Windshields (Wipers) w/ Karaoke → The Windshields (Wipers) w/ Karaoke After — https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228
+0 prepared corrections; 0 held as bulk drift. Same provider ID, room, date and clock required; curated/ambiguous changes stay held.
+
 
 ## Explicit editorial-only import candidates
 

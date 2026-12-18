@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-18",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2321,
-  "addedOccurrences": 0,
-  "batchId": "auto-discovery-2026-12-18-147",
+  "totalOccurrences": 2323,
+  "addedOccurrences": 2,
+  "batchId": "auto-discovery-2026-12-18-148",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -340,6 +340,10 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-18-146",
       "addedOccurrences": 49
+    },
+    {
+      "batchId": "auto-discovery-2026-12-18-147",
+      "addedOccurrences": 0
     }
   ],
   "newLiveBills": 0,
@@ -66268,6 +66272,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2026-12-24-92e744026f44",
+    "title": "The Night Before",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-24T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_87851-9b42c36b2fc32f9eef1f789cdf5621a652931325edabaa49bd72618f82c2c2ea.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9",
+      "origin": "official-event-page",
+      "credit": "December-24-Veil.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "208341",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-kenton-club-2026-12-25-7e2033ecae37",
     "title": "Closed Merry Christmas",
     "subtitle": "Source-discovered venue event · details need review",
@@ -101314,6 +101371,57 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-dantes-2027-03-12-7c68e5615c2f",
+    "title": "JASON JOSHUA with special guest",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-12T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/70/91/83_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
     }
   },
   {
