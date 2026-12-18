@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-17",
+  "sourceCheckedAt": "2026-12-18",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2272,
-  "addedOccurrences": 60,
-  "batchId": "auto-discovery-2026-12-17-144",
+  "totalOccurrences": 2321,
+  "addedOccurrences": 49,
+  "batchId": "auto-discovery-2026-12-18-146",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -332,11 +332,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "trusted-original-2026-12-17",
       "addedOccurrences": 6
+    },
+    {
+      "batchId": "auto-discovery-2026-12-17-144",
+      "addedOccurrences": 60
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 753
+  "musicOccurrences": 771
 };
 window.SHOWS_EVENTS = [
   {
@@ -61213,7 +61217,14 @@ window.SHOWS_EVENTS = [
         "originalCategories": []
       }
     ],
-    "addedIn": "2026-12-10-coffin-primary-ticket-review"
+    "addedIn": "2026-12-10-coffin-primary-ticket-review",
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_87767-3f829bcbcc43fb39c361b4bf59dba48721b25422063127e5a5e2655ff4ea4b62.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-dantes-2026-12-18-24b68fb01aac",
@@ -61723,6 +61734,51 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-11-03-curated-alt-markets"
+  },
+  {
+    "id": "auto-atlantis-lounge-2026-12-19-c8d4b6f21465",
+    "title": "Holiday Vendor Market",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Markets",
+    "tags": [
+      "Source-listed Markets",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-19T11:30:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Join us for last minute holiday shopping with incredible local businesses! Riot Bloom Coffee is a mobile espresso trailer serving handcrafted specialty coffee and matcha, bottled lattes, and kid-friendly drinks with house-made syrups. All of our products a",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/holiday-vendor-market/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/holiday-vendor-market/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-alberta-street-pub-2026-12-19-fe2a95ef9884",
@@ -62904,6 +62960,56 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "auto-atlantis-lounge-2026-12-19-91d5f1e14e6e",
+    "title": "Pura Vida Orquesta – Salsa and more",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-19T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Pura Vida Orquesta is a long time favorite at the Atlantis Lounge. Their shows are high energy with amazing musicians and vocalists to make you dance all night! The band plays salsa, cambia, timba, cha cha, latin jazz and funk, and more! **Atlantis Lounge ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/pura-vida-orquesta-salsa-and-more-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/pura-vida-orquesta-salsa-and-more-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-lolas-room-2026-12-19-bfe5f15497bc",
     "title": "90's Dance Flashback",
     "subtitle": "Source-discovered venue event · details need review",
@@ -63434,6 +63540,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2026-12-20-a345625b826f",
+    "title": "Sari Isreb Quintet",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-20T14:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Sari Isreb Quintet is a jazz quintet that consists of young, up and coming jazz players in the PDX area.",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/sari-isreb-quintet/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/sari-isreb-quintet/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2026-12-20-880d7509c49f",
     "title": "Stumptown Soul Holiday Spectacular — 3:00 PM show",
     "subtitle": "Source-discovered venue event · details need review",
@@ -63536,6 +63689,70 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-15",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-1905-2026-12-20-d195e097ed0b",
+    "title": "Mel Brown B3 Organ Group — 5:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-20T17:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 48502 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $30 - ALL AGES \"If this band appeared in New York City, they'd be a sensation!\" That was guitar great--and one-time Mel Brown bandmate--George Benson's reaction after hearing the Mel Brown B-3 Organ Group open for him back in September, 2003",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz",
+      "Blues"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": [
+          "Jazz",
+          "Blues"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13303/melb_2500x1500.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "48502",
+    "sourceShowId": "13303",
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "the-1905",
       "method": "primary-source-collection"
     }
   },
@@ -63694,6 +63911,116 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-06",
     "discovery": {
       "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2026-12-20-48166ba42bb8",
+    "title": "The Occidental Tourists",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-20T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Live Arabic, Turkish, Armenian, Persian & Kurdish Music by The Occidental Tourists – featuring a magical group of musicians including: Michael Beach, Clark Salisbury, Patrick Harry, Daniel Eshoo, Daniel Shaheen Moltke, Eric Stern, Danielle Elizabeth and gu",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/the-occidental-tourists-2/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/the-occidental-tourists-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-1905-2026-12-20-95afa8d4e3f4",
+    "title": "Mel Brown B3 Organ Group — 7:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-20T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 48503 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $30 - ALL AGES \"If this band appeared in New York City, they'd be a sensation!\" That was guitar great--and one-time Mel Brown bandmate--George Benson's reaction after hearing the Mel Brown B-3 Organ Group open for him back in September, 2003",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz",
+      "Blues"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": [
+          "Jazz",
+          "Blues"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13303/melb_2500x1500.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "48503",
+    "sourceShowId": "13303",
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "the-1905",
       "method": "primary-source-collection"
     }
   },
@@ -65299,6 +65626,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2026-12-23-43af7e692119",
+    "title": "Ménage Àh Twats",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: M&eacute;nage &Agrave;h Twats is a Portland-based musical comedy trio where bold harmonies, bawdy lyrics, and deep friendship collide in a glorious climax of estrogen and raunchy absurdity. Conceived in the spirit of joy, healing, and comedic rebellion. Be",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-no-fun-2026-12-23-7cd598c24013",
     "title": "NO FUN KARAOKE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -66470,6 +66841,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2026-12-26-df7aab63bdce",
+    "title": "Isaac Briare Trio",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Source-mentioned Blues",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Blues",
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T17:30:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Isaac Briare is an aspiring young pianist from Portland, Oregon. He currently studies music in New Orleans, where the city&rsquo;s rich musical traditions have greatly influenced his playing and musicality. Since moving to New Orleans, Isaac has immersed h",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/isaac-briare-trio/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/isaac-briare-trio/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-the-off-beat-2026-12-26-2924605b8c5f",
     "title": "12/26 Charli Cheek, NORIO, gu4fy",
     "subtitle": "Source-discovered venue event · details need review",
@@ -66677,6 +67099,58 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2026-12-26-f648d1b8cf42",
+    "title": "Interro",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Punk",
+      "Source-mentioned Jazz",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [
+      "Punk",
+      "Jazz",
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Interro is a Portland-based alternative rock band blending the theatrical edge of performance rock with funk, jazz, grunge, and punk influences. Born from college jam sessions and forged in the fires of DIY music culture, they&rsquo;ve spent five years sha",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/interro/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/interro/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -67236,6 +67710,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2026-12-27-9866f3f6528f",
+    "title": "zephyr + friends",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-27T18:30:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: zephyr + friends of After Hours Assembly take the stage at Atlantis Lounge on December 27 for a live artist showcase night! All are welcome to see some of Portland’s finest artists for a crazy local lineup!",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/zephyr-friends/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/zephyr-friends/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -68573,6 +69091,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2026-12-30-f919254d2e21",
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-30T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Atlantis Lounge at Mississippi Pizza Pub is excited to announce a new weekly trivia event! Michael Rainey, one of the hosts and organizers of the monthly Nerd Nite at the Pub, brings his formidable talents to the new Pub Quiz/Trivia Night. Rainey write",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-3/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2026-12-30-742db7422db3",
     "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
     "subtitle": "Source-discovered venue event · details need review",
@@ -69401,6 +69963,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-04",
     "discovery": {
       "sourceId": "starday-tavern",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2026-12-31-b9202c592a02",
+    "title": "The Mantis",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: 📖 The Mantis is a monthly storytelling event that invites the queer community to share a story in safe and supportive space. With its open-mic style, The Mantis is quickly growing a following! Hosted by Temp Lez Bar. 🏳️&zwj;🌈 21+ LGBTQIA2s+ & allies of ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/the-mantis/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/the-mantis/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -70616,6 +71222,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-01-79860c91a8a5",
+    "title": "Mr. Hoo",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Mr. Hoo is at Mississippi Pizza every 1st and 3rd Fridays. Mr. Hoo performs all over the Portland metro area by himself (and his invisible band) and with his visible band, The Alphabeticians .",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/mr-hoo-3/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/mr-hoo-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
     "title": "1/1 Verde Babii & MGM Flash + Friends",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71070,6 +71720,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-21",
     "discovery": {
       "sourceId": "crystal-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-02-ed039d883e64",
+    "title": "Make Music With Matt",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Don’t miss a fun show for kids and the family with Tallulah’s Daddy, a popular performer of upbeat songs.",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/make-music-with-matt-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/make-music-with-matt-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -71532,6 +72226,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-02-58997c2b61bd",
+    "title": "Uncanny Valley Girls",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Uncanny Valley Girls is a Portland, OR sukeban rocking roll band from Capitol Hill, Sea Apple! Formed in 2023, Cadence (guitar/keys/vocals), Coree (guitar/vocals), Ryan (drums/vocals) and Samantha May (bass) are thrilled to be releasing our next album the ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-twilight-2027-01-02-fac9ffa62428",
     "title": "Witch, Please! \"Sparkle Motion\"-Your Monthly Magical Queer Dance Party w/ Dj Blanche Deverheaux",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71889,6 +72628,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-03-05f827ccf03c",
+    "title": "FREE! Acoustic Song Sharing Circle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T15:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Catherine and Eddie Murphy host this Edinburgh-style session with no stages or mics. A low-key round robin song and tune session, inviting musicians and singers to share music of any acoustic genre.",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-03-afb4cc7a7340",
     "title": "HOT LOV'N JAZZ BABIES",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71932,6 +72715,51 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-09",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-03-87e3a887bda3",
+    "title": "FREE! Nerd Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Get ready to laugh, get ready to learn, get ready to make some new nerdy friends. Nerd Nite is a monthly event held in 100+ cities across the globe during which folks give 20-minute fun-yet-informative presentations across all disciplines – while the audie",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-nerd-night-2/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-nerd-night-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -72501,6 +73329,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-05-3ae8fa4e9603",
+    "title": "Atlantis Open Mic",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-05T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Atlantis Open Mic The Atlantis open mic is a weekly gathering of songwriters, musicians, and music fans during the fall and winter months. We share original songs, and do our best to bring new songs each week. Join us Tuesday from 7:30-11PM. All ages until",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/atlantis-open-mic-11/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/atlantis-open-mic-11/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-01-05-21d462426e80",
     "title": "Ninajirachi",
     "subtitle": "Source-discovered venue event · details need review",
@@ -72645,6 +73517,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-22",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-06-f9498bc3bfa9",
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-06T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Atlantis Lounge at Mississippi Pizza Pub is excited to announce a new weekly trivia event! Michael Rainey, one of the hosts and organizers of the monthly Nerd Nite at the Pub, brings his formidable talents to the new Pub Quiz/Trivia Night. Rainey write",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-4/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-4/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -73072,6 +73988,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-07-1f267db4bbe2",
+    "title": "Live In The Depths",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Electronic & dance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-07T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: FIRST THURSDAYS This long running monthly series produced and hosted by Dhug features experimental electronic music. The showcase has a different lineup of local artists every month. https://liveinthedepths.com/ &bull; all events are 21+ unless otherwise n",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/live-in-the-depths-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/live-in-the-depths-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-dantes-2027-01-07-3a1dae316bd6",
     "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
     "subtitle": "Source-discovered venue event · details need review",
@@ -73472,6 +74435,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
       "sourceId": "realm-pdx",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-08-b370a94e6814",
+    "title": "FREE Jon Meyer and Nathan Earle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Jon Meyer doesn’t disguise his trauma from his religious upbringing in coded metaphors that could be interpreted multiple ways. The songs remains poetic but land hard and heavy when delivered through his dynamic vocals moving effortlessly from a crooning w",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-jon-meyer-and-nathan-earle/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-jon-meyer-and-nathan-earle/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -74585,6 +75592,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
+    "title": "80s Video Dance Attack: VJ Kittyrox Birthday Bash!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Show Bar at Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/42412650/80s-video-dance-attackvj-kittyrox-birthday-bash-portland-show-bar-at-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/42412650/80s-video-dance-attackvj-kittyrox-birthday-bash-portland-show-bar-at-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/1b61b9f38ec9f687a4c02ff7c1691807.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-01-09-d10eaec9bbd6",
     "title": "Dogs in a Pile",
     "subtitle": "Source-discovered venue event · details need review",
@@ -75558,6 +76616,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-10-913c5f816c98",
+    "title": "King Dad! All Stars Drag King Competition",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-10T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: King Dad! A Drag King & Things Competition returns with an All Stars Show. A show 5 years in the making! All our Past King Dad Winners return to battle it out for the Ultimate Dad crown. Starring Willy Wankme – Link – Glambo – Zepheur – Tera To Philia With",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/king-dad-all-stars-drag-king-competition/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/king-dad-all-stars-drag-king-competition/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-01-10-c210ee5276d4",
     "title": "CHURCH OF HIVE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -75982,6 +77084,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-12-8cc23d020135",
+    "title": "Atlantis Open Mic",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-12T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Atlantis Open Mic The Atlantis open mic is a weekly gathering of songwriters, musicians, and music fans during the fall and winter months. We share original songs, and do our best to bring new songs each week. Join us Tuesday from 7:30-11PM. All ages until",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/atlantis-open-mic-12/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/atlantis-open-mic-12/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-12-32f47e775399",
     "title": "Low Bar Chorale",
     "subtitle": "Source-discovered venue event · details need review",
@@ -76180,6 +77326,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-13-19ebc579b4d2",
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-13T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Atlantis Lounge at Mississippi Pizza Pub is excited to announce a new weekly trivia event! Michael Rainey, one of the hosts and organizers of the monthly Nerd Nite at the Pub, brings his formidable talents to the new Pub Quiz/Trivia Night. Rainey write",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-5/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-5/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -76487,6 +77677,54 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-01",
     "discovery": {
       "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-14-4eb9e7ddf8e2",
+    "title": "FREE! The Portland Old Time Music Gathering",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Folk & bluegrass",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-14T14:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Portland Old Time Music Gathering is a big old music party which takes place Jan. 13-17 at various locations around Portland. It&rsquo;s a celebration of Portland&rsquo;s vibrant old time music community and features Southern Appalachian style acoustic",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-the-portland-old-time-music-gathering/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-the-portland-old-time-music-gathering/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -76888,6 +78126,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-17",
     "discovery": {
       "sourceId": "45-east",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-15-1812e217d925",
+    "title": "Mr. Hoo",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-15T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Mr. Hoo is at Mississippi Pizza every 1st and 3rd Fridays. Mr. Hoo performs all over the Portland metro area by himself (and his invisible band) and with his visible band, The Alphabeticians .",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/mr-hoo-4/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/mr-hoo-4/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -78644,6 +79926,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-17-52e83a31138e",
+    "title": "Now that's what I call goth",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Goth & darkwave",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Goth & darkwave"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-17T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. NOW THAT'S WHAT I CALL GOTH! ------------------------------------------------ Dj Gregarious and Disorder bring the doom and boom out from the shadows. --------------- Gothix Classix Waves Dark & C",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2027-01-17-the-coffin-portland-f81c05",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2027-01-17-the-coffin-portland-f81c05",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_b99eb07875a0340d17ef8fe0afd19e16f8ff05f66ee5e26df6d028ea7a832403.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2027-01-17-the-coffin-portland-f81c05",
+      "origin": "official-event-page",
+      "credit": "01.17.27 NOW THAT'S GOTH COFFIN.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "208504",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-showdown-2027-01-18-0d2cc0e68b0e",
     "title": "Square Dancing with Caller Steph Noll and Big Chimney Barn Dance",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79045,6 +80383,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-20-07a37f03c2b0",
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-20T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Atlantis Lounge at Mississippi Pizza Pub is excited to announce a new weekly trivia event! Michael Rainey, one of the hosts and organizers of the monthly Nerd Nite at the Pub, brings his formidable talents to the new Pub Quiz/Trivia Night. Rainey write",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-6/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-6/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -80616,6 +81998,50 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-23-c2b1b8426642",
+    "title": "Goat Yogis + Wood Dusters",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T16:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Based out of Portland Oregon, Goat Yogis was formed by Richard Fulton and David Dugo, long time friends who started playing music together in 2015. The Goat Yogis sound sits somewhere between indie folk and alt-rock (with a sprinkling of honky tonk and cou",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/goat-yogis-wood-dusters/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/goat-yogis-wood-dusters/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-nova-pdx-2027-01-23-3f2916f03867",
     "title": "OREGON FIGHT NIGHT 2027 - MUAY THAI",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80766,6 +82192,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-mississippi-polaris-2027-01-23-b91fce2a3e36",
+    "title": "80s New Wave Video Dance Attack: ALL REQUESTS!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Polaris Hall",
+    "address": "635 N Killingsworth Ct, Portland, OR 97217",
+    "neighborhood": "Humboldt",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/11a3c4a02853918398909bed615c445a.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -81541,6 +83019,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-24-06628ee6a058",
+    "title": "FREE! ORIAS",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: ORIAS is a powerhouse rock guitarist and vocalist who has been rocking stages across the Pacific Northwest since the age of seven. He delivers a high-energy set of crowd favorites inspired by legends like Jimi Hendrix, Van Halen, Bon Jovi, and Prince.",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-orias/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-orias/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-showdown-2027-01-24-fd297b0ad047",
     "title": "Casual Eddie",
     "subtitle": "Source-discovered venue event · details need review",
@@ -82109,6 +83631,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-27-a52cebe636f9",
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-27T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Atlantis Lounge at Mississippi Pizza Pub is excited to announce a new weekly trivia event! Michael Rainey, one of the hosts and organizers of the monthly Nerd Nite at the Pub, brings his formidable talents to the new Pub Quiz/Trivia Night. Rainey write",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-7/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-7/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -86683,6 +88249,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-wonder-ballroom-2027-02-06-f5e87258244f",
+    "title": "The 2027 Portland Mardi Gras Ball",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-06T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Wonder Ballroom",
+    "address": "128 NE Russell St, Portland, OR 97212",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official calendar month/year and exact dated event link match the event detail weekday/date and performance time Official Wonder Ballroom event page; review lineup, date, cancellation status and genre before publishing",
+    "source": "Wonder Ballroom",
+    "url": "https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wonder Ballroom",
+        "url": "https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://wonderballroom.com/wp-content/uploads/2026/11/the-2027-portland-mardi-gras-ball.jfif",
+      "sourceUrl": "https://wonderballroom.com/event/the-2027-portland-mardi-gras-ball/wonder-ballroom/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "wonder-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-02-06-db1679513d32",
     "title": "4th Annual Celebration of the Grateful Dead 1968 Concert featuring Garcia Birthday Band",
     "subtitle": "Source-discovered venue event · details need review",
@@ -86987,6 +88604,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-24",
     "discovery": {
       "sourceId": "aladdin-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-02-06-e6f330bc8e00",
+    "title": "The Bad Things",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Punk",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Punk"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-06T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Bad Things began playing on Seattle’s wet sidewalks over 20 years ago. From a ragged two-piece they grew into the city’s premier “junkyard cabaret” band. Their sound blends folk, klezmer, punk and Americana with a theatrical streak and a dark sense of ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/the-bad-things/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/the-bad-things/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -88619,6 +90283,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-off-beat-2027-02-12-88ff5b170364",
+    "title": "2/12 Boldy James, Apollo Brown, Skyzoo",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Off Beat",
+    "address": "8440 N Interstate Ave, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When February 12, 2027 · 8:00 pm - 11:00 pm Doors 7:30 pm Where The Off Beat Portland, OR Ages All Ages Price $18.35–$37.42 Get Tickets 2/12 Boldy James Apollo Brown Skyzoo The Off Beat 8440 N Interstate Ave, 7:30 Doors 8:00 Show $30 Early Bird / $35 ADV / $40 DOS All Ages • All ",
+    "source": "The Off Beat / Friends of Noise",
+    "url": "https://calendar.friendsofnoise.org/shows/2-12-boldy-james-apollo-brown-skyzoo-february-12-2027-816858",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/2-12-boldy-james-apollo-brown-skyzoo-february-12-2027-816858",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/816/858/compressed/Boldy_James_North_American_Tour_Admat.jpg?1797554206",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/2-12-boldy-james-apollo-brown-skyzoo-february-12-2027-816858",
+      "origin": "official-event-page",
+      "credit": "Friends of Noise / The Off Beat — source-provided event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "the-off-beat",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-doug-fir-2027-02-12-422cfa4fcd33",
     "title": "Forty Feet Tall",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88821,6 +90536,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-mission-theater-2027-02-12-fbb544c0c91e",
+    "title": "Wanted! The Outlaws",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mission Theater",
+    "address": "1624 NW Glisan St, Portland, OR 97209",
+    "neighborhood": "Northwest District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official venue card and year-bearing event search data agree on event identity, title and weekday/date. Published starting-time label: show. Original Mission Theater event card; review format and genres. Doors remain distinct; a show label alone does not establish a concert.",
+    "source": "Mission Theater",
+    "url": "https://www.mcmenamins.com/events/281042-wanted-the-outlaws",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mission Theater",
+        "url": "https://www.mcmenamins.com/events/281042-wanted-the-outlaws",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheOutlaws0227.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281042-wanted-the-outlaws",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins Mission Theater event-card image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-02-12-75064dd50662",
     "title": "2000’s Rave",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88868,6 +90634,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-mississippi-polaris-2027-02-12-d222f50147ea",
+    "title": "Ages and Ages",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Polaris Hall",
+    "address": "635 N Killingsworth Ct, Portland, OR 97217",
+    "neighborhood": "Humboldt",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/59294158/ages-and-ages-portland-polaris-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/59294158/ages-and-ages-portland-polaris-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/3fab4209a6bb766e68746ba5a5c2a74d.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -93282,6 +95100,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2027-02-24-c918b0fe822c",
+    "title": "HyperPride: Hyperpop Dance Party",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Pop",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Pop"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-24T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-02-24-hyperpride-hyperpop-dance-party",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-02-24-hyperpride-hyperpop-dance-party",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/944af7c0cbcf45d8b657e794e2815738.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-02-24-hyperpride-hyperpop-dance-party",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-02-25-f1a1679097c5",
     "title": "MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays",
     "subtitle": "Original venue listing · showtime verified",
@@ -93583,6 +95455,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-rose-theatre",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-mississippi-polaris-2027-02-25-196a74fe7ca7",
+    "title": "Leroy From the North",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-25T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Studios",
+    "address": "3939 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/810396b768a56b5feb6b664548e255b7.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -95106,6 +97030,57 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-aladdin-theater-2027-02-28-8b8fdc69f390",
+    "title": "Brooklyn Movie Night: ARCO",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-28T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Aladdin Theater",
+    "address": "3017 SE Milwaukie Ave, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Aladdin card independently matches its UTC doors date, printed Pacific doors/show clocks, full weekday/date (or source-backed relative label), and exact ticket event ID. Original Aladdin venue listing. Event type and genres require review.",
+    "source": "Aladdin Theater",
+    "url": "https://www.etix.com/ticket/p/40252348/brooklyn-movie-nightarco-portland-aladdin-theater",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Aladdin Theater",
+        "url": "https://www.etix.com/ticket/p/40252348/brooklyn-movie-nightarco-portland-aladdin-theater",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/d76ccf03d643b88ddc04b2c872868d33.jpg",
+      "sourceUrl": "https://www.etix.com/ticket/p/40252348/brooklyn-movie-nightarco-portland-aladdin-theater",
+      "origin": "official-venue-calendar",
+      "credit": "Aladdin Theater event image via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "aladdin-theater",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -97004,6 +98979,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-03-06-9cd767dc6506",
+    "title": "Drive to Space",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-06T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Drive To Space is a progressive funk, rock, Americana band from Eugene, Oregon. The group fuses their energy into a cohesive, mind-meld of sound – complete with tempo and key changes, odd meters, three-part harmonies, tight jams, and thoughtfully written, ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/drive-to-space/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/drive-to-space/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-06-d9b129912c99",
     "title": "Knoll",
     "subtitle": "Source-discovered venue event · details need review",
@@ -97154,6 +99176,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-wonder-ballroom-2027-03-06-c254cbaf864c",
+    "title": "strongboi headline tour 2027",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-06T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Wonder Ballroom",
+    "address": "128 NE Russell St, Portland, OR 97212",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official calendar month/year and exact dated event link match the event detail weekday/date and performance time Official Wonder Ballroom event page; review lineup, date, cancellation status and genre before publishing",
+    "source": "Wonder Ballroom",
+    "url": "https://wonderballroom.com/event/strongboi-headline-tour-2027/wonder-ballroom/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wonder Ballroom",
+        "url": "https://wonderballroom.com/event/strongboi-headline-tour-2027/wonder-ballroom/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://wonderballroom.com/wp-content/uploads/2026/09/rescheduled-strongboi-headline-tour-2027.jfif",
+      "sourceUrl": "https://wonderballroom.com/event/strongboi-headline-tour-2027/wonder-ballroom/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
     }
   },
@@ -98481,6 +100554,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-05",
     "discovery": {
       "sourceId": "doug-fir",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-03-11-98a93777a9f3",
+    "title": "James and the Lost Dogs",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-11T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Portland, Oregon-based musician/engineer/producer Steve Drizos , a professional touring musician for more than twenty seven years and studio owner, who can currently be found behind the drums for Jerry Joseph and The Jackmormons or helming the board at his",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/james-and-the-lost-dogs/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/james-and-the-lost-dogs/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
   },
@@ -102932,6 +105049,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-03-26-3c33a8767101",
+    "title": "Grungelandia",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-26T20:30:00-07:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Based in Portland, OR, Grungelandia.pdx brings together musicians who share a deep passion for the iconic Seattle sound of the &rsquo;90s. Inspired by the raw energy, attitude, and authenticity of the grunge era, the band is on a mission to bring timeless ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/grungelandia/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/grungelandia/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-26-0857ccd7ad56",
     "title": "Delicate Steve",
     "subtitle": "Source-discovered venue event · details need review",
@@ -105225,6 +107386,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-17",
     "discovery": {
       "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-wonder-ballroom-2027-04-03-5ef4c5b56487",
+    "title": "Gang of Youths",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-03T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Wonder Ballroom",
+    "address": "128 NE Russell St, Portland, OR 97212",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official calendar month/year and exact dated event link match the event detail weekday/date and performance time Official Wonder Ballroom event page; review lineup, date, cancellation status and genre before publishing",
+    "source": "Wonder Ballroom",
+    "url": "https://wonderballroom.com/event/gang-of-youths/wonder-ballroom/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wonder Ballroom",
+        "url": "https://wonderballroom.com/event/gang-of-youths/wonder-ballroom/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://wonderballroom.com/wp-content/uploads/2026/11/gang-of-youths.jfif",
+      "sourceUrl": "https://wonderballroom.com/event/gang-of-youths/wonder-ballroom/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
     }
   },
@@ -107868,6 +110080,59 @@ window.SHOWS_EVENTS = [
       "usageApproved": null
     },
     "addedIn": "auto-discovery-2026-12-01",
+    "discovery": {
+      "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-mississippi-polaris-2027-04-17-83b2d933a89e",
+    "title": "WAAX",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-17T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Polaris Hall",
+    "address": "635 N Killingsworth Ct, Portland, OR 97217",
+    "neighborhood": "Humboldt",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "source": "Mississippi Studios / Polaris Hall",
+    "url": "https://www.etix.com/ticket/p/32363175/waax-portland-polaris-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Studios / Polaris Hall",
+        "url": "https://www.etix.com/ticket/p/32363175/waax-portland-polaris-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/48def7d5a9027123f9ca77f7345034b1.jpg",
+      "sourceUrl": "https://mississippistudios.com/calendar",
+      "origin": "official-venue-calendar",
+      "credit": "Venue-provided event flyer",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
     "discovery": {
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
@@ -112765,6 +115030,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-wonder-ballroom-2027-05-28-5c41bb71947c",
+    "title": "Hazlett",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-05-28T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Wonder Ballroom",
+    "address": "128 NE Russell St, Portland, OR 97212",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official calendar month/year and exact dated event link match the event detail weekday/date and performance time Official Wonder Ballroom event page; review lineup, date, cancellation status and genre before publishing",
+    "source": "Wonder Ballroom",
+    "url": "https://wonderballroom.com/event/hazlett/wonder-ballroom/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wonder Ballroom",
+        "url": "https://wonderballroom.com/event/hazlett/wonder-ballroom/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://wonderballroom.com/wp-content/uploads/2026/09/postponed-to-tbd-date-hazlett.jfif",
+      "sourceUrl": "https://wonderballroom.com/event/hazlett/wonder-ballroom/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "wonder-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-doug-fir-2027-05-28-dad4c8f07686",
     "title": "The Apricots",
     "subtitle": "Source-discovered venue event · details need review",
@@ -113662,6 +115978,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-wonder-ballroom-2027-06-18-fb6127fd8071",
+    "title": "Xana – Where Else Would I Go?",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-06-18T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Wonder Ballroom",
+    "address": "128 NE Russell St, Portland, OR 97212",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official calendar month/year and exact dated event link match the event detail weekday/date and performance time Official Wonder Ballroom event page; review lineup, date, cancellation status and genre before publishing",
+    "source": "Wonder Ballroom",
+    "url": "https://wonderballroom.com/event/xana-where-else-would-i-go/wonder-ballroom/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wonder Ballroom",
+        "url": "https://wonderballroom.com/event/xana-where-else-would-i-go/wonder-ballroom/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://wonderballroom.com/wp-content/uploads/2026/11/xana-where-else-would-i-go.jfif",
+      "sourceUrl": "https://wonderballroom.com/event/xana-where-else-would-i-go/wonder-ballroom/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
     }
   },
