@@ -20,27 +20,27 @@ This audit covers observed first-party dated events at selected independent musi
 | Jack London Revue | 20 | 19 | 0 | 1 | 16 |
 | Alberta Street Pub | 35 | 32 | 0 | 3 | 28 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 31 | 5 | 24 | 2 | 19 |
+| Mississippi Pizza / Atlantis Lounge | 31 | 29 | 0 | 2 | 19 |
 
 ## 60-day window through 2027-02-16
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 19 | 18 | 1 | 0 | 13 |
+| The Off Beat / Friends of Noise | 19 | 19 | 0 | 0 | 13 |
 | Jack London Revue | 35 | 34 | 0 | 1 | 28 |
 | Alberta Street Pub | 35 | 32 | 0 | 3 | 28 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 37 | 6 | 29 | 2 | 21 |
+| Mississippi Pizza / Atlantis Lounge | 37 | 35 | 0 | 2 | 21 |
 
 ## 90-day window through 2027-03-18
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 20 | 19 | 1 | 0 | 14 |
+| The Off Beat / Friends of Noise | 20 | 20 | 0 | 0 | 14 |
 | Jack London Revue | 50 | 48 | 0 | 2 | 40 |
 | Alberta Street Pub | 36 | 33 | 0 | 3 | 29 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 39 | 6 | 31 | 2 | 22 |
+| Mississippi Pizza / Atlantis Lounge | 39 | 37 | 0 | 2 | 22 |
 
 ## Original event exceptions (earliest first)
 

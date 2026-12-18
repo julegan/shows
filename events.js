@@ -5,8 +5,8 @@ window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-18",
   "coverageThrough": "2027-12-07",
   "totalOccurrences": 2321,
-  "addedOccurrences": 49,
-  "batchId": "auto-discovery-2026-12-18-146",
+  "addedOccurrences": 0,
+  "batchId": "auto-discovery-2026-12-18-147",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -336,6 +336,10 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-17-144",
       "addedOccurrences": 60
+    },
+    {
+      "batchId": "auto-discovery-2026-12-18-146",
+      "addedOccurrences": 49
     }
   ],
   "newLiveBills": 0,
@@ -62341,6 +62345,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-turn-turn-turn-2026-12-19-ed5bbdbcd0f6",
+    "title": "Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-19T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Turn! Turn! Turn!",
+    "address": "8 NE Killingsworth St, Portland, OR 97211",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official venue-embedded OpenDate listing explicitly labels separate doors and show times; scheduled show time is the event start. Original OpenDate event detail: Xmas Party, Be Merry Please",
+    "source": "Turn! Turn! Turn!",
+    "url": "https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Proposed original Turn OpenDate billing correction: same event ID, verified Portland room, unchanged local date and listed start; other details remain subject to review.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Turn! Turn! Turn!",
+        "url": "https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/814/224/compressed/Untitled_Design.jpg?1796641514",
+      "sourceUrl": "https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-07",
+    "discovery": {
+      "sourceId": "turn-turn-turn",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mammoth-nw-2026-12-19-79431931f341",
     "title": "Couch Dog",
     "subtitle": "Source-discovered venue event · details need review",
@@ -62641,57 +62696,6 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "aladdin-theater",
-      "method": "primary-source-collection"
-    }
-  },
-  {
-    "id": "auto-turn-turn-turn-2026-12-19-ed5bbdbcd0f6",
-    "title": "Xmas Party w/ The Neon Prairie Dogs + Black Shelton",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-19T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "Turn! Turn! Turn!",
-    "address": "8 NE Killingsworth St, Portland, OR 97211",
-    "neighborhood": "Kenton",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official venue-embedded OpenDate listing explicitly labels separate doors and show times; scheduled show time is the event start. Original OpenDate event detail: Event-specific description not published.",
-    "source": "Turn! Turn! Turn!",
-    "url": "https://app.opendate.io/e/xmas-party-w-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-07",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Turn! Turn! Turn!",
-        "url": "https://app.opendate.io/e/xmas-party-w-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
-        "kind": "organizer",
-        "checkedAt": "2026-12-07",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/814/224/compressed/Untitled_Design.jpg?1796641514",
-      "sourceUrl": "https://app.opendate.io/e/xmas-party-w-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
-      "origin": "official-event-page",
-      "credit": "Organizer-provided OpenDate event image",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-07",
-    "discovery": {
-      "sourceId": "turn-turn-turn",
       "method": "primary-source-collection"
     }
   },
@@ -64128,7 +64132,7 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-turn-turn-turn-2026-12-20-c91700a3d805",
-    "title": "Junkface + Happy Sad Face (LA)",
+    "title": "Junkface + Happy Sad Face (LA) + Sweet Treats",
     "subtitle": "Source-discovered venue event · details need review",
     "category": "Music",
     "tags": [
@@ -64150,23 +64154,23 @@ window.SHOWS_EVENTS = [
     "age": "Not published",
     "description": "Automatically discovered from a primary venue or promoter listing. Official venue-embedded OpenDate listing explicitly labels separate doors and show times; scheduled show time is the event start. Original OpenDate event detail: Event-specific description not published.",
     "source": "Turn! Turn! Turn!",
-    "url": "https://app.opendate.io/e/junkface-happy-sad-face-la-december-20-2026-816331",
+    "url": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Proposed original Turn OpenDate billing correction: same event ID, verified Portland room, unchanged local date and listed start; other details remain subject to review.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Turn! Turn! Turn!",
-        "url": "https://app.opendate.io/e/junkface-happy-sad-face-la-december-20-2026-816331",
+        "url": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
         "kind": "organizer",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-18",
         "originalCategories": []
       }
     ],
     "artwork": {
       "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/816/331/compressed/0048621471_10.jpg?1796864553",
-      "sourceUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-december-20-2026-816331",
+      "sourceUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
       "origin": "official-event-page",
       "credit": "Organizer-provided OpenDate event image",
       "usageApproved": null
@@ -64987,7 +64991,7 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-turn-turn-turn-2026-12-21-e98141c7f8c3",
-    "title": "The Windshields (Wipers) w/ Karaoke",
+    "title": "The Windshields (Wipers) w/ Karaoke After",
     "subtitle": "Source-discovered venue event · details need review",
     "category": "Karaoke",
     "tags": [
@@ -65009,23 +65013,23 @@ window.SHOWS_EVENTS = [
     "age": "Not published",
     "description": "Automatically discovered from a primary venue or promoter listing. Official venue-embedded OpenDate listing explicitly labels separate doors and show times; scheduled show time is the event start. Original OpenDate event detail: Event-specific description not published.",
     "source": "Turn! Turn! Turn!",
-    "url": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-december-21-2026-814228",
+    "url": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-07",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Proposed original Turn OpenDate billing correction: same event ID, verified Portland room, unchanged local date and listed start; other details remain subject to review.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Turn! Turn! Turn!",
-        "url": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-december-21-2026-814228",
+        "url": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
         "kind": "organizer",
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-18",
         "originalCategories": []
       }
     ],
     "artwork": {
       "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/814/228/compressed/wipers_by_frans_schellekens.jpg__800x500_q85_crop_subject_location-600_400_subsampling-2_upscale.jpg?1796643414",
-      "sourceUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-december-21-2026-814228",
+      "sourceUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
       "origin": "official-event-page",
       "credit": "Organizer-provided OpenDate event image",
       "usageApproved": null
