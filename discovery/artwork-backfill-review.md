@@ -1,22 +1,22 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-16T03:28:41.865Z; Portland date: 2026-12-15. This workflow does not publish images.
+Generated 2026-12-17T20:44:24.039Z; Portland date: 2026-12-17. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **303**
-- Already have image references: **227**
-- Missing artwork: **76**
-- Missing listings with supported individual source pages: **11**
-- Missing listings needing another source or individual permalink: **65**
-- Highest priority: **2026-12-15 and 2026-12-16** (all event types, including unknown)
-- Near-term events: **25**; eligible source pages: **5**
-- Near-term eligible source rechecks this run: **5** of **5** (never truncated by the backlog budget)
-- Missing music artwork beyond tomorrow: **2** in coming week, **9** beyond
-- Rotating older-art batch: **0** of **0** (requested 139; backlog budget 200; total requests include all eligible today/tomorrow)
+- Upcoming music listings: **320**
+- Already have image references: **237**
+- Missing artwork: **83**
+- Missing listings with supported individual source pages: **8**
+- Missing listings needing another source or individual permalink: **75**
+- Highest priority: **2026-12-17 and 2026-12-18** (all event types, including unknown)
+- Near-term events: **47**; eligible source pages: **14**
+- Near-term eligible source rechecks this run: **14** of **14** (never truncated by the backlog budget)
+- Missing music artwork beyond tomorrow: **1** in coming week, **6** beyond
+- Rotating older-art batch: **0** of **0** (requested 144; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **16**; artwork proposed: **3**; other responses: **8**
+- Total original event-page requests attempted: **21**; artwork proposed: **0**; other responses: **10**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -24,37 +24,58 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 | Event and venue | Previously checked | Current source-page result | Original URL |
 | --- | --- | --- | --- |
-| Tracey Nelson + friends (Turn! Turn! Turn!) | 2026-10-25 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/tracey-nelson-friends-december-15-2026-779468 |
-| Hazel Ra + Sister Species (MPLS) + Marty Badov & Bailey Diemer (Turn! Turn! Turn!) | 2026-11-17 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/hazel-ra-sister-species-mpls-marty-badov-bailey-diemer-december-16-2026-802071 |
-| 999 Kra! (20 Year Reunion Show) w/ Tonight We Launch, Mechlo, Denim Dad, Thee Three DJs (Twilight Cafe and Bar) | 2026-11-11 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/468931/999-kra-20-year-reunion-show-w-tonight-we-launch-mechlo-denim-dad-thee-three-djs |
-| NO FUN KARAOKE (No Fun) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.nofunportland.com/events/3chrgbz2lbhmd4frt96skm6wfbmlbp |
-| Collision (The Coffin Club) | 2026-12-15 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/collision-2026-12-16-the-coffin-portland-7300e0 |
-| Urban Futures Holiday Party hosted by Senator Khanh Pham & Friends (Holocene) | 2026-12-12 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2026-12-15-urban-futures-holiday-party-hosted-by-senator-khanh-pham-friends |
-| James T & Friends (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=Mm4xMmViaG92NW92cjRhNDMzdmtxamNrZmpfMjAyNjEyMTZUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
-| Hardcore Hell: Pig City / Arsenal Mall / FTC / Ayoko Na (High Limit Room) | 2026-12-14 | Source URL not eligible for original-page recheck | https://res.cloudinary.com/gksbz5nt/image/upload/v1794707858/subvert/c1bw7ggheqhpffwzhodo.jpg |
-| Bridgetown Trivia on the Heated Patio! (Alberta Street Pub) | 2026-11-15 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh |
-| Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie (The Showdown) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie/ |
-| JD McPherson - SOCKS: A Rock N’ Roll Christmas Tour (Aladdin Theater) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/80605810/jd-mcpherson-socksa-rock-nroll-christmas-tour-portland-aladdin-theater |
-| Rizo & Making Movies (Alberta Rose Theatre) | 2026-11-06 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/rizo-making-movies/alberta-rose-theatre/portland-oregon/ |
-| SOLD OUT: Swervedriver raise at 35 (Mississippi Studios) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/74993592/sold-outswervedriver-raise-at-35-portland-mississippi-studios |
-| Criminal Presents: Don't Worry with Phoebe Judge (Revolution Hall) | 2026-11-15 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/30185800/criminalpresentsdont-worry-with-phoebe-judge-portland-revolution-hall |
-| Karaoke Night - Free! (High Water Mark Lounge) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.treetix.com/event/204726/highwatermark |
-| Party Portal Shaqtime (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=NWltc3U1OWVxamc2ajJ2amd2dDJtdnVtYW1fMjAyNjEyMTZUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
-| The 2nd Annual POH-Hop Connect 4 Championship (Alberta Street Pub) | 2026-11-15 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/16/the-2nd-annual-poh-hop-connect-4-championship |
-| Farnell Newton's The Soul of Jazz — 6:30 PM show (The 1905) | 2026-12-12 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13299/2026-12-16 |
-| 45th Parallel Holiday Variety Show II (Mississippi Studios) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/66697949/45th-parallel-holiday-variety-show-ii-portland-mississippi-studios |
-| Peter Rowan Sam Grisman Duo: A Special Evening of Songs & Stories (Alberta Rose Theatre) | 2026-11-06 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/peter-rowan-sam-grisman-duo-a-special-evening-of-songs-stories/alberta-rose-theatre/portland-oregon/ |
-| almost monday (Crystal Ballroom) | 2026-10-21 | Source URL not eligible for original-page recheck | https://www.crystalballroompdx.com/events/279129-almost-monday/ |
-| Lucky Star (album release show) // Grolixes // Big Top (Holocene) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2026-12-16-lucky-star-album-release-show-grolixes-big-top |
-| Farnell Newton's The Soul of Jazz — 8:30 PM show (The 1905) | 2026-12-12 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13299/2026-12-16 |
-| House Wednesday (Nova PDX) | 2026-11-10 | Source URL not eligible for original-page recheck | https://tixr.com/e/214351 |
-| Gnosis (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=ZzNoNmYwM2VjMjFkaWk3aTBqcHZta2RkMDRfMjAyNjEyMTdUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
+| Honey Revenge x Dead Poet Society (Roseland Theater) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://roselandpdx.com/event/honey-revenge-x-dead-poet-society/roseland-theater/portland-oregon/ |
+| Wizzerd w/ LáGoon, Mount Saturn (Twilight Cafe and Bar) | 2026-12-04 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/469685/wizzerd-w-lagoon-mount-saturn |
+| FLY OUT FOR YOUR FUNERAL with Sadboisam, Fa$t50, & Public Skills (Dante's) | 2026-11-14 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/fly-out-for-your-funeral-with-sadboisam-fat50-public-skills/ |
+| Eelke Kleijn (Hawthorne Theatre) | 2026-10-21 | HTTP_404 | https://hawthornetheatre.com/event/eelke-kleijn/hawthorne-theatre/portland-oregon/ |
+| Water Shrews + V. Vecker (Fla) + Tom Scully (Sea) + PatrickMcCauley (Turn! Turn! Turn!) | 2026-11-27 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/water-shrews-v-vecker-fla-tom-scully-sea-patrickmccauley-december-17-2026-806010 |
+| SHADOWPLAY (The Coffin Club) | 2026-12-15 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/shadowplay-2026-12-17-the-coffin-portland-340619 |
+| 12/18 The Slightest Bits, Amy Beth and Thee Creeps, Ashby Bison, Coco (The Off Beat) | 2026-12-15 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550 |
+| A Solstice + Stevie Nicks Celebration (Turn! Turn! Turn!) | 2026-11-03 | HTTP_404 | https://app.opendate.io/e/a-solstice-stevie-nicks-celebration-december-18-2026-796890 |
+| Simple Shapes w/ Blister, Slender Gems, Mr. Boy (Twilight Cafe and Bar) | 2026-11-19 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/469098/simple-shapes-w-blister-slender-gems-mr-boy |
+| Icecaps + Afraid Of Women + All This At Hometown Prices + Billy Cracraft (Turn! Turn! Turn!) | 2026-12-17 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/icecaps-afraid-of-women-all-this-at-hometown-prices-billy-cracraft-december-18-2026-820218 |
+| Krampus Nacht: Fading Signals / Ghost Fetish (The Coffin Club) | 2026-12-10 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d |
+| THE PRIXIES (Pixies tribuite) with Radio Clash (The Clash tribute) & The Bright Lights (Interpol tribute) (Dante's) | 2026-12-01 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/the-prixies-pixies-tribuite-with-radio-clash-the-clash-tribute-the-bright-lights-interpol-tribute/ |
+| TWIRL (Star Theater) | 2026-12-10 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/twirl-3/ |
+| HOTWAX disco~glam~metal~punk~hiphop (Dante's) | 2026-12-01 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-30/ |
+| SAD GIRL : SOLSTICE DRAG (Black Water) | 2026-11-24 | Source URL not eligible for original-page recheck | https://bar.blackwaterpdx.com/ |
+| Mission Theater History & Art Tour (Mission Theater) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279696-mission-theater-history-art-tour |
+| Kerry Politzer and Bossa PDX — 6:30 PM show (The 1905) | 2026-12-12 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13300/2026-12-17 |
+| FESTIVALE COOL NUTZ - NIGHT ONE (Alberta Street Pub) | 2026-11-18 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one |
+| MEL BROWN B3 ORGAN GROUP - Jazz Titan Thursdays (Jack London Revue) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays-10/ |
+| Home For The Holidays (Polaris Hall) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/87684712/home-for-the-holidays-portland-polaris-hall |
+| The PNW Stompeders - Line Dance Night (Lola's Room) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279372-the-pnw-stompeders-line-dance-night |
+| FINGER HEART: THE K-POP NIGHT (Holocene) | 2026-11-14 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2026-12-17-finger-heart-the-k-pop-night |
+| Portland Songwriters Guild: Holiday Hits Vol. 5 (Mississippi Studios) | 2026-11-29 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios |
+| YOB (Revolution Hall) | 2026-11-15 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/50454498/yob-portland-revolution-hall |
+| Stroganoff, Slurrs, Found Found Footage (High Water Mark Lounge) | 2026-12-04 | Source URL not eligible for original-page recheck | https://www.treetix.com/event/204969/highwatermark |
+| Kerry Politzer and Bossa PDX — 8:30 PM show (The 1905) | 2026-12-12 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13300/2026-12-17 |
+| NIGHTFELL / SPIRIT POSSESSION / PUERTA NEGRA (Black Water) | 2026-11-24 | Source URL not eligible for original-page recheck | https://bar.blackwaterpdx.com/ |
+| GRAVEDGR (45 East) | 2026-11-02 | Source URL not eligible for original-page recheck | https://tixr.com/groups/45east/gravedgr1218 |
+| Achemondo-Vista House-Generifus (Kenton Club) | 2026-11-19 | Source URL not eligible for original-page recheck | https://www.kentonclub.com/ |
+| HEDEX: NU ERA TOUR (REALM PDX) | 2026-12-14 | Source URL not eligible for original-page recheck | https://realmpdx.com/hedex/ |
+| Which Dave (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=N2RzcGFjdnA0cmF2b29sbG9xbnZxbXQzZGkgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| CLASSY BRASSY with Clodewerks / Waffle Taco / Couch Brass (Alberta Street Pub) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/18/classy-brassy-with-clodewerks-waffle-taco-couch-brass |
+| Austin Ford Quintet Featuring Noah Myers — 6:30 PM show (The 1905) | 2026-12-14 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13301/2026-12-18 |
+| TATAS for TOYS (Aladdin Theater) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/75662674/tatas-for-toys-portland-aladdin-theater |
+| Booklover’s Burlesque – HOLIDAY EDITION (Alberta Rose Theatre) | 2026-11-06 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/booklovers-burlesque-holiday-edition/alberta-rose-theatre/portland-oregon/ |
+| Dr. Brady Smith (Mission Theater) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/278043-dr-brady-smith |
+| Baz Moto (Mississippi Pizza / Atlantis Lounge) | 2026-11-08 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/baz-moto/ |
+| Cyrus Nabipoor's Crescent City Christmas Card (Jack London Revue) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/cyrus-nabipoors-crescent-city-christmas-card/ |
+| VDA Prince Tribute (Lola's Room) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/278679-vda-prince-tribute |
+| Nasalrod (7-Inch Release) (Mississippi Studios) | 2026-11-29 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/82138674/nasalrod-7inch-release-portland-mississippi-studios |
+| Mohanad Elshieky: Green Books (Revolution Hall) | 2026-11-16 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/57958333/mohanad-elshiekygreen-books-portland-revolution-hall |
+| Pistil, Sam Gelband, and Withholden (The Showdown) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/pistil-sam-gelband-and-withholden/ |
+| Boy Dinner + TBD + TBD (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MGFiNDY4MWdtZ3NsazBhcWpxYW44M2JxcDIgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| All Worked Up, Witness the End, Lost Glory, Sidewalk Slam (High Water Mark Lounge) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.treetix.com/event/204965/highwatermark |
+| Austin Ford Quintet Featuring Noah Myers — 8:30 PM show (The 1905) | 2026-12-14 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13301/2026-12-18 |
+| FESTIVALE COOL NUTZ - NIGHT TWO (Alberta Street Pub) | 2026-12-09 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/11/17/festivale-cool-nutz-night-one-kdjr5 |
+| SATISFACTION (EDM Throwbacks Party) (Holocene) | 2026-11-11 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2026-12-18-satisfaction-edm-throwbacks-party |
 
 ## Event-specific original-page check outcomes
 
-- HTTP_404: 6
-- SOURCE_TITLE_TOKEN_MATCH: 5
-- PROPOSED: 3
+- SOURCE_TITLE_TOKEN_MATCH: 11
+- HTTP_404: 8
 - FETCH_ERROR: 1
 - NO_EVENT_IMAGE: 1
 
@@ -63,28 +84,28 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Venue | Missing | Eligible individual pages |
 | --- | ---: | ---: |
 | REALM PDX | 31 | 0 |
+| Kenton Club | 14 | 0 |
 | High Water Mark Lounge | 8 | 0 |
 | Jack London Revue | 7 | 0 |
 | No Fun | 7 | 7 |
 | Black Water | 5 | 0 |
-| High Limit Room | 4 | 3 |
-| Kenton Club | 4 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 4 | 0 |
 | The Six (Midnight PDX Bar) | 2 | 0 |
 | Alberta Street Pub | 1 | 0 |
+| High Limit Room | 1 | 0 |
 | Starday Tavern | 1 | 0 |
 | The Midnight Society | 1 | 0 |
 | The Off Beat | 1 | 1 |
 
 ## Proposed source-linked artwork
 
-- **Girl of Glass / Azshara / Surfaced** (High Limit Room): https://aftontickets.com/event/buyticket/38jyey77x7 — image: https://cdn2.aftontickets.com/event_images/29801_701x397.69471796063032.jpg?v=1796063033
-- **Empty Shell Casing / Since My Beloved / Guilt** (High Limit Room): https://aftontickets.com/event/buyticket/7pj6g431xr — image: https://cdn2.aftontickets.com/event_images/29802_701x397.74931796845024.jpg?v=1796845024
-- **Madball / Brick by Brick / Cutthroat** (High Limit Room): https://aftontickets.com/event/buyticket/g3xlk1e5j6 — image: https://cdn2.aftontickets.com/event_images/29872_701x397.72091797129563.jpg?v=1797129564
+No new verified images proposed in this batch. The action completed successfully but created no PR.
 
 ## Unsupported or unavailable source pages
 
+- Eelke Kleijn (Hawthorne Theatre) — HTTP_404 — https://hawthornetheatre.com/event/eelke-kleijn/hawthorne-theatre/portland-oregon/
 - 12/18 The Slightest Bits, Amy Beth and Thee Creeps, Ashby Bison, Coco (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-18-the-slightest-bits-amy-beth-and-thee-creeps-ashby-bison-coco-december-18-2026-801550
+- A Solstice + Stevie Nicks Celebration (Turn! Turn! Turn!) — HTTP_404 — https://app.opendate.io/e/a-solstice-stevie-nicks-celebration-december-18-2026-796890
 - You, The Audience • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/you-the-audience-tba-tba
 - Henry Ivie-Gardner • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
 - Etta Dean • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/etta-dean-tba-tba
