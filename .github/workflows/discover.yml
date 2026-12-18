@@ -382,7 +382,7 @@ jobs:
             echo
             echo "**What it achieves:** The proposed records can fill gaps in the calendar when approved. A successful source scan does not prove complete coverage, and held records can be duplicates, already listed events with changed details, or possible missing shows."
             echo
-            echo "**Review:** Start with today's and tomorrow's listings below. Verify event identity, date, venue, time label, changed details and artwork rights; use the original listings and links in the full reports. No automatic updates or removals to prior approved events."
+            echo "**Review:** Start with today's and tomorrow's listings below. Verify event identity, date, venue, time label, changed details and artwork rights; use the original listings and links in the full reports. **No published events are automatically modified or removed.**"
             echo
             sed -n '/^## Calendar trust: review priorities$/,/^### Known listing details/p' discovery/latest-review.md | sed '$d'
             echo
@@ -392,7 +392,10 @@ jobs:
             echo "## Actionable verified corrections (included as event edits)"
             sed -n '1,13p' discovery/verified-corrections-review.md
             echo
-            echo "## Changes that still need source investigation"
+            echo "## Prepared Turn OpenDate billing corrections"
+            sed -n '/^## Original Turn OpenDate billing updates for review$/,+4p' discovery/latest-review.md
+            echo
+            echo "## Other source changes and evidence requiring review"
             sed -n '1,12p' discovery/published-change-review.md
             echo
             echo "## Coverage gap snapshot"
