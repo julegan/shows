@@ -58,6 +58,7 @@ jobs:
           node tests/venue-gap-audit.js
           node tests/source-change-review.js
           node tests/intake-review.js
+          node tests/venue-identity-review.js
           node --check scripts/verified-corrections.js
           node tests/verified-corrections.js
           node tests/published-change-queue.js
