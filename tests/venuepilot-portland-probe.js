@@ -1,7 +1,7 @@
 "use strict";
 const {test} = require("node:test");
 const assert = require("node:assert/strict");
-const {run, windowFor, summary, MAX_PAGES} = require("../scripts/probe-venuepilot-portland");
+const {run, windowFor, windowsFor, summary, MAX_PAGES, MAX_REQUESTS} = require("../scripts/probe-venuepilot-portland");
 const {ENDPOINT} = require("../scripts/coffin-venuepilot");
 const appId = "a".repeat(64);
 const now = new Date("2026-12-19T02:00:00Z"); // Dec 18 in Portland.
@@ -23,9 +23,9 @@ const mock = (fn, requests = []) => async (url, options) => {
   requests.push(body.variables);
   return {ok: true, json: async () => fn(body.variables)};
 };
-const input = {appId, now};
+const input = {appId, now, days: 7};
 test("bounded seven Portland dates, independent forward pagination, exact Portland/OR scope and conservative comparison", async () => {
-  assert.deepEqual(windowFor(now), {startDate: "2026-12-18", endDate: "2026-12-24"});
+  assert.deepEqual(windowFor(now, 7), {startDate: "2026-12-18", endDate: "2026-12-24"});
   const requests = [];
   const other = {...venue, id: 99, name: "New Portland venue"};
   const request = mock(({filter, after}) => filter.accountIds[0] === 3434
@@ -103,4 +103,86 @@ test("no guessed dates, venue IDs, cancellation or timezone; no credential in tr
   assert.equal(failure.baseline.reason,"request or response unavailable");
   assert.ok(!JSON.stringify(failure).includes(appId));
   await assert.rejects(run({...input,appId:"bad",request:()=>assert.fail("unexpected request")}),/Missing or invalid/);
+});
+
+test("default 90 consecutive Portland dates finds an additional venue in the last window", async () => {
+  const requests = [];
+  const windows = windowsFor(now);
+  assert.deepEqual(windowFor(now), {startDate: "2026-12-18", endDate: "2027-03-17"});
+  assert.equal(windows.length, 13);
+  assert.deepEqual(windows.at(-1), {startDate: "2027-03-12", endDate: "2027-03-17"});
+  const allDates = windows.flatMap(w => {
+    const dates = [];
+    for (let d = new Date(w.startDate + "T12:00:00Z"); d.toISOString().slice(0,10) <= w.endDate; d.setUTCDate(d.getUTCDate()+1)) dates.push(d.toISOString().slice(0,10));
+    return dates;
+  });
+  assert.equal(allDates.length, 90);
+  assert.equal(new Set(allDates).size, 90);
+  assert.ok(allDates.every((d,i) => !i || Date.parse(d) - Date.parse(allDates[i-1]) === 86400000));
+  const late = event(99, {startTime:"2027-03-18T06:59:00Z",venue:{...venue,id:99,name:"Late venue"}});
+  const report = await run({appId, now, request: mock(({filter}) => {
+    if (filter.startDate === windows[0].startDate) return page([event(1)]);
+    // A spanning event appears again on the following slice, but is excluded
+    // from its start-date candidate set instead of artificially inflating coverage.
+    if (filter.startDate === windows[1].startDate) return page([event(1)]);
+    if (filter.startDate === windows.at(-1).startDate && filter.accountIds[0] === -1) return page([late]);
+    return page([]);
+  }, requests)});
+  assert.deepEqual(requests.map(r => ({startDate:r.filter.startDate,endDate:r.filter.endDate})), windows.flatMap(w=>[w,w]));
+  assert.equal(report.wildcard.status,"complete");
+  assert.equal(report.baseline.status,"complete");
+  assert.equal(report.wildcard.portlandCandidates,2);
+  assert.equal(report.wildcard.outsideStartWindow,1);
+  assert.equal(report.venues.find(v=>v.venueId==="99").events[0].date,"2027-03-17");
+  assert.deepEqual(report.requestBudget,{used:26,limit:MAX_REQUESTS});
+  assert.match(summary(report),/13\/13/);
+});
+test("a capped week does not hide later windows; incomplete coverage remains explicit", async () => {
+  let n = 0;
+  const report = await run({appId, now, days:14, request:mock(({filter}) =>
+    filter.accountIds[0] === -1 && filter.startDate === "2026-12-18"
+      ? page([event(++n)], true, "p"+n)
+      : filter.accountIds[0] === -1 ? page([event(99,{startTime:"2026-12-26T05:00:00Z"})]) : page([]))});
+  assert.equal(report.windows[0].wildcard.status,"incomplete");
+  assert.equal(report.windows[1].wildcard.status,"complete");
+  assert.equal(report.wildcard.status,"incomplete");
+  assert.ok(report.venues[0].events.some(e=>e.eventId==="99"));
+  assert.match(summary(report),/1\/2/);
+});
+test("provider error stops future requests and exposes unscanned windows without leaking responses", async () => {
+  for (const status of [401,403,429,500]) {
+    let calls=0;
+    const report=await run({appId, now, request:async () => {
+      if (++calls <= 2) return {ok:true,json:async()=>page([event(1)])};
+      return {ok:false,status,json:async()=>assert.fail("must not read error body")};
+    }});
+    assert.equal(calls,3);
+    assert.equal(report.windows[0].wildcard.status,"complete");
+    assert.equal(report.windows[1].baseline.reason,"HTTP "+status);
+    assert.equal(report.windows[2].baseline.status,"not-run");
+    assert.equal(report.wildcard.portlandCandidates,1);
+    assert.equal(report.wildcard.status,"incomplete");
+    assert.equal(report.stopped,"HTTP "+status);
+  }
+});
+test("global request cap stops requests, preserves completed data and flags remaining dates", async () => {
+  let calls=0, pauses=0;
+  const report=await run({appId,now,maxRequests:3,pause:async()=>{pauses++},
+    request:mock(({filter})=>{calls++;return page(filter.startDate==="2026-12-18"?[event(1)]:[]);})});
+  assert.equal(calls,3);
+  assert.equal(pauses,2);
+  assert.equal(report.requestBudget.used,3);
+  assert.equal(report.windows[0].wildcard.status,"complete");
+  assert.equal(report.windows[1].wildcard.status,"not-run");
+  assert.equal(report.windows[2].baseline.status,"not-run");
+  assert.equal(report.stopped,"total request limit reached");
+  assert.equal(report.wildcard.portlandCandidates,1);
+  assert.match(summary(report),/1\/13/);
+});
+test("conflicting provider identity across weeks is excluded from combined leads", async () => {
+  const report=await run({appId,now,days:14,request:mock(({filter})=> filter.accountIds[0] === 3434 ? page([]) :
+    page([event(1,{startTime:filter.startDate+"T20:00:00Z"})]))});
+  assert.equal(report.wildcard.conflictingIds,1);
+  assert.equal(report.wildcard.portlandCandidates,0);
+  assert.equal(report.venues.length,0);
 });

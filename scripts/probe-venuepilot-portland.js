@@ -8,7 +8,10 @@ const { ACCOUNT_ID, ENDPOINT, providerId, primaryTicketUrl, slugPage } = require
 const PAGE_SIZE = 60;
 const MAX_PAGES = 20;
 const BASELINE_MAX_PAGES = 4;
-const DAYS = 7;
+const DAYS = 90;
+const WINDOW_DAYS = 7;
+const MAX_REQUESTS = 160; // Total across both filters, including failed requests.
+const REQUEST_SPACING_MS = 500;
 const QUERY = `query SHOWSPortlandCandidates($filter: EventSearchArguments!, $after: String) {
   events(filter: $filter, first: ${PAGE_SIZE}, after: $after) {
     nodes { id slug name startTime canceled ticketsUrl venue { id name city state street1 timezone } }
@@ -22,25 +25,45 @@ function portlandDay(date) {
   const p = Object.fromEntries(dayFormat.formatToParts(date).map(({type, value}) => [type, value]));
   return [p.year, p.month, p.day].join("-");
 }
-function windowFor(now) {
+function addDays(date, days) {
+  const d = new Date(date + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0,10);
+}
+function windowFor(now, days = DAYS) {
+  if (!Number.isInteger(days) || days < 1 || days > DAYS) throw Error("Invalid discovery duration");
   const startDate = portlandDay(now);
-  const end = new Date(startDate + "T12:00:00Z");
-  end.setUTCDate(end.getUTCDate() + DAYS - 1);
-  return {startDate, endDate: end.toISOString().slice(0,10)};
+  return {startDate, endDate: addDays(startDate, days - 1)};
+}
+function windowsFor(now, days = DAYS) {
+  const {startDate} = windowFor(now, days);
+  const windows = [];
+  for (let offset = 0; offset < days; offset += WINDOW_DAYS) {
+    windows.push({startDate: addDays(startDate, offset),
+      endDate: addDays(startDate, Math.min(offset + WINDOW_DAYS, days) - 1)});
+  }
+  return windows;
 }
 const norm = v => String(v ?? "").trim().toLowerCase().replace(/\s+/g, " ");
 const safeText = v => typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, 240) : "";
 const explicitTimestamp = v => typeof v === "string" && /T.+(?:Z|[+-]\d\d:\d\d)$/i.test(v) && Number.isFinite(Date.parse(v));
 
-async function scan({appId, request, accountId, window, maxPages}) {
-  const result = {accountFilter: accountId, pages: 0, received: 0, outsidePortlandOrUnknown: 0,
-    canceled: 0, outsideStartWindow: 0, unresolvedPortlandRows: 0, duplicateIds: 0,
-    conflictingIds: 0, status: "incomplete", reason: null};
+const countKeys = ["pages", "received", "outsidePortlandOrUnknown", "canceled",
+  "outsideStartWindow", "unresolvedPortlandRows", "duplicateIds"];
+function emptyScan(accountId, status = "not-run", reason = null) {
+  return {accountFilter: accountId, ...Object.fromEntries(countKeys.map(k => [k, 0])),
+    conflictingIds: 0, status, reason, events: [], conflictingEventIds: []};
+}
+async function scan({appId, request, accountId, window, maxPages, budget = {used: 0, limit: MAX_REQUESTS}, pause = async () => {}}) {
+  const result = emptyScan(accountId, "incomplete");
   const byId = new Map(), conflicts = new Set(), cursors = new Set();
   let after = null;
   while (result.pages < maxPages) {
+    if (budget.used >= budget.limit) { result.reason = "total request limit reached"; break; }
     let response, payload;
     try {
+      if (budget.used) await pause();
+      budget.used++;
       response = await request(ENDPOINT, {
         method: "POST", redirect: "error", signal: AbortSignal.timeout(10000),
         headers: {"Content-Type": "application/json", Accept: "application/json",
@@ -92,7 +115,7 @@ async function scan({appId, request, accountId, window, maxPages}) {
   result.conflictingIds = conflicts.size;
   // A conflicting identity is never passed off as a candidate.
   for (const id of conflicts) byId.delete(id);
-  return {...result, events: [...byId.values()]};
+  return {...result, events: [...byId.values()], conflictingEventIds: [...conflicts]};
 }
 
 function compare({wildcard, baseline, events, venues, sources, window}) {
@@ -138,8 +161,8 @@ function compare({wildcard, baseline, events, venues, sources, window}) {
     });
     groups.get(row.venueId).events.push(entry);
   }
-  const {events: wildcardEvents, ...wildcardCounts} = wildcard;
-  const {events: baselineEvents, ...baselineCounts} = baseline;
+  const {events: wildcardEvents, conflictingEventIds: _wildcardConflicts, ...wildcardCounts} = wildcard;
+  const {events: baselineEvents, conflictingEventIds: _baselineConflicts, ...baselineCounts} = baseline;
   return {
     window, wildcard: {...wildcardCounts, portlandCandidates: wildcardEvents.length},
     baseline: {...baselineCounts, portlandCandidates: baselineEvents.length},
@@ -148,35 +171,96 @@ function compare({wildcard, baseline, events, venues, sources, window}) {
     baselineNotObservedInWildcard: baselineEvents.filter(e => !wildIds.has(e.eventId)).length,
     venues: [...groups.values()].sort((a,b) => a.venue.localeCompare(b.venue)),
     limitations: [
-      "Only announced events with explicit Portland, Oregon and Pacific timezone, non-canceled status, stable IDs and starts within the seven Portland dates are candidates.",
+      "Only announced events with explicit Portland, Oregon and Pacific timezone, non-canceled status, stable IDs and starts within the requested Portland dates are candidates.",
       "Complete means pagination ended, not that every real-world event or account was returned. Incomplete scans cannot establish absence.",
       "Venue IDs are NOT account IDs. The API does not return account ownership; request account IDs from VenuePilot using these venue/event leads.",
       "Calendar comparisons are conservative original-link/title/date/venue matches, not verification of clocks, status, identity, scope or a missing event. No records are imported."
     ]
   };
 }
-async function run({appId, request = fetch, now = new Date(), events = [], venues = {}, sources = {}}) {
+// Keep valid candidates from all scanned windows; a provider identity that
+// disagrees across windows is excluded rather than counted as two events.
+function combineScans(scans, accountId) {
+  const combined = emptyScan(accountId);
+  const byId = new Map(), conflicts = new Set();
+  for (const scan of scans) {
+    for (const key of countKeys) combined[key] += scan[key];
+    for (const id of scan.conflictingEventIds) conflicts.add(id);
+    for (const event of scan.events) {
+      if (byId.has(event.eventId)) {
+        combined.duplicateIds++;
+        if (JSON.stringify(byId.get(event.eventId)) !== JSON.stringify(event)) conflicts.add(event.eventId);
+      } else byId.set(event.eventId, event);
+    }
+  }
+  for (const id of conflicts) byId.delete(id);
+  combined.events = [...byId.values()];
+  combined.conflictingEventIds = [...conflicts];
+  combined.conflictingIds = conflicts.size;
+  combined.status = scans.every(s => s.status === "complete") ? "complete"
+    : scans.every(s => s.status === "not-run") ? "not-run" : "incomplete";
+  const reasons = [...new Set(scans.map(s => s.reason).filter(Boolean))];
+  combined.reason = reasons.length ? reasons.join("; ") : null;
+  return combined;
+}
+function summarizeScan(scan) {
+  const {events, conflictingEventIds, ...counts} = scan;
+  return {...counts, portlandCandidates: events.length};
+}
+function haltReason(scan) {
+  // Stop on transport/provider errors (including rate limiting and the
+  // provider's documented HTTP 500 auth failure). Never retry or bypass them.
+  if (scan.status === "incomplete" &&
+      !["page limit reached", "pagination did not advance"].includes(scan.reason)) return scan.reason;
+  return null;
+}
+async function run({appId, request = fetch, now = new Date(), events = [], venues = {}, sources = {},
+  days = DAYS, maxRequests = MAX_REQUESTS, pause = async () => {}}) {
   if (!/^[a-f0-9]{64}$/i.test(appId || "")) throw Error("Missing or invalid owner-configured VenuePilot app ID");
-  const window = windowFor(now);
-  // Scoped control first; do not proceed to wildcard if the known account request fails.
-  const baseline = await scan({appId, request, accountId: ACCOUNT_ID, window, maxPages: BASELINE_MAX_PAGES});
-  const wildcard = baseline.status === "complete"
-    ? await scan({appId, request, accountId: -1, window, maxPages: MAX_PAGES})
-    : {accountFilter: -1, status: "not-run", reason: "baseline incomplete", pages: 0, received: 0, events: []};
-  return compare({wildcard, baseline, events, venues, sources, window});
+  if (!Number.isInteger(maxRequests) || maxRequests < 1 || maxRequests > MAX_REQUESTS) throw Error("Invalid request budget");
+  const window = windowFor(now, days);
+  const budget = {used: 0, limit: maxRequests};
+  const baselines = [], wildcards = [], windows = [];
+  let stopped = null;
+  for (const slice of windowsFor(now, days)) {
+    if (!stopped && budget.used >= budget.limit) stopped = "total request limit reached";
+    const baseline = stopped ? emptyScan(ACCOUNT_ID, "not-run", stopped)
+      : await scan({appId, request, accountId: ACCOUNT_ID, window: slice,
+        maxPages: BASELINE_MAX_PAGES, budget, pause});
+    stopped ||= haltReason(baseline);
+    const wildcard = stopped ? emptyScan(-1, "not-run", stopped)
+      : baseline.status !== "complete" ? emptyScan(-1, "not-run", "baseline incomplete")
+      : budget.used >= budget.limit ? emptyScan(-1, "not-run", "total request limit reached")
+      : await scan({appId, request, accountId: -1, window: slice, maxPages: MAX_PAGES, budget, pause});
+    stopped ||= haltReason(wildcard);
+    if (!stopped && budget.used >= budget.limit &&
+        (baseline.status !== "complete" || wildcard.status !== "complete")) stopped = "total request limit reached";
+    baselines.push(baseline); wildcards.push(wildcard);
+    windows.push({...slice, baseline: summarizeScan(baseline), wildcard: summarizeScan(wildcard)});
+  }
+  const baseline = combineScans(baselines, ACCOUNT_ID);
+  const wildcard = combineScans(wildcards, -1);
+  return {...compare({wildcard, baseline, events, venues, sources, window}),
+    requestBudget: {used: budget.used, limit: budget.limit}, stopped,
+    windows};
 }
 function summary(report) {
   const candidates = report.venues.flatMap(v => v.events);
   return [
     "## VenuePilot Portland discovery — review only",
     "", `Portland dates: ${report.window.startDate} through ${report.window.endDate}.`,
-    "", `- Account 3434 control: ${report.baseline.status}; ${report.baseline.portlandCandidates} Portland candidates across ${report.baseline.pages} pages.`,
+    "", `- Completed windows (both filters): ${report.windows.filter(w => w.baseline.status === "complete" && w.wildcard.status === "complete").length}/${report.windows.length}.`,
+    `- Provider requests: ${report.requestBudget.used}/${report.requestBudget.limit}.`,
+    `- Account 3434 control: ${report.baseline.status}; ${report.baseline.portlandCandidates} Portland candidates across ${report.baseline.pages} pages.`,
     `- Wildcard query: ${report.wildcard.status}; ${report.wildcard.received} rows examined across ${report.wildcard.pages} pages; ${report.wildcard.portlandCandidates} Portland candidates.`,
     `- Venue leads: ${report.venues.length}; ${report.venues.filter(v => !v.registryMatch).length} without a unique existing venue-name match.`,
     `- Candidate events needing calendar reconciliation: ${candidates.filter(e => e.calendarComparison !== "likely-listed").length} (not confirmed missing).`,
     `- Account 3434 control events not observed in wildcard: ${report.baselineNotObservedInWildcard} (not proof of absence).`,
     "", ...(!report.baseline.portlandCandidates ? ["No usable account 3434 control events were found; wildcard coverage cannot be checked against a positive control."] : []),
     report.wildcard.reason ? `Wildcard limitation: ${report.wildcard.reason}.` : "Wildcard pagination ended.",
+    "", "| Portland dates | Control status | Wildcard status | Wildcard pages | Portland candidates |",
+    "| --- | --- | --- | ---: | ---: |",
+    ...report.windows.map(w => `| ${w.startDate} – ${w.endDate} | ${w.baseline.status}${w.baseline.reason ? " (" + w.baseline.reason + ")" : ""} | ${w.wildcard.status}${w.wildcard.reason ? " (" + w.wildcard.reason + ")" : ""} | ${w.wildcard.pages} | ${w.wildcard.portlandCandidates} |`),
     "", "Download the Portland-only JSON artifact for venue and event references; ask VenuePilot to confirm account IDs. No calendar changes or new sources were activated.",
     "", ...report.limitations.map(l => "- " + l), ""
   ].join("\n");
@@ -188,14 +272,15 @@ if (require.main === module) {
     const events = JSON.parse(raw.match(/window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/)?.[1] || "null");
     if (!Array.isArray(events)) throw Error("Approved dataset unavailable");
     const venues = require("../discovery/venues.json"), sources = require("../discovery/sources.json");
-    const report = await run({appId: process.env.COFFIN_VENUEPILOT_APP_ID, events, venues, sources});
+    const report = await run({appId: process.env.COFFIN_VENUEPILOT_APP_ID, events, venues, sources,
+      pause: () => new Promise(resolve => setTimeout(resolve, REQUEST_SPACING_MS))});
     fs.writeFileSync("venuepilot-portland-report.json", JSON.stringify(report, null, 2) + "\n");
     const message = summary(report);
     if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, message);
     console.log(message);
     // Keep partial reports available, but do not give the workflow a green result.
-    if (report.wildcard.status !== "complete" || report.wildcard.conflictingIds ||
+    if (report.baseline.status !== "complete" || report.wildcard.status !== "complete" || report.wildcard.conflictingIds ||
         report.baseline.conflictingIds || report.baselineNotObservedInWildcard) process.exitCode = 1;
   })().catch(() => { console.error("VenuePilot experiment could not produce a report; check owner configuration and repository inputs."); process.exitCode = 1; });
 }
-module.exports = {run, scan, compare, windowFor, summary, MAX_PAGES, BASELINE_MAX_PAGES};
+module.exports = {run, scan, compare, windowFor, windowsFor, summary, MAX_PAGES, BASELINE_MAX_PAGES, MAX_REQUESTS};
