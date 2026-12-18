@@ -30,4 +30,23 @@ if(require.main===module){
  console.log("## Source recovery diagnostics\n");
  for(const d of diagnostic(h,r))console.log("- "+d.id+" ("+d.priority+", "+d.adapter+"): "+d.diagnosis+" — "+d.endpoint);
 }
-module.exports={classify,diagnostic,errorCode};
+// Preserve the specific, bounded hold rows when no event detail verifies.
+class DetailBatchError extends Error {
+ constructor(message,rows){
+  const held=rows.filter(r=>r&&typeof r.hold==="string"&&!r.startDate);
+  const counts=new Map();
+  for(const row of held){
+   const reason=row.hold.replace(/[\r\n|]/g," ").slice(0,180);
+   counts.set(reason,(counts.get(reason)||0)+1);
+  }
+  const summary=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,5)
+   .map(([reason,n])=>n+" × "+reason).join("; ");
+  const context=held.find(r=>typeof r.clockContext==="string"&&r.clockContext)?.clockContext;
+  const template=context?"; public date/clock context: "+context.replace(/[\r\n|]/g," ").slice(0,140):"";
+  super(message+" ("+held.length+" detail holds"+(summary?": "+summary:"")+template+")");
+  this.name="DetailBatchError";
+  this.held=held;
+  this.examined=rows.length;
+ }
+}
+module.exports={classify,diagnostic,errorCode,DetailBatchError};

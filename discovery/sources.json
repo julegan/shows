@@ -135,7 +135,7 @@
       "priority": "highest",
       "url": "https://wonderballroom.com/events/",
       "baseUrl": "https://wonderballroom.com",
-      "reason": "Official Wonder pages display showtimes with year in event-specific metadata. Require independently matching visible day/date/weekday; exclude moved, postponed, inconsistent or year-unknown entries. All records require editorial PR review.",
+      "reason": "Official Wonder pages display showtimes; obtain the year from event-specific metadata or the explicit original calendar month/year and matching dated permalink. Require independently matching visible day/date/weekday; exclude moved, postponed, inconsistent or year-unknown entries. All records require editorial PR review.",
       "adapter": "wonder-ballroom-html",
       "enabledReason": "Read-only GitHub runner probe 39726379458 found 36 official first-party event links, verified ten of twelve detailed shows and held two missing year evidence. Daily review-only candidate ingestion."
     },

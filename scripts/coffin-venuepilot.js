@@ -51,32 +51,117 @@ function slugPage(slug){
  return typeof slug==="string"&&/^[a-z0-9][a-z0-9-]{1,220}$/.test(slug)?primaryTicketUrl("https://tickets.venuepilot.com/e/"+slug):null;
 }
 const pacificClock=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
-function publicPageMatches(html,item,url){
- if(typeof html!=="string"||html.length>1000000||!url||url!==slugPage(item.slug))return false;
+function localParts(stamp){
+ const pt=Object.fromEntries(pacificClock.formatToParts(new Date(stamp)).map(p=>[p.type,p.value]));
+ return {date:[pt.year,pt.month,pt.day].join("-"),clock:pt.hour+":"+pt.minute};
+}
+// The calendar custom element is now hydrated in the browser, not present
+// in the original response. The same public page's event hero provides
+// independently labelled title/date/show/doors/address and current permalink.
+// Only use this alternative when the old control is absent; contradictory old
+// controls still fail closed. No browser rendering, private API or challenge.
+function publicHeroFailure(html,item,url,decode,key){
+ const markup=html.replace(/<!--[\s\S]*?-->|<script\b[^>]*>[\s\S]*?<\/script>|<style\b[^>]*>[\s\S]*?<\/style>/gi," ");
+ const tagPattern=name=>new RegExp("<"+name+"\\b(?:[^>\"']|\"[^\"]*\"|'[^']*')*>","gi");
+ const attrs=tag=>{
+  const out=Object.create(null);
+  for(const m of tag.matchAll(/\s([\w-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)){
+   const name=m[1].toLowerCase();
+   if(Object.hasOwn(out,name))return null;
+   out[name]=decode(m[2]??m[3]);
+  }
+  return out;
+ };
+ const byId=(scope,tag,id)=>{
+  const found=[...scope.matchAll(tagPattern(tag))].filter(m=>[...m[0].matchAll(/\sdata-testid\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)].some(x=>(x[1]??x[2])===id));
+  return found.length===1&&attrs(found[0][0])?found[0]:null;
+ };
+ const body=(scope,tag,m,max=16000)=>{
+  if(!m)return null;
+  const start=m.index+m[0].length,tail=scope.slice(start,start+max);
+  const nested=new RegExp("<\\/?"+tag+"\\b(?:[^>\"']|\"[^\"]*\"|'[^']*')*>","gi");
+  let depth=1;
+  for(const t of tail.matchAll(nested)){
+   if(t[0][1]==="/"){if(--depth===0)return tail.slice(0,t.index);}
+   else if(!t[0].endsWith("/>"))depth++;
+  }
+  return null;
+ };
+ const visible=s=>decode(String(s||"").replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();
+ const heroTag=byId(markup,"div","event-hero-text");
+ if(!heroTag)return "event-specific calendar control missing";
+ const hero=body(markup,"div",heroTag);
+ if(!hero)return "event-specific public hero incomplete";
+ const headings=[...hero.matchAll(tagPattern("h2"))];
+ const title=headings.length===1?visible(body(hero,"h2",headings[0],2000)):"";
+ if(!title||key(title)!==key(item.name))return "public title differs";
+ const dateTag=byId(hero,"li","event-hero-chip-date"),timeTag=byId(hero,"li","event-hero-chip-times"),venueTag=byId(hero,"address","event-hero-venue");
+ if(!dateTag||!timeTag||!venueTag||!(headings[0].index<dateTag.index&&dateTag.index<timeTag.index&&timeTag.index<venueTag.index))return "event-specific public date, time or room ambiguous or missing";
+ const dateText=visible(body(hero,"li",dateTag,2000));
+ if(!Number.isFinite(Date.parse(item.startTime)))return "invalid API clock";
+ const show=localParts(item.startTime);
+ // The API's explicit timezone plus the same public Portland street address
+ // and the same calendar date/local clock replace the old control's timezone.
+ if(item.venue?.timezone!=="America/Los_Angeles")return "API timezone unverified for public hero";
+ const expected=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",weekday:"short",month:"short",day:"numeric",year:"numeric"}).format(new Date(item.startTime));
+ if(dateText.replace(/, ([A-Za-z]{3}) 0(\d),/,", $1 $2,")!==expected)return "public local date differs";
+ const doors=Number.isFinite(Date.parse(item.doorTime))?localParts(item.doorTime):null;
+ const clockText=visible(body(hero,"li",timeTag,2000));
+ const parts=clockText.split(/\s*,\s*/);
+ const clocks=Object.create(null);
+ for(const part of parts){
+  const m=part.match(/^(1[0-2]|[1-9])(?::([0-5]\d))?\s*([ap]m)\s+(Doors|Show)$/i);
+  if(!m)return "public clock format unverified";
+  const label=m[4].toLowerCase();
+  if(Object.hasOwn(clocks,label))return "ambiguous public clocks";
+  clocks[label]=String(Number(m[1])%12+(m[3].toLowerCase()==="pm"?12:0)).padStart(2,"0")+":"+(m[2]||"00");
+ }
+ if(clocks.show&&clocks.show!==show.clock)return "public show clock differs from API start";
+ if(clocks.doors&&doors&&(doors.date!==show.date||clocks.doors!==doors.clock))return "public doors clock differs from API doors";
+ if(clocks.doors&&!doors&&!clocks.show)return "public doors clock lacks API corroboration";
+ if(!clocks.show&&!clocks.doors)return "public clock format unverified";
+ const room=visible(body(hero,"address",venueTag,2000));
+ if(!/^(?:the )?coffin(?: club)?,\s*421\s+(?:se|southeast)\s+grand\b[^,]*,\s*portland,\s*or\b/i.test(room))return "public room/address differs";
+ const crumb=byId(markup,"a","checkout-breadcrumb-tickets");
+ const link=crumb&&attrs(crumb[0]);
+ try{if(!link||link["aria-current"]!=="page"||new URL(link.href,url).href!==url)return "public breadcrumb permalink differs";}catch(_){return "public breadcrumb permalink differs";}
+ return null;
+}
+function publicPageFailure(html,item,url){
+ if(typeof html!=="string"||html.length>1000000)return "missing or oversized HTML";
+ if(!url||url!==slugPage(item.slug))return "event-specific permalink mismatch";
  const decode=s=>String(s||"").replace(/&(?:#(x[0-9a-f]+|[0-9]+)|(amp|quot|apos|lt|gt|nbsp));/gi,(_,num,name)=>{
   if(name)return {amp:"&",quot:'"',apos:"'",lt:"<",gt:">",nbsp:" "}[name.toLowerCase()];
   const n=/^x/i.test(num)?parseInt(num.slice(1),16):Number(num);
   return n>0&&n<=0x10ffff?String.fromCodePoint(n):"";
  });
  const key=s=>decode(s).normalize("NFKC").replace(/\s+/g," ").trim().toLowerCase();
+ if(/data-testid\s*=\s*(?:"[^"]*(?:cancelled|canceled)[^"]*"|'[^']*(?:cancelled|canceled)[^']*')/i.test(html))return "public page reports cancellation";
  const tag=[...html.matchAll(/<add-to-calendar-button\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi)]
-  .map(m=>m[0]).filter(value=>/\bdata-testid="header-add-to-calendar"/i.test(value));
- if(tag.length!==1||!Number.isFinite(Date.parse(item.startTime)))return false;
- const attrs=Object.fromEntries([...tag[0].matchAll(/\s([\w-]+)="([^"]*)"/g)].map(m=>[m[1].toLowerCase(),m[2]]));
- const localParts=stamp=>{
-  const pt=Object.fromEntries(pacificClock.formatToParts(new Date(stamp)).map(p=>[p.type,p.value]));
-  return {date:[pt.year,pt.month,pt.day].join("-"),clock:pt.hour+":"+pt.minute};
- };
+  .map(m=>m[0]).filter(value=>/\bdata-testid\s*=\s*(?:"header-add-to-calendar"|'header-add-to-calendar')/i.test(value));
+ if(!tag.length)return publicHeroFailure(html,item,url,decode,key);
+ if(tag.length!==1)return "ambiguous calendar controls";
+ if(!Number.isFinite(Date.parse(item.startTime)))return "invalid API clock";
+ const attrs=Object.create(null);
+ for(const m of tag[0].matchAll(/\s([\w-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g)){
+  const name=m[1].toLowerCase();
+  if(Object.hasOwn(attrs,name))return "duplicate calendar attributes";
+  attrs[name]=m[2]??m[3];
+ }
  const show=localParts(item.startTime);
  const doors=Number.isFinite(Date.parse(item.doorTime))?localParts(item.doorTime):null;
  const sameClock=attrs.starttime===show.clock||(doors?.date===show.date&&attrs.starttime===doors.clock);
  const description=decode(attrs.description);
- return key(attrs.name)===key(item.name)&&attrs.startdate===show.date&&sameClock&&
-  attrs.timezone==="America/Los_Angeles"&&
-  /^(?:the )?coffin(?: club)?,\s*421\s+(?:se|southeast)\s+grand\b[^,]*,\s*portland,\s*or\b/i.test(decode(attrs.location))&&
-  primaryTicketUrl(description.match(/https:\/\/tickets\.venuepilot\.com\/e\/[a-z0-9-]+/i)?.[0])===url&&
-  !/data-testid="[^"]*(?:cancelled|canceled)[^"]*"/i.test(html);
+ if(/data-testid\s*=\s*(?:"[^"]*(?:cancelled|canceled)[^"]*"|'[^']*(?:cancelled|canceled)[^']*')/i.test(html))return "public page reports cancellation";
+ if(key(attrs.name)!==key(item.name))return "public title differs";
+ if(attrs.startdate!==show.date)return "public local date differs";
+ if(!sameClock)return "public clock differs from API start and doors";
+ if(attrs.timezone!=="America/Los_Angeles")return "public timezone differs";
+ if(!/^(?:the )?coffin(?: club)?,\s*421\s+(?:se|southeast)\s+grand\b[^,]*,\s*portland,\s*or\b/i.test(decode(attrs.location)))return "public room/address differs";
+ if(primaryTicketUrl(description.match(/https:\/\/tickets\.venuepilot\.com\/e\/[a-z0-9-]+/i)?.[0])!==url)return "public calendar permalink differs";
+ return null;
 }
+function publicPageMatches(html,item,url){return publicPageFailure(html,item,url)===null;}
 function nonEventNotice(title,description,missingLink){
  const label=title.toLowerCase().replace(/[.!]+$/,"").trim();
  if(/^(?:(?:the )?coffin(?: club)? (?:is )?|we(?: are|'re) )?closed(?:[.!]|$|\s+(?:for\s+)?(?:xmas|christmas|thanksgiving|new year(?:'s)?|holidays?|maintenance|private event)\b)/i.test(label))
@@ -106,7 +191,7 @@ function toEvent(item,verifiedPage=null){
   return {hold:"Event begins before its published door time",title,url};
  const notice=nonEventNotice(title,item.description,missingLink);
  if(notice)return {...notice,title,url};
- if(!url)return {hold:missingLink?"No ticket link; verify the event-specific public page":"Unusable original VenuePilot ticket URL",title,detailCandidate:missingLink?slugPage(item.slug):null};
+ if(!url)return {hold:missingLink?"No ticket link; verify the event-specific public page":"Unusable original VenuePilot ticket URL",title,date:localParts(item.startTime).date,detailCandidate:missingLink?slugPage(item.slug):null};
  const artwork=getArtwork(item.images,url);
  return {title,fullUrl:url,venue:"The Coffin Club",startDate:item.startTime,originalEventId:id,originalCalendar:SOURCE_CALENDAR,
   timeEvidence:"VenuePilot official announced-event API startTime; editorial show/doors confirmation required",
@@ -148,21 +233,22 @@ async function fetchCoffinEvents({appId=process.env.COFFIN_VENUEPILOT_APP_ID,req
  const results=entries.map(({item,conflict})=>conflict?{hold:"Conflicting records for one VenuePilot event ID",title:String(item.name||"").slice(0,280)}:toEvent(item));
  const needs=results.map((row,i)=>({row,i})).filter(({row})=>row.detailCandidate);
  for(const {row,i} of needs.slice(DETAIL_LIMIT)){
-  results[i]={hold:"Public detail check cap reached; nearer records prioritized",title:row.title,url:row.detailCandidate};
+  results[i]={hold:"Public detail check cap reached; nearer records prioritized",title:row.title,date:row.date,url:row.detailCandidate};
  }
  for(let offset=0;offset<Math.min(needs.length,DETAIL_LIMIT);offset+=4){
   await Promise.all(needs.slice(offset,Math.min(offset+4,DETAIL_LIMIT)).map(async({row,i})=>{
    const item=entries[i].item,url=row.detailCandidate;
+   let reason;
    try{
     const response=await detailRequest(url,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},
      redirect:"error",signal:AbortSignal.timeout(10000)});
-    if(response.ok&&publicPageMatches(await response.text(),item,url)){
-     results[i]=toEvent(item,url);return;
-    }
-   }catch(_){}
-   results[i]={hold:"Event-specific public page did not corroborate VenuePilot title, Portland room and local start",title:row.title,url};
+    if(!response.ok)reason="HTTP "+(Number.isInteger(response.status)?response.status:"unknown");
+    else reason=publicPageFailure(await response.text(),item,url);
+    if(reason===null){results[i]=toEvent(item,url);return;}
+   }catch(e){reason=/timeout|abort/i.test(String(e?.name||""))?"request timeout":"request failed or redirect rejected";}
+   results[i]={hold:"Event-specific public page did not corroborate VenuePilot title, Portland room and local start: "+reason,title:row.title,date:row.date,url};
   }));
  }
  return [...results,...unidentified];
 }
-module.exports={ACCOUNT_ID,ENDPOINT,QUERY,SOURCE_CALENDAR,providerId,primaryTicketUrl,slugPage,publicPageMatches,toEvent,parsePage,fetchCoffinEvents};
+module.exports={ACCOUNT_ID,ENDPOINT,QUERY,SOURCE_CALENDAR,providerId,primaryTicketUrl,slugPage,publicPageMatches,publicPageFailure,toEvent,parsePage,fetchCoffinEvents};
