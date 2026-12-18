@@ -29,6 +29,19 @@ function offbeatOccurrence(record){
  const e=field(record),id=offbeatIdentity(record),date=e?.startsAt?.slice(0,10);
  return id&&date&&e.venue?JSON.stringify([id,date,e.venue]):null;
 }
+// VenuePilot retains the six-character event suffix when a Coffin ticket
+// title changes. Scope this to the exact Portland Coffin permalink shape and
+// room, including manually curated entries with no discovery metadata.
+// A shared suffix is identity evidence, never approval to edit a published bill.
+function coffinIdentity(record){
+ const e=field(record),source=idOf(record);
+ if(e?.venue!=="The Coffin Club"||source&&source!=="coffin-club")return null;
+ try{
+  const u=new URL(e.url);
+  if(u.origin!=="https://tickets.venuepilot.com"||u.username||u.password||u.search||u.hash)return null;
+  return u.pathname.match(/^\/e\/[a-z0-9-]+-20\d\d-\d\d-\d\d-the-coffin-portland-([0-9a-f]{6})$/i)?.[1]?.toLowerCase()||null;
+ }catch(_){return null;}
+}
 const nowDate=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 function uniqueMatches(items,get){
  const counts=new Map();
@@ -88,12 +101,28 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
   changes.push({sourceId:"the-off-beat",venue:a.venue,title:a.title,url:b.url,kind:"Billing / permalink changed",
    detail:a.title+" → "+b.title+(a.url!==b.url?" (original event ID retained; updated permalink)":"")+(b.startTimeKind==="date-only"&&a.startTimeKind!=="date-only"?"; performance clock unconfirmed":""),approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
  }
+ // Match the old and new Coffin slug by its original provider suffix. Only
+ // a unique source observation qualifies; preserve old titles and times for
+ // editorial review rather than treating a rename as a new show.
+ const oldCoffin=uniqueMatches(approved.filter(e=>e.startsAt?.slice(0,10)>=today),coffinIdentity);
+ const newCoffin=uniqueMatches(observations.filter(x=>idOf(x)==="coffin-club"&&x.event),coffinIdentity);
+ for(const [key,previous] of oldCoffin){
+  const incoming=newCoffin.get(key);
+  if(!incoming)continue;
+  if(previous.length!==1||incoming.length!==1){
+   ambiguous.push({url:previous[0].url,reason:"Reused Coffin VenuePilot event suffix"});continue;
+  }
+  const a=previous[0],b=field(incoming[0]);
+  if(a.url===b.url)continue;
+  changes.push({sourceId:"coffin-club",venue:a.venue,title:a.title,url:b.url,kind:"Original Coffin ticket link changed",
+   detail:a.title+" → "+b.title+" (same VenuePilot event suffix; review billing, date and time)",approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
+ }
  return {changes,ambiguous};
 }
 function renderChangeReview(review){
  const items=review?.changes||[],ambiguous=review?.ambiguous||[];
  const lines=["## Changes to previously published events (review only)","",
-  "Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**","",
+  "Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**","",
   "**Potential changes: "+items.length+"** · Ambiguous matching source URLs: "+ambiguous.length+".",""];
  if(items.length){
   lines.push("| Change | Venue and event | Approved → observed | Official event evidence |","| --- | --- | --- | --- |");
@@ -114,10 +143,12 @@ function validatePublished(approved,observations,sourceRuns,{today=nowDate()}={}
  const byId=uniqueMatches(observations,x=>field(x)?.id);
  const byUrl=uniqueMatches(observations,x=>normalizeUrl(field(x)?.url));
  const byOffbeat=uniqueMatches(observations,offbeatOccurrence);
+ const byCoffin=uniqueMatches(observations.filter(x=>idOf(x)==="coffin-club"&&x.event),coffinIdentity);
  const byBill=uniqueMatches(observations,x=>field(x)?.title&&field(x)?.venue&&field(x)?.startsAt?key(field(x)):null);
  const upcoming=approved.filter(e=>e.startsAt?.slice(0,10)>=today);
  const approvedUrls=uniqueMatches(upcoming,e=>normalizeUrl(e.url));
  const approvedOffbeat=uniqueMatches(upcoming,offbeatOccurrence);
+ const approvedCoffin=uniqueMatches(upcoming,coffinIdentity);
  const rows=upcoming.map(e=>{
   const sourceId=e.discovery?.sourceId||null;
   const url=normalizeUrl(e.url);
@@ -126,15 +157,19 @@ function validatePublished(approved,observations,sourceRuns,{today=nowDate()}={}
   if(!matches.length&&url&&approvedUrls.get(url)?.length===1)matches=sameSource(byUrl.get(url));
   const offbeatKey=offbeatOccurrence(e);
   if(!matches.length&&offbeatKey&&approvedOffbeat.get(offbeatKey)?.length===1)matches=sameSource(byOffbeat.get(offbeatKey));
+  const coffinKey=coffinIdentity(e);
+  if(!matches.length&&coffinKey&&approvedCoffin.get(coffinKey)?.length===1)matches=sameSource(byCoffin.get(coffinKey));
   if(!matches.length)matches=sameSource(byBill.get(key(e)));
   const run=sourceStatus.get(sourceId)||"not-run";
   let status,reason;
   if(offbeatKey&&((approvedOffbeat.get(offbeatKey)?.length||0)>1||(byOffbeat.get(offbeatKey)?.length||0)>1)){status="ambiguous";reason="Reused Off Beat provider occurrence ID";}
+  else if(coffinKey&&((approvedCoffin.get(coffinKey)?.length||0)>1||(byCoffin.get(coffinKey)?.length||0)>1)){status="ambiguous";reason="Reused Coffin VenuePilot event suffix";}
   else if(matches.length>1){status="ambiguous";reason="Multiple matching source observations";}
   else if(matches.length===1){
    const m=matches[0],v=field(m);
    if(m.hold||m.skip){status="held";reason=String(m.hold||m.skip);}
    else if(v.venue!==e.venue||v.startsAt?.slice(0,10)!==e.startsAt.slice(0,10)){status="changed";reason="Venue or date differs from published occurrence";}
+   else if(coffinKey&&coffinIdentity(m)===coffinKey&&v.url!==e.url){status="changed";reason="Original Coffin ticket link changed; review billing, date and time";}
    else if(offbeatKey&&offbeatOccurrence(m)===offbeatKey&&e.startTimeKind!=="date-only"&&v.startTimeKind==="date-only"){status="held";reason="Original Off Beat date remains verified; published performance clock is now unconfirmed";}
    else if(offbeatKey&&offbeatOccurrence(m)===offbeatKey&&(v.title!==e.title||v.url!==e.url)){status="changed";reason="Original Off Beat provider occurrence billing or permalink differs";}
    else if(v.startTimeKind===e.startTimeKind&&v.startsAt!==e.startsAt){status="changed";reason="Same-labeled clock differs from published occurrence";}
@@ -156,4 +191,4 @@ function renderValidation(review){
   "| Date | Event | Source result | Reason | Original link |","| --- | --- | --- | --- | --- |",
   ...rows.map(r=>"| "+[r.date,r.title+" — "+r.venue,r.status,r.reason,r.url].map(cell).join(" | ")+" |")].join("\n")+"\n";
 }
-module.exports={offbeatIdentity,offbeatOccurrence,normalizeUrl,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation};
+module.exports={coffinIdentity,offbeatIdentity,offbeatOccurrence,normalizeUrl,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation};

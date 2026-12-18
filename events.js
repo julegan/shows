@@ -61136,7 +61136,7 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "the-coffin-club-krampus-nacht-2026-12-18",
-    "title": "Krampus Nacht: Fading Signals / Ghost Fetish",
+    "title": "Krampus Nacht: Ghost Fetish / Nightsister / Mourning Service",
     "subtitle": "Original ticket listing · editorial review",
     "category": "Music",
     "tags": [
@@ -61151,10 +61151,11 @@ window.SHOWS_EVENTS = [
       "Pop"
     ],
     "musicStyleEvidence": {
-      "basis": "Fading Signals identifies as post-punk; Ghost Fetish describes synth-pop, new wave and goth; reviewed organizer listing identifies DJ Amargada's darkwave and EBM repertoire.",
+      "basis": "Nightsister’s artist page tags darkwave, goth, industrial, electronic and post-punk; Ghost Fetish identifies synth-pop, new wave and goth. The organizer lists darkwave, EBM, industrial and post-punk DJ programming.",
       "urls": [
-        "https://fadingsignals.bandcamp.com/album/fading-signals",
-        "https://ghostfetish.bandcamp.com/album/sculpture"
+        "https://nightsisterpdx.bandcamp.com/album/after-me",
+        "https://ghostfetish.bandcamp.com/album/sculpture",
+        "https://thecoffinclubpdx.com/"
       ]
     },
     "eventFormat": "live",
@@ -61168,26 +61169,33 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "21+",
-    "description": "Live sets by Fading Signals and Ghost Fetish, darkwave/EBM DJs and burlesque. Original ticket page lists 8 PM doors, 8:30 PM show, and online sellout with limited tickets at the door. Check organizer before travel.",
+    "description": "Updated live lineup: Ghost Fetish, Nightsister and Mourning Service. DJ Amargada in the Crypt, DJ Danse du Corpse upstairs, and burlesque. Doors 8 PM; show 8:30 PM. The organizer advertises limited admission at the door; confirm availability before travel.",
     "source": "The Coffin Club · official VenuePilot ticket",
-    "url": "https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d",
+    "url": "https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-10",
-    "verificationMethod": "Original VenuePilot date, venue, doors/show and lineup rechecked December 10; artist genres independently sourced. Original flyer linked for editorial rights review.",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "December 18 organizer calendar confirms revised lineup, room, date and showtime; original VenuePilot account reports the updated ticket permalink with the same event suffix. Supporting event listing confirms the artist substitution. Previous flyer removed pending confirmation of current artwork.",
     "sourceCategories": [],
     "sources": [
       {
+        "name": "The Coffin Club · official organizer calendar",
+        "url": "https://thecoffinclubpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      },
+      {
         "name": "The Coffin Club · official VenuePilot ticket",
-        "url": "https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d",
+        "url": "https://tickets.venuepilot.com/e/krampus-nacht-2026-12-18-the-coffin-portland-96812d",
         "kind": "official-ticketing",
-        "checkedAt": "2026-12-10",
+        "checkedAt": "2026-12-18",
         "originalCategories": []
       },
       {
         "name": "Artist genre evidence",
-        "url": "https://fadingsignals.bandcamp.com/album/fading-signals",
+        "url": "https://nightsisterpdx.bandcamp.com/album/after-me",
         "kind": "artist",
-        "checkedAt": "2026-12-10",
+        "checkedAt": "2026-12-18",
         "originalCategories": []
       },
       {
@@ -61201,17 +61209,10 @@ window.SHOWS_EVENTS = [
         "name": "Independent event corroboration",
         "url": "https://hitpdx.com/events/35685-krampus-nacht",
         "kind": "supporting-reference",
-        "checkedAt": "2026-12-10",
+        "checkedAt": "2026-12-18",
         "originalCategories": []
       }
     ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_7c5424e52a963b3472bdb01737d98923ef9313d3c27060c93294fd9d1f5e3672.jpg",
-      "sourceUrl": "https://tickets.venuepilot.com/e/krampus-ball-2026-12-18-the-coffin-portland-96812d",
-      "origin": "official-event-page",
-      "credit": "The Coffin Club · original event flyer; rights not confirmed",
-      "usageApproved": null
-    },
     "addedIn": "2026-12-10-coffin-primary-ticket-review"
   },
   {

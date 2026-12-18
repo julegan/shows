@@ -43,7 +43,7 @@ const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
 const {errorCode,DetailBatchError}=require("./source-diagnostics");
-const {offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
+const {coffinIdentity,offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
 const root=path.resolve(__dirname,"..");
@@ -233,7 +233,11 @@ function reconcile(existing,records){
    if(u.protocol!=="https:"||u.username||u.password||u.port||u.search||u.hash)return null;
    const host=u.hostname.replace(/^www\./,"").toLowerCase(),p=u.pathname;
    let valid=false;
-   if(sourceId==="coffin-club")valid=event.venue==="The Coffin Club"&&!!coffin.primaryTicketUrl(u.href);
+   if(sourceId==="coffin-club"){
+    const suffix=coffinIdentity(event);
+    if(suffix)return host+"|coffin:"+suffix;
+    valid=event.venue==="The Coffin Club"&&!!coffin.primaryTicketUrl(u.href);
+   }
    if(sourceId==="twilight")valid=host==="twilightcafeandbar.com"&&/^\/event\/\d{4,}(?:\/[^/]+)?\/?$/i.test(p);
    if(sourceId==="star-theater")valid=host==="startheaterportland.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="doug-fir")valid=event.venue==="Doug Fir Lounge"&&!!doug.eventUrl(u.href);
@@ -300,9 +304,9 @@ function reconcile(existing,records){
     (v.sourceCalendar===coffin.SOURCE_CALENDAR&&v.sourceEventId===e.sourceEventId)||
     (identity&&eventIdentity(v,source)===identity)));
    if(previous.length){
-    const same=previous.length===1&&(!previous[0].sourceEventId||previous[0].sourceEventId===e.sourceEventId)&&Date.parse(previous[0].startsAt)===Date.parse(e.startsAt)&&norm(previous[0].title)===norm(e.title)&&eventIdentity(previous[0],source)===identity;
+    const same=previous.length===1&&(!previous[0].sourceEventId||previous[0].sourceEventId===e.sourceEventId)&&Date.parse(previous[0].startsAt)===Date.parse(e.startsAt)&&norm(previous[0].title)===norm(e.title)&&previous[0].url===e.url&&eventIdentity(previous[0],source)===identity;
     if(same)skipped.push({sourceId:source,skip:"Already present (same Coffin Club occurrence)",title:e.title,url:e.url});
-    else held.push({sourceId:source,hold:"Coffin Club provider ID or permalink matches another occurrence; review title, link and time",title:e.title,url:e.url,date:day,venue:e.venue});
+    else held.push({sourceId:source,hold:"Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing",title:e.title,url:e.url,date:day,venue:e.venue});
     continue;
    }
   }
