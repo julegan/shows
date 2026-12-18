@@ -46,7 +46,7 @@ assert.throws(()=>parsePage({errors:[{message:"denied"}]}),/valid events connect
 
 // Public event pages can exist without a configured ticket link. Validate
 // the exact year, town/room, and official local show or doors clock first.
-const {SOURCE_CALENDAR,slugPage,publicPageMatches}=require("../scripts/coffin-venuepilot");
+const {SOURCE_CALENDAR,slugPage,publicPageMatches,publicPageFailure}=require("../scripts/coffin-venuepilot");
 const {extract,reconcile}=require("../scripts/discover-events");
 const source=require("../discovery/sources.json").sources.find(s=>s.id==="coffin-club");
 const trust=require("../discovery/trusted-sources.json");
@@ -58,6 +58,11 @@ assert.equal(source.status,"pilot-enabled");
 assert.equal(trust.sources.some(s=>s.id===source.id),false);
 assert.equal(slugPage("../../bad"),null);
 assert.equal(publicPageMatches(detail,unticketed,publicUrl),true);
+assert.equal(publicPageMatches(detail.replaceAll('"',"'"),unticketed,publicUrl),true,"HTML attribute quote style does not change evidence");
+assert.equal(publicPageMatches(detail.replace('startDate="2026-12-20"','startDate="2026-12-20" STARTDATE="2026-12-21"'),unticketed,publicUrl),false);
+assert.equal(publicPageFailure(detail.replace("20:30","19:00"),unticketed,publicUrl),"public clock differs from API start and doors");
+assert.equal(publicPageFailure(detail.replace("Portland, OR","Seattle, WA"),unticketed,publicUrl),"public room/address differs");
+assert.equal(publicPageFailure("<html>Not found</html>",unticketed,publicUrl),"event-specific calendar control missing");
 assert.equal(publicPageMatches(detail.replace("20:30","21:00"),unticketed,publicUrl),true);
 assert.equal(publicPageMatches(detail.replace("20:30","19:00"),unticketed,publicUrl),false);
 assert.equal(publicPageMatches(detail.replace("2026-12-20","2025-12-20"),unticketed,publicUrl),false);
@@ -87,7 +92,10 @@ assert.match(toEvent({...unticketed,ticketsUrl:"https://example.org/e/invalid"},
  assert.equal(rows.find(x=>x.originalEventId==="553")?.fullUrl,publicUrl);
  assert.equal(rows.filter(x=>x.hold).length,3);
  assert(rows.some(x=>/Conflicting records/.test(x.hold||"")));
- assert(rows.some(x=>/did not corroborate/.test(x.hold||"")));
+ assert(rows.some(x=>/did not corroborate.*permalink differs/.test(x.hold||"")));
+ const denied=await fetchCoffinEvents({appId:"b".repeat(64),request,detailRequest:async()=>({ok:false,status:403})});
+ assert.equal(denied.filter(x=>/HTTP 403/.test(x.hold||"")).length,2,"Access denial is distinguishable from mismatched evidence");
+ assert.equal(denied.filter(x=>x.startDate).length,0,"An access failure never authorizes an unticketed record");
  const now=new Date("2026-12-16T00:00:00Z");
  const record=extract(rows.find(x=>x.originalEventId==="553"),source,now);
  assert.equal(record.event.sourceEventId,"553");

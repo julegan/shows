@@ -4,6 +4,7 @@
  * not a condition of intake. No recurring occurrence is inferred.
  */
 const {wallToPacific,time24}=require("./priority-importers");
+const {DetailBatchError}=require("./source-diagnostics");
 // The original /events/ route now redirects to /calendar/. Fetch the canonical
 // first-party path directly; keep redirect: "error" for unapproved changes.
 const CALENDAR="https://mississippipizza.com/calendar/";
@@ -54,9 +55,16 @@ function detail(html,url){
  const title=clean(h1[1],180);
  const at=h1.index+h1[0].length;
  const before=clean(html.slice(Math.max(0,h1.index-1700),h1.index),3000);
+ // Theme-builder wrappers can separate adjacent visible headings by thousands
+ // of markup bytes. Independently allow the exact preceding room heading,
+ // but only when there is no intervening visible text or different heading.
+ const preceding=html.slice(Math.max(0,h1.index-32000),h1.index);
+ const roomHeading=[...preceding.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].at(-1);
+ const adjacentRoom=!!roomHeading&&/^The Atlantis Lounge$/i.test(clean(roomHeading[2],200))&&
+  !clean(preceding.slice(roomHeading.index+roomHeading[0].length),300);
  const body=clean(html.slice(at,at+65000),13000);
  const fail=reason=>({hold:reason,title,url:sourceUrl});
- if(!title||!/\bThe Atlantis Lounge\b/i.test(before))
+ if(!title||(!/\bThe Atlantis Lounge\b/i.test(before)&&!adjacentRoom))
   return fail("Event-specific title/Atlantis Lounge room cannot be verified");
  if(/\b(?:cancelled|canceled|postponed|rescheduled)\b/i.test(title))return fail("Changed-status event");
  const m=/\b(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday),?\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s+(20\d{2})\b/i.exec(body);
@@ -109,7 +117,7 @@ async function fetchEvents(src,request=fetch,options={}){
   }));
   rows.push(...batch);
  }
- if(!rows.some(x=>x.startDate))throw Error("Atlantis source returned no verified original dated events");
+ if(!rows.some(x=>x.startDate))throw new DetailBatchError("Atlantis source returned no verified original dated events",rows);
  if(rows.some(x=>x.hold))console.warn("Atlantis original source has "+rows.filter(x=>x.hold).length+" held of "+rows.length+" candidates; inspect source review");
  return rows;
 }

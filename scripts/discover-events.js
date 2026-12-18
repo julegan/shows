@@ -42,7 +42,7 @@ const {collapsedLineup}=require("./lineup-candidates");
 const {reclassifyKaraoke}=require("./karaoke-format-review");
 const reviewed=require("./reviewed-classifications");
 const {sourceHealthSummary}=require("./source-health");
-const {errorCode}=require("./source-diagnostics");
+const {errorCode,DetailBatchError}=require("./source-diagnostics");
 const {offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
@@ -510,7 +510,7 @@ async function fetchItems(source){
    }));
    rows.push(...group);
   }
-  if(!rows.some(x=>x.startDate))throw Error("Wonder Ballroom calendar returned no year-confirmed dated shows");
+  if(!rows.some(x=>x.startDate))throw new DetailBatchError("Wonder Ballroom calendar returned no year-confirmed dated shows",rows);
   return rows;
  }
  if(source.adapter==="dantes-live-html"){
@@ -758,7 +758,14 @@ async function run(opts={}){
     found.push(record.event?record:{...record,sourceId:src.id});
    }
    console.log(src.id+": "+items.length+" source items examined");
-  }catch(e){errors.push({source:src.id,error:String(e.message||e)});sourceRuns.push({id:src.id,status:"failed",examined:0,errorCode:errorCode(e.message||e)});console.error(src.id+": "+String(e.message||e));}
+   }catch(e){
+   // An all-held detail batch is still a failed source, but dropping its
+   // individual observations hides actionable failures and existing matches.
+   if(e instanceof DetailBatchError)for(const row of e.held)found.push({...row,sourceId:src.id});
+   errors.push({source:src.id,error:String(e.message||e)});
+   sourceRuns.push({id:src.id,status:"failed",examined:e instanceof DetailBatchError?e.examined:0,errorCode:errorCode(e.message||e)});
+   console.error(src.id+": "+String(e.message||e));
+  }
  }
  if(opts.write!==false && process.env.GITHUB_RUN_ID)fs.writeFileSync(path.join(root,"discovery/source-health-current.json"),JSON.stringify({runId:process.env.GITHUB_RUN_ID,observedAt:now.toISOString(),sources:sourceRuns},null,2)+"\n");
  if(errors.length===sources.length)throw Error("Every source failed; no silent success");

@@ -151,6 +151,23 @@ assert.equal(moved.held.length,1);
  const result=await run({now,write:false,load:async src=>src.id==="twilight"?[twilightFixture]:[]});
  // A dated fixture may conflict with a previously approved venue bill; both outcomes are safe.
  assert.equal(result.accepted.length+result.held.length+result.skipped.length,1);
+ const {DetailBatchError}=require("../scripts/source-diagnostics");
+ const failedRows=[{hold:"Event detail HTTP 503",url:"https://mississippipizza.com/event/fixture-one/"},
+  {hold:"Event detail lacks a verified start clock",url:"https://mississippipizza.com/event/fixture-two/"}];
+ const degraded=await run({now,write:false,load:async src=>{
+  if(src.id==="atlantis-lounge")throw new DetailBatchError("No verified original dated events",failedRows);
+  if(src.id==="wonder-ballroom")throw new DetailBatchError("No year-confirmed dated shows",[
+   {hold:"Primary event title does not publish a full dated year",url:"https://wonderballroom.com/event/fixture/wonder-ballroom/portland-oregon/"}
+  ]);
+  return [];
+ }});
+ assert.equal(degraded.accepted.length,0,"Failed evidence does not create listings");
+ assert.deepEqual(degraded.sourceRuns.find(s=>s.id==="atlantis-lounge"),{id:"atlantis-lounge",status:"failed",examined:2,errorCode:"503"});
+ assert.equal(degraded.held.filter(x=>x.sourceId==="atlantis-lounge").length,2,"Per-event failures survive all-held source batches");
+ assert(degraded.errors.find(x=>x.source==="atlantis-lounge").error.includes("HTTP 503"));
+ assert.equal(degraded.sourceRuns.find(s=>s.id==="wonder-ballroom").status,"failed");
+ assert.equal(degraded.sourceRuns.find(s=>s.id==="wonder-ballroom").examined,1);
+ assert.equal(degraded.held.filter(x=>x.sourceId==="wonder-ballroom").length,1);
  console.log("PASS — source discovery parsing, primary URL policy, music holds, exact Pacific/DST, duplicate safety and review statuses");
 })().catch(e=>{console.error(e);process.exitCode=1});
 

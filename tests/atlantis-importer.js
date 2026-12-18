@@ -65,6 +65,12 @@ assert(mango.sourceVerifiedMusic);
 assert.equal(extract(mango,source,new Date("2026-12-15T12:00:00-08:00")).event.startTimeKind,"listed");
 const accentedDetail=detail(page("Ménage Àh Twats","Thursday, December 17, 2026","Add to Calendar 8 pm","A Portland musical comedy trio"),accented);
 assert.equal(accentedDetail.startDate,"2026-12-18T04:00:00.000Z");
+const paddedMarkup='<div class="'+("layout-wrapper ".repeat(220))+'"></div>';
+const wrapped=page("Ménage Àh Twats","Thursday, December 17, 2026","Add to Calendar 8 pm","A musical comedy trio")
+ .replace("</h4><h1>","</h4>"+paddedMarkup+"<h1>");
+assert.equal(detail(wrapped,accented).startDate,"2026-12-18T04:00:00.000Z","Adjacent exact visible room heading survives non-content wrapper markup");
+assert(detail(wrapped.replace("The Atlantis Lounge","Other room"),accented).hold);
+assert(detail(wrapped.replace("<h1>","<h4>Different room</h4><h1>"),accented).hold,"Do not reuse a room heading across another heading");
 assert.equal(urlOf(accentedDetail,source),accented);
 assert(detail(page("Unknown clock","Wednesday, December 16, 2026","Something unrelated 8:30 pm","music"),mangoUrl).hold,"Never skip arbitrary unverified date/clock content");
 assert(detail(page("Wrong weekday","Thursday, December 16, 2026","Add to Calendar 8:30 pm","music"),mangoUrl).hold);
@@ -100,5 +106,9 @@ const attempted=[];
   headers:{get:()=>"text/html"},text:async()=>pages.get(url)
  }));
  assert(held.some(x=>x.hold),"Unavailable original details produce individual holds, not fabricated events");
+ await assert.rejects(fetchEvents(source,async url=>({
+  ok:url===CALENDAR,status:url===CALENDAR?200:503,
+  headers:{get:()=>"text/html"},text:async()=>pages.get(url)
+ })),error=>error.name==="DetailBatchError"&&error.examined===2&&error.held.length===2&&error.held.every(r=>/HTTP 503/.test(r.hold))&&error.message.includes("2 ×"));
  console.log("PASS — Atlantis original event intake, independent dated detail, safe clock, genre and same-day identities");
 })().catch(e=>{console.error(e);process.exitCode=1;});
