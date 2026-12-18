@@ -196,6 +196,8 @@ jobs:
           node --check scripts/probe-wonder.js
           node --check scripts/coffin-venuepilot.js
           node tests/coffin-venuepilot.js
+          node --check scripts/probe-venuepilot-portland.js
+          node --test tests/venuepilot-portland-probe.js
           node --check scripts/nova-importer.js
           node tests/nova-importer.js
           node --check scripts/probe-nova-lolas.js
