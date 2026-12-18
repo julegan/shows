@@ -94,3 +94,24 @@ assert.equal(analyze({today,approved:[{...krampus,description:"DJ Amargida"}],he
 assert.equal(analyze({today,approved,held:[{...review.held[0],url:"https://example.org/dj-amargada"}]}).possibleComponentHolds,0);
 assert.equal(analyze({today,approved,held:[{...review.held[0],hold:"Ticket page unavailable"}]}).possibleComponentHolds,0);
 console.log("PASS — replay of four Dec 18–19 holds: one verified ID relationship, two possible components, one unresolved; all still held");
+
+
+// Live #347 follow-up: the original Amargada description explicitly offers
+// an independent cover as an alternative to the Krampus ticket. This permits
+// only a proposal for Julie's review, never an asserted current price.
+const separateAdmission="Official public event page verified; ticket and door admission details need review. Dj Amargada Darkwave • EBM • Industrial • Post-Punk GOTH EN ESPAÑOL A night of dark dance decadence Come early for the Krampus Ball ticket includes dance party ! or $10 cover";
+const independentlyAttended=reconcile([krampus],[{event:{...amargada,startsAt:"2026-12-18T22:00:00-08:00"},sourceContext:separateAdmission}]);
+assert.equal(independentlyAttended.accepted.length,1);
+assert.equal(independentlyAttended.held.length,0);
+assert(independentlyAttended.accepted[0].tags.includes("Separate admission described by source; review combined versus separate bill"));
+assert.equal(independentlyAttended.accepted[0].price,undefined);
+for(const record of [
+ {event:{...amargada},sourceContext:"Krampus ticket includes dance party"},
+ {event:{...amargada},sourceContext:"$10 cover"},
+ {event:{...amargada,sourceEventId:null},sourceContext:separateAdmission},
+ {event:{...amargada,startsAt:"2026-12-18T21:00:00-08:00"},sourceContext:separateAdmission},
+ {event:{...amargada,url:"https://example.org/event"},sourceContext:separateAdmission}
+])assert.equal(reconcile([krampus],[record]).accepted.length,0);
+assert.equal(reconcile([krampus,{...krampus,id:"second",url:krampus.url.replace("96812d","abcdef")}],[{event:{...amargada},sourceContext:separateAdmission}]).accepted.length,0);
+assert.equal(reconcile([krampus],[{event:{...danse},sourceContext:"official event page verified"}]).accepted.length,0);
+console.log("PASS — original explicit alternative cover admits a distinct Coffin dance party to manual review, not inferred price or unrelated DJ");

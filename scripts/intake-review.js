@@ -61,18 +61,19 @@ function analyze({today,approved=[],accepted=[],held=[],validation={rows:[]},sou
   // is evidence of an existing listing, including a potential reschedule.
   const linked=h.approvedMatchId&&ids.get(h.approvedMatchId);
   if(linked?.length===1)return linked[0];
-  // For a lower-level adapter hold, exact date and unique original URL
-  // are necessary. A shared calendar URL or repeated session is insufficient.
+  // Exact unique original URL and title can link a lower-level hold for
+  // priority review. If the source date is missing, require the same
+  // original adapter as well; the APPROVED date is a review hint, not a
+  // confirmation that the live source established a date. Never infer a
+  // relationship from a shared URL, conflicting date or foreign source.
   const u=normalizeUrl(h.url),d=date(h.date);
-  const candidates=u&&d?urls.get(u)||[]:[];
+  const candidates=u?urls.get(u)||[]:[];
   if(candidates.length!==1)return null;
   const e=candidates[0];
-  if(day(e)!==d)return null;
+  if(h.date!=null&&(!d||day(e)!==d))return null;
+  if(!d&&(!h.sourceId||h.sourceId!==e.discovery?.sourceId))return null;
   if(h.venue&&norm(h.venue)!==norm(e.venue))return null;
-  if(!h.venue&&(!h.title||norm(h.title)!==norm(e.title)))return null;
-  // A unique URL/date with a different title is not enough to assume that
-  // an otherwise unverified row is the same event. Keep it unresolved.
-  if(norm(h.title)!==norm(e.title))return null;
+  if(!h.title||norm(h.title)!==norm(e.title))return null;
   return e;
  };
  const rows=held.map(h=>{
@@ -135,7 +136,7 @@ function renderImmediate(r){
  const {proposals,held,approvedRechecks}=r.immediate;
  const groups=[
   ["New candidates awaiting approval",proposals,e=>day(e)+" · "+cell(e.venue)+" · "+cell(e.title)+" — "+e.url],
-  ["Source holds to investigate",held,e=>(e.sourceDate||"source date unknown") +" · "+cell(e.title)+" — "+(e.match?"Review existing listing":e.componentMatch?"Review possible component of "+cell(e.componentMatch.title)+" ("+cell(e.componentMatch.basis)+"); independent listing not ruled out":"Check identity / possible gap")+"; "+cell(e.hold)+" "+(e.url||"")+excerpt(e.sourceContext)],
+  ["Source holds to investigate",held,e=>(e.sourceDate||("source date unknown"+(e.approvedDate?"; approved "+e.approvedDate:""))) +" · "+cell(e.title)+" — "+(e.match?"Review existing listing":e.componentMatch?"Review possible component of "+cell(e.componentMatch.title)+" ("+cell(e.componentMatch.basis)+"); independent listing not ruled out":"Check identity / possible gap")+"; "+cell(e.hold)+(e.dateEvidence?" ("+cell(e.dateEvidence)+")":"")+" "+(e.url||"")+excerpt(e.sourceContext)],
   ["Previously approved listings needing source recheck",approvedRechecks,e=>e.date+" · "+cell(e.venue)+" · "+cell(e.title)+" — "+cell(e.reason)+" "+e.url]
  ];
  const out=["### Today and tomorrow — review first","","Review original links and resolve urgent records first. These examples are capped; see the full candidate, hold, and published-validation reports for all records.",""];
@@ -151,7 +152,7 @@ function renderHeld(r){
  if(!r)return [];
  return r.rows.map(h=>"- "+(h.sourceId?"["+cell(h.sourceId)+"] ":"")+
   (h.sourceDate?"("+h.sourceDate+") ":h.approvedDate?"(source date unknown; approved "+h.approvedDate+") ":"(date unknown) ")+
-  cell(h.title||"Untitled")+" — "+cell(h.hold)+
+  cell(h.title||"Untitled")+" — "+cell(h.hold)+(h.dateEvidence?" ("+cell(h.dateEvidence)+")":"")+
   (h.match?" [Related approved listing: "+cell(h.match.title)+", "+h.match.date+"; review details]":h.componentMatch?" [Possible component of "+cell(h.componentMatch.title)+": "+cell(h.componentMatch.basis)+"; separate event not ruled out]":" [No unique approved match established; check identity]")+
   " "+(h.url||"")+excerpt(h.sourceContext));
 }
