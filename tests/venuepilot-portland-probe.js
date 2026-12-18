@@ -1,7 +1,7 @@
 "use strict";
 const {test} = require("node:test");
 const assert = require("node:assert/strict");
-const {run, windowFor, windowsFor, requestedWindow, summary, MAX_PAGES, MAX_REQUESTS} = require("../scripts/probe-venuepilot-portland");
+const {run, windowFor, windowsFor, requestedWindow, reviewedRequest, summary, MAX_PAGES, MAX_REQUESTS} = require("../scripts/probe-venuepilot-portland");
 const {ENDPOINT} = require("../scripts/coffin-venuepilot");
 const appId = "a".repeat(64);
 const now = new Date("2026-12-19T02:00:00Z"); // Dec 18 in Portland.
@@ -259,4 +259,24 @@ test("two VenuePilot IDs matching one known venue are presented as IDs, not dist
   const report=await run({...input,venues:{venues:[{id:"coffin-club",name:"The Coffin"}]},request:mock(({filter})=>filter.accountIds[0]===3434?page([event(1)]):page([event(1),event(2,{venue:{...venue,id:51}})]))});
   assert.equal(report.venues.length,2);
   assert.match(summary(report),/VenuePilot venue IDs: 2; 1 distinct matched SHOWS venues/);
+});
+
+test("reviewed main push requires an explicit validated range, never defaults to a full search", () => {
+  const selected = {startDate:"2027-03-05",endDate:"2027-03-17",purpose:"complete remaining dates"};
+  assert.deepEqual(reviewedRequest(now, selected), {startDate:selected.startDate,endDate:selected.endDate});
+  for (const value of [null,{},[],{startDate:"",endDate:""},{startDate:selected.startDate},
+    {startDate:"2026-12-17",endDate:selected.endDate},{startDate:selected.startDate,endDate:"2027-03-18"}]) {
+    assert.throws(()=>reviewedRequest(now,value));
+  }
+});
+test("automatic credentialed research is restricted to a reviewed main request-file change", () => {
+  const workflow = require("node:fs").readFileSync(require("node:path").resolve(__dirname,"../.github/workflows/probe-venuepilot-portland.yml"),"utf8");
+  assert.match(workflow,/^  push:\n    branches: \[main\]\n    paths:\n      - 'discovery\/venuepilot-discovery-request\.json'$/m);
+  assert.doesNotMatch(workflow,/^  (schedule|pull_request|pull_request_target|workflow_run):/m);
+  assert.match(workflow,/^permissions:\n  contents: read\n\n/m);
+  assert.match(workflow,/if: github\.ref == 'refs\/heads\/main' && \(github\.event_name == 'push' \|\| github\.event_name == 'workflow_dispatch'\)/);
+  const request = require("../discovery/venuepilot-discovery-request.json");
+  assert.match(request.startDate,/^\d{4}-\d{2}-\d{2}$/);
+  assert.match(request.endDate,/^\d{4}-\d{2}-\d{2}$/);
+  assert.ok(request.startDate<=request.endDate);
 });

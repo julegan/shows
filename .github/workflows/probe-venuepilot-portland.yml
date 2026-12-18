@@ -1,6 +1,12 @@
 name: VenuePilot Portland account discovery (read-only)
 
 on:
+  # Only a reviewed main-branch research request starts a credentialed run.
+  # Ordinary code/data merges, PR checks and schedules do not start it.
+  push:
+    branches: [main]
+    paths:
+      - 'discovery/venuepilot-discovery-request.json'
   workflow_dispatch:
     inputs:
       start_date:
@@ -21,7 +27,7 @@ concurrency:
 
 jobs:
   discover:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:

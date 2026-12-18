@@ -1,5 +1,5 @@
 "use strict";
-// Owner-dispatched discovery experiment, not an importer or a publication lane.
+// Owner-reviewed or owner-dispatched discovery experiment, not an importer or a publication lane.
 // The provider suggested the documented [-1] wildcard; city filtering is local.
 // Never record out-of-region rows, raw responses, cursors, or credentials.
 const fs = require("node:fs");
@@ -47,6 +47,16 @@ function requestedWindow(now, startDate, endDate, days = DAYS) {
     throw Error("Select both Portland dates within the next 90 days, in chronological order");
   }
   return {startDate, endDate};
+}
+function reviewedRequest(now, value) {
+  // A missing/invalid main-branch request must never silently trigger 90 days
+  // of API calls. Reviewed pushes require two explicit, bounded dates.
+  if (!value || typeof value !== "object" || Array.isArray(value) ||
+      typeof value.startDate !== "string" || !value.startDate ||
+      typeof value.endDate !== "string" || !value.endDate) {
+    throw Error("Reviewed discovery request requires explicit dates");
+  }
+  return requestedWindow(now, value.startDate, value.endDate);
 }
 function slicesFor({startDate, endDate}) {
   const windows = [];
@@ -318,11 +328,17 @@ if (require.main === module) {
     if (!Array.isArray(events)) throw Error("Approved dataset unavailable");
     const venues = require("../discovery/venues.json"), sources = require("../discovery/sources.json");
     const now = new Date();
-    const startDate = process.env.VENUEPILOT_START_DATE || undefined;
-    const endDate = process.env.VENUEPILOT_END_DATE || undefined;
-    try { requestedWindow(now, startDate, endDate); }
-    catch (_) {
-      console.error("Select both Portland dates (YYYY-MM-DD) within the next 90 days, or leave both blank for the entire horizon.");
+    let startDate = process.env.VENUEPILOT_START_DATE || undefined;
+    let endDate = process.env.VENUEPILOT_END_DATE || undefined;
+    try {
+      if (process.env.GITHUB_EVENT_NAME === "push") {
+        const request = JSON.parse(fs.readFileSync(path.join(root, "discovery", "venuepilot-discovery-request.json"), "utf8"));
+        ({startDate, endDate} = reviewedRequest(now, request));
+      } else {
+        requestedWindow(now, startDate, endDate);
+      }
+    } catch (_) {
+      console.error("Invalid reviewed discovery request or dates. A main push requires both valid Portland dates (YYYY-MM-DD) within the next 90 days; a manual run may leave both dates blank.");
       process.exitCode = 1;
       return;
     }
@@ -337,4 +353,4 @@ if (require.main === module) {
         report.baseline.conflictingIds || report.baselineNotObservedInWildcard) process.exitCode = 1;
   })().catch(() => { console.error("VenuePilot experiment could not produce a report; check owner configuration and repository inputs."); process.exitCode = 1; });
 }
-module.exports = {run, scan, compare, windowFor, windowsFor, requestedWindow, summary, MAX_PAGES, BASELINE_MAX_PAGES, MAX_REQUESTS};
+module.exports = {run, scan, compare, windowFor, windowsFor, requestedWindow, reviewedRequest, summary, MAX_PAGES, BASELINE_MAX_PAGES, MAX_REQUESTS};
