@@ -114,3 +114,24 @@ assert.equal(turnBilling.propose([{...baseTurn,musicStyles:["Punk"]}],[{event:cu
 assert.equal(turnBilling.propose([baseTurn],[{event:{...currentTurn,category:"Karaoke"}}],today).edits.length,0);
 assert.equal(turnBilling.propose([baseTurn],[{event:{...currentTurn,address:"Wrong room"}}],today).edits.length,0);
 console.log("PASS — unchanged, independently verified Turn bills can prepare one owner-review correction and preserve the event ID.");
+
+
+// An unknown-date hold can be urgent based on its previously approved date,
+// provided title, unique original link and source all agree. Source date
+// remains null, and no assertion of current occurrence is made.
+const mission={id:"mission-approved",venue:"Mission Theater",title:"Dr. Brady Smith",
+ startsAt:"2026-12-18T20:00:00-08:00",url:"https://www.mcmenamins.com/events/278043-dr-brady-smith",
+ discovery:{sourceId:"mission-theater"}};
+const missionHold={sourceId:"mission-theater",title:mission.title,url:mission.url,hold:"Mission card lacks event identity, date or unambiguous published start"};
+const linked=analyze({today,approved:[mission],held:[missionHold]});
+assert.equal(linked.rows[0].match.id,mission.id);
+assert.equal(linked.rows[0].sourceDate,null);
+assert.equal(linked.rows[0].reviewDate,today);
+assert.equal(linked.unknownDate.length,0);
+assert.match(renderImmediate(linked),/source date unknown; approved 2026-12-18/);
+for(const h of [{...missionHold,sourceId:"other"},{...missionHold,title:"Different event"},
+ {...missionHold,date:"2026-12-19"},{...missionHold,date:"2026-02-30"},{...missionHold,venue:"Another room"}]){
+ assert.equal(analyze({today,approved:[mission],held:[h]}).rows[0].match,null);
+}
+assert.equal(analyze({today,approved:[mission,{...mission,id:"another"}],held:[missionHold]}).rows[0].match,null);
+console.log("PASS — use approved date for an otherwise undated exact source identity only as a review hint");

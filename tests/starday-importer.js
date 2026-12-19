@@ -38,6 +38,24 @@ assert.match(s.parseItem({...dateOnlyRow,url:"https://example.com/event"}).hold,
 assert.match(s.parseItem({...dateOnlyRow,title:"CLOSED"}).hold,/closure/,"Closure is not a date-only show");
 assert.match(s.parseItem({...row(id),title:"CLOSED"}).hold,/closure/);
 assert.match(s.parseItem({...row(id),start:"2026-10-24T21:00:00-08:00"}).hold,/timezone/);
+// Retain a usable date and verified permalink for REVIEW without admitting
+// a record with a missing/contradictory zone or a closure/status hold.
+const unknownZone=s.parseItem({...row(id),start_timezone:null});
+assert.match(unknownZone.hold,/timezone/);
+assert.equal(unknownZone.date,"2026-10-24");
+assert.equal(unknownZone.url,link(id));
+assert.match(unknownZone.dateEvidence,/unconfirmed or conflicting/);
+assert.equal(unknownZone.startDate,undefined);
+const unknownAllDay=s.parseItem({...dateOnlyRow,start:"2026-10-24",start_timezone:"America/New_York"});
+assert.equal(unknownAllDay.date,"2026-10-24");
+assert(unknownAllDay.hold&&!unknownAllDay.sourceDateOnly);
+const closed=s.parseItem({...row(id),title:"CLOSED"});
+assert.equal(closed.date,"2026-10-24");assert(closed.hold&&!closed.startDate);
+const wrongOffset=s.parseItem({...row(id),start:"2026-10-24T21:00:00-08:00",start_timezone:null});
+assert(wrongOffset.hold);assert.equal(wrongOffset.date,undefined);
+assert.equal(s.parseItem({...row(id),start:"2026-02-30",start_timezone:null}).date,undefined);
+assert.equal(s.parseItem({...row(id),start_timezone:null,url:"https://example.com/event"}).url,undefined);
+console.log("PASS — dated review clues without relaxing Starday timezone, identity or status admission");
 assert.throws(()=>s.records("<div></div>"),/missing/);
 const {extract,reconcile}=require("../scripts/discover-events");
 const source={id:"starday-tavern",name:"Starday Tavern",venue:"Starday Tavern",address:"6517 SE Foster Rd, Portland, OR",neighborhood:"Foster-Powell",baseUrl:"https://stardaytavern.com",adapter:"starday-google-html"};

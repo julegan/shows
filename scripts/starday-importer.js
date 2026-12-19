@@ -49,26 +49,32 @@ function verifiedCalendarDay(value){
 function parseItem(x){
  if(!x||typeof x!=="object")return {hold:"Invalid source event"};
  const title=htmlDecode(x.title).replace(/<[^>]*>/g," ").slice(0,280);
- if(!title)return {hold:"Missing source event title"};
- if(/\b(?:CLOSED|postponed|cancelled|canceled|rescheduled|moved to)\b/i.test(title))return {hold:"Source lists closure or schedule change",title};
- if(x.start_timezone!=="America/Los_Angeles")return {hold:"Event lacks independently verified Portland source timezone",title};
- const url=sourceUrl(x.url,x.google_event_id);
- if(!url)return {hold:"Invalid original public Google Calendar permalink",title};
+ // A reported full date or independently valid Pacific-offset start helps
+ // prioritize a held source row. It NEVER authorizes admission when timezone,
+ // venue, event identity or status is unclear. Wrong offsets remain undated.
+ const url=sourceUrl(x.url,x.google_event_id),reviewDay=verifiedCalendarDay(x.start);
+ const hold=reason=>({hold:reason,title,venue:"Starday Tavern",...(url?{url}:{}),
+  ...(reviewDay?{date:reviewDay,dateEvidence:x.start_timezone==="America/Los_Angeles"?
+   "Original calendar date; event details not verified":"Reported date or Pacific-offset start; source timezone unconfirmed or conflicting"}:{})});
+ if(!title)return hold("Missing source event title");
+ if(/\b(?:CLOSED|postponed|cancelled|canceled|rescheduled|moved to)\b/i.test(title))return hold("Source lists closure or schedule change");
+ if(x.start_timezone!=="America/Los_Angeles")return hold("Event lacks independently verified Portland source timezone");
+ if(!url)return hold("Invalid original public Google Calendar permalink");
  const allDay=x.allDay===true||x.allDay==="true"||x.allDay==="on";
  if(allDay){
   // The original calendar supplies a verified calendar DATE, but not a showtime.
   // Stage a source-attributed date-only candidate rather than hiding an event.
   // Midnight is only a sorting anchor downstream, never a published showtime.
   const day=verifiedCalendarDay(x.start),end=x.end?verifiedCalendarDay(x.end):null;
-  if(!day||(x.end&&(!end||end<day)))return {hold:"Invalid all-day source date or end date",title,url};
+  if(!day||(x.end&&(!end||end<day)))return hold("Invalid all-day source date or end date");
   return {title,fullUrl:url,google_event_id:x.google_event_id,dateOnly:day,sourceDateOnly:true,
    venue:"Starday Tavern",sourceVerifiedMusic:false,
    timeEvidence:"Original Starday Google Calendar confirms the event date only; doors and performance time unconfirmed",
    description:"Original venue all-day calendar entry; midnight is a sorting anchor, not a showtime. Verify event identity, venue, cancellation status and other details before approval."};
  }
  const startDate=startISO(x.start);
- if(!startDate)return {hold:"Invalid source timezone or start date",title,url};
- if(x.end&&(!startISO(x.end)||Date.parse(x.end)<Date.parse(startDate)))return {hold:"Invalid source event end time",title,url};
+ if(!startDate)return hold("Invalid source timezone or start date");
+ if(x.end&&(!startISO(x.end)||Date.parse(x.end)<Date.parse(startDate)))return hold("Invalid source event end time");
  return {title,fullUrl:url,google_event_id:x.google_event_id,startDate,venue:"Starday Tavern",
   sourceVerifiedMusic:false,
   timeEvidence:"Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime",

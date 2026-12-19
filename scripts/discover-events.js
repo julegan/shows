@@ -385,10 +385,23 @@ function reconcile(existing,records){
   }
   // Preserve prior date-only handling: distinct official untimed venue entries
   // are separately reviewed, never manufactured into a fake shared clock.
-  if(others.some(v=>!(v.startTimeKind==="date-only"&&e.startTimeKind==="date-only")&&!distinctTimedVenueShows(v,e))){
+  // A separately announced Coffin dance party can be independently
+  // attendable even if an earlier curated show includes it. The observed
+  // original description explicitly offers an alternative cover (not inferred
+  // from a second DJ name or a different clock). Keep this narrowly scoped
+  // to a distinct verified provider identity and one earlier same-room bill;
+  // no price/status assertion or trusted auto-publication is introduced.
+  const prior=others.length===1?others[0]:null;
+  const separateCoffinAdmission=source==="coffin-club"&&e.sourceCalendar===coffin.SOURCE_CALENDAR&&
+   !!coffin.providerId(e.sourceEventId)&&!!coffinIdentity(e)&&e.startTimeKind==="listed"&&
+   /^dj\s+\S/i.test(e.title)&&prior&&!!coffinIdentity(prior)&&coffinIdentity(prior)!==coffinIdentity(e)&&
+   Date.parse(e.startsAt)-Date.parse(prior.startsAt)>=60*60000&&
+   /\bticket\s+includes\s+(?:the\s+)?dance\s+party\s*[!.;,–—-]*\s*or\s+\$\d{1,3}(?:\.\d{2})?\s+cover\b/i.test(x.sourceContext||"");
+  if(others.some(v=>!(v.startTimeKind==="date-only"&&e.startTimeKind==="date-only")&&!distinctTimedVenueShows(v,e))&&!separateCoffinAdmission){
    held.push({sourceId:source,hold:"Same venue/date; different existing bill; manual comparison",title:e.title,url:e.url,date:day,venue:e.venue,
     ...(source==="coffin-club"&&x.sourceContext?{sourceContext:x.sourceContext}:{})});continue;
   }
+  if(separateCoffinAdmission)e.tags=[...new Set([...(e.tags||[]),"Separate admission described by source; review combined versus separate bill"])];
   if(others.length){
    e.tags=[...new Set([...(e.tags||[]),"Separate same-day source listing; review bill and room"])];
   }
