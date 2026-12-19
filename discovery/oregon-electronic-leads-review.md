@@ -2,14 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**139 public table rows checked; 76 distinct relevant research leads (73 preferred-venue, 3 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**129 public table rows checked; 72 distinct relevant research leads (70 preferred-venue, 2 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-18 | [Soul'd Out Presents: Cyrus Nabipoor's 3Rd Annual 'Crescent City Christmas Card'](https://www.ticketweb.com/event/cyrus-nabipoors-crescent-city-christmas-jack-london-revue-tickets/14397894) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
-| 2026-12-18 | [Satisfaction](https://ra.co/events/2586772) | Holocene | Not categorized / Not listed | Preferred SHOWS venue |
-| 2026-12-18 | [Gravedgr at 45 East](https://45east.tixr.com/gravedgr1218) | 45 East | dubstep, trap / Not listed | Preferred SHOWS venue |
-| 2026-12-18 | [Hedex: Nu Era Tour](https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/eab6051d-5101-4a27-92f9-29ddb4d2b7bd/clickthru) | The Melody Event Center | drum and bass / Not listed | Relevant electronic / dark music tag |
 | 2026-12-19 | [Soul'd Out Presents: Lilla's Soulful Christmas](https://www.ticketweb.com/event/lillas-soulful-christmas-jack-london-revue-tickets/14372644) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-19 | [Vinyl Fantasy VII (Remake)](https://www.tickettailor.com/events/shatteredemeraldproductions/2574097) | Ming Lounge | Not categorized / Shattered Emerald Productions | Preferred SHOWS venue |
 | 2026-12-19 | [Getter at 45 East](https://45east.tixr.com/getter1219) | 45 East | dubstep, trap, breakbeats / Not listed | Preferred SHOWS venue |
