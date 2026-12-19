@@ -2,6 +2,34 @@
 const assert = require("node:assert/strict");
 const {performerTags,collect} = require("../scripts/collect-performer-tags");
 const {coverage} = require("../scripts/report-tag-coverage");
+// Reviewed December 18 occurrences: source identity is exact, including the
+// date, room, bill title and original source URL. A changed bill is re-reviewed.
+const reviewedTags = require("../listing-tags");
+const program = require("../program");
+const reviewedOccurrence = (id,title,venue,startsAt,url) => ({id,title,venue,startsAt,url,category:"Unclassified",tags:[],musicStyles:[],eventFormat:"unverified",sourceCheckedAt:"2026-12-18"});
+const nightCreatures = reviewedOccurrence("auto-coffin-club-2026-12-23-369e4655b1a5","NIGHT CREATURES","The Coffin Club","2026-12-23T22:00:00-08:00","https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804");
+assert.deepEqual(reviewedTags.apply(nightCreatures).musicStyles,["Goth & darkwave","Industrial & EBM","Post-punk"]);
+assert(reviewedTags.apply(nightCreatures).eventTypes.includes("DJ sets"));
+for(const changed of [{title:"New bill"},{venue:"Other Room"},{startsAt:"2026-12-24T22:00:00-08:00"},{url:"https://example.org/new"}]){
+  assert.deepEqual(reviewedTags.apply({...nightCreatures,...changed}).musicStyles,[]);
+}
+const buddy = reviewedOccurrence("auto-turn-turn-turn-2026-12-19-ed5bbdbcd0f6","Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton","Turn! Turn! Turn!","2026-12-19T20:00:00-08:00","https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224");
+assert.deepEqual(reviewedTags.apply(buddy).musicStyles,["Punk","Country"]);
+const sagal = reviewedOccurrence("auto-revolution-hall-2026-12-21-5527a62d0366","An Evening with Peter Sagal - Host of Wait Wait Don't Tell me","Revolution Hall","2026-12-21T20:00:00-08:00","https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall");
+const [movedSagal] = program.prepare([sagal]);
+assert.equal(movedSagal.startsAt,"2027-04-11T20:00:00-07:00");
+assert.equal(movedSagal.doorsAt,"2027-04-11T19:00:00-07:00");
+assert.equal(movedSagal.id,sagal.id);
+assert.equal(program.prepare([{...sagal,title:"Another event"}])[0].startsAt,sagal.startsAt);
+assert.equal(program.prepare([{...sagal,sourceCheckedAt:"2026-12-19"}])[0].startsAt,sagal.startsAt);
+const destination = {...sagal,id:"future-destination",startsAt:movedSagal.startsAt};
+assert.deepEqual(program.prepare([sagal,destination]).map(e=>e.id),[destination.id]);
+assert.equal(program.resolveId(sagal.id,[sagal,destination]),destination.id);
+const nightBefore = reviewedOccurrence("auto-coffin-club-2026-12-24-92e744026f44","The Night Before","The Coffin Club","2026-12-24T22:00:00-08:00","https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9");
+const [conflict] = program.prepare([nightBefore]);
+assert.equal(conflict.eventStatus,"unconfirmed");
+assert.match(conflict.statusReview,/closure/);
+assert.equal(program.prepare([{...nightBefore,sourceCheckedAt:"2026-12-19"}])[0].eventStatus,undefined,"Newer source observation is not overwritten by the dated conflict notice");
 const event = {id:"test",title:"Headliner, Support",startsAt:"2026-12-12T19:00:00-08:00",category:"Unclassified",
   url:"https://www.treetix.com/event/123456/highwatermark",venue:"High Water Mark Lounge",tags:[]};
 const page = '<title>Headliner, Support - Saturday, December 12, 2026 at High Water Mark Lounge (Portland)</title>';

@@ -9,8 +9,21 @@ const ROOT="https://www.showdownpdx.com";
 const HOME=ROOT+"/";
 const MONTHS={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
 const MAX_PAGES=8,MAX_DETAILS=90,MAX_BYTES=1200000;
-function textOf(x){return String(x||"").replace(/<[^>]*>/g," ").replace(/&(?:amp|#38);/gi,"&").replace(/&#0*39;|&#x0*27;|&#8217;|&(?:apos|rsquo);/gi,"'").replace(/&quot;/gi,'"').replace(/&nbsp;/gi," ").replace(/\s+/g," ").trim();}
-function normal(x){return textOf(x).toLowerCase().replace(/[^a-z0-9]/g,"");}
+// TicketWeb uses ordinary HTML entities in listing titles and sometimes raw
+// apostrophes in double-quoted Google Calendar attributes. Decode the text,
+// not the URL's query structure; retain any unknown entities as written.
+const NAMED={amp:"&",apos:"'",rsquo:"’",lsquo:"‘",quot:'"',nbsp:" ",ndash:"–",mdash:"—",
+ auml:"ä",ouml:"ö",uuml:"ü",eacute:"é",egrave:"è",ecirc:"ê",aacute:"á",agrave:"à",
+ acirc:"â",aring:"å",aelig:"æ",oslash:"ø",oacute:"ó",iacute:"í",uacute:"ú",ntilde:"ñ",ccedil:"ç"};
+function decodeEntities(value){
+ return String(value||"").replace(/&(?:#x([0-9a-f]+)|#(\d+)|([a-z][a-z0-9]*));/gi,(match,h,d,name)=>{
+  if(h||d){const n=parseInt(h||d,h?16:10);return n>0&&n<=0x10ffff&&!(n>=0xd800&&n<=0xdfff)?String.fromCodePoint(n):match;}
+  const key=name.toLowerCase(),mapped=Object.hasOwn(NAMED,key)?NAMED[key]:null;
+  return mapped?(name[0]===name[0].toUpperCase()&&/\p{L}/u.test(mapped)?mapped.toUpperCase():mapped):match;
+ });
+}
+function textOf(x){return decodeEntities(String(x||"").replace(/<[^>]*>/g," ")).replace(/\s+/g," ").trim();}
+function normal(x){return textOf(x).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"");}
 function eventUrl(raw){
  try{
   const u=new URL(raw,ROOT);
@@ -74,43 +87,70 @@ function parsePage(html){
  return {entries,pagination};
 }
 function calendarLink(html){
- const m=[...String(html||"").matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)].filter(x=>/\+?\s*Google Calendar/i.test(textOf(x[2])));
+ // A single quote inside a DOUBLE-quoted href is legal HTML, and vice
+ // versa. The earlier character class ended at either kind of quote.
+ const m=[...String(html||"").matchAll(/<a\b[^>]*href\s*=\s*(?:"([^"]*)"|'([^']*)')[^>]*>([\s\S]*?)<\/a>/gi)].filter(x=>/\+?\s*Google Calendar/i.test(textOf(x[3])));
  if(m.length!==1)return null;
  try{
-  const raw=m[0][1].replace(/&amp;/gi,"&"),url=new URL(raw);
-  if(url.origin!=="https://www.google.com"||url.pathname!=="/calendar/event"||url.searchParams.get("action")!=="TEMPLATE")return null;
+  const url=new URL(decodeEntities(m[0][1]??m[0][2]));
+  if(url.origin!=="https://www.google.com"||url.pathname!=="/calendar/event"||url.username||url.password||url.hash||
+     url.searchParams.getAll("action").length!==1||url.searchParams.get("action")!=="TEMPLATE"||
+     url.searchParams.getAll("text").length!==1||url.searchParams.getAll("location").length!==1)return null;
   const fields=[...url.searchParams.getAll("dates")];
   if(fields.length!==1)return null;
   const dt=/^(20\d{2})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)\/20\d{2}\d{4}T\d{6}$/.exec(fields[0]);
   if(!dt)return null;
-  return {title:url.searchParams.get("text")||"",dates:fields[0],location:url.searchParams.get("location")||"",
+  // A TicketWeb text value containing an unescaped ampersand can be split
+  // into empty-valued query keys. Preserve these as evidence, not inferred
+  // titles; parseDetail requires exact visible heading and full reconstructed
+  // title agreement before accepting this narrow serialization defect.
+  const standard=new Set(["action","text","dates","location","ctz","details","sprop","trp"]);
+  const extra=[...url.searchParams].filter(([key])=>!standard.has(key));
+  const titleFragments=extra.length&&extra.every(([key,value])=>key.trim()&&!value)?extra.map(([key])=>key):[];
+  return {title:url.searchParams.get("text")||"",titleFragments,dates:fields[0],location:url.searchParams.get("location")||"",
     year:+dt[1],month:+dt[2],day:+dt[3],clock:dt[4]+":"+dt[5],second:+dt[6]};
  }catch{return null;}
+}
+function detailHeadings(html){
+ const h=String(html||"").replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi," ").replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi," ");
+ return [...new Set([
+  ...[...h.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)].map(x=>textOf(x[1])),
+  ...[...h.matchAll(/<div\s+class=["']tw-name event-title["'][^>]*>([\s\S]*?)<\/div>/gi)].map(x=>textOf(x[1]))
+ ].filter(Boolean))];
+}
+function serializedTitleAgrees(link,title,headings){
+ if(normal(link.title)===normal(title)&&!link.titleFragments.length)return true;
+ const full=normal(title),first=normal(title.split("&")[0]);
+ return title.includes("&")&&link.titleFragments.length>0&&normal(link.title)===first&&first.length>=4&&
+  normal([link.title,...link.titleFragments].join("&"))===full&&headings.some(h=>normal(h)===full);
 }
 function parseDetail(html,row){
  if(row.hold||row.skip)return row;
  const title=row.title,url=row.fullUrl;
+ const headings=detailHeadings(html);
  const link=calendarLink(html);
- if(!link)return {hold:"Original event detail lacks unambiguous full-year Google Calendar date",title,url};
+ const hold=(reason,dateEvidence=null)=>({hold:reason,title,url,venue:"The Showdown",
+  ...(dateEvidence?{date:dateEvidence,dateEvidence:"Original calendar date, weekday and room agree; event detail still unresolved"}:{})});
+ if(!link)return hold("Original event detail lacks unambiguous full-year Google Calendar date");
  const w=new Date(Date.UTC(link.year,link.month-1,link.day));
  if(w.getUTCFullYear()!==link.year||w.getUTCMonth()!==link.month-1||w.getUTCDate()!==link.day)
-  return {hold:"Invalid Showdown event date",title,url};
+  return hold("Invalid Showdown event date");
  const weekday=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][w.getUTCDay()];
- if(row.month!==link.month||row.day!==link.day||row.weekDay!==weekday||row.showClock!==link.clock||link.second!==0)
-  return {hold:"Original Showdown calendar listing and event-specific full-year date/time disagree",title,url};
- if(normal(link.title)!==normal(title))return {hold:"Original Showdown calendar title conflicts with event-specific detail",title,url};
- if(!/1195\s+SE\s+Powell\s+Blvd/i.test(link.location)||!/Portland/i.test(link.location)||!/\bOR\b/.test(link.location))
-  return {hold:"Google Calendar event location is not verified 1195 SE Powell Portland",title,url};
+ const dateAgrees=row.month===link.month&&row.day===link.day&&row.weekDay===weekday;
+ const locationAgrees=/1195\s+SE\s+Powell\s+Blvd/i.test(link.location)&&/Portland/i.test(link.location)&&/\bOR\b/.test(link.location);
+ const reviewDate=dateAgrees&&locationAgrees?w.toISOString().slice(0,10):null;
+ if(!dateAgrees||row.showClock!==link.clock||link.second!==0)
+  return hold("Original Showdown calendar listing and event-specific full-year date/time disagree",reviewDate);
+ if(!serializedTitleAgrees(link,title,headings))return hold("Original Showdown calendar title conflicts with event-specific detail",reviewDate);
+ if(!locationAgrees)return hold("Google Calendar event location is not verified 1195 SE Powell Portland");
  const date=wallToPacific(link.year,link.month,link.day,row.showClock);
- if(!date)return {hold:"Showdown full-year local show time invalid or ambiguous",title,url};
+ if(!date)return hold("Showdown full-year local show time invalid or ambiguous",reviewDate);
  if(row.doorClock){
   const doors=wallToPacific(link.year,link.month,link.day,row.doorClock);
-  if(!doors||Date.parse(doors)>Date.parse(date))return {hold:"Published Showdown doors are later than show time",title,url};
+  if(!doors||Date.parse(doors)>Date.parse(date))return hold("Published Showdown doors are later than show time",reviewDate);
  }
- const h=String(html||"").replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi," ").replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi," ");
- const headline=textOf(h.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]||"");
- if(/\b(?:cancelled|canceled|postponed|rescheduled|moved to)\b/i.test(headline))
-  return {hold:"Showdown detail announces schedule change",title,url};
+ if(headings.some(h=>/\b(?:cancelled|canceled|postponed|rescheduled|moved to)\b/i.test(h)))
+  return hold("Showdown detail announces schedule change",reviewDate);
  return {title,fullUrl:url,startDate:date,venue:"The Showdown",sourceVerifiedMusic:false,
    timeEvidence:"Original Showdown listing explicitly says Show "+row.showClock+" (Doors "+(row.doorClock||"not listed")+"); original event-specific Google Calendar confirms "+link.year+" date and time.",
    description:row.description,...(row.artwork?{artwork:row.artwork}:{})};
