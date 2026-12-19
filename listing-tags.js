@@ -2,6 +2,286 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-turn-turn-turn-2026-12-18-5216d777247b": {
+    "title": "Icecaps + Afraid Of Women + All This At Hometown Prices + Billy Cracraft",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-18",
+    "eventUrl": "https://app.opendate.io/e/icecaps-afraid-of-women-all-this-at-hometown-prices-billy-cracraft-december-18-2026-820218",
+    "styles": [
+      "Indie & alternative"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.eventbrite.com/e/icecaps-with-as-above-and-sparkler-glia-tickets-2000310495539",
+    "basis": "An original October concert organizer identifies the Portland Icecaps as indie shoegaze; their Portland Bandcamp recording confirms a performing band. The exact Dec 18 Turn bill names Icecaps; supporting acts remain unreviewed."
+  },
+  "auto-aladdin-theater-2026-12-18-4f1bfc9c84eb": {
+    "title": "TATAS for TOYS",
+    "venue": "Aladdin Theater",
+    "date": "2026-12-18",
+    "eventUrl": "https://www.etix.com/ticket/p/75662674/tatas-for-toys-portland-aladdin-theater",
+    "styles": [],
+    "types": [
+      "Benefits",
+      "Drag & burlesque",
+      "Comedy"
+    ],
+    "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026",
+    "basis": "The Dec 2026 organizer interview describes the fundraiser's variety show including burlesque and comedy. The official Aladdin listing and official after-party host confirm the Dec 18 event and children's hospital beneficiary (https://www.luckydevillounge.com/single-post/tatas-for-toys-official-after-party-at-lucky-devil-lounge)."
+  },
+  "auto-turn-turn-turn-2026-12-19-ed5bbdbcd0f6": {
+    "title": "Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-19",
+    "eventUrl": "https://app.opendate.io/e/buddy-wynkoop-the-neon-prairie-dogs-black-shelton-december-19-2026-814224",
+    "styles": [
+      "Punk",
+      "Country"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://buddywynkoop.bandcamp.com/",
+    "basis": "Buddy Wynkoop's own artist profile identifies Portland art punk; the Midnight Society's original concert copy identifies Neon Prairie Dogs as cosmic country (https://themidnightsocietypdx.net/the-sx/the-neon-with-prairie-dogs-oopsy-dazey-quality-thief). Exact Dec 19 Turn bill lists both; Black Shelton remains unreviewed."
+  },
+  "auto-dantes-2026-12-19-074d3b8d9ed5": {
+    "title": "Magenta Wave with Marble",
+    "venue": "Dante's",
+    "date": "2026-12-19",
+    "eventUrl": "https://www.danteslive.com/tm-event/magenta-wave-with-guests/",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://linktr.ee/marbleband",
+    "basis": "Marble's official artist link page identifies Seattle/Portland shoegaze and confirms support on the Magenta Wave tour. Dante's exact Dec 19 listing now names both; Magenta Wave's own channel identifies Seattle rock. No other performers inferred."
+  },
+  "auto-atlantis-lounge-2026-12-20-48166ba42bb8": {
+    "title": "The Occidental Tourists",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-20",
+    "eventUrl": "https://mississippipizza.com/event/the-occidental-tourists-2/",
+    "styles": [
+      "Global & traditional"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/the-occidental-tourists-2/",
+    "basis": "Original Atlantis venue page explicitly describes live Arabic, Turkish, Armenian, Persian and Kurdish music by the named group."
+  },
+  "auto-turn-turn-turn-2026-12-20-c91700a3d805": {
+    "title": "Junkface + Happy Sad Face (LA) + Sweet Treats",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-20",
+    "eventUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://first-avenue.com/performer/happy-sad-face/",
+    "basis": "First Avenue's artist bio identifies the touring California act Happy Sad Face as psychedelic pop; its Los Angeles Bandcamp identifies the same location used by the exact Turn bill. Other acts remain unreviewed."
+  },
+  "auto-alberta-street-pub-2026-12-23-ce40741db366": {
+    "title": "PDX SMOKE Wednesday Night Cigar Social",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-23",
+    "eventUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-t7sxx",
+    "styles": [],
+    "types": [
+      "DJ sets",
+      "Live music"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-t7sxx",
+    "basis": "The venue's event-specific description names a rotating roster of DJs and musicians for the weekly cigar social; genres and artists for this date are unspecified."
+  },
+  "auto-the-off-beat-2026-12-23-60192b76e1b8": {
+    "title": "12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr",
+    "venue": "The Off Beat",
+    "date": "2026-12-23",
+    "eventUrl": "https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630",
+    "styles": [
+      "Hip-hop & rap"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://kingedo.bandcamp.com/",
+    "basis": "Portland King E.D.O's own Bandcamp describes hip hop, trap, boom bap and experimental hip hop. The original Off Beat bill includes King E.D.O; the remaining roster and individual genres are unreviewed."
+  },
+  "auto-atlantis-lounge-2026-12-23-43af7e692119": {
+    "title": "Ménage Àh Twats",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-23",
+    "eventUrl": "https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/",
+    "styles": [],
+    "types": [
+      "Comedy",
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/",
+    "basis": "Original venue description identifies a Portland musical comedy trio performing harmonies and comedic lyrics. No musical genre asserted."
+  },
+  "auto-coffin-club-2026-12-23-369e4655b1a5": {
+    "title": "NIGHT CREATURES",
+    "venue": "The Coffin Club",
+    "date": "2026-12-23",
+    "eventUrl": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM",
+      "Post-punk"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
+    "basis": "Original event-specific VenuePilot description names DJ SHDWLF and a guest DJ with goth, industrial, darkwave, deathrock, post-punk and EBM. Only described genres are included."
+  },
+  "auto-coffin-club-2026-12-25-ee0abcdfcf34": {
+    "title": "GOTHMAS",
+    "venue": "The Coffin Club",
+    "date": "2026-12-25",
+    "eventUrl": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
+    "basis": "Original event-specific VenuePilot description names DJ Sinead and darkwave, goth and industrial music on the dancefloor."
+  },
+  "auto-coffin-club-2026-12-27-164d098fcf1e": {
+    "title": "Genesis",
+    "venue": "The Coffin Club",
+    "date": "2026-12-27",
+    "eventUrl": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+    "styles": [],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+    "basis": "Original event-specific VenuePilot description names DJ Dark Duchess and a guest DJ playing new dark dance releases; the specific genres are not published."
+  },
+  "auto-coffin-club-2026-12-30-a3aae1c23784": {
+    "title": "Return to the Coffin - Batcave Edition",
+    "venue": "The Coffin Club",
+    "date": "2026-12-30",
+    "eventUrl": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+    "styles": [
+      "Goth & darkwave",
+      "Post-punk"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+    "basis": "Original event-specific VenuePilot description specifies DJ AGITIATOR's Batcave special with traditional goth rock, classic darkwave and post-punk."
+  },
+  "auto-atlantis-lounge-2026-12-30-f919254d2e21": {
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-30",
+    "eventUrl": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-3/",
+    "styles": [],
+    "types": [
+      "Trivia & games"
+    ],
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-3/",
+    "basis": "Original venue describes the weekly pub quiz and trivia night."
+  },
+  "auto-atlantis-lounge-2026-12-31-b9202c592a02": {
+    "title": "The Mantis",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-31",
+    "eventUrl": "https://mississippipizza.com/event/the-mantis/",
+    "styles": [],
+    "types": [
+      "Open mics"
+    ],
+    "url": "https://mississippipizza.com/event/the-mantis/",
+    "basis": "Original venue describes an open-mic-style storytelling gathering. No music implied."
+  },
+  "auto-alberta-street-pub-2026-12-31-0a89152e8ada": {
+    "title": "SUITS, SIPS & SLOW JAMS",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+    "styles": [],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+    "basis": "Original venue event-specific description specifies a soundtrack by DJ O.G.ONE; exact music genres are not independently verified."
+  },
+  "auto-atlantis-lounge-2027-01-02-58997c2b61bd": {
+    "title": "Uncanny Valley Girls",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-02",
+    "eventUrl": "https://mississippipizza.com/event/uncanny-valley-girls/",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
+    "basis": "Original venue description introduces the Portland rock and roll band Uncanny Valley Girls and its members."
+  },
+  "auto-atlantis-lounge-2027-01-03-05f827ccf03c": {
+    "title": "FREE! Acoustic Song Sharing Circle",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-03",
+    "eventUrl": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
+    "styles": [],
+    "types": [
+      "Acoustic sets"
+    ],
+    "url": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
+    "basis": "Original venue describes an acoustic round-robin song and tune session open to musicians and singers, not a genre-specific concert."
+  },
+  "auto-atlantis-lounge-2027-01-03-87e3a887bda3": {
+    "title": "FREE! Nerd Night",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-03",
+    "eventUrl": "https://mississippipizza.com/event/free-nerd-night-2/",
+    "styles": [],
+    "types": [
+      "Talks & tours"
+    ],
+    "url": "https://mississippipizza.com/event/free-nerd-night-2/",
+    "basis": "Original venue describes Nerd Nite as a series of educational presentations across disciplines."
+  },
+  "auto-coffin-club-2027-01-03-3e69a521541d": {
+    "title": "Church of Sound",
+    "venue": "The Coffin Club",
+    "date": "2027-01-03",
+    "eventUrl": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
+    "styles": [
+      "Pop",
+      "Industrial & EBM",
+      "Electronic & dance",
+      "Indie & alternative"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
+    "basis": "Original event-specific VenuePilot description names DJs Art Of Hot and Poncho and 1980s synth pop, new wave, industrial, electro and alternative music."
+  },
   "auto-holocene-2026-12-15-d32ebc8c623a": {
     "title": "Urban Futures Holiday Party hosted by Senator Khanh Pham & Friends",
     "venue": "Holocene",

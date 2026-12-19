@@ -6,6 +6,12 @@
   const formerFrost = "auto-wonder-ballroom-2026-12-06-8f2936b90f3e";
   const mel = "auto-jack-london-revue-2026-12-10-eac29624fe87";
   const yob = "auto-revolution-hall-2026-12-17-30c067f000a2";
+  const sagal = "auto-revolution-hall-2026-12-21-5527a62d0366";
+  const sagalUrl = "https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall";
+  const sagalOriginal = e => e.id === sagal && e.title === "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me" &&
+    e.venue === "Revolution Hall" && e.startsAt.slice(0,10) === "2026-12-21" && e.url === sagalUrl;
+  const sagalDestination = records => records.find(e => e.id !== sagal && e.title === "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me" &&
+    e.venue === "Revolution Hall" && e.startsAt.slice(0,10) === "2027-04-11" && e.url === sagalUrl);
   const wonderNotice = "https://wonderballroom.com/event/moved-to-roseland-theater-frost-children/wonder-ballroom/portland-oregon/";
   const notes = {
     "auto-high-water-2026-12-06-7f26094d8c9d": {
@@ -213,6 +219,23 @@
       sources:[...(e.sources || []),{name:"Revolution Hall — original calendar",url:"https://www.revolutionhall.com/",kind:"organizer",checkedAt}]};
   }
   function statusNote(e) {
+    // The venue displays both a December reschedule notice and a separate April
+    // listing whose ticket ID matches the approved December occurrence.
+    if(sagalOriginal(e) && (e.sourceCheckedAt||"") <= "2026-12-18") {
+      return {...e,startsAt:"2027-04-11T20:00:00-07:00",doorsAt:"2027-04-11T19:00:00-07:00",endsAt:null,startTimeKind:"show",
+        statusReview:"Rescheduled from December 21 — Revolution Hall confirms April 11, 2027. Doors 7 PM; show 8 PM.",
+        sourceCheckedAt:"2026-12-18",verificationMethod:"Original Revolution Hall calendar announces the reschedule and matches the original ticket ID to the April show.",
+        sources:[...(e.sources||[]),{kind:"organizer",name:"Revolution Hall — dated reschedule notice and April listing",url:"https://www.revolutionhall.com/",checkedAt:"2026-12-18"}]};
+    }
+    // The official calendar advertises a Christmas Eve closure, whereas the
+    // approved ticket occurrence has a different title. Do not claim the event
+    // itself was formally cancelled; make the conflicting information visible.
+    if(e.id === "auto-coffin-club-2026-12-24-92e744026f44" && e.title === "The Night Before" &&
+       e.venue === "The Coffin Club" && e.startsAt.slice(0,10) === "2026-12-24" &&
+       e.url === "https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9" && (e.sourceCheckedAt||"") <= "2026-12-18") {
+      return {...e,eventStatus:"unconfirmed",statusReview:"Status unconfirmed — Coffin Club's calendar lists a Christmas Eve closure. Verify with the venue before making plans.",
+        sources:[...(e.sources||[]),{kind:"organizer",name:"Coffin Club calendar — conflicting holiday closure",url:"https://thecoffinclubpdx.com/",checkedAt:"2026-12-18"}]};
+    }
     if(e.id==="auto-holocene-2026-12-10-fe011809e484" && e.title==="daine – w/ Eilish Constance – All Ages" && e.venue==="Holocene" && e.startsAt.slice(0,10)==="2026-12-10" && e.url==="https://www.holocene.org/event/daine-w-eilish-constance-all-ages/holocene/portland/") {
       const source="https://www.holocene.org/events/2026-12-10-postponed-daine-w-eilish-constance";
       return {...e,eventStatus:"postponed",statusReview:"Postponed — Holocene confirms illness; new date not announced. Original tickets will be honored.",sources:[...(e.sources||[]),{kind:"organizer",url:source,title:"Official postponement notice",checkedAt:"2026-12-10"}]};
@@ -278,7 +301,8 @@
   }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
-    return records.filter(e => e.id !== formerFrost || !hasDestination).map(e => {
+    const sagalNew = sagalDestination(records);
+    return records.filter(e => (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
       if (!notes[e.id]) return e;
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
@@ -291,6 +315,7 @@
     });
   }
   function resolveId(id, records) {
+    if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
   const program = {prepare, resolveId, selectFeatured, weekBounds, venues};
