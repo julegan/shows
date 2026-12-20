@@ -607,17 +607,19 @@
   }
   function renderMusicLineup(dlg, e) {
     const slot = dlg.querySelector("[data-music-lineup]");
-    if (!e.musicLineup?.length || !program.selectFeatured(eligible).some(show => show.id === e.id)) return;
+    if (!e.musicLineup?.length) return;
+    const featured = program.selectFeatured(eligible).some(show => show.id === e.id);
+    const hasPlayer = e.musicLineup.some(act => program.playerType(act));
     const trackArtist = (name, act, extra = {}) => track(name, {
-      component: "featured_lineup", item_id: e.id, artist_id: act.artistId,
-      item_type: act.genre, provider: act.provider, featured: true, ...extra
+      component: featured ? "featured_lineup" : "artist_lineup", item_id: e.id, artist_id: act.artistId,
+      item_type: act.genre, provider: act.provider, featured, ...extra
     });
     slot.hidden = false;
     slot.innerHTML = `
       <h3 id="musicLineupHeading">Listen to the lineup</h3>
-      <p id="bandcampNotice">Loading a player connects to Bandcamp.</p>
+      ${hasPlayer ? '<p id="bandcampNotice">Loading a player connects to Bandcamp.</p>' : ""}
       <ul>${e.musicLineup.map((act, index) => {
-        const canPlay = act.provider === "bandcamp" && /^[0-9]+$/.test(act.albumId);
+        const canPlay = !!program.playerType(act);
         const mountId = "bandcampPlayer-" + index;
         const artistLinks = [{label: "Open on Bandcamp", url: act.url, destination: "bandcamp"},
           ...(act.links || []).map(link => ({...link, destination: "artist_site"}))];
@@ -651,7 +653,8 @@
         const player = document.createElement("iframe");
         player.title = "Bandcamp player for " + act.name + " — " + act.release;
         player.referrerPolicy = "no-referrer";
-        player.src = "https://bandcamp.com/EmbeddedPlayer/v=2/album=" + act.albumId +
+        const [recordingType, recordingId] = program.playerType(act);
+        player.src = "https://bandcamp.com/EmbeddedPlayer/v=2/" + recordingType + "=" + recordingId +
           "/size=large/tracklist=false/artwork=small/";
         player.addEventListener("error", () => {
           if (activePlayer?.player !== player) return;
