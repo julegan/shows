@@ -5738,7 +5738,7 @@
       {
         "name": "Kris Deelane",
         "artistId": "kris-deelane-pdx",
-        "status": "link-verified",
+        "status": "player-verified",
         "researchUrl": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2"
       },
       {
@@ -5864,7 +5864,7 @@
       {
         "name": "Mel Brown B3 Organ Group",
         "artistId": "mel-brown-b3-organ-group",
-        "status": "link-verified",
+        "status": "player-verified",
         "researchUrl": "https://louispain.com/the-mel-brown-b-3-organ-group"
       },
       {
@@ -5876,6 +5876,8 @@
         "name": "Renato Caranto",
         "artistId": "renato-caranto-pdx",
         "status": "link-verified",
+        "deferEmbedTo": "mel-brown-b3-organ-group",
+        "note": "Owner deferred the distinct individual recording on these group bills; retain the verified link.",
         "researchUrl": "https://www.renatocaranto.com/"
       },
       {
@@ -5888,6 +5890,8 @@
         "name": "Louis Pain",
         "artistId": "louis-pain-pdx",
         "status": "link-verified",
+        "deferEmbedTo": "mel-brown-b3-organ-group",
+        "note": "Owner deferred the distinct individual recording on these group bills; retain the verified link.",
         "researchUrl": "https://louispain.com/"
       }
     ]
@@ -5974,7 +5978,7 @@
       {
         "name": "Eric Stern",
         "artistId": "eric-stern-pdx",
-        "status": "link-verified",
+        "status": "player-verified",
         "researchUrl": "https://www.oregonmusicnews.com/eric-stern-jukebox8"
       },
       {
@@ -6318,19 +6322,21 @@
       {
         "name": "Tony Glausi",
         "artistId": "tony-glausi",
-        "status": "link-verified",
+        "status": "player-verified",
         "researchUrl": "https://www.tonyglausi.com/bio/"
       },
       {
         "name": "Domo Branch",
         "artistId": "domo-branch",
-        "status": "link-verified",
+        "status": "player-verified",
         "researchUrl": "https://www.domobranch.com/home-1"
       },
       {
         "name": "Randy Porter",
         "artistId": "randy-porter-pdx",
         "status": "link-verified",
+        "deferEmbedTo": "tony-glausi",
+        "note": "Owner deferred the distinct individual recording on these quartet bills; retain the verified link.",
         "researchUrl": "https://www.randyporter.com/"
       },
       {
@@ -6465,7 +6471,7 @@
       {
         "name": "Lucas Benoit",
         "artistId": "lucas-benoit",
-        "status": "link-verified",
+        "status": "player-verified",
         "researchUrl": "https://www.oregonmusicnews.com/lucas-benoit-video"
       }
     ]

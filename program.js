@@ -105,6 +105,56 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // December 20 P0: five owner-supplied official Share/Embed codes;
+  // Kris Deelane's independently verified published album reference.
+  "kris-deelane-pdx": {
+    "name": "Kris Deelane",
+    "release": "Kris Deelane Sampler",
+    "albumId": "4238156312",
+    "checkedAt": "2026-12-20",
+    "url": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2",
+    "evidenceUrl": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2"
+  },
+  "mel-brown-b3-organ-group": {
+    "name": "Mel Brown B3 Organ Group",
+    "release": "Live at the Britt Festival",
+    "albumId": "3909138994",
+    "checkedAt": "2026-12-20",
+    "url": "https://kinglouiepain.bandcamp.com/album/live-at-the-britt-festival",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3909138994/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "eric-stern-pdx": {
+    "name": "Eric Stern",
+    "release": "Ashes of Rembetiko",
+    "albumId": "3826971313",
+    "checkedAt": "2026-12-20",
+    "url": "https://ericsternmusic.bandcamp.com/album/ashes-of-rembetiko",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3826971313/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "domo-branch": {
+    "name": "Domo Branch",
+    "release": "We Are Made",
+    "albumId": "785377462",
+    "checkedAt": "2026-12-20",
+    "url": "https://domobranch.bandcamp.com/album/we-are-made",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=785377462/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "tony-glausi": {
+    "name": "Tony Glausi",
+    "release": "When It All Comes Crashing Down",
+    "albumId": "3001841172",
+    "checkedAt": "2026-12-20",
+    "url": "https://tonyglausi.bandcamp.com/album/when-it-all-comes-crashing-down",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3001841172/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "lucas-benoit": {
+    "name": "Lucas Benoit",
+    "release": "Lucas Benoit",
+    "albumId": "3719738612",
+    "checkedAt": "2026-12-20",
+    "url": "https://lucasbenoit.bandcamp.com/album/lucas-benoit",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3719738612/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
   "arietta-ward-pdx": {
     "name": "Arietta Ward",
     "release": "Arietta",

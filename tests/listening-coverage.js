@@ -291,8 +291,8 @@ for(const e of p0Audit.events.filter(e=>e.title.startsWith("Stumptown Soul"))) a
 for(const e of p0Audit.events.filter(e=>e.title.startsWith("Tony Glausi Quartet"))) assert.equal(e.acts.length,4);
 assert.deepEqual(p0Audit.events.find(e=>e.title==="The Shivas").playable.map(a=>a.name),["The Shivas","Bijoux Cone"]);
 assert.equal(p0Audit.events.find(e=>e.title.includes("Sam Harris Band")).playable[0].name,"Ben Woodman");
-assert.equal(p0Audit.events.find(e=>e.title.includes("Occidental Tourists")).linkOnly[0].name,"Eric Stern");
-assert.equal(p0Audit.events.find(e=>e.title.includes("Open Mic with Lucas Benoit")).linkOnly[0].name,"Lucas Benoit");
+assert.equal(p0Audit.events.find(e=>e.title.includes("Occidental Tourists")).playable[0].name,"Eric Stern");
+assert.equal(p0Audit.events.find(e=>e.title.includes("Open Mic with Lucas Benoit")).playable[0].name,"Lucas Benoit");
 assert(!p0Audit.events.some(e=>e.acts.some(a=>a.status==="player-or-link-missing")));
 assert.match(report(p0Audit),/Junkface: player/);
 assert.match(report(p0Audit),/Arietta Ward: player/);
@@ -313,3 +313,110 @@ for (const [prefix,artistId,albumId,url] of [
 // PJCE is a shared label: the label root alone must not identify Dan Balmer.
 assert(!program.prepare([make("dan-label-only",{sourcePerformers:[{name:"Dan Balmer",urls:["https://pjce.bandcamp.com/"]}]} )])[0].musicLineup?.some(a=>a.artistId==="dan-balmer-pdx"));
 assert.match(report(p0Audit),/DJ Owen: identity-hold/);
+
+// December 20 owner punch-list: each distinct artist has its own verified recording.
+const priorityEmbeds = [
+  [
+    "Stumptown Soul",
+    "kris-deelane-pdx",
+    "Kris Deelane",
+    "Kris Deelane Sampler",
+    "4238156312",
+    "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2",
+    2
+  ],
+  [
+    "Mel Brown B3 Organ Group",
+    "mel-brown-b3-organ-group",
+    "Mel Brown B3 Organ Group",
+    "Live at the Britt Festival",
+    "3909138994",
+    "https://kinglouiepain.bandcamp.com/album/live-at-the-britt-festival",
+    2
+  ],
+  [
+    "The Occidental Tourists",
+    "eric-stern-pdx",
+    "Eric Stern",
+    "Ashes of Rembetiko",
+    "3826971313",
+    "https://ericsternmusic.bandcamp.com/album/ashes-of-rembetiko",
+    1
+  ],
+  [
+    "Tony Glausi Quartet",
+    "domo-branch",
+    "Domo Branch",
+    "We Are Made",
+    "785377462",
+    "https://domobranch.bandcamp.com/album/we-are-made",
+    2
+  ],
+  [
+    "Tony Glausi Quartet",
+    "tony-glausi",
+    "Tony Glausi",
+    "When It All Comes Crashing Down",
+    "3001841172",
+    "https://tonyglausi.bandcamp.com/album/when-it-all-comes-crashing-down",
+    2
+  ],
+  [
+    "Open Mic with Lucas Benoit",
+    "lucas-benoit",
+    "Lucas Benoit",
+    "Lucas Benoit",
+    "3719738612",
+    "https://lucasbenoit.bandcamp.com/album/lucas-benoit",
+    1
+  ]
+];
+
+const p0Prepared=program.prepare(p0Fixtures);
+for (const [prefix,id,name,release,album,url,count] of priorityEmbeds) {
+  const shows=p0Prepared.filter(e=>e.title.startsWith(prefix));
+  assert.equal(shows.length,count,prefix);
+  for(const e of shows) {
+    const act=e.musicLineup.find(a=>a.artistId===id);
+    assert(act,id);
+    assert.equal(act.name,name);
+    assert.equal(act.release,release);
+    assert.equal(act.url,url);
+    assert.deepEqual(program.playerType(act),["album",album]);
+    assert.equal(act.checkedAt,"2026-12-20");
+    if(id!=="kris-deelane-pdx") assert(act.evidenceUrl.startsWith("https://bandcamp.com/EmbeddedPlayer/album="+album+"/"));
+  }
+  const future=make(id+"-exact-release",{title:name,sourcePerformers:[{name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup.find(a=>a.artistId===id)),["album",album]);
+  assert(!program.prepare([make(id+"-name-only",{title:name,sourcePerformers:[{name,urls:[]} ]})])[0].musicLineup?.some(a=>a.artistId===id));
+  assert.match(report(p0Audit),new RegExp(name+"(?:: player)"));
+}
+// Shared King Louie catalog is not interchangeable artist identity evidence.
+const groupRoot=make("group-root-only",{title:"Mel Brown B3 Organ Group",sourcePerformers:[{name:"Mel Brown B3 Organ Group",urls:["https://kinglouiepain.bandcamp.com/"]}]});
+assert(!program.prepare([groupRoot])[0].musicLineup?.some(a=>program.playerType(a)));
+const louis=make("louis-solo",{title:"Louis Pain",sourcePerformers:[{name:"Louis Pain",urls:["https://kinglouiepain.bandcamp.com/album/its-about-time"]}]});
+assert.equal(program.playerType(program.prepare([louis])[0].musicLineup[0]),null);
+assert.equal(coverage([louis],"2026-12-20").events[0].acts.find(a=>a.name==="Louis Pain").status,"embed-needed");
+for(const [prefix,ids] of [
+  ["Mel Brown B3 Organ Group",["louis-pain-pdx","renato-caranto-pdx"]],
+  ["Tony Glausi Quartet",["randy-porter-pdx"]]
+]) {
+  for(const e of p0Audit.events.filter(e=>e.title.startsWith(prefix))) {
+    assert.deepEqual(e.deferredEmbeds.map(a=>a.artistId).sort(),ids.sort());
+    for(const id of ids) {
+      assert.equal(e.acts.find(a=>a.artistId===id).status,"embed-deferred");
+      assert(!e.playable.some(a=>a.artistId===id));
+      assert(e.linkOnly.some(a=>a.artistId===id));
+    }
+  }
+}
+assert.equal(p0Audit.windows.P0.deferredEmbedArtistOccurrences,6);
+assert.equal(p0Audit.windows.P0.actionableEmbedArtistOccurrences,0);
+assert.equal(p0Audit.windows.P0.linkOnlyArtistOccurrences,6);
+// A link-only leader cannot satisfy the occurrence-specific deferral.
+const quartet=p0Fixtures.find(e=>e.title.startsWith("Tony Glausi Quartet"));
+const withoutLeaderPlayer=coverage([{...quartet,musicLineup:[{artistId:"tony-glausi",name:"Tony Glausi",provider:"bandcamp",url:"https://tonyglausi.bandcamp.com/album/when-it-all-comes-crashing-down"}]}],"2026-12-20").events[0];
+assert.equal(withoutLeaderPlayer.acts.find(a=>a.artistId==="randy-porter-pdx").status,"embed-needed");
+assert.equal(withoutLeaderPlayer.deferredEmbeds.length,0);
+assert(!p0Audit.p0Resolved); // Other incomplete rosters and identity holds remain.
+assert.match(report(p0Audit),/deferred individual recordings/);
