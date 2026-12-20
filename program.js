@@ -257,6 +257,21 @@
       name: "Blitzen Trapper", genre: "Indie & alternative", release: "American Goldwing", albumId: "1258203395", checkedAt: "2026-12-20",
       url: "https://blitzentrapper.bandcamp.com/album/american-goldwing",
       evidenceUrl: "https://bandcampblog.wordpress.com/2019/05/15/big-ups-shovels-and-rope/"
+    },
+    "stainless-pdx": {
+      name: "Stainless", genre: "Metal", release: "Lady Of Lust & Steel", albumId: "1976320243", checkedAt: "2026-12-20",
+      url: "https://stainlesspdx.bandcamp.com/album/lady-of-lust-steel",
+      evidenceUrl: "https://doomcharts.com/2026/04/17/doom-charts-peroration-march-2026/"
+    },
+    "kumo-99": {
+      name: "KUMO 99", genre: "Electronic & dance", release: "PULL!", albumId: "4265290945", checkedAt: "2026-12-20",
+      url: "https://kumo99.bandcamp.com/album/pull",
+      evidenceUrl: "https://www.gatekeepmusic.com/p/review-kumo-99-pull"
+    },
+    "earth-tongue": {
+      name: "Earth Tongue", genre: "Rock", release: "Great Haunting", albumId: "657407619", checkedAt: "2026-12-20",
+      url: "https://earthtongue.bandcamp.com/album/great-haunting",
+      evidenceUrl: "https://theobelisk.net/obelisk/2025/09/05/earth-tongue-us-tour/"
     }
   };
   function musicLineup(...artistIds) {

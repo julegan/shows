@@ -3168,7 +3168,11 @@
       "Noise & experimental"
     ],
     "url": "https://kumo99.bandcamp.com/album/kumo-99",
-    "basis": "Artist's album tags include electronic, experimental, jungle and techno."
+    "basis": "Artist's album tags include electronic, experimental, jungle and techno.",
+    "identityUrls": [
+      "https://kumo99.bandcamp.com/album/pull",
+      "https://kumo99.bandcamp.com/"
+    ]
   },
   "gotts-street-park": {
     "name": "Gotts Street Park",
@@ -3264,7 +3268,11 @@
       "Rock"
     ],
     "url": "https://earthtongue.bandcamp.com/music",
-    "basis": "Artist profile identifies the New Zealand duo's heavy psychedelic rock."
+    "basis": "Artist profile identifies the New Zealand duo's heavy psychedelic rock.",
+    "identityUrls": [
+      "https://earthtongue.bandcamp.com/album/great-haunting",
+      "https://earthtongue.bandcamp.com/"
+    ]
   },
   "blitzen-trapper": {
     "name": "Blitzen Trapper",

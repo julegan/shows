@@ -70,4 +70,29 @@ assert.deepEqual(program.playerType(reviewed[1].musicLineup[0]),["album","100344
 assert.equal(reviewed[1].musicLineup[0].artistId,"sonnam-pdx");
 assert(!reviewed[2].musicLineup?.length);
 
+const addedProfiles = [
+  {
+    "id": "stainless-pdx",
+    "name": "Stainless",
+    "albumId": "1976320243",
+    "profile": "https://stainlesspdx.bandcamp.com/"
+  },
+  {
+    "id": "kumo-99",
+    "name": "KUMO 99",
+    "albumId": "4265290945",
+    "profile": "https://kumo99.bandcamp.com/"
+  },
+  {
+    "id": "earth-tongue",
+    "name": "Earth Tongue",
+    "albumId": "657407619",
+    "profile": "https://earthtongue.bandcamp.com/"
+  }
+];
+for (const {id,name,albumId,profile} of addedProfiles) {
+  const occurrence=make(id+"-profile",{title:name,sourcePerformers:[{name,urls:[profile]}]});
+  assert.deepEqual(program.playerType(program.prepare([occurrence])[0].musicLineup[0]),["album",albumId]);
+}
+
 console.log("PASS — calendar-wide albums/tracks, original performer evidence, reuse across dates, ambiguity holds, and date-first coverage");
