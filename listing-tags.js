@@ -2528,10 +2528,11 @@
   "louis-pain-pdx": {
     "name": "Louis Pain",
     "styles": [],
-    "url": "https://kinglouiepain.bandcamp.com/",
+    "url": "https://kinglouiepain.bandcamp.com/album/its-about-time",
     "checkedAt": "2026-12-20",
-    "basis": "Louis Pain official artist site links to his own catalog. Group release is separately bound.",
-    "evidenceUrl": "https://louispain.com/"
+    "basis": "King Louie Organ Trio release is led by Louis Pain, as confirmed by his label and release credits. The Mel Brown group release is separately bound. The artist-owned catalog is a reviewed alias.",
+    "evidenceUrl": "https://louispain.com/about",
+    "identityUrls": ["https://kinglouiepain.bandcamp.com/"]
   },
   "tony-glausi": {
     "name": "Tony Glausi",
@@ -5726,8 +5727,8 @@
       {
         "name": "Arietta Ward",
         "artistId": "arietta-ward-pdx",
-        "status": "link-verified",
-        "researchUrl": "https://www.mzettasworld.com/"
+        "status": "player-verified",
+        "researchUrl": "https://www.orartswatch.org/one-space-cannot-foster-this-community-december-jazz-with-mel-brown-christopher-brown-arietta-ward-noah-simpson-domo-branch-and-more/"
       },
       {
         "name": "Dan Berkery",
@@ -5880,8 +5881,8 @@
       {
         "name": "Dan Balmer",
         "artistId": "dan-balmer-pdx",
-        "status": "link-verified",
-        "researchUrl": "https://pjce.org/album/dan-balmer-when-the-night/"
+        "status": "player-verified",
+        "researchUrl": "https://www.orartswatch.org/one-space-cannot-foster-this-community-december-jazz-with-mel-brown-christopher-brown-arietta-ward-noah-simpson-domo-branch-and-more/"
       },
       {
         "name": "Louis Pain",

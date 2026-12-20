@@ -105,6 +105,22 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "arietta-ward-pdx": {
+    "name": "Arietta Ward",
+    "release": "Arietta",
+    "albumId": "2601081214",
+    "checkedAt": "2026-12-20",
+    "url": "https://mzettasworld.bandcamp.com/album/arietta",
+    "evidenceUrl": "https://www.orartswatch.org/one-space-cannot-foster-this-community-december-jazz-with-mel-brown-christopher-brown-arietta-ward-noah-simpson-domo-branch-and-more/"
+  },
+  "dan-balmer-pdx": {
+    "name": "Dan Balmer",
+    "release": "When the Night",
+    "albumId": "200829456",
+    "checkedAt": "2026-12-20",
+    "url": "https://pjce.bandcamp.com/album/when-the-night",
+    "evidenceUrl": "https://www.orartswatch.org/one-space-cannot-foster-this-community-december-jazz-with-mel-brown-christopher-brown-arietta-ward-noah-simpson-domo-branch-and-more/"
+  },
   "junkface-pdx": {
     "name": "Junkface",
     "release": "Big A lil a",

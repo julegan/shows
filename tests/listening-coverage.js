@@ -295,5 +295,21 @@ assert.equal(p0Audit.events.find(e=>e.title.includes("Occidental Tourists")).lin
 assert.equal(p0Audit.events.find(e=>e.title.includes("Open Mic with Lucas Benoit")).linkOnly[0].name,"Lucas Benoit");
 assert(!p0Audit.events.some(e=>e.acts.some(a=>a.status==="player-or-link-missing")));
 assert.match(report(p0Audit),/Junkface: player/);
-assert.match(report(p0Audit),/Arietta Ward: embed-needed/);
+assert.match(report(p0Audit),/Arietta Ward: player/);
+assert.match(report(p0Audit),/Dan Balmer: player/);
+for (const [prefix,artistId,albumId,url] of [
+  ["Stumptown Soul","arietta-ward-pdx","2601081214","https://mzettasworld.bandcamp.com/album/arietta"],
+  ["Mel Brown B3 Organ Group","dan-balmer-pdx","200829456","https://pjce.bandcamp.com/album/when-the-night"]
+]) {
+  const sets=program.prepare(p0Fixtures).filter(e=>e.title.startsWith(prefix));
+  assert.equal(sets.length,2);
+  for(const e of sets) {
+    const act=e.musicLineup.find(a=>a.artistId===artistId);
+    assert.equal(act.url,url);
+    assert.deepEqual(program.playerType(act),["album",albumId]);
+    assert.match(act.evidenceUrl,/orartswatch\.org/);
+  }
+}
+// PJCE is a shared label: the label root alone must not identify Dan Balmer.
+assert(!program.prepare([make("dan-label-only",{sourcePerformers:[{name:"Dan Balmer",urls:["https://pjce.bandcamp.com/"]}]} )])[0].musicLineup?.some(a=>a.artistId==="dan-balmer-pdx"));
 assert.match(report(p0Audit),/DJ Owen: identity-hold/);
