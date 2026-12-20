@@ -100,8 +100,9 @@
     add(candidates,5);
     return chosen;
   }
-  // These release references were checked on the artists' or labels' Bandcamp
-  // pages. The IDs come from Bandcamp's published player URLs.
+  // Release IDs come from Bandcamp's published players, including artist/label
+  // pages and documented public editorial embeds with the matching Bandcamp
+  // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
     "spirit-possession": {
@@ -161,6 +162,101 @@
       name: "Wayfarer", genre: "Metal", release: "American Gothic", albumId: "4154533619", checkedAt: "2026-12-14",
       url: "https://wayfarercolorado.bandcamp.com/album/american-gothic",
       links: [{label: "Label profile", url: "https://profoundlorerecords.com/wayfarer-complete-work-on-new-album-american-gothic/"}]
+    },
+    "the-shivas-portland": {
+      name: "The Shivas", genre: "Rock", release: "Dark Thoughts", albumId: "1569274477", checkedAt: "2026-12-20",
+      url: "https://theshivas.bandcamp.com/album/dark-thoughts",
+      evidenceUrl: "https://bandcampblog.wordpress.com/2019/10/29/the-shivas-dark-thoughts-review/"
+    },
+    "patterson-hood": {
+      name: "Patterson Hood", genre: "Singer-songwriter", release: "Exploding Trees & Airplane Screams", albumId: "2020111920", checkedAt: "2026-12-20",
+      url: "https://pattersonhood.bandcamp.com/album/exploding-trees-airplane-screams",
+      evidenceUrl: "https://addtowantlist.com/index.php/2025/02/25/new-album-patterson-hood-exploding-trees-airplane-screams/"
+    },
+    "early-moods": {
+      name: "Early Moods", genre: "Metal", release: "A Sinners Past", albumId: "1286545075", checkedAt: "2026-12-20",
+      url: "https://earlymoods.bandcamp.com/album/a-sinners-past",
+      evidenceUrl: "https://metalbite.com/album/58345/early-moods-a-sinners-past"
+    },
+    "hog-pdx": {
+      name: "HÖG", genre: "Metal", release: "BLACKHOLE", albumId: "3478427830", checkedAt: "2026-12-20",
+      url: "https://hogpdx.bandcamp.com/album/blackhole",
+      evidenceUrl: "https://thesleepingshaman.com/reviews/hog-blackhole/"
+    },
+    "marcia-bassett": {
+      name: "Marcia Bassett", genre: "Noise & experimental", release: "Endless Parabolas (with Bob Bellerue)", albumId: "3885736339", checkedAt: "2026-12-20",
+      url: "https://humanhoodrecordings.bandcamp.com/album/endless-parabolas",
+      evidenceUrl: "https://bandcampblog.wordpress.com/tag/marcia-bassett/"
+    },
+    "high-on-fire": {
+      name: "High on Fire", genre: "Metal", release: "Cometh The Storm", albumId: "3862597882", checkedAt: "2026-12-20",
+      url: "https://highonfire.bandcamp.com/album/cometh-the-storm",
+      evidenceUrl: "https://www.metalbite.com/album/58530/high-on-fire-cometh-the-storm"
+    },
+    "conjurer-uk": {
+      name: "Conjurer", genre: "Metal", release: "Unself", albumId: "3067457262", checkedAt: "2026-12-20",
+      url: "https://conjureruk.bandcamp.com/album/unself",
+      evidenceUrl: "https://www.angrymetalguy.com/conjurer-unself-review/"
+    },
+    "armed-for-apocalypse": {
+      name: "Armed for Apocalypse", genre: "Metal", release: "The Earth Is Breathing Beneath Me", albumId: "4155173602", checkedAt: "2026-12-20",
+      url: "https://armedforapocalypse.bandcamp.com/album/the-earth-is-breathing-beneath-me",
+      evidenceUrl: "https://www.angrymetalguy.com/armed-for-apocalypse-the-earth-is-breathing-beneath-me-review/"
+    },
+    "trha": {
+      name: "Trhä", genre: "Metal", release: "lhum jolhduc", albumId: "2526480653", checkedAt: "2026-12-20",
+      url: "https://trha.bandcamp.com/album/lhum-jolhduc",
+      evidenceUrl: "https://stereogum.com/2145932/the-month-in-metal-april-2021/columns/the-black-market"
+    },
+    "saidan": {
+      name: "Saidan", genre: "Metal", release: "Onryō II: Her Spirit Eternal", albumId: "721637722", checkedAt: "2026-12-20",
+      url: "https://saidan.bandcamp.com/album/onry-ii-her-spirit-eternal",
+      evidenceUrl: "https://metalbite.com/album/49232/saidan-onry%C5%8D-ii-her-spirit-eternal"
+    },
+    "barbelith-baltimore": {
+      name: "Barbelith", genre: "Metal", release: "BARBELITH / TRHÄ (split)", albumId: "1780428625", checkedAt: "2026-12-20",
+      url: "https://barbelith.bandcamp.com/album/barbelith-trh",
+      evidenceUrl: "https://www.nocleansinging.com/2026/03/01/shades-of-black-pure-wrath-barbelith-trha-haiduk-aedel-fetich/"
+    },
+    "sonnam-pdx": {
+      name: "Sonnam", genre: "Metal", release: "The Chains Will Break And I Will Overcome All Sorrows EP", albumId: "1003445088", checkedAt: "2026-12-20",
+      url: "https://sonnam.bandcamp.com/album/the-chains-will-break-and-i-will-overcome-all-sorrows-ep",
+      evidenceUrl: "https://www.maximumrocknroll.com/band/sonnam/"
+    },
+    "wolves-in-the-throne-room": {
+      name: "Wolves in the Throne Room", genre: "Metal", release: "Primordial Arcana (North America Edition)", albumId: "1297040587", checkedAt: "2026-12-20",
+      url: "https://wolvesinthethroneroom.bandcamp.com/album/primordial-arcana-north-america-edition",
+      evidenceUrl: "https://metalbite.com/album/42687/wolves-in-the-throne-room-primordial-arcana"
+    },
+    "beyond-creation": {
+      name: "Beyond Creation", genre: "Metal", release: "The Aura", albumId: "647770877", checkedAt: "2026-12-20",
+      url: "https://beyondcreation.bandcamp.com/album/the-aura",
+      evidenceUrl: "https://bandcamp.com/EmbeddedPlayer/album=647770877/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+    },
+    "deerhoof": {
+      name: "Deerhoof", genre: "Noise & experimental", release: "Noble and Godlike in Ruin", albumId: "344420549", checkedAt: "2026-12-20",
+      url: "https://deerhoof.bandcamp.com/album/noble-and-godlike-in-ruin",
+      evidenceUrl: "https://www.joyfulnoiserecordings.com/products/noble-and-godlike-in-ruin"
+    },
+    "cloud-nothings": {
+      name: "Cloud Nothings", genre: "Indie & alternative", release: "Life Without Sound", albumId: "980228688", checkedAt: "2026-12-20",
+      url: "https://cloudnothings.bandcamp.com/album/life-without-sound",
+      evidenceUrl: "https://bandcampblog.wordpress.com/2017/01/17/cloud-nothings-life-without-sound-review/"
+    },
+    "acephalix": {
+      name: "Acephalix", genre: "Metal", release: "Theothanatology", albumId: "3564066665", checkedAt: "2026-12-20",
+      url: "https://20buckspin.bandcamp.com/album/theothanatology",
+      evidenceUrl: "https://www.nocleansinging.com/2022/09/15/acephalix-theothanatology/"
+    },
+    "castrator": {
+      name: "Castrator", genre: "Metal", release: "Defiled In Oblivion", albumId: "2532437218", checkedAt: "2026-12-20",
+      url: "https://castrator.bandcamp.com/album/defiled-in-oblivion",
+      evidenceUrl: "https://metalbite.com/album/47922/castrator-defiled-in-oblivion"
+    },
+    "blitzen-trapper": {
+      name: "Blitzen Trapper", genre: "Indie & alternative", release: "American Goldwing", albumId: "1258203395", checkedAt: "2026-12-20",
+      url: "https://blitzentrapper.bandcamp.com/album/american-goldwing",
+      evidenceUrl: "https://bandcampblog.wordpress.com/2019/05/15/big-ups-shovels-and-rope/"
     }
   };
   function musicLineup(...artistIds) {

@@ -51,4 +51,23 @@ assert.equal(audit.totals.withBandcamp,5);
 assert.equal(audit.distinctPlayableArtists,2);
 assert.equal(audit.windows.P2.withPlayer,1);
 assert.match(report(audit),/No absence of Bandcamp/);
+
+// Backfill uses actual published player references and verified artist profile
+// links on future bills, not title/name-only guessing or new catalog requests.
+const shivas=make("shivas-repeat",{title:"The Shivas",sourcePerformers:[
+ {name:"The Shivas",urls:["https://theshivas.bandcamp.com/"]}
+]});
+const sonnam=make("sonnam-repeat",{title:"Sonnam",sourcePerformers:[
+ {name:"Sonnam",urls:["https://sonnam.bandcamp.com/"]}
+]});
+const falseShivas=make("shivas-mismatch",{title:"The Shivas",sourcePerformers:[
+ {name:"The Shivas",urls:["https://unrelated-shivas.bandcamp.com/"]}
+]});
+const reviewed=program.prepare([shivas,sonnam,falseShivas]);
+assert.deepEqual(program.playerType(reviewed[0].musicLineup[0]),["album","1569274477"]);
+assert.match(reviewed[0].musicLineup[0].evidenceUrl,/bandcampblog\.wordpress\.com/);
+assert.deepEqual(program.playerType(reviewed[1].musicLineup[0]),["album","1003445088"]);
+assert.equal(reviewed[1].musicLineup[0].artistId,"sonnam-pdx");
+assert(!reviewed[2].musicLineup?.length);
+
 console.log("PASS — calendar-wide albums/tracks, original performer evidence, reuse across dates, ambiguity holds, and date-first coverage");

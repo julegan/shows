@@ -2570,7 +2570,10 @@
       "Noise & experimental"
     ],
     "url": "https://issueprojectroom.org/video/marcia-bassett-bob-bellerue",
-    "basis": "Original performance presenter describes experimental musician and sound collage/improvisation; exact original approved occurrence names Marcia Bassett."
+    "basis": "Original performance presenter describes experimental musician and sound collage/improvisation; exact original approved occurrence names Marcia Bassett.",
+    "identityUrls": [
+      "https://humanhoodrecordings.bandcamp.com/album/endless-parabolas"
+    ]
   },
   "jenny-dont-spurs": {
     "name": "Jenny Don't and the Spurs",
@@ -2655,7 +2658,11 @@
       "Indie & alternative"
     ],
     "url": "https://theshivas.bandcamp.com/album/cant-stop-coming-around",
-    "basis": "Artist release tags garage rock and indie; venue confirms bill."
+    "basis": "Artist release tags garage rock and indie; venue confirms bill.",
+    "identityUrls": [
+      "https://theshivas.bandcamp.com/album/dark-thoughts",
+      "https://theshivas.bandcamp.com/"
+    ]
   },
   "patterson-hood": {
     "name": "Patterson Hood",
@@ -2663,7 +2670,11 @@
       "Singer-songwriter"
     ],
     "url": "https://pattersonhood.com/press-kit/",
-    "basis": "Artist press kit identifies singer-songwriter; original venue ticket identifies performer."
+    "basis": "Artist press kit identifies singer-songwriter; original venue ticket identifies performer.",
+    "identityUrls": [
+      "https://pattersonhood.bandcamp.com/album/exploding-trees-airplane-screams",
+      "https://pattersonhood.bandcamp.com/"
+    ]
   },
   "ac-sapphire": {
     "name": "AC Sapphire",
@@ -3133,7 +3144,11 @@
       "Rock"
     ],
     "url": "https://www.carparkrecords.com/press/cloud-nothings-2/",
-    "basis": "Label identifies Dylan Baldi's Cleveland indie-rock project; Monqui's calendar confirms the February 24 Doug Fir bill with Spite House."
+    "basis": "Label identifies Dylan Baldi's Cleveland indie-rock project; Monqui's calendar confirms the February 24 Doug Fir bill with Spite House.",
+    "identityUrls": [
+      "https://cloudnothings.bandcamp.com/album/life-without-sound",
+      "https://cloudnothings.bandcamp.com/"
+    ]
   },
   "fat-dog-uk": {
     "name": "Fat Dog",
@@ -3204,7 +3219,11 @@
       "Noise & experimental"
     ],
     "url": "https://deerhoof.bandcamp.com/album/milk-man",
-    "basis": "Artist's release tags identify experimental rock."
+    "basis": "Artist's release tags identify experimental rock.",
+    "identityUrls": [
+      "https://deerhoof.bandcamp.com/album/noble-and-godlike-in-ruin",
+      "https://deerhoof.bandcamp.com/"
+    ]
   },
   "stephen-malkmus": {
     "name": "Stephen Malkmus",
@@ -3254,7 +3273,11 @@
       "Indie & alternative"
     ],
     "url": "https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/",
-    "basis": "Original Doug Fir June 4 bill biography identifies the Portland group with indie folk; the June 5 date is separately listed by the venue."
+    "basis": "Original Doug Fir June 4 bill biography identifies the Portland group with indie folk; the June 5 date is separately listed by the venue.",
+    "identityUrls": [
+      "https://blitzentrapper.bandcamp.com/album/american-goldwing",
+      "https://blitzentrapper.bandcamp.com/"
+    ]
   },
   "year-of-the-cobra": {
     "name": "Year of the Cobra",
@@ -3286,7 +3309,11 @@
       "Metal"
     ],
     "url": "https://www.ridingeasyrecs.com/early-moods/",
-    "basis": "Label describes traditional heavy metal and underground doom."
+    "basis": "Label describes traditional heavy metal and underground doom.",
+    "identityUrls": [
+      "https://earlymoods.bandcamp.com/album/a-sinners-past",
+      "https://earlymoods.bandcamp.com/"
+    ]
   },
   "conjurer-uk": {
     "name": "Conjurer",
@@ -3294,7 +3321,11 @@
       "Metal"
     ],
     "url": "https://www.nuclearblast.com/pages/conjurer",
-    "basis": "Label identifies the British band as metal."
+    "basis": "Label identifies the British band as metal.",
+    "identityUrls": [
+      "https://conjureruk.bandcamp.com/album/unself",
+      "https://conjureruk.bandcamp.com/"
+    ]
   },
   "armed-for-apocalypse": {
     "name": "Armed for Apocalypse",
@@ -3303,7 +3334,11 @@
       "Hardcore"
     ],
     "url": "https://www.armedforapocalypse.com/",
-    "basis": "Artist site identifies sludge, metal and hardcore."
+    "basis": "Artist site identifies sludge, metal and hardcore.",
+    "identityUrls": [
+      "https://armedforapocalypse.bandcamp.com/album/the-earth-is-breathing-beneath-me",
+      "https://armedforapocalypse.bandcamp.com/"
+    ]
   },
   "nervosa": {
     "name": "Nervosa",
@@ -3319,7 +3354,11 @@
       "Metal"
     ],
     "url": "https://darkdescentrecords.bandcamp.com/album/defiled-in-oblivion",
-    "basis": "Label's release identifies the band's old-school death metal."
+    "basis": "Label's release identifies the band's old-school death metal.",
+    "identityUrls": [
+      "https://castrator.bandcamp.com/album/defiled-in-oblivion",
+      "https://castrator.bandcamp.com/"
+    ]
   },
   "spirit-possession": {
     "name": "Spirit Possession",
@@ -3344,7 +3383,11 @@
       "Metal"
     ],
     "url": "https://highonfireofficial.com/",
-    "basis": "The official band biography identifies its metal career."
+    "basis": "The official band biography identifies its metal career.",
+    "identityUrls": [
+      "https://highonfire.bandcamp.com/album/cometh-the-storm",
+      "https://highonfire.bandcamp.com/"
+    ]
   },
   "tesseract": {
     "name": "TesseracT",
@@ -3360,7 +3403,11 @@
       "Metal"
     ],
     "url": "https://www.relapse.com/pages/wolves-in-the-throne-room-crypt-of-ancestral-knowledge",
-    "basis": "The label describes its cinematic black metal."
+    "basis": "The label describes its cinematic black metal.",
+    "identityUrls": [
+      "https://wolvesinthethroneroom.bandcamp.com/album/primordial-arcana-north-america-edition",
+      "https://wolvesinthethroneroom.bandcamp.com/"
+    ]
   },
   "beyond-creation": {
     "name": "Beyond Creation",
@@ -3368,7 +3415,11 @@
       "Metal"
     ],
     "url": "https://season-of-mist.com/bands/beyond-creation/",
-    "basis": "The label identifies its progressive technical death metal."
+    "basis": "The label identifies its progressive technical death metal.",
+    "identityUrls": [
+      "https://beyondcreation.bandcamp.com/album/the-aura",
+      "https://beyondcreation.bandcamp.com/"
+    ]
   },
   "decrepit-birth": {
     "name": "Decrepit Birth",
@@ -3378,6 +3429,19 @@
     "url": "https://agoniarecords.com/en_us/decrepit_birth",
     "basis": "The band's label describes brutal technical death metal."
   },
+  "sonnam-pdx": {
+    "name": "Sonnam",
+    "styles": [
+      "Metal",
+      "Noise & experimental",
+      "Rock"
+    ],
+    "url": "https://sonnam.bandcamp.com/album/the-chains-will-break-and-i-will-overcome-all-sorrows-ep",
+    "identityUrls": [
+      "https://sonnam.bandcamp.com/"
+    ],
+    "basis": "The original TreeTix performer card names Sonnam and links the same Bandcamp profile; the release identifies the Portland act. The original card supplies the genre terms."
+  },
   "acephalix": {
     "name": "Acephalix",
     "styles": [
@@ -3385,7 +3449,10 @@
       "Hardcore"
     ],
     "url": "https://20buckspin.bandcamp.com/album/theothanatology",
-    "basis": "The label describes death metal and hardcore in the band's release."
+    "basis": "The label describes death metal and hardcore in the band's release.",
+    "identityUrls": [
+      "https://acephalix.bandcamp.com/"
+    ]
   },
   "eluveitie": {
     "name": "Eluveitie",
@@ -3425,7 +3492,11 @@
       "Metal"
     ],
     "url": "https://saidan.bandcamp.com/",
-    "basis": "The artist identifies its music as black metal."
+    "basis": "The artist identifies its music as black metal.",
+    "identityUrls": [
+      "https://saidan.bandcamp.com/album/onry-ii-her-spirit-eternal",
+      "https://saidan.bandcamp.com/"
+    ]
   },
   "trha": {
     "name": "Trhä",
@@ -3433,7 +3504,11 @@
       "Metal"
     ],
     "url": "https://flowingdownward.bandcamp.com/album/novej-qalhnj-nno",
-    "basis": "The label tags Trhä's release as atmospheric and raw black metal."
+    "basis": "The label tags Trhä's release as atmospheric and raw black metal.",
+    "identityUrls": [
+      "https://trha.bandcamp.com/album/lhum-jolhduc",
+      "https://trha.bandcamp.com/"
+    ]
   },
   "beast-in-black": {
     "name": "Beast in Black",
