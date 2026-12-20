@@ -105,6 +105,57 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "junkface-pdx": {
+    "name": "Junkface",
+    "release": "Big A lil a",
+    "albumId": "2844154991",
+    "checkedAt": "2026-12-20",
+    "url": "https://junkface.bandcamp.com/album/big-a-lil-a",
+    "evidenceUrl": "https://junkface.bandcamp.com/album/big-a-lil-a"
+  },
+  "happy-sad-face-la": {
+    "name": "Happy Sad Face",
+    "release": "Put a Shield on Your Heart",
+    "albumId": "2227805249",
+    "checkedAt": "2026-12-20",
+    "url": "https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart",
+    "evidenceUrl": "https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart"
+  },
+  "sweet-treats-pdx": {
+    "name": "Sweet Treats",
+    "release": "Sweet Treats",
+    "albumId": "426568097",
+    "checkedAt": "2026-12-20",
+    "url": "https://sweettreatsmusic.bandcamp.com/album/sweet-treats",
+    "evidenceUrl": "https://sweettreatsmusic.bandcamp.com/album/sweet-treats"
+  },
+  "bijoux-cone-pdx": {
+    "name": "Bijoux Cone",
+    "genre": "Pop",
+    "release": "Love Is Trash",
+    "albumId": "2797700478",
+    "checkedAt": "2026-12-20",
+    "url": "https://bijouxcone.bandcamp.com/album/love-is-trash",
+    "evidenceUrl": "https://wolfsweek.substack.com/p/wolfs-week-11?r=30yf7f&triedRedirect=true"
+  },
+  "ural-thomas-solo": {
+    "name": "Ural Thomas",
+    "genre": "R&B & soul",
+    "release": "Nat-Ural",
+    "albumId": "82699003",
+    "checkedAt": "2026-12-20",
+    "url": "https://mississippirecords.bandcamp.com/album/nat-ural",
+    "evidenceUrl": "https://meditations.jp/en/products/ural-thomas-nat-ural-lp-7"
+  },
+  "ben-woodman-pdx": {
+    "name": "Ben Woodman",
+    "genre": "Jazz",
+    "release": "Spring",
+    "albumId": "2523396920",
+    "checkedAt": "2026-12-20",
+    "url": "https://benwoodmanmusic.bandcamp.com/album/spring",
+    "evidenceUrl": "https://max-tucker.com/"
+  },
     "spirit-possession": {
       name: "Spirit Possession", genre: "Metal", release: "Cathedral Speech", albumId: "675822096",
       url: "https://spiritpossession.bandcamp.com/album/cathedral-speech",
@@ -362,7 +413,7 @@
     return [type,album ? act.albumId : act.trackId];
   }
   function isMusicEvent(e) {
-    return e.category === "Music" || !!e.performerLinks?.length || ["live","dj"].includes(e.eventFormat) ||
+    return listingTags.reviewedListeningBill(e)?.scope === "music" || e.category === "Music" || !!e.performerLinks?.length || ["live","dj"].includes(e.eventFormat) ||
       (e.eventTypes || []).some(t => ["Live music","DJ sets","Music"].includes(t));
   }
   const sourceKey = (name,url) => artistName(name)+"|"+bandcampUrl(url);

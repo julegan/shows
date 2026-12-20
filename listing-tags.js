@@ -2398,6 +2398,186 @@
   // Artist evidence is reusable; exact reviewed occurrence bindings prevent
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
+  const listeningArtists = {
+  "junkface-pdx": {
+    "name": "Junkface",
+    "styles": [],
+    "url": "https://junkface.bandcamp.com/album/big-a-lil-a",
+    "checkedAt": "2026-12-20",
+    "basis": "December 20 owner-supplied original Bandcamp Share/Embed snippet: matching release link, artist credit and numeric album ID; exact organizer bill.",
+    "evidenceUrl": "https://junkface.bandcamp.com/album/big-a-lil-a",
+    "identityUrls": [
+      "https://junkface.bandcamp.com/"
+    ]
+  },
+  "happy-sad-face-la": {
+    "name": "Happy Sad Face",
+    "styles": [],
+    "url": "https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart",
+    "checkedAt": "2026-12-20",
+    "basis": "December 20 owner-supplied original Bandcamp Share/Embed snippet: matching release link, artist credit and numeric album ID; exact organizer bill.",
+    "evidenceUrl": "https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart",
+    "identityUrls": [
+      "https://happysadface.bandcamp.com/"
+    ]
+  },
+  "sweet-treats-pdx": {
+    "name": "Sweet Treats",
+    "styles": [],
+    "url": "https://sweettreatsmusic.bandcamp.com/album/sweet-treats",
+    "checkedAt": "2026-12-20",
+    "basis": "December 20 owner-supplied original Bandcamp Share/Embed snippet: matching release link, artist credit and numeric album ID; exact organizer bill.",
+    "evidenceUrl": "https://sweettreatsmusic.bandcamp.com/album/sweet-treats",
+    "identityUrls": [
+      "https://sweettreatsmusic.bandcamp.com/"
+    ]
+  },
+  "bijoux-cone-pdx": {
+    "name": "Bijoux Cone",
+    "styles": [],
+    "url": "https://bijouxcone.bandcamp.com/album/love-is-trash",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://wolfsweek.substack.com/p/wolfs-week-11?r=30yf7f&triedRedirect=true",
+    "identityUrls": [
+      "https://bijouxcone.bandcamp.com/"
+    ]
+  },
+  "ural-thomas-solo": {
+    "name": "Ural Thomas",
+    "styles": [],
+    "url": "https://mississippirecords.bandcamp.com/album/nat-ural",
+    "checkedAt": "2026-12-20",
+    "basis": "Solo Ural Thomas recording, not Ural Thomas & the Pain; published retailer embed and credited exact label release.",
+    "evidenceUrl": "https://meditations.jp/en/products/ural-thomas-nat-ural-lp-7",
+    "identityUrls": [
+      "https://uralthomas.bandcamp.com/"
+    ]
+  },
+  "ben-woodman-pdx": {
+    "name": "Ben Woodman",
+    "styles": [],
+    "url": "https://benwoodmanmusic.bandcamp.com/album/spring",
+    "checkedAt": "2026-12-20",
+    "basis": "Original event lists Ben Woodman Trio; co-credited Ben Woodman & Max Tucker record Spring explicitly identified by Tucker above his published album embed. Representative work by the named trio leader, not a recording of the trio.",
+    "evidenceUrl": "https://max-tucker.com/",
+    "identityUrls": [
+      "https://benwoodmanmusic.bandcamp.com/"
+    ]
+  },
+  "arietta-ward-pdx": {
+    "name": "Arietta Ward",
+    "styles": [],
+    "url": "https://mzettasworld.bandcamp.com/album/arietta",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://www.mzettasworld.com/",
+    "identityUrls": [
+      "https://mzettasworld.bandcamp.com/"
+    ]
+  },
+  "kris-deelane-pdx": {
+    "name": "Kris Deelane",
+    "styles": [],
+    "url": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2",
+    "identityUrls": [
+      "https://krisdeelane.bandcamp.com/"
+    ]
+  },
+  "eric-stern-pdx": {
+    "name": "Eric Stern",
+    "styles": [],
+    "url": "https://ericsternmusic.bandcamp.com/album/ashes-of-rembetiko",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://www.oregonmusicnews.com/eric-stern-jukebox8",
+    "identityUrls": [
+      "https://ericsternmusic.bandcamp.com/"
+    ]
+  },
+  "mel-brown-b3-organ-group": {
+    "name": "Mel Brown B3 Organ Group",
+    "styles": [],
+    "url": "https://kinglouiepain.bandcamp.com/album/live-at-the-britt-festival",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact group recording; shared King Louie catalog root is not a group identity alias.",
+    "evidenceUrl": "https://louispain.com/the-mel-brown-b-3-organ-group"
+  },
+  "renato-caranto-pdx": {
+    "name": "Renato Caranto",
+    "styles": [],
+    "url": "https://renatocaranto.bandcamp.com/album/the-love-has-only-grown",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://www.renatocaranto.com/",
+    "identityUrls": [
+      "https://renatocaranto.bandcamp.com/"
+    ]
+  },
+  "dan-balmer-pdx": {
+    "name": "Dan Balmer",
+    "styles": [],
+    "url": "https://pjce.bandcamp.com/album/when-the-night",
+    "checkedAt": "2026-12-20",
+    "basis": "Dan Balmer credited on exact PJCE label release; shared label root is not an artist alias.",
+    "evidenceUrl": "https://pjce.org/album/dan-balmer-when-the-night/"
+  },
+  "louis-pain-pdx": {
+    "name": "Louis Pain",
+    "styles": [],
+    "url": "https://kinglouiepain.bandcamp.com/",
+    "checkedAt": "2026-12-20",
+    "basis": "Louis Pain official artist site links to his own catalog. Group release is separately bound.",
+    "evidenceUrl": "https://louispain.com/"
+  },
+  "tony-glausi": {
+    "name": "Tony Glausi",
+    "styles": [],
+    "url": "https://tonyglausi.bandcamp.com/album/when-it-all-comes-crashing-down",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://www.tonyglausi.com/bio/",
+    "identityUrls": [
+      "https://tonyglausi.bandcamp.com/"
+    ]
+  },
+  "domo-branch": {
+    "name": "Domo Branch",
+    "styles": [],
+    "url": "https://domobranch.bandcamp.com/album/we-are-made",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://www.domobranch.com/home-1",
+    "identityUrls": [
+      "https://domobranch.bandcamp.com/"
+    ]
+  },
+  "randy-porter-pdx": {
+    "name": "Randy Porter",
+    "styles": [],
+    "url": "https://randyporter.bandcamp.com/album/you-know-who-you-are",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://www.randyporter.com/",
+    "identityUrls": [
+      "https://randyporter.bandcamp.com/"
+    ]
+  },
+  "lucas-benoit": {
+    "name": "Lucas Benoit",
+    "styles": [],
+    "url": "https://lucasbenoit.bandcamp.com/album/lucas-benoit",
+    "checkedAt": "2026-12-20",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "evidenceUrl": "https://www.oregonmusicnews.com/lucas-benoit-video",
+    "identityUrls": [
+      "https://lucasbenoit.bandcamp.com/"
+    ]
+  }
+};
   const artists = {
   "tracey-nelson-ny": {
     "name": "Tracey Nelson",
@@ -5484,23 +5664,993 @@
   }
   // Listening reuses the same identity rules as classification. A name alone
   // (including a repeated bill title) is not a reusable artist binding.
+  // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
+  const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "auto-atlantis-lounge-2026-12-20-a345625b826f",
+        "title": "Sari Isreb Quintet",
+        "venue": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/sari-isreb-quintet/",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippipizza.com/event/sari-isreb-quintet/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Organizer calls this a quintet; other four names were not supplied.",
+    "acts": [
+      {
+        "name": "Sari Isreb",
+        "status": "searched-unverified",
+        "note": "Searched exact name; found group credits, no verified own or co-led release."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-rose-theatre-2026-12-20-880d7509c49f",
+        "title": "Stumptown Soul Holiday Spectacular — 3:00 PM show",
+        "venue": "Alberta Rose Theatre",
+        "url": "https://www.etix.com/ticket/p/41664852/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre",
+        "date": "2026-12-20"
+      },
+      {
+        "id": "auto-alberta-rose-theatre-2026-12-20-524c313ad127",
+        "title": "Stumptown Soul Holiday Spectacular — 7:00 PM show",
+        "venue": "Alberta Rose Theatre",
+        "url": "https://www.etix.com/ticket/p/44031612/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://albertarosetheatre.com/event/stumptown-soul-holiday-spectacular-4/alberta-rose-theatre/portland-oregon/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "All 24 artists explicitly named by venue; wording includes additional possible performers.",
+    "acts": [
+      {
+        "name": "Norman Sylvester",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Ural Thomas",
+        "artistId": "ural-thomas-solo",
+        "status": "player-verified",
+        "researchUrl": "https://meditations.jp/en/products/ural-thomas-nat-ural-lp-7"
+      },
+      {
+        "name": "Arietta Ward",
+        "artistId": "arietta-ward-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://www.mzettasworld.com/"
+      },
+      {
+        "name": "Dan Berkery",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Kris Deelane",
+        "artistId": "kris-deelane-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2"
+      },
+      {
+        "name": "Steve Kerin",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Jennifer Smieja",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Aundria Lauren",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Katy Oberg",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Michael Quinby",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Lucinda Savoie",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Steven Savoie",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Alan Spinrad",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Jenny Spinrad",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Jason Asby",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Mark Bowden",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Paul Brainard",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Peter Dammann",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Mike Danner",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Lefty Head",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Gary Keeney",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Heidi Shuler",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Mary-Sue Tobin",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Bruce Withycombe",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-1905-2026-12-20-d195e097ed0b",
+        "title": "Mel Brown B3 Organ Group — 5:30 PM show",
+        "venue": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+        "date": "2026-12-20"
+      },
+      {
+        "id": "auto-the-1905-2026-12-20-95afa8d4e3f4",
+        "title": "Mel Brown B3 Organ Group — 7:30 PM show",
+        "venue": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13303/2026-12-20",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://louispain.com/the-mel-brown-b-3-organ-group",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Ticket names group; group member Louis Pain documents Mel Brown, Renato Caranto, Dan Balmer and Louis Pain. Dated ticket does not independently confirm all four.",
+    "acts": [
+      {
+        "name": "Mel Brown B3 Organ Group",
+        "artistId": "mel-brown-b3-organ-group",
+        "status": "link-verified",
+        "researchUrl": "https://louispain.com/the-mel-brown-b-3-organ-group"
+      },
+      {
+        "name": "Mel Brown",
+        "status": "searched-unverified",
+        "note": "Group recording verified; no independent solo release verified."
+      },
+      {
+        "name": "Renato Caranto",
+        "artistId": "renato-caranto-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://www.renatocaranto.com/"
+      },
+      {
+        "name": "Dan Balmer",
+        "artistId": "dan-balmer-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://pjce.org/album/dan-balmer-when-the-night/"
+      },
+      {
+        "name": "Louis Pain",
+        "artistId": "louis-pain-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://louispain.com/"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-holocene-2026-12-20-c93e88590fa5",
+        "title": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
+        "venue": "Holocene",
+        "url": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Three tribute acts, not the original bands they tribute.",
+    "acts": [
+      {
+        "name": "Constant Debauchery",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Kiss Me Kiss Me Kiss Me",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Precious Machinery",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-atlantis-lounge-2026-12-20-48166ba42bb8",
+        "title": "The Occidental Tourists",
+        "venue": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/the-occidental-tourists-2/",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippipizza.com/event/the-occidental-tourists-2/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Venue names the ensemble and seven performers, plus unnamed guests.",
+    "acts": [
+      {
+        "name": "The Occidental Tourists",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Michael Beach",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Clark Salisbury",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Patrick Harry",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Daniel Eshoo",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Daniel Shaheen Moltke",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Eric Stern",
+        "artistId": "eric-stern-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://www.oregonmusicnews.com/eric-stern-jukebox8"
+      },
+      {
+        "name": "Danielle Elizabeth",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-20-cb442ab1dd88",
+        "title": "12/20 Larry Yes, Sandy Street Stompers, Myla King",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Three performers named on original promoter bill.",
+    "acts": [
+      {
+        "name": "Larry Yes",
+        "artistId": "larry-yes-pdx",
+        "status": "player-verified"
+      },
+      {
+        "name": "Sandy Street Stompers",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Myla King",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-jack-london-revue-2026-12-20-f11c0ef93ca5",
+        "title": "The Sam Harris Band Performing Charlie Brown's Christmas, and more",
+        "venue": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Venue names Sam Harris Band and supporting Ben Woodman Trio; other band/trio members unnamed.",
+    "acts": [
+      {
+        "name": "Sam Harris Band",
+        "status": "identity-hold",
+        "note": "Same-name musicians not verified as this local show."
+      },
+      {
+        "name": "Ben Woodman (Ben Woodman Trio)",
+        "artistId": "ben-woodman-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://max-tucker.com/"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-mississippi-polaris-2026-12-20-e47b806784bb",
+        "title": "The Shivas",
+        "venue": "Mississippi Studios",
+        "url": "https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippistudios.com/full-view/1",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Original venue lists The Shivas and Bijoux Cone.",
+    "acts": [
+      {
+        "name": "The Shivas",
+        "artistId": "the-shivas-portland",
+        "status": "player-verified"
+      },
+      {
+        "name": "Bijoux Cone",
+        "artistId": "bijoux-cone-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://wolfsweek.substack.com/p/wolfs-week-11?r=30yf7f&triedRedirect=true"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-revolution-hall-2026-12-20-f3bfc5e91945",
+        "title": "An Evening with Patterson Hood (of Drive-By Truckers)",
+        "venue": "Show Bar at Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/30431441/an-evening-with-patterson-hood-of-driveby-truckers-portland-show-bar-at-revolution-hall",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.etix.com/ticket/p/30431441/an-evening-with-patterson-hood-of-driveby-truckers-portland-show-bar-at-revolution-hall",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Solo billing, supporting lineup not independently confirmed.",
+    "acts": [
+      {
+        "name": "Patterson Hood",
+        "artistId": "patterson-hood",
+        "status": "player-verified"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-showdown-2026-12-20-d5aa676cc898",
+        "title": "Casual Eddie",
+        "venue": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/casual-eddie-9/",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.showdownpdx.com/tm-event/casual-eddie-9/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Original venue performer listing.",
+    "acts": [
+      {
+        "name": "Casual Eddie",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-turn-turn-turn-2026-12-20-c91700a3d805",
+        "title": "Junkface + Happy Sad Face (LA) + Sweet Treats",
+        "venue": "Turn! Turn! Turn!",
+        "url": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "All three acts are explicitly in the original title; owner supplied three matching original Share/Embed snippets.",
+    "acts": [
+      {
+        "name": "Junkface",
+        "artistId": "junkface-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://junkface.bandcamp.com/album/big-a-lil-a"
+      },
+      {
+        "name": "Happy Sad Face",
+        "artistId": "happy-sad-face-la",
+        "status": "player-verified",
+        "researchUrl": "https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart"
+      },
+      {
+        "name": "Sweet Treats",
+        "artistId": "sweet-treats-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://sweettreatsmusic.bandcamp.com/album/sweet-treats"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-soundcontrol-pdx-2026-12-20-7e9fe44c6451",
+        "title": "Early Moods, H.O.G., Stainless",
+        "venue": "High Water Mark Lounge",
+        "url": "https://www.treetix.com/event/204929/soundcontrol",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.treetix.com/event/204929/soundcontrol",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "All three acts named by ticket source; H.O.G. is reviewed HÖG.",
+    "acts": [
+      {
+        "name": "Early Moods",
+        "artistId": "early-moods",
+        "status": "player-verified"
+      },
+      {
+        "name": "HÖG",
+        "artistId": "hog-pdx",
+        "status": "player-verified"
+      },
+      {
+        "name": "Stainless",
+        "artistId": "stainless-pdx",
+        "status": "player-verified"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-20-a7832757839e",
+        "title": "SUNDAY SESSIONS PRESENTS DIVA DELUXE",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Diva Deluxe is a six-piece ensemble featuring Shelly Rudolph; remaining members not listed.",
+    "acts": [
+      {
+        "name": "Diva Deluxe",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Shelly Rudolph",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-coffin-club-2026-12-20-9bf3fde62978",
+        "title": "Now that's what I call goth",
+        "venue": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Organizer description names DJ F.",
+    "acts": [
+      {
+        "name": "DJ F",
+        "status": "identity-hold",
+        "note": "Exact name and event search did not establish a unique Bandcamp identity."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-star-theater-2026-12-20-3dbbb7908a6e",
+        "title": "CHURCH OF HIVE",
+        "venue": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/church-of-hive-13/",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.pdxafterdark.com/event/star-theater/2026/12/20/star-theater-church-of-hive-owen-skully-2026-12-21-1797829200000",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Secondary matching listing names Owen and Skully; original listing does not name the DJs.",
+    "acts": [
+      {
+        "name": "DJ Owen",
+        "status": "identity-hold",
+        "note": "No independently confirmed Bandcamp identity."
+      },
+      {
+        "name": "DJ Skully",
+        "status": "identity-hold",
+        "note": "No independently confirmed Bandcamp identity."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-atlantis-lounge-2026-12-21-abf9847cd797",
+        "title": "Drunken Angel",
+        "venue": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/drunken-angel/",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippipizza.com/event/drunken-angel/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Venue names Portland band Drunken Angel.",
+    "acts": [
+      {
+        "name": "Drunken Angel",
+        "status": "identity-hold",
+        "note": "Same-name acts not confirmed as this Portland band."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-1905-2026-12-21-3b6a9219980a",
+        "title": "Tony Glausi Quartet — 6:30 PM show",
+        "venue": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+        "date": "2026-12-21"
+      },
+      {
+        "id": "auto-the-1905-2026-12-21-0d582f536500",
+        "title": "Tony Glausi Quartet — 8:30 PM show",
+        "venue": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Ticket names all four quartet members.",
+    "acts": [
+      {
+        "name": "Tony Glausi",
+        "artistId": "tony-glausi",
+        "status": "link-verified",
+        "researchUrl": "https://www.tonyglausi.com/bio/"
+      },
+      {
+        "name": "Domo Branch",
+        "artistId": "domo-branch",
+        "status": "link-verified",
+        "researchUrl": "https://www.domobranch.com/home-1"
+      },
+      {
+        "name": "Randy Porter",
+        "artistId": "randy-porter-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://www.randyporter.com/"
+      },
+      {
+        "name": "Garrett Baxter",
+        "status": "searched-unverified",
+        "note": "Credits in other bands found; no artist-owned or co-led release verified."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-21-064fe0f81f04",
+        "title": "12/21 Rotting Carcass, Miss March, Crazy Ben",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "All three names on promoter bill.",
+    "acts": [
+      {
+        "name": "Rotting Carcass",
+        "status": "identity-hold",
+        "note": "Same-name results not confirmed as the billed artist."
+      },
+      {
+        "name": "Miss March",
+        "status": "identity-hold",
+        "note": "No uniquely verified identity."
+      },
+      {
+        "name": "Crazy Ben",
+        "status": "identity-hold",
+        "note": "No uniquely verified identity."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-mississippi-polaris-2026-12-21-fbf9abe66d9d",
+        "title": "MAE.SUN 6th Annual Winter Solstice Party",
+        "venue": "Mississippi Studios",
+        "url": "https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippistudios.com/full-view/1",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Original venue lists MAE.SUN and support Elly.",
+    "acts": [
+      {
+        "name": "MAE.SUN",
+        "artistId": "mae-sun",
+        "status": "player-verified"
+      },
+      {
+        "name": "Elly",
+        "status": "identity-hold",
+        "note": "Insufficient unique identity evidence for the support act."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-20-4a108f4b5553",
+        "title": "THE OLD TIME DIAMONDS PRESENTS - The Love Wanga",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "hold",
+    "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Organizer title names a presenter and The Love Wanga, but exact music performer roles unresolved.",
+    "acts": [
+      {
+        "name": "The Love Wanga",
+        "status": "identity-hold",
+        "note": "Role and artist identity unverified."
+      },
+      {
+        "name": "The Old Time Diamonds",
+        "status": "identity-hold",
+        "note": "Presenter; not confirmed as performer."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-dantes-2026-12-20-2bfdee92d892",
+        "title": "SINFERNO CABARET",
+        "venue": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/sinferno-cabaret-16/",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.danteslive.com/tm-event/sinferno-cabaret-16/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Original cabaret listing mentions DJs but does not name them.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-starday-tavern-2026-12-21-3faa56515b4b",
+        "title": "Open Mic with Lucas Benoit",
+        "venue": "Starday Tavern",
+        "url": "https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjJUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjJUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Musician Lucas Benoit is named host; open mic participants are not published.",
+    "acts": [
+      {
+        "name": "Lucas Benoit",
+        "artistId": "lucas-benoit",
+        "status": "link-verified",
+        "researchUrl": "https://www.oregonmusicnews.com/lucas-benoit-video"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-21-e62c07123865",
+        "title": "GOOD IN THE HOOD",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/21/good-in-the-hood",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "hold",
+    "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/21/good-in-the-hood",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Venue title does not establish the format or any named artist.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-showdown-2026-12-21-7aa9eab702b5",
+        "title": "Winter Solstice Celebration: Butterchurch/Smörkyrka with Scandi Dance Lessons and A Winter Song Circle",
+        "venue": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Original listing confirms traditional Swedish live music and lessons. Additional performers not confirmed; no unrelated name-only recordings.",
+    "acts": [
+      {
+        "name": "Butterchurch / Smörkyrka",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-turn-turn-turn-2026-12-21-e98141c7f8c3",
+        "title": "The Windshields (Wipers) w/ Karaoke After",
+        "venue": "Turn! Turn! Turn!",
+        "url": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Original event has Wipers tribute and then karaoke; anonymous participants excluded from named artist claims.",
+    "acts": [
+      {
+        "name": "The Windshields",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-dantes-2026-12-21-2e0e190ce4c9",
+        "title": "KARAOKE FROM HELL",
+        "venue": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/karaoke-from-hell-120/",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.danteslive.com/tm-event/karaoke-from-hell-120/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": false,
+    "notes": "Organizer describes live karaoke band; musician identities not published.",
+    "acts": [
+      {
+        "name": "Karaoke From Hell",
+        "status": "searched-unverified",
+        "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "moon-market-2026-12-20",
+        "title": "PDX Moon Market",
+        "venue": "Everett West",
+        "url": "https://www.pdxmoonmarket.com/",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.pdxmoonmarket.com/",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Market; no billed music performers established.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-mission-theater-2026-12-20-fda1e35e4624",
+        "title": "Mission Theater History & Art Tour",
+        "venue": "Mission Theater",
+        "url": "https://www.mcmenamins.com/events/279695-mission-theater-history-art-tour",
+        "date": "2026-12-20"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.mcmenamins.com/events/279695-mission-theater-history-art-tour",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "History and art tour, not a billed music event.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-21-dd51c2d6886f",
+        "title": "Monday Night Football Hosted by Hazel Dell Hottie",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Football watching event with named host, not billed musical act.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-no-fun-2026-12-21-51bb53eba14d",
+        "title": "Bridgetown Trivia",
+        "venue": "No Fun",
+        "url": "https://www.nofunportland.com/events/m8j6zzpkggrhr3m2wgwajbrt3k9d7s",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.nofunportland.com/events/m8j6zzpkggrhr3m2wgwajbrt3k9d7s",
+    "checkedAt": "2026-12-20",
+    "rosterComplete": true,
+    "notes": "Trivia, not billed music.",
+    "acts": []
+  }
+];
+  function reviewedListeningBill(e) {
+    return listeningBillReviews.find(review => review.occurrences.some(o =>
+      o.id === e.id && o.title === e.title && o.venue === e.venue && o.url === e.url &&
+      o.date === String(e.startsAt || "").slice(0,10))) || null;
+  }
   function reviewedArtistIdentities(e) {
     const binding = reviewedArtistBill(e);
-    if (binding) return binding.artists.filter(id => Object.hasOwn(artists, id)).map(id => ({artistId:id, ...artists[id]}));
     const review = bills[e.id];
     const exact = review?.title === e.title && review.venue === e.venue && review.date === String(e.startsAt || "").slice(0,10) && review.eventUrl === e.url;
-    const listening = exact ? review.listeningArtists || [] : [];
-    if (!(e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) return listening;
-    const performers = [...(e.sourcePerformers || []), ...(e.performerTags || []).map(a => ({name:a.name, urls:[a.url]})), ...(e.performerLinks || []).filter(a=>!a.sourceUrl||a.sourceUrl===e.url).map(a => ({name:a.name, urls:[a.url]}))];
-    const ids = new Set();
-    for (const performer of performers) {
-      const {matches} = inspectArtistIdentity(performer);
-      if (matches.length === 1) {
-        const entry = Object.entries(artists).find(([,artist]) => artist === matches[0]);
-        if (entry) ids.add(entry[0]);
+    const result = new Map();
+    const registry = {...artists,...listeningArtists};
+    const add = a => { if (a && !result.has(a.artistId)) result.set(a.artistId,a); };
+    const addId = id => { if (Object.hasOwn(registry,id)) add({artistId:id,...registry[id]}); };
+    const lineupReview = reviewedListeningBill(e);
+    for (const a of lineupReview?.acts || []) if (a.artistId) addId(a.artistId);
+    for (const id of binding?.artists || []) addId(id);
+    for (const a of exact ? review.listeningArtists || [] : []) add(a);
+    if ((e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) {
+      const performers = [...(e.sourcePerformers || []), ...(e.performerTags || []).map(a => ({name:a.name, urls:[a.url]})), ...(e.performerLinks || []).filter(a=>!a.sourceUrl||a.sourceUrl===e.url).map(a => ({name:a.name, urls:[a.url]}))];
+      for (const performer of performers) {
+        const links = new Set((performer.urls || []).map(identityUrl).filter(Boolean));
+        const matches = Object.entries(registry).filter(([,a]) => identityName(a.name) === identityName(performer.name) &&
+          [a.url,...(a.identityUrls || [])].some(url => links.has(identityUrl(url))));
+        if (matches.length === 1) addId(matches[0][0]);
       }
     }
-    return [...listening,...[...ids].map(id => ({artistId:id, ...artists[id]}))];
+    return [...result.values()];
   }
   function artistReview(e) {
     const binding = reviewedArtistBill(e);
@@ -5571,7 +6721,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities};
+  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();
