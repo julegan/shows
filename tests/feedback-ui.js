@@ -17,3 +17,11 @@ assert.match(logic, /\/api\/shows\/feedback/, "Same-origin feedback endpoint req
 assert.match(app, /data-report/, "Report listing action required");
 assert.match(css, /\.sheet-report\[hidden\]/, "Hidden UI must remain hidden");
 console.log("SHOWS in-app feedback controls validated");
+assert.match(html, /id="submit-show"[^>]+class="sticker-submit"/, "Sticker submission entry required");
+assert.match(html, /Feedback, corrections &amp; support/, "Distinct feedback entry required");
+assert.match(html, /id="feedbackCamera"[^>]+capture="environment"/, "Camera picker uses a native capture hint");
+assert.match(logic, /within a few days/, "Confirmation should set a review expectation");
+for (const page of ["index.html","about/index.html","privacy/index.html","accessibility/index.html"]) {
+  assert.doesNotMatch(fs.readFileSync(page,"utf8"), /github\.com\/julegan\/shows|\bGitHub\b/i, page+" must not advertise the repository");
+}
+assert.match(fs.readFileSync("privacy/index.html","utf8"), /public issue tracker and can be read by anyone/, "Public report disclosure must be preserved");
