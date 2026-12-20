@@ -129,6 +129,7 @@ test('text-only submission still works when uploads are disabled or flyer is rem
   await page.getByRole('link',{name:'Feedback, corrections & support'}).click();
   await expect(dialog.getByRole('heading',{name:'Feedback & support'})).toBeVisible();
   await expect(dialog.getByLabel('Report type')).toBeVisible();
+  await expect(dialog.locator('#feedbackCategory option[value="missing-event"]')).toHaveCount(0);
   await expect(dialog.getByLabel('Event flyer (optional)')).toBeHidden();
   await dialog.getByLabel('Report type').selectOption('idea');
   await dialog.getByLabel('Details (required)').fill('Fixture general feedback without flyer');

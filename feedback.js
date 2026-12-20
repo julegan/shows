@@ -20,6 +20,7 @@
   const eventNotice = document.getElementById("feedbackEvent");
   const title = document.getElementById("feedbackTitle");
   const category = document.getElementById("feedbackCategory");
+  const missingCategory = category.querySelector('option[value="missing-event"]');
   const link = document.getElementById("feedbackLink");
   const details = document.getElementById("feedbackDetails");
   const flyerSection = document.getElementById("feedbackFlyerSection");
@@ -216,8 +217,12 @@
     eventNotice.textContent = eventId ? "Listing: " + options.eventTitle : "";
     form.hidden = false;
     done.hidden = true;
+    const startingCategory = options.category || "idea";
+    // The show entry and the general feedback entry share validation, not report-type choices.
+    if (startingCategory === "missing-event") category.append(missingCategory);
+    else missingCategory.remove();
     form.reset();
-    category.value = options.category || "idea";
+    category.value = startingCategory;
     describeReport();
     clearFlyer();
     updateFlyer();
