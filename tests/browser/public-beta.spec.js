@@ -47,7 +47,8 @@ test('the calendar links to About without a named footer credit', async ({page})
   await expect(page.getByRole('heading',{name:'Why SHOWS exists'})).toBeVisible();
   await expect(page.getByRole('link',{name:'Read the story behind SHOWS'})).toHaveAttribute('href','https://julieowens.me/projects/shows-case-study/');
   await expect(page.getByText(/independent project by Julie Owens/)).toBeVisible();
-  await expect(page.getByRole('link',{name:'explore the public source code on GitHub'})).toHaveAttribute('href','https://github.com/julegan/shows');
+  await expect(page.locator('main')).not.toContainText('GitHub');
+  await expect(page.locator('a[href*="github.com/julegan/shows"]')).toHaveCount(0);
 });
 
 for (const width of [320, 1440]) {
@@ -113,9 +114,11 @@ test('submission and event correction send only review data and restore focus', 
   await expect(dialog).toBeVisible();
   await expect(dialog.getByText('Your report will be public.',{exact:false})).toBeVisible();
   await expect(dialog.locator('#feedbackCategory')).toHaveValue('missing-event');
+  await expect(dialog.locator('#feedbackCategory')).toBeHidden();
   await dialog.getByLabel('Original event or announcement link').fill('https://example.com/announcement');
-  await dialog.getByLabel('Details (required)').fill('Fixture show missing from the test calendar.');
-  await dialog.getByRole('button',{name:'Send report'}).click();
+  await dialog.getByLabel('Show details (required)').fill('Fixture show missing from the test calendar.');
+  await dialog.getByRole('button',{name:'Send for review'}).click();
+  await expect(dialog.locator('#feedbackStatus')).toContainText('within a few days');
   await dialog.getByRole('button',{name:'Done'}).click();
   await expect(submitShow).toBeFocused();
   expect(reports[0]).toEqual({category:'missing-event',details:'Fixture show missing from the test calendar.',link:'https://example.com/announcement',eventId:'',token:'fixture-token'});
@@ -131,7 +134,7 @@ test('submission and event correction send only review data and restore focus', 
   await expect(dialog.locator('#feedbackCategory')).toHaveValue('correction');
   await dialog.locator('#feedbackCategory').selectOption('cancellation');
   await dialog.getByLabel('Details (required)').fill('The organizer announced this fixture show was canceled.');
-  await dialog.getByRole('button',{name:'Send report'}).click();
+  await dialog.getByRole('button',{name:'Send feedback'}).click();
   await dialog.getByRole('button',{name:'Done'}).click();
   await expect(report).toBeFocused();
   expect(reports[1].category).toBe('cancellation');
@@ -169,11 +172,15 @@ test('small-screen reports explain requirements and keep input through errors', 
   await page.getByRole('link',{name:'Submit a show'}).click();
   const dialog = page.locator('#feedbackDialog');
   expect(await dialog.evaluate(el=>el.scrollWidth <= el.clientWidth)).toBe(true);
+  const showDetails = dialog.getByLabel('Show details (required)');
+  await expect(showDetails).toHaveAccessibleDescription(/lineup.*10–2,000.*public/);
+  await expect(dialog.getByLabel('Report type')).toBeHidden();
+  await page.keyboard.press('Escape');
+  await page.getByRole('link',{name:'Feedback, corrections & support'}).click();
   const details = dialog.getByLabel('Details (required)');
-  await expect(details).toHaveAccessibleDescription(/lineup.*10–2,000.*public/);
   await details.fill('Fixture listing on Friday');
   await dialog.getByLabel('Report type').selectOption('cancellation');
-  await expect(dialog).toHaveAccessibleName('Report a cancellation');
+  await expect(dialog).toHaveAccessibleName('Feedback & support');
   await expect(details).toHaveAccessibleDescription(/canceled/);
   const link = dialog.locator('#feedbackLink');
   await link.fill('http://example.com/event');

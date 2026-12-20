@@ -5,6 +5,11 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## December 19 — Bloodline submission MVP (review proposed)
+
+Public source repository stays public; the website stops promoting or naming it. Public text-only report disclosure remains explicit. Proposal: preserve full sticky wordmark, add sticker-style submission CTA and a distinct feedback/correction/support entry with shared validation. Acknowledge submissions and state typical review within a few days; no receipt/status tracking, account, email collection or second repository for MVP. Optional flyer remains gated, private and owner-activated only after the existing provider/setup verification. Local tests: feedback UI and all 12 mocked server-side flyer tests pass; browser/device and hosted preview verification pending. No production activation or data changes.
+
+
 ## December 18 beta trust: Showdown link recovery, Starday dated holds and standalone Coffin admission
 
 Post-#347 [collector run 50408088853](https://github.com/julegan/shows/actions/runs/50408088853) succeeded: 66 approved P0 listings, two holds attached to approved listings, two possible components and one unmatched identity hold, versus four unmatched before #347; nine unresolved approved-source rechecks and 85 undated holds remained. Three original Etix sold-out-labeled links were correctly associated with existing listings. Coffin's original Amargada source description newly retained by #347 expressly offers separate dance-party cover admission as an alternative to Krampus ticket inclusion. Proposed a narrowly scoped **owner-review-only** exception for that distinct original DJ identity with one earlier verified bill; separate admission must be explicit, no price automatically populated, no trust policy change. Dark Duchess remains held: the original verified date/link do not establish separate room/admission. No new additions in run 149.

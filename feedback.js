@@ -20,10 +20,17 @@
   const eventNotice = document.getElementById("feedbackEvent");
   const title = document.getElementById("feedbackTitle");
   const category = document.getElementById("feedbackCategory");
+  const missingCategory = category.querySelector('option[value="missing-event"]');
   const link = document.getElementById("feedbackLink");
   const details = document.getElementById("feedbackDetails");
   const flyerSection = document.getElementById("feedbackFlyerSection");
   const flyer = document.getElementById("feedbackFlyer");
+  const camera = document.getElementById("feedbackCamera");
+  const flyerPreview = document.getElementById("feedbackFlyerPreview");
+  const flyerName = document.getElementById("feedbackFlyerName");
+  const recovery = document.getElementById("feedbackRecovery");
+  let activePicker = flyer;
+  let previewURL = "";
   const flyerSelected = document.getElementById("feedbackFlyerSelected");
   const flyerRights = document.getElementById("feedbackFlyerRights");
   const flyerRemove = document.getElementById("feedbackFlyerRemove");
@@ -41,12 +48,39 @@
     return "";
   }
   function selectedFlyer() {
-    const file = flyerSection.hidden ? null : flyer.files?.[0];
+    const file = flyerSection.hidden ? null : activePicker.files?.[0];
     return file && !flyerProblem(file) ? file : null;
   }
   function actionForForm() { return selectedFlyer() && !preview ? "shows_flyer" : "shows_feedback"; }
+  function clearThumbnail() {
+    if (previewURL) URL.revokeObjectURL(previewURL);
+    previewURL = "";
+    flyerPreview.hidden = true;
+    flyerPreview.removeAttribute("src");
+    flyerName.textContent = "";
+  }
+  function setThumbnail() {
+    clearThumbnail();
+    const file = activePicker.files?.[0];
+    if (!file) return;
+    flyerName.textContent = file.name;
+    if (!flyerProblem(file)) {
+      previewURL = URL.createObjectURL(file);
+      flyerPreview.src = previewURL;
+      flyerPreview.hidden = false;
+    }
+  }
+  function clearRecovery() {
+    recovery.hidden = true;
+    recovery.textContent = "";
+    submit.textContent = category.value === "missing-event" ? "Send for review" : "Send feedback";
+  }
   function clearFlyer() {
     flyer.value = "";
+    camera.value = "";
+    activePicker = flyer;
+    camera.setCustomValidity("");
+    clearThumbnail();
     flyerRights.checked = false;
     flyer.setCustomValidity("");
     flyerError.textContent = "";
@@ -55,10 +89,11 @@
     const visible = (flyersEnabled || preview) && category.value === "missing-event" && !eventId;
     if (!visible) clearFlyer();
     flyerSection.hidden = !visible;
-    flyer.disabled = busy || !visible;
-    const file = visible ? flyer.files?.[0] : null;
+    camera.disabled = flyer.disabled = busy || !visible;
+    const file = visible ? activePicker.files?.[0] : null;
     const problem = flyerProblem(file);
-    flyer.setCustomValidity(problem);
+    flyer.setCustomValidity(activePicker === flyer ? problem : "");
+    camera.setCustomValidity(activePicker === camera ? problem : "");
     flyerError.textContent = problem;
     flyerSelected.hidden = !file;
     flyerRights.parentElement.hidden = !file || Boolean(problem);
@@ -70,12 +105,21 @@
     flyerPrivacy.hidden = !privateSubmission;
     details.setAttribute("aria-describedby", "feedbackHint " + (privateSubmission ? "feedbackFlyerPrivacy" : "feedbackPrivacy"));
   }
-  function attachmentChanged() {
+  function attachmentChanged(event) {
+    if (event?.target === camera || event?.target === flyer) {
+      activePicker = event.target;
+      const other = activePicker === camera ? flyer : camera;
+      other.value = "";
+      other.setCustomValidity("");
+    }
+    clearRecovery();
     flyerRights.checked = false;
     updateFlyer();
+    setThumbnail();
     if (dialog.open) refreshVerification();
   }
   flyer.addEventListener("change", attachmentChanged);
+  camera.addEventListener("change", attachmentChanged);
   flyerRemove.addEventListener("click", () => {
     clearFlyer();
     attachmentChanged();
@@ -90,7 +134,16 @@
   };
   function describeReport() {
     const [heading, hint] = prompts[category.value];
-    title.textContent = heading;
+    const submitting = category.value === "missing-event";
+    title.textContent = submitting ? heading : "Feedback & support";
+    document.getElementById("feedbackCategoryLabel").hidden = submitting;
+    category.hidden = submitting;
+    document.getElementById("feedbackDetailsLabel").textContent = submitting ? "Show details (required)" : "Details (required)";
+    document.getElementById("feedbackLinkLabel").textContent = submitting ? "Original event or announcement link (optional)" : "Related link (optional)";
+    document.getElementById("feedbackIntro").textContent = submitting ?
+      "We check shows against original announcements. Submission does not guarantee publication." :
+      "Tell us about a correction, cancellation, question, problem or suggestion.";
+    clearRecovery();
     document.getElementById("feedbackHint").textContent = hint + " (10–2,000 characters)";
   }
   category.addEventListener("change", () => {
@@ -164,8 +217,12 @@
     eventNotice.textContent = eventId ? "Listing: " + options.eventTitle : "";
     form.hidden = false;
     done.hidden = true;
+    const startingCategory = options.category || "idea";
+    // The show entry and the general feedback entry share validation, not report-type choices.
+    if (startingCategory === "missing-event") category.append(missingCategory);
+    else missingCategory.remove();
     form.reset();
-    category.value = options.category || "idea";
+    category.value = startingCategory;
     describeReport();
     clearFlyer();
     updateFlyer();
@@ -174,7 +231,7 @@
     details.setCustomValidity("");
     message("");
     dialog.showModal();
-    category.focus();
+    title.focus();
     dialog.scrollTop = 0;
     await refreshVerification();
   }
@@ -195,6 +252,7 @@
     activeRequest?.abort();
     activeRequest = null;
     busy = false;
+    clearFlyer();
     if (widgetId !== null) window.turnstile?.reset(widgetId);
     if (previousFocus && previousFocus.isConnected) previousFocus.focus();
   });
@@ -224,6 +282,7 @@
       eventId,
       token
     };
+    clearRecovery();
     const currentSession = session;
     const controller = new AbortController();
     activeRequest = controller;
@@ -281,11 +340,26 @@
       form.hidden = true;
       done.hidden = false;
       message(preview ? (file ? "Test complete. Your flyer stayed on your device. The test report was discarded." : "Test complete. This report was discarded.") :
-        file ? "Thank you — your flyer and details were sent for review. Publication is not guaranteed." :
-        "Thank you — your feedback was sent for review.");
+        payload.category === "missing-event" ?
+          "Thank you for contributing. We typically review submissions within a few days. Publication is not guaranteed." :
+          "Thank you for your feedback. We typically review reports within a few days.");
       done.focus();
     } catch (error) {
-      if (currentSession === session && dialog.open) message(error.safeMessage || "Couldn’t send your report. Please try again.");
+      if (currentSession === session && dialog.open) {
+        const explanation = error.safeMessage || "Couldn’t send your report. Please try again.";
+        if (file) {
+          message("");
+          recovery.textContent = explanation + " Your details, flyer and artwork permission are still here. Retry, select another image, or remove the flyer to submit details only.";
+          recovery.hidden = false;
+          submit.textContent = "Retry submission";
+          recovery.focus();
+        } else {
+          recovery.textContent = explanation;
+          recovery.hidden = false;
+          recovery.focus();
+          message("");
+        }
+      }
     } finally {
       // Siteverify tokens are single-use. Reset after each attempted submission.
       if (currentSession === session) {

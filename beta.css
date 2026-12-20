@@ -75,3 +75,46 @@ html:has(.handbill-masthead) { overflow-anchor: none; }
 }
 .preview-search-primary { font-size: .875rem; }
 .preview-search-primary input { font-weight: 400; font-size: 1rem; }
+
+/* Bloodline: printed sticker as the primary contribution action; retain the full masthead. */
+.handbill-masthead .masthead-line { grid-column: 1; grid-row: 1; min-width: 0; margin-inline-end: 1.5rem; }
+.handbill-masthead h1 { grid-column: 1; grid-row: 2; }
+.handbill-masthead .handbill-nav { grid-column: 2; grid-row: 2; }
+.sticker-submit { grid-column: 2; grid-row: 1; justify-self: end; align-self: center; width: 180px; min-height: 44px; display: block; position: relative; text-decoration: none; }
+.sticker-art { display: block; width: 100%; height: auto; overflow: visible; pointer-events: none; }
+.sticker-focus { opacity: 0; }
+.sticker-submit:is(:hover,:focus-visible) .sticker-focus { opacity: 1; }
+.sticker-submit:focus-visible { outline: none; }
+#searchPanel input:focus-visible, .preview-style-chip:focus-visible { outline: 2px solid #c1bbb0; outline-offset: 2px; }
+@media (max-width: 680px) {
+  .handbill-masthead { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 0 .3rem; }
+  .handbill-masthead .masthead-line { grid-column: 1 / -1; grid-row: 1; margin: 0; padding: 0; display: grid; gap: 0; }
+  .handbill-masthead .masthead-line span:first-child { min-height: 50px; padding-inline-end: 160px; display: flex; align-items: center; }
+  .handbill-masthead .masthead-line span:last-child { text-align: left; padding-bottom: .15rem; }
+  .handbill-masthead .sticker-submit { width: 154px; align-self: start; }
+  .handbill-masthead h1 { grid-column: 1 / -1; margin-block: .35rem .65rem; }
+  .handbill-masthead .handbill-nav { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (max-height: 520px) {
+  .handbill-masthead .masthead-line { display: none; }
+  .handbill-masthead h1 { grid-column: 1; grid-row: 1; }
+  .handbill-masthead .handbill-nav { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (forced-colors: active) {
+  .sticker-submit { border: 1px solid ButtonText; padding: 8px; min-height: 44px; display: grid; place-items: center; }
+  .sticker-submit .sr-only { position: static; clip: auto; width: auto; height: auto; margin: 0; }
+  .sticker-art { display: none; }
+  .sticker-submit:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+}
+
+/* Attachment controls are native pickers, with a local-only preview and explicit recovery. */
+.shows-feedback-dialog .feedback-file-buttons { display: flex; flex-wrap: wrap; gap: .5rem; position: relative; }
+.shows-feedback-dialog .feedback-file-buttons input[type=file] { position: absolute; clip-path: inset(50%); overflow: hidden; white-space: nowrap; width: 1px; height: 1px; min-height: 0; padding: 0; }
+.feedback-file-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .5rem .7rem; border: 1px solid var(--control-border); border-radius: 4px; background: var(--surface-raised); cursor: pointer; }
+.feedback-file-buttons input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: 2px; }
+.feedback-file-buttons input:disabled + label { opacity: .55; cursor: default; }
+.feedback-file-summary { min-width: 0; display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; border: 1px solid var(--hair); background: var(--cream); padding: .55rem; border-radius: 4px; }
+.feedback-file-summary img { width: 48px; height: 58px; object-fit: contain; }
+.feedback-file-summary span { flex: 1 1 80px; min-width: 0; overflow-wrap: anywhere; font-size: .875rem; }
+#feedbackRecovery { color: var(--ink); background: #342327; border: 1px solid #ce5f68; border-radius: 4px; padding: .7rem; line-height: 1.45; margin: .4rem 0; }
+#feedbackFlyerError { color: #f0a8ae; }
