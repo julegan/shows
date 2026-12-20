@@ -1,10 +1,10 @@
-# Portland music & independent culture source scout — 2026-12-17
+# Portland music & independent culture source scout — 2026-12-19
 
 **Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.
 
 This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**32 source pages attempted; 4 inaccessible/changed; 2 newly discovered links; 230 total recorded research leads.**
+**32 source pages attempted; 4 inaccessible/changed; 1 newly discovered links; 231 total recorded research leads.**
 
 ## Source health
 
@@ -47,8 +47,7 @@ This scout reads a bounded, editorially selected mix of original music venues, o
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/33805811/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | sm-3--> Buy Tickets |
-| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/56141431/low-bar-chorale-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | sm-3--> Buy Tickets |
+| registry-the-six | [GET TIX HERE: https://tinyurl.com/Asilo103](https://tinyurl.com/Asilo103) | possible-music-ticket-or-organizer-source | t-Punk. Gothic Rock. Industrial & everything in between! 9:00PM - 2:00AM. $10 cover all night. 21+ GET TIX HERE: https://tinyurl.com/Asilo103 <a href="/the-sx/d |
 
 ## First-party venue connection watches
 
