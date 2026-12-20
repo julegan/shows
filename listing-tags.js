@@ -2554,7 +2554,11 @@
       "Jazz"
     ],
     "url": "https://mae-sun.bandcamp.com/track/one",
-    "basis": "Artist release tags jazz and contemporary jazz; original venue ticket identifies annual MAE.SUN party."
+    "basis": "Artist release tags jazz and contemporary jazz; original venue ticket identifies annual MAE.SUN party.",
+    "identityUrls": [
+      "https://mae-sun.bandcamp.com/album/vol-3-reverence",
+      "https://mae-sun.bandcamp.com/"
+    ]
   },
   "ben-rice-pdx": {
     "name": "Ben Rice",
@@ -2581,7 +2585,10 @@
       "Country"
     ],
     "url": "https://jennydontandthespurs.bandcamp.com/",
-    "basis": "Artist identifies country western band; original venue ticket names Cowboy Prom performer."
+    "basis": "Artist identifies country western band; original venue ticket names Cowboy Prom performer.",
+    "identityUrls": [
+      "https://jennydontandthespurs.bandcamp.com/album/live-at-the-jenny"
+    ]
   },
   "camp-crush-pdx": {
     "name": "Camp Crush",
@@ -2590,7 +2597,11 @@
       "Electronic & dance"
     ],
     "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
-    "basis": "Original show page identifies supporting Camp Crush as synth-pop duo."
+    "basis": "Original show page identifies supporting Camp Crush as synth-pop duo.",
+    "identityUrls": [
+      "https://campcrush.bandcamp.com/album/up-at-night",
+      "https://campcrush.bandcamp.com/"
+    ]
   },
   "the-macks-pdx": {
     "name": "The Macks",
@@ -3193,7 +3204,11 @@
       "Hardcore"
     ],
     "url": "https://www.bighassle.com/flooding",
-    "basis": "Artist's publicity agency describes noise rock, post-punk and post-hardcore."
+    "basis": "Artist's publicity agency describes noise rock, post-punk and post-hardcore.",
+    "identityUrls": [
+      "https://floodingks.bandcamp.com/track/this-will-all-burn",
+      "https://floodingks.bandcamp.com/"
+    ]
   },
   "her-new-knife": {
     "name": "Her New Knife",
@@ -3203,7 +3218,11 @@
       "Rock"
     ],
     "url": "https://hernewknife.bandcamp.com/track/lyre-3",
-    "basis": "Artist's release tags include alternative, noise rock and shoegaze; the same joint tour bill is confirmed by the April 1 Substation promoter listing."
+    "basis": "Artist's release tags include alternative, noise rock and shoegaze; the same joint tour bill is confirmed by the April 1 Substation promoter listing.",
+    "identityUrls": [
+      "https://hernewknife.bandcamp.com/album/chrome-is-lullaby",
+      "https://hernewknife.bandcamp.com/"
+    ]
   },
   "jerrys-middle-finger": {
     "name": "Jerry’s Middle Finger",
@@ -3243,7 +3262,10 @@
       "Rock"
     ],
     "url": "https://www.soundofliberation.com/artists/brant-bjork",
-    "basis": "Artist's booking agency describes his stoner rock and desert rock career."
+    "basis": "Artist's booking agency describes his stoner rock and desert rock career.",
+    "identityUrls": [
+      "https://heavypsychsoundsrecords.bandcamp.com/album/brant-bjork-brant-bjork"
+    ]
   },
   "ural-thomas-the-pain": {
     "name": "Ural Thomas & The Pain",
@@ -3403,7 +3425,10 @@
       "Metal"
     ],
     "url": "https://kscopemusic.com/artists/tesseract/",
-    "basis": "The band's label describes its modern metal music."
+    "basis": "The band's label describes its modern metal music.",
+    "identityUrls": [
+      "https://kscopemusic.bandcamp.com/album/portals"
+    ]
   },
   "wolves-in-the-throne-room": {
     "name": "Wolves in the Throne Room",
@@ -3435,7 +3460,10 @@
       "Metal"
     ],
     "url": "https://agoniarecords.com/en_us/decrepit_birth",
-    "basis": "The band's label describes brutal technical death metal."
+    "basis": "The band's label describes brutal technical death metal.",
+    "identityUrls": [
+      "https://agoniarecords.bandcamp.com/album/axis-mundi"
+    ]
   },
   "sonnam-pdx": {
     "name": "Sonnam",
@@ -3476,7 +3504,11 @@
       "Metal"
     ],
     "url": "https://nile-official.com/",
-    "basis": "The official band site identifies technical death metal."
+    "basis": "The official band site identifies technical death metal.",
+    "identityUrls": [
+      "https://nile.bandcamp.com/album/in-their-darkened-shrines",
+      "https://nile.bandcamp.com/"
+    ]
   },
   "coroner": {
     "name": "Coroner",
@@ -3765,6 +3797,43 @@
     ],
     "url": "https://uniqueleaderrecords.bandcamp.com/track/eulogy-of-ashes",
     "basis": "Record label describes the band's melodic death metal direction."
+  },
+  "fake-dust-pdx": {
+    "name": "Fake Dust",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://ironlungrecords.bigcartel.com/product/fake-dust-decrepitizing-din-of-the-cerebral-psyopticon-lp",
+    "basis": "Original Black Water/Subvert listing names Fake Dust and links its artist release; Iron Lung Records identifies the Portland grindcore band and publishes this release/player.",
+    "identityUrls": [
+      "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
+      "https://fakedust1.bandcamp.com/album/demo-2022"
+    ]
+  },
+  "the-fur-coats-pdx": {
+    "name": "The Fur Coats",
+    "styles": [
+      "Pop",
+      "R&B & soul"
+    ],
+    "url": "https://thefurcoats.com/",
+    "basis": "The Portland psychedelic pop/soul band's own website publishes its Mirror Gazing player; original Turn! Turn! Turn! ticket identifies the act.",
+    "identityUrls": [
+      "https://furcoats.bandcamp.com/album/mirror-gazing",
+      "https://furcoats.bandcamp.com/"
+    ]
+  },
+  "nowhere-flower-pdx": {
+    "name": "Nowhere Flower",
+    "styles": [
+      "Noise & experimental"
+    ],
+    "url": "https://tobirarecords.com/en/products/nowhere-flower-ruts-the-place-tape",
+    "basis": "Original Turn! Turn! Turn! ticket names Nowhere Flower; artist Bandcamp identifies Portland, and the record retailer publishes the matching release/player.",
+    "identityUrls": [
+      "https://nowhereflower.bandcamp.com/album/ruts-the-place",
+      "https://nowhereflower.bandcamp.com/"
+    ]
   }
 };
   const artistBills = {
@@ -3982,11 +4051,11 @@
     "date": "2026-12-26",
     "url": "https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257",
     "artists": [
-      "marcia-bassett"
+      "marcia-bassett",
+      "nowhere-flower-pdx"
     ],
     "remaining": [
       "St Celfer",
-      "Nowhere Flower",
       "The Tenses"
     ]
   },
@@ -5332,6 +5401,34 @@
       "as-the-life-leaves-your-eyes"
     ],
     "remaining": []
+  },
+  "pdx-subvert-6b1f75a21a000ff53db909bd": {
+    "title": "Fake Dust / Level / Verdant Force / Zero Sanity",
+    "venue": "Black Water",
+    "date": "2027-01-02",
+    "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
+    "artists": [
+      "fake-dust-pdx"
+    ],
+    "remaining": [
+      "Level",
+      "Verdant Force",
+      "Zero Sanity"
+    ]
+  },
+  "auto-turn-turn-turn-2026-12-31-bd7f5be03643": {
+    "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-31",
+    "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+    "artists": [
+      "the-fur-coats-pdx"
+    ],
+    "remaining": [
+      "Dirt Twins",
+      "Sad Horse",
+      "RLLRBLL"
+    ]
   }
 };
   // A source-listed name is not identity evidence on its own. Match an explicit
