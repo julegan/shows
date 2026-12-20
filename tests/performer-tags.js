@@ -1,6 +1,6 @@
 "use strict";
 const assert = require("node:assert/strict");
-const {performerTags,collect} = require("../scripts/collect-performer-tags");
+const {performerTags,performerEvidence,collect} = require("../scripts/collect-performer-tags");
 const {coverage} = require("../scripts/report-tag-coverage");
 // Reviewed December 18 occurrences: source identity is exact, including the
 // date, room, bill title and original source URL. A changed bill is re-reviewed.
@@ -39,11 +39,22 @@ function card(name, terms) {
     '<p class="PerformerLink text-center"><a href="https://support.bandcamp.com/">Artist</a></p></div>';
 }
 const html = page + card("Support","punk, post-punk, portland") + card("Unrelated","jazz");
+const embed = '<iframe src="https://bandcamp.com/EmbeddedPlayer/track=1234567/size=large/"><a href="https://support.bandcamp.com/track/release">Release</a></iframe>';
+const recordingCard=page+card("Support","unknown term").replace("</div>",embed+"</div>");
+assert.equal(performerTags(recordingCard,event).length,0);
+assert.equal(performerEvidence(recordingCard,event)[0].recording.trackId,"1234567");
+assert.equal(performerEvidence(recordingCard.replace("https://support.bandcamp.com/track/release","https://wrong.bandcamp.com/track/release"),event)[0].recording,undefined);
+assert.equal(performerEvidence(recordingCard.replace("track=1234567","album=1234567"),event)[0].recording,undefined);
 assert.deepEqual(performerTags(html,event).map(a=>[a.name,a.styles]),[["Support",["Punk","Post-punk"]]]);
 for (const changed of [html.replace("December 12","December 13"),html.replace("Mark Lounge","Other Venue"),
   html.replace("Headliner, Support -","Another bill -"), html.replace("punk, post-punk, portland","Portland")])
   assert.deepEqual(performerTags(changed,event),[]);
 (async () => {
+  const linkOnly = [{...event}];
+  assert.equal((await collect(linkOnly,"2026-12-06",async()=>recordingCard)).changed,1);
+  assert.equal(linkOnly[0].category,"Unclassified");
+  assert.equal(linkOnly[0].performerLinks[0].recording.trackId,"1234567");
+  assert.equal((await collect(linkOnly,"2026-12-06",async()=>recordingCard)).changed,0);
   const listings = [{...event,classificationSourceUrl:"https://example.org/reviewed-bill",classificationEvidence:"Earlier review"}];
   assert.equal((await collect(listings,"2026-12-06",async()=>html)).changed,1);
   assert.equal((await collect(listings,"2026-12-06",async()=>html)).changed,0);

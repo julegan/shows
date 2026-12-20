@@ -120,5 +120,36 @@ test('featured artist embeds load on request and unload on switch and close', as
   await page.clock.setFixedTime(new Date('2026-12-21T12:00:00-08:00'));
   await page.goto('http://127.0.0.1:8000/?event=' + eventId);
   await expect(dialog).toBeVisible();
-  await expect(lineup).toHaveCount(0);
+  // The event can be opened through a shared URL after its featured week.
+  // Its verified recordings no longer disappear when the carousel rotates.
+  await expect(lineup.getByRole('heading')).toBeVisible();
+  await expect(lineup.getByRole('button', {name: 'Load player for Nightfell'})).toBeVisible();
+  const nonfeaturedSignals = await page.evaluate(() => window.musicEvents.filter(record => record.name === 'shows_music_impression'));
+  expect(nonfeaturedSignals.at(-1).params).toMatchObject({featured:false,component:'artist_lineup'});
+});
+
+test('ordinary upcoming DJ listing offers a verified track and a profile link without feature artwork', async ({page}) => {
+  await page.clock.setFixedTime(new Date('2026-12-20T12:00:00-08:00'));
+  const id = 'nonfeatured-dj';
+  const url = 'https://example.org/dj';
+  const fixture = {id,title:'Sample DJ & Other Act',venue:'Test Venue',category:'Music',eventFormat:'dj',
+    startsAt:'2026-12-21T20:00:00-08:00',sourceCheckedAt:'2026-12-20',url,sources:[{kind:'organizer',url}],tags:[],
+    performerLinks:[
+      {name:'Sample DJ',url:'https://sample-dj.bandcamp.com/',sourceUrl:url,recording:{url:'https://sample-dj.bandcamp.com/track/release',trackId:'1234567',release:'Release',checkedAt:'2026-12-20',evidenceUrl:url}},
+      {name:'Other Act',url:'https://other-act.bandcamp.com/',sourceUrl:url}
+    ]};
+  await page.route('**/analytics.js*',route=>route.fulfill({contentType:'application/javascript',body:''}));
+  await page.route('**/events.js*',route=>route.fulfill({contentType:'application/javascript',body:'window.SHOWS_EVENTS = '+JSON.stringify([fixture])+';'}));
+  await page.route('https://bandcamp.com/EmbeddedPlayer/**',route=>route.fulfill({contentType:'text/html',body:'<p>Provider fixture</p>'}));
+  await page.goto('http://127.0.0.1:8000/?event='+id);
+  const sheet=page.locator('#eventDialog');
+  const lineup=sheet.getByRole('region',{name:'Listen to the lineup'});
+  await expect(lineup.getByRole('link',{name:'Open on Bandcamp'})).toHaveCount(2);
+  await expect(lineup.getByRole('button',{name:/Load player/})).toHaveCount(1);
+  await expect(lineup.locator('iframe')).toHaveCount(0);
+  await lineup.getByRole('button',{name:'Load player for Sample DJ'}).click();
+  await expect(lineup.locator('iframe')).toHaveAttribute('src',/track=1234567\/size=large\/tracklist=false\/artwork=small\//);
+  await page.keyboard.press('Escape');
+  await expect(sheet).toBeHidden();
+  await expect(sheet.locator('iframe')).toHaveCount(0);
 });

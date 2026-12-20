@@ -31,6 +31,7 @@
     "basis": "The Dec 2026 organizer interview describes the fundraiser's variety show including burlesque and comedy. The official Aladdin listing and official after-party host confirm the Dec 18 event and children's hospital beneficiary (https://www.luckydevillounge.com/single-post/tatas-for-toys-official-after-party-at-lucky-devil-lounge)."
   },
   "auto-turn-turn-turn-2026-12-19-ed5bbdbcd0f6": {
+    "listeningArtists": [{"artistId":"buddy-wynkoop-pdx","name":"Buddy Wynkoop","url":"https://buddywynkoop.bandcamp.com/","styles":["Punk"],"checkedAt":"2026-12-18"}],
     "title": "Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton",
     "venue": "Turn! Turn! Turn!",
     "date": "2026-12-19",
@@ -75,6 +76,7 @@
     "basis": "Original Atlantis venue page explicitly describes live Arabic, Turkish, Armenian, Persian and Kurdish music by the named group."
   },
   "auto-turn-turn-turn-2026-12-20-c91700a3d805": {
+    "listeningArtists": [{"artistId":"happy-sad-face-la","name":"Happy Sad Face","url":"https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart","styles":["Pop"],"checkedAt":"2026-12-20"}],
     "title": "Junkface + Happy Sad Face (LA) + Sweet Treats",
     "venue": "Turn! Turn! Turn!",
     "date": "2026-12-20",
@@ -102,6 +104,7 @@
     "basis": "The venue's event-specific description names a rotating roster of DJs and musicians for the weekly cigar social; genres and artists for this date are unspecified."
   },
   "auto-the-off-beat-2026-12-23-60192b76e1b8": {
+    "listeningArtists": [{"artistId":"king-edo-pdx","name":"King E.D.O","url":"https://kingedo.bandcamp.com/","styles":["Hip-hop & rap"],"checkedAt":"2026-12-18"}],
     "title": "12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr",
     "venue": "The Off Beat",
     "date": "2026-12-23",
@@ -5299,6 +5302,26 @@
       return null;
     return binding;
   }
+  // Listening reuses the same identity rules as classification. A name alone
+  // (including a repeated bill title) is not a reusable artist binding.
+  function reviewedArtistIdentities(e) {
+    const binding = reviewedArtistBill(e);
+    if (binding) return binding.artists.filter(id => Object.hasOwn(artists, id)).map(id => ({artistId:id, ...artists[id]}));
+    const review = bills[e.id];
+    const exact = review?.title === e.title && review.venue === e.venue && review.date === String(e.startsAt || "").slice(0,10) && review.eventUrl === e.url;
+    const listening = exact ? review.listeningArtists || [] : [];
+    if (!(e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) return listening;
+    const performers = [...(e.sourcePerformers || []), ...(e.performerTags || []).map(a => ({name:a.name, urls:[a.url]})), ...(e.performerLinks || []).filter(a=>!a.sourceUrl||a.sourceUrl===e.url).map(a => ({name:a.name, urls:[a.url]}))];
+    const ids = new Set();
+    for (const performer of performers) {
+      const {matches} = inspectArtistIdentity(performer);
+      if (matches.length === 1) {
+        const entry = Object.entries(artists).find(([,artist]) => artist === matches[0]);
+        if (entry) ids.add(entry[0]);
+      }
+    }
+    return [...listening,...[...ids].map(id => ({artistId:id, ...artists[id]}))];
+  }
   function artistReview(e) {
     const binding = reviewedArtistBill(e);
     if (!binding) return e.category === "Music" ? sourceArtistReview(e.sourcePerformers) : null;
@@ -5368,7 +5391,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill};
+  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();

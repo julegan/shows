@@ -168,6 +168,113 @@
       artistId, provider: "bandcamp", checkedAt: recordingCheckedAt, ...bandcampRecordings[artistId]
     }));
   }
+  // Accept only artist/label Bandcamp links which are already bound to the
+  // named performer by reviewed artist identity or an original source card.
+  // A profile/release URL is not an embed ID and cannot manufacture a player.
+  function bandcampUrl(value) {
+    try {
+      const u = new URL(value);
+      if (u.protocol !== "https:" || u.username || u.password || u.port ||
+          !/^[a-z0-9-]+\.bandcamp\.com$/.test(u.hostname) ||
+          !/^\/(?:music\/?|album\/[a-z0-9-]+\/?|track\/[a-z0-9-]+\/?)?$/.test(u.pathname)) return null;
+      return u.origin + u.pathname.replace(/\/$/, "");
+    } catch (_) { return null; }
+  }
+  const artistName = value => String(value || "").normalize("NFC").toLowerCase().trim().replace(/\s+/g," ");
+  function playerType(act) {
+    if (act.provider !== "bandcamp" || !bandcampUrl(act.url)) return null;
+    const album = typeof act.albumId === "string" && /^\d+$/.test(act.albumId);
+    const track = typeof act.trackId === "string" && /^\d+$/.test(act.trackId);
+    if (album === track) return null;
+    const type = album ? "album" : "track";
+    if (!new URL(act.url).pathname.startsWith("/"+type+"/")) return null;
+    return [type,album ? act.albumId : act.trackId];
+  }
+  function isMusicEvent(e) {
+    return e.category === "Music" || !!e.performerLinks?.length || ["live","dj"].includes(e.eventFormat) ||
+      (e.eventTypes || []).some(t => ["Live music","DJ sets","Music"].includes(t));
+  }
+  const sourceKey = (name,url) => artistName(name)+"|"+bandcampUrl(url);
+  function originalRecording(e,act) {
+    if (act.sourceUrl && act.sourceUrl !== e.url) return null;
+    const recording = act.recording, url = bandcampUrl(act.url);
+    return url && recording && /^\d{4}-\d{2}-\d{2}$/.test(recording.checkedAt || "") &&
+      typeof recording.release === "string" && recording.release.trim() && bandcampUrl(recording.url) &&
+      new URL(recording.url).origin === new URL(url).origin && recording.evidenceUrl === e.url &&
+      (e.sources || []).some(s => s.kind === "organizer" && s.url === e.url) &&
+      playerType({...recording,provider:"bandcamp"}) ? recording : null;
+  }
+  function recordingIndex(records) {
+    const index = new Map();
+    for (const e of records) for (const a of (e.performerLinks || [])) {
+      const recording = originalRecording(e,a);
+      if (!recording) continue;
+      const key = sourceKey(a.name,a.url), existing = index.get(key);
+      // A later original checked reference wins; stable order for equal dates.
+      if (!existing || (recording.checkedAt+"|"+recording.url) > (existing.checkedAt+"|"+existing.url)) index.set(key,recording);
+    }
+    return index;
+  }
+  function listeningEvidence(e, index = new Map()) {
+    if (!isMusicEvent(e)) return {lineup:[], identities:[], unresolved:[]};
+    const identities = listingTags.reviewedArtistIdentities(e);
+    const lineup = [...(e.musicLineup || [])];
+    const add = act => {
+      if (!act.name || !bandcampUrl(act.url)) return;
+      if (!lineup.some(a => a.artistId === act.artistId ||
+          (artistName(a.name) === artistName(act.name) && bandcampUrl(a.url) === bandcampUrl(act.url)))) {
+        // Where two supplied URLs disagree about a same-name artist, retain
+        // the reviewed recording, not an unconfirmed alternative identity.
+        if (!lineup.some(a => artistName(a.name) === artistName(act.name))) lineup.push(act);
+      }
+    };
+    for (const artist of identities) {
+      const recordings = musicLineup(artist.artistId);
+      if (recordings.length) { recordings.forEach(add); continue; }
+      const urls = [artist.url, ...(artist.identityUrls || [])].map(bandcampUrl).filter(Boolean);
+      const url = urls[0];
+      const recording = urls.map(u => index.get(sourceKey(artist.name,u))).find(Boolean);
+      if (url) add({artistId:artist.artistId, name:artist.name, genre:artist.styles?.[0],
+        provider:"bandcamp",url,checkedAt:artist.checkedAt, evidence:"reviewed-artist-identity",
+        ...(recording ? {...recording,evidence:"reused-original-performer-embed"} : {})});
+    }
+    // Original, event-specific performer link evidence is already retained by
+    // the supported importers. No Bandcamp fetch, name-only search or site-wide
+    // extraction takes place during refresh or on a calendar visit.
+    if ((e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) {
+      const candidates = [...(e.performerLinks || []).filter(a => !a.sourceUrl || a.sourceUrl === e.url).map(a => ({name:a.name,urls:[a.url],recording:originalRecording(e,a)})),
+        ...(e.performerTags || []).map(a => ({name:a.name,urls:[a.url],genre:a.styles?.[0]})), ...(e.sourcePerformers || [])];
+      for (const act of candidates) {
+        if (!act.name || !Array.isArray(act.urls)) continue;
+        const urls = [...new Set(act.urls.map(bandcampUrl).filter(Boolean))];
+        // More than one distinct profile/release may be different identities.
+        // A reviewed identity above takes precedence; otherwise hold ambiguity.
+        if (urls.length !== 1) continue;
+        const url = urls[0];
+        const linked = Object.entries(bandcampRecordings).filter(([,r]) => bandcampUrl(r.url) === url);
+        const found = linked.filter(([,r]) => artistName(r.name) === artistName(act.name));
+        if (found.length === 1) { musicLineup(found[0][0]).forEach(add); continue; }
+        const identity = listingTags.diagnoseSourceArtist({name:act.name,urls:[url]});
+        if (linked.length || ["ambiguous-identity","link-known-name-mismatch","name-known-link-mismatch"].includes(identity.reason)) continue;
+        const recording = act.recording || index.get(sourceKey(act.name,url));
+        const reference = recording && bandcampUrl(recording.url);
+        const playable = reference && new URL(reference).origin === new URL(url).origin &&
+          playerType({...recording,provider:"bandcamp"});
+        const stableIdentity = identities.find(a => artistName(a.name) === artistName(act.name) && [a.url,...(a.identityUrls||[])].map(bandcampUrl).includes(url));
+        const linkedAct = {artistId:stableIdentity?.artistId || "bandcamp-link-"+hash(artistName(act.name)+"|"+url), name:act.name,
+          genre:act.genre, provider:"bandcamp",url,checkedAt:e.sourceCheckedAt,
+          evidence:"original-performer-link"};
+        if (playable) {
+          const previous = lineup.find(a => a.artistId === linkedAct.artistId && !playerType(a));
+          const enriched = {...linkedAct,...recording,url:reference,evidence:"original-performer-embed"};
+          if (previous) lineup[lineup.indexOf(previous)] = enriched;
+          else add(enriched);
+        } else add(linkedAct);
+      }
+    }
+    const unresolved = listingTags.reviewedArtistBill(e)?.remaining || e.unreviewedArtists || [];
+    return {lineup, identities, unresolved};
+  }
   // Owner-requested Dec 18 feature. Original flyer resolves the UTC calendar ambiguity.
   // Remote reference only; no image is copied or mirrored. Rights remain unknown.
   function reviewedBlackWater(e) {
@@ -302,15 +409,15 @@
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
-    return records.filter(e => (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
+    const prepared = records.filter(e => (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
       if (!notes[e.id]) return e;
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(listingTags.apply).map(currentLineup).map(statusNote).map(e => {
-      if (e.musicLineup) return e;
-      const bill = listingTags.reviewedArtistBill(e);
-      const lineup = bill ? musicLineup(...bill.artists) : [];
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(listingTags.apply).map(currentLineup).map(statusNote);
+    const index = recordingIndex(prepared);
+    return prepared.map(e => {
+      const {lineup} = listeningEvidence(e,index);
       return lineup.length ? {...e, musicLineup: lineup} : e;
     });
   }
@@ -318,7 +425,7 @@
     if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
-  const program = {prepare, resolveId, selectFeatured, weekBounds, venues};
+  const program = {prepare, resolveId, selectFeatured, weekBounds, venues, listeningEvidence, playerType, isMusicEvent};
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();
