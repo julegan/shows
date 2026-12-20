@@ -5,9 +5,13 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
-## December 19 — Bloodline submission MVP (review proposed)
+## December 19 — private flyer activation preparation (review proposed)
 
-Public source repository stays public; the website stops promoting or naming it. Public text-only report disclosure remains explicit. Proposal: preserve full sticky wordmark, add sticker-style submission CTA and a distinct feedback/correction/support entry with shared validation. Acknowledge submissions and state typical review within a few days; no receipt/status tracking, account, email collection or second repository for MVP. Optional flyer remains gated, private and owner-activated only after the existing provider/setup verification. Local tests: feedback UI and all 12 mocked server-side flyer tests pass; browser/device and hosted preview verification pending. No production activation or data changes.
+#354 merged (main `f4b38428`; production publication [run 50591481767](https://github.com/julegan/shows/actions/runs/50591481767) succeeded). Proposed the dedicated Standard R2, Images and SQLite admission bindings, with no activation flag or secret in source and no preview binding changes. All 15 targeted intake/configuration tests passed locally; real provider verification is **not run**. Added an owner-run loopback-only smoke check using fixed harmless synthetic images and the remote Images binding, with no live R2 or admission access. Owner must confirm private bucket and lifecycle, existing migration history, secret, edge rule, account costs/alerts, real processor checks and moderation/abuse procedure; keep uploads off until those gates pass. Then owner activates and conducts a controlled private submission and cleanup, with immediate kill switch on failure. No new workflow permissions, public storage, automatic publication or production activation.
+
+## December 19 — Bloodline submission MVP (merged)
+
+Public source repository stays public; the website stops promoting or naming it. Public text-only report disclosure remains explicit. Proposal: preserve full sticky wordmark, add sticker-style submission CTA and a distinct feedback/correction/support entry with shared validation. Acknowledge submissions and state typical review within a few days; no receipt/status tracking, account, email collection or second repository for MVP. Optional flyer remains gated, private and owner-activated only after the existing provider/setup verification. Local tests: feedback UI and all 12 mocked server-side flyer tests pass; browser reference screenshots updated following owner preview approval. No flyer activation or data changes.
 
 
 ## December 18 beta trust: Showdown link recovery, Starday dated holds and standalone Coffin admission
