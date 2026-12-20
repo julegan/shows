@@ -105,6 +105,123 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // December 20 P0: five owner-supplied official Share/Embed codes;
+  // Kris Deelane's independently verified published album reference.
+  "kris-deelane-pdx": {
+    "name": "Kris Deelane",
+    "release": "Kris Deelane Sampler",
+    "albumId": "4238156312",
+    "checkedAt": "2026-12-20",
+    "url": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2",
+    "evidenceUrl": "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2"
+  },
+  "mel-brown-b3-organ-group": {
+    "name": "Mel Brown B3 Organ Group",
+    "release": "Live at the Britt Festival",
+    "albumId": "3909138994",
+    "checkedAt": "2026-12-20",
+    "url": "https://kinglouiepain.bandcamp.com/album/live-at-the-britt-festival",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3909138994/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "eric-stern-pdx": {
+    "name": "Eric Stern",
+    "release": "Ashes of Rembetiko",
+    "albumId": "3826971313",
+    "checkedAt": "2026-12-20",
+    "url": "https://ericsternmusic.bandcamp.com/album/ashes-of-rembetiko",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3826971313/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "domo-branch": {
+    "name": "Domo Branch",
+    "release": "We Are Made",
+    "albumId": "785377462",
+    "checkedAt": "2026-12-20",
+    "url": "https://domobranch.bandcamp.com/album/we-are-made",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=785377462/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "tony-glausi": {
+    "name": "Tony Glausi",
+    "release": "When It All Comes Crashing Down",
+    "albumId": "3001841172",
+    "checkedAt": "2026-12-20",
+    "url": "https://tonyglausi.bandcamp.com/album/when-it-all-comes-crashing-down",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3001841172/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "lucas-benoit": {
+    "name": "Lucas Benoit",
+    "release": "Lucas Benoit",
+    "albumId": "3719738612",
+    "checkedAt": "2026-12-20",
+    "url": "https://lucasbenoit.bandcamp.com/album/lucas-benoit",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=3719738612/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "arietta-ward-pdx": {
+    "name": "Arietta Ward",
+    "release": "Arietta",
+    "albumId": "2601081214",
+    "checkedAt": "2026-12-20",
+    "url": "https://mzettasworld.bandcamp.com/album/arietta",
+    "evidenceUrl": "https://www.orartswatch.org/one-space-cannot-foster-this-community-december-jazz-with-mel-brown-christopher-brown-arietta-ward-noah-simpson-domo-branch-and-more/"
+  },
+  "dan-balmer-pdx": {
+    "name": "Dan Balmer",
+    "release": "When the Night",
+    "albumId": "200829456",
+    "checkedAt": "2026-12-20",
+    "url": "https://pjce.bandcamp.com/album/when-the-night",
+    "evidenceUrl": "https://www.orartswatch.org/one-space-cannot-foster-this-community-december-jazz-with-mel-brown-christopher-brown-arietta-ward-noah-simpson-domo-branch-and-more/"
+  },
+  "junkface-pdx": {
+    "name": "Junkface",
+    "release": "Big A lil a",
+    "albumId": "2844154991",
+    "checkedAt": "2026-12-20",
+    "url": "https://junkface.bandcamp.com/album/big-a-lil-a",
+    "evidenceUrl": "https://junkface.bandcamp.com/album/big-a-lil-a"
+  },
+  "happy-sad-face-la": {
+    "name": "Happy Sad Face",
+    "release": "Put a Shield on Your Heart",
+    "albumId": "2227805249",
+    "checkedAt": "2026-12-20",
+    "url": "https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart",
+    "evidenceUrl": "https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart"
+  },
+  "sweet-treats-pdx": {
+    "name": "Sweet Treats",
+    "release": "Sweet Treats",
+    "albumId": "426568097",
+    "checkedAt": "2026-12-20",
+    "url": "https://sweettreatsmusic.bandcamp.com/album/sweet-treats",
+    "evidenceUrl": "https://sweettreatsmusic.bandcamp.com/album/sweet-treats"
+  },
+  "bijoux-cone-pdx": {
+    "name": "Bijoux Cone",
+    "genre": "Pop",
+    "release": "Love Is Trash",
+    "albumId": "2797700478",
+    "checkedAt": "2026-12-20",
+    "url": "https://bijouxcone.bandcamp.com/album/love-is-trash",
+    "evidenceUrl": "https://wolfsweek.substack.com/p/wolfs-week-11?r=30yf7f&triedRedirect=true"
+  },
+  "ural-thomas-solo": {
+    "name": "Ural Thomas",
+    "genre": "R&B & soul",
+    "release": "Nat-Ural",
+    "albumId": "82699003",
+    "checkedAt": "2026-12-20",
+    "url": "https://mississippirecords.bandcamp.com/album/nat-ural",
+    "evidenceUrl": "https://meditations.jp/en/products/ural-thomas-nat-ural-lp-7"
+  },
+  "ben-woodman-pdx": {
+    "name": "Ben Woodman",
+    "genre": "Jazz",
+    "release": "Spring",
+    "albumId": "2523396920",
+    "checkedAt": "2026-12-20",
+    "url": "https://benwoodmanmusic.bandcamp.com/album/spring",
+    "evidenceUrl": "https://max-tucker.com/"
+  },
     "spirit-possession": {
       name: "Spirit Possession", genre: "Metal", release: "Cathedral Speech", albumId: "675822096",
       url: "https://spiritpossession.bandcamp.com/album/cathedral-speech",
@@ -272,6 +389,66 @@
       name: "Earth Tongue", genre: "Rock", release: "Great Haunting", albumId: "657407619", checkedAt: "2026-12-20",
       url: "https://earthtongue.bandcamp.com/album/great-haunting",
       evidenceUrl: "https://theobelisk.net/obelisk/2025/09/05/earth-tongue-us-tour/"
+    },
+    "mae-sun": {
+      name: "MAE.SUN", genre: "Jazz", release: "Vol. 3: Reverence", albumId: "3604634150", checkedAt: "2026-12-20",
+      url: "https://mae-sun.bandcamp.com/album/vol-3-reverence",
+      evidenceUrl: "https://www.maesunmusic.com/"
+    },
+    "camp-crush-pdx": {
+      name: "Camp Crush", genre: "Pop", release: "Up at Night", albumId: "1365526493", checkedAt: "2026-12-20",
+      url: "https://campcrush.bandcamp.com/album/up-at-night",
+      evidenceUrl: "https://pdxpopnow.com/camp-crush/"
+    },
+    "jenny-dont-spurs": {
+      name: "Jenny Don't and the Spurs", genre: "Country", release: "Live at the Jenny", albumId: "2601963914", checkedAt: "2026-12-20",
+      url: "https://jennydontandthespurs.bandcamp.com/album/live-at-the-jenny",
+      evidenceUrl: "https://store.greennoiserecords.com/collections/hillbilly/products/preorder-jenny-dont-and-the-spurs-live-at-the-jenny-new-cd"
+    },
+    "tesseract": {
+      name: "TesseracT", genre: "Metal", release: "PORTALS", albumId: "2171574409", checkedAt: "2026-12-20",
+      url: "https://kscopemusic.bandcamp.com/album/portals",
+      evidenceUrl: "https://wickedmike.substack.com/p/listen-to-the-best-bandcamp-rock"
+    },
+    "decrepit-birth": {
+      name: "Decrepit Birth", genre: "Metal", release: "Axis Mundi", albumId: "1739335610", checkedAt: "2026-12-20",
+      url: "https://agoniarecords.bandcamp.com/album/axis-mundi",
+      evidenceUrl: "https://centennialconflict.com/products/decrepit-birth-axis-mundi-cd-digipak"
+    },
+    "nile": {
+      name: "Nile", genre: "Metal", release: "In Their Darkened Shrines", albumId: "3707946041", checkedAt: "2026-12-20",
+      url: "https://nile.bandcamp.com/album/in-their-darkened-shrines",
+      evidenceUrl: "https://bandcampblog.wordpress.com/2015/02/17/25-years-of-relapse-records/"
+    },
+    "brant-bjork": {
+      name: "Brant Bjork", genre: "Rock", release: "Brant Bjork", albumId: "3812639540", checkedAt: "2026-12-20",
+      url: "https://heavypsychsoundsrecords.bandcamp.com/album/brant-bjork-brant-bjork",
+      evidenceUrl: "https://doomcharts.com/2020/06/02/doom-charts-may-2020/"
+    },
+    "flooding-kc": {
+      name: "Flooding", genre: "Noise & experimental", release: "This Will All Burn", trackId: "902912297", checkedAt: "2026-12-20",
+      url: "https://floodingks.bandcamp.com/track/this-will-all-burn",
+      evidenceUrl: "https://wolfsweek.substack.com/p/wolfs-week-8"
+    },
+    "her-new-knife": {
+      name: "Her New Knife", genre: "Indie & alternative", release: "chrome is lullaby", albumId: "1403817884", checkedAt: "2026-12-20",
+      url: "https://hernewknife.bandcamp.com/album/chrome-is-lullaby",
+      evidenceUrl: "https://tobirarecords.com/products/her-new-knife-chrome-is-lullaby-deluxe-lp-color"
+    },
+    "fake-dust-pdx": {
+      name: "Fake Dust", genre: "Metal", release: "Decrepitizing Din Of The Cerebral Psyopticon (LUNGS-320)", albumId: "3501101779", checkedAt: "2026-12-20",
+      url: "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
+      evidenceUrl: "https://ironlungrecords.bigcartel.com/product/fake-dust-decrepitizing-din-of-the-cerebral-psyopticon-lp"
+    },
+    "the-fur-coats-pdx": {
+      name: "The Fur Coats", genre: "Pop", release: "Mirror Gazing", albumId: "153740783", checkedAt: "2026-12-20",
+      url: "https://furcoats.bandcamp.com/album/mirror-gazing",
+      evidenceUrl: "https://thefurcoats.com/"
+    },
+    "nowhere-flower-pdx": {
+      name: "Nowhere Flower", genre: "Noise & experimental", release: "Ruts the Place", albumId: "2158710678", checkedAt: "2026-12-20",
+      url: "https://nowhereflower.bandcamp.com/album/ruts-the-place",
+      evidenceUrl: "https://tobirarecords.com/en/products/nowhere-flower-ruts-the-place-tape"
     }
   };
   function musicLineup(...artistIds) {
@@ -302,7 +479,7 @@
     return [type,album ? act.albumId : act.trackId];
   }
   function isMusicEvent(e) {
-    return e.category === "Music" || !!e.performerLinks?.length || ["live","dj"].includes(e.eventFormat) ||
+    return listingTags.reviewedListeningBill(e)?.scope === "music" || e.category === "Music" || !!e.performerLinks?.length || ["live","dj"].includes(e.eventFormat) ||
       (e.eventTypes || []).some(t => ["Live music","DJ sets","Music"].includes(t));
   }
   const sourceKey = (name,url) => artistName(name)+"|"+bandcampUrl(url);
