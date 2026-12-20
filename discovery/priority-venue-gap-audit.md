@@ -2,6 +2,8 @@
 
 **What this measures:** approved SHOWS listings and events independently parsed from currently connected first-party source feeds. The parsed subset is **not an exhaustive inventory** of a venue; an empty/failed feed is not evidence that a venue has no shows. Proposed and held rows have not been approved. Comparisons by original link, unique Revolution Hall Etix ID with matching date/room, or exact venue/date/title are conservative and may undercount representation when different first-party links describe the same bill.
 
+**Editorial correction:** This report reclassifies the two December 23–24 The 1905 source notices as non-events, excluding them from parsed eligible, proposed and unmatched counts. Raw observations and approved-event metrics are otherwise unchanged. No new source fetch or claim of complete coverage.
+
 ## Forward calendar health
 
 | Next days | Through | All approved | Music | Type unconfirmed | Music without style evidence |
@@ -54,7 +56,7 @@ Both groups have equal editorial priority. **Approved** counts all categories, n
 | scene | Show Bar at Revolution Hall | checked (30 raw) | 7 | 0 | 5 | 0 | 6 | 6 | 0 | 0 |
 | scene | Aladdin Theater | checked (78 raw) | 18 | 0 | 18 | 0 | 18 | 18 | 0 | 0 |
 | scene | Mission Theater | checked (56 raw) | 27 | 0 | 25 | 0 | 25 | 24 | 0 | 1 |
-| scene | The 1905 | checked (8 raw) | 4 | 4 | 0 | 2 | 6 | 4 | 2 | 0 |
+| scene | The 1905 | checked (8 raw) | 4 | 4 | 0 | 2 | 4 | 4 | 0 | 0 |
 | scene | Jack London Revue | checked (50 raw) | 36 | 8 | 27 | 2 | 39 | 34 | 0 | 5 |
 | scene | The Goodfoot | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | scene | Alberta Street Pub | checked (32 raw) | 28 | 9 | 18 | 6 | 30 | 27 | 0 | 3 |
@@ -111,7 +113,6 @@ No cases identified in this run.
 | Roseland Theater | review needed | 1 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
 | Show Bar at Revolution Hall | review needed | 0 source records not conservatively matched to approved events; 3 held original records (0 dated, 3 undated). Verif |
 | Starday Tavern | review needed | 1 source records not conservatively matched to approved events; 1 held original records (1 dated, 0 undated). Verif |
-| The 1905 | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | The Coffin Club | review needed | 4 source records not conservatively matched to approved events; 1 held original records (1 dated, 0 undated). Verif |
 | The Showdown | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Wonder Ballroom | review needed | 2 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
@@ -227,7 +228,7 @@ P0–P2 are consecutive rolling Portland-local windows. Parsed source observatio
 | Priority | Dates | Known listings | Meaningful | Genre tagged / known music | Distinct classification gaps | Parsed / matched | Unmatched parsed | Unknown source venues | Completeness |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
 | P0 | 2026-12-20 to 2026-12-21 | 33 | 28/33 | 20/22 | 5 | 30/29 | 1 | 16 | Unknown |
-| P1 | 2026-12-22 to 2026-12-26 | 48 | 31/48 | 15/25 | 23 | 51/45 | 6 | 16 | Unknown |
+| P1 | 2026-12-22 to 2026-12-26 | 48 | 31/48 | 15/25 | 23 | 49/45 | 4 | 16 | Unknown |
 | P2 | 2026-12-27 to 2027-01-07 | 138 | 77/138 | 44/71 | 69 | 136/131 | 5 | 16 | Unknown |
 | remaining | 2027-01-08 to horizon | 870 | 319/870 | 199/320 | 560 | 902/861 | 41 | 16 | Unknown |
 
@@ -330,7 +331,7 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Mission Theater | checked | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
 | Lola's Room | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Republic Cafe / Ming Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
-| The 1905 | checked | 2 | 0 | 2 | 0 | 0 | 0 | 0 |
+| The 1905 | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Jack London Revue | checked | 4 | 4 | 0 | 0 | 0 | 0 | 1 |
 | The Goodfoot | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Alberta Street Pub | checked | 5 | 3 | 0 | 2 | 0 | 0 | 3 |

@@ -2,7 +2,7 @@
 const assert=require("node:assert/strict");
 const program=require("../program");
 const {coverage,report}=require("../scripts/report-listening-coverage");
-const {reviewedArtistIdentities}=require("../listing-tags");
+const {reviewedArtistIdentities,reviewedListeningBill}=require("../listing-tags");
 const make=(id,more={})=>({
  id,title:"Example artist",venue:"Original venue",category:"Music",eventFormat:"live",musicStyles:[],
  startsAt:"2026-12-21T20:00:00-08:00",sourceCheckedAt:"2026-12-20",
@@ -41,8 +41,18 @@ const happy=make("auto-turn-turn-turn-2026-12-20-c91700a3d805",{
  title:"Junkface + Happy Sad Face (LA) + Sweet Treats",venue:"Turn! Turn! Turn!",startsAt:"2026-12-20T20:00:00-08:00",
  url:"https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331"
 });
-assert.equal(reviewedArtistIdentities(happy)[0].artistId,"happy-sad-face-la");
-assert.equal(program.prepare([happy])[0].musicLineup[0].url,"https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart");
+assert.deepEqual(reviewedArtistIdentities(happy).map(a=>a.artistId),["junkface-pdx","happy-sad-face-la","sweet-treats-pdx"]);
+assert.deepEqual(program.prepare([happy])[0].musicLineup.map(a=>[a.name,...program.playerType(a)]),[
+ ["Junkface","album","2844154991"],["Happy Sad Face","album","2227805249"],["Sweet Treats","album","426568097"]
+]);
+assert.equal(coverage([happy],"2026-12-20").p0Resolved,true);
+for (const change of [{title:"Other bill"},{url:"https://example.org/changed"},{venue:"Other venue"},{startsAt:"2026-12-21T20:00:00-08:00"}]) {
+ assert.equal(reviewedListeningBill({...happy,...change}),null);
+ assert(!program.prepare([{...happy,...change}])[0].musicLineup?.length);
+}
+const lead=coverage([make("lead",{title:"First + Second + Third"})],"2026-12-20");
+assert.deepEqual(lead.events[0].acts.map(a=>a.name),["First","Second","Third"]);
+assert.equal(lead.p0ReviewComplete,false);
 assert.equal(reviewedArtistIdentities({...happy,title:"Different bill"}).length,0);
 const audit=coverage(all,"2026-12-20");
 assert.equal(audit.totals.occurrences,9);
@@ -95,4 +105,318 @@ for (const {id,name,albumId,profile} of addedProfiles) {
   assert.deepEqual(program.playerType(program.prepare([occurrence])[0].musicLineup[0]),["album",albumId]);
 }
 
+// December 20 second backfill: every recording is checked against its original
+// release identity, including a track and shared label isolation.
+const secondBatch = [
+  [
+    "mae-sun",
+    "MAE.SUN",
+    "album",
+    "3604634150",
+    "https://mae-sun.bandcamp.com/album/vol-3-reverence",
+    "https://mae-sun.bandcamp.com/",
+    true
+  ],
+  [
+    "camp-crush-pdx",
+    "Camp Crush",
+    "album",
+    "1365526493",
+    "https://campcrush.bandcamp.com/album/up-at-night",
+    "https://campcrush.bandcamp.com/",
+    true
+  ],
+  [
+    "jenny-dont-spurs",
+    "Jenny Don't and the Spurs",
+    "album",
+    "2601963914",
+    "https://jennydontandthespurs.bandcamp.com/album/live-at-the-jenny",
+    "https://jennydontandthespurs.bandcamp.com/",
+    true
+  ],
+  [
+    "tesseract",
+    "TesseracT",
+    "album",
+    "2171574409",
+    "https://kscopemusic.bandcamp.com/album/portals",
+    "https://kscopemusic.bandcamp.com/",
+    false
+  ],
+  [
+    "decrepit-birth",
+    "Decrepit Birth",
+    "album",
+    "1739335610",
+    "https://agoniarecords.bandcamp.com/album/axis-mundi",
+    "https://agoniarecords.bandcamp.com/",
+    false
+  ],
+  [
+    "nile",
+    "Nile",
+    "album",
+    "3707946041",
+    "https://nile.bandcamp.com/album/in-their-darkened-shrines",
+    "https://nile.bandcamp.com/",
+    true
+  ],
+  [
+    "brant-bjork",
+    "Brant Bjork",
+    "album",
+    "3812639540",
+    "https://heavypsychsoundsrecords.bandcamp.com/album/brant-bjork-brant-bjork",
+    "https://heavypsychsoundsrecords.bandcamp.com/",
+    false
+  ],
+  [
+    "flooding-kc",
+    "Flooding",
+    "track",
+    "902912297",
+    "https://floodingks.bandcamp.com/track/this-will-all-burn",
+    "https://floodingks.bandcamp.com/",
+    true
+  ],
+  [
+    "her-new-knife",
+    "Her New Knife",
+    "album",
+    "1403817884",
+    "https://hernewknife.bandcamp.com/album/chrome-is-lullaby",
+    "https://hernewknife.bandcamp.com/",
+    true
+  ],
+  [
+    "fake-dust-pdx",
+    "Fake Dust",
+    "album",
+    "3501101779",
+    "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
+    "https://ironlungrecords.bandcamp.com/",
+    false
+  ],
+  [
+    "the-fur-coats-pdx",
+    "The Fur Coats",
+    "album",
+    "153740783",
+    "https://furcoats.bandcamp.com/album/mirror-gazing",
+    "https://furcoats.bandcamp.com/",
+    true
+  ],
+  [
+    "nowhere-flower-pdx",
+    "Nowhere Flower",
+    "album",
+    "2158710678",
+    "https://nowhereflower.bandcamp.com/album/ruts-the-place",
+    "https://nowhereflower.bandcamp.com/",
+    true
+  ]
+];
+for (const [id,name,type,num,url,profile,own] of secondBatch) {
+  const check=(link)=>program.prepare([make(id+"-new",{title:name,sourcePerformers:[{name,urls:[link]}]})])[0].musicLineup || [];
+  const lineup=check(url);
+  assert.equal(lineup[0].artistId,id);
+  assert.deepEqual(program.playerType(lineup[0]),[type,num]);
+  assert(lineup[0].evidenceUrl);
+  if (own) assert.deepEqual(program.playerType(check(profile)[0]),[type,num]);
+  else assert(!check(profile).some(a=>program.playerType(a)),id+" shared label must not resolve");
+}
+{
+  const event=make("pdx-subvert-6b1f75a21a000ff53db909bd",{"title": "Fake Dust / Level / Verdant Force / Zero Sanity", "venue": "Black Water", "startsAt": "2027-01-02T20:00:00-08:00", "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg"});
+  assert(program.prepare([event])[0].musicLineup.some(a=>a.artistId==="fake-dust-pdx" && program.playerType(a)));
+  assert(!program.prepare([{...event,title:"Changed bill"}])[0].musicLineup?.some(a=>a.artistId==="fake-dust-pdx"));
+}
+{
+  const event=make("auto-turn-turn-turn-2026-12-31-bd7f5be03643",{"title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL", "venue": "Turn! Turn! Turn!", "startsAt": "2026-12-31T20:00:00-08:00", "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030"});
+  assert(program.prepare([event])[0].musicLineup.some(a=>a.artistId==="the-fur-coats-pdx" && program.playerType(a)));
+  assert(!program.prepare([{...event,title:"Changed bill"}])[0].musicLineup?.some(a=>a.artistId==="the-fur-coats-pdx"));
+}
+{
+  const event=make("auto-turn-turn-turn-2026-12-26-f567046b4579",{"title": "Marcia Bassett & St Celfer + Nowhere Flower + The Tenses", "venue": "Turn! Turn! Turn!", "startsAt": "2026-12-26T20:00:00-08:00", "url": "https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257"});
+  assert(program.prepare([event])[0].musicLineup.some(a=>a.artistId==="nowhere-flower-pdx" && program.playerType(a)));
+  assert(!program.prepare([{...event,title:"Changed bill"}])[0].musicLineup?.some(a=>a.artistId==="nowhere-flower-pdx"));
+}
+
 console.log("PASS — calendar-wide albums/tracks, original performer evidence, reuse across dates, ambiguity holds, and date-first coverage");
+
+// Frozen December 20–21 calendar: full roster-first scope, including mixed events and nonmusic exclusions.
+const p0Fixtures = [
+  {"id":"auto-atlantis-lounge-2026-12-20-a345625b826f","title":"Sari Isreb Quintet","venue":"Mississippi Pizza / Atlantis Lounge","url":"https://mississippipizza.com/event/sari-isreb-quintet/","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://mississippipizza.com/event/sari-isreb-quintet/"}]},
+  {"id":"auto-alberta-rose-theatre-2026-12-20-880d7509c49f","title":"Stumptown Soul Holiday Spectacular — 3:00 PM show","venue":"Alberta Rose Theatre","url":"https://www.etix.com/ticket/p/41664852/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.etix.com/ticket/p/41664852/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre"}]},
+  {"id":"auto-alberta-rose-theatre-2026-12-20-524c313ad127","title":"Stumptown Soul Holiday Spectacular — 7:00 PM show","venue":"Alberta Rose Theatre","url":"https://www.etix.com/ticket/p/44031612/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.etix.com/ticket/p/44031612/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre"}]},
+  {"id":"auto-the-1905-2026-12-20-d195e097ed0b","title":"Mel Brown B3 Organ Group — 5:30 PM show","venue":"The 1905","url":"https://the1905.turntabletickets.com/shows/13303/2026-12-20","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://the1905.turntabletickets.com/shows/13303/2026-12-20"}]},
+  {"id":"auto-the-1905-2026-12-20-95afa8d4e3f4","title":"Mel Brown B3 Organ Group — 7:30 PM show","venue":"The 1905","url":"https://the1905.turntabletickets.com/shows/13303/2026-12-20","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://the1905.turntabletickets.com/shows/13303/2026-12-20"}]},
+  {"id":"auto-holocene-2026-12-20-c93e88590fa5","title":"Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)","venue":"Holocene","url":"https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio"}]},
+  {"id":"auto-atlantis-lounge-2026-12-20-48166ba42bb8","title":"The Occidental Tourists","venue":"Mississippi Pizza / Atlantis Lounge","url":"https://mississippipizza.com/event/the-occidental-tourists-2/","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://mississippipizza.com/event/the-occidental-tourists-2/"}]},
+  {"id":"auto-the-off-beat-2026-12-20-cb442ab1dd88","title":"12/20 Larry Yes, Sandy Street Stompers, Myla King","venue":"The Off Beat","url":"https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889"}]},
+  {"id":"auto-jack-london-revue-2026-12-20-f11c0ef93ca5","title":"The Sam Harris Band Performing Charlie Brown's Christmas, and more","venue":"Jack London Revue","url":"https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/"}]},
+  {"id":"auto-mississippi-polaris-2026-12-20-e47b806784bb","title":"The Shivas","venue":"Mississippi Studios","url":"https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios"}]},
+  {"id":"auto-revolution-hall-2026-12-20-f3bfc5e91945","title":"An Evening with Patterson Hood (of Drive-By Truckers)","venue":"Show Bar at Revolution Hall","url":"https://www.etix.com/ticket/p/30431441/an-evening-with-patterson-hood-of-driveby-truckers-portland-show-bar-at-revolution-hall","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.etix.com/ticket/p/30431441/an-evening-with-patterson-hood-of-driveby-truckers-portland-show-bar-at-revolution-hall"}]},
+  {"id":"auto-showdown-2026-12-20-d5aa676cc898","title":"Casual Eddie","venue":"The Showdown","url":"https://www.showdownpdx.com/tm-event/casual-eddie-9/","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.showdownpdx.com/tm-event/casual-eddie-9/"}]},
+  {"id":"auto-turn-turn-turn-2026-12-20-c91700a3d805","title":"Junkface + Happy Sad Face (LA) + Sweet Treats","venue":"Turn! Turn! Turn!","url":"https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331"}]},
+  {"id":"auto-soundcontrol-pdx-2026-12-20-7e9fe44c6451","title":"Early Moods, H.O.G., Stainless","venue":"High Water Mark Lounge","url":"https://www.treetix.com/event/204929/soundcontrol","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.treetix.com/event/204929/soundcontrol"}]},
+  {"id":"auto-alberta-street-pub-2026-12-20-a7832757839e","title":"SUNDAY SESSIONS PRESENTS DIVA DELUXE","venue":"Alberta Street Pub","url":"https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp"}]},
+  {"id":"auto-coffin-club-2026-12-20-9bf3fde62978","title":"Now that's what I call goth","venue":"The Coffin Club","url":"https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24"}]},
+  {"id":"auto-star-theater-2026-12-20-3dbbb7908a6e","title":"CHURCH OF HIVE","venue":"Star Theater","url":"https://www.startheaterportland.com/tm-event/church-of-hive-13/","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.startheaterportland.com/tm-event/church-of-hive-13/"}]},
+  {"id":"auto-atlantis-lounge-2026-12-21-abf9847cd797","title":"Drunken Angel","venue":"Mississippi Pizza / Atlantis Lounge","url":"https://mississippipizza.com/event/drunken-angel/","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://mississippipizza.com/event/drunken-angel/"}]},
+  {"id":"auto-the-1905-2026-12-21-3b6a9219980a","title":"Tony Glausi Quartet — 6:30 PM show","venue":"The 1905","url":"https://the1905.turntabletickets.com/shows/13936/2026-12-21","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://the1905.turntabletickets.com/shows/13936/2026-12-21"}]},
+  {"id":"auto-the-1905-2026-12-21-0d582f536500","title":"Tony Glausi Quartet — 8:30 PM show","venue":"The 1905","url":"https://the1905.turntabletickets.com/shows/13936/2026-12-21","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://the1905.turntabletickets.com/shows/13936/2026-12-21"}]},
+  {"id":"auto-the-off-beat-2026-12-21-064fe0f81f04","title":"12/21 Rotting Carcass, Miss March, Crazy Ben","venue":"The Off Beat","url":"https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233"}]},
+  {"id":"auto-mississippi-polaris-2026-12-21-fbf9abe66d9d","title":"MAE.SUN 6th Annual Winter Solstice Party","venue":"Mississippi Studios","url":"https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios"}]},
+  {"id":"auto-alberta-street-pub-2026-12-20-4a108f4b5553","title":"THE OLD TIME DIAMONDS PRESENTS - The Love Wanga","venue":"Alberta Street Pub","url":"https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga","startsAt":"2026-12-20T20:00:00-08:00","category":"Other","sources":[{"kind":"organizer","url":"https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga"}]},
+  {"id":"auto-dantes-2026-12-20-2bfdee92d892","title":"SINFERNO CABARET","venue":"Dante's","url":"https://www.danteslive.com/tm-event/sinferno-cabaret-16/","startsAt":"2026-12-20T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.danteslive.com/tm-event/sinferno-cabaret-16/"}]},
+  {"id":"auto-starday-tavern-2026-12-21-3faa56515b4b","title":"Open Mic with Lucas Benoit","venue":"Starday Tavern","url":"https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjJUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjJUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"}]},
+  {"id":"auto-alberta-street-pub-2026-12-21-e62c07123865","title":"GOOD IN THE HOOD","venue":"Alberta Street Pub","url":"https://www.albertastreetpub.com/music/2026/12/21/good-in-the-hood","startsAt":"2026-12-21T20:00:00-08:00","category":"Other","sources":[{"kind":"organizer","url":"https://www.albertastreetpub.com/music/2026/12/21/good-in-the-hood"}]},
+  {"id":"auto-showdown-2026-12-21-7aa9eab702b5","title":"Winter Solstice Celebration: Butterchurch/Smörkyrka with Scandi Dance Lessons and A Winter Song Circle","venue":"The Showdown","url":"https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/"}]},
+  {"id":"auto-turn-turn-turn-2026-12-21-e98141c7f8c3","title":"The Windshields (Wipers) w/ Karaoke After","venue":"Turn! Turn! Turn!","url":"https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228"}]},
+  {"id":"auto-dantes-2026-12-21-2e0e190ce4c9","title":"KARAOKE FROM HELL","venue":"Dante's","url":"https://www.danteslive.com/tm-event/karaoke-from-hell-120/","startsAt":"2026-12-21T20:00:00-08:00","category":"Music","sources":[{"kind":"organizer","url":"https://www.danteslive.com/tm-event/karaoke-from-hell-120/"}]},
+  {"id":"moon-market-2026-12-20","title":"PDX Moon Market","venue":"Everett West","url":"https://www.pdxmoonmarket.com/","startsAt":"2026-12-20T20:00:00-08:00","category":"Other","sources":[{"kind":"organizer","url":"https://www.pdxmoonmarket.com/"}]},
+  {"id":"auto-mission-theater-2026-12-20-fda1e35e4624","title":"Mission Theater History & Art Tour","venue":"Mission Theater","url":"https://www.mcmenamins.com/events/279695-mission-theater-history-art-tour","startsAt":"2026-12-20T20:00:00-08:00","category":"Other","sources":[{"kind":"organizer","url":"https://www.mcmenamins.com/events/279695-mission-theater-history-art-tour"}]},
+  {"id":"auto-alberta-street-pub-2026-12-21-dd51c2d6886f","title":"Monday Night Football Hosted by Hazel Dell Hottie","venue":"Alberta Street Pub","url":"https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh","startsAt":"2026-12-21T20:00:00-08:00","category":"Other","sources":[{"kind":"organizer","url":"https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh"}]},
+  {"id":"auto-no-fun-2026-12-21-51bb53eba14d","title":"Bridgetown Trivia","venue":"No Fun","url":"https://www.nofunportland.com/events/m8j6zzpkggrhr3m2wgwajbrt3k9d7s","startsAt":"2026-12-21T20:00:00-08:00","category":"Other","sources":[{"kind":"organizer","url":"https://www.nofunportland.com/events/m8j6zzpkggrhr3m2wgwajbrt3k9d7s"}]}
+];
+const p0Audit=coverage(p0Fixtures,"2026-12-20");
+assert.equal(p0Audit.p0Scope.length,33);
+assert.equal(p0Audit.p0Scope.filter(e=>e.scope==="music").length,27);
+assert.equal(p0Audit.p0Scope.filter(e=>e.scope==="hold").length,2);
+assert.equal(p0Audit.p0Scope.filter(e=>e.scope==="nonmusic").length,4);
+assert(p0Audit.p0ReviewComplete);
+assert(!p0Audit.p0Resolved);
+for(const e of p0Audit.events.filter(e=>e.title.startsWith("Stumptown Soul"))) assert.equal(e.acts.length,24);
+for(const e of p0Audit.events.filter(e=>e.title.startsWith("Tony Glausi Quartet"))) assert.equal(e.acts.length,4);
+assert.deepEqual(p0Audit.events.find(e=>e.title==="The Shivas").playable.map(a=>a.name),["The Shivas","Bijoux Cone"]);
+assert.equal(p0Audit.events.find(e=>e.title.includes("Sam Harris Band")).playable[0].name,"Ben Woodman");
+assert.equal(p0Audit.events.find(e=>e.title.includes("Occidental Tourists")).playable[0].name,"Eric Stern");
+assert.equal(p0Audit.events.find(e=>e.title.includes("Open Mic with Lucas Benoit")).playable[0].name,"Lucas Benoit");
+assert(!p0Audit.events.some(e=>e.acts.some(a=>a.status==="player-or-link-missing")));
+assert.match(report(p0Audit),/Junkface: player/);
+assert.match(report(p0Audit),/Arietta Ward: player/);
+assert.match(report(p0Audit),/Dan Balmer: player/);
+for (const [prefix,artistId,albumId,url] of [
+  ["Stumptown Soul","arietta-ward-pdx","2601081214","https://mzettasworld.bandcamp.com/album/arietta"],
+  ["Mel Brown B3 Organ Group","dan-balmer-pdx","200829456","https://pjce.bandcamp.com/album/when-the-night"]
+]) {
+  const sets=program.prepare(p0Fixtures).filter(e=>e.title.startsWith(prefix));
+  assert.equal(sets.length,2);
+  for(const e of sets) {
+    const act=e.musicLineup.find(a=>a.artistId===artistId);
+    assert.equal(act.url,url);
+    assert.deepEqual(program.playerType(act),["album",albumId]);
+    assert.match(act.evidenceUrl,/orartswatch\.org/);
+  }
+}
+// PJCE is a shared label: the label root alone must not identify Dan Balmer.
+assert(!program.prepare([make("dan-label-only",{sourcePerformers:[{name:"Dan Balmer",urls:["https://pjce.bandcamp.com/"]}]} )])[0].musicLineup?.some(a=>a.artistId==="dan-balmer-pdx"));
+assert.match(report(p0Audit),/DJ Owen: identity-hold/);
+
+// December 20 owner punch-list: each distinct artist has its own verified recording.
+const priorityEmbeds = [
+  [
+    "Stumptown Soul",
+    "kris-deelane-pdx",
+    "Kris Deelane",
+    "Kris Deelane Sampler",
+    "4238156312",
+    "https://krisdeelane.bandcamp.com/album/kris-deelane-sampler-2",
+    2
+  ],
+  [
+    "Mel Brown B3 Organ Group",
+    "mel-brown-b3-organ-group",
+    "Mel Brown B3 Organ Group",
+    "Live at the Britt Festival",
+    "3909138994",
+    "https://kinglouiepain.bandcamp.com/album/live-at-the-britt-festival",
+    2
+  ],
+  [
+    "The Occidental Tourists",
+    "eric-stern-pdx",
+    "Eric Stern",
+    "Ashes of Rembetiko",
+    "3826971313",
+    "https://ericsternmusic.bandcamp.com/album/ashes-of-rembetiko",
+    1
+  ],
+  [
+    "Tony Glausi Quartet",
+    "domo-branch",
+    "Domo Branch",
+    "We Are Made",
+    "785377462",
+    "https://domobranch.bandcamp.com/album/we-are-made",
+    2
+  ],
+  [
+    "Tony Glausi Quartet",
+    "tony-glausi",
+    "Tony Glausi",
+    "When It All Comes Crashing Down",
+    "3001841172",
+    "https://tonyglausi.bandcamp.com/album/when-it-all-comes-crashing-down",
+    2
+  ],
+  [
+    "Open Mic with Lucas Benoit",
+    "lucas-benoit",
+    "Lucas Benoit",
+    "Lucas Benoit",
+    "3719738612",
+    "https://lucasbenoit.bandcamp.com/album/lucas-benoit",
+    1
+  ]
+];
+
+const p0Prepared=program.prepare(p0Fixtures);
+for (const [prefix,id,name,release,album,url,count] of priorityEmbeds) {
+  const shows=p0Prepared.filter(e=>e.title.startsWith(prefix));
+  assert.equal(shows.length,count,prefix);
+  for(const e of shows) {
+    const act=e.musicLineup.find(a=>a.artistId===id);
+    assert(act,id);
+    assert.equal(act.name,name);
+    assert.equal(act.release,release);
+    assert.equal(act.url,url);
+    assert.deepEqual(program.playerType(act),["album",album]);
+    assert.equal(act.checkedAt,"2026-12-20");
+    if(id!=="kris-deelane-pdx") assert(act.evidenceUrl.startsWith("https://bandcamp.com/EmbeddedPlayer/album="+album+"/"));
+  }
+  const future=make(id+"-exact-release",{title:name,sourcePerformers:[{name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup.find(a=>a.artistId===id)),["album",album]);
+  assert(!program.prepare([make(id+"-name-only",{title:name,sourcePerformers:[{name,urls:[]} ]})])[0].musicLineup?.some(a=>a.artistId===id));
+  assert.match(report(p0Audit),new RegExp(name+"(?:: player)"));
+}
+// Shared King Louie catalog is not interchangeable artist identity evidence.
+const groupRoot=make("group-root-only",{title:"Mel Brown B3 Organ Group",sourcePerformers:[{name:"Mel Brown B3 Organ Group",urls:["https://kinglouiepain.bandcamp.com/"]}]});
+assert(!program.prepare([groupRoot])[0].musicLineup?.some(a=>program.playerType(a)));
+const louis=make("louis-solo",{title:"Louis Pain",sourcePerformers:[{name:"Louis Pain",urls:["https://kinglouiepain.bandcamp.com/album/its-about-time"]}]});
+assert.equal(program.playerType(program.prepare([louis])[0].musicLineup[0]),null);
+assert.equal(coverage([louis],"2026-12-20").events[0].acts.find(a=>a.name==="Louis Pain").status,"embed-needed");
+for(const [prefix,ids] of [
+  ["Mel Brown B3 Organ Group",["louis-pain-pdx","renato-caranto-pdx"]],
+  ["Tony Glausi Quartet",["randy-porter-pdx"]]
+]) {
+  for(const e of p0Audit.events.filter(e=>e.title.startsWith(prefix))) {
+    assert.deepEqual(e.deferredEmbeds.map(a=>a.artistId).sort(),ids.sort());
+    for(const id of ids) {
+      assert.equal(e.acts.find(a=>a.artistId===id).status,"embed-deferred");
+      assert(!e.playable.some(a=>a.artistId===id));
+      assert(e.linkOnly.some(a=>a.artistId===id));
+    }
+  }
+}
+assert.equal(p0Audit.windows.P0.deferredEmbedArtistOccurrences,6);
+assert.equal(p0Audit.windows.P0.actionableEmbedArtistOccurrences,0);
+assert.equal(p0Audit.windows.P0.linkOnlyArtistOccurrences,6);
+// A link-only leader cannot satisfy the occurrence-specific deferral.
+const quartet=p0Fixtures.find(e=>e.title.startsWith("Tony Glausi Quartet"));
+const withoutLeaderPlayer=coverage([{...quartet,musicLineup:[{artistId:"tony-glausi",name:"Tony Glausi",provider:"bandcamp",url:"https://tonyglausi.bandcamp.com/album/when-it-all-comes-crashing-down"}]}],"2026-12-20").events[0];
+assert.equal(withoutLeaderPlayer.acts.find(a=>a.artistId==="randy-porter-pdx").status,"embed-needed");
+assert.equal(withoutLeaderPlayer.deferredEmbeds.length,0);
+assert(!p0Audit.p0Resolved); // Other incomplete rosters and identity holds remain.
+assert.match(report(p0Audit),/deferred individual recordings/);

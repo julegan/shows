@@ -3,6 +3,8 @@
 Generated 2026-12-20T20:42:22.346Z; Portland date: 2026-12-20. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
+**Editorial note:** These are the original run's artwork statistics, before two ticket-shaped The 1905 holiday closure notices were excluded from #357. They are not a count of the final proposed events; neither closure nor its artwork is proposed for publication.
+
 ## Outcome
 
 - Upcoming music listings: **310**

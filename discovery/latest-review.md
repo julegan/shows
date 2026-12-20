@@ -2,6 +2,8 @@
 
 Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.
 
+**Editorial correction:** The two December 23–24 The 1905 ticket-shaped holiday closure notices are excluded from the final candidate set. Counts below reflect that correction, not a fresh source fetch. Original observed closure evidence is retained under the exclusion note.
+
 ## Calendar trust: review priorities
 
 Counts describe the approved dataset at the start of collection and the current source observations—not the deployed calendar or every booking. New candidates are not published yet.
@@ -10,7 +12,7 @@ A hold connected to an approved listing needs detail/status review; a possible c
 | Window | Approved events | New candidates | Holds tied to approved events | Possible components of existing bills | Holds needing identity/date review | Approved source rechecks unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | P0 (2026-12-20 – 2026-12-21) | 34 | 0 | 1 | 0 | 1 | 5 |
-| P1 (2026-12-22 – 2026-12-26) | 51 | 2 | 0 | 0 | 6 | 8 |
+| P1 (2026-12-22 – 2026-12-26) | 51 | 0 | 0 | 0 | 6 | 8 |
 | P2 (2026-12-27 – 2027-01-07) | 138 | 0 | 2 | 0 | 6 | 11 |
 | remaining (2027-01-08 – horizon) | 869 | 3 | 1 | 0 | 43 | 63 |
 
@@ -76,7 +78,7 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | 45 East | Checked | 19 | 0 | 0 | 0 | 0 | 0 | 19 |
 | Doug Fir Lounge | Checked | 38 | 0 | 0 | 0 | 0 | 2 | 36 |
 | Mammoth Northwest | Checked | 70 | 0 | 0 | 0 | 0 | 6 | 64 |
-| The 1905 | Checked | 8 | 2 | 2 | 0 | 2 | 0 | 6 |
+| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
 | Alberta Street Pub | Checked | 32 | 0 | 0 | 0 | 0 | 3 | 29 |
 | Alberta Rose Theatre | Checked | 62 | 0 | 0 | 0 | 0 | 9 | 53 |
@@ -88,7 +90,7 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 ### Classification review
 
-New candidate categories: **Music** 3 · **Unclassified** 2.
+New candidate categories: **Music** 1 · **Unclassified** 2.
 **2 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
 - The Coffin Club: Collision — https://tickets.venuepilot.com/e/collision-2027-01-20-the-coffin-portland-0050bc
@@ -186,19 +188,23 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 5
+## New candidates: 3
 
 - coffin-club: 2 proposals
 - revolution-hall: 1 proposals
-- the-1905: 2 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
 | 2027-01-20 | Collision | The Coffin Club | 22:00 (doors/show unverified) | https://tickets.venuepilot.com/e/collision-2027-01-20-the-coffin-portland-0050bc |
 | 2027-01-22 | Insectika Dj Bug | The Coffin Club | 22:00 (doors/show unverified) | https://tickets.venuepilot.com/e/insectika-dj-bug-2027-01-22-the-coffin-portland-45cd32 |
 | 2027-02-19 | THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines | Revolution Hall | 19:00 (doors/show unverified) | https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall |
-| 2026-12-23 | CLOSED FOR THE HOLIDAYS — 1:00 PM show | The 1905 | 13:00 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13790/2026-12-23 |
-| 2026-12-24 | CLOSED FOR THE HOLIDAYS — 1:00 PM show | The 1905 | 13:00 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13791/2026-12-24 |
+
+## Excluded non-events: 2
+
+The original venue description says it is closed December 23 through January 1 and will resume shows January 2. These are operational notices, not sold-out performances, and do not enter the public event dataset.
+
+- December 23: [The 1905 holiday closure, performance 50238](https://the1905.turntabletickets.com/shows/13790/2026-12-23)
+- December 24: [The 1905 holiday closure, performance 50239](https://the1905.turntabletickets.com/shows/13791/2026-12-24)
 
 ## Held for review: 129
 

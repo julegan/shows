@@ -64,6 +64,31 @@ assert.equal(m.parse(fixture([missingLink]),{now:testNow}).records[0].hold,
  "Original ticket performance lacks a linked event-specific page",
  "Future event missing its original link remains a hold, never a historical skip");
 
+// The exact two December 20 source observations were ticket-shaped holiday
+// closure notices; neither is a performance, even with valid IDs and clocks.
+function holidayNotice(id,showId,date){
+ return {id,show_id:showId,date,time:"13:00",datetime:date+"T21:00:00Z",sold:true,
+  show:{id:showId,name:"CLOSED FOR THE HOLIDAYS",description:"<p>The 1905 will be closed 12/23/26 - 1/1/27. We will be back for shows on 1/2/27!</p>",
+   image:`https://assets-prod.turntabletickets.com/media/the1905/show-${showId}/closed_sign.jpg`}};
+}
+const closures=[holidayNotice(50238,13790,"2026-12-23"),holidayNotice(50239,13791,"2026-12-24")];
+const links=closures.map(p=>`<a href="/shows/${p.show_id}/${p.date}">Notice</a>`).join("");
+const closedBatch=m.parse(fixture([...closures,performance(48287)],false).replace("<body>","<body>"+links),{now:testNow});
+assert.deepEqual(closedBatch.records.slice(0,2).map(r=>r.skip),[
+ "Explicit venue closure notice; not a public event","Explicit venue closure notice; not a public event"]);
+assert.deepEqual(closedBatch.records.slice(0,2).map(r=>r.date),["2026-12-23","2026-12-24"]);
+assert.deepEqual(closedBatch.records.slice(0,2).map(r=>r.sourcePerformanceId),["50238","50239"]);
+assert(closedBatch.records.slice(0,2).every(r=>!r.startDate&&!r.sourceVerifiedMusic&&!r.artwork));
+assert.equal(closedBatch.records[2].sourcePerformanceId,"48287","A valid show on the same batch is unaffected");
+for(const name of ["Closed for Christmas Eve","The 1905 is closed for repairs","Closed for maintenance"]){
+ const p=performance(48287,"18:30",{show:{id:13202,name,description:"",image:null}});
+ assert.equal(m.parse(fixture([p]),{now:testNow}).records[0].skip,"Explicit venue closure notice; not a public event");
+}
+for(const name of ["Closed Circuit Trio","Holiday Jazz Spectacular","Closed for the Holidays — A Live Jazz Revue","Closed"]){
+ const p=performance(48287,"18:30",{show:{id:13202,name,description:"Live jazz performance",image:null}});
+ assert(m.parse(fixture([p]),{now:testNow}).records[0].startDate,`Must preserve actual programming: ${name}`);
+}
+
 (async()=>{
  const src=require("../discovery/sources.json").sources.find(s=>s.id==="the-1905");
  const mock=async()=>({ok:true,status:200,headers:{get:()=>"text/html"},text:async()=>fixture()});

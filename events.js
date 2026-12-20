@@ -4,8 +4,8 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-20",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2349,
-  "addedOccurrences": 5,
+  "totalOccurrences": 2347,
+  "addedOccurrences": 3,
   "batchId": "auto-discovery-2026-12-20-153",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
@@ -356,7 +356,7 @@ window.SHOWS_DATASET = {
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 780
+  "musicOccurrences": 778
 };
 window.SHOWS_EVENTS = [
   {
@@ -65554,59 +65554,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-the-1905-2026-12-23-067508cb0b84",
-    "title": "CLOSED FOR THE HOLIDAYS — 1:00 PM show",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-23T13:00:00-08:00",
-    "endsAt": null,
-    "venue": "The 1905",
-    "address": "830 N Shaver St, Portland, OR 97227",
-    "neighborhood": "Boise",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50238 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. The 1905 will be closed 12/23/26 - 1/1/27. We will be back for shows on 1/2/27! Have a wonderful holiday season! Original tickets currently display sold out.",
-    "source": "The 1905",
-    "url": "https://the1905.turntabletickets.com/shows/13790/2026-12-23",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-20",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The 1905",
-        "url": "https://the1905.turntabletickets.com/shows/13790/2026-12-23",
-        "kind": "organizer",
-        "checkedAt": "2026-12-20",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13790/closed_sign.jpg",
-      "sourceUrl": "https://the1905.turntabletickets.com/shows/13790/2026-12-23",
-      "origin": "official-event-page",
-      "credit": "The 1905 original ticket listing",
-      "usageApproved": null
-    },
-    "sourcePerformanceId": "50238",
-    "sourceShowId": "13790",
-    "addedIn": "auto-discovery-2026-12-20",
-    "discovery": {
-      "sourceId": "the-1905",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "auto-starday-tavern-2026-12-23-633a3072d3da",
     "title": "Noah Powell & The Fantastic Happy Hour Band",
     "subtitle": "Source-discovered venue event · details need review",
@@ -66296,59 +66243,6 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-21",
     "discovery": {
       "sourceId": "no-fun",
-      "method": "primary-source-collection"
-    }
-  },
-  {
-    "id": "auto-the-1905-2026-12-24-edb260bc0574",
-    "title": "CLOSED FOR THE HOLIDAYS — 1:00 PM show",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-24T13:00:00-08:00",
-    "endsAt": null,
-    "venue": "The 1905",
-    "address": "830 N Shaver St, Portland, OR 97227",
-    "neighborhood": "Boise",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50239 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. The 1905 will be closed 12/23/26 - 1/1/27. We will be back for shows on 1/2/27! Have a wonderful holiday season! Original tickets currently display sold out.",
-    "source": "The 1905",
-    "url": "https://the1905.turntabletickets.com/shows/13791/2026-12-24",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-20",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The 1905",
-        "url": "https://the1905.turntabletickets.com/shows/13791/2026-12-24",
-        "kind": "organizer",
-        "checkedAt": "2026-12-20",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13791/closed_sign.jpg",
-      "sourceUrl": "https://the1905.turntabletickets.com/shows/13791/2026-12-24",
-      "origin": "official-event-page",
-      "credit": "The 1905 original ticket listing",
-      "usageApproved": null
-    },
-    "sourcePerformanceId": "50239",
-    "sourceShowId": "13791",
-    "addedIn": "auto-discovery-2026-12-20",
-    "discovery": {
-      "sourceId": "the-1905",
       "method": "primary-source-collection"
     }
   },
