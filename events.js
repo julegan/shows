@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-20",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2344,
-  "addedOccurrences": 2,
-  "batchId": "trusted-original-2026-12-20",
-  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
+  "totalOccurrences": 2349,
+  "addedOccurrences": 5,
+  "batchId": "auto-discovery-2026-12-20-153",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -348,11 +348,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-18-148",
       "addedOccurrences": 2
+    },
+    {
+      "batchId": "trusted-original-2026-12-20",
+      "addedOccurrences": 2
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 777
+  "musicOccurrences": 780
 };
 window.SHOWS_EVENTS = [
   {
@@ -65550,6 +65554,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-1905-2026-12-23-067508cb0b84",
+    "title": "CLOSED FOR THE HOLIDAYS — 1:00 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-23T13:00:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50238 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. The 1905 will be closed 12/23/26 - 1/1/27. We will be back for shows on 1/2/27! Have a wonderful holiday season! Original tickets currently display sold out.",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13790/2026-12-23",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-20",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13790/2026-12-23",
+        "kind": "organizer",
+        "checkedAt": "2026-12-20",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13790/closed_sign.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13790/2026-12-23",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50238",
+    "sourceShowId": "13790",
+    "addedIn": "auto-discovery-2026-12-20",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-starday-tavern-2026-12-23-633a3072d3da",
     "title": "Noah Powell & The Fantastic Happy Hour Band",
     "subtitle": "Source-discovered venue event · details need review",
@@ -66239,6 +66296,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-21",
     "discovery": {
       "sourceId": "no-fun",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-1905-2026-12-24-edb260bc0574",
+    "title": "CLOSED FOR THE HOLIDAYS — 1:00 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-24T13:00:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50239 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. The 1905 will be closed 12/23/26 - 1/1/27. We will be back for shows on 1/2/27! Have a wonderful holiday season! Original tickets currently display sold out.",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13791/2026-12-24",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-20",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13791/2026-12-24",
+        "kind": "organizer",
+        "checkedAt": "2026-12-20",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13791/closed_sign.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13791/2026-12-24",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50239",
+    "sourceShowId": "13791",
+    "addedIn": "auto-discovery-2026-12-20",
+    "discovery": {
+      "sourceId": "the-1905",
       "method": "primary-source-collection"
     }
   },
@@ -81163,6 +81273,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-20-040a1ab6d31b",
+    "title": "Collision",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-20T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. darkwave, EDM, industrial, hard beat dance. All genres and decades!",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/collision-2027-01-20-the-coffin-portland-0050bc",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-20",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/collision-2027-01-20-the-coffin-portland-0050bc",
+        "kind": "organizer",
+        "checkedAt": "2026-12-20",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_ff3267b445524be069375c24093ea0b4a03a893e2334e7fa5e75993c63977376.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/collision-2027-01-20-the-coffin-portland-0050bc",
+      "origin": "official-event-page",
+      "credit": "2024-09-18-199312-Collision.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209918",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-20",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-01-21-a99b610e5a75",
     "title": "Mission Theater History & Art Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -82383,6 +82546,59 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-22-5d8766d417c5",
+    "title": "Insectika Dj Bug",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-22T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. DJ BUG spins a web of darkwave, goth, 80s, 90s, industrial , and techno dark danse music to keep the dance floor going until the witching hour. wear black and join us in the shadows….",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/insectika-dj-bug-2027-01-22-the-coffin-portland-45cd32",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-20",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/insectika-dj-bug-2027-01-22-the-coffin-portland-45cd32",
+        "kind": "organizer",
+        "checkedAt": "2026-12-20",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_eea896db29473e9390de9bf02904f465b1b2b96b8dad37f20633349c09e03d6d.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/insectika-dj-bug-2027-01-22-the-coffin-portland-45cd32",
+      "origin": "official-event-page",
+      "credit": "dj.bug777_9289.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209746",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-20",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -93613,6 +93829,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-revolution-hall-2027-02-19-65da1dd235d8",
+    "title": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-19T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review. Supporting artists: plus The Aggrolites & Dead Bars",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-20",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-20",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/b6c99221aa5f5941ddf05cd78920cb0d.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-20",
+    "discovery": {
+      "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
   },

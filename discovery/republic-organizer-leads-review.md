@@ -7,7 +7,7 @@ This report monitors explicit public event-specific organizer ticket pages. It i
 | Original organizer ticket | Local event time | Organizer / venue | Next review |
 | --- | --- | --- | --- |
 
-**Source hold:** https://www.eventbrite.com/e/bigbababygucci-in-portland-before-the-paint-dries-tour-tickets-2003364987607 — Organizer venue address or identity differs from Republic/Ming
+**Source hold:** https://www.eventbrite.com/e/bigbababygucci-in-portland-before-the-paint-dries-tour-tickets-2003364987607 — Original event not currently scheduled
 
 Other promoter leads for research, not dated shows: Headspace Circus, Group Sound, Be Yourself PDX, Tarantella. Historical organizer pages are NOT evidence of ongoing dates.
 

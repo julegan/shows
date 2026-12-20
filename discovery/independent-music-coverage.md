@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-19
+# Independent original music source reconciliation — 2026-12-20
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -12,35 +12,35 @@ This audit covers observed first-party dated events at selected independent musi
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 5 |
 
-## 30-day window through 2027-01-18
+## 30-day window through 2027-01-19
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 15 | 15 | 0 | 0 | 12 |
-| Jack London Revue | 22 | 18 | 0 | 4 | 18 |
-| Alberta Street Pub | 33 | 30 | 0 | 3 | 26 |
+| The Off Beat / Friends of Noise | 14 | 14 | 0 | 0 | 12 |
+| Jack London Revue | 20 | 16 | 0 | 4 | 16 |
+| Alberta Street Pub | 30 | 27 | 0 | 3 | 24 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 30 | 28 | 0 | 2 | 18 |
+| Mississippi Pizza / Atlantis Lounge | 27 | 25 | 0 | 2 | 17 |
 
-## 60-day window through 2027-02-17
+## 60-day window through 2027-02-18
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 18 | 18 | 0 | 0 | 13 |
-| Jack London Revue | 41 | 33 | 2 | 6 | 34 |
-| Alberta Street Pub | 33 | 30 | 0 | 3 | 26 |
+| The Off Beat / Friends of Noise | 17 | 17 | 0 | 0 | 13 |
+| Jack London Revue | 40 | 35 | 0 | 5 | 33 |
+| Alberta Street Pub | 30 | 27 | 0 | 3 | 24 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 36 | 34 | 0 | 2 | 20 |
+| Mississippi Pizza / Atlantis Lounge | 33 | 31 | 0 | 2 | 19 |
 
-## 90-day window through 2027-03-19
+## 90-day window through 2027-03-20
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 19 | 19 | 0 | 0 | 14 |
-| Jack London Revue | 50 | 40 | 2 | 8 | 42 |
-| Alberta Street Pub | 34 | 31 | 0 | 3 | 27 |
+| The Off Beat / Friends of Noise | 18 | 18 | 0 | 0 | 14 |
+| Jack London Revue | 50 | 43 | 0 | 7 | 42 |
+| Alberta Street Pub | 31 | 28 | 0 | 3 | 25 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 38 | 36 | 0 | 2 | 21 |
+| Mississippi Pizza / Atlantis Lounge | 35 | 33 | 0 | 2 | 20 |
 
 ## Original event exceptions (earliest first)
 
@@ -53,7 +53,6 @@ This audit covers observed first-party dated events at selected independent musi
 - 2027-01-15 · Mississippi Pizza / Atlantis Lounge · FREE! The Portland Old Time Music Gathering · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://mississippipizza.com/event/free-the-portland-old-time-music-gathering-2/
 - 2027-01-16 · Jack London Revue · BURLY-Q REVUE · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/burly-q-revue-8/
 - 2027-01-16 · Mississippi Pizza / Atlantis Lounge · The Mitch Whitaker Band · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://mississippipizza.com/event/the-mitch-whitaker-band/
-- 2027-01-23 · Jack London Revue · BURLY-Q REVUE · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/burly-q-revue-9/
 - 2027-01-30 · Jack London Revue · BURLY-Q REVUE · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/
 - 2027-02-20 · Jack London Revue · BURLY-Q REVUE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/burly-q-revue-14/
 - 2027-02-25 · Jack London Revue · MEL BROWN B-3 ORGAN GROUP - Jazz Titan Thursdays · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays/
@@ -65,14 +64,14 @@ This audit covers observed first-party dated events at selected independent musi
 
 ## Verified original match samples
 
-- 2026-12-19 · The Off Beat / Friends of Noise · 12/19 Almost November, Jean Wilder, Afraid of Women, and Screenshot · published · Emo
-- 2026-12-19 · Jack London Revue · LILLA'S SOULFUL CHRISTMAS with Peter Dammann · published · Style not verified
-- 2026-12-19 · Jack London Revue · BURLY-Q REVUE · published · Style not verified
-- 2026-12-19 · Alberta Street Pub · Drag Brunch Hosted by Nicoleonoscopi! · published · Style not verified
-- 2026-12-19 · Alberta Street Pub · TELLTALE PRESENTS · published · Style not verified
-- 2026-12-19 · Alberta Street Pub · Goth Video Dance Night · published · Goth & darkwave
-- 2026-12-19 · Mississippi Pizza / Atlantis Lounge · Holiday Vendor Market · published · Style not verified
-- 2026-12-19 · Mississippi Pizza / Atlantis Lounge · Asylum Tribe · published · Style not verified
+- 2026-12-20 · The Off Beat / Friends of Noise · 12/20 Larry Yes, Sandy Street Stompers, Myla King · published · Style not verified
+- 2026-12-20 · Jack London Revue · The Sam Harris Band Performing Charlie Brown Christmas, and more · published · Style not verified
+- 2026-12-20 · Alberta Street Pub · THE OLD TOWN DIAMONDS PRESENTS - The Love Wanga · published · Style not verified
+- 2026-12-20 · Alberta Street Pub · SUNDAY SESSIONS PRESENTS DIVA DELUXE · published · Style not verified
+- 2026-12-20 · Mississippi Pizza / Atlantis Lounge · Sari Isreb Quintet · published · Jazz
+- 2026-12-20 · Mississippi Pizza / Atlantis Lounge · The Occidental Tourists · published · Style not verified
+- 2026-12-21 · The Off Beat / Friends of Noise · 12/21 Rotting Carcass, Miss March, Crazy Ben · published · Metal
+- 2026-12-21 · Alberta Street Pub · Monday Night Football Hosted by Hazel Dell Hottie · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 
