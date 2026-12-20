@@ -31,6 +31,7 @@
     "basis": "The Dec 2026 organizer interview describes the fundraiser's variety show including burlesque and comedy. The official Aladdin listing and official after-party host confirm the Dec 18 event and children's hospital beneficiary (https://www.luckydevillounge.com/single-post/tatas-for-toys-official-after-party-at-lucky-devil-lounge)."
   },
   "auto-turn-turn-turn-2026-12-19-ed5bbdbcd0f6": {
+    "listeningArtists": [{"artistId":"buddy-wynkoop-pdx","name":"Buddy Wynkoop","url":"https://buddywynkoop.bandcamp.com/","styles":["Punk"],"checkedAt":"2026-12-18"}],
     "title": "Buddy Wynkoop + The Neon Prairie Dogs + Black Shelton",
     "venue": "Turn! Turn! Turn!",
     "date": "2026-12-19",
@@ -75,6 +76,7 @@
     "basis": "Original Atlantis venue page explicitly describes live Arabic, Turkish, Armenian, Persian and Kurdish music by the named group."
   },
   "auto-turn-turn-turn-2026-12-20-c91700a3d805": {
+    "listeningArtists": [{"artistId":"happy-sad-face-la","name":"Happy Sad Face","url":"https://happysadface.bandcamp.com/album/put-a-shield-on-your-heart","styles":["Pop"],"checkedAt":"2026-12-20"}],
     "title": "Junkface + Happy Sad Face (LA) + Sweet Treats",
     "venue": "Turn! Turn! Turn!",
     "date": "2026-12-20",
@@ -102,6 +104,7 @@
     "basis": "The venue's event-specific description names a rotating roster of DJs and musicians for the weekly cigar social; genres and artists for this date are unspecified."
   },
   "auto-the-off-beat-2026-12-23-60192b76e1b8": {
+    "listeningArtists": [{"artistId":"king-edo-pdx","name":"King E.D.O","url":"https://kingedo.bandcamp.com/","styles":["Hip-hop & rap"],"checkedAt":"2026-12-18"}],
     "title": "12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr",
     "venue": "The Off Beat",
     "date": "2026-12-23",
@@ -2567,7 +2570,10 @@
       "Noise & experimental"
     ],
     "url": "https://issueprojectroom.org/video/marcia-bassett-bob-bellerue",
-    "basis": "Original performance presenter describes experimental musician and sound collage/improvisation; exact original approved occurrence names Marcia Bassett."
+    "basis": "Original performance presenter describes experimental musician and sound collage/improvisation; exact original approved occurrence names Marcia Bassett.",
+    "identityUrls": [
+      "https://humanhoodrecordings.bandcamp.com/album/endless-parabolas"
+    ]
   },
   "jenny-dont-spurs": {
     "name": "Jenny Don't and the Spurs",
@@ -2652,7 +2658,11 @@
       "Indie & alternative"
     ],
     "url": "https://theshivas.bandcamp.com/album/cant-stop-coming-around",
-    "basis": "Artist release tags garage rock and indie; venue confirms bill."
+    "basis": "Artist release tags garage rock and indie; venue confirms bill.",
+    "identityUrls": [
+      "https://theshivas.bandcamp.com/album/dark-thoughts",
+      "https://theshivas.bandcamp.com/"
+    ]
   },
   "patterson-hood": {
     "name": "Patterson Hood",
@@ -2660,7 +2670,11 @@
       "Singer-songwriter"
     ],
     "url": "https://pattersonhood.com/press-kit/",
-    "basis": "Artist press kit identifies singer-songwriter; original venue ticket identifies performer."
+    "basis": "Artist press kit identifies singer-songwriter; original venue ticket identifies performer.",
+    "identityUrls": [
+      "https://pattersonhood.bandcamp.com/album/exploding-trees-airplane-screams",
+      "https://pattersonhood.bandcamp.com/"
+    ]
   },
   "ac-sapphire": {
     "name": "AC Sapphire",
@@ -3130,7 +3144,11 @@
       "Rock"
     ],
     "url": "https://www.carparkrecords.com/press/cloud-nothings-2/",
-    "basis": "Label identifies Dylan Baldi's Cleveland indie-rock project; Monqui's calendar confirms the February 24 Doug Fir bill with Spite House."
+    "basis": "Label identifies Dylan Baldi's Cleveland indie-rock project; Monqui's calendar confirms the February 24 Doug Fir bill with Spite House.",
+    "identityUrls": [
+      "https://cloudnothings.bandcamp.com/album/life-without-sound",
+      "https://cloudnothings.bandcamp.com/"
+    ]
   },
   "fat-dog-uk": {
     "name": "Fat Dog",
@@ -3150,7 +3168,11 @@
       "Noise & experimental"
     ],
     "url": "https://kumo99.bandcamp.com/album/kumo-99",
-    "basis": "Artist's album tags include electronic, experimental, jungle and techno."
+    "basis": "Artist's album tags include electronic, experimental, jungle and techno.",
+    "identityUrls": [
+      "https://kumo99.bandcamp.com/album/pull",
+      "https://kumo99.bandcamp.com/"
+    ]
   },
   "gotts-street-park": {
     "name": "Gotts Street Park",
@@ -3201,7 +3223,11 @@
       "Noise & experimental"
     ],
     "url": "https://deerhoof.bandcamp.com/album/milk-man",
-    "basis": "Artist's release tags identify experimental rock."
+    "basis": "Artist's release tags identify experimental rock.",
+    "identityUrls": [
+      "https://deerhoof.bandcamp.com/album/noble-and-godlike-in-ruin",
+      "https://deerhoof.bandcamp.com/"
+    ]
   },
   "stephen-malkmus": {
     "name": "Stephen Malkmus",
@@ -3242,7 +3268,11 @@
       "Rock"
     ],
     "url": "https://earthtongue.bandcamp.com/music",
-    "basis": "Artist profile identifies the New Zealand duo's heavy psychedelic rock."
+    "basis": "Artist profile identifies the New Zealand duo's heavy psychedelic rock.",
+    "identityUrls": [
+      "https://earthtongue.bandcamp.com/album/great-haunting",
+      "https://earthtongue.bandcamp.com/"
+    ]
   },
   "blitzen-trapper": {
     "name": "Blitzen Trapper",
@@ -3251,7 +3281,11 @@
       "Indie & alternative"
     ],
     "url": "https://dougfirlounge.com/event/blitzen-trapper/doug-fir/portland-oregon/",
-    "basis": "Original Doug Fir June 4 bill biography identifies the Portland group with indie folk; the June 5 date is separately listed by the venue."
+    "basis": "Original Doug Fir June 4 bill biography identifies the Portland group with indie folk; the June 5 date is separately listed by the venue.",
+    "identityUrls": [
+      "https://blitzentrapper.bandcamp.com/album/american-goldwing",
+      "https://blitzentrapper.bandcamp.com/"
+    ]
   },
   "year-of-the-cobra": {
     "name": "Year of the Cobra",
@@ -3283,7 +3317,11 @@
       "Metal"
     ],
     "url": "https://www.ridingeasyrecs.com/early-moods/",
-    "basis": "Label describes traditional heavy metal and underground doom."
+    "basis": "Label describes traditional heavy metal and underground doom.",
+    "identityUrls": [
+      "https://earlymoods.bandcamp.com/album/a-sinners-past",
+      "https://earlymoods.bandcamp.com/"
+    ]
   },
   "conjurer-uk": {
     "name": "Conjurer",
@@ -3291,7 +3329,11 @@
       "Metal"
     ],
     "url": "https://www.nuclearblast.com/pages/conjurer",
-    "basis": "Label identifies the British band as metal."
+    "basis": "Label identifies the British band as metal.",
+    "identityUrls": [
+      "https://conjureruk.bandcamp.com/album/unself",
+      "https://conjureruk.bandcamp.com/"
+    ]
   },
   "armed-for-apocalypse": {
     "name": "Armed for Apocalypse",
@@ -3300,7 +3342,11 @@
       "Hardcore"
     ],
     "url": "https://www.armedforapocalypse.com/",
-    "basis": "Artist site identifies sludge, metal and hardcore."
+    "basis": "Artist site identifies sludge, metal and hardcore.",
+    "identityUrls": [
+      "https://armedforapocalypse.bandcamp.com/album/the-earth-is-breathing-beneath-me",
+      "https://armedforapocalypse.bandcamp.com/"
+    ]
   },
   "nervosa": {
     "name": "Nervosa",
@@ -3316,7 +3362,11 @@
       "Metal"
     ],
     "url": "https://darkdescentrecords.bandcamp.com/album/defiled-in-oblivion",
-    "basis": "Label's release identifies the band's old-school death metal."
+    "basis": "Label's release identifies the band's old-school death metal.",
+    "identityUrls": [
+      "https://castrator.bandcamp.com/album/defiled-in-oblivion",
+      "https://castrator.bandcamp.com/"
+    ]
   },
   "spirit-possession": {
     "name": "Spirit Possession",
@@ -3341,7 +3391,11 @@
       "Metal"
     ],
     "url": "https://highonfireofficial.com/",
-    "basis": "The official band biography identifies its metal career."
+    "basis": "The official band biography identifies its metal career.",
+    "identityUrls": [
+      "https://highonfire.bandcamp.com/album/cometh-the-storm",
+      "https://highonfire.bandcamp.com/"
+    ]
   },
   "tesseract": {
     "name": "TesseracT",
@@ -3357,7 +3411,11 @@
       "Metal"
     ],
     "url": "https://www.relapse.com/pages/wolves-in-the-throne-room-crypt-of-ancestral-knowledge",
-    "basis": "The label describes its cinematic black metal."
+    "basis": "The label describes its cinematic black metal.",
+    "identityUrls": [
+      "https://wolvesinthethroneroom.bandcamp.com/album/primordial-arcana-north-america-edition",
+      "https://wolvesinthethroneroom.bandcamp.com/"
+    ]
   },
   "beyond-creation": {
     "name": "Beyond Creation",
@@ -3365,7 +3423,11 @@
       "Metal"
     ],
     "url": "https://season-of-mist.com/bands/beyond-creation/",
-    "basis": "The label identifies its progressive technical death metal."
+    "basis": "The label identifies its progressive technical death metal.",
+    "identityUrls": [
+      "https://beyondcreation.bandcamp.com/album/the-aura",
+      "https://beyondcreation.bandcamp.com/"
+    ]
   },
   "decrepit-birth": {
     "name": "Decrepit Birth",
@@ -3375,6 +3437,19 @@
     "url": "https://agoniarecords.com/en_us/decrepit_birth",
     "basis": "The band's label describes brutal technical death metal."
   },
+  "sonnam-pdx": {
+    "name": "Sonnam",
+    "styles": [
+      "Metal",
+      "Noise & experimental",
+      "Rock"
+    ],
+    "url": "https://sonnam.bandcamp.com/album/the-chains-will-break-and-i-will-overcome-all-sorrows-ep",
+    "identityUrls": [
+      "https://sonnam.bandcamp.com/"
+    ],
+    "basis": "The original TreeTix performer card names Sonnam and links the same Bandcamp profile; the release identifies the Portland act. The original card supplies the genre terms."
+  },
   "acephalix": {
     "name": "Acephalix",
     "styles": [
@@ -3382,7 +3457,10 @@
       "Hardcore"
     ],
     "url": "https://20buckspin.bandcamp.com/album/theothanatology",
-    "basis": "The label describes death metal and hardcore in the band's release."
+    "basis": "The label describes death metal and hardcore in the band's release.",
+    "identityUrls": [
+      "https://acephalix.bandcamp.com/"
+    ]
   },
   "eluveitie": {
     "name": "Eluveitie",
@@ -3422,7 +3500,11 @@
       "Metal"
     ],
     "url": "https://saidan.bandcamp.com/",
-    "basis": "The artist identifies its music as black metal."
+    "basis": "The artist identifies its music as black metal.",
+    "identityUrls": [
+      "https://saidan.bandcamp.com/album/onry-ii-her-spirit-eternal",
+      "https://saidan.bandcamp.com/"
+    ]
   },
   "trha": {
     "name": "Trhä",
@@ -3430,7 +3512,11 @@
       "Metal"
     ],
     "url": "https://flowingdownward.bandcamp.com/album/novej-qalhnj-nno",
-    "basis": "The label tags Trhä's release as atmospheric and raw black metal."
+    "basis": "The label tags Trhä's release as atmospheric and raw black metal.",
+    "identityUrls": [
+      "https://trha.bandcamp.com/album/lhum-jolhduc",
+      "https://trha.bandcamp.com/"
+    ]
   },
   "beast-in-black": {
     "name": "Beast in Black",
@@ -5299,6 +5385,26 @@
       return null;
     return binding;
   }
+  // Listening reuses the same identity rules as classification. A name alone
+  // (including a repeated bill title) is not a reusable artist binding.
+  function reviewedArtistIdentities(e) {
+    const binding = reviewedArtistBill(e);
+    if (binding) return binding.artists.filter(id => Object.hasOwn(artists, id)).map(id => ({artistId:id, ...artists[id]}));
+    const review = bills[e.id];
+    const exact = review?.title === e.title && review.venue === e.venue && review.date === String(e.startsAt || "").slice(0,10) && review.eventUrl === e.url;
+    const listening = exact ? review.listeningArtists || [] : [];
+    if (!(e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) return listening;
+    const performers = [...(e.sourcePerformers || []), ...(e.performerTags || []).map(a => ({name:a.name, urls:[a.url]})), ...(e.performerLinks || []).filter(a=>!a.sourceUrl||a.sourceUrl===e.url).map(a => ({name:a.name, urls:[a.url]}))];
+    const ids = new Set();
+    for (const performer of performers) {
+      const {matches} = inspectArtistIdentity(performer);
+      if (matches.length === 1) {
+        const entry = Object.entries(artists).find(([,artist]) => artist === matches[0]);
+        if (entry) ids.add(entry[0]);
+      }
+    }
+    return [...listening,...[...ids].map(id => ({artistId:id, ...artists[id]}))];
+  }
   function artistReview(e) {
     const binding = reviewedArtistBill(e);
     if (!binding) return e.category === "Music" ? sourceArtistReview(e.sourcePerformers) : null;
@@ -5368,7 +5474,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill};
+  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();

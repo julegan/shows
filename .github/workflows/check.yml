@@ -44,7 +44,10 @@ jobs:
       - name: Verify date-first music and culture browsing
         run: node tests/music-filters.js
       - name: Verify discovery tags and artist attribution
-        run: node tests/performer-tags.js
+        run: |
+          node tests/performer-tags.js
+          node tests/weekly-feature.js
+          node tests/listening-coverage.js
 
       - name: Validate sample events
         run: |

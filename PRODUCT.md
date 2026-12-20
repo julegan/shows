@@ -47,6 +47,10 @@ See [ANALYTICS.md](ANALYTICS.md) for measurement definitions, privacy boundaries
 
 SHOWS should remain reliable for extended periods without AI-assisted operations. Measure the share of collection and classification completed by deterministic automation, human and AI interventions per region, operating cost, and time to detect and resolve failures. Establish baselines before numeric targets. Continuous UI/UX quality is part of operational reliability: measure functional regressions, accessibility, mobile usability and deployed-site consistency. Automated checks complement, not replace, real-user feedback and human design judgment.
 
+## Artist listening
+
+Every performing act with a verified available Bandcamp recording should offer an on-demand player in its event details, whether featured or not. Treat supporting acts, DJs and headliners equally; preserve direct artist links, never guess identity or infer unavailability from missing evidence. Reuse verified artist/recording references across occurrences, integrate discovery and coverage into the daily refresh, and leave unknown or unavailable recordings without blocking event publication. Track incomplete rosters, linked artists needing verified player references, and known artist appearances whose Bandcamp availability is unresolved. See [ROADMAP.md](ROADMAP.md).
+
 ## Weekly editorial feature
 
 Highlight up to five verified upcoming Portland bills per Monday–Sunday week. Prioritize metal, underground punk and hardcore (at least three of five when qualifying events exist), then adjacent scenes and distinctive independent music. Preserve the inclusive calendar. Prefer different artists and venues, source-backed classification and original artwork; omit stale, unresolved, canceled or passed shows. Rotate the starting card locally between visits, support swipe/keyboard/manual navigation, and never autoplay. Reviewed owner overrides still require eligibility. The initial implementation uses a 14-day evidence freshness gate and does not imply live verification or automated rights clearance.

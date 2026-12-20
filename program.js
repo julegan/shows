@@ -100,8 +100,9 @@
     add(candidates,5);
     return chosen;
   }
-  // These release references were checked on the artists' or labels' Bandcamp
-  // pages. The IDs come from Bandcamp's published player URLs.
+  // Release IDs come from Bandcamp's published players, including artist/label
+  // pages and documented public editorial embeds with the matching Bandcamp
+  // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
     "spirit-possession": {
@@ -161,12 +162,229 @@
       name: "Wayfarer", genre: "Metal", release: "American Gothic", albumId: "4154533619", checkedAt: "2026-12-14",
       url: "https://wayfarercolorado.bandcamp.com/album/american-gothic",
       links: [{label: "Label profile", url: "https://profoundlorerecords.com/wayfarer-complete-work-on-new-album-american-gothic/"}]
+    },
+    "the-shivas-portland": {
+      name: "The Shivas", genre: "Rock", release: "Dark Thoughts", albumId: "1569274477", checkedAt: "2026-12-20",
+      url: "https://theshivas.bandcamp.com/album/dark-thoughts",
+      evidenceUrl: "https://bandcampblog.wordpress.com/2019/10/29/the-shivas-dark-thoughts-review/"
+    },
+    "patterson-hood": {
+      name: "Patterson Hood", genre: "Singer-songwriter", release: "Exploding Trees & Airplane Screams", albumId: "2020111920", checkedAt: "2026-12-20",
+      url: "https://pattersonhood.bandcamp.com/album/exploding-trees-airplane-screams",
+      evidenceUrl: "https://addtowantlist.com/index.php/2025/02/25/new-album-patterson-hood-exploding-trees-airplane-screams/"
+    },
+    "early-moods": {
+      name: "Early Moods", genre: "Metal", release: "A Sinners Past", albumId: "1286545075", checkedAt: "2026-12-20",
+      url: "https://earlymoods.bandcamp.com/album/a-sinners-past",
+      evidenceUrl: "https://metalbite.com/album/58345/early-moods-a-sinners-past"
+    },
+    "hog-pdx": {
+      name: "HÖG", genre: "Metal", release: "BLACKHOLE", albumId: "3478427830", checkedAt: "2026-12-20",
+      url: "https://hogpdx.bandcamp.com/album/blackhole",
+      evidenceUrl: "https://thesleepingshaman.com/reviews/hog-blackhole/"
+    },
+    "marcia-bassett": {
+      name: "Marcia Bassett", genre: "Noise & experimental", release: "Endless Parabolas (with Bob Bellerue)", albumId: "3885736339", checkedAt: "2026-12-20",
+      url: "https://humanhoodrecordings.bandcamp.com/album/endless-parabolas",
+      evidenceUrl: "https://bandcampblog.wordpress.com/tag/marcia-bassett/"
+    },
+    "high-on-fire": {
+      name: "High on Fire", genre: "Metal", release: "Cometh The Storm", albumId: "3862597882", checkedAt: "2026-12-20",
+      url: "https://highonfire.bandcamp.com/album/cometh-the-storm",
+      evidenceUrl: "https://www.metalbite.com/album/58530/high-on-fire-cometh-the-storm"
+    },
+    "conjurer-uk": {
+      name: "Conjurer", genre: "Metal", release: "Unself", albumId: "3067457262", checkedAt: "2026-12-20",
+      url: "https://conjureruk.bandcamp.com/album/unself",
+      evidenceUrl: "https://www.angrymetalguy.com/conjurer-unself-review/"
+    },
+    "armed-for-apocalypse": {
+      name: "Armed for Apocalypse", genre: "Metal", release: "The Earth Is Breathing Beneath Me", albumId: "4155173602", checkedAt: "2026-12-20",
+      url: "https://armedforapocalypse.bandcamp.com/album/the-earth-is-breathing-beneath-me",
+      evidenceUrl: "https://www.angrymetalguy.com/armed-for-apocalypse-the-earth-is-breathing-beneath-me-review/"
+    },
+    "trha": {
+      name: "Trhä", genre: "Metal", release: "lhum jolhduc", albumId: "2526480653", checkedAt: "2026-12-20",
+      url: "https://trha.bandcamp.com/album/lhum-jolhduc",
+      evidenceUrl: "https://stereogum.com/2145932/the-month-in-metal-april-2021/columns/the-black-market"
+    },
+    "saidan": {
+      name: "Saidan", genre: "Metal", release: "Onryō II: Her Spirit Eternal", albumId: "721637722", checkedAt: "2026-12-20",
+      url: "https://saidan.bandcamp.com/album/onry-ii-her-spirit-eternal",
+      evidenceUrl: "https://metalbite.com/album/49232/saidan-onry%C5%8D-ii-her-spirit-eternal"
+    },
+    "barbelith-baltimore": {
+      name: "Barbelith", genre: "Metal", release: "BARBELITH / TRHÄ (split)", albumId: "1780428625", checkedAt: "2026-12-20",
+      url: "https://barbelith.bandcamp.com/album/barbelith-trh",
+      evidenceUrl: "https://www.nocleansinging.com/2026/03/01/shades-of-black-pure-wrath-barbelith-trha-haiduk-aedel-fetich/"
+    },
+    "sonnam-pdx": {
+      name: "Sonnam", genre: "Metal", release: "The Chains Will Break And I Will Overcome All Sorrows EP", albumId: "1003445088", checkedAt: "2026-12-20",
+      url: "https://sonnam.bandcamp.com/album/the-chains-will-break-and-i-will-overcome-all-sorrows-ep",
+      evidenceUrl: "https://www.maximumrocknroll.com/band/sonnam/"
+    },
+    "wolves-in-the-throne-room": {
+      name: "Wolves in the Throne Room", genre: "Metal", release: "Primordial Arcana (North America Edition)", albumId: "1297040587", checkedAt: "2026-12-20",
+      url: "https://wolvesinthethroneroom.bandcamp.com/album/primordial-arcana-north-america-edition",
+      evidenceUrl: "https://metalbite.com/album/42687/wolves-in-the-throne-room-primordial-arcana"
+    },
+    "beyond-creation": {
+      name: "Beyond Creation", genre: "Metal", release: "The Aura", albumId: "647770877", checkedAt: "2026-12-20",
+      url: "https://beyondcreation.bandcamp.com/album/the-aura",
+      evidenceUrl: "https://bandcamp.com/EmbeddedPlayer/album=647770877/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+    },
+    "deerhoof": {
+      name: "Deerhoof", genre: "Noise & experimental", release: "Noble and Godlike in Ruin", albumId: "344420549", checkedAt: "2026-12-20",
+      url: "https://deerhoof.bandcamp.com/album/noble-and-godlike-in-ruin",
+      evidenceUrl: "https://www.joyfulnoiserecordings.com/products/noble-and-godlike-in-ruin"
+    },
+    "cloud-nothings": {
+      name: "Cloud Nothings", genre: "Indie & alternative", release: "Life Without Sound", albumId: "980228688", checkedAt: "2026-12-20",
+      url: "https://cloudnothings.bandcamp.com/album/life-without-sound",
+      evidenceUrl: "https://bandcampblog.wordpress.com/2017/01/17/cloud-nothings-life-without-sound-review/"
+    },
+    "acephalix": {
+      name: "Acephalix", genre: "Metal", release: "Theothanatology", albumId: "3564066665", checkedAt: "2026-12-20",
+      url: "https://20buckspin.bandcamp.com/album/theothanatology",
+      evidenceUrl: "https://www.nocleansinging.com/2022/09/15/acephalix-theothanatology/"
+    },
+    "castrator": {
+      name: "Castrator", genre: "Metal", release: "Defiled In Oblivion", albumId: "2532437218", checkedAt: "2026-12-20",
+      url: "https://castrator.bandcamp.com/album/defiled-in-oblivion",
+      evidenceUrl: "https://metalbite.com/album/47922/castrator-defiled-in-oblivion"
+    },
+    "blitzen-trapper": {
+      name: "Blitzen Trapper", genre: "Indie & alternative", release: "American Goldwing", albumId: "1258203395", checkedAt: "2026-12-20",
+      url: "https://blitzentrapper.bandcamp.com/album/american-goldwing",
+      evidenceUrl: "https://bandcampblog.wordpress.com/2019/05/15/big-ups-shovels-and-rope/"
+    },
+    "stainless-pdx": {
+      name: "Stainless", genre: "Metal", release: "Lady Of Lust & Steel", albumId: "1976320243", checkedAt: "2026-12-20",
+      url: "https://stainlesspdx.bandcamp.com/album/lady-of-lust-steel",
+      evidenceUrl: "https://doomcharts.com/2026/04/17/doom-charts-peroration-march-2026/"
+    },
+    "kumo-99": {
+      name: "KUMO 99", genre: "Electronic & dance", release: "PULL!", albumId: "4265290945", checkedAt: "2026-12-20",
+      url: "https://kumo99.bandcamp.com/album/pull",
+      evidenceUrl: "https://www.gatekeepmusic.com/p/review-kumo-99-pull"
+    },
+    "earth-tongue": {
+      name: "Earth Tongue", genre: "Rock", release: "Great Haunting", albumId: "657407619", checkedAt: "2026-12-20",
+      url: "https://earthtongue.bandcamp.com/album/great-haunting",
+      evidenceUrl: "https://theobelisk.net/obelisk/2025/09/05/earth-tongue-us-tour/"
     }
   };
   function musicLineup(...artistIds) {
     return artistIds.filter(id => Object.hasOwn(bandcampRecordings, id)).map(artistId => ({
       artistId, provider: "bandcamp", checkedAt: recordingCheckedAt, ...bandcampRecordings[artistId]
     }));
+  }
+  // Accept only artist/label Bandcamp links which are already bound to the
+  // named performer by reviewed artist identity or an original source card.
+  // A profile/release URL is not an embed ID and cannot manufacture a player.
+  function bandcampUrl(value) {
+    try {
+      const u = new URL(value);
+      if (u.protocol !== "https:" || u.username || u.password || u.port ||
+          !/^[a-z0-9-]+\.bandcamp\.com$/.test(u.hostname) ||
+          !/^\/(?:music\/?|album\/[a-z0-9-]+\/?|track\/[a-z0-9-]+\/?)?$/.test(u.pathname)) return null;
+      return u.origin + u.pathname.replace(/\/$/, "");
+    } catch (_) { return null; }
+  }
+  const artistName = value => String(value || "").normalize("NFC").toLowerCase().trim().replace(/\s+/g," ");
+  function playerType(act) {
+    if (act.provider !== "bandcamp" || !bandcampUrl(act.url)) return null;
+    const album = typeof act.albumId === "string" && /^\d+$/.test(act.albumId);
+    const track = typeof act.trackId === "string" && /^\d+$/.test(act.trackId);
+    if (album === track) return null;
+    const type = album ? "album" : "track";
+    if (!new URL(act.url).pathname.startsWith("/"+type+"/")) return null;
+    return [type,album ? act.albumId : act.trackId];
+  }
+  function isMusicEvent(e) {
+    return e.category === "Music" || !!e.performerLinks?.length || ["live","dj"].includes(e.eventFormat) ||
+      (e.eventTypes || []).some(t => ["Live music","DJ sets","Music"].includes(t));
+  }
+  const sourceKey = (name,url) => artistName(name)+"|"+bandcampUrl(url);
+  function originalRecording(e,act) {
+    if (act.sourceUrl && act.sourceUrl !== e.url) return null;
+    const recording = act.recording, url = bandcampUrl(act.url);
+    return url && recording && /^\d{4}-\d{2}-\d{2}$/.test(recording.checkedAt || "") &&
+      typeof recording.release === "string" && recording.release.trim() && bandcampUrl(recording.url) &&
+      new URL(recording.url).origin === new URL(url).origin && recording.evidenceUrl === e.url &&
+      (e.sources || []).some(s => s.kind === "organizer" && s.url === e.url) &&
+      playerType({...recording,provider:"bandcamp"}) ? recording : null;
+  }
+  function recordingIndex(records) {
+    const index = new Map();
+    for (const e of records) for (const a of (e.performerLinks || [])) {
+      const recording = originalRecording(e,a);
+      if (!recording) continue;
+      const key = sourceKey(a.name,a.url), existing = index.get(key);
+      // A later original checked reference wins; stable order for equal dates.
+      if (!existing || (recording.checkedAt+"|"+recording.url) > (existing.checkedAt+"|"+existing.url)) index.set(key,recording);
+    }
+    return index;
+  }
+  function listeningEvidence(e, index = new Map()) {
+    if (!isMusicEvent(e)) return {lineup:[], identities:[], unresolved:[]};
+    const identities = listingTags.reviewedArtistIdentities(e);
+    const lineup = [...(e.musicLineup || [])];
+    const add = act => {
+      if (!act.name || !bandcampUrl(act.url)) return;
+      if (!lineup.some(a => a.artistId === act.artistId ||
+          (artistName(a.name) === artistName(act.name) && bandcampUrl(a.url) === bandcampUrl(act.url)))) {
+        // Where two supplied URLs disagree about a same-name artist, retain
+        // the reviewed recording, not an unconfirmed alternative identity.
+        if (!lineup.some(a => artistName(a.name) === artistName(act.name))) lineup.push(act);
+      }
+    };
+    for (const artist of identities) {
+      const recordings = musicLineup(artist.artistId);
+      if (recordings.length) { recordings.forEach(add); continue; }
+      const urls = [artist.url, ...(artist.identityUrls || [])].map(bandcampUrl).filter(Boolean);
+      const url = urls[0];
+      const recording = urls.map(u => index.get(sourceKey(artist.name,u))).find(Boolean);
+      if (url) add({artistId:artist.artistId, name:artist.name, genre:artist.styles?.[0],
+        provider:"bandcamp",url,checkedAt:artist.checkedAt, evidence:"reviewed-artist-identity",
+        ...(recording ? {...recording,evidence:"reused-original-performer-embed"} : {})});
+    }
+    // Original, event-specific performer link evidence is already retained by
+    // the supported importers. No Bandcamp fetch, name-only search or site-wide
+    // extraction takes place during refresh or on a calendar visit.
+    if ((e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) {
+      const candidates = [...(e.performerLinks || []).filter(a => !a.sourceUrl || a.sourceUrl === e.url).map(a => ({name:a.name,urls:[a.url],recording:originalRecording(e,a)})),
+        ...(e.performerTags || []).map(a => ({name:a.name,urls:[a.url],genre:a.styles?.[0]})), ...(e.sourcePerformers || [])];
+      for (const act of candidates) {
+        if (!act.name || !Array.isArray(act.urls)) continue;
+        const urls = [...new Set(act.urls.map(bandcampUrl).filter(Boolean))];
+        // More than one distinct profile/release may be different identities.
+        // A reviewed identity above takes precedence; otherwise hold ambiguity.
+        if (urls.length !== 1) continue;
+        const url = urls[0];
+        const linked = Object.entries(bandcampRecordings).filter(([,r]) => bandcampUrl(r.url) === url);
+        const found = linked.filter(([,r]) => artistName(r.name) === artistName(act.name));
+        if (found.length === 1) { musicLineup(found[0][0]).forEach(add); continue; }
+        const identity = listingTags.diagnoseSourceArtist({name:act.name,urls:[url]});
+        if (linked.length || ["ambiguous-identity","link-known-name-mismatch","name-known-link-mismatch"].includes(identity.reason)) continue;
+        const recording = act.recording || index.get(sourceKey(act.name,url));
+        const reference = recording && bandcampUrl(recording.url);
+        const playable = reference && new URL(reference).origin === new URL(url).origin &&
+          playerType({...recording,provider:"bandcamp"});
+        const stableIdentity = identities.find(a => artistName(a.name) === artistName(act.name) && [a.url,...(a.identityUrls||[])].map(bandcampUrl).includes(url));
+        const linkedAct = {artistId:stableIdentity?.artistId || "bandcamp-link-"+hash(artistName(act.name)+"|"+url), name:act.name,
+          genre:act.genre, provider:"bandcamp",url,checkedAt:e.sourceCheckedAt,
+          evidence:"original-performer-link"};
+        if (playable) {
+          const previous = lineup.find(a => a.artistId === linkedAct.artistId && !playerType(a));
+          const enriched = {...linkedAct,...recording,url:reference,evidence:"original-performer-embed"};
+          if (previous) lineup[lineup.indexOf(previous)] = enriched;
+          else add(enriched);
+        } else add(linkedAct);
+      }
+    }
+    const unresolved = listingTags.reviewedArtistBill(e)?.remaining || e.unreviewedArtists || [];
+    return {lineup, identities, unresolved};
   }
   // Owner-requested Dec 18 feature. Original flyer resolves the UTC calendar ambiguity.
   // Remote reference only; no image is copied or mirrored. Rights remain unknown.
@@ -302,15 +520,15 @@
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
-    return records.filter(e => (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
+    const prepared = records.filter(e => (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
       if (!notes[e.id]) return e;
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(listingTags.apply).map(currentLineup).map(statusNote).map(e => {
-      if (e.musicLineup) return e;
-      const bill = listingTags.reviewedArtistBill(e);
-      const lineup = bill ? musicLineup(...bill.artists) : [];
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(listingTags.apply).map(currentLineup).map(statusNote);
+    const index = recordingIndex(prepared);
+    return prepared.map(e => {
+      const {lineup} = listeningEvidence(e,index);
       return lineup.length ? {...e, musicLineup: lineup} : e;
     });
   }
@@ -318,7 +536,7 @@
     if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
-  const program = {prepare, resolveId, selectFeatured, weekBounds, venues};
+  const program = {prepare, resolveId, selectFeatured, weekBounds, venues, listeningEvidence, playerType, isMusicEvent};
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();

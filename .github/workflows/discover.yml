@@ -162,6 +162,11 @@ jobs:
         run: |
           node scripts/report-tag-coverage.js > discovery/tag-coverage.md
           head -n 4 discovery/tag-coverage.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Report calendar-wide artist listening coverage
+        run: |
+          node scripts/report-listening-coverage.js > discovery/listening-coverage.md
+          node scripts/report-listening-coverage.js --json > discovery/listening-coverage.json
+          head -n 8 discovery/listening-coverage.md >> "$GITHUB_STEP_SUMMARY"
       - name: Record source outcomes and monthly horizon
         run: |
           sed -n '1,/## New candidates:/p' discovery/latest-review.md >> "$GITHUB_STEP_SUMMARY"
@@ -202,6 +207,8 @@ jobs:
             discovery/treetix-coverage-review.md
             discovery/artwork-backfill-review.md
             discovery/tag-coverage.md
+            discovery/listening-coverage.md
+            discovery/listening-coverage.json
             discovery/doomtown-leads-review.md
             discovery/pdx-subvert-leads-review.md
             discovery/high-limit-organizer-leads-review.md
