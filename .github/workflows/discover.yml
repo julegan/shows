@@ -21,6 +21,8 @@ on:
       - 'tests/source-health-history.js'
       - 'scripts/source-change-review.js'
       - 'scripts/verified-corrections.js'
+      - 'scripts/featured-coverage.js'
+      - 'tests/featured-coverage.js'
       - 'scripts/treetix-coverage.js'
       - 'tests/verified-corrections.js'
       - 'scripts/report-venue-gap.js'
@@ -87,6 +89,8 @@ jobs:
           fi
       - name: Show baseline priority coverage
         run: node scripts/report-priority-coverage.js >> "$GITHUB_STEP_SUMMARY"
+      - name: Record approved featured readiness before source refresh
+        run: node scripts/featured-coverage.js --summary >> "$GITHUB_STEP_SUMMARY"
       - name: Discover source-listed upcoming events
         env:
           COFFIN_VENUEPILOT_APP_ID: ${{ secrets.COFFIN_VENUEPILOT_APP_ID }}
@@ -167,6 +171,12 @@ jobs:
           node scripts/report-listening-coverage.js > discovery/listening-coverage.md
           node scripts/report-listening-coverage.js --json > discovery/listening-coverage.json
           head -n 8 discovery/listening-coverage.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Investigate current and next-week featured shortfalls
+        run: |
+          node scripts/featured-coverage.js > discovery/featured-coverage.md
+          node scripts/featured-coverage.js --json > discovery/featured-coverage.json
+          head -n 7 discovery/featured-coverage.md >> "$GITHUB_STEP_SUMMARY"
+          node -e 'const r=require("./discovery/featured-coverage.json"); for(const [label,w] of [["Current week",r.current],["Next Monday",r.next]]) if(w.shortfall||w.expiryRisks.length) console.log("::warning::"+label+": "+w.selected.length+"/"+r.target+" featured, "+w.expiryRisks.length+" upcoming source freshness risks. See featured-coverage review queue.")'
       - name: Record source outcomes and monthly horizon
         run: |
           sed -n '1,/## New candidates:/p' discovery/latest-review.md >> "$GITHUB_STEP_SUMMARY"
@@ -209,6 +219,8 @@ jobs:
             discovery/tag-coverage.md
             discovery/listening-coverage.md
             discovery/listening-coverage.json
+            discovery/featured-coverage.md
+            discovery/featured-coverage.json
             discovery/doomtown-leads-review.md
             discovery/pdx-subvert-leads-review.md
             discovery/high-limit-organizer-leads-review.md
@@ -238,6 +250,7 @@ jobs:
           node tests/weekly-feature.js
           node --check scripts/verified-corrections.js
           node tests/verified-corrections.js
+          node tests/featured-coverage.js
           node tests/published-change-queue.js
           node --check scripts/karaoke-format-review.js
           node tests/karaoke-format-review.js
@@ -398,6 +411,7 @@ jobs:
             echo
             echo "## Actionable verified corrections (included as event edits)"
             sed -n '1,13p' discovery/verified-corrections-review.md
+            sed -n '1,7p' discovery/featured-coverage.md
             echo
             echo "## Prepared Turn OpenDate billing corrections"
             sed -n '/^## Original Turn OpenDate billing updates for review$/,+4p' discovery/latest-review.md

@@ -59,7 +59,7 @@ function parseDetail(html,card){
  try{const u=new URL(raw),id=slug.match(/-(\d+)$/)[1].padStart(9,'0').match(/.{3}/g).join('/');
  if(u.protocol==='https:'&&u.hostname==='s3.amazonaws.com'&&!u.username&&!u.password&&!u.port&&u.pathname.startsWith('/opendate-aws-assets/confirms/website_event_images/'+id+'/compressed/')&&/\.(?:jpg|jpeg|png|webp)$/i.test(u.pathname))artwork={url:u.href,sourceUrl:card.fullUrl,origin:'official-event-page',credit:'Friends of Noise / The Off Beat — source-provided event image',usageApproved:null};
  }catch{}
- return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',
+ return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',verifiedOriginalShowTime:clockAgrees,
  // Roster, detail, status, location and ticket identity already agree. Stage a
  // review-only date without a clock; never expose a disputed show/doors time.
  ...(clockAgrees?{}:{startDate:undefined,sourceDateOnly:true,dateOnly:card.startDate.slice(0,10)}),

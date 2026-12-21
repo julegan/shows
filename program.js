@@ -65,27 +65,31 @@
   const tier=e=>e.musicStyles.some(t=>core.test(t))?0:e.musicStyles.some(t=>adjacent.test(t))?1:2;
   const billKey=e=>String(e.title||"").toLowerCase().replace(/\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:am|pm)\s*show\s*$/i,"").trim();
   const hash=s=>{let n=2166136261;for(const c of s)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;};
-  function selectFeatured(records,now=new Date()) {
+  function featuredFailures(e,now=new Date()) {
     const [start,end]=weekBounds(now),today=localDay(now),cutoff=shiftDay(today,-14);
-    const candidates=records.filter(e=>{
-      const time=Date.parse(e.startsAt);
-      if(!Number.isFinite(time))return false;
-      const day=localDay(new Date(time)),finish=e.endsAt?Date.parse(e.endsAt):time;
-      return day>=start&&day<=end&&day>=today&&
-        (e.startTimeKind==="date-only"||finish>now.getTime())&&listingTags.eligible(e)&&
-        !featuredExclusions.has(e.id)&&!e.statusReview&&
-        !/(cancel|postpon|reschedul|unconfirmed|withdrawn)/i.test(String(e.status||e.eventStatus||""))&&
-        !/\b(cancelled|canceled|postponed)\b/i.test(e.title||"")&&
-        e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today&&
-        /^https:\/\//i.test(e.url||"")&&(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)&&
-        (e.musicStyles||[]).length>0&&e.eventFormat!=="dj"&&
-        !(e.eventTypes||[]).some(t=>/DJ sets|Karaoke/i.test(t))&&
-        (e.eventFormat==="live"||(e.eventTypes||[]).includes("Live music")||!!e.tagReview)&&
-        e.artwork&&e.artwork.usageApproved!==false&&
-        (e.artwork.usageApproved===true||["official-event-page","official-venue-calendar"].includes(e.artwork.origin))&&
-        /^https:\/\//i.test(e.artwork.sourceUrl||"")&&
-        (/^https:\/\//i.test(e.artwork.url||"")||/^\.\/flyers\/[a-z0-9-]+\.png$/i.test(e.artwork.url||""));
-    }).sort((a,b)=>tier(a)-tier(b)||overrideRank(a.id)-overrideRank(b.id)||
+    const time=Date.parse(e.startsAt);
+    if(!Number.isFinite(time))return ["invalid-date"];
+    const day=localDay(new Date(time)),finish=e.endsAt?Date.parse(e.endsAt):time;
+    const failed=[];
+    if(day<start||day>end||day<today||(e.startTimeKind!=="date-only"&&!(finish>now.getTime())))failed.push("outside-remaining-week");
+    if(!listingTags.eligible(e))failed.push("not-calendar-eligible");
+    if(featuredExclusions.has(e.id)||e.statusReview||
+       /(cancel|postpon|reschedul|unconfirmed|withdrawn)/i.test(String(e.status||e.eventStatus||""))||
+       /\b(cancelled|canceled|postponed)\b/i.test(e.title||""))failed.push("status-review");
+    if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today))failed.push("source-recheck");
+    if(!(/^https:\/\//i.test(e.url||"")&&(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)))failed.push("original-source");
+    if(!(e.musicStyles||[]).length)failed.push("genre-review");
+    if(e.eventFormat==="dj"||(e.eventTypes||[]).some(t=>/DJ sets|Karaoke/i.test(t)))failed.push("dj-or-karaoke");
+    else if(!(e.eventFormat==="live"||(e.eventTypes||[]).includes("Live music")||!!e.tagReview))failed.push("format-review");
+    if(!(e.artwork&&e.artwork.usageApproved!==false&&
+       (e.artwork.usageApproved===true||["official-event-page","official-venue-calendar"].includes(e.artwork.origin))&&
+       /^https:\/\//i.test(e.artwork.sourceUrl||"")&&
+       (/^https:\/\//i.test(e.artwork.url||"")||/^\.\/flyers\/[a-z0-9-]+\.png$/i.test(e.artwork.url||""))))failed.push("artwork-review");
+    return failed;
+  }
+  function selectFeatured(records,now=new Date()) {
+    const [start]=weekBounds(now);
+    const candidates=records.filter(e=>!featuredFailures(e,now).length).sort((a,b)=>tier(a)-tier(b)||overrideRank(a.id)-overrideRank(b.id)||
       Number(!!b.tagReview)-Number(!!a.tagReview)||hash(start+a.id)-hash(start+b.id)||a.id.localeCompare(b.id));
     const chosen=[],bills=new Set(),venues=new Set();
     function add(pool,target){
@@ -722,6 +726,121 @@
     return {...e,artwork:{url:image,sourceUrl:source,origin:"official-event-page",
       credit:"High Water Mark Lounge via TreeTix",usageApproved:null}};
   }
+  // Exact dated organizer rechecks for the weeks of Dec 21 and Dec 28. Do not reset
+  // dates on a title match, reuse evidence across performances, or overwrite
+  // a newer source observation. Keep original links and identity bindings.
+  const featuredRechecks = {
+    "auto-the-off-beat-2026-12-21-064fe0f81f04":{
+      title:"12/21 Rotting Carcass, Miss March, Crazy Ben",venue:"The Off Beat",
+      startsAt:"2026-12-21T19:00:00-08:00",
+      url:"https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233",
+      evidenceUrl:"https://app.opendate.io/e/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233",
+      doorsAt:"2026-12-21T18:30:00-08:00",price:"$15 advance / $18 at door",age:"All ages",eventFormat:"live"
+    },
+    "auto-mississippi-polaris-2026-12-21-fbf9abe66d9d":{
+      title:"MAE.SUN 6th Annual Winter Solstice Party",venue:"Mississippi Studios",
+      startsAt:"2026-12-21T20:00:00-08:00",
+      url:"https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
+      evidenceUrl:"https://mississippistudios.com/calendar",doorsAt:"2026-12-21T19:00:00-08:00",
+      age:"21+",subtitle:"With Elly",eventFormat:"live"
+    },
+    "auto-the-off-beat-2026-12-23-60192b76e1b8":{
+      title:"12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr",venue:"The Off Beat",
+      startsAt:"2026-12-23T19:00:00-08:00",
+      url:"https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630",
+      evidenceUrl:"https://app.opendate.io/e/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630",
+      doorsAt:"2026-12-23T18:30:00-08:00",price:"$5 advance / $10 at door",age:"All ages",eventFormat:"live"
+    },
+    "auto-jack-london-revue-2026-12-23-68fcf95c01d1":{
+      title:"THE THREE DS",venue:"Jack London Revue",startsAt:"2026-12-23T20:00:00-08:00",
+      url:"https://www.jacklondonrevue.com/tm-event/the-three-ds/",
+      evidenceUrl:"https://www.jacklondonrevue.com/tm-event/the-three-ds/",doorsAt:"2026-12-23T19:00:00-08:00",
+      price:"$26.24–$206.49",age:"21+",subtitle:"Nog Harder",eventFormat:"live"
+    },
+    "auto-alberta-rose-theatre-2026-12-23-7e71027fff48":{
+      title:"Ben Rice’s Christmas Guitar Summit",venue:"Alberta Rose Theatre",startsAt:"2026-12-23T19:30:00-08:00",
+      url:"https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+      evidenceUrl:"https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+      doorsAt:"2026-12-23T18:30:00-08:00",age:"Minors with parent/guardian",eventFormat:"live",
+      artwork:{url:"https://albertarosetheatre.com/wp-content/uploads/2026/11/ben-rices-christmas-guitar-summit.jfif",
+        sourceUrl:"https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+        origin:"official-event-page",credit:"Alberta Rose Theatre original event image",usageApproved:null}
+    },
+    "auto-turn-turn-turn-2026-12-26-f567046b4579":{
+      title:"Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",venue:"Turn! Turn! Turn!",
+      startsAt:"2026-12-26T20:00:00-08:00",
+      url:"https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257",
+      evidenceUrl:"https://www.lonelygodpdx.com/events/marcia-bassett-st-celfer-nowhere-flower-the-tenses/",
+      doorsAt:"2026-12-26T19:30:00-08:00",age:"21+",eventFormat:"live"
+    },
+    "auto-showdown-2026-12-27-39440a0612a6":{
+      title:"Casual Eddie",venue:"The Showdown",startsAt:"2026-12-27T20:00:00-08:00",
+      url:"https://www.showdownpdx.com/tm-event/casual-eddie-10/",
+      evidenceUrl:"https://www.showdownpdx.com/tm-event/casual-eddie-10/",doorsAt:"2026-12-27T19:00:00-08:00",
+      price:"$15.92",age:"21+",eventFormat:"live"
+    },
+    "auto-roseland-2026-12-30-e9b883896dc5":{
+      title:"High On Fire",venue:"Roseland Theater",startsAt:"2026-12-30T19:50:00-08:00",
+      url:"https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
+      evidenceUrl:"https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
+      doorsAt:"2026-12-30T19:00:00-08:00",age:"All ages floor · 21+ reserved balcony",subtitle:"With ZEKE",eventFormat:"live"
+    },
+    "auto-roseland-2026-12-31-935c7a7a8b0f":{
+      title:"The Bridge City Sinners",venue:"Roseland Theater",startsAt:"2026-12-31T21:00:00-08:00",
+      url:"https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+      evidenceUrl:"https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+      doorsAt:"2026-12-31T20:00:00-08:00",age:"All ages floor · 21+ reserved balcony",subtitle:"With Riley Downing and Roselit Bone",eventFormat:"live"
+    },
+    "auto-twilight-2027-01-03-fb229dc23d12":{
+      title:"Conjurer w/ Armed for Apocalypse & Guest",venue:"Twilight Cafe and Bar",startsAt:"2027-01-03T19:30:00-08:00",
+      url:"https://www.twilightcafeandbar.com/event/468546/conjurer-w-armed-for-apocalypse-guest",
+      evidenceUrl:"https://www.twilightcafeandbar.com/event/468546/conjurer-w-armed-for-apocalypse-guest",
+      doorsAt:"2027-01-03T19:00:00-08:00",endsAt:"2027-01-03T23:45:00-08:00",age:"All ages",eventFormat:"live"
+    },
+    "auto-jack-london-revue-2026-12-29-d3a54ad007e5":{
+      title:"The Sean Holmes Band",venue:"Jack London Revue",startsAt:"2026-12-29T20:00:00-08:00",
+      url:"https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
+      evidenceUrl:"https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
+      doorsAt:"2026-12-29T19:00:00-08:00",age:"21+",price:"$26.24–$206.49",eventFormat:"live"
+    },
+    "auto-alberta-rose-theatre-2026-12-31-30b300d0acc3":{
+      title:"Glitterfox with special guests Camp Crush – New Year’s Eve",venue:"Alberta Rose Theatre",startsAt:"2026-12-31T21:00:00-08:00",
+      url:"https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+      evidenceUrl:"https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+      doorsAt:"2026-12-31T20:00:00-08:00",age:"Minors with parent/guardian",eventFormat:"live"
+    },
+    "auto-turn-turn-turn-2026-12-31-bd7f5be03643":{
+      title:"Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",venue:"Turn! Turn! Turn!",startsAt:"2026-12-31T20:00:00-08:00",
+      url:"https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+      evidenceUrl:"https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/",
+      doorsAt:"2026-12-31T19:30:00-08:00",age:"21+",subtitle:"Best Friends NYE Party",eventFormat:"live"
+    },
+    "auto-the-1905-2026-12-21-3b6a9219980a":{
+      title:"Tony Glausi Quartet — 6:30 PM show",venue:"The 1905",startsAt:"2026-12-21T18:30:00-08:00",
+      url:"https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+      evidenceUrl:"https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+      age:"All ages",price:"$40 · Sold out",subtitle:"Sold out"
+    },
+    "auto-the-1905-2026-12-21-0d582f536500":{
+      title:"Tony Glausi Quartet — 8:30 PM show",venue:"The 1905",startsAt:"2026-12-21T20:30:00-08:00",
+      url:"https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+      evidenceUrl:"https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+      age:"All ages",price:"$40 · Sold out",subtitle:"Sold out"
+    }
+  };
+  function reviewedFeaturedOccurrence(e) {
+    const entry=featuredRechecks[e.id],checkedAt="2026-12-21";
+    if(!entry||e.sourceCheckedAt>checkedAt||e.title!==entry.title||e.venue!==entry.venue||
+       e.url!==entry.url||e.startsAt!==entry.startsAt||
+       e.statusReview||/cancel|postpon|reschedul|withdrawn|unconfirmed/i.test(String(e.status||e.eventStatus||"")))return e;
+    const {evidenceUrl,artwork,...fields}=entry;
+    const sources=(e.sources||[]).map(s=>s.url===evidenceUrl?{...s,checkedAt}:s);
+    if(!sources.some(s=>s.url===evidenceUrl&&s.kind==="organizer"))
+      sources.push({name:entry.venue+" — original organizer recheck",kind:"organizer",url:evidenceUrl,checkedAt});
+    return {...e,...fields,startTimeKind:"show",sourceCheckedAt:checkedAt,sources,
+      verificationMethod:"Reviewed original event-specific organizer listing, matching venue, date, bill and show clock",
+      ...(artwork&&!e.artwork?{artwork}:{})};
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -730,7 +849,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedFeaturedOccurrence).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);
@@ -741,7 +860,7 @@
     if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
-  const program = {prepare, resolveId, selectFeatured, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
+  const program = {prepare, resolveId, selectFeatured, featuredFailures, featureTier:tier, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();

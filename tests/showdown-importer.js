@@ -36,6 +36,7 @@ const detail2=google({title:title2,mon:"12",day:"03",time:"200000"});
 assert.equal(a.calendarLink(detail1).year,2026);
 assert.equal(a.calendarLink(detail1).clock,"19:00");
 assert.equal(a.parseDetail(detail1,p1.entries[0]).startDate,"2026-11-03T03:00:00.000Z","November PST");
+assert.equal(a.parseDetail(detail1,p1.entries[0]).verifiedOriginalShowTime,true);
 assert.equal(a.parseDetail(detail2,a.parsePage(body2).entries[0]).startDate,"2026-12-04T04:00:00.000Z");
 assert.match(a.parseDetail(google({mon:"12"}),p1.entries[0]).hold,/disagree/);
 assert.match(a.parseDetail(google({title:"Another show"}),p1.entries[0]).hold,/title/);
