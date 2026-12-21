@@ -74,11 +74,22 @@ function coverage(records, from) {
     unresolvedArtistOccurrences:group.reduce((n,e)=>n+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).length,0),
     unverifiedRosters:group.filter(e=>e.rosterUnverified).length});
   const p0=events.filter(e=>e.priority==="P0");
+  const punch = new Map();
+  for (const e of events) for (const a of e.actionableEmbeds) {
+    // Source-only URL hashes are occurrence leads, not reusable artist identities.
+    if (!a.artistId || a.artistId.startsWith("bandcamp-link-")) continue;
+    const item = punch.get(a.artistId) || {artistId:a.artistId,name:a.name,url:a.url,
+      nearestDate:e.date,appearances:0,events:[]};
+    item.appearances += 1;
+    item.events.push({id:e.id,date:e.date,title:e.title,venue:e.venue,url:e.url});
+    punch.set(a.artistId,item);
+  }
+  const embedPunchList = [...punch.values()].sort((a,b)=>a.nearestDate.localeCompare(b.nearestDate) || a.name.localeCompare(b.name));
   const p0ReviewComplete=p0Scope.every(e=>e.scope!=="unreviewed") &&
     p0.every(e=>e.reviewed&&!e.unreviewedNames.length);
   const p0Resolved=p0ReviewComplete && p0.every(e=>e.scope==="music"&&!e.rosterUnverified&&
     e.acts.every(a=>["player","embed-deferred"].includes(a.status)));
-  return {from,p0Scope,p0ReviewComplete,p0Resolved,totals:quantify(events),windows:Object.fromEntries(["P0","P1","P2","P3+"].map(w=>[w,quantify(events.filter(e=>e.priority===w))])),
+  return {from,p0Scope,p0ReviewComplete,p0Resolved,embedPunchList,totals:quantify(events),windows:Object.fromEntries(["P0","P1","P2","P3+"].map(w=>[w,quantify(events.filter(e=>e.priority===w))])),
     distinctLinkedArtists:new Set(events.flatMap(e=>[...e.playable,...e.linkOnly].map(a=>a.artistId))).size,
     distinctPlayableArtists:new Set(events.flatMap(e=>e.playable.map(a=>a.artistId))).size,events};
 }
@@ -109,6 +120,11 @@ function report(c) {
     for(const a of e?.acts||[]) lines.push("  - "+safe(a.name)+": "+a.status+
       (a.url?" · "+a.url:"")+(a.researchUrl?" · evidence: "+a.researchUrl:"")+(a.note?" · "+safe(a.note):""));
   }
+  lines.push("","## Verified links awaiting independently retrievable players","");
+  if (!c.embedPunchList.length) lines.push("None.");
+  for (const item of c.embedPunchList) lines.push("- "+safe(item.name)+" · "+item.url+" · nearest "+item.nearestDate+
+    " · "+item.appearances+" affected appearance"+(item.appearances===1?"":"s")+" · "+
+    item.events.map(e=>safe(e.venue)+" / "+safe(e.title)+" ("+e.id+")").join("; "));
   lines.push("","## Review queue — earliest first","");
   for (const e of c.events.filter(e=>e.rosterUnverified||e.acts.some(a=>!["player","embed-deferred"].includes(a.status)))) {
     lines.push("- "+e.date+" · "+safe(e.venue)+" · "+safe(e.title)+" · "+e.url+

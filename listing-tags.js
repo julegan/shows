@@ -2399,6 +2399,15 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "dan-duval-pdx": {
+    "name": "Dan Duval",
+    "styles": ["Jazz"],
+    "url": "https://dub-orquestra.bandcamp.com/album/dub-orquestra-jazz-edition",
+    "checkedAt": "2026-12-21",
+    "basis": "Dan Duval's own Starday show announcement publishes the Bandcamp album iframe; its Embed this album link identifies Dub Orquestra: Jazz Edition, on which he is the credited leader and guitarist. Representative work, not a recording of this Christmas bill.",
+    "evidenceUrl": "https://danduval.substack.com/p/dub-party",
+    "identityUrls": ["https://dub-orquestra.bandcamp.com/"]
+  },
   "king-edo-pdx": {
     "name": "King E.D.O",
     "styles": ["Hip-hop & rap"],
@@ -6540,14 +6549,26 @@
     ],
     "scope": "music",
     "sourceUrl": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-21",
     "rosterComplete": false,
-    "notes": "Original listing confirms traditional Swedish live music and lessons. Additional performers not confirmed; no unrelated name-only recordings.",
+    "notes": "Original venue schedule names Butterchurch / Smörkyrka, Rebecca Bee (dance teacher; artist card Bex Bee, a fiddler), and Claire Sylvia (winter singing-circle leader). Named music host and artist-card performer are retained; group membership and open singing participants are not published.",
     "acts": [
       {
         "name": "Butterchurch / Smörkyrka",
         "status": "searched-unverified",
         "note": "Searched the exact billed name with Bandcamp and Portland/artist context; no unambiguous artist-owned or credited release confirmed."
+      },
+      {
+        "name": "Bex Bee",
+        "status": "searched-unverified",
+        "researchUrl": "https://bubbaville.org/performers/",
+        "note": "Venue artist card identifies Bex Bee (Rebecca Bee in program); fiddler and dance teacher. Bandcamp collection is not a recording, and no own release verified."
+      },
+      {
+        "name": "Claire Sylvia",
+        "status": "identity-hold",
+        "researchUrl": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
+        "note": "Organizer names the singing-circle leader, but exact name and Portland music searches did not establish a unique artist profile or recording."
       }
     ]
   },
@@ -6664,6 +6685,183 @@
     "rosterComplete": true,
     "notes": "Trivia, not billed music.",
     "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-22-f6cb9aae5a00",
+        "title": "Cully Crossroads",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "hold",
+    "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "The exact dated venue URL now names Cully Crossroads and canonical main includes the correction from PR #363. The venue page supplies no description establishing format or performer role. The former FWIW title is superseded, not a separately billed artist.",
+    "acts": [
+      {
+        "name": "Cully Crossroads",
+        "status": "identity-hold",
+        "researchUrl": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
+        "note": "Current venue title; page does not establish format or a stable artist identity."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-starday-tavern-2026-12-22-72715d852167",
+        "title": "Dan Duval's Free Jazz Christmas",
+        "venue": "Starday Tavern",
+        "url": "https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Original Starday calendar names Dan Duval but publishes no supporting lineup. Dan's own Starday announcement has the matching Dub Orquestra: Jazz Edition player; other project members are not confirmed for this Christmas show.",
+    "acts": [
+      {
+        "name": "Dan Duval",
+        "artistId": "dan-duval-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://danduval.substack.com/p/dub-party",
+        "note": "Artist's published album iframe 2997753334 and its link to the matching release establish the identifier; actual audio playback remains unverified."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-22-49c00abc3ea3",
+        "title": "12/22 Orofino, Coco, Angel Marie, Passing By",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://app.opendate.io/e/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": true,
+    "notes": "Original Friends of Noise/OpenDate bill names four acts; all four were retained and researched individually. Organizer promotion identifies @orofino_band, @coco8ss and @angelmariemusic; Passing By has no unique source identity link.",
+    "acts": [
+      {
+        "name": "Orofino",
+        "status": "searched-unverified",
+        "researchUrl": "https://hi-notemusic.com/",
+        "note": "Portland-area youth rock program identifies this Orofino as its advanced band, ruling out unrelated same-name artists; no verified Bandcamp release was found."
+      },
+      {
+        "name": "Coco",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.instagram.com/coco8ss/",
+        "note": "Organizer-supplied handle establishes the billed identity; exact-identity searches did not verify a Bandcamp release."
+      },
+      {
+        "name": "Angel Marie",
+        "status": "searched-unverified",
+        "researchUrl": "https://linktr.ee/angelmariemusic",
+        "note": "Artist link page identifies the Portland singer-songwriter and links other releases/services; no verified Bandcamp release was found."
+      },
+      {
+        "name": "Passing By",
+        "status": "identity-hold",
+        "researchUrl": "https://app.opendate.io/e/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267",
+        "note": "Exact bill confirms the name, but no unique artist link or stable identity was independently established; same-name results were not reused."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-twilight-2026-12-22-96d38eeaf4bb",
+        "title": "Twilight Open Mic Comedy Night!-Hosted by Jess Bushnell",
+        "venue": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470164/twilight-open-mic-comedy-night-hosted-by-jess-bushnell",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.twilightcafeandbar.com/event/470164/twilight-open-mic-comedy-night-hosted-by-jess-bushnell",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": true,
+    "notes": "Official dated venue page identifies a stand-up comedy open mic hosted by comedian Jess Bushnell; no music performance is billed.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-showdown-2026-12-22-82cbc6cb26dc",
+        "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Peggy",
+        "venue": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Official venue schedule gives Peggy Munson the nonmusic dance-instructor slot and Best Intentions the band slot. The band's own biography names four members; each is a research obligation, but this date's personnel are not individually confirmed. Unrelated Bellingham recordings rejected.",
+    "acts": [
+      {
+        "name": "Best Intentions",
+        "status": "searched-unverified",
+        "researchUrl": "https://bestintentionsband.com/bio",
+        "note": "Exact Portland roots dance-band identity verified; no unambiguous Bandcamp release for this band was found."
+      },
+      {"name":"Bret Ervin","status":"identity-hold","researchUrl":"https://deerlodgepdx.bandcamp.com/album/i-hope-he-breaks-your-heart","note":"Artist bio names him; Countryside Ride label credits Bret Ervin Lien. No individual date confirmation or independently verified player for his work; retain release lead without binding."},
+      {"name":"Jesse Cunningham","status":"identity-hold","researchUrl":"https://bestintentionsband.com/bio","note":"Artist bio names him; date-specific membership and an own or co-led Bandcamp release not confirmed."},
+      {"name":"Christine McAllister","status":"identity-hold","researchUrl":"https://beesinabottle.bandcamp.com/album/heartsleeve-ep","note":"Artist bio names her; songwriter and co-led Bees In A Bottle release verified, but Dec 22 personnel not individually confirmed and no independently verified player found. Preserve the release lead without binding."},
+      {"name":"Kevin Major","status":"identity-hold","researchUrl":"https://bestintentionsband.com/bio","note":"Artist bio names him; date-specific membership and an own or co-led Bandcamp release not confirmed."}
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-high-water-2026-12-22-51fb481de39b",
+        "title": "Karaoke Night - Free!",
+        "venue": "High Water Mark Lounge",
+        "url": "https://www.treetix.com/event/204727/highwatermark",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.highwatermarklounge.com/",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Current original High Water Mark calendar specifically names KJ Jessicon on Dec 22; the canonical TreeTix title omits the host. Anonymous karaoke participants are not invented.",
+    "acts": [{"name":"KJ Jessicon","status":"searched-unverified","researchUrl":"https://www.nofunportland.com/events/ghzstjg39nel4tpf38c462nkzywrnb","note":"Another original Portland venue names the same karaoke host; exact-name recording searches did not verify a Bandcamp release."}]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-starday-tavern-2026-12-22-49a4dd0a4d4c",
+        "title": "Romo's Party Portal Shaqtime",
+        "venue": "Starday Tavern",
+        "url": "https://www.google.com/calendar/event?eid=MXRtdHYwc2FwZWczdWI3amVzMXBjaThqMzhfMjAyNjEyMjNUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "hold",
+    "sourceUrl": "https://www.google.com/calendar/event?eid=MXRtdHYwc2FwZWczdWI3amVzMXBjaThqMzhfMjAyNjEyMjNUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Original Starday calendar supplies this single recurring billing entry but does not establish format or whether Romo is a person, music host, DJ or ensemble. Retain as a scope and identity hold, not a nonmusic exclusion.",
+    "acts": [
+      {
+        "name": "Romo's Party Portal Shaqtime",
+        "status": "identity-hold",
+        "researchUrl": "https://stardaytavern.com/",
+        "note": "Repeated exact venue billing is confirmed, but stable performer identity and any Bandcamp release remain unresolved."
+      }
+    ]
   }
 ];
   function reviewedListeningBill(e) {
