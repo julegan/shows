@@ -2,11 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**146 public table rows checked; 79 distinct relevant research leads (76 preferred-venue, 3 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**143 public table rows checked; 78 distinct relevant research leads (75 preferred-venue, 3 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-20 | [Church Of Hive / Goth-Industrial-Darkwave / DJs Owen : Skully / Star Theater, 12-20 9Pm](https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972193) | Star Theater | Not categorized / Church Of Hive Pdx | Preferred SHOWS venue + relevant music tag |
 | 2026-12-23 | [Soul'd Out Presents: The Three Ds - Nog Harder](https://www.ticketweb.com/event/the-three-ds-jack-london-revue-tickets/14357184) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-29 | [Soul'd Out Presents: The Sean Holmes Band](https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-31 | [Blade Rave](https://www.etix.com/ticket/p/78504675) | Hawthorne Theatre | Not categorized / Not listed | Preferred SHOWS venue |
