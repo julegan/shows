@@ -1,6 +1,6 @@
 # TreeTix provider-wide source reconciliation — 2026-12-21
 
-**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-21T12:00:04Z. No verified pagination or upstream total; coverage is limited to this response.
+**Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-21T23:24:51Z. No verified pagination or upstream total; coverage is limited to this response.
 **Scope:** publicly listed events with source dates from 2026-12-21 through 2028-01-25 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
 **Safety:** this report does not import new producers, approve events, infer genres, or delete missing/rescheduled listings. Every source format is considered; unknown type is not an exclusion.
 
