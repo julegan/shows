@@ -53,6 +53,34 @@ for (const change of [{title:"Other bill"},{url:"https://example.org/changed"},{
 const lead=coverage([make("lead",{title:"First + Second + Third"})],"2026-12-20");
 assert.deepEqual(lead.events[0].acts.map(a=>a.name),["First","Second","Third"]);
 assert.equal(lead.p0ReviewComplete,false);
+// Title-only comma lists are research candidates, not matched identities.
+// A known link for one artist must not hide support acts on an unreviewed bill.
+const comma=make("comma-bill",{title:"12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr",
+ startsAt:"2026-12-23T19:00:00-08:00",performerLinks:[{name:"King E.D.O",url:"https://kingedo.bandcamp.com/",sourceUrl:"https://example.org/comma-bill"}]});
+const commaAudit=coverage([comma],"2026-12-21").events[0];
+assert.equal(commaAudit.priority,"P1");
+assert.equal(commaAudit.playable.length,1);
+assert.deepEqual(commaAudit.unreviewedNames.map(a=>a.name),["Ant Kash","Drew Dru","BBN Bosko","Burbya","Tai$hoku","Cask3tt Ashden Rain","Bxbymarr"]);
+assert(commaAudit.rosterUnverified);
+assert.equal(commaAudit.acts.length,8);
+const offBeat=make("auto-the-off-beat-2026-12-23-60192b76e1b8",{
+ title:comma.title,venue:"The Off Beat",startsAt:comma.startsAt,
+ url:"https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630"});
+const king=program.prepare([offBeat])[0].musicLineup;
+assert.equal(king.length,1);
+assert.deepEqual(program.playerType(king[0]),["album","1566294976"]);
+assert.equal(king[0].url,"https://kingedo.bandcamp.com/album/lucifer-in-heaven-god-in-hell");
+const offBeatAudit=coverage([offBeat],"2026-12-21").events[0];
+assert.equal(offBeatAudit.acts.length,8);
+assert.equal(offBeatAudit.actionableEmbeds.length,0);
+assert.equal(offBeatAudit.acts.filter(a=>a.status==="searched-unverified").length,6);
+assert.equal(offBeatAudit.acts.find(a=>a.name==="Cask3tt Ashden Rain").status,"identity-hold");
+assert(offBeatAudit.rosterUnverified);
+assert(!program.prepare([{...offBeat,title:"Changed bill"}])[0].musicLineup?.length);
+const futureKing=make("future-king",{title:"King E.D.O",sourcePerformers:[{name:"King E.D.O",urls:["https://kingedo.bandcamp.com/"]}]});
+assert.deepEqual(program.playerType(program.prepare([futureKing])[0].musicLineup[0]),["album","1566294976"]);
+const wrongKing=make("wrong-king",{title:"King E.D.O",sourcePerformers:[{name:"King E.D.O",urls:["https://unrelated-king.bandcamp.com/"]}]});
+assert(!program.prepare([wrongKing])[0].musicLineup?.some(a=>program.playerType(a)));
 assert.equal(reviewedArtistIdentities({...happy,title:"Different bill"}).length,0);
 const audit=coverage(all,"2026-12-20");
 assert.equal(audit.totals.occurrences,9);

@@ -686,9 +686,14 @@
     unloadPlayer();
     eventOpener = opener;
     const dlg = $("eventDialog");
+    const destinationFor = url => program?.listingDestination?.(e, url) || {url,label:"Official listing"};
+    const official = destinationFor(e.url);
     const sources = e.sources?.length ? e.sources : [{name:e.source || "Event source", url:e.url}];
-    const links = sources.filter(source => /^https:\/\//.test(source.url || "")).map(source =>
-      externalLink(source.url, source.name || "Source")).join(" · ");
+    const links = sources.filter(source => /^https:\/\//.test(source.url || "")).map(source => {
+      const destination = destinationFor(source.url);
+      return externalLink(destination.url, destination.url === source.url ? (source.name || "Source") :
+        (source.name || e.venue) + " — venue calendar");
+    }).join(" · ");
     const flyer = art(e,true);
     const credit = /^https:\/\//.test(e.artwork?.sourceUrl || "") ?
       '<p>Artwork attribution · ' + externalLink(e.artwork.sourceUrl, e.artwork.credit || "Original event source") +
@@ -730,7 +735,7 @@
             ${e.statusReview ? '<p class="sheet-move">'+esc(e.statusReview)+'</p>' : ""}
             <p class="sheet-time">${timing.map(t => "<span>"+esc(t)+"</span>").join("")}</p>
             <div class="sheet-actions">
-              <a class="sheet-primary" data-outbound="official_listing" data-event-id="${id}" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Official listing ${externalArrow}</a>
+              <a class="sheet-primary" data-outbound="official_listing" data-event-id="${id}" href="${esc(official.url)}" target="_blank" rel="noopener noreferrer">${esc(official.label)} ${externalArrow}</a>
               <button type="button" data-save="${id}" aria-pressed="${saved.has(e.id)}">${saved.has(e.id) ? "Saved" : "Save"}</button>
               <button type="button" data-share="${id}">Share event</button>
             </div>
@@ -741,7 +746,7 @@
           <div class="sheet-notes">
             ${e.description && !importedDescription ? '<p class="sheet-story">'+esc(e.description)+'</p>' : ""}
             ${facts ? '<dl class="sheet-facts">'+facts+'</dl>' : ""}
-            ${missingAdmission ? '<p class="sheet-unknown">Check the official listing for '+missingAdmission+'.</p>' : ""}
+            ${missingAdmission ? '<p class="sheet-unknown">Check the '+official.label.toLowerCase()+' for '+missingAdmission+'.</p>' : ""}
           </div>
         </div>
         <section class="sheet-music" data-music-lineup aria-labelledby="musicLineupHeading" hidden></section>

@@ -26,10 +26,18 @@ const destination = {...sagal,id:"future-destination",startsAt:movedSagal.starts
 assert.deepEqual(program.prepare([sagal,destination]).map(e=>e.id),[destination.id]);
 assert.equal(program.resolveId(sagal.id,[sagal,destination]),destination.id);
 const nightBefore = reviewedOccurrence("auto-coffin-club-2026-12-24-92e744026f44","The Night Before","The Coffin Club","2026-12-24T22:00:00-08:00","https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9");
-const [conflict] = program.prepare([nightBefore]);
-assert.equal(conflict.eventStatus,"unconfirmed");
-assert.match(conflict.statusReview,/closure/);
-assert.equal(program.prepare([{...nightBefore,sourceCheckedAt:"2026-12-19"}])[0].eventStatus,undefined,"Newer source observation is not overwritten by the dated conflict notice");
+// The former closure and current official party listing share the provider
+// permalink identifier. An outdated aggregator is not cancellation evidence.
+const [currentParty] = program.prepare([nightBefore]);
+assert.equal(currentParty.eventStatus,undefined);
+assert.equal(currentParty.statusReview,undefined);
+assert.equal(currentParty.startsAt,nightBefore.startsAt);
+assert.equal(currentParty.url,nightBefore.url);
+assert.equal(currentParty.sourceCheckedAt,nightBefore.sourceCheckedAt);
+// A future source-backed cancellation is not overridden by the correction.
+const [cancelledParty] = program.prepare([{...nightBefore,eventStatus:"cancelled",statusReview:"Organizer confirms cancellation"}]);
+assert.equal(cancelledParty.eventStatus,"cancelled");
+assert.equal(cancelledParty.statusReview,"Organizer confirms cancellation");
 const event = {id:"test",title:"Headliner, Support",startsAt:"2026-12-12T19:00:00-08:00",category:"Unclassified",
   url:"https://www.treetix.com/event/123456/highwatermark",venue:"High Water Mark Lounge",tags:[]};
 const page = '<title>Headliner, Support - Saturday, December 12, 2026 at High Water Mark Lounge (Portland)</title>';

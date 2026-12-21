@@ -105,6 +105,15 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // December 21: owner-supplied official Share/Embed code on the Dec 23 bill.
+  "king-edo-pdx": {
+    "name": "King E.D.O",
+    "release": "Lucifer In Heaven God In Hell",
+    "albumId": "1566294976",
+    "checkedAt": "2026-12-21",
+    "url": "https://kingedo.bandcamp.com/album/lucifer-in-heaven-god-in-hell",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=1566294976/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
   // December 20 P0: five owner-supplied official Share/Embed codes;
   // Kris Deelane's independently verified published album reference.
   "kris-deelane-pdx": {
@@ -622,15 +631,6 @@
         sourceCheckedAt:"2026-12-18",verificationMethod:"Original Revolution Hall calendar announces the reschedule and matches the original ticket ID to the April show.",
         sources:[...(e.sources||[]),{kind:"organizer",name:"Revolution Hall — dated reschedule notice and April listing",url:"https://www.revolutionhall.com/",checkedAt:"2026-12-18"}]};
     }
-    // The official calendar advertises a Christmas Eve closure, whereas the
-    // approved ticket occurrence has a different title. Do not claim the event
-    // itself was formally cancelled; make the conflicting information visible.
-    if(e.id === "auto-coffin-club-2026-12-24-92e744026f44" && e.title === "The Night Before" &&
-       e.venue === "The Coffin Club" && e.startsAt.slice(0,10) === "2026-12-24" &&
-       e.url === "https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9" && (e.sourceCheckedAt||"") <= "2026-12-18") {
-      return {...e,eventStatus:"unconfirmed",statusReview:"Status unconfirmed — Coffin Club's calendar lists a Christmas Eve closure. Verify with the venue before making plans.",
-        sources:[...(e.sources||[]),{kind:"organizer",name:"Coffin Club calendar — conflicting holiday closure",url:"https://thecoffinclubpdx.com/",checkedAt:"2026-12-18"}]};
-    }
     if(e.id==="auto-holocene-2026-12-10-fe011809e484" && e.title==="daine – w/ Eilish Constance – All Ages" && e.venue==="Holocene" && e.startsAt.slice(0,10)==="2026-12-10" && e.url==="https://www.holocene.org/event/daine-w-eilish-constance-all-ages/holocene/portland/") {
       const source="https://www.holocene.org/events/2026-12-10-postponed-daine-w-eilish-constance";
       return {...e,eventStatus:"postponed",statusReview:"Postponed — Holocene confirms illness; new date not announced. Original tickets will be honored.",sources:[...(e.sources||[]),{kind:"organizer",url:source,title:"Official postponement notice",checkedAt:"2026-12-10"}]};
@@ -694,6 +694,34 @@
       url,sourceCheckedAt:"2026-12-08",
       sources:[...(e.sources || []),{name:"Twilight Cafe and Bar — updated lineup",url,kind:"organizer",checkedAt:"2026-12-08"}]};
   }
+  // Use the original venue website rather than sending the official-listing
+  // control to an installed calendar app. Keep provider URLs intact in data.
+  function listingDestination(e, url = e.url) {
+    if (e.venue === "Starday Tavern" && e.discovery?.sourceId === "starday-tavern") {
+      try {
+        const u = new URL(url);
+        if (u.origin === "https://www.google.com" && !u.username && !u.password &&
+            u.pathname === "/calendar/event" && u.searchParams.has("eid") &&
+            [...u.searchParams.keys()].length === 1 && !u.hash)
+          return {url:"https://stardaytavern.com/",label:"Venue calendar"};
+      } catch (_) {}
+    }
+    return {url,label:"Official listing"};
+  }
+  // Owner flagged this exact flyer; the original provider feed captured the
+  // occurrence-specific image URL. Reference the source, never mirror it,
+  // and do not overwrite subsequently reviewed artwork or refresh the clock.
+  function reviewedHighWaterArtwork(e) {
+    const source = "https://www.treetix.com/event/204966/highwatermark";
+    const image = "https://www.treetix.com/templates/highwatermark/images/events/2026-12-26-204966-1000019487.png";
+    if (e.id !== "auto-high-water-2026-12-26-5a7a8812c07a" ||
+        e.title !== "DJ Autism Kitty" || e.venue !== "High Water Mark Lounge" ||
+        e.startsAt.slice(0,10) !== "2026-12-26" || e.url !== source ||
+        e.sourceEventId !== 204966 || e.sourceCalendar !== "highwatermark" ||
+        e.sourceArtworkUrl !== image || e.artwork) return e;
+    return {...e,artwork:{url:image,sourceUrl:source,origin:"official-event-page",
+      credit:"High Water Mark Lounge via TreeTix",usageApproved:null}};
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -702,7 +730,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);
@@ -713,7 +741,7 @@
     if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
-  const program = {prepare, resolveId, selectFeatured, weekBounds, venues, listeningEvidence, playerType, isMusicEvent};
+  const program = {prepare, resolveId, selectFeatured, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();
