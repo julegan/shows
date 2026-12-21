@@ -1,22 +1,22 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-21T00:10:11.659Z; Portland date: 2026-12-20. This workflow does not publish images.
+Generated 2026-12-21T19:18:17.403Z; Portland date: 2026-12-21. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **309**
-- Already have image references: **224**
-- Missing artwork: **85**
-- Missing listings with supported individual source pages: **6**
-- Missing listings needing another source or individual permalink: **79**
-- Highest priority: **2026-12-20 and 2026-12-21** (all event types, including unknown)
-- Near-term events: **34**; eligible source pages: **9**
-- Near-term eligible source rechecks this run: **9** of **9** (never truncated by the backlog budget)
-- Missing music artwork beyond tomorrow: **1** in coming week, **5** beyond
-- Rotating older-art batch: **0** of **0** (requested 154; backlog budget 200; total requests include all eligible today/tomorrow)
+- Upcoming music listings: **302**
+- Already have image references: **220**
+- Missing artwork: **82**
+- Missing listings with supported individual source pages: **9**
+- Missing listings needing another source or individual permalink: **73**
+- Highest priority: **2026-12-21 and 2026-12-22** (all event types, including unknown)
+- Near-term events: **20**; eligible source pages: **7**
+- Near-term eligible source rechecks this run: **7** of **7** (never truncated by the backlog budget)
+- Missing music artwork beyond tomorrow: **2** in coming week, **7** beyond
+- Rotating older-art batch: **0** of **0** (requested 155; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **15**; artwork proposed: **0**; other responses: **10**
+- Total original event-page requests attempted: **16**; artwork proposed: **3**; other responses: **9**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -24,31 +24,13 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 | Event and venue | Previously checked | Current source-page result | Original URL |
 | --- | --- | --- | --- |
-| 12/20 Larry Yes, Sandy Street Stompers, Myla King (The Off Beat) | 2026-12-04 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889 |
-| Junkface + Happy Sad Face (LA) + Sweet Treats (Turn! Turn! Turn!) | 2026-12-18 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331 |
-| Now that's what I call goth (The Coffin Club) | 2026-12-15 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24 |
-| CHURCH OF HIVE (Star Theater) | 2026-11-24 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/church-of-hive-13/ |
-| SINFERNO CABARET (Dante's) | 2026-10-21 | TIMEOUT | https://www.danteslive.com/tm-event/sinferno-cabaret-16/ |
 | Bridgetown Trivia (No Fun) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.nofunportland.com/events/m8j6zzpkggrhr3m2wgwajbrt3k9d7s |
 | 12/21 Rotting Carcass, Miss March, Crazy Ben (The Off Beat) | 2026-10-29 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233 |
 | The Windshields (Wipers) w/ Karaoke After (Turn! Turn! Turn!) | 2026-12-18 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228 |
-| KARAOKE FROM HELL (Dante's) | 2026-12-01 | HTTP_504 | https://www.danteslive.com/tm-event/karaoke-from-hell-120/ |
-| PDX Moon Market (Everett West) | 2026-11-03 | Source URL not eligible for original-page recheck | https://www.pdxmoonmarket.com/ |
-| Mission Theater History & Art Tour (Mission Theater) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279695-mission-theater-history-art-tour |
-| Sari Isreb Quintet (Mississippi Pizza / Atlantis Lounge) | 2026-12-18 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/sari-isreb-quintet/ |
-| Stumptown Soul Holiday Spectacular — 3:00 PM show (Alberta Rose Theatre) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/41664852/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre |
-| THE OLD TIME DIAMONDS PRESENTS - The Love Wanga (Alberta Street Pub) | 2026-11-15 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga |
-| Mel Brown B3 Organ Group — 5:30 PM show (The 1905) | 2026-12-18 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13303/2026-12-20 |
-| Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees) (Holocene) | 2026-12-15 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2026-12-20-gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precio |
-| Stumptown Soul Holiday Spectacular — 7:00 PM show (Alberta Rose Theatre) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/44031612/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre |
-| The Occidental Tourists (Mississippi Pizza / Atlantis Lounge) | 2026-12-18 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/the-occidental-tourists-2/ |
-| Mel Brown B3 Organ Group — 7:30 PM show (The 1905) | 2026-12-18 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13303/2026-12-20 |
-| The Sam Harris Band Performing Charlie Brown's Christmas, and more (Jack London Revue) | 2026-11-19 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/the-sam-harris-band-performing-charlie-browns-christmas-and-more/ |
-| The Shivas (Mississippi Studios) | 2026-12-01 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/91055154/the-shivas-portland-mississippi-studios |
-| An Evening with Patterson Hood (of Drive-By Truckers) (Show Bar at Revolution Hall) | 2026-11-17 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/30431441/an-evening-with-patterson-hood-of-driveby-truckers-portland-show-bar-at-revolution-hall |
-| Casual Eddie (The Showdown) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/casual-eddie-9/ |
-| Early Moods, H.O.G., Stainless (High Water Mark Lounge) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.treetix.com/event/204929/soundcontrol |
-| SUNDAY SESSIONS PRESENTS DIVA DELUXE (Alberta Street Pub) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp |
+| KARAOKE FROM HELL (Dante's) | 2026-12-01 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/karaoke-from-hell-120/ |
+| Twilight Open Mic Comedy Night!-Hosted by Jess Bushnell (Twilight Cafe and Bar) | 2026-12-17 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/470164/twilight-open-mic-comedy-night-hosted-by-jess-bushnell |
+| 12/22 Orofino, Coco, Angel Marie, Passing By (The Off Beat) | 2026-12-04 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267 |
+| Karaoke Night - Free! (High Water Mark Lounge) | 2026-11-02 | HTTP_403 | https://www.treetix.com/event/204727/highwatermark |
 | Monday Night Football Hosted by Hazel Dell Hottie (Alberta Street Pub) | 2026-11-18 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh |
 | Drunken Angel (Mississippi Pizza / Atlantis Lounge) | 2026-11-08 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/drunken-angel/ |
 | Open Mic with Lucas Benoit (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjJUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
@@ -58,14 +40,18 @@ A source title match confirms the linked page still mentions this bill; it does 
 | MAE.SUN 6th Annual Winter Solstice Party (Mississippi Studios) | 2026-12-01 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios |
 | An Evening with Peter Sagal - Host of Wait Wait Don't Tell me (Revolution Hall) | 2026-11-18 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall |
 | Tony Glausi Quartet — 8:30 PM show (The 1905) | 2026-12-19 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13936/2026-12-21 |
+| FWIW (Alberta Street Pub) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/22/fwiw |
+| Dan Duval's Free Jazz Christmas (Starday Tavern) | 2026-12-04 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| Two-Step Tuesday with Best Intentions and Dance Lessons with Peggy (The Showdown) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/ |
+| Romo's Party Portal Shaqtime (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MXRtdHYwc2FwZWczdWI3amVzMXBjaThqMzhfMjAyNjEyMjNUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
 
 ## Event-specific original-page check outcomes
 
-- SOURCE_TITLE_TOKEN_MATCH: 5
 - HTTP_404: 5
+- SOURCE_TITLE_TOKEN_MATCH: 4
+- PROPOSED: 3
 - FETCH_ERROR: 2
-- TIMEOUT: 1
-- HTTP_504: 1
+- HTTP_403: 1
 - NO_EVENT_IMAGE: 1
 
 ## Missing music artwork by venue
@@ -73,12 +59,12 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Venue | Missing | Eligible individual pages |
 | --- | ---: | ---: |
 | REALM PDX | 29 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 16 | 0 |
+| Mississippi Pizza / Atlantis Lounge | 15 | 0 |
 | Kenton Club | 12 | 0 |
-| Jack London Revue | 7 | 0 |
+| Jack London Revue | 6 | 0 |
 | No Fun | 6 | 6 |
 | Black Water | 5 | 0 |
-| High Water Mark Lounge | 5 | 0 |
+| High Water Mark Lounge | 4 | 3 |
 | Alberta Street Pub | 1 | 0 |
 | High Limit Room | 1 | 0 |
 | Starday Tavern | 1 | 0 |
@@ -87,14 +73,15 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 ## Proposed source-linked artwork
 
-No new verified images proposed in this batch. The action completed successfully but created no PR.
+- **DJ Autism Kitty** (High Water Mark Lounge): https://www.treetix.com/event/204966/highwatermark — image: https://www.treetix.com/templates/highwatermark/images/events/2026-12-26-204966-sumayaw.png
+- **Less Light, Years of Sun, Smokeeater, World Three** (High Water Mark Lounge): https://www.treetix.com/event/204963/highwatermark — image: https://www.treetix.com/templates/highwatermark/images/events/2027-01-09-204963-less-light.png
+- **Kill Michael, Ember Vale, Sonnam** (High Water Mark Lounge): https://www.treetix.com/event/204970/highwatermark — image: https://www.treetix.com/templates/highwatermark/images/events/2027-01-30-204970-sonnam.jpg
 
 ## Unsupported or unavailable source pages
 
-- 12/20 Larry Yes, Sandy Street Stompers, Myla King (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889
 - 12/21 Rotting Carcass, Miss March, Crazy Ben (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233
-- SINFERNO CABARET (Dante's) — TIMEOUT — https://www.danteslive.com/tm-event/sinferno-cabaret-16/
-- KARAOKE FROM HELL (Dante's) — HTTP_504 — https://www.danteslive.com/tm-event/karaoke-from-hell-120/
+- 12/22 Orofino, Coco, Angel Marie, Passing By (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267
+- Karaoke Night - Free! (High Water Mark Lounge) — HTTP_403 — https://www.treetix.com/event/204727/highwatermark
 - Henry Ivie-Gardner • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
 - Etta Dean • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/etta-dean-tba-tba
 - Tito Padrino • 61TO16 • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/tito-padrino-61to16-tba
