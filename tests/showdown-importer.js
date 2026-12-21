@@ -1,7 +1,8 @@
 "use strict";
 const assert=require("node:assert/strict");
 const a=require("../scripts/showdown-importer");
-const {extract}=require("../scripts/discover-events");
+const {extract,run}=require("../scripts/discover-events");
+const {sourceHealthSummary}=require("../scripts/source-health");
 assert.equal(a.normal("Madam Cooper&#039;s Country Cabaret"),a.normal("Madam Cooper\'s Country Cabaret"));
 const first="https://www.showdownpdx.com/tm-event/square-dancing-with-old-time-highway-and-caller-amy-hofer/";
 const second="https://www.showdownpdx.com/tm-event/nug-how-strange-it-is-and-bonus-room/";
@@ -117,5 +118,36 @@ const source={id:"showdown",name:"The Showdown",venue:"The Showdown",adapter:"sh
   return {ok:false,status:429,headers:{get:()=>"text/html"}};
  }});
  assert(blocked.some(x=>x.hold),"HTTP 429 is held, never swallowed or treated as empty source");
+ const partialCalls=[];
+ const partial=await a.fetchEvents({...source,url:a.HOME},{request:async u=>{
+  partialCalls.push(u);
+  if(u===a.ROOT+"/page/2/")throw new DOMException("The operation was aborted due to timeout","TimeoutError");
+  return request(u);
+ }});
+ assert.match(partial.partialError,/page 2 of 2 timed out; later page inventory unknown/);
+ assert.equal(partial.length,1);
+ assert.equal(partial[0].fullUrl,first);
+ assert(partial[0].startDate,"Earlier original records still require/receive full detail validation");
+ assert.deepEqual(partialCalls,[a.HOME,a.ROOT+"/page/2/",first],"No retry or requests for undiscovered later cards");
+ const partialRun=await run({now:new Date("2026-11-02T12:00:00-08:00"),write:false,load:async s=>s.id==="showdown"?partial:[]});
+ const health=partialRun.sourceRuns.find(s=>s.id==="showdown");
+ const {validatePublished}=require("../scripts/source-change-review");
+ const observed=extract(partial[0],source,new Date("2026-11-02T12:00:00-08:00"));
+ assert(observed.event);
+ const unobserved={...observed.event,id:"unobserved-showdown",title:title2,url:second,sources:[{url:second,kind:"organizer"}]};
+ const check=validatePublished([observed.event,unobserved],[observed],[health],{today:"2026-11-02"});
+ assert.equal(check.rows.find(r=>r.id===observed.event.id).status,"observed");
+ assert.equal(check.rows.find(r=>r.id===unobserved.id).status,"source-unavailable","A pagination timeout is not evidence an unmatched show is missing");
+ assert.equal(health.status,"failed");assert.equal(health.partial,true);assert.equal(health.examined,1);
+ assert(partialRun.errors.some(s=>s.source==="showdown"&&/inventory unknown/.test(s.error)));
+ assert.match(sourceHealthSummary({sourceRuns:[health],sourceRegistry:[{...source,status:"pilot-enabled"}]}),/PARTIAL \(FAILED\)/);
+ const deniedCalls=[];
+ await assert.rejects(()=>a.fetchEvents({...source,url:a.HOME},{request:async u=>{
+  deniedCalls.push(u);
+  if(u===a.ROOT+"/page/2/")return {ok:false,status:429,headers:{get:()=>"text/html"}};
+  return request(u);
+ }}),/page 2 unavailable.*429/);
+ assert.deepEqual(deniedCalls,[a.HOME,a.ROOT+"/page/2/"],"Do not continue source requests after a rate-limit response");
+ await assert.rejects(()=>a.fetchEvents({...source,url:a.HOME},{request:async()=>{throw new DOMException("The operation was aborted due to timeout","TimeoutError");}}),/first calendar page unavailable.*timeout/);
  console.log("PASS — Showdown multi-page original events, year from per-event Google Calendar, Pacific timing, title/venue, tickets and review holds");
 })().catch(e=>{console.error(e);process.exitCode=1});

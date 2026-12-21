@@ -64,6 +64,23 @@ const second=extract(m.record(sample({title:"DJ set with live music",startDate:D
 assert(second&&second.category==="Music");
 assert.equal(reconcile([e],[{event:second}]).accepted.length,1,"Distinct first-party venue events can share a calendar date");
 assert.equal(reconcile([e],[{event:e}]).skipped.length,1,"Original same event not duplicated");
+// December 21 refresh held a separately published Dec 22 patio trivia
+// occurrence because Cully Crossroads has the same venue and listed time.
+const date=new Date("2026-12-21T12:00:00-08:00"),clock=Date.parse("2026-12-23T03:00:00Z");
+const cullyRecord=extract(m.record(sample({id:"cully",title:"Cully Crossroads",fullUrl:"/music/2026/12/22/fwiw",startDate:clock,endDate:clock+7200000,body:""})),src,date);
+const patioRecord=extract(m.record(sample({id:"patio",title:"Bridgetown Trivia on the Heated Patio!",fullUrl:"/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6nrbx",startDate:clock,endDate:clock+7200000,body:"FREE EVENT ON OUR HEATED PATIO HOSTED BY BRIDGETOWN TRIVIA"})),src,date);
+const cully=cullyRecord.event,patio=patioRecord.event;
+assert.equal(cully.startsAt,patio.startsAt);
+assert.equal(patio.category,"Other");
+assert.equal(reconcile([cully],[patioRecord]).accepted.length,1);
+assert.equal(reconcile([patio],[cullyRecord]).accepted.length,1,"Independent event proposals are order-independent");
+assert.equal(reconcile([],[cullyRecord,patioRecord]).accepted.length,2);
+assert.equal(reconcile([],[patioRecord,cullyRecord]).accepted.length,2);
+assert.equal(reconcile([patio],[patioRecord]).skipped.length,1);
+for(const change of [{description:"Trivia night"},{sources:[]},{url:"https://example.invalid/music/2023/3/13/trivia"},{title:"Another event on the patio"}])
+ assert.equal(reconcile([cully],[{event:{...patio,...change}}]).held.length,1,"Insufficient evidence must not waive collision review");
+assert.equal(reconcile([{...cully,title:"Cully Crossroads on the Patio"}],[patioRecord]).held.length,1);
+assert.equal(reconcile([patio],[{event:{...patio,id:"other-patio",url:"https://www.albertastreetpub.com/music/2023/3/13/new-trivia-link",sources:[{kind:"organizer",url:"https://www.albertastreetpub.com/music/2023/3/13/new-trivia-link"}]}}]).held.length,1,"Two patio records remain ambiguous");
 (async()=>{
  const mock=async()=>({ok:true,status:200,headers:{get:()=> "application/json;charset=utf-8"},text:async()=>JSON.stringify(page)});
  const rows=await m.fetchEvents(src,mock);

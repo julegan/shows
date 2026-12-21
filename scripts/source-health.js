@@ -11,7 +11,7 @@ function sourceHealthSummary({sourceRuns=[],sourceRegistry=[],accepted=[],held=[
   "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"];
  for(const src of sourceRegistry.filter(s=>s.status==="pilot-enabled")){
   const run=byRun.get(src.id),newEvents=accepted.filter(e=>e.discovery?.sourceId===src.id);
-  const status=run?.status==="failed"?"FAILED":run?.status==="empty"?"EMPTY":run?.status==="checked"?"Checked":"NOT RUN";
+  const status=run?.status==="failed"?(run.partial?"PARTIAL (FAILED)":"FAILED"):run?.status==="empty"?"EMPTY":run?.status==="checked"?"Checked":"NOT RUN";
   out.push("| "+escapeCell(src.name)+" | "+status+" | "+(run?.examined??0)+" | "+newEvents.length+" | "+
    newEvents.filter(e=>e.category==="Music").length+" | "+newEvents.filter(e=>e.category==="Unclassified").length+" | "+
    newEvents.filter(e=>!!e.artwork?.url).length+" | "+count(held,src.id)+" | "+count(skipped,src.id)+" |");
