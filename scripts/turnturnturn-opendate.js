@@ -119,6 +119,7 @@ function parseDetail(html,card){
  const concertBill=/\s+\+\s+|\s+w\/\s+|\bDJ\s+[A-Za-z]|\b(?:live music|music night)\b/i.test(card.title);
  return {...card,sourceVerifiedMusic:schema["@type"]==="MusicEvent"||explicitMusic||(!nonMusic&&concertBill),
   sourceEventType:schema["@type"],
+  verifiedOriginalShowTime:target===url&&Number.isFinite(Date.parse(schema.startDate))&&Date.parse(schema.startDate)===Date.parse(card.startDate),
   description:"Original OpenDate event detail: "+(description||"Event-specific description not published."),
   artwork:officialArtwork(schema.image,url)||card.artwork};
 }

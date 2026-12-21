@@ -151,7 +151,7 @@ function parseDetail(html,row){
  }
  if(headings.some(h=>/\b(?:cancelled|canceled|postponed|rescheduled|moved to)\b/i.test(h)))
   return hold("Showdown detail announces schedule change",reviewDate);
- return {title,fullUrl:url,startDate:date,venue:"The Showdown",sourceVerifiedMusic:false,
+ return {title,fullUrl:url,startDate:date,venue:"The Showdown",sourceVerifiedMusic:false,verifiedOriginalShowTime:true,
    timeEvidence:"Original Showdown listing explicitly says Show "+row.showClock+" (Doors "+(row.doorClock||"not listed")+"); original event-specific Google Calendar confirms "+link.year+" date and time.",
    description:row.description,...(row.artwork?{artwork:row.artwork}:{})};
 }

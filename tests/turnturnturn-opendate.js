@@ -44,6 +44,11 @@ const verified=[
  adapter.parseDetail(detail(items[2],{description:"A food drive fundraiser for Esther's Pantry."}),items[2])
 ];
 assert.equal(verified[0].sourceVerifiedMusic,true,JSON.stringify(verified[0]));
+assert.equal(verified[0].verifiedOriginalShowTime,false,"Date-only schema is not independent clock evidence");
+const dated=adapter.parseDetail(detail(items[0],{date:"2026-10-28T20:00:00-07:00"}),items[0]);
+assert.equal(dated.verifiedOriginalShowTime,true);
+assert.equal(extract(dated,src,now).event.discovery.verifiedOriginalShowTime,true);
+assert.equal(adapter.parseDetail(detail(items[0],{date:"2026-10-28T19:30:00-07:00"}),items[0]).verifiedOriginalShowTime,false);
 assert.equal(verified[2].sourceVerifiedMusic,false,"Fundraiser does not become a concert from venue association");
 assert.equal(adapter.parseDetail(detail(items[0],{venue:"Other Club"}),items[0]).hold?.startsWith("Original ticket event venue"),true);
 assert.match(adapter.parseDetail(detail(items[0],{status:"https://schema.org/EventCancelled"}),items[0]).hold,/status requires/);

@@ -64,6 +64,7 @@ jobs:
           node tests/venue-identity-review.js
           node --check scripts/verified-corrections.js
           node tests/verified-corrections.js
+          node tests/featured-coverage.js
           node tests/published-change-queue.js
           node tests/discovery.js
           node tests/kenton-importer.js

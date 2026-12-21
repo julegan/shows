@@ -47,6 +47,7 @@ const intakeReview=require("./intake-review");
 const {errorCode,DetailBatchError}=require("./source-diagnostics");
 const {revolutionIdentity,revolutionOccurrence,soldOutLabel,turnIdentity,coffinIdentity,offbeatIdentity,offbeatOccurrence,detectPublishedChanges,renderChangeReview,validatePublished,renderValidation}=require("./source-change-review");
 const {proposeCorrections,renderReview:renderVerifiedCorrections}=require("./verified-corrections");
+const featuredCoverage=require("./featured-coverage");
 const {analyze:analyzeVenueGap,report:reportVenueGap}=require("./report-venue-gap");
 const root=path.resolve(__dirname,"..");
 const zone="America/Los_Angeles";
@@ -220,7 +221,7 @@ function extract(item,src,now){
    ...(src.adapter==="turntable-1905-ssr"?{sourcePerformanceId:item.sourcePerformanceId,sourceShowId:item.sourceShowId}:{}),
    ...(src.adapter==="alberta-rose-original-html"&&item.sourceTicketId?{sourceTicketId:item.sourceTicketId}:{}) ,
   addedIn:"auto-discovery-"+asof,discovery:{sourceId:src.id,method:"primary-source-collection",
-    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
+    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
        {verifiedOriginalShowTime:true}:{})}
  },...(item.sourceDates?{sourceDates:item.sourceDates}:{}),
  ...(src.id==="coffin-club"&&item.description?{sourceContext:tidy(item.description,400)}:{})};
@@ -850,7 +851,9 @@ async function run(opts={}){
  const corrections=proposeCorrections(parsed.events,found,{today:localDay(now),sources:registry.sources});
  const billing=dantes.proposeBilling(corrections.events,found,localDay(now));
  const turnUpdates=turnBilling.propose(billing.events,found,localDay(now));
- if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/verified-corrections-review.md"),renderVerifiedCorrections(corrections));
+ const featureUpdates=featuredCoverage.proposeRechecks(turnUpdates.events,found,{today:localDay(now),now,sources:registry.sources});
+ if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/verified-corrections-review.md"),renderVerifiedCorrections(corrections)+featuredCoverage.recheckReview(featureUpdates));
+ console.log("FEATURED FRESHNESS: "+featureUpdates.proposals.length+" exact source rechecks prepared; "+featureUpdates.heldBatch+" deferred by bounded batch. Review-only.");
  console.log("VERIFIED CORRECTIONS: "+corrections.proposals.length+" source-confirmed edits prepared; "+
   corrections.heldBatch+" held as source drift. No historical data auto-published.");
  // Compare the source's valid future candidates to the *approved* dataset;
@@ -879,9 +882,9 @@ async function run(opts={}){
  if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/latest-review.md"),report(result,errors,now,sourceRuns,registry.sources,changes,artistPilot,triage)+
   (billing.edits.length?"\n## Original Dante's billing updates for review\n\n"+billing.edits.map(e=>"- "+e.title.replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n":"")+
   "\n## Original Turn OpenDate billing updates for review\n\n"+turnUpdates.edits.length+" prepared corrections; "+turnUpdates.heldBatch+" held as bulk drift. Same provider ID, room, date and clock required; curated/ambiguous changes stay held.\n"+turnUpdates.edits.map(e=>"- "+(e.previousTitle+" → "+e.title).replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n");
- const reviewResult={...result,errors,sourceRuns,changes,triage,corrections,billingEdits:billing.edits,turnBillingEdits:turnUpdates.edits,treetixReview,independentMusicReview,artistPilot};
- if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length&&!billing.edits.length&&!turnUpdates.edits.length)return reviewResult;
- const newEvents=[...turnUpdates.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
+ const reviewResult={...result,errors,sourceRuns,changes,triage,corrections,billingEdits:billing.edits,turnBillingEdits:turnUpdates.edits,featuredRechecks:featureUpdates.proposals,treetixReview,independentMusicReview,artistPilot};
+ if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length&&!billing.edits.length&&!turnUpdates.edits.length&&!featureUpdates.proposals.length)return reviewResult;
+ const newEvents=[...featureUpdates.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
  const batch="auto-discovery-"+localDay(now)+"-"+(process.env.GITHUB_RUN_NUMBER||"local"),prev=[...(parsed.meta.previousBatches||[])];
  if(parsed.meta.batchId!==batch)prev.push({batchId:parsed.meta.batchId,addedOccurrences:parsed.meta.addedOccurrences});
  const meta={...parsed.meta,sourceCheckedAt:localDay(now),coverageThrough:newEvents.reduce((m,e)=>e.startsAt.slice(0,10)>m?e.startsAt.slice(0,10):m,""),
