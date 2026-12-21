@@ -1,14 +1,12 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-20T20:42:22.346Z; Portland date: 2026-12-20. This workflow does not publish images.
+Generated 2026-12-21T00:10:11.659Z; Portland date: 2026-12-20. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
-
-**Editorial note:** These are the original run's artwork statistics, before two ticket-shaped The 1905 holiday closure notices were excluded from #357. They are not a count of the final proposed events; neither closure nor its artwork is proposed for publication.
 
 ## Outcome
 
-- Upcoming music listings: **310**
-- Already have image references: **225**
+- Upcoming music listings: **309**
+- Already have image references: **224**
 - Missing artwork: **85**
 - Missing listings with supported individual source pages: **6**
 - Missing listings needing another source or individual permalink: **79**
@@ -16,9 +14,9 @@ Image URLs must be reviewed for event identity, attribution, suitability and usa
 - Near-term events: **34**; eligible source pages: **9**
 - Near-term eligible source rechecks this run: **9** of **9** (never truncated by the backlog budget)
 - Missing music artwork beyond tomorrow: **1** in coming week, **5** beyond
-- Rotating older-art batch: **0** of **0** (requested 153; backlog budget 200; total requests include all eligible today/tomorrow)
+- Rotating older-art batch: **0** of **0** (requested 154; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **15**; artwork proposed: **0**; other responses: **8**
+- Total original event-page requests attempted: **15**; artwork proposed: **0**; other responses: **10**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -30,11 +28,11 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Junkface + Happy Sad Face (LA) + Sweet Treats (Turn! Turn! Turn!) | 2026-12-18 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331 |
 | Now that's what I call goth (The Coffin Club) | 2026-12-15 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/now-that-s-what-i-call-goth-2026-12-20-the-coffin-portland-5a8e24 |
 | CHURCH OF HIVE (Star Theater) | 2026-11-24 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/church-of-hive-13/ |
-| SINFERNO CABARET (Dante's) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/sinferno-cabaret-16/ |
+| SINFERNO CABARET (Dante's) | 2026-10-21 | TIMEOUT | https://www.danteslive.com/tm-event/sinferno-cabaret-16/ |
 | Bridgetown Trivia (No Fun) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.nofunportland.com/events/m8j6zzpkggrhr3m2wgwajbrt3k9d7s |
 | 12/21 Rotting Carcass, Miss March, Crazy Ben (The Off Beat) | 2026-10-29 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233 |
 | The Windshields (Wipers) w/ Karaoke After (Turn! Turn! Turn!) | 2026-12-18 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228 |
-| KARAOKE FROM HELL (Dante's) | 2026-12-01 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/karaoke-from-hell-120/ |
+| KARAOKE FROM HELL (Dante's) | 2026-12-01 | HTTP_504 | https://www.danteslive.com/tm-event/karaoke-from-hell-120/ |
 | PDX Moon Market (Everett West) | 2026-11-03 | Source URL not eligible for original-page recheck | https://www.pdxmoonmarket.com/ |
 | Mission Theater History & Art Tour (Mission Theater) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279695-mission-theater-history-art-tour |
 | Sari Isreb Quintet (Mississippi Pizza / Atlantis Lounge) | 2026-12-18 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/sari-isreb-quintet/ |
@@ -63,9 +61,11 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 ## Event-specific original-page check outcomes
 
-- SOURCE_TITLE_TOKEN_MATCH: 7
+- SOURCE_TITLE_TOKEN_MATCH: 5
 - HTTP_404: 5
 - FETCH_ERROR: 2
+- TIMEOUT: 1
+- HTTP_504: 1
 - NO_EVENT_IMAGE: 1
 
 ## Missing music artwork by venue
@@ -93,6 +93,8 @@ No new verified images proposed in this batch. The action completed successfully
 
 - 12/20 Larry Yes, Sandy Street Stompers, Myla King (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-20-larry-yes-sandy-street-stompers-myla-king-december-20-2026-813889
 - 12/21 Rotting Carcass, Miss March, Crazy Ben (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-21-rotting-carcass-miss-march-crazy-ben-december-21-2026-750233
+- SINFERNO CABARET (Dante's) — TIMEOUT — https://www.danteslive.com/tm-event/sinferno-cabaret-16/
+- KARAOKE FROM HELL (Dante's) — HTTP_504 — https://www.danteslive.com/tm-event/karaoke-from-hell-120/
 - Henry Ivie-Gardner • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
 - Etta Dean • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/etta-dean-tba-tba
 - Tito Padrino • 61TO16 • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/tito-padrino-61to16-tba

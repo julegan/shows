@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-20",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2347,
-  "addedOccurrences": 3,
-  "batchId": "auto-discovery-2026-12-20-153",
+  "totalOccurrences": 2349,
+  "addedOccurrences": 2,
+  "batchId": "auto-discovery-2026-12-20-154",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -352,11 +352,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "trusted-original-2026-12-20",
       "addedOccurrences": 2
+    },
+    {
+      "batchId": "auto-discovery-2026-12-20-153",
+      "addedOccurrences": 3
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 778
+  "musicOccurrences": 779
 };
 window.SHOWS_EVENTS = [
   {
@@ -107977,6 +107981,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-turn-turn-turn-2027-04-01-7cad1bebc227",
+    "title": "Fireballs of Freedom + The Leather Uppers (Mtl) + M.O.T.O.",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-01T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Turn! Turn! Turn!",
+    "address": "8 NE Killingsworth St, Portland, OR 97211",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official venue-embedded OpenDate listing explicitly labels separate doors and show times; scheduled show time is the event start. Original OpenDate event detail: Foolish Fun Fest Pre-Party",
+    "source": "Turn! Turn! Turn!",
+    "url": "https://app.opendate.io/e/fireballs-of-freedom-the-leather-uppers-mtl-m-o-t-o-april-01-2027-821801",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-20",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Turn! Turn! Turn!",
+        "url": "https://app.opendate.io/e/fireballs-of-freedom-the-leather-uppers-mtl-m-o-t-o-april-01-2027-821801",
+        "kind": "organizer",
+        "checkedAt": "2026-12-20",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/821/801/compressed/Screenshot_2026-12-20_at_4.02.34%E2%80%AFPM.jpg?1797811393",
+      "sourceUrl": "https://app.opendate.io/e/fireballs-of-freedom-the-leather-uppers-mtl-m-o-t-o-april-01-2027-821801",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-20",
+    "discovery": {
+      "sourceId": "turn-turn-turn",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-04-01-8587402fac72",
     "title": "Nothing But Thieves",
     "subtitle": "Source-discovered venue event · details need review",
@@ -113073,6 +113128,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-nova-pdx-2027-04-27-9125da80be77",
+    "title": "Mike: Path to nowehere",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-27T21:00:00-07:00",
+    "endsAt": null,
+    "venue": "Nova PDX",
+    "address": "722 E Burnside St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Nova homepage card displays a time; whether doors or performance needs editorial confirmation Nova original event calendar has this dated listing and original ticket link; format and genres need classification.",
+    "source": "Nova PDX",
+    "url": "https://tixr.com/e/219575",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-20",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Nova PDX",
+        "url": "https://tixr.com/e/219575",
+        "kind": "organizer",
+        "checkedAt": "2026-12-20",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.prod.website-files.com/61e6fdab63acd785c481dbcf/6b283e8e2207023c6fc070b0_8e6cdd09-5063-49d5-8224-94a6239539c0.webp",
+      "sourceUrl": "https://www.novapdxevents.com/event-calendar",
+      "origin": "official-event-page",
+      "credit": "Nova PDX official calendar artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-20",
+    "discovery": {
+      "sourceId": "nova-pdx",
       "method": "primary-source-collection"
     }
   },
