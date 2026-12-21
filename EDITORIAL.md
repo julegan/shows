@@ -19,6 +19,12 @@ Proactively identify emerging independent venues, artists, promoters and communi
 
 Source-scout research PRs do not authorize events or activate importers. Verify primary evidence, identity, region, date/time, status and permissions first. The current registry and latest runs determine integration status; see [historical source research](discovery/HISTORY.md) for dated evidence.
 
+### Featured curation and submitted shows
+
+Calendar inclusion and featured editorial selection are separate. Genres lead featured ranking, with the established preferred venue group favored **within** each genre tier. Aim for five distinctive on-voice events; preserve the quality gates and investigate genuine shortages. An exact, dated original listing confirming core-scene DJ/dance programming may qualify without treating all nightlife as live music. Other eligible music remains visible, and a broader featured choice requires an explicit owner editorial override. An unfamiliar/new venue does not require registry membership for inclusion or featuring, nor should it be promoted to preferred without reviewed owner direction; investigate programming and actual sources proactively.
+
+Treat all missing-show submissions as first-class discovery leads; review using the same P0/P1/P2 chronology, exact original source and named roster evidence, status, location, genre research, duplicates and rights checks. Once verified and approved, apply the same featured rules as imported events. The current free-text feedback receiver is review-only; neither submission nor a venue name confers automatic classification, trusted-source status or publishing authority. Research each billed artist using matching artist/label/organizer evidence; reuse only confirmed identities. Ask Julie about actual editorial ambiguity after source research, not routine verification or individual lineup QA.
+
 ## Classification and event evidence
 
 - Every eligible public listing should be findable by a specific interest. Research billed artists' genres for music; use specific activity tags for non-music. A general Music label, venue, date or unknown classification is not sufficient. Keep incomplete records visible while research continues.

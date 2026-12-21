@@ -68209,44 +68209,47 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-star-theater-2026-12-27-1dde8794898c",
-    "title": "CHURCH OF HIVE",
-    "subtitle": "Source-discovered venue event · details need review",
+    "title": "CHURCH OF HIVE : SKULLY : AURORA",
+    "subtitle": "Skully and Aurora",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Dance parties",
+      "Goth & darkwave",
+      "Industrial & EBM"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
+    "classificationEvidence": "Original dated venue page identifies a gothic, industrial and darkwave dance party",
+    "startTimeKind": "show",
     "startsAt": "2026-12-27T21:00:00-08:00",
     "endsAt": null,
     "venue": "Star Theater",
     "address": "13 NW Sixth Avenue, Portland, OR 97209",
     "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "price": "Venue lists $5; ticket page lists $6.20",
+    "free": false,
+    "age": "21+",
+    "description": "Star Theater's December 27 Church of Hive lists Skully and Aurora for a gothic, industrial and darkwave dance party.",
     "source": "Star Theater",
     "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original dated venue page reviewed: date, show and doors clock, genre-specific dance format and age restriction",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Star Theater",
         "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
     "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/57/71/13_Original.jpg?v=5",
+      "url": "https://i.ticketweb.com/i/00/13/71/78/13_Original.jpg?v=2",
       "sourceUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/",
       "origin": "official-event-page",
       "credit": "Official event page",
@@ -68256,7 +68259,19 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+    "doorsAt": "2026-12-27T21:00:00-08:00",
+    "sourcePerformers": [
+      {
+        "name": "SKULLY",
+        "urls": []
+      },
+      {
+        "name": "AURORA",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-coffin-club-2026-12-27-164d098fcf1e",
@@ -73233,17 +73248,20 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-star-theater-2027-01-03-bf02f63cae43",
     "title": "CHURCH OF HIVE",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Gothic, industrial and darkwave dance party",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Dance parties",
+      "Goth & darkwave",
+      "Industrial & EBM"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
+    "classificationEvidence": "Original dated venue page identifies a gothic, industrial and darkwave dance party",
+    "startTimeKind": "show",
     "startsAt": "2027-01-03T21:00:00-08:00",
     "endsAt": null,
     "venue": "Star Theater",
@@ -73251,20 +73269,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Old Town",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "age": "21+",
+    "description": "Star Theater's January 3 Church of Hive is a gothic, industrial and darkwave dance party. No performers are named on this occurrence.",
     "source": "Star Theater",
     "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-07",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original dated venue page reviewed: date, show and doors clock, genre-specific dance format and age restriction",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Star Theater",
         "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
         "kind": "organizer",
-        "checkedAt": "2026-12-07",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -73279,7 +73297,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
+    "doorsAt": "2027-01-03T21:00:00-08:00"
   },
   {
     "id": "auto-coffin-club-2027-01-03-3e69a521541d",

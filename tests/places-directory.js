@@ -14,6 +14,7 @@ for(const [i,venue] of original.entries()){
  assert.equal(entry.id,venue.id,"Stable venue ID");
  assert.equal(entry.name,venue.name,"Canonical venue name");
  assert.deepEqual(entry.aliases,venue.aliases||[],"Aliases stay current");
+ assert.equal(entry.editorialPreference,venue.editorialPreference||"unregistered","Browser preference agrees with canonical registry");
  assert.equal(entry.calendarUrl?.endsWith(".json")?null:entry.calendarUrl,
    venue.calendarUrl && !/\.json(?:$|[?#])/.test(venue.calendarUrl)?venue.calendarUrl:null,
    "Only human-facing official venue calendars are exposed");

@@ -645,7 +645,7 @@
     "basis": "Original dated venue page identifies gothic, industrial and darkwave dance repertoire; supersedes generic recurring-series evidence."
   },
   "auto-star-theater-2026-12-27-1dde8794898c": {
-    "title": "CHURCH OF HIVE",
+    "title": "CHURCH OF HIVE : SKULLY : AURORA",
     "venue": "Star Theater",
     "date": "2026-12-27",
     "eventUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/",
@@ -657,7 +657,7 @@
       "Dance parties"
     ],
     "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
-    "basis": "Original dated venue page identifies gothic, industrial and darkwave dance repertoire; supersedes generic recurring-series evidence."
+    "basis": "Original dated venue page rechecked December 21: identifies Skully and Aurora and a gothic, industrial and darkwave dance party; exact occurrence, not recurring-series inference."
   },
   "auto-star-theater-2027-01-03-bf02f63cae43": {
     "title": "CHURCH OF HIVE",
@@ -672,7 +672,7 @@
       "Dance parties"
     ],
     "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
-    "basis": "Original dated venue page identifies gothic, industrial and darkwave dance repertoire; supersedes generic recurring-series evidence."
+    "basis": "Original dated venue page rechecked December 21: identifies gothic, industrial and darkwave dance repertoire; no named performers listed on this occurrence."
   },
   "auto-atlantis-lounge-2026-12-12-6a4d27b3546c": {
     "title": "FREE! Miss Charlotte and Friends",
