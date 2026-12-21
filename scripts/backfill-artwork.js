@@ -26,6 +26,7 @@ const permitted = [
  {host:"tickets.venuepilot.com",route:/^\/e\/[^/]+-the-coffin-portland-[a-z0-9]+\/?$/i,venues:["The Coffin Club"]},
  {host:"aftontickets.com",route:/^\/event\/buyticket\/[a-z0-9]+\/?$/i,venues:["High Limit Room"]},
  {host:"www.treetix.com",route:/^\/event$/,venues:["High Water Mark Lounge"]},
+ {host:"www.treetix.com",route:/^\/event\/[1-9]\d{0,11}\/highwatermark\/?$/,venues:["High Water Mark Lounge"]},
  {host:"www.rosequarter.com",route:/^\/calendar-events\/[^/]+\/?$/i,venues:["Moda Center"]}
 ];
 const venuePriority = ["Black Water","High Water Mark Lounge","Twilight Cafe and Bar",
@@ -40,6 +41,7 @@ function supportedUrl(raw,venue) {
   // Ticket platform adds a known tracking hint; remove it before fetching.
   if(u.hostname==="tickets.venuepilot.com" && u.searchParams.get("direct")==="true" &&
       [...u.searchParams.keys()].length===1)u.search="";
+  if(u.hostname==="www.treetix.com" && u.port)return null;
   const treetix=u.hostname==="www.treetix.com" && u.pathname==="/event" &&
       /^\d+$/.test(u.searchParams.get("id")||"") &&
       u.searchParams.get("cal")==="highwatermark" && [...u.searchParams.keys()].length===2;

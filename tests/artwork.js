@@ -28,6 +28,10 @@ assert(same("High Limit Room","https://aftontickets.com/event/buyticket/57jml3v8
 assert(same("Turn! Turn! Turn!","https://app.opendate.io/e/mania-mnemonic-pulse-andrew-black-dj-music-medieval-october-26-2026-755388"));
 assert.equal(originalUrl({venue:"The Coffin Club",url:"https://tickets.venuepilot.com/e/soft-vein-2026-11-07-the-coffin-portland-7e7bbb?direct=true"}),"https://tickets.venuepilot.com/e/soft-vein-2026-11-07-the-coffin-portland-7e7bbb");
 assert.equal(originalUrl({venue:"High Water Mark Lounge",url:"https://www.treetix.com/event?cal=highwatermark&id=204795"}),"https://www.treetix.com/event?cal=highwatermark&id=204795");
+assert(same("High Water Mark Lounge","https://www.treetix.com/event/204966/highwatermark"));
+assert.equal(originalUrl({venue:"High Water Mark Lounge",url:"https://www.treetix.com/event/204966/soundcontrol"}),null);
+assert.equal(originalUrl({venue:"High Water Mark Lounge",url:"https://www.treetix.com/event/204966/highwatermark?token=secret"}),null);
+assert.equal(originalUrl({venue:"Other room",url:"https://www.treetix.com/event/204966/highwatermark"}),null);
 assert.equal(originalUrl({venue:"Black Water",url:"https://bar.blackwaterpdx.com/"}),null,"Venue home page is not event artwork evidence");
 assert.equal(originalUrl({venue:"Roseland Theater",url:"https://roselandpdx.com/events/"}),null,"Venue-wide calendar is not event artwork evidence");
 assert.equal(originalUrl({venue:"Hawthorne Theatre",url:"https://hawthornetheatre.com/event/example/hawthorne-lounge/portland-oregon/"}),null,"Wrong room");

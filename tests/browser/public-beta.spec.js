@@ -51,6 +51,21 @@ test('the calendar links to About without a named footer credit', async ({page})
   await expect(page.locator('a[href*="github.com/julegan/shows"]')).toHaveCount(0);
 });
 
+test('Starday listing opens the venue website, while calendar export stays separate', async ({page}) => {
+  const original = 'https://www.google.com/calendar/event?eid=fixture';
+  const listing = {...events[0],id:'starday-link',title:'Deer Lodge',venue:'Starday Tavern',url:original,
+    sources:[{name:'Starday Tavern',url:original,kind:'organizer'}],discovery:{sourceId:'starday-tavern'}};
+  await page.route('**/events.js*',route=>route.fulfill({contentType:'application/javascript',
+    body:'window.SHOWS_EVENTS='+JSON.stringify([listing])+';'}));
+  await page.goto(site+'/?event=starday-link');
+  const dialog = page.locator('#eventDialog');
+  await expect(dialog.getByRole('link',{name:'Venue calendar',exact:true})).toHaveAttribute('href','https://stardaytavern.com/');
+  await dialog.getByText('Sources & listing notes',{exact:true}).click();
+  await expect(dialog.getByRole('link',{name:'Starday Tavern — venue calendar'})).toHaveAttribute('href','https://stardaytavern.com/');
+  await dialog.getByText('Add to calendar',{exact:true}).click();
+  await expect(dialog.getByRole('link',{name:'Google Calendar'})).toHaveAttribute('href',/calendar\.google\.com\/calendar\//);
+});
+
 for (const width of [320, 1440]) {
   test('quiet footer analytics disclosure leads to the local opt-out at '+width, async ({page}) => {
     await page.setViewportSize({width,height:844});

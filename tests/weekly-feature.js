@@ -49,4 +49,23 @@ assert.deepEqual(featured[2].musicLineup.map(({artistId,provider,albumId})=>[art
 assert(!program.selectFeatured(curated,new Date("2026-12-17T20:01:00-08:00")).some(e=>e.id===yobId));
 assert(!program.selectFeatured(program.prepare([{...yob,eventStatus:"cancelled"}]),now).length);
 assert.equal(program.prepare([{...yob,startsAt:"2026-12-18T20:00:00-08:00"}])[0].startTimeKind,"listed");
+const calendarUrl="https://www.google.com/calendar/event?eid=example";
+const starday=make("starday",[],{venue:"Starday Tavern",url:calendarUrl,discovery:{sourceId:"starday-tavern"}});
+assert.deepEqual(program.listingDestination(starday),{url:"https://stardaytavern.com/",label:"Venue calendar"});
+assert.equal(starday.url,calendarUrl);
+assert.deepEqual(program.listingDestination(starday,"https://stardaytavern.com/special"),{url:"https://stardaytavern.com/special",label:"Official listing"});
+assert.equal(program.listingDestination({...starday,venue:"Another venue"}).url,calendarUrl);
+assert.equal(program.listingDestination({...starday,url:"https://www.google.com.evil.invalid/calendar/event?eid=example"}).label,"Official listing");
+const flyerUrl="https://www.treetix.com/templates/highwatermark/images/events/2026-12-26-204966-1000019487.png";
+const hwm=make("auto-high-water-2026-12-26-5a7a8812c07a",[],{title:"DJ Autism Kitty",venue:"High Water Mark Lounge",
+ startsAt:"2026-12-26T19:00:00-08:00",url:"https://www.treetix.com/event/204966/highwatermark",
+ sourceEventId:204966,sourceCalendar:"highwatermark",sourceArtworkUrl:flyerUrl,artwork:undefined});
+const withFlyer=program.prepare([hwm])[0];
+assert.equal(withFlyer.artwork.url,flyerUrl);
+assert.equal(withFlyer.artwork.sourceUrl,hwm.url);
+assert.equal(withFlyer.artwork.usageApproved,null);
+assert.equal(withFlyer.sourceCheckedAt,hwm.sourceCheckedAt);
+assert.equal(program.prepare([{...hwm,title:"Another event"}])[0].artwork,undefined);
+assert.equal(program.prepare([{...hwm,sourceArtworkUrl:"https://www.treetix.com/changed.png"}])[0].artwork,undefined);
+assert.deepEqual(program.prepare([{...hwm,artwork:{usageApproved:false}}])[0].artwork,{usageApproved:false});
 console.log("PASS — weekly selection, ordered editorial picks, featured artist recordings, source evidence and expiration");

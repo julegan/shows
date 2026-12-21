@@ -703,6 +703,34 @@
       url,sourceCheckedAt:"2026-12-08",
       sources:[...(e.sources || []),{name:"Twilight Cafe and Bar — updated lineup",url,kind:"organizer",checkedAt:"2026-12-08"}]};
   }
+  // Use the original venue website rather than sending the official-listing
+  // control to an installed calendar app. Keep provider URLs intact in data.
+  function listingDestination(e, url = e.url) {
+    if (e.venue === "Starday Tavern" && e.discovery?.sourceId === "starday-tavern") {
+      try {
+        const u = new URL(url);
+        if (u.origin === "https://www.google.com" && !u.username && !u.password &&
+            u.pathname === "/calendar/event" && u.searchParams.has("eid") &&
+            [...u.searchParams.keys()].length === 1 && !u.hash)
+          return {url:"https://stardaytavern.com/",label:"Venue calendar"};
+      } catch (_) {}
+    }
+    return {url,label:"Official listing"};
+  }
+  // Owner flagged this exact flyer; the original provider feed captured the
+  // occurrence-specific image URL. Reference the source, never mirror it,
+  // and do not overwrite subsequently reviewed artwork or refresh the clock.
+  function reviewedHighWaterArtwork(e) {
+    const source = "https://www.treetix.com/event/204966/highwatermark";
+    const image = "https://www.treetix.com/templates/highwatermark/images/events/2026-12-26-204966-1000019487.png";
+    if (e.id !== "auto-high-water-2026-12-26-5a7a8812c07a" ||
+        e.title !== "DJ Autism Kitty" || e.venue !== "High Water Mark Lounge" ||
+        e.startsAt.slice(0,10) !== "2026-12-26" || e.url !== source ||
+        e.sourceEventId !== 204966 || e.sourceCalendar !== "highwatermark" ||
+        e.sourceArtworkUrl !== image || e.artwork) return e;
+    return {...e,artwork:{url:image,sourceUrl:source,origin:"official-event-page",
+      credit:"High Water Mark Lounge via TreeTix",usageApproved:null}};
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -711,7 +739,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);
@@ -722,7 +750,7 @@
     if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
-  const program = {prepare, resolveId, selectFeatured, weekBounds, venues, listeningEvidence, playerType, isMusicEvent};
+  const program = {prepare, resolveId, selectFeatured, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();
