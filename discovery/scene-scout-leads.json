@@ -646,6 +646,17 @@
       "firstSeenOn": "2026-12-11"
     },
     {
+      "url": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+      "titleHint": "View Event &#8594;",
+      "source": "registry-the-six",
+      "from": "https://themidnightsocietypdx.net/the-sx/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "from 8 PM to midnight at The Six Below Midnight. Take the stage with full concert lighting, fog, and all the theatrics of a live show. View Event &#8594; <artic",
+      "rank": 4,
+      "firstSeenOn": "2026-12-21"
+    },
+    {
       "url": "https://themidnightsocietypdx.net/the-sx/machine-country-bottom-blade-arsenal-mall-pungence",
       "titleHint": "Machine Country + Bottom Blade + Arsenal Mall + Pungence",
       "source": "registry-the-six",
@@ -1059,6 +1070,17 @@
       "why": "-sm-3--> Buy Tickets",
       "rank": 7,
       "firstSeenOn": "2026-11-06"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/37168494/mortified-8-pm-show-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-21"
     },
     {
       "url": "https://www.etix.com/ticket/p/37401539/sylvan-esso-dj-set-portland-doug-fir?partner_id=100",
@@ -1697,6 +1719,17 @@
       "why": "sm-3--> Buy Tickets",
       "rank": 7,
       "firstSeenOn": "2026-11-27"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/74937329/science-on-tap-a-journey-through-the-large-hadron-collider-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-21"
     },
     {
       "url": "https://www.etix.com/ticket/p/75222391/queer-eye-for-the-magi-a-holigay-cabaret-portland-alberta-rose-theatre?partner_id=100",
