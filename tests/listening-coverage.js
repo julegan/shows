@@ -88,7 +88,24 @@ assert.equal(audit.totals.withPlayer,3);
 assert.equal(audit.totals.withBandcamp,5);
 assert.equal(audit.distinctPlayableArtists,2);
 assert.equal(audit.windows.P2.withPlayer,1);
+assert.deepEqual(audit.embedPunchList,[]);
 assert.match(report(audit),/No absence of Bandcamp/);
+
+const danDuval=make("auto-starday-tavern-2026-12-22-72715d852167",{
+ title:"Dan Duval's Free Jazz Christmas",venue:"Starday Tavern",startsAt:"2026-12-22T19:00:00-08:00",
+ url:"https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw"
+});
+const danAudit=coverage([danDuval],"2026-12-21");
+assert.equal(danAudit.p0ReviewComplete,true);
+assert.equal(danAudit.p0Resolved,false);
+assert.deepEqual(danAudit.embedPunchList,[]);
+assert.deepEqual(program.playerType(program.prepare([danDuval])[0].musicLineup[0]),["album","2997753334"]);
+assert.equal(danAudit.events[0].acts[0].status,"player");
+const malkmusUrl="https://stephenmalkmus.bandcamp.com/album/traditional-techniques";
+const malkmus=make("malkmus",{title:"Stephen Malkmus",sourcePerformers:[{name:"Stephen Malkmus",urls:[malkmusUrl]}]});
+const punchAudit=coverage([malkmus,{...malkmus,id:"malkmus-2",startsAt:"2026-12-22T20:00:00-08:00"}],"2026-12-21");
+assert.deepEqual(punchAudit.embedPunchList.map(a=>[a.artistId,a.url,a.nearestDate,a.appearances]),[["stephen-malkmus",malkmusUrl,"2026-12-21",2]]);
+assert.match(report(punchAudit),/Stephen Malkmus.*2 affected appearances/);
 
 // Backfill uses actual published player references and verified artist profile
 // links on future bills, not title/name-only guessing or new catalog requests.

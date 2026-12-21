@@ -109,6 +109,14 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "dan-duval-pdx": {
+    "name": "Dan Duval",
+    "release": "Dub Orquestra: Jazz Edition",
+    "albumId": "2997753334",
+    "checkedAt": "2026-12-21",
+    "url": "https://dub-orquestra.bandcamp.com/album/dub-orquestra-jazz-edition",
+    "evidenceUrl": "https://danduval.substack.com/p/dub-party"
+  },
   // December 21: owner-supplied official Share/Embed code on the Dec 23 bill.
   "king-edo-pdx": {
     "name": "King E.D.O",
