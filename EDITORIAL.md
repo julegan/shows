@@ -32,6 +32,8 @@ Source-scout research PRs do not authorize events or activate importers. Verify 
 
 An empty, blocked, changed or missing source is a coverage issue, not proof that events are canceled. Investigate with original venue, promoter, artist or official ticket evidence and retain holds. Do not erase history or deactivate a source solely because one check fails.
 
+Prioritize the venue's event-specific published listing and its official ticketing provider (including VenuePilot) over unofficial aggregators. An aggregator may reveal a research lead, but stale or conflicting secondary data alone must not override verified original-source information or keep an otherwise resolved conflict warning active. Reconcile actual conflicts between current original sources; do not infer a cancellation from a failed recheck. This evidence hierarchy does not confer automatic publication authority on any source.
+
 The collector may propose evidence-backed corrections when a known original adapter independently verifies the same event URL, title, address, room and date, with an explicitly labeled SHOW time and a small same-day clock difference. Preserve its ID and unrelated data. Other moves, reschedules, cancellations, conflicting times and removals need reviewed evidence. Never silently change/delete approved records. Report-only discrepancies belong in the run summary/artifact, not empty PRs. A reviewer should assess decisions and exceptions, not manually fact-check every source row in lieu of verification.
 
 ## Publication and review

@@ -631,15 +631,6 @@
         sourceCheckedAt:"2026-12-18",verificationMethod:"Original Revolution Hall calendar announces the reschedule and matches the original ticket ID to the April show.",
         sources:[...(e.sources||[]),{kind:"organizer",name:"Revolution Hall — dated reschedule notice and April listing",url:"https://www.revolutionhall.com/",checkedAt:"2026-12-18"}]};
     }
-    // The official calendar advertises a Christmas Eve closure, whereas the
-    // approved ticket occurrence has a different title. Do not claim the event
-    // itself was formally cancelled; make the conflicting information visible.
-    if(e.id === "auto-coffin-club-2026-12-24-92e744026f44" && e.title === "The Night Before" &&
-       e.venue === "The Coffin Club" && e.startsAt.slice(0,10) === "2026-12-24" &&
-       e.url === "https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9" && (e.sourceCheckedAt||"") <= "2026-12-18") {
-      return {...e,eventStatus:"unconfirmed",statusReview:"Status unconfirmed — Coffin Club's calendar lists a Christmas Eve closure. Verify with the venue before making plans.",
-        sources:[...(e.sources||[]),{kind:"organizer",name:"Coffin Club calendar — conflicting holiday closure",url:"https://thecoffinclubpdx.com/",checkedAt:"2026-12-18"}]};
-    }
     if(e.id==="auto-holocene-2026-12-10-fe011809e484" && e.title==="daine – w/ Eilish Constance – All Ages" && e.venue==="Holocene" && e.startsAt.slice(0,10)==="2026-12-10" && e.url==="https://www.holocene.org/event/daine-w-eilish-constance-all-ages/holocene/portland/") {
       const source="https://www.holocene.org/events/2026-12-10-postponed-daine-w-eilish-constance";
       return {...e,eventStatus:"postponed",statusReview:"Postponed — Holocene confirms illness; new date not announced. Original tickets will be honored.",sources:[...(e.sources||[]),{kind:"organizer",url:source,title:"Official postponement notice",checkedAt:"2026-12-10"}]};
