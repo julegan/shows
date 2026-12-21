@@ -3,7 +3,7 @@ const fs=require("node:fs");
 const path=require("node:path");
 const root=path.resolve(__dirname,"..");
 const records=JSON.parse(fs.readFileSync(path.join(root,"discovery/venues.json"),"utf8")).venues
-  .map(v=>({id:v.id,name:v.name,aliases:v.aliases||[],
+  .map(v=>({id:v.id,name:v.name,aliases:v.aliases||[],editorialPreference:v.editorialPreference||"unregistered",
     calendarUrl:v.calendarUrl && /^https:\/\//.test(v.calendarUrl) && !/\.json(?:$|[?#])/.test(v.calendarUrl)
       ? v.calendarUrl : null}));
 const output="// Generated from discovery/venues.json by scripts/build-places.js; do not edit by hand.\n"+

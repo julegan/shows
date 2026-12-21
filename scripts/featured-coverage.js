@@ -14,23 +14,27 @@ const status=/cancel|postpon|reschedul|withdrawn|unconfirmed|moved\s+to|venue\s+
 const held=e=>e.statusReview||status.test(String(e.status||e.eventStatus||""))||status.test(String(e.title||""));
 const stamp=/^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\d-0[78]:00$/;
 const exactSource=(e,day)=>(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url&&(!day||s.checkedAt===day));
-const row=e=>({id:e.id,title:e.title,date:e.startsAt.slice(0,10),venue:e.venue,url:e.url,checkedAt:e.sourceCheckedAt||null});
+const row=e=>({id:e.id,title:e.title,date:e.startsAt.slice(0,10),venue:e.venue,url:e.url,checkedAt:e.sourceCheckedAt||null,styles:e.musicStyles||[],venuePreference:program.featureVenue(e).group,editorialTier:program.featureOverride(e)?"owner-approved":!e.musicStyles?.length?"unknown":["core","adjacent","broader"][program.featureTier(e)]});
 function coverage(records,now=new Date()){
  const prepared=program.prepare(records),[start,end]=program.weekBounds(now);
  function week(ref){
   const [first,last]=program.weekBounds(ref),selected=program.selectFeatured(prepared,ref),ids=new Set(selected.map(e=>e.id));
   const candidates=prepared.filter(e=>e.startsAt?.slice(0,10)>=first&&e.startsAt.slice(0,10)<=last).map(e=>({e,failures:program.featuredFailures(e,ref)}));
   const relevant=candidates.filter(({failures})=>!failures.some(f=>["outside-remaining-week","not-calendar-eligible","dj-or-karaoke"].includes(f)));
-  const blockers=relevant.filter(({failures})=>failures.length).sort((a,b)=>
+  const editorialOptions=relevant.filter(({failures})=>failures.length===1&&failures[0]==="editorial-review").map(({e})=>row(e));
+  const priority=e=>program.featureTier(e)<2?program.featureTier(e):!e.musicStyles?.length&&program.featureVenue(e).group==="preferred"?2:3;
+  const venuePriority=e=>({preferred:0,secondary:2})[program.featureVenue(e).group]??1;
+  const blockers=relevant.filter(({failures})=>failures.length&&!failures.includes("editorial-review")).sort((a,b)=>
+   priority(a.e)-priority(b.e)||venuePriority(a.e)-venuePriority(b.e)||
    Number(a.failures.includes("status-review"))-Number(b.failures.includes("status-review"))||
-   a.failures.length-b.failures.length||program.featureTier(a.e)-program.featureTier(b.e)||a.e.startsAt.localeCompare(b.e.startsAt))
+   a.failures.length-b.failures.length||a.e.startsAt.localeCompare(b.e.startsAt))
    .map(({e,failures})=>({...row(e),failures,tier:program.featureTier(e)}));
   const expiryRisks=relevant.filter(({e,failures})=>!failures.length&&program.featuredFailures(e,morning(e.startsAt.slice(0,10))).includes("source-recheck"))
    .map(({e})=>row(e));
   return {start:first,end:last,asOf:ref.toISOString(),selected:selected.map(row),shortfall:Math.max(0,target-selected.length),
    eligibleOccurrences:relevant.filter(({failures})=>!failures.length).length,
    reserves:relevant.filter(({e,failures})=>!failures.length&&!ids.has(e.id)).map(({e})=>row(e)),
-   expiryRisks,blockers};
+   expiryRisks,blockers,editorialOptions,broaderNotReady:relevant.filter(({failures})=>failures.includes("editorial-review")&&failures.length>1).length};
  }
  return {asOf:now.toISOString(),timezone:"America/Los_Angeles",target,current:week(now),next:week(morning(shift(end,1)))};
 }
@@ -89,7 +93,7 @@ function recheckReview(result){
   ...result.proposals.map(p=>"- "+p.date+" · "+safe(p.title)+" · "+p.url+" · "+p.checkedAt+" → "+p.event.sourceCheckedAt),""].join("\n");
 }
 function summary(report){
- const line=(name,w)=>"- "+name+" ("+w.start+" to "+w.end+"): **"+w.selected.length+"/"+report.target+"** selected · "+w.eligibleOccurrences+" eligible occurrences · "+w.expiryRisks.length+" freshness risks before show day · "+w.blockers.length+" review candidates.";
+ const line=(name,w)=>"- "+name+" ("+w.start+" to "+w.end+"): **"+w.selected.length+"/"+report.target+"** selected · "+w.eligibleOccurrences+" eligible occurrences · "+w.expiryRisks.length+" freshness risks before show day · "+w.blockers.length+" source follow-ups · "+w.editorialOptions.length+" broader options for explicit editorial review.";
  return ["## Featured event readiness","",line("Current week",report.current),line("Next Monday preflight",report.next),
   "An underfilled week is investigated against original organizer sources; genuine calendar scarcity does not lower the selection standard. Counts are prepared snapshot predictions, not live publication or availability checks.",""].join("\n");
 }
@@ -102,7 +106,9 @@ function markdown(report){
   result.push("","### Freshness risks before event day","");
   for(const e of w.expiryRisks)result.push("- "+e.date+" · "+safe(e.title)+" · "+e.url+" · last checked "+e.checkedAt);
   result.push("","### Original-source follow-up queue","");
-  for(const e of w.blockers)result.push("- "+e.date+" · "+safe(e.title)+" · "+safe(e.venue)+" · "+e.url+" · "+e.failures.join(", ")+" · last checked "+(e.checkedAt||"unknown"));
+  for(const e of w.blockers)result.push("- "+e.date+" · "+safe(e.title)+" · "+safe(e.venue)+" · "+e.url+" · "+e.editorialTier+" / "+e.venuePreference+" · "+e.failures.join(", ")+" · last checked "+(e.checkedAt||"unknown"));
+  result.push("","### Broader music — editorial options, not automatic fills","");
+  for(const e of w.editorialOptions)result.push("- "+e.date+" · "+safe(e.title)+" · "+safe(e.venue)+" · "+e.url+" · "+e.styles.join(", "));
   result.push("");
  }
  return result.join("\n");

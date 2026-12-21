@@ -61,8 +61,30 @@
   const shiftDay=(day,n)=>{const d=new Date(day+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);};
   const weekBounds=now=>{const day=localDay(now),dow=new Date(day+"T12:00:00Z").getUTCDay(),start=shiftDay(day,-(dow+6)%7);return [start,shiftDay(start,6)];};
   const core=/^(metal|punk|hardcore|metalcore|death metal|black metal|doom metal|thrash metal|crust|grindcore|post-hardcore|crossover|goth|darkwave|goth & darkwave|deathrock|coldwave|industrial|industrial & ebm|ebm|post-punk)$/i;
-  const adjacent=/^(noise|noise & experimental|experimental|experimental & avant-garde)$/i;
-  const tier=e=>e.musicStyles.some(t=>core.test(t))?0:e.musicStyles.some(t=>adjacent.test(t))?1:2;
+  const adjacent=/^(noise|noise & experimental|experimental|experimental & avant-garde|emo|indie & alternative|shoegaze)$/i;
+  const tier=e=>(e.musicStyles||[]).some(t=>core.test(t))?0:(e.musicStyles||[]).some(t=>adjacent.test(t))?1:2;
+  // Use the existing canonical venue preference groups. Browser and reports
+  // resolve the same exact names/aliases; unknown or ambiguous names remain
+  // eligible on genre merit, not demoted to the secondary group.
+  const serverPlaces=typeof module !== "undefined" && module.exports ? require("./discovery/venues.json").venues : null;
+  const venueName=s=>String(s||"").normalize("NFC").trim().toLowerCase().replace(/\s+/g," ");
+  function featureVenue(e) {
+    const name=venueName(e.venue),directory=serverPlaces||(typeof window!=="undefined"?window.SHOWS_PLACES:[])||[];
+    const matches=directory.filter(v=>[v.name,...(v.aliases||[])].some(n=>venueName(n)===name));
+    return matches.length===1 ? {id:matches[0].id,group:matches[0].editorialPreference||"unregistered"} :
+      {id:name,group:"unregistered"};
+  }
+  const venueRank=e=>({preferred:0,scene:1,unregistered:1,secondary:2})[featureVenue(e).group]??1;
+  function coreDanceEvidence(e) {
+    const r=e.tagReview, types=r?.types||[],styles=r?.styles||[];
+    // A core-scene dance night needs explicit dated, original-source
+    // repertoire and format, not a genre inferred from the club or a title.
+    return !!(r?.title===e.title && r.venue===e.venue && r.date===String(e.startsAt||"").slice(0,10) &&
+      r.eventUrl===e.url && r.url===e.url && r.basis &&
+      types.some(t=>t==="DJ sets"||t==="Dance parties") && !types.includes("Karaoke") &&
+      styles.some(t=>core.test(t)) && styles.every(t=>core.test(t)||adjacent.test(t)));
+  }
+  const featureOverride=e=>featuredRank.has(e.id);
   const billKey=e=>String(e.title||"").toLowerCase().replace(/\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:am|pm)\s*show\s*$/i,"").trim();
   const hash=s=>{let n=2166136261;for(const c of s)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;};
   function featuredFailures(e,now=new Date()) {
@@ -78,9 +100,14 @@
        /\b(cancelled|canceled|postponed)\b/i.test(e.title||""))failed.push("status-review");
     if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today))failed.push("source-recheck");
     if(!(/^https:\/\//i.test(e.url||"")&&(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)))failed.push("original-source");
-    if(!(e.musicStyles||[]).length)failed.push("genre-review");
-    if(e.eventFormat==="dj"||(e.eventTypes||[]).some(t=>/DJ sets|Karaoke/i.test(t)))failed.push("dj-or-karaoke");
-    else if(!(e.eventFormat==="live"||(e.eventTypes||[]).includes("Live music")||!!e.tagReview))failed.push("format-review");
+    const styles=e.musicStyles||[],types=e.eventTypes||[];
+    if(!styles.length)failed.push("genre-review");
+    else if(tier(e)===2&&!featureOverride(e))failed.push("editorial-review");
+    const live=e.eventFormat==="live"||types.includes("Live music")||types.includes("Acoustic sets");
+    const dance=e.eventFormat==="dj"||types.some(t=>t==="DJ sets"||t==="Dance parties");
+    if(e.category==="Karaoke"||types.includes("Karaoke"))failed.push("dj-or-karaoke");
+    else if(dance&&!coreDanceEvidence(e)&&(!live||e.eventFormat==="dj"))failed.push(tier(e)===0?"dj-format-review":"dj-or-karaoke");
+    else if(!live&&!coreDanceEvidence(e))failed.push("format-review");
     if(!(e.artwork&&e.artwork.usageApproved!==false&&
        (e.artwork.usageApproved===true||["official-event-page","official-venue-calendar"].includes(e.artwork.origin))&&
        /^https:\/\//i.test(e.artwork.sourceUrl||"")&&
@@ -89,19 +116,22 @@
   }
   function selectFeatured(records,now=new Date()) {
     const [start]=weekBounds(now);
-    const candidates=records.filter(e=>!featuredFailures(e,now).length).sort((a,b)=>tier(a)-tier(b)||overrideRank(a.id)-overrideRank(b.id)||
+    const candidates=records.filter(e=>!featuredFailures(e,now).length).sort((a,b)=>tier(a)-tier(b)||venueRank(a)-venueRank(b)||
       Number(!!b.tagReview)-Number(!!a.tagReview)||hash(start+a.id)-hash(start+b.id)||a.id.localeCompare(b.id));
     const chosen=[],bills=new Set(),venues=new Set();
-    function add(pool,target){
-      for(const distinct of [true,false])for(const e of pool){
-        if(chosen.length>=target)return;
-        const key=billKey(e);
-        if(bills.has(key)||(distinct&&venues.has(e.venue)))continue;
-        chosen.push(e);bills.add(key);venues.add(e.venue);
+    function add(pool,diversify=true){
+      for(const distinct of diversify?[true,false]:[false])for(const e of pool){
+        if(chosen.length>=5)return;
+        const key=billKey(e),venue=featureVenue(e).id;
+        if(bills.has(key)||(distinct&&venues.has(venue)))continue;
+        chosen.push(e);bills.add(key);venues.add(venue);
       }
     }
-    add(candidates.filter(e=>tier(e)===0),3);
-    add(candidates,5);
+    // Explicit owner ordering wins, but never bypasses the evidence gates.
+    add(candidates.filter(featureOverride).sort((a,b)=>overrideRank(a.id)-overrideRank(b.id)),false);
+    // Exhaust the stronger genre tier before broadening or favoring variety.
+    for(const t of [0,1])add(candidates.filter(e=>tier(e)===t&&!featureOverride(e)));
+    // A broad verified show is a review option, not an automatic filler.
     return chosen;
   }
   // Release IDs come from Bandcamp's published players, including artist/label
@@ -887,7 +917,7 @@
     if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
-  const program = {prepare, resolveId, selectFeatured, featuredFailures, featureTier:tier, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
+  const program = {prepare, resolveId, selectFeatured, featuredFailures, featureTier:tier, featureVenue, featureOverride, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();

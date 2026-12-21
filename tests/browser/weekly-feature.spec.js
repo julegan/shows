@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 test('weekly featured shows rotate manually and honor active filters',async({page})=>{
  await page.setViewportSize({width:390,height:844});
  await page.clock.setFixedTime(new Date("2026-12-14T12:00:00-08:00"));
- const events=["Metal","Punk","Hardcore","Goth","Jazz"].map((style,i)=>({
+ const events=["Metal","Punk","Hardcore","Goth","Noise & experimental","Jazz"].map((style,i)=>({
  id:"weekly-"+i,title:"Weekly "+style,venue:"Venue "+i,category:"Music",musicStyles:[style],eventFormat:"live",startTimeKind:"show",
  startsAt:"2026-12-18T19:00:00-08:00",sourceCheckedAt:"2026-12-14",url:"https://example.invalid/"+i,
  sources:[{kind:"organizer",name:"Fixture",url:"https://example.invalid/"+i,checkedAt:"2026-12-14"}],
@@ -15,6 +15,7 @@ test('weekly featured shows rotate manually and honor active filters',async({pag
  const feature=page.getByRole('region',{name:'On the bill this week'});
  await expect(feature.locator('.feature-slide')).toHaveCount(5);
  await expect(feature.locator('.feature-counter')).toHaveText('1 / 5');
+ await expect(feature.locator('.feature-slide').filter({hasText:'Weekly Jazz'})).toHaveCount(0);
  await feature.getByRole('button',{name:'Next featured show'}).click();
  await expect(feature.locator('.feature-counter')).toHaveText('2 / 5');
  await feature.getByRole('button',{name:'Previous featured show'}).click();

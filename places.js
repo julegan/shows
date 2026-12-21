@@ -7,6 +7,7 @@ window.SHOWS_PLACES = [
       "Black Water Bar",
       "Blackwater"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://bar.blackwaterpdx.com/"
   },
   {
@@ -15,6 +16,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "High Water Mark"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": null
   },
   {
@@ -24,6 +26,7 @@ window.SHOWS_PLACES = [
       "Twilight Room",
       "Twilight Cafe & Bar"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.twilightcafeandbar.com/calendar/"
   },
   {
@@ -33,6 +36,7 @@ window.SHOWS_PLACES = [
       "Coffin Club",
       "The Coffin"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://thecoffinclubpdx.com/"
   },
   {
@@ -41,12 +45,14 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Starlight"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.startheaterportland.com/event/"
   },
   {
     "id": "dantes",
     "name": "Dante's",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.danteslive.com/"
   },
   {
@@ -55,12 +61,14 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Roseland Theatre"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://roselandpdx.com/events/"
   },
   {
     "id": "wonder-ballroom",
     "name": "Wonder Ballroom",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://wonderballroom.com/events/"
   },
   {
@@ -69,18 +77,21 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Hawthorne Theater"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://hawthornetheatre.com/events/"
   },
   {
     "id": "high-limit-room",
     "name": "High Limit Room",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://highlimitroompdx.com/"
   },
   {
     "id": "kenton-club",
     "name": "Kenton Club",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.kentonclub.com/"
   },
   {
@@ -89,12 +100,14 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Shanghai Tunnel Bar"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": null
   },
   {
     "id": "turn-turn-turn",
     "name": "Turn! Turn! Turn!",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://turnturnturnpdx.com/entertainment/"
   },
   {
@@ -103,12 +116,14 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Fixin' To"
     ],
+    "editorialPreference": "secondary",
     "calendarUrl": "https://www.thefixinto.com/"
   },
   {
     "id": "starday-tavern",
     "name": "Starday Tavern",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://stardaytavern.com/#calendar"
   },
   {
@@ -117,12 +132,14 @@ window.SHOWS_PLACES = [
     "aliases": [
       "B-Side"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": null
   },
   {
     "id": "wyrd-hut",
     "name": "Wyrd Hut",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": null
   },
   {
@@ -131,42 +148,49 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Alleyway Bar"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": null
   },
   {
     "id": "mississippi",
     "name": "Mississippi Studios",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://mississippistudios.com/calendar"
   },
   {
     "id": "polaris-hall",
     "name": "Polaris Hall",
     "aliases": [],
+    "editorialPreference": "scene",
     "calendarUrl": "https://mississippistudios.com/calendar"
   },
   {
     "id": "holocene",
     "name": "Holocene",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.holocene.org/events/"
   },
   {
     "id": "revolution-hall",
     "name": "Revolution Hall",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.revolutionhall.com/"
   },
   {
     "id": "crystal-ballroom",
     "name": "Crystal Ballroom",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.crystalballroompdx.com/events/"
   },
   {
     "id": "moda-center",
     "name": "Moda Center",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.rosequarter.com/calendar-events"
   },
   {
@@ -175,6 +199,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Doug Fir"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://dougfirlounge.com/events/"
   },
   {
@@ -183,6 +208,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "AZOTH"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": null
   },
   {
@@ -191,12 +217,14 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Hawthorne Theatre Lounge"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": null
   },
   {
     "id": "word-virus",
     "name": "Word Virus Books",
     "aliases": [],
+    "editorialPreference": "scene",
     "calendarUrl": null
   },
   {
@@ -206,18 +234,21 @@ window.SHOWS_PLACES = [
       "The Six",
       "Midnight PDX Bar"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://themidnightsocietypdx.net/the-sx/"
   },
   {
     "id": "starthrow",
     "name": "Star Bar",
     "aliases": [],
+    "editorialPreference": "preferred",
     "calendarUrl": null
   },
   {
     "id": "no-fun",
     "name": "No Fun",
     "aliases": [],
+    "editorialPreference": "secondary",
     "calendarUrl": "https://www.nofunportland.com/events"
   },
   {
@@ -227,6 +258,7 @@ window.SHOWS_PLACES = [
       "Show Bar",
       "Showbar"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://www.revolutionhall.com/show-bar/"
   },
   {
@@ -236,18 +268,21 @@ window.SHOWS_PLACES = [
       "Friends of Noise / The Off Beat",
       "Friends Of Noise / The Off Beat"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://calendar.friendsofnoise.org/"
   },
   {
     "id": "aladdin-theater",
     "name": "Aladdin Theater",
     "aliases": [],
+    "editorialPreference": "scene",
     "calendarUrl": "https://www.aladdin-theater.com/"
   },
   {
     "id": "mission-theater",
     "name": "Mission Theater",
     "aliases": [],
+    "editorialPreference": "scene",
     "calendarUrl": "https://www.mcmenamins.com/mission-theater"
   },
   {
@@ -257,6 +292,7 @@ window.SHOWS_PLACES = [
       "Nova Ballroom",
       "Bossanova Ballroom"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.novapdxevents.com/event-calendar"
   },
   {
@@ -265,6 +301,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Lolas Room"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.mcmenamins.com/crystal-ballroom/lolas-room/music-events/"
   },
   {
@@ -273,6 +310,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Showdown Saloon"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.showdownpdx.com/"
   },
   {
@@ -281,6 +319,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "45East"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": "https://www.45eastpdx.com/"
   },
   {
@@ -291,6 +330,7 @@ window.SHOWS_PLACES = [
       "Ming Lounge",
       "Republic Cafe and Ming Lounge"
     ],
+    "editorialPreference": "preferred",
     "calendarUrl": null
   },
   {
@@ -299,6 +339,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "The 1905 Jazz Club"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://the1905.turntabletickets.com/"
   },
   {
@@ -307,6 +348,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "JLR"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://www.jacklondonrevue.com/calendar/"
   },
   {
@@ -315,6 +357,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Goodfoot Pub & Lounge"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://thegoodfoot.com/music/"
   },
   {
@@ -323,6 +366,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Alberta Street Public House"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://www.albertastreetpub.com/"
   },
   {
@@ -331,6 +375,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Alberta Rose"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://albertarosetheatre.com/"
   },
   {
@@ -339,6 +384,7 @@ window.SHOWS_PLACES = [
     "aliases": [
       "Keys PDX"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://www.keyspdx.com/"
   },
   {
@@ -349,6 +395,7 @@ window.SHOWS_PLACES = [
       "Atlantis Lounge",
       "Mississippi Pizza & Atlantis Lounge"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://mississippipizza.com/events/"
   },
   {
@@ -358,12 +405,14 @@ window.SHOWS_PLACES = [
       "REALM",
       "Realm Nightclub"
     ],
+    "editorialPreference": "scene",
     "calendarUrl": "https://realmpdx.com/events/"
   },
   {
     "id": "oregon-convention-center",
     "name": "Oregon Convention Center",
     "aliases": [],
+    "editorialPreference": "scene",
     "calendarUrl": "https://www.oregoncc.org/attend/events"
   }
 ];
