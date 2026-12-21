@@ -1501,6 +1501,17 @@
       "firstSeenOn": "2026-11-10"
     },
     {
+      "url": "https://www.etix.com/ticket/p/56174007/mortified-5-pm-show-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-20"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/59166490/freecovers-only-portland-atlantis-lounge?partner_id=36438",
       "titleHint": "Buy Tickets",
       "source": "music-mississippi-pizza-atlantis",
@@ -1664,6 +1675,17 @@
       "why": "-sm-3--> Buy Tickets",
       "rank": 7,
       "firstSeenOn": "2026-11-07"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/73205568/booklovers-burlesqueerotica-edition-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-20"
     },
     {
       "url": "https://www.etix.com/ticket/p/74460059/asher-fulero-friends-featuring-curtis-salgado-portland-alberta-rose-theatre?partner_id=100",
