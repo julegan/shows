@@ -841,6 +841,25 @@
       verificationMethod:"Reviewed original event-specific organizer listing, matching venue, date, bill and show clock",
       ...(artwork&&!e.artwork?{artwork}:{})};
   }
+  // Same exact Alberta Street Pub occurrence, newly corrected original title;
+  // a missing event is a separate uncertainty, never an inferred cancellation.
+  function reviewedAlbertaStreet(e) {
+    const checkedAt="2026-12-21",calendar="https://www.albertastreetpub.com/music";
+    if(e.venue!=="Alberta Street Pub"||e.sourceCheckedAt>=checkedAt||e.statusReview||
+       /cancel|postpon|reschedul|withdrawn/i.test(String(e.status||e.eventStatus||"")))return e;
+    if(e.id==="auto-alberta-street-pub-2026-12-22-f6cb9aae5a00"&&e.title==="FWIW"&&
+       e.startsAt==="2026-12-22T19:00:00-08:00"&&e.url==="https://www.albertastreetpub.com/music/2026/12/22/fwiw")
+      return {...e,title:"Cully Crossroads",endsAt:"2026-12-22T21:00:00-08:00",sourceCheckedAt:checkedAt,
+        // Previous generic artwork was attached to the prior bill; don't reuse it without evidence.
+        artwork:undefined,verificationMethod:"Original current venue calendar and unchanged event permalink confirm the revised title and listed time; genre and format still unconfirmed.",
+        sources:[...(e.sources||[]).map(s=>s.url===e.url?{...s,checkedAt}:s),
+          {name:"Alberta Street Pub current calendar",url:calendar,kind:"organizer",checkedAt}]};
+    if(e.id==="auto-alberta-street-pub-2026-12-21-e62c07123865"&&e.title==="GOOD IN THE HOOD"&&
+       e.startsAt==="2026-12-21T19:00:00-08:00"&&e.url==="https://www.albertastreetpub.com/music/2026/12/21/good-in-the-hood")
+      return {...e,statusReview:"Status unconfirmed — this listing is absent from the venue’s current calendar and the earlier event page could not be reopened. Check with the venue before making plans.",
+        sources:[...(e.sources||[]),{name:"Alberta Street Pub current calendar",url:calendar,kind:"organizer",checkedAt}]};
+    return e;
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -849,7 +868,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedFeaturedOccurrence).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedFeaturedOccurrence).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);

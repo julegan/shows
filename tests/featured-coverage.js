@@ -58,6 +58,25 @@ for(const [id,url] of [
  assert.equal(propose([extra],[observed(extra)]).proposals.length,1,id+" exact official event recheck");
  assert.equal(propose([extra],[{event:{...observed(extra).event,discovery:extra.discovery}}]).proposals.length,0);
 }
+const fwiw=make("alberta-street-pub","auto-alberta-street-pub-2026-12-22-f6cb9aae5a00","https://www.albertastreetpub.com/music/2026/12/22/fwiw",{
+ title:"FWIW",startsAt:"2026-12-22T19:00:00-08:00",musicStyles:[],category:"Unclassified",eventFormat:"unverified"
+});
+const cully=program.prepare([fwiw])[0];
+assert.equal(cully.title,"Cully Crossroads");
+assert.equal(cully.id,fwiw.id);
+assert.equal(cully.url,fwiw.url);
+assert.equal(cully.startTimeKind,"listed");
+assert.equal(cully.eventFormat,"unverified");
+assert.equal(cully.artwork,undefined);
+assert.equal(program.prepare([{...fwiw,sourceCheckedAt:"2026-12-22"}])[0].title,"FWIW");
+const good=make("alberta-street-pub","auto-alberta-street-pub-2026-12-21-e62c07123865","https://www.albertastreetpub.com/music/2026/12/21/good-in-the-hood",{
+ title:"GOOD IN THE HOOD",startsAt:"2026-12-21T19:00:00-08:00"
+});
+const unresolved=program.prepare([good])[0];
+assert.match(unresolved.statusReview,/Status unconfirmed/);
+assert.equal(unresolved.sourceCheckedAt,good.sourceCheckedAt);
+assert(!unresolved.eventStatus);
+assert.equal(program.prepare([{...good,sourceCheckedAt:"2026-12-21"}])[0].statusReview,undefined);
 const current=coverage([old,next],now);
 assert.deepEqual([current.current.start,current.next.start],["2026-12-21","2026-12-28"]);
 console.log("PASS — shared feature selection gates, next-Monday preflight, expiry risks, original-source freshness and ambiguity guards");
