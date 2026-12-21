@@ -6689,6 +6689,23 @@
   {
     "occurrences": [
       {
+        "id": "auto-alberta-street-pub-2026-12-22-11897cf97a03",
+        "title": "Bridgetown Trivia on the Heated Patio!",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": true,
+    "notes": "Original venue listing explicitly identifies free hosted trivia on the heated patio, separate from Cully Crossroads; no musical performers billed.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
         "id": "auto-alberta-street-pub-2026-12-22-f6cb9aae5a00",
         "title": "Cully Crossroads",
         "venue": "Alberta Street Pub",

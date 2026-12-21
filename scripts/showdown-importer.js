@@ -5,6 +5,7 @@
  * Both must agree; a missing detail or 429 is a hold, never an inferred year.
  */
 const {wallToPacific,time24,artworkCandidate}=require("./priority-importers");
+const {DetailBatchError}=require("./source-diagnostics");
 const ROOT="https://www.showdownpdx.com";
 const HOME=ROOT+"/";
 const MONTHS={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
@@ -170,7 +171,10 @@ async function read(url,request=fetch){
 async function fetchEvents(source,{request=fetch,maxDetails=MAX_DETAILS}={}){
  if(source.id!=="showdown"||source.url!==HOME||source.baseUrl!==ROOT)
   throw Error("Unapproved Showdown source registry");
- const first=parsePage(await read(HOME,request)),maxPage=first.pagination.reduce((max,u)=>Math.max(max,Number(u.match(/\/page\/(\d+)\//)?.[1]||1)),1);
+ let first;
+ try{first=parsePage(await read(HOME,request));}
+ catch(e){throw Error("Showdown first calendar page unavailable: "+String(e.message||e));}
+ const maxPage=first.pagination.reduce((max,u)=>Math.max(max,Number(u.match(/\/page\/(\d+)\//)?.[1]||1)),1);
  if(maxPage<1||maxPage>MAX_PAGES)throw Error("Unexpected Showdown pagination bound");
  const byId=new Map(),holds=[];
  const gather=part=>{for(const item of part.entries){if(item.hold){holds.push(item);continue;}
@@ -180,7 +184,19 @@ async function fetchEvents(source,{request=fetch,maxDetails=MAX_DETAILS}={}){
      byId.set(item.fullUrl,{hold:"Showdown cards from different pages conflict",title:item.title,url:item.fullUrl});
    }}};
  gather(first);
- for(let number=2;number<=maxPage;number++){gather(parsePage(await read(ROOT+"/page/"+number+"/",request)));}
+ let partialError=null;
+ for(let number=2;number<=maxPage;number++){
+  try{gather(parsePage(await read(ROOT+"/page/"+number+"/",request)));}
+  catch(e){
+   const reason=String(e.message||e);
+   // Stop paging rather than retrying a failed page. Only retain earlier
+   // cards for independent detail confirmation after a transport timeout;
+   // access denials, rate limits and parser conflicts still fail closed.
+   if(!/timeout|timed out/i.test(reason)&&e.name!=="TimeoutError")throw Error("Showdown calendar page "+number+" unavailable: "+reason);
+   partialError="Showdown calendar page "+number+" of "+maxPage+" timed out; later page inventory unknown: "+reason;
+   break;
+  }
+ }
  if(byId.size>MAX_DETAILS)throw Error("Showdown calendar exceeds bounded detail requests");
  const result=[...holds],list=[...byId.values()],limit=Math.min(list.length,maxDetails);
  // Low-volume batches; no credentials, widget calls, browser-evasion or retry on 429.
@@ -193,7 +209,10 @@ async function fetchEvents(source,{request=fetch,maxDetails=MAX_DETAILS}={}){
   result.push(...out);
  }
  if(maxDetails<list.length)result.push({skip:"Manual source probe bounded to "+maxDetails+" of "+list.length+" unique event details; not a complete import"});
- if(!result.some(x=>x.startDate)&&maxDetails===MAX_DETAILS)throw Error("No original Showdown event details validated; source unavailable");
+ if(!result.some(x=>x.startDate)&&maxDetails===MAX_DETAILS)throw new DetailBatchError(partialError||"No original Showdown event details validated; source unavailable",result);
+ // The collector retains independently validated observations while treating
+ // unmatched records as unavailable, never as confirmed missing/canceled.
+ if(partialError)result.partialError=partialError;
  return result;
 }
 module.exports={ROOT,HOME,MAX_PAGES,MAX_DETAILS,MAX_BYTES,normal,eventUrl,pageUrl,art,parsePage,calendarLink,parseDetail,read,fetchEvents};

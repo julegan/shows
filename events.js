@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-21",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2356,
-  "addedOccurrences": 7,
-  "batchId": "auto-discovery-2026-12-21-155",
+  "totalOccurrences": 2357,
+  "addedOccurrences": 1,
+  "batchId": "review-2026-12-21-p0-ingestion",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -360,11 +360,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-20-154",
       "addedOccurrences": 2
+    },
+    {
+      "batchId": "auto-discovery-2026-12-21-155",
+      "addedOccurrences": 7
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 784
+  "musicOccurrences": 786
 };
 window.SHOWS_EVENTS = [
   {
@@ -64911,38 +64915,39 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-showdown-2026-12-21-7aa9eab702b5",
     "title": "Winter Solstice Celebration: Butterchurch/Smörkyrka with Scandi Dance Lessons and A Winter Song Circle",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Live music and dance",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Global & traditional"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Global & traditional"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated venue detail describes traditional Swedish music, dance instruction and a singing circle.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-21T19:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-21T22:00:00-08:00",
     "venue": "The Showdown",
     "address": "1195 SE Powell Blvd, Portland, OR 97202",
     "neighborhood": "Brooklyn",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 19:00 (Doors 18:00); original event-specific Google Calendar confirms 2026 date and time. Official The Showdown event listing; editorially verify category and genre.",
+    "price": "$15.92 listed",
+    "free": false,
+    "age": "21+",
+    "description": "Traditional Swedish music and dance: Butterchurch/Smörkyrka performs; Rebecca Bee teaches dancing; Claire Sylvia leads a winter singing circle. The venue lists music 7–9 PM and the singing circle 9–10 PM.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Dated original venue detail confirms program, show/doors, listed admission and 21+; the original event calendar establishes 2026 date.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Showdown",
         "url": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/",
         "kind": "organizer",
-        "checkedAt": "2026-11-18",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -64957,58 +64962,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
-  },
-  {
-    "id": "auto-revolution-hall-2026-12-21-5527a62d0366",
-    "title": "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-21T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "Revolution Hall",
-    "address": "1300 SE Stark St, Portland, OR 97214",
-    "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
-    "source": "Revolution Hall",
-    "url": "https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Revolution Hall",
-        "url": "https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
-        "kind": "organizer",
-        "checkedAt": "2026-11-18",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/7e92b28295ed83e8ccfdf370c9fed22f.jpg",
-      "sourceUrl": "https://www.revolutionhall.com/",
-      "origin": "official-event-page",
-      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
-      "usageApproved": null
     },
-    "addedIn": "auto-discovery-2026-11-18",
-    "discovery": {
-      "sourceId": "revolution-hall",
-      "method": "primary-source-collection"
-    }
+    "doorsAt": "2026-12-21T18:00:00-08:00",
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/winter-solstice-celebration-butterchurch-smorkyrka-with-scandi-dance-lessons-and-a-winter-song-circle/"
   },
   {
     "id": "auto-mississippi-polaris-2026-12-21-fbf9abe66d9d",
@@ -65270,6 +65226,106 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-street-pub-2026-12-22-11897cf97a03",
+    "title": "Bridgetown Trivia on the Heated Patio!",
+    "subtitle": "Trivia on the heated patio",
+    "category": "Other",
+    "tags": [
+      "Trivia & games"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-22T19:00:00-08:00",
+    "endsAt": "2026-12-22T21:00:00-08:00",
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "Free",
+    "free": true,
+    "age": "Not published",
+    "description": "Free event on our heated patio hosted by Bridgetown Trivia, 7–9 PM. The separate dated event page confirms this occurrence.",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original venue event page confirms December 22, 2026, 7–9 PM, free hosted patio trivia; separate event from same-time Cully Crossroads.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "Alberta Street Pub calendar",
+        "url": "https://www.albertastreetpub.com/music",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-p0-ingestion",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-alberta-street-pub-2026-12-22-f6cb9aae5a00",
+    "title": "Cully Crossroads",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-22T19:00:00-08:00",
+    "endsAt": "2026-12-22T21:00:00-08:00",
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing.",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original current venue calendar and unchanged event permalink confirm the revised title and listed time; genre and format still unconfirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "Alberta Street Pub current calendar",
+        "url": "https://www.albertastreetpub.com/music",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-11-26",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-starday-tavern-2026-12-22-72715d852167",
     "title": "Dan Duval's Free Jazz Christmas",
     "subtitle": "Source-discovered venue event · details need review",
@@ -65314,57 +65370,6 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-04",
     "discovery": {
       "sourceId": "starday-tavern",
-      "method": "primary-source-collection"
-    }
-  },
-  {
-    "id": "auto-alberta-street-pub-2026-12-22-f6cb9aae5a00",
-    "title": "FWIW",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-22T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Alberta Street Pub",
-    "address": "1036 NE Alberta Street, Portland, OR 97211",
-    "neighborhood": "Alberta Arts District",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing.",
-    "source": "Alberta Street Pub",
-    "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Alberta Street Pub",
-        "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
-        "kind": "organizer",
-        "checkedAt": "2026-11-26",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1794994070267-CA0OYCS7SI2HPZ1AAEPM/unsplash-image-yZlNNzVHsYg.jpg",
-      "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
-      "origin": "official-venue-calendar",
-      "credit": "Alberta Street Pub official event calendar",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-11-26",
-    "discovery": {
-      "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
   },
@@ -65422,17 +65427,18 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-showdown-2026-12-22-82cbc6cb26dc",
     "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Peggy",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Live music and dance",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Country"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Country"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "The original venue calendar lists the band and dance lesson; the band’s own biography describes honky-tonk and western swing.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-22T19:30:00-08:00",
     "endsAt": null,
     "venue": "The Showdown",
@@ -65440,13 +65446,13 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Brooklyn",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 19:30 (Doors 19:00); original event-specific Google Calendar confirms 2026 date and time. Official The Showdown event listing; editorially verify category and genre.",
+    "age": "21+",
+    "description": "The original venue calendar names Best Intentions and dance lessons with Peggy. Band bio identifies a honky-tonk/western swing group. Full individual event detail could not be re-opened during this check.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Current original venue calendar confirms the listed bill and 7:30 PM show, 7 PM doors and 21+; the original previously validated event date and URL are retained. Full event detail not independently re-opened on this date.",
     "sourceCategories": [],
     "sources": [
       {
@@ -65454,6 +65460,20 @@ window.SHOWS_EVENTS = [
         "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/",
         "kind": "organizer",
         "checkedAt": "2026-11-06",
+        "originalCategories": []
+      },
+      {
+        "name": "The Showdown — current dated venue calendar",
+        "url": "https://www.showdownpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "Best Intentions — artist biography",
+        "url": "https://bestintentionsband.com/bio",
+        "kind": "artist",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65468,7 +65488,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2026-12-22T19:00:00-08:00",
+    "classificationSourceUrl": "https://bestintentionsband.com/bio"
   },
   {
     "id": "auto-high-water-2026-12-22-51fb481de39b",
@@ -110922,6 +110944,65 @@ window.SHOWS_EVENTS = [
       "sourceId": "aladdin-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-revolution-hall-2026-12-21-5527a62d0366",
+    "title": "An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-11T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Original Revolution Hall calendar announces the reschedule and matches the original ticket ID to the April show.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/58804940/an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-11-18",
+        "originalCategories": []
+      },
+      {
+        "kind": "organizer",
+        "name": "Revolution Hall — dated reschedule notice and April listing",
+        "url": "https://www.revolutionhall.com/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/7e92b28295ed83e8ccfdf370c9fed22f.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-11-18",
+    "discovery": {
+      "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-04-11T19:00:00-07:00",
+    "statusReview": "Rescheduled from December 21 — Revolution Hall confirms April 11, 2027. Doors 7 PM; show 8 PM."
   },
   {
     "id": "auto-holocene-2027-04-11-bfb70a4357d7",

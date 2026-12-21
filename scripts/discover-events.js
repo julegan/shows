@@ -398,11 +398,26 @@ function reconcile(existing,records){
    /^dj\s+\S/i.test(e.title)&&prior&&!!coffinIdentity(prior)&&coffinIdentity(prior)!==coffinIdentity(e)&&
    Date.parse(e.startsAt)-Date.parse(prior.startsAt)>=60*60000&&
    /\bticket\s+includes\s+(?:the\s+)?dance\s+party\s*[!.;,–—-]*\s*or\s+\$\d{1,3}(?:\.\d{2})?\s+cover\b/i.test(x.sourceContext||"");
-  if(others.some(v=>!(v.startTimeKind==="date-only"&&e.startTimeKind==="date-only")&&!distinctTimedVenueShows(v,e))&&!separateCoffinAdmission){
+  // Alberta's recurring patio trivia has a separate original event page and
+  // explicitly describes the space and host, even when an unrelated bill
+  // starts at the same time. Do not waive overlapping venue/date holds for
+  // arbitrary events or for two patio/trivia records. Only propose for review.
+  const patioTrivia=v=>v.venue==="Alberta Street Pub"&&v.category==="Other"&&
+   /^Bridgetown Trivia on the Heated Patio!?$/i.test(v.title)&&
+   /\bfree event on our heated patio hosted by bridgetown trivia\b/i.test(v.description||"")&&
+   !!eventIdentity(v,"alberta-street-pub")&&v.sources?.some(s=>s.kind==="organizer"&&s.url===v.url);
+  const separateAlbertaTrivia=(a,b)=>source==="alberta-street-pub"&&a.venue===b.venue&&
+   a.startTimeKind==="listed"&&b.startTimeKind==="listed"&&
+   !!eventIdentity(a,source)&&!!eventIdentity(b,source)&&eventIdentity(a,source)!==eventIdentity(b,source)&&
+   a.sources?.some(s=>s.kind==="organizer"&&s.url===a.url)&&b.sources?.some(s=>s.kind==="organizer"&&s.url===b.url)&&
+   distinctTitles(a.title,b.title)&&(!!patioTrivia(a)!==!!patioTrivia(b))&&
+   !/\b(?:patio|trivia)\b/i.test(patioTrivia(a)?[b.title,b.description].join(" "):[a.title,a.description].join(" "));
+  if(others.some(v=>!(v.startTimeKind==="date-only"&&e.startTimeKind==="date-only")&&!distinctTimedVenueShows(v,e)&&!separateAlbertaTrivia(v,e))&&!separateCoffinAdmission){
    held.push({sourceId:source,hold:"Same venue/date; different existing bill; manual comparison",title:e.title,url:e.url,date:day,venue:e.venue,
     ...(source==="coffin-club"&&x.sourceContext?{sourceContext:x.sourceContext}:{})});continue;
   }
   if(separateCoffinAdmission)e.tags=[...new Set([...(e.tags||[]),"Separate admission described by source; review combined versus separate bill"])];
+  if(others.some(v=>separateAlbertaTrivia(v,e)))e.tags=[...new Set([...(e.tags||[]),"Original venue explicitly lists separate heated-patio trivia; review room and bill"])];
   if(others.length){
    e.tags=[...new Set([...(e.tags||[]),"Separate same-day source listing; review bill and room"])];
   }
@@ -812,7 +827,12 @@ async function run(opts={}){
     items=opts.load?await opts.load(src):await fetchItems(src);
    }
    if(!Array.isArray(items))throw Error("Source did not return an array");
-   sourceRuns.push({id:src.id,status:items.length?"checked":"empty",examined:items.length});
+   const partial=src.id==="showdown"&&typeof items.partialError==="string"&&items.partialError;
+   if(partial){
+    errors.push({source:src.id,error:partial});
+    sourceRuns.push({id:src.id,status:"failed",partial:true,examined:items.length,errorCode:errorCode(partial)});
+    console.error(src.id+": "+partial+"; retaining independently validated observations for review");
+   }else sourceRuns.push({id:src.id,status:items.length?"checked":"empty",examined:items.length});
    if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("SOURCE SAMPLE "+JSON.stringify(items.slice(0,7).map(i=>({title:tidy(i.title),urlId:i.urlId,fields:Object.keys(i).slice(0,20),tags:i.tags,categories:i.categories,excerpt:tidy(i.excerpt,120),body:tidy(i.body,160)}))));
    for(const item of items){
     if(item?.skip){found.push({...item,sourceId:src.id});continue;}

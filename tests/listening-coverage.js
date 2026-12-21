@@ -465,3 +465,29 @@ assert.equal(withoutLeaderPlayer.acts.find(a=>a.artistId==="randy-porter-pdx").s
 assert.equal(withoutLeaderPlayer.deferredEmbeds.length,0);
 assert(!p0Audit.p0Resolved); // Other incomplete rosters and identity holds remain.
 assert.match(report(p0Audit),/deferred individual recordings/);
+
+
+// Canonical December 21/22 repairs: the separate venue-listed patio event
+// must remain in P0 scope, but never create a musical artist obligation.
+const canonicalContext={window:{}};
+require("node:vm").runInNewContext(require("node:fs").readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8"),canonicalContext);
+const canonical=canonicalContext.window.SHOWS_EVENTS;
+const byId=id=>canonical.find(e=>e.id===id);
+const patio=byId("auto-alberta-street-pub-2026-12-22-11897cf97a03");
+const cully=byId("auto-alberta-street-pub-2026-12-22-f6cb9aae5a00");
+const sagal=byId("auto-revolution-hall-2026-12-21-5527a62d0366");
+const winter=byId("auto-showdown-2026-12-21-7aa9eab702b5");
+const best=byId("auto-showdown-2026-12-22-82cbc6cb26dc");
+assert.equal(cully.title,"Cully Crossroads");
+assert.equal(patio.startsAt,cully.startsAt);
+assert.notEqual(patio.url,cully.url);
+assert.equal(sagal.startsAt.slice(0,10),"2027-04-11","Reschedule is in raw canonical data, not only in rendering");
+const canonicalP0=coverage([patio,cully,sagal,winter,best],"2026-12-21");
+assert.equal(canonicalP0.p0Scope.length,4);
+assert.equal(canonicalP0.p0Scope.find(e=>e.id===patio.id).scope,"nonmusic");
+assert(!canonicalP0.events.some(e=>e.id===patio.id));
+for(const e of [winter,best]){
+ assert.equal(e.category,"Music");assert.equal(e.eventFormat,"live");
+ assert(canonicalP0.events.some(r=>r.id===e.id&&r.reviewed));
+}
+assert.equal(canonicalP0.p0Resolved,false,"Classification repair never proves full roster or recording coverage");
