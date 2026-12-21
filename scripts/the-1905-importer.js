@@ -42,6 +42,15 @@ function pacificDay(now){
   year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now).map(x=>[x.type,x.value]));
  return parts.year+"-"+parts.month+"-"+parts.day;
 }
+// Turntable sometimes represents a venue closure as a sold-out ticketed
+// performance. Match operational notices, not arbitrary uses of "closed"
+// or holiday programming in an artist or event title.
+function closureNotice(title,description){
+ const label=clean(title,190).replace(/[.!]+$/g,"").trim();
+ if(/^(?:(?:the )?1905 (?:is |will be )?|we (?:are |will be ))closed(?:$|\s+(?:today|tonight|for\b.+)$)/i.test(label))return true;
+ if(/^closed (?:for )?(?:the )?(?:holidays?|christmas(?: eve| day)?|xmas(?: eve| day)?|thanksgiving(?: day)?|new year(?:['’]s)?(?: eve| day)?|maintenance|repairs?|staff party|private event)$/i.test(label))return true;
+ return /^closed$/i.test(label)&&/\b(?:the 1905|we)\s+(?:is|are|will be)\s+closed\b/i.test(clean(description,2200));
+}
 function row(p,permittedLinks,today){
  const show=p?.show;
  if(!p||!show||typeof show!=="object"||!Number.isSafeInteger(p.id)||p.id<1||
@@ -59,6 +68,10 @@ function row(p,permittedLinks,today){
    title,url,sourcePerformanceId:String(p.id)};
   return {hold:"Original ticket performance lacks a linked event-specific page",title,url};
  }
+ if(closureNotice(title,show.description))return {
+  skip:"Explicit venue closure notice; not a public event",title,url,date,venue:"The 1905",
+  sourcePerformanceId:String(p.id),sourceShowId:String(p.show_id)
+ };
  const [y,m,d]=date.split("-").map(Number);
  const instant=wallToPacific(y,m,d,time);
  if(!instant||!p.datetime||!Number.isFinite(Date.parse(p.datetime))||Date.parse(instant)!==Date.parse(p.datetime))
@@ -96,7 +109,7 @@ function parse(html,opts={}){
   // by throwing away the whole venue result.
   console.warn("THE 1905 original source has zero verified performances this batch: "+
    JSON.stringify({checked:records.length,held:records.filter(x=>x.hold).length,
-    historical:records.filter(x=>x.skip).length,reasons:records.filter(x=>x.hold).map(x=>x.hold).slice(0,8)}));
+    skipped:records.filter(x=>x.skip).length,reasons:records.filter(x=>x.hold).map(x=>x.hold).slice(0,8)}));
 
  return {records,partial:hasMore};
 }

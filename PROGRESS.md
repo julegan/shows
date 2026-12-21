@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-15 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 20 refresh — non-event exclusion
+
+Owner requested repair of #357 before merging the refresh. Two of five proposed records were ticket-shaped notices from The 1905 for December 23 and 24 (original performance IDs 50238 and 50239); the original description explicitly states closure through January 1 and reopening January 2. Exclude both under the existing editorial policy and retain the source links in the review report. The corrected dataset contains 2,347 records: all 2,344 canonical records unchanged and three remaining review-only additions (two Coffin Club and one Revolution Hall). Updated candidate counts and affected source-coverage counts are corrections to the December 20 run, not a new crawl. The importer now skips precise operational closure titles before producing music records; actual holiday programs and artist names containing “Closed” remain eligible. Exact-notice fixtures, valid-ticket regression and syntax checks passed locally. No trust, publication, or flyer configuration change; #355 remains separate.
+
 
 ## December 20 calendar-wide artist listening (in progress)
 
