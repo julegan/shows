@@ -5,6 +5,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const program = require("../program");
 const {eligible,reviewedArtistBill,reviewedListeningBill} = require("../listing-tags");
+const {extractLineupCandidates} = require("./lineup-candidates");
 const offset = (from,day) => Math.round((Date.parse(day+"T12:00:00Z")-Date.parse(from+"T12:00:00Z"))/86400000);
 const priority = days => days <= 1 ? "P0" : days <= 6 ? "P1" : days <= 18 ? "P2" : "P3+";
 function coverage(records, from) {
@@ -46,6 +47,14 @@ function coverage(records, from) {
     if(!review) {
       for(const name of unresolved) add({name},"research-needed");
       if(e.title.includes(" + ")) for(const name of e.title.split(" + ")) add({name:name.trim()},"research-needed");
+      else if(e.title.includes(",")) {
+        // Off Beat and other original bills may list every artist separated
+        // by commas with a date prefix. No parsed name establishes identity.
+        const [,month,day] = e.startsAt.slice(0,10).split("-").map(Number);
+        const title = e.title.replace(new RegExp(`^0?${month}/0?${day}\\s+`),"");
+        const {candidates} = extractLineupCandidates(title);
+        for(const name of candidates) add({name},"research-needed");
+      }
     }
     const unreviewedNames = acts.filter(a=>a.status==="research-needed"||a.status==="player-or-link-missing");
     const deferredEmbeds = linkOnly.filter(a=>acts.some(r=>r.artistId===a.artistId&&r.status==="embed-deferred"));
@@ -54,7 +63,7 @@ function coverage(records, from) {
       priority:priority(offset(from,e.startsAt.slice(0,10))),playable,linkOnly,deferredEmbeds,actionableEmbeds,needsBandcamp,
       reviewed:!!review,scope:review?.scope||"music",checkedAt:review?.checkedAt,sourceUrl:review?.sourceUrl,
       notes:review?.notes,acts,unreviewedNames,
-      rosterUnverified:review?(!review.rosterComplete||!!unreviewedNames.length):(!exact || !!unresolved.length),unresolved};
+      rosterUnverified:review?(!review.rosterComplete||!!unreviewedNames.length):(!exact || !!unresolved.length || !!unreviewedNames.length),unresolved};
   });
   const quantify = group => ({occurrences:group.length,withPlayer:group.filter(e=>e.playable.length).length,
     withBandcamp:group.filter(e=>e.playable.length||e.linkOnly.length).length,

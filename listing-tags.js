@@ -104,7 +104,7 @@
     "basis": "The venue's event-specific description names a rotating roster of DJs and musicians for the weekly cigar social; genres and artists for this date are unspecified."
   },
   "auto-the-off-beat-2026-12-23-60192b76e1b8": {
-    "listeningArtists": [{"artistId":"king-edo-pdx","name":"King E.D.O","url":"https://kingedo.bandcamp.com/","styles":["Hip-hop & rap"],"checkedAt":"2026-12-18"}],
+    "listeningArtists": [{"artistId":"king-edo-pdx","name":"King E.D.O","url":"https://kingedo.bandcamp.com/album/lucifer-in-heaven-god-in-hell","styles":["Hip-hop & rap"],"checkedAt":"2026-12-21"}],
     "title": "12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr",
     "venue": "The Off Beat",
     "date": "2026-12-23",
@@ -116,7 +116,7 @@
       "Live music"
     ],
     "url": "https://kingedo.bandcamp.com/",
-    "basis": "Portland King E.D.O's own Bandcamp describes hip hop, trap, boom bap and experimental hip hop. The original Off Beat bill includes King E.D.O; the remaining roster and individual genres are unreviewed."
+    "basis": "Portland King E.D.O's own Bandcamp describes hip hop, trap, boom bap and experimental hip hop. The dated Off Beat bill includes the artist; the complete published billing is separately recorded for listening research. Do not infer genres for every support act."
   },
   "auto-atlantis-lounge-2026-12-23-43af7e692119": {
     "title": "Ménage Àh Twats",
@@ -2399,6 +2399,15 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "king-edo-pdx": {
+    "name": "King E.D.O",
+    "styles": ["Hip-hop & rap"],
+    "url": "https://kingedo.bandcamp.com/album/lucifer-in-heaven-god-in-hell",
+    "checkedAt": "2026-12-21",
+    "basis": "Owner supplied original Bandcamp Share/Embed snippet; release name, artist credit and numeric album ID match the previously identified Portland artist profile and dated Friends of Noise bill.",
+    "evidenceUrl": "https://kingedo.bandcamp.com/album/lucifer-in-heaven-god-in-hell",
+    "identityUrls": ["https://kingedo.bandcamp.com/"]
+  },
   "junkface-pdx": {
     "name": "Junkface",
     "styles": [],
@@ -5667,6 +5676,32 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-23-60192b76e1b8",
+        "title": "12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630",
+        "date": "2026-12-23"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://app.opendate.io/e/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Original ticket body names eight billing entries. Cask3tt Ashden Rain is printed as one entry; both names were researched separately, but their identity/separation is unconfirmed. No additional acts inferred.",
+    "acts": [
+      {"name":"Ant Kash","status":"searched-unverified","researchUrl":"https://linktr.ee/antkash","note":"Artist link page lists other listening services; exact-name Bandcamp search did not verify a release."},
+      {"name":"King E.D.O","artistId":"king-edo-pdx","status":"player-verified","researchUrl":"https://kingedo.bandcamp.com/album/lucifer-in-heaven-god-in-hell"},
+      {"name":"Drew Dru","status":"searched-unverified","researchUrl":"https://www.portlandobserver.com/post/bay-area-rapper-larussell-kicks-off-rhythm-revolution","note":"Local coverage identifies the Friends of Noise MC contest winner; no verified Bandcamp release from exact-name searches."},
+      {"name":"BBN Bosko","status":"searched-unverified","researchUrl":"https://music.apple.com/us/concerts/ce.62bce667-2786-463b-a30a-815f154fee5e","note":"Artist platform associates the name with this venue and event; no verified Bandcamp release."},
+      {"name":"Burbya","status":"searched-unverified","researchUrl":"https://abeathappening.org/events/2023/8/1/abh-fon-all-youth-lineup","note":"Original Portland promoter names this act; exact-name Bandcamp search did not verify a release."},
+      {"name":"Tai$hoku","status":"searched-unverified","researchUrl":"https://music.apple.com/us/artist/tai%24hoku/1701167018","note":"Same-spelling artist profile surfaced elsewhere; exact-name Bandcamp search did not verify a release."},
+      {"name":"Cask3tt Ashden Rain","status":"identity-hold","note":"Organizer prints this as one entry; searches for Cask3tt and Ashden Rain separately did not establish identity or verified Bandcamp releases."},
+      {"name":"Bxbymarr","status":"searched-unverified","researchUrl":"https://linktr.ee/bxbymarr","note":"Artist link page lists other services; exact-name Bandcamp search did not verify a release."}
+    ]
+  },
   {
     "occurrences": [
       {

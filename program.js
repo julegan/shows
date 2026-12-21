@@ -105,6 +105,15 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // December 21: owner-supplied official Share/Embed code on the Dec 23 bill.
+  "king-edo-pdx": {
+    "name": "King E.D.O",
+    "release": "Lucifer In Heaven God In Hell",
+    "albumId": "1566294976",
+    "checkedAt": "2026-12-21",
+    "url": "https://kingedo.bandcamp.com/album/lucifer-in-heaven-god-in-hell",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=1566294976/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
   // December 20 P0: five owner-supplied official Share/Embed codes;
   // Kris Deelane's independently verified published album reference.
   "kris-deelane-pdx": {
