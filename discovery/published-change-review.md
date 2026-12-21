@@ -2,7 +2,7 @@
 
 Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix or Turn OpenDate event ID or Revolution Hall Etix ID (same room/date) found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 5** · Ambiguous matching source URLs: 8.
+**Potential changes: 5** · Ambiguous matching source URLs: 5.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
@@ -12,4 +12,4 @@ Compared only **uniquely matched event-specific primary URLs** or the same verif
 | Original Revolution Hall ticket title / link changed | Revolution Hall — The Disco Biscuits NYE | The Disco Biscuits NYE → SOLD OUT: The Disco Biscuits NYE (same Etix event ID, date and room; review details); sold-out label observed, verify current availability | https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall |
 | Original Revolution Hall ticket title / link changed | Show Bar at Revolution Hall — Locked On Blazers (Live Podcast) | Locked On Blazers (Live Podcast) → SOLD OUT: Locked On Blazers (Live Podcast) (same Etix event ID, date and room; review details); sold-out label observed, verify current availability | https://www.etix.com/ticket/p/86641653/sold-outlocked-on-blazers-live-podcast-portland-show-bar-at-revolution-hall |
 
-The 8 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
+The 5 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.

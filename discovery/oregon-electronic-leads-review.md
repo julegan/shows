@@ -2,10 +2,11 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**120 public table rows checked; 68 distinct relevant research leads (66 preferred-venue, 2 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**146 public table rows checked; 79 distinct relevant research leads (76 preferred-venue, 3 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | [Church Of Hive / Goth-Industrial-Darkwave / DJs Owen : Skully / Star Theater, 12-20 9Pm](https://www.ticketweb.com/event/church-of-hive-star-theater-tickets/14972193) | Star Theater | Not categorized / Church Of Hive Pdx | Preferred SHOWS venue + relevant music tag |
 | 2026-12-23 | [Soul'd Out Presents: The Three Ds - Nog Harder](https://www.ticketweb.com/event/the-three-ds-jack-london-revue-tickets/14357184) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-29 | [Soul'd Out Presents: The Sean Holmes Band](https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424) | Jack London Revue | Not categorized / Not listed | Preferred SHOWS venue |
 | 2026-12-31 | [Blade Rave](https://www.etix.com/ticket/p/78504675) | Hawthorne Theatre | Not categorized / Not listed | Preferred SHOWS venue |
@@ -21,9 +22,12 @@
 | 2027-01-02 | [Brett's House Party (Disco Biscuits Afterparty) w/ DJ Wicked](https://www.eventbrite.com/e/bretts-house-party-disco-biscuits-afterparty-with-dj-wicked-9pm-doors-tickets-2003942332461) | Goodfoot Pub & Lounge | house, livetronica, jam band / The Goodfoot | Preferred SHOWS venue |
 | 2027-01-05 | [Ninajirachi w/ Ikeda](https://www.axs.com/events/1616996) | McMenamins Crystal Ballroom | EDM, house, dubstep, drum and bass / Showbox | Relevant electronic / dark music tag |
 | 2027-01-08 | [The Glitch Mob, The Librarian, Open Courts](https://wl.eventim.us/event/the-glitch-mob/711617) | Realm | glitch, breaks, IDM, industrial, drum and bass, dubstep / Not listed | Preferred SHOWS venue + relevant music tag |
+| 2027-01-08 | [Free.Bass: Lueder Birthday Bash](https://www.tixr.com/groups/45east/events/free-bass-lueder-birthday-bash-217207) | 45 East | Not categorized / Red Cube | Preferred SHOWS venue |
 | 2027-01-09 | [Austeria: The Fields Of Asphodel Tour](https://wl.eventim.us/event/austeria-the-fields-of-asphodel-tour/706238) | Realm | Not categorized / Realm Nightclub | Preferred SHOWS venue |
+| 2027-01-09 | [Portland Loves Uk Garage](https://ra.co/events/2605719) | Holocene | Not categorized / Spend The Night | Preferred SHOWS venue |
 | 2027-01-09 | [Reggaeton Rave](https://www.tixr.com/groups/45east/events/reggaeton-rave-217454) | 45 East | Not categorized / Not listed | Preferred SHOWS venue |
 | 2027-01-14 | [Club Slayyy](https://www.etix.com/ticket/p/53208442/club-slayyyslayyyter-hyperpop-night-21-portland-holocene) | Holocene | Not categorized / What The Dance | Preferred SHOWS venue |
+| 2027-01-15 | [Sorry For Party Rocking](https://ra.co/events/2606489) | Holocene | big room house, electro house, pop EDM / Not listed | Preferred SHOWS venue |
 | 2027-01-15 | [Ydg, Jaenga](https://wl.eventim.us/event/ydg/710575) | Realm | dubstep / Not listed | Preferred SHOWS venue |
 | 2027-01-15 | [Drinkurwater at 45 East](https://45east.tixr.com/drinkurwater0115) | 45 East | dubstep, bass music / Not listed | Preferred SHOWS venue |
 | 2027-01-15 | [Repeat Behavior: Pageant Queens (Ariel Zetina/Miss Twink Usa), DJ Having Sex, Kraftwitch](https://ra.co/events/2601053) | Statera Cellars | house, techno / Not listed | Relevant electronic / dark music tag |
@@ -31,8 +35,8 @@
 | 2027-01-16 | [Marsh - 'Home' Album Tour](https://wl.eventim.us/event/marsh-home-album-tour/711725) | Realm | Not categorized / Realm Nightclub | Preferred SHOWS venue |
 | 2027-01-16 | [Aname](https://www.tixr.com/groups/45east/events/anam--212865) | 45 East | progressive house / Not listed | Preferred SHOWS venue |
 | 2027-01-16 | [Matt Sassari](https://www.tixr.com/groups/45east/events/matt-sassari-217312) | 45 East | techno, tech house / Not listed | Preferred SHOWS venue + relevant music tag |
+| 2027-01-22 | [Durante](https://45east.tixr.com/durante0122) | 45 East | progressive house, tech house / Not listed | Preferred SHOWS venue |
 | 2027-01-22 | [Snakehips](https://wl.eventim.us/event/snakehips/713252) | Realm | funky house, r&b, pop / Realm Nightclub | Preferred SHOWS venue |
-| 2027-01-22 | [Durante](https://www.tixr.com/groups/45east/events/durante-214882) | 45 East | progressive house, tech house / Not listed | Preferred SHOWS venue |
 | 2027-01-23 | [Ghengar: Rebirth Tour](https://wl.eventim.us/event/ghengar-rebirth-tour/703226) | Realm | dubstep, bass music / Realm Nightclub | Preferred SHOWS venue |
 | 2027-01-23 | [Artifakts X Parkbreezy](https://www.tixr.com/groups/45east/events/artifakts-x-parkbreezy-209456) | 45 East | downtempo, hip-hop, bass music / Not listed | Preferred SHOWS venue |
 | 2027-01-29 | [Effin - Heartbeats Tour](https://wl.eventim.us/event/effin-heartbeats-tour/708941) | Realm | dubstep, future bass / Realm Nightclub | Preferred SHOWS venue |
@@ -49,21 +53,26 @@
 | 2027-02-12 | [Costa](https://www.tixr.com/groups/45east/events/costa-209953) | 45 East | Not categorized / Not listed | Preferred SHOWS venue |
 | 2027-02-13 | [Jacques Greene - jg album tour](https://www.etix.com/ticket/p/45782678) | Holocene | house / Not listed | Preferred SHOWS venue |
 | 2027-02-13 | [Domina](https://wl.eventim.us/event/domina/713254) | Realm | hard techno, psybass / Realm Nightclub | Preferred SHOWS venue + relevant music tag |
-| 2027-02-13 | [Omar+](https://www.tixr.com/groups/45east/events/omar--215866) | 45 East | house, uk garage / Not listed | Preferred SHOWS venue |
+| 2027-02-13 | [Omar+](https://www.tixr.com/groups/45east/events/omar--215866) | 45 East | house, UK garage / Not listed | Preferred SHOWS venue |
+| 2027-02-18 | [Riria w/ Chixy Guap, Aloso - 21+](https://www.etix.com/ticket/p/57716529) | Holocene | UK bass / Not listed | Preferred SHOWS venue |
 | 2027-02-19 | [Angrybaby](https://wl.eventim.us/event/angrybaby/711485) | Realm | house / Realm Nightclub | Preferred SHOWS venue |
 | 2027-02-20 | [Layz - Outnumbered Tour w/ Samplifire, Kliptic](https://wl.eventim.us/event/layz-presents-outnumbered-tour/709030) | Realm | Not categorized / Not listed | Preferred SHOWS venue |
 | 2027-02-20 | [Hills](https://www.tixr.com/groups/45east/events/hills-215315) | 45 East | Not categorized / Not listed | Preferred SHOWS venue |
 | 2027-02-25 | [Beast In Black - Roseland Theater, Or](https://www.etix.com/ticket/p/49203167/beast-in-blacknorth-american-tour-2027-portland-roseland-theater) | Roseland Theater | Not categorized / Not listed | Preferred SHOWS venue |
 | 2027-02-26 | [Boogie T, Maddy O'neal, Shosh](https://wl.eventim.us/event/boogie-t-t-man-tour/710548) | Realm | riddim, dubstep, bass music, pop EDM, synthpop, indie dance / Not listed | Preferred SHOWS venue + relevant music tag |
+| 2027-02-27 | [Azzecca - w/ Gitanos, Nathan Detroit - 21+](https://www.etix.com/ticket/p/43781048) | Holocene | techno / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2027-02-27 | [Bob Moses (Club Set)](https://wl.eventim.us/event/bob-moses-club-set/713191) | Realm | house / Realm Nightclub | Preferred SHOWS venue |
 | 2027-02-27 | [Aster](https://www.tixr.com/groups/45east/events/aster-216739) | 45 East | Not categorized / Not listed | Preferred SHOWS venue |
+| 2027-03-04 | [Tdj](https://www.ticketweb.com/event/id/15090313) | Star Theater | trance, hard trance, techno / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2027-03-06 | [Biamp Portland Jazz Festival: Sam Gendel + Sam Wilkes](https://www.etix.com/ticket/p/55502710/sam-gendel-sam-wilkes-21-portland-holocene) | Holocene | hip-hop, future beats / Pdx Jazz | Preferred SHOWS venue |
 | 2027-03-07 | [Chvrches](https://www.etix.com/ticket/p/74972995) | Revolution Hall | synthpop, indie dance / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2027-03-08 | [Chvrches](https://www.etix.com/ticket/p/71714795) | Revolution Hall | synthpop, indie dance / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2027-03-10 | [2hollis: The Pirouette Tour / Lucy Bedroque, Conceal](https://www.etix.com/ticket/p/59280936/2hollisthe-pirouette-tour-portland-roseland-theater) | Roseland Theater | Not categorized / Not listed | Preferred SHOWS venue |
 | 2027-03-11 | [2hollis: The Pirouette Tour / Lucy Bedroque, Conceal](https://www.etix.com/ticket/p/67476037/2hollisthe-pirouette-tour-portland-roseland-theater) | Roseland Theater | Not categorized / Not listed | Preferred SHOWS venue |
-| 2027-03-13 | [Silva Bumpa](https://wl.eventim.us/event/silva-bumpa/713389) | Realm | uk garage, bassline, house / Realm Nightclub | Preferred SHOWS venue |
+| 2027-03-12 | [Ravenscoon, Xaebor, Zoska](https://wl.eventim.us/event/ravenscoon-sanctuary-tour/714818) | Realm | dubstep, trap, bass music / Not listed | Preferred SHOWS venue |
+| 2027-03-13 | [Silva Bumpa](https://wl.eventim.us/event/silva-bumpa/713389) | Realm | UK garage, bassline, house / Realm Nightclub | Preferred SHOWS venue |
 | 2027-03-19 | [Taiki Nulight, Cesco](https://wl.eventim.us/event/taiki-nulight-full-circle-tour/710718) | Realm | bass house / Not listed | Preferred SHOWS venue |
+| 2027-03-20 | [Lilly Palmer](https://www.tixr.com/groups/45east/events/lilly-palmer-217971) | 45 East | techno / Red Cube | Preferred SHOWS venue + relevant music tag |
 | 2027-03-23 | [VNV Nation - An Evening w/](https://www.etix.com/ticket/p/87472996) | Revolution Hall | synthpop, trance, EBM / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2027-03-25 | [Video Game Rave - 21+](https://www.etix.com/ticket/p/86054663) | Holocene | Not categorized / Not listed | Preferred SHOWS venue |
 | 2027-03-26 | [Hunter : Presents Actors : Hallows : The Discussion : DJ Skully / Star Theater / 03-26-27](https://www.facebook.com/events/1431381059061105/) | Star Theater | techno / Church Of Hive Pdx, Hunter : | Preferred SHOWS venue + relevant music tag |
@@ -73,6 +82,8 @@
 | 2027-04-14 | [Hippie Sabotage](https://www.etix.com/ticket/p/85340458) | Roseland Theater | trap, bass music / Not listed | Preferred SHOWS venue |
 | 2027-04-22 | [DJ_Dave: Hardcore Software Tour - 21+](https://www.etix.com/ticket/p/73111126) | Holocene | dancepop / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2027-04-24 | [Sidequest](https://www.tixr.com/groups/45east/events/sidequest-215865) | 45 East | house / Red Cube | Preferred SHOWS venue |
+| 2027-05-18 | [The Hellp](https://www.axs.com/events/1735680) | McMenamins Crystal Ballroom | synthpop / Showbox | Relevant electronic / dark music tag |
+| 2027-05-25 | [Carpenter Brut - The End Complete Tour + Drab Majesty & Sacred Skin](https://www.etix.com/ticket/p/40678721) | Roseland Theater | electro, synthwave / Not listed | Preferred SHOWS venue |
 | 2027-06-11 | [Beauz](https://wl.eventim.us/event/beauz/701210) | Realm | future bass / Realm Nightclub | Preferred SHOWS venue |
 
 No outbound tickets were requested and no 19hz images were copied. Source may have duplicate or stale listings; event deduplication against approved SHOWS entries happens during a separate editorial review. A 'TBA' venue may appear in other listings and is excluded here without a confirmed location. Discovery filters prioritize active SHOWS venues and dark/experimental/underground electronic tags rather than generic mainstream EDM.
