@@ -264,7 +264,12 @@ for(const [id,expected] of Object.entries(coreBatchTwo)){
  const prepared=listingTags.apply(original);
  for(const style of expected)assert(prepared.musicStyles.includes(style),"Core-scene bill discoverable as "+style+": "+id);
  assert(prepared.artistGenreEvidence.every(a=>a.url.startsWith("https://")&&a.name&&a.basis));
- if(["auto-black-water-2026-12-18-b020152f227a","auto-dantes-2027-01-29-a2aba6636b68","auto-dantes-2027-02-17-f1f798518f39"].includes(id))assert.deepEqual(prepared.unreviewedArtists,[],"All named performers reviewed");
+ if(id==="auto-roseland-2026-12-30-e9b883896dc5"){
+  assert.deepEqual(prepared.unreviewedArtists,[],"Official venue lineup: High on Fire and ZEKE identities reviewed");
+  assert.deepEqual(prepared.artistGenreEvidence.map(a=>a.name),["High on Fire","ZEKE"]);
+  assert(["Metal","Hardcore","Punk"].every(s=>prepared.musicStyles.includes(s)));
+ }
+ else if(["auto-black-water-2026-12-18-b020152f227a","auto-dantes-2027-01-29-a2aba6636b68","auto-dantes-2027-02-17-f1f798518f39"].includes(id))assert.deepEqual(prepared.unreviewedArtists,[],"All named performers reviewed");
  else assert(prepared.unreviewedArtists.length,"Unverified supporting lineup remains explicitly incomplete");
  assert(!listingTags.apply({...original,url:"https://example.org/unverified"}).artistGenreEvidence,
   "Changed source identity cannot inherit evidence");
