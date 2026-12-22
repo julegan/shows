@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-22",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2438,
-  "addedOccurrences": 6,
-  "batchId": "auto-discovery-2026-12-22-164",
+  "totalOccurrences": 2440,
+  "addedOccurrences": 2,
+  "batchId": "review-2026-12-22-holiday-deep-coverage",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -388,11 +388,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "review-2026-12-22-lookahead-coverage",
       "addedOccurrences": 21
+    },
+    {
+      "batchId": "auto-discovery-2026-12-22-164",
+      "addedOccurrences": 6
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 900
+  "musicOccurrences": 916
 };
 window.SHOWS_EVENTS = [
   {
@@ -65326,13 +65330,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-22T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -65340,7 +65344,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 22, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $10.36 Get Tickets 12/22 Orofino Coco Angel Marie Passing By The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $8 ADV /$12 DOS All Ages • All Access • No Booze • N",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267",
@@ -65368,6 +65372,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-22T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-22-orofino-coco-angel-marie-passing-by-december-22-2026-812267",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -65943,13 +65961,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-23T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -65957,7 +65975,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 23, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $7.27 Get Tickets 12/23 Ant Kash King E.D.O Drew Dru BBN Bosko Burbya Tai$hoku Cask3tt Ashden Rain Bxbymarr The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $5 AD",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630",
@@ -65985,6 +66003,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-23T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -67542,13 +67574,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-26T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -67556,7 +67588,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Original Friends of Noise calendar updated the billing or status wording on this same dated provider event. Previously listed start time retained; check current organizer details and ticket availability.",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-26-charli-cheek-norio-gu4fy-december-26-2026-805744",
@@ -67591,6 +67623,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-26T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-26-charli-cheek-norio-gu4fy-december-26-2026-805744",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -67756,13 +67802,13 @@ window.SHOWS_EVENTS = [
     "category": "Performance",
     "tags": [
       "Source-listed Performance",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-26T19:30:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -67770,7 +67816,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
@@ -67799,6 +67845,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2026-12-26T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -68550,15 +68610,14 @@ window.SHOWS_EVENTS = [
     "id": "auto-atlantis-lounge-2026-12-27-9866f3f6528f",
     "title": "zephyr + friends",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Atlantis listing explicitly announces live local artists taking the stage; genre unconfirmed.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-27T18:30:00-08:00",
     "endsAt": null,
@@ -68571,7 +68630,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: zephyr + friends of After Hours Assembly take the stage at Atlantis Lounge on December 27 for a live artist showcase night! All are welcome to see some of Portland’s finest artists for a crazy local lineup!",
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/zephyr-friends/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-18",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -68588,7 +68647,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/zephyr-friends/"
   },
   {
     "id": "auto-starday-tavern-2026-12-27-a1c64a5d7675",
@@ -68742,6 +68802,60 @@ window.SHOWS_EVENTS = [
       "sourceId": "high-water",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-the-off-beat-2026-12-27-de4871b7f806",
+    "title": "12/27 Jack 10, Pomegranate",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-27T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "The Off Beat",
+    "address": "8440 N Interstate Ave, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All ages",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 27, 2026 · 7:30 pm - 11:00 pm Doors 7:00 pm Where The Off Beat Portland, OR Ages All Ages Price $8.00 Get Tickets 12/27 Jack 10 Pomegranate The Off Beat 8440 N Interstate Ave, 7:00 Doors 7:30 Show $8 ADV /$12 DOS All Ages • All Access • No Booze • No Jerks Friends o",
+    "source": "The Off Beat / Friends of Noise",
+    "url": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original Friends of Noise dated calendar and linked ticket agree on show time, doors and lineup.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Off Beat / Friends of Noise",
+        "url": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/822/359/compressed/Jack_10_show_poster_final.jpg?1797975732",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+      "origin": "official-event-page",
+      "credit": "Friends of Noise / The Off Beat — source-provided event image",
+      "usageApproved": null
+    },
+    "addedIn": "review-2026-12-22-holiday-deep-coverage",
+    "discovery": {
+      "sourceId": "the-off-beat",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2026-12-27T19:00:00-08:00",
+    "sourceBilling": "Jack 10, Pomegranate"
   },
   {
     "id": "review-dantes-2026-12-27-4f72d5bc5ae6",
@@ -69143,10 +69257,13 @@ window.SHOWS_EVENTS = [
     "id": "auto-dantes-2026-12-27-0db7e10bdf41",
     "title": "SINFERNO CABARET",
     "subtitle": "Performance",
-    "category": "Performance",
+    "category": "Music",
     "tags": [
       "Performance",
-      "Time needs confirmation"
+      "Time needs confirmation",
+      "Cabaret",
+      "Drag & burlesque",
+      "DJ sets"
     ],
     "musicStyles": [],
     "eventFormat": "dj",
@@ -69162,7 +69279,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-21",
     "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
@@ -69187,7 +69304,7 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     },
-    "classificationEvidence": "Original listing specifies burlesque, fire dance and DJs; DJ artists/genres not named.",
+    "classificationEvidence": "Original dated Dante’s program explicitly lists burlesque, fire dancing and DJs; DJ repertoire unknown.",
     "classificationSourceUrl": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/"
   },
   {
@@ -69483,13 +69600,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-28T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -69497,7 +69614,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 28, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $10.36 Get Tickets 12/28 The Saratoga St. Band Dovetail Ona The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $8 ADV /$12 DOS All Ages • All Access • No Booze • No",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
@@ -69525,6 +69642,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-28T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -69686,11 +69817,15 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "DJ sets",
+      "Benefits",
+      "Electronic & dance"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original Friends of Noise dated fundraiser describes jungle, footwork, UKG and dubstep with xBulletNymphx and PLMS.",
     "startTimeKind": "date-only",
     "startsAt": "2026-12-29T00:00:00-08:00",
     "endsAt": null,
@@ -69727,7 +69862,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283"
   },
   {
     "id": "auto-alberta-street-pub-2026-12-29-f5a51fb66589",
@@ -70311,11 +70447,13 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Live music",
+      "DJ sets"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "Original dated venue social program explicitly describes DJs and musicians; named guest repertoire not independently verified.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-30T18:00:00-08:00",
     "endsAt": null,
@@ -70352,7 +70490,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d"
   },
   {
     "id": "auto-the-off-beat-2026-12-30-bb340d9c96da",
@@ -70361,13 +70500,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-30T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -70375,7 +70514,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 30, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $12.68 Get Tickets 12/30 Hardy Bourbon Burbya Tiff 2 Icy Drew Dru TK Ruskii The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $10 ADV /$15 DOS All Ages • All Acces",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
@@ -70403,6 +70542,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-30T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -71289,13 +71442,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -71303,7 +71456,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 31, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $10.00 Get Tickets 12/31 Adverse Effects Korvynne Steevee Von Schneedle Suprise Guest Mingus Maps redfishbluefish The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
@@ -71331,6 +71484,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-31T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -71646,6 +71813,84 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "review-kenton-club-2026-12-31-new-years-brawl",
+    "title": "New Years Brawl: Lab Rat / Conspire / War Hero",
+    "subtitle": "New Year’s Eve",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Hardcore",
+      "Punk"
+    ],
+    "musicStyles": [
+      "Hardcore",
+      "Punk"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Venue roster and organizer-submitted dated listing confirm Lab Rat / Conspire / War Hero. Lab Rat’s artist catalog identifies Portland hardcore punk; support genres not independently verified.",
+      "urls": [
+        "https://labratpdx.bandcamp.com/"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kenton Club",
+    "address": "2025 N Kilpatrick St, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "$10 cover (organizer listing)",
+    "free": false,
+    "age": "Not published",
+    "description": "New Year’s Eve live bill featuring Lab Rat, Conspire and War Hero. Organizer lists 8 PM; doors not independently verified. Venue roster also includes the text American Spectrum, role unconfirmed.",
+    "source": "Kenton Club · original roster and organizer submission",
+    "url": "https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original Kenton Club holiday roster plus organizer-submitted Portland event listing confirm date, room, named acts and listed clock. Genre from artist catalog.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Organizer submission on Travel Portland",
+        "url": "https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      },
+      {
+        "name": "Original Kenton Club roster",
+        "url": "https://www.kentonclub.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      },
+      {
+        "name": "Lab Rat artist catalog",
+        "url": "https://labratpdx.bandcamp.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-22-holiday-deep-coverage",
+    "sourcePerformers": [
+      {
+        "name": "Lab Rat",
+        "urls": [
+          "https://labratpdx.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Conspire",
+        "urls": []
+      },
+      {
+        "name": "War Hero",
+        "urls": []
+      }
+    ]
+  },
+  {
     "id": "auto-revolution-hall-2026-12-31-6ec0d6aad149",
     "title": "The Disco Biscuits NYE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71758,7 +72003,8 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Dance parties"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
@@ -71774,7 +72020,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original Crystal Ballroom Event structured data publishes exact Pacific date/year and starting time Original Crystal Ballroom event page; verify doors versus event start, lineup, event status and artwork rights before approval",
     "source": "Crystal Ballroom",
     "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-21",
     "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
@@ -71799,7 +72045,7 @@ window.SHOWS_EVENTS = [
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
     },
-    "classificationEvidence": "Original dated page explicitly confirms dance party with music videos across two floors; named DJ not published.",
+    "classificationEvidence": "Crystal Ballroom exact original listing describes two dance floors with 2000s and 2010s music videos; no uniform genre asserted.",
     "classificationSourceUrl": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/"
   },
   {
@@ -71973,15 +72219,17 @@ window.SHOWS_EVENTS = [
     "id": "auto-dantes-2026-12-31-acc28d246b17",
     "title": "JERRY JOSEPH",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Rock"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original Dante’s bill and official Showdown four-night run description establish Jerry Joseph & The Jackmormons rock performances.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -71994,7 +72242,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/jerry-joseph/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-10-24",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -72018,7 +72266,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "dantes",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/"
   },
   {
     "id": "the-coffin-club-new-years-eve-ball-2026-12-31",
@@ -72105,12 +72354,21 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Music",
-      "Time needs confirmation"
+      "Source-confirmed show time",
+      "DJ sets",
+      "Dance parties",
+      "Electronic & dance",
+      "Global & traditional",
+      "Reggae & ska"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Electronic & dance",
+      "Global & traditional",
+      "Reggae & ska"
+    ],
     "eventFormat": "dj",
-    "classificationEvidence": "Official calendar confirms DJ Anjali and The Incredible Kid.",
-    "startTimeKind": "listed",
+    "classificationEvidence": "Headlining DJs’ own Dec 31 Polaris announcement names bhangra, cumbia, reggae/dancehall, global bass, and guest performers. Doors 8pm, headliner 9pm; venue lists the program starting 8pm.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -72118,7 +72376,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
@@ -72148,7 +72406,7 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     },
-    "classificationSourceUrl": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
+    "classificationSourceUrl": "https://anjaliandthekid.com/",
     "sourcePerformers": [
       {
         "name": "DJ Anjali",
@@ -72158,7 +72416,21 @@ window.SHOWS_EVENTS = [
         "name": "The Incredible Kid",
         "urls": []
       }
-    ]
+    ],
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "review-goodfoot-2026-12-31-57f583d34a1b",
@@ -72449,12 +72721,12 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Music",
-      "Time needs confirmation"
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "live",
     "classificationEvidence": "Original Mississippi Studios calendar confirms The Macks with OGRE and The Apricots.",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -72462,7 +72734,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: OGRE, The Apricots",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
@@ -72506,7 +72778,23 @@ window.SHOWS_EVENTS = [
         "name": "The Apricots",
         "urls": []
       }
-    ]
+    ],
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "sourceBilling": "OGRE, The Apricots",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-showdown-2026-12-31-bc329fec9475",
@@ -72627,14 +72915,16 @@ window.SHOWS_EVENTS = [
     "id": "auto-star-theater-2026-12-31-8514db2e6d08",
     "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
     "subtitle": "Performance",
-    "category": "Performance",
+    "category": "Music",
     "tags": [
       "Performance",
-      "Time needs confirmation"
+      "Time needs confirmation",
+      "Drag & burlesque",
+      "DJ sets"
     ],
     "musicStyles": [],
     "eventFormat": "dj",
-    "classificationEvidence": "Official source identifies drag show with DJ Lyta.",
+    "classificationEvidence": "Original dated Star Theater cast includes drag performers and DJ Lyta; genre not confirmed.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T22:00:00-08:00",
     "endsAt": null,
@@ -72731,15 +73021,14 @@ window.SHOWS_EVENTS = [
     "id": "auto-atlantis-lounge-2027-01-01-79860c91a8a5",
     "title": "Mr. Hoo",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Atlantis page identifies the performing local musician; genres unknown.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-01T17:00:00-08:00",
     "endsAt": null,
@@ -72752,7 +73041,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Mr. Hoo is at Mississippi Pizza every 1st and 3rd Fridays. Mr. Hoo performs all over the Portland metro area by himself (and his invisible band) and with his visible band, The Alphabeticians .",
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/mr-hoo-3/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-18",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -72769,7 +73058,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/mr-hoo-3/"
   },
   {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
@@ -72778,13 +73068,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-01T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -72792,7 +73082,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 1, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $25.05 Get Tickets 1/1 Verde Babii MGM Flash & Friends The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $20 ADV /$25 DOS All Ages • All Access • No Booze • No Jerks",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
@@ -72820,6 +73110,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-01-01T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -72877,15 +73181,17 @@ window.SHOWS_EVENTS = [
     "id": "auto-showdown-2027-01-01-78c1e0f04bee",
     "title": "JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Rock"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original Showdown dated bill explicitly describes the four-night rock and roll run and support.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-01T20:00:00-08:00",
     "endsAt": null,
@@ -72898,7 +73204,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 20:00 (Doors 19:00); original event-specific Google Calendar confirms 2027 date and time. Official The Showdown event listing; editorially verify category and genre.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-19",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -72922,7 +73228,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/"
   },
   {
     "id": "auto-revolution-hall-2027-01-01-5ef23f3c02b9",
@@ -73091,12 +73398,12 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Music",
-      "Time needs confirmation"
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "live",
     "classificationEvidence": "Original calendar names Tezeta Band and The Get Tight!; genres pending.",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-01T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -73104,7 +73411,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
@@ -73144,7 +73451,23 @@ window.SHOWS_EVENTS = [
         "name": "The Get Tight!",
         "urls": []
       }
-    ]
+    ],
+    "doorsAt": "2027-01-01T20:00:00-08:00",
+    "sourceBilling": "The Get Tight!",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-alberta-street-pub-2027-01-01-4af0d836c981",
@@ -73315,11 +73638,11 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Atlantis listing explicitly identifies family music performer Tallulah’s Daddy.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T17:00:00-08:00",
     "endsAt": null,
@@ -73349,7 +73672,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/make-music-with-matt-2/"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-02-c95ffe6474bd",
@@ -73409,13 +73733,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-02T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -73423,7 +73747,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 2, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $10.00 Get Tickets 1/2 GORED Swiggle Mandela HOGZ Adnauseam Frenzi The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $10 ADV / $15 DOS All Ages • All Access • No Boo",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
@@ -73451,6 +73775,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-01-02T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -73641,10 +73979,13 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Rock"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
@@ -73681,7 +74022,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationEvidence": "Original Star Theater dated performance and original Showdown run description identify rock and roll.",
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/"
   },
   {
     "id": "auto-jack-london-revue-2027-01-02-7409fb3ba94a",
@@ -73794,9 +74137,13 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Live music",
+      "Rock"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Rock"
+    ],
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2027-01-02T20:00:00-08:00",
@@ -73830,8 +74177,8 @@ window.SHOWS_EVENTS = [
       "verifiedOriginalShowTime": true
     },
     "doorsAt": "2027-01-02T19:00:00-08:00",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+    "classificationEvidence": "No Fun original dated lineup links Tito Padrino’s own site, which describes garage rock; other acts not classified.",
+    "classificationSourceUrl": "https://www.titopadrino.com/videos-1-3",
     "sourcePerformers": [
       {
         "name": "Tito Padrino",
@@ -74025,12 +74372,12 @@ window.SHOWS_EVENTS = [
     "category": "Performance",
     "tags": [
       "Performance",
-      "Time needs confirmation"
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Official venue calendar confirms 50 First Jokes comedy program.",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-02T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -74038,7 +74385,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios",
@@ -74068,7 +74415,21 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     },
-    "classificationSourceUrl": "https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios"
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios",
+    "doorsAt": "2027-01-02T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-lolas-room-2027-01-02-78f6e25254f3",
@@ -74671,14 +75032,18 @@ window.SHOWS_EVENTS = [
     "id": "auto-holocene-2027-01-03-7a64550f36b5",
     "title": "The Hugs // Brites // Tradie – 21+",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Indie & alternative",
+      "Pop"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Indie & alternative",
+      "Pop"
+    ],
+    "eventFormat": "live",
     "startTimeKind": "listed",
     "startsAt": "2027-01-03T20:00:00-08:00",
     "endsAt": null,
@@ -74691,7 +75056,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
     "source": "Holocene",
     "url": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-10-22",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -74715,7 +75080,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationEvidence": "Official Holocene dated bill explicitly describes the Hugs alternative pop and Britpop influences.",
+    "classificationSourceUrl": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/"
   },
   {
     "id": "review-goodfoot-2027-01-03-7939729a3c09",
@@ -75258,11 +75625,15 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Open mics",
+      "Live music",
+      "Singer-songwriter"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "Singer-songwriter"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Dated Atlantis listing explicitly describes an original-song songwriter and musician open mic.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-05T19:30:00-08:00",
     "endsAt": null,
@@ -75292,21 +75663,26 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/atlantis-open-mic-11/"
   },
   {
     "id": "auto-showdown-2027-01-05-af709ece1f73",
     "title": "Two-Step Tuesday with Patsy's Decline and Two Step Lessons with Robbie",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Classes & workshops",
+      "Live music",
+      "Dance parties",
+      "Country"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Country"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Showdown performance describes Patsy’s Decline western swing and an earlier dance lesson.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-05T19:30:00-08:00",
     "endsAt": null,
@@ -75319,7 +75695,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 19:30 (Doors 19:00); original event-specific Google Calendar confirms 2027 date and time. Official The Showdown event listing; editorially verify category and genre.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-patsys-decline-and-two-step-lessons-with-robbie/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-19",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -75343,7 +75719,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-patsys-decline-and-two-step-lessons-with-robbie/"
   },
   {
     "id": "auto-crystal-ballroom-2027-01-05-21d462426e80",
@@ -75515,11 +75892,12 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Other",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Trivia & games"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
+    "classificationEvidence": "Original dated Atlantis page explicitly describes a pub quiz.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-06T18:00:00-08:00",
     "endsAt": null,
@@ -75549,7 +75927,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-4/"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-06-74e863096f86",
@@ -75559,11 +75938,13 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "DJ sets",
+      "Live music"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "Original dated patio social advertises DJ Luv One and a rotating cast of musicians and DJs; genre unconfirmed.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-06T18:00:00-08:00",
     "endsAt": null,
@@ -75600,7 +75981,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc"
   },
   {
     "id": "auto-showdown-2027-01-06-f3ba4a8da990",
@@ -75978,15 +76360,16 @@ window.SHOWS_EVENTS = [
     "id": "auto-showdown-2027-01-07-b882aa74b7bf",
     "title": "Line Dancing Lessons with Kat",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Workshops",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Classes & workshops",
+      "Dance parties"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original dated Showdown listing states a beginner line-dancing lesson followed by social dance.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-07T19:00:00-08:00",
     "endsAt": null,
@@ -76023,7 +76406,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-17/"
   },
   {
     "id": "auto-atlantis-lounge-2027-01-07-1f267db4bbe2",
@@ -76126,17 +76510,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-07-2a2f5e6dc042",
     "title": "Jacqueline Hyde (EP Release)",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "LASKA",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-07T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -76144,7 +76528,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: LASKA",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios",
@@ -76173,6 +76557,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-07T19:00:00-08:00",
+    "sourceBilling": "LASKA",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -76521,15 +76922,14 @@ window.SHOWS_EVENTS = [
     "id": "auto-atlantis-lounge-2027-01-08-b370a94e6814",
     "title": "FREE Jon Meyer and Nathan Earle",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Dated original venue program describes Jon Meyer’s songs and vocals; genre not explicitly stated.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-08T17:00:00-08:00",
     "endsAt": null,
@@ -76542,7 +76942,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Jon Meyer doesn’t disguise his trauma from his religious upbringing in coded metaphors that could be interpreted multiple ways. The songs remains poetic but land hard and heavy when delivered through his dynamic vocals moving effortlessly from a crooning w",
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/free-jon-meyer-and-nathan-earle/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-18",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -76559,7 +76959,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/free-jon-meyer-and-nathan-earle/"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-08-15bb909e2c26",
@@ -76698,13 +77099,14 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-confirmed show time",
+      "Live music",
+      "Tributes"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "eventFormat": "live",
+    "classificationEvidence": "Original Friends of Noise dated listing confirms tributes to Paramore, Jimmy Eat World and Olivia Rodrigo plus Sintillation; genres remain unasserted.",
+    "startTimeKind": "show",
     "startsAt": "2027-01-08T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -76712,7 +77114,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 8, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $18.35 Get Tickets 1/8 Business of Misery (Tribute to Paramore) Futures (Tribute to Jimmy Eat World) Sour (Tribute to Olivia Rodrigo) Sintillation The Off Beat 8440 N Inter",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-8-business-of-misery-futures-sour-sintillation-january-08-2027-778927",
@@ -76740,7 +77142,22 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2027-01-08T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-8-business-of-misery-futures-sour-sintillation-january-08-2027-778927",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    },
+    "classificationSourceUrl": "https://calendar.friendsofnoise.org/shows/1-8-business-of-misery-futures-sour-sintillation-january-08-2027-778927"
   },
   {
     "id": "auto-crystal-ballroom-2027-01-08-5bf206eae5e4",
@@ -76749,11 +77166,31 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Music",
-      "Time needs confirmation"
+      "Time needs confirmation",
+      "Live music",
+      "Funk & disco",
+      "R&B & soul",
+      "Hardcore",
+      "Emo",
+      "Metal",
+      "Punk",
+      "Indie & alternative",
+      "Rock",
+      "Pop"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Hardcore",
+      "Emo",
+      "Metal",
+      "Punk",
+      "Indie & alternative",
+      "Rock",
+      "Pop"
+    ],
     "eventFormat": "live",
-    "classificationEvidence": "Original venue lists six performing bands in order.",
+    "classificationEvidence": "Original dated venue program names six bands and publishes their own biographies, including psychedelic funk, soul and disco; post-hardcore, emo, metal, punk, electro-pop and alternative rock.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-08T19:00:00-08:00",
     "endsAt": null,
@@ -76766,7 +77203,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original Crystal Ballroom Event structured data publishes exact Pacific date/year and starting time Original Crystal Ballroom event page; verify doors versus event start, lineup, event status and artwork rights before approval",
     "source": "Crystal Ballroom",
     "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-21",
     "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
@@ -76954,9 +77391,13 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Live music",
+      "Rock"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Rock"
+    ],
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2027-01-08T20:00:00-08:00",
@@ -76984,8 +77425,8 @@ window.SHOWS_EVENTS = [
     ],
     "addedIn": "review-2026-12-21-holiday-coverage",
     "sourceCategories": [],
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
+    "classificationEvidence": "Exact dated No Fun bill links The Fine Print own site describing art-rock; other artists unresolved.",
+    "classificationSourceUrl": "https://www.thefineprintpdx.com/",
     "sourcePerformers": [
       {
         "name": "Brazen Bull",
@@ -77076,15 +77517,25 @@ window.SHOWS_EVENTS = [
     "id": "auto-showdown-2027-01-08-da243b1f84b5",
     "title": "Rose Gerber and The Lowtimers",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Country",
+      "Folk & bluegrass",
+      "Rock",
+      "Indie & alternative",
+      "Americana"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Country",
+      "Folk & bluegrass",
+      "Rock",
+      "Indie & alternative",
+      "Americana"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Showdown artist profiles describe Rose Gerber’s country, folk, rock and alt-country and Lowtimers Americana.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-08T20:00:00-08:00",
     "endsAt": null,
@@ -77097,7 +77548,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 20:00 (Doors 19:00); original event-specific Google Calendar confirms 2027 date and time. Official The Showdown event listing; editorially verify category and genre.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-11-24",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -77121,7 +77572,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/"
   },
   {
     "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
@@ -77199,13 +77651,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-08T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -77213,7 +77665,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/65563353/family-worship-center-white-lightning-coalbum-release-portland-mississippi-studios",
@@ -77242,6 +77694,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-08T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/65563353/family-worship-center-white-lightning-coalbum-release-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -77549,12 +78015,26 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Separate same-day source listing; review bill and room",
+      "DJ sets",
+      "Dance parties",
+      "Rock",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "musicStyles": [
+      "Rock",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Holocene program lists grunge, rave, pop, hip-hop, alt rock and R&B.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-09T17:00:00-08:00",
     "endsAt": null,
@@ -77591,7 +78071,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-09-rhythm-is-a-dancer-an-early-evening-90s-dance-party-hosted-by-snap"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-09-87e017232e5e",
@@ -77642,15 +78123,20 @@ window.SHOWS_EVENTS = [
     "id": "auto-wonder-ballroom-2027-01-09-61fae2d6618a",
     "title": "Earlybirds Club",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "DJ sets",
+      "Dance parties",
+      "Hip-hop & rap",
+      "R&B & soul"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Hip-hop & rap",
+      "R&B & soul"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Exact dated Wonder Ballroom event description identifies hip-hop/R&B DJ night.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-09T18:00:00-08:00",
     "endsAt": null,
@@ -77663,7 +78149,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Official event-specific page title publishes year; visible dated event card publishes performance time Official Wonder Ballroom event page; review lineup, date, cancellation status and genre before publishing",
     "source": "Wonder Ballroom",
     "url": "https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-12",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -77698,21 +78184,24 @@ window.SHOWS_EVENTS = [
     },
     "sourceTicketProvider": "etix",
     "sourceTicketId": "67299691",
-    "sourceTicketUrl": "https://www.etix.com/ticket/p/67299691/earlybirds-club-hiphop-rb-night-portland-wonder-ballroom"
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/67299691/earlybirds-club-hiphop-rb-night-portland-wonder-ballroom",
+    "classificationSourceUrl": "https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/"
   },
   {
     "id": "auto-dantes-2027-01-09-e379eec660b0",
     "title": "WINTERFEST 2027 - DAY 2",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Metal"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Metal"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Dante’s bill names Ligature Marks; artist’s own biography identifies Portland metalcore. Other lineup genre evidence remains unreviewed.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-09T18:30:00-08:00",
     "endsAt": null,
@@ -77725,7 +78214,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-11-24",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -77749,7 +78238,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "dantes",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.ligaturemarks.com/bio"
   },
   {
     "id": "auto-the-off-beat-2027-01-09-afde6dbfec7c",
@@ -77758,13 +78248,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-09T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -77772,7 +78262,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 9, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $18.35 Get Tickets 1/9 Ve'ondre Mitchell Benicio Bryant The Blood Sisters The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show Tickets: $15-$30 All Ages • All Access • ",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-9-ve-ondre-mitchell-benicio-bryant-the-blood-sisters-january-09-2027-812960",
@@ -77800,6 +78290,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-01-09T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-9-ve-ondre-mitchell-benicio-bryant-the-blood-sisters-january-09-2027-812960",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -77809,13 +78313,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-09T19:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -77823,7 +78327,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/92800626/stomptown-portland-polaris-hall",
@@ -77852,6 +78356,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-09T18:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/92800626/stomptown-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -78064,11 +78582,18 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Post-punk",
+      "Punk",
+      "Indie & alternative"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "Post-punk",
+      "Punk",
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original exact dated event names Whisper Hiss; Portland band’s own release lists post-punk, punk, indie and new wave. Other acts unresolved.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-09T20:00:00-08:00",
     "endsAt": null,
@@ -78105,7 +78630,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "turn-turn-turn",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://whisperhiss.bandcamp.com/album/split"
   },
   {
     "id": "auto-mississippi-polaris-2027-01-09-2b4b375f2ae5",
@@ -78218,9 +78744,19 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Live music",
+      "Emo",
+      "Rock",
+      "Indie & alternative",
+      "Punk"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Emo",
+      "Rock",
+      "Indie & alternative",
+      "Punk"
+    ],
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2027-01-09T20:00:00-08:00",
@@ -78254,8 +78790,8 @@ window.SHOWS_EVENTS = [
       "verifiedOriginalShowTime": true
     },
     "doorsAt": "2027-01-09T19:00:00-08:00",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin",
+    "classificationEvidence": "Original No Fun dated bill links Zero Cool’s self-described Portland emo account and Walter Moses Band’s Seattle garage rock/indie-punk catalog. Cawblin genre unknown.",
+    "classificationSourceUrl": "https://linktr.ee/zerocoolpdx",
     "sourcePerformers": [
       {
         "name": "Zero Cool",
@@ -79063,7 +79599,9 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Live music",
+      "Metal"
     ],
     "eventFormat": "live",
     "startTimeKind": "show",
@@ -79078,8 +79616,8 @@ window.SHOWS_EVENTS = [
     "url": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
     "sourceCheckedAt": "2026-12-22",
     "verificationMethod": "Original dated venue event page and published billing reviewed",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+    "classificationEvidence": "Exact dated No Fun bill links The Slow Blade’s self-described Portland stoner metal catalog; other acts still unreviewed.",
+    "classificationSourceUrl": "https://theslowbladepdx.bandcamp.com/",
     "sourcePerformers": [
       {
         "name": "Somna",
@@ -79119,7 +79657,9 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "musicStyles": [],
+    "musicStyles": [
+      "Metal"
+    ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
@@ -79448,16 +79988,16 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
       "Format needs confirmation",
-      "Artist/organizer-evidenced Punk"
+      "Artist/organizer-evidenced Punk",
+      "Source-confirmed show time"
     ],
     "musicStyles": [
       "Punk"
     ],
     "eventFormat": "unverified",
     "classificationEvidence": "Perennial self-identifies as modernist punk and lists its tour; December 15 Friends of Noise original collector identifies Perennial with The Mistons and She-pocalypse. Support styles not reviewed.",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-12T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -79465,7 +80005,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Original Friends of Noise calendar updated the billing or status wording on this same dated provider event. Previously listed start time retained; check current organizer details and ticket availability.",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117",
@@ -79501,7 +80041,21 @@ window.SHOWS_EVENTS = [
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://perennialtheband.bandcamp.com/"
+    "classificationSourceUrl": "https://perennialtheband.bandcamp.com/",
+    "doorsAt": "2027-01-12T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-12-perennial-the-mistons-she-pocalypse-january-12-2027-758117",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
   },
   {
     "id": "auto-mission-theater-2027-01-12-6ab06d3bf2db",
@@ -79609,13 +80163,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-12T19:30:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -79623,7 +80177,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios",
@@ -79652,6 +80206,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-12T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -79708,17 +80276,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-12-50bcbd0d9a73",
     "title": "Swirlies",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Seko",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-12T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -79726,7 +80294,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Seko",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/68494828/swirlies-portland-polaris-hall",
@@ -79755,6 +80323,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-12T19:00:00-08:00",
+    "sourceBilling": "Seko",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/68494828/swirlies-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -80410,13 +80995,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-14T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -80424,7 +81009,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/75830664/ismael-loutfi-portland-mississippi-studios",
@@ -80453,6 +81038,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-14T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/75830664/ismael-loutfi-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -83040,13 +83639,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-19T19:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -83054,7 +83653,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/83449465/the-magic-of-7-portland-polaris-hall",
@@ -83083,6 +83682,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-19T18:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/83449465/the-magic-of-7-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -83385,13 +83998,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-20T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -83399,7 +84012,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/89316186/carmen-christopher-portland-mississippi-studios",
@@ -83428,6 +84041,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-20T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/89316186/carmen-christopher-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -83840,17 +84467,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-21-e70d4c7a7eb5",
     "title": "Satsang",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Brian Ernst",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-21T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -83858,7 +84485,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/45761095/satsang-portland-mississippi-studios",
@@ -83887,6 +84514,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-21T19:00:00-08:00",
+    "sourceBilling": "Brian Ernst",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/45761095/satsang-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -84356,17 +85000,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-22-d77d2cd833fe",
     "title": "Angela Autumn",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Rose Winter",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-22T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -84374,7 +85018,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Rose Winter",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/79070971/angela-autumn-portland-polaris-hall",
@@ -84403,6 +85047,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-22T19:00:00-08:00",
+    "sourceBilling": "Rose Winter",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/79070971/angela-autumn-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -84883,17 +85544,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-22-8fb53cba1f34",
     "title": "Taper's Choice",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Jeffrey Silverstein",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-22T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -84901,7 +85562,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios",
@@ -84930,6 +85591,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-22T20:00:00-08:00",
+    "sourceBilling": "Jeffrey Silverstein",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -85381,13 +86059,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-23T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -85395,7 +86073,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall",
@@ -85424,6 +86102,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-23T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -85794,7 +86486,11 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Live music",
+      "Punk",
+      "Blues",
+      "Rock"
     ],
     "eventFormat": "live",
     "startTimeKind": "show",
@@ -85809,8 +86505,8 @@ window.SHOWS_EVENTS = [
     "url": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
     "sourceCheckedAt": "2026-12-22",
     "verificationMethod": "Original dated venue event page and published billing reviewed",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
+    "classificationEvidence": "Exact dated No Fun lineup links The Hatchets own garage/blues-punk record. Other artists remain unreviewed.",
+    "classificationSourceUrl": "https://thehatchetspdx.bandcamp.com/album/the-hatchets",
     "sourcePerformers": [
       {
         "name": "The Hatchets",
@@ -85850,7 +86546,11 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "musicStyles": [],
+    "musicStyles": [
+      "Punk",
+      "Blues",
+      "Rock"
+    ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
@@ -86375,15 +87075,16 @@ window.SHOWS_EVENTS = [
     "id": "auto-star-theater-2027-01-24-37da9a31c73a",
     "title": "Lydia Lunch",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
+    "category": "Performance",
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Talks & tours"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "Original dated Star Theater announcement explicitly says book reading and conversation, with a separate Church of Hive event afterward. Not a Lydia Lunch concert.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-24T19:30:00-08:00",
     "endsAt": null,
@@ -86396,7 +87097,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
     "source": "Star Theater",
     "url": "https://www.startheaterportland.com/tm-event/lydia-lunch/",
-    "icon": "♫",
+    "icon": "◇",
     "sourceCheckedAt": "2026-12-19",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -86420,7 +87121,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/lydia-lunch/"
   },
   {
     "id": "auto-showdown-2027-01-24-fd297b0ad047",
@@ -86531,10 +87233,10 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
       "Format needs confirmation",
       "Artist/organizer-evidenced Indie & alternative",
-      "Artist/organizer-evidenced Pop"
+      "Artist/organizer-evidenced Pop",
+      "Source-confirmed show time"
     ],
     "musicStyles": [
       "Indie & alternative",
@@ -86542,7 +87244,7 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "unverified",
     "classificationEvidence": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding.",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-25T19:30:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -86586,7 +87288,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10"
+    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10",
+    "doorsAt": "2027-01-25T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-25-second-show-added-fifteen-all-girl-summer-fun-band-divers-benefit-show-january-25-2027-799242",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-25-ed5b5f5be5e2",
@@ -86732,10 +87447,10 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
       "Format needs confirmation",
       "Artist/organizer-evidenced Indie & alternative",
-      "Artist/organizer-evidenced Pop"
+      "Artist/organizer-evidenced Pop",
+      "Source-confirmed show time"
     ],
     "musicStyles": [
       "Indie & alternative",
@@ -86743,7 +87458,7 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "unverified",
     "classificationEvidence": "Portland All Girl Summer Fun Band's own release tags indie pop and indie rock. Dec 15 original organizer scan names the band on the separate January 25 and 26 benefit events. Fifteen and other artist styles not yet independently reviewed for this binding.",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-26T19:30:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -86787,7 +87502,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10"
+    "classificationSourceUrl": "https://allgirlsummerfunband.bandcamp.com/album/all-girl-summer-fun-band-cars-can-be-blue-happy-happy-birthday-to-me-2007-singles-club-10",
+    "doorsAt": "2027-01-26T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-26-sold-out-fifteen-all-girl-summer-fun-band-corner-office-benefit-show-january-26-2027-796876",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
   },
   {
     "id": "auto-dantes-2027-01-26-ae856c932ff7",
@@ -86848,17 +87576,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-26-055bc1d59f37",
     "title": "Sam Burton",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Shane S. Butler",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-26T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -86866,7 +87594,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios",
@@ -86895,6 +87623,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-26T19:00:00-08:00",
+    "sourceBilling": "Shane S. Butler",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -87192,17 +87937,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-27-42fbbff76c9d",
     "title": "Pocket",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Café Humm",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-27T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -87210,7 +87955,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Café Humm",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios",
@@ -87239,6 +87984,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-27T19:00:00-08:00",
+    "sourceBilling": "Café Humm",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -88462,13 +89224,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-29T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -88476,7 +89238,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/79718693/nat-alex-wolff-the-soon-tour-portland-polaris-hall",
@@ -88505,6 +89267,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-29T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/79718693/nat-alex-wolff-the-soon-tour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -88514,13 +89290,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-29T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -88528,7 +89304,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios",
@@ -88557,6 +89333,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-29T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -89362,17 +90152,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-30-b90ea76ff777",
     "title": "Cytrus",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Reb and The Good News (trio)",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-30T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -89380,7 +90170,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Reb and The Good News (trio)",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios",
@@ -89409,6 +90199,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-30T19:00:00-08:00",
+    "sourceBilling": "Reb and The Good News (trio)",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -89418,13 +90225,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-30T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -89432,7 +90239,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/31777798/life-during-wartime-talking-heads-experience-portland-polaris-hall",
@@ -89461,6 +90268,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-30T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/31777798/life-during-wartime-talking-heads-experience-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -90106,12 +90927,12 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-listed live music",
-      "Time needs confirmation"
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "live",
     "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-31T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -90149,7 +90970,20 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     },
-    "classificationSourceUrl": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios"
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
+    "doorsAt": "2027-01-31T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-holocene-2027-02-01-330f4a8c9cbf",
@@ -90465,12 +91299,12 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-listed live music",
-      "Time needs confirmation"
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "live",
     "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-03T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -90509,7 +91343,20 @@ window.SHOWS_EVENTS = [
       "verifiedOriginalShowTime": true
     },
     "sourceBilling": "Sun Atoms",
-    "classificationSourceUrl": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios"
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios",
+    "doorsAt": "2027-02-03T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-aladdin-theater-2027-02-03-dd02f165f179",
@@ -90569,13 +91416,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-03T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -90583,7 +91430,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/49234574/galdive-rumgold-a-friend-tour-portland-polaris-hall",
@@ -90612,6 +91459,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-03T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/49234574/galdive-rumgold-a-friend-tour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -90933,17 +91794,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-04-a60cca7b9b27",
     "title": "Pratt & Moody - 2027 Tour",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Beaches Crew",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-04T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -90951,7 +91812,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Beaches Crew",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/68264366/pratt-moody-2027-tour-portland-mississippi-studios",
@@ -90980,6 +91841,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-04T19:00:00-08:00",
+    "sourceBilling": "Beaches Crew",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/68264366/pratt-moody-2027-tour-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -91597,17 +92475,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-05-746d6fa6d13c",
     "title": "Peter Bradley Adams",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Fretland",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-05T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -91615,7 +92493,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/61929359/peter-bradley-adams-portland-mississippi-studios",
@@ -91644,6 +92522,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-05T20:00:00-08:00",
+    "sourceBilling": "Fretland",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/61929359/peter-bradley-adams-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -92486,13 +93381,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-06T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -92500,7 +93395,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/73766197/the-sheepdogs-out-all-night-tour-portland-mississippi-studios",
@@ -92529,6 +93424,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-06T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/73766197/the-sheepdogs-out-all-night-tour-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -92897,13 +93806,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-07T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -92911,7 +93820,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/69253819/jeremiah-coughlans-super-cool-sunday-live-special-taping-portland-mississippi-studios",
@@ -92940,6 +93849,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-07T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/69253819/jeremiah-coughlans-super-cool-sunday-live-special-taping-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -93099,17 +94022,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-09-f9b2475d9db6",
     "title": "Broken Compass",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Fog Holler",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-09T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -93117,7 +94040,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/62354724/broken-compass-portland-mississippi-studios",
@@ -93146,6 +94069,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-09T19:00:00-08:00",
+    "sourceBilling": "Fog Holler",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/62354724/broken-compass-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -93301,13 +94241,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-10T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -93315,7 +94255,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/75180596/brainstory-portland-mississippi-studios",
@@ -93344,6 +94284,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-10T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/75180596/brainstory-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -93707,17 +94661,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-11-874a0262e67b",
     "title": "Death Parade (Album Release)",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Black Ends, Geremiah",
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-11T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -93725,7 +94679,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Black Ends, Geremiah",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/68302471/death-parade-album-release-portland-mississippi-studios",
@@ -93754,6 +94708,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-11T19:00:00-08:00",
+    "sourceBilling": "Black Ends, Geremiah",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/68302471/death-parade-album-release-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -94219,13 +95190,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-12T20:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -94233,7 +95204,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When February 12, 2027 · 8:00 pm - 11:00 pm Doors 7:30 pm Where The Off Beat Portland, OR Ages All Ages Price $18.35–$37.42 Get Tickets 2/12 Boldy James Apollo Brown Skyzoo The Off Beat 8440 N Interstate Ave, 7:30 Doors 8:00 Show $30 Early Bird / $35 ADV / $40 DOS All Ages • All ",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/2-12-boldy-james-apollo-brown-skyzoo-february-12-2027-816858",
@@ -94261,21 +95232,39 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-02-12T19:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/2-12-boldy-james-apollo-brown-skyzoo-february-12-2027-816858",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
     "id": "auto-doug-fir-2027-02-12-422cfa4fcd33",
     "title": "Forty Feet Tall",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Post-punk",
+      "Indie & alternative"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Post-punk",
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Doug Fir bill explicitly describes post-punk and indie headliner Forty Feet Tall and identifies supporting acts.",
     "startTimeKind": "listed",
     "startsAt": "2027-02-12T20:00:00-08:00",
     "endsAt": null,
@@ -94288,7 +95277,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Official Doug Fir month/year and weekday agree with explicitly labeled SHOW time at the exact Portland room. Original Doug Fir event listing. Event format and details require editorial review.",
     "source": "Doug Fir Lounge",
     "url": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-15",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -94312,7 +95301,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "doug-fir",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/"
   },
   {
     "id": "auto-no-fun-2027-02-12-07d2a768d667",
@@ -94322,7 +95312,14 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Live music",
+      "Post-punk",
+      "Noise & experimental",
+      "Hardcore",
+      "Rock",
+      "Punk",
+      "Indie & alternative"
     ],
     "eventFormat": "live",
     "startTimeKind": "show",
@@ -94337,8 +95334,8 @@ window.SHOWS_EVENTS = [
     "url": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
     "sourceCheckedAt": "2026-12-22",
     "verificationMethod": "Original dated venue event page and published billing reviewed",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
+    "classificationEvidence": "Exact dated No Fun bill links Lake Inferior’s own catalog describing Portland noise rock, post-punk, hardcore and underground rock.",
+    "classificationSourceUrl": "https://lakeinferiorpdx.bandcamp.com/album/this-is-not-a-winning-strategy",
     "sourcePerformers": [
       {
         "name": "Lake Inferior",
@@ -94366,7 +95363,14 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "musicStyles": [],
+    "musicStyles": [
+      "Post-punk",
+      "Noise & experimental",
+      "Hardcore",
+      "Rock",
+      "Punk",
+      "Indie & alternative"
+    ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
@@ -94580,11 +95584,15 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Dance parties",
+      "DJ sets",
+      "Electronic & dance"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original Hawthorne dated listing explicitly advertises a rave with EDM remixes.",
     "startTimeKind": "listed",
     "startsAt": "2027-02-12T21:00:00-08:00",
     "endsAt": null,
@@ -94620,7 +95628,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://hawthornetheatre.com/event/2000s-rave/hawthorne-theatre/portland-oregon/"
   },
   {
     "id": "auto-mississippi-polaris-2027-02-12-d222f50147ea",
@@ -94629,13 +95638,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-12T21:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -94643,7 +95652,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/59294158/ages-and-ages-portland-polaris-hall",
@@ -94672,6 +95681,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-12T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/59294158/ages-and-ages-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -94884,7 +95907,10 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed DJ set"
+      "Source-listed DJ set",
+      "DJ sets",
+      "Dance parties",
+      "Funk & disco"
     ],
     "eventFormat": "dj",
     "startTimeKind": "show",
@@ -94899,7 +95925,7 @@ window.SHOWS_EVENTS = [
     "url": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
     "sourceCheckedAt": "2026-12-22",
     "verificationMethod": "Original dated venue event page and published billing reviewed",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationEvidence": "Exact dated No Fun announcement names an electric disco program and DJs; other genre evidence unresolved.",
     "classificationSourceUrl": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
     "sourcePerformers": [
       {
@@ -94934,7 +95960,9 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "musicStyles": [],
+    "musicStyles": [
+      "Funk & disco"
+    ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
@@ -95149,13 +96177,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-13T21:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -95163,7 +96191,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/41286494/generacion-suicida-portland-polaris-hall",
@@ -95192,6 +96220,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-13T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/41286494/generacion-suicida-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -95726,13 +96768,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-15T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -95740,7 +96782,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/80560698/aubory-bugg-portland-polaris-hall",
@@ -95769,6 +96811,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-15T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/80560698/aubory-bugg-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -95778,13 +96834,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-16T19:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -95792,7 +96848,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/72924617/bold-voicesalberga-beethoven-portland-polaris-hall",
@@ -95821,6 +96877,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-16T18:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/72924617/bold-voicesalberga-beethoven-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -96222,17 +97292,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-17-1b76e94107a1",
     "title": "Local Love Letter #33: Queen Rodeo",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Little Dog",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-17T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -96240,7 +97310,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Little Dog",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/66081032/local-love-letter-33queen-rodeo-portland-mississippi-studios",
@@ -96269,6 +97339,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-17T19:00:00-08:00",
+    "sourceBilling": "Little Dog",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/66081032/local-love-letter-33queen-rodeo-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -96634,13 +97721,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-18T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -96648,7 +97735,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/87872087/kendall-lujan-album-release-portland-mississippi-studios",
@@ -96677,6 +97764,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-18T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/87872087/kendall-lujan-album-release-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -97305,13 +98406,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-19T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -97319,7 +98420,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/89187849/kami-kehoe-love-is-a-weapon-tour-2027-portland-polaris-hall",
@@ -97348,6 +98449,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-19T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/89187849/kami-kehoe-love-is-a-weapon-tour-2027-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -97358,7 +98473,10 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Live music",
+      "Punk",
+      "Rock"
     ],
     "eventFormat": "live",
     "startTimeKind": "show",
@@ -97373,8 +98491,8 @@ window.SHOWS_EVENTS = [
     "url": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
     "sourceCheckedAt": "2026-12-22",
     "verificationMethod": "Original dated venue event page and published billing reviewed",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
+    "classificationEvidence": "Original dated No Fun bill links Girl Drink Drunks own punk rock release; other genres not independently checked.",
+    "classificationSourceUrl": "https://girldrinkdrunks.bandcamp.com/album/after-9pm",
     "sourcePerformers": [
       {
         "name": "Space Vampires",
@@ -97414,7 +98532,10 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "musicStyles": [],
+    "musicStyles": [
+      "Punk",
+      "Rock"
+    ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
@@ -97472,17 +98593,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-19-a12f8642a123",
     "title": "Eddie 9V",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Jesse Roper",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-19T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -97490,7 +98611,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/72420045/eddie-9v-portland-mississippi-studios",
@@ -97519,6 +98640,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-19T20:00:00-08:00",
+    "sourceBilling": "Jesse Roper",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/72420045/eddie-9v-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -97729,11 +98867,15 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Tributes",
+      "Jazz"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Star Theater event explicitly identifies renowned jazz vocalist José James performing a Sinatra project.",
     "startTimeKind": "listed",
     "startsAt": "2027-02-20T18:00:00-08:00",
     "endsAt": null,
@@ -97770,7 +98912,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/jose-james-sings-sinatra/"
   },
   {
     "id": "auto-holocene-2027-02-20-a742de0b5626",
@@ -98295,13 +99438,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-20T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -98309,7 +99452,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/47998328/ryan-conner-portland-mississippi-studios",
@@ -98338,21 +99481,38 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-20T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/47998328/ryan-conner-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
     "id": "auto-hawthorne-theatre-2027-02-20-7b5cbf001d58",
     "title": "Heated Rivalry Night",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Dance parties",
+      "Pop"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Pop"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original dated Hawthorne listing states pop throwbacks and soundtrack songs at a dance event.",
     "startTimeKind": "listed",
     "startsAt": "2027-02-20T20:30:00-08:00",
     "endsAt": null,
@@ -98364,7 +99524,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Hawthorne Theatre dated event page; verify the time, format and status before approval",
     "source": "Hawthorne Theatre",
     "url": "https://hawthornetheatre.com/event/heated-rivalry-night-3/hawthorne-theatre/portland-oregon/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-11-17",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -98388,21 +99548,26 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://hawthornetheatre.com/event/heated-rivalry-night-3/hawthorne-theatre/portland-oregon/"
   },
   {
     "id": "auto-dantes-2027-02-20-cfd498cd4dc3",
     "title": "Reverend Horton Heat with The Brainiax",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Rock",
+      "Punk"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Rock",
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Dante’s show describes support The Brainiax as psychobilly (punk/rockabilly). Sold out label observed; current availability not guaranteed.",
     "startTimeKind": "listed",
     "startsAt": "2027-02-20T21:00:00-08:00",
     "endsAt": null,
@@ -98415,7 +99580,7 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/reverend-horton-heat-with-special-guest/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-10-29",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -98444,7 +99609,8 @@ window.SHOWS_EVENTS = [
       "headliner": "Reverend Horton Heat",
       "support": "with The Brainiax"
     },
-    "billingCheckedAt": "2026-12-14"
+    "billingCheckedAt": "2026-12-14",
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/reverend-horton-heat-with-special-guest/"
   },
   {
     "id": "auto-jack-london-revue-2027-02-20-948c09840567",
@@ -98558,13 +99724,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-21T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -98572,7 +99738,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/41302365/blu-khrysis-rapferreira-portland-mississippi-studios",
@@ -98601,6 +99767,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-21T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/41302365/blu-khrysis-rapferreira-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -99076,17 +100256,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-23-d10e0068f50a",
     "title": "Powerplant",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Faze",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-23T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -99094,7 +100274,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Faze",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/49245439/powerplant-portland-polaris-hall",
@@ -99123,6 +100303,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-23T19:00:00-08:00",
+    "sourceBilling": "Faze",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/49245439/powerplant-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -99465,13 +100662,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-24T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -99479,7 +100676,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/76985740/an-evening-with-low-cut-connie-solo-portland-mississippi-studios",
@@ -99508,6 +100705,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-24T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/76985740/an-evening-with-low-cut-connie-solo-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -100025,13 +101236,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-25T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -100039,7 +101250,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios",
@@ -100068,6 +101279,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-25T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -100748,13 +101973,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-26T20:30:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -100762,7 +101987,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/79230493/hot-freaks-soft-body-tour-portland-polaris-hall",
@@ -100791,6 +102016,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-26T19:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/79230493/hot-freaks-soft-body-tour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -100850,17 +102089,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-26-80a55d89d62d",
     "title": "Sparklmami",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Dani Offline",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-26T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -100868,7 +102107,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Dani Offline",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/64371383/sparklmami-portland-mississippi-studios",
@@ -100897,6 +102136,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-26T20:00:00-08:00",
+    "sourceBilling": "Dani Offline",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/64371383/sparklmami-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -101256,17 +102512,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-27-202d7d35ef57",
     "title": "Cut Worms",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Keven Louis Lareau",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-27T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -101274,7 +102530,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Keven Louis Lareau",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/72747116/cut-worms-portland-polaris-hall",
@@ -101303,6 +102559,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-27T19:00:00-08:00",
+    "sourceBilling": "Keven Louis Lareau",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/72747116/cut-worms-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -101693,13 +102966,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-02-27T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -101707,7 +102980,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/92834953/syd-olivia-talk-sht-portland-mississippi-studios",
@@ -101736,6 +103009,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-02-27T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/92834953/syd-olivia-talk-sht-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -102211,13 +103498,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-01T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -102225,7 +103512,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/43913540/sam-burchfield-portland-polaris-hall",
@@ -102254,6 +103541,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-01T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/43913540/sam-burchfield-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -102310,17 +103611,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-01-286d490d754d",
     "title": "Tommy Lefroy",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Al Olender",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-01T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -102328,7 +103629,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Al Olender",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/59594240/tommy-lefroy-portland-mississippi-studios",
@@ -102357,6 +103658,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-01T19:00:00-08:00",
+    "sourceBilling": "Al Olender",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/59594240/tommy-lefroy-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -102569,17 +103887,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-02-c57eec20c0fa",
     "title": "Claud and the Live Music",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Evil Adeline",
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-02T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -102587,7 +103905,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/47231395/claud-and-the-live-music-portland-polaris-hall",
@@ -102616,6 +103934,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-02T19:00:00-08:00",
+    "sourceBilling": "Evil Adeline",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/47231395/claud-and-the-live-music-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -102779,13 +104114,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-03T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -102793,7 +104128,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/84410515/bonny-doon-portland-mississippi-studios",
@@ -102822,6 +104157,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-03T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/84410515/bonny-doon-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -102885,13 +104234,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-04T19:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -102899,7 +104248,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/92461949/lilly-hiatt-trever-mkeith-portland-mississippi-studios",
@@ -102928,6 +104277,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-04T18:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/92461949/lilly-hiatt-trever-mkeith-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -103042,13 +104405,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-04T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -103056,7 +104419,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/65853898/brooke-alexx-dream-girl-tour-portland-polaris-hall",
@@ -103085,6 +104448,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-04T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/65853898/brooke-alexx-dream-girl-tour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -103451,13 +104828,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-05T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -103465,7 +104842,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/99773010/darlingside-portland-polaris-hall",
@@ -103494,6 +104871,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-05T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/99773010/darlingside-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -103610,13 +105001,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-05T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -103624,7 +105015,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/42433332/may-erlewine-with-packy-lundholm-portland-mississippi-studios",
@@ -103653,6 +105044,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-05T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/42433332/may-erlewine-with-packy-lundholm-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -103909,17 +105314,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-06-9c2a747353f0",
     "title": "Bobby Rush: An Intimate Night of Stories & Songs",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "with Norman Sylvester",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-06T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -103927,7 +105332,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/86110925/bobby-rushan-intimate-night-of-stories-songs-portland-mississippi-studios",
@@ -103956,6 +105361,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-06T19:00:00-08:00",
+    "sourceBilling": "with Norman Sylvester",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/86110925/bobby-rushan-intimate-night-of-stories-songs-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -104109,17 +105531,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-06-d9b129912c99",
     "title": "Knoll",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Ragana, Old Machines",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-06T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -104127,7 +105549,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Ragana, Old Machines",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/43647584/knoll-portland-polaris-hall",
@@ -104156,6 +105578,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-06T19:00:00-08:00",
+    "sourceBilling": "Ragana, Old Machines",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/43647584/knoll-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -104522,13 +105961,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-07T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -104536,7 +105975,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/33320640/colemine-revue-featparlor-greenskendra-morristaylor-williams-portland-mississippi-studios",
@@ -104565,6 +106004,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-07T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/33320640/colemine-revue-featparlor-greenskendra-morristaylor-williams-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -104574,13 +106027,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-07T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -104588,7 +106041,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/30903177/sparrow-smith-and-the-resonant-rogues-portland-polaris-hall",
@@ -104617,6 +106070,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-07T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/30903177/sparrow-smith-and-the-resonant-rogues-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -104823,17 +106290,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-09-b542ac90faae",
     "title": "Cursive - Happy Hollow 20th Anniversary",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Smidley",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-09T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -104841,7 +106308,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Smidley",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/94603946/cursive-happy-hollow-20th-anniversary-portland-polaris-hall",
@@ -104870,6 +106337,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-09T19:00:00-08:00",
+    "sourceBilling": "Smidley",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/94603946/cursive-happy-hollow-20th-anniversary-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -105389,13 +106873,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-11T19:00:00-08:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -105403,7 +106887,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When March 11, 2027 · 7:00 pm - 7:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $21.75 Get Tickets 3/11 Upon Your Dead Body The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $18 ADV /$22 DOS All Ages • All Access • No Booze • No Jerks Friends of N",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/3-11-upon-your-dead-body-march-11-2027-753951",
@@ -105431,6 +106915,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-03-11T18:30:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/3-11-upon-your-dead-body-march-11-2027-753951",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -105742,12 +107240,12 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-listed live music",
-      "Time needs confirmation"
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "live",
     "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-11T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -105755,7 +107253,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios",
@@ -105785,7 +107283,21 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     },
-    "classificationSourceUrl": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios"
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios",
+    "doorsAt": "2027-03-11T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-aladdin-theater-2027-03-11-309ed059da4c",
@@ -106145,13 +107657,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-12T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -106159,7 +107671,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/89304668/christian-kuriaeast-tour-portland-polaris-hall",
@@ -106188,6 +107700,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-12T19:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/89304668/christian-kuriaeast-tour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -106401,13 +107927,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-12T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -106415,7 +107941,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/39566216/hard-promisesthe-songs-of-tom-petty-portland-mississippi-studios",
@@ -106444,6 +107970,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-12T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/39566216/hard-promisesthe-songs-of-tom-petty-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -106742,17 +108282,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-13-0fcbe729e108",
     "title": "COMBAT",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Chris Farren, Hey Ily",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-13T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -106760,7 +108300,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Chris Farren, Hey Ily",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/99014938/combat-portland-polaris-hall",
@@ -106789,6 +108329,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-13T19:00:00-08:00",
+    "sourceBilling": "Chris Farren, Hey Ily",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/99014938/combat-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -107003,8 +108560,8 @@ window.SHOWS_EVENTS = [
       "Source-listed Music",
       "Source-mentioned Hip-hop & rap",
       "Source-mentioned Funk & disco",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [
       "Hip-hop & rap",
@@ -107012,7 +108569,7 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "unverified",
     "classificationEvidence": "Event-specific source genre wording",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-13T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -107020,7 +108577,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
@@ -107049,6 +108606,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-13T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -107265,13 +108836,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-14T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -107279,7 +108850,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/63168005/rebounder-the-downtown-peopletour-portland-polaris-hall",
@@ -107308,6 +108879,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-14T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/63168005/rebounder-the-downtown-peopletour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -107681,13 +109266,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-17T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -107695,7 +109280,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/42812493/luke-kidgell-portland-polaris-hall",
@@ -107724,6 +109309,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-17T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/42812493/luke-kidgell-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -107733,13 +109332,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-17T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -107747,7 +109346,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/48920297/the-music-of-tom-verlaine-portland-mississippi-studios",
@@ -107776,6 +109375,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-17T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/48920297/the-music-of-tom-verlaine-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -107831,17 +109444,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-18-a05f4e5732c4",
     "title": "S. Carey",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Hrishikesh Hirway",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-18T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -107849,7 +109462,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Hrishikesh Hirway",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
@@ -107878,6 +109491,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-18T19:00:00-07:00",
+    "sourceBilling": "Hrishikesh Hirway",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -108294,13 +109924,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-19T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -108308,7 +109938,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/54584960/the-mother-hips-portland-mississippi-studios",
@@ -108337,6 +109967,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-19T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/54584960/the-mother-hips-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -109059,13 +110703,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-21T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -109073,7 +110717,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/93050804/all-my-friends-tour-with-pivot-gang-portland-mississippi-studios",
@@ -109102,6 +110746,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-21T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/93050804/all-my-friends-tour-with-pivot-gang-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -109162,13 +110820,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-22T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -109176,7 +110834,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/65192261/bay-ledges-portland-mississippi-studios",
@@ -109205,6 +110863,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-22T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/65192261/bay-ledges-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -109627,13 +111299,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-24T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -109641,7 +111313,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/54820713/islandman-portland-mississippi-studios",
@@ -109670,6 +111342,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-24T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/54820713/islandman-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -109767,17 +111453,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-25-d590757a1219",
     "title": "Benjamin Tod - Live & Alone 2027 Solo Tour",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Wes Shipp",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-25T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -109785,7 +111471,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Wes Shipp",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/42299689/benjamin-tod-live-alone-2027-solo-tour-portland-mississippi-studios",
@@ -109814,6 +111500,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-25T19:00:00-07:00",
+    "sourceBilling": "Wes Shipp",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/42299689/benjamin-tod-live-alone-2027-solo-tour-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -110026,13 +111729,13 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "Source event type: MusicEvent",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-26T19:00:00-07:00",
     "endsAt": null,
     "venue": "The Off Beat",
@@ -110040,7 +111743,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Kenton",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When March 26, 2027 · 7:00 pm - 10:30 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $31.00 Get Tickets 3/26 Larry and His Flask 1876 The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $25 ADV /$35 DOS All Ages • All Access • No Booze • No Jerks Friend",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/3-26-larry-and-his-flask-1876-march-26-2027-778664",
@@ -110068,6 +111771,20 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-off-beat",
       "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-03-26T18:30:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "the-off-beat",
+      "sourceUrl": "https://calendar.friendsofnoise.org/shows/3-26-larry-and-his-flask-1876-march-26-2027-778664",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
     }
   },
   {
@@ -110427,13 +112144,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-26T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -110441,7 +112158,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/70535588/delicate-steve-portland-mississippi-studios",
@@ -110470,6 +112187,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-26T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/70535588/delicate-steve-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -110884,17 +112615,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-27-58cf746823bc",
     "title": "Fenne Lily",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Trinity Ace",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-27T20:30:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -110902,7 +112633,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Trinity Ace",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/30921138/fenne-lily-portland-mississippi-studios",
@@ -110931,6 +112662,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-27T19:30:00-07:00",
+    "sourceBilling": "Trinity Ace",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/30921138/fenne-lily-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -110987,17 +112735,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-28-adeae728c3a6",
     "title": "Games We Play – \"I Wish I Never Quit\" US Tour",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Bears in Trees",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-28T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -111005,7 +112753,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Bears in Trees",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/62479117/games-we-play-i-wish-i-never-quitus-tour-portland-polaris-hall",
@@ -111034,6 +112782,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-28T19:00:00-07:00",
+    "sourceBilling": "Bears in Trees",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/62479117/games-we-play-i-wish-i-never-quitus-tour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -111105,13 +112870,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-28T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -111119,7 +112884,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/44145418/karen-y-los-remedios-portland-mississippi-studios",
@@ -111148,6 +112913,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-28T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/44145418/karen-y-los-remedios-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -111208,13 +112987,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-29T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -111222,7 +113001,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/46754874/rikas-north-america-2027-portland-polaris-hall",
@@ -111251,6 +113030,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-29T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/46754874/rikas-north-america-2027-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -111459,17 +113252,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-30-5e870062c067",
     "title": "Hudson Freeman - This Tour Is Doomed",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Sean Solomon",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-30T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -111477,7 +113270,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Sean Solomon",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/58604952/hudson-freeman-this-tour-is-doomed-portland-mississippi-studios",
@@ -111506,6 +113299,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-30T19:00:00-07:00",
+    "sourceBilling": "Sean Solomon",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/58604952/hudson-freeman-this-tour-is-doomed-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -111613,17 +113423,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-30-fe62e0452d26",
     "title": "Wild Pink",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Truth Club",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-30T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -111631,7 +113441,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Truth Club",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/55888947/wild-pink-portland-polaris-hall",
@@ -111660,6 +113470,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-30T19:00:00-07:00",
+    "sourceBilling": "Truth Club",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/55888947/wild-pink-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -111916,17 +113743,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-31-34fc6f68bd4b",
     "title": "The Braymores",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Lesser Halves",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-31T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -111934,7 +113761,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Lesser Halves",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/31536223/the-braymores-portland-mississippi-studios",
@@ -111963,6 +113790,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-31T19:00:00-07:00",
+    "sourceBilling": "Lesser Halves",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/31536223/the-braymores-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -111972,13 +113816,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-03-31T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -111986,7 +113830,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/92282133/worldpeace-dmt-portland-polaris-hall",
@@ -112015,6 +113859,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-03-31T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/92282133/worldpeace-dmt-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -112278,13 +114136,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-01T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -112292,7 +114150,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/69780875/oscar-lindsey-sunshine-tour-portland-polaris-hall",
@@ -112321,6 +114179,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-01T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/69780875/oscar-lindsey-sunshine-tour-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -112632,17 +114504,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-04-02-46715b84a7a2",
     "title": "Midrift",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Modern Color, Bleary Eyed",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-02T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -112650,7 +114522,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Modern Color, Bleary Eyed",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/33938580/midrift-portland-polaris-hall",
@@ -112679,6 +114551,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-02T19:00:00-07:00",
+    "sourceBilling": "Modern Color, Bleary Eyed",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/33938580/midrift-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -112740,9 +114629,9 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-listed live music",
-      "Time needs confirmation",
       "Artist-evidenced Post-punk",
-      "Artist-evidenced Indie & alternative"
+      "Artist-evidenced Indie & alternative",
+      "Source-confirmed show time"
     ],
     "musicStyles": [
       "Post-punk",
@@ -112750,7 +114639,7 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "live",
     "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-02T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -112758,7 +114647,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
@@ -112788,7 +114677,21 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     },
-    "classificationSourceUrl": "https://www.doubledrummermusic.com/radio-free-alice"
+    "classificationSourceUrl": "https://www.doubledrummermusic.com/radio-free-alice",
+    "doorsAt": "2027-04-02T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-realm-pdx-2027-04-03-f29f2086cee8",
@@ -113154,13 +115057,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-03T21:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -113168,7 +115071,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/51102104/brennan-wedl-portland-polaris-hall",
@@ -113197,6 +115100,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-03T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/51102104/brennan-wedl-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -113206,13 +115123,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-03T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -113220,7 +115137,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/45815316/nicole-atkins-drama-2027-tour-portland-mississippi-studios",
@@ -113249,6 +115166,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-03T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/45815316/nicole-atkins-drama-2027-tour-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -114035,13 +115966,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-07T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -114049,7 +115980,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/45876528/love-letter-portland-polaris-hall",
@@ -114078,6 +116009,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-07T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/45876528/love-letter-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -114282,17 +116227,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-04-08-28ffbee68654",
     "title": "Sadurn",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Emily Yacina",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-08T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -114300,7 +116245,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/43186261/sadurn-portland-mississippi-studios",
@@ -114329,6 +116274,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-08T19:00:00-07:00",
+    "sourceBilling": "Emily Yacina",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/43186261/sadurn-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -114338,13 +116300,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-08T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -114352,7 +116314,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/83463584/valencia-grace-portland-polaris-hall",
@@ -114381,6 +116343,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-08T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/83463584/valencia-grace-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -115487,17 +117463,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-04-15-1bcfd2a3367e",
     "title": "Peel Dream Magazine - North America 2027",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Dari Bay",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-15T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -115505,7 +117481,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Dari Bay",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/58446890/peel-dream-magazine-north-america-2027-portland-polaris-hall",
@@ -115534,6 +117510,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-15T19:00:00-07:00",
+    "sourceBilling": "Dari Bay",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/58446890/peel-dream-magazine-north-america-2027-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -115747,13 +117740,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-16T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -115761,7 +117754,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/92934349/clap-your-hands-say-yeah-portland-mississippi-studios",
@@ -115790,6 +117783,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-16T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/92934349/clap-your-hands-say-yeah-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -115901,13 +117908,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-17T13:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -115915,7 +117922,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/71453109/koo-koo-portland-polaris-hall",
@@ -115944,6 +117951,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-17T12:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/71453109/koo-koo-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -116015,14 +118036,14 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
       "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Separate same-day source listing; review bill and room",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-17T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -116030,7 +118051,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/32363175/waax-portland-polaris-hall",
@@ -116059,6 +118080,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-17T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/32363175/waax-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -116237,13 +118272,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-20T19:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -116251,7 +118286,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/87453810/coming-together-portland-polaris-hall",
@@ -116280,6 +118315,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-20T18:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/87453810/coming-together-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -116947,13 +118996,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-24T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -116961,7 +119010,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/95096640/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-1-portland-polaris-hall",
@@ -116990,6 +119039,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-24T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/95096640/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-1-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -117159,13 +119222,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-25T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -117173,7 +119236,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/41106184/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-2-portland-polaris-hall",
@@ -117202,6 +119265,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-25T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/41106184/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-2-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -117211,13 +119288,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-25T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -117225,7 +119302,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/69828668/the-f16s-all-dogs-go-to-heaven-north-america-27-portland-mississippi-studios",
@@ -117254,6 +119331,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-25T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/69828668/the-f16s-all-dogs-go-to-heaven-north-america-27-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -117364,13 +119455,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-26T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -117378,7 +119469,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/45683875/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-3-portland-polaris-hall",
@@ -117407,6 +119498,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-26T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/45683875/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-3-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -117593,13 +119698,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-27T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -117607,7 +119712,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/71590476/ron-gallo-portland-mississippi-studios",
@@ -117636,6 +119741,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-27T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/71590476/ron-gallo-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -117845,13 +119964,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-28T19:30:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -117859,7 +119978,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "All ages",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/45287656/gurriers-portland-polaris-hall",
@@ -117888,6 +120007,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-04-28T18:30:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/45287656/gurriers-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -119023,9 +121156,9 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Source-listed Music",
       "Source-listed live music",
-      "Time needs confirmation",
       "Artist-evidenced Post-punk",
-      "Artist-evidenced Indie & alternative"
+      "Artist-evidenced Indie & alternative",
+      "Source-confirmed show time"
     ],
     "musicStyles": [
       "Post-punk",
@@ -119033,7 +121166,7 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "live",
     "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-05-04T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -119072,7 +121205,20 @@ window.SHOWS_EVENTS = [
       "verifiedOriginalShowTime": true
     },
     "sourceBilling": "Rosegarden Funeral Party",
-    "classificationSourceUrl": "https://metropolis-records.com/artist/chameleons"
+    "classificationSourceUrl": "https://metropolis-records.com/artist/chameleons",
+    "doorsAt": "2027-05-04T19:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
   },
   {
     "id": "auto-high-water-2027-05-04-81e03c10c567",
@@ -119476,13 +121622,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-05-08T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -119490,7 +121636,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/54814591/laura-gibson-with-full-band-portland-mississippi-studios",
@@ -119519,6 +121665,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-05-08T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/54814591/laura-gibson-with-full-band-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -119884,17 +122044,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-05-11-668c7051325a",
     "title": "Hotel Mira",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Pretty Bitter, Lisa Heller",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-05-11T20:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -119902,7 +122062,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Pretty Bitter, Lisa Heller",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/49730994/hotel-mira-portland-mississippi-studios",
@@ -119931,6 +122091,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-05-11T19:00:00-07:00",
+    "sourceBilling": "Pretty Bitter, Lisa Heller",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/49730994/hotel-mira-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -121002,13 +123179,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-05-17T19:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -121016,7 +123193,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/55187444/jealousy-to-collaboration-portland-polaris-hall",
@@ -121045,6 +123222,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-05-17T18:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/55187444/jealousy-to-collaboration-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -121251,17 +123442,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-05-20-af90e742035d",
     "title": "Dirty Projectors (Solo)",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Hannah Epperson",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-05-20T20:00:00-07:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -121269,7 +123460,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/84434265/dirty-projectors-solo-portland-polaris-hall",
@@ -121298,6 +123489,23 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-05-20T19:00:00-07:00",
+    "sourceBilling": "Hannah Epperson",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/84434265/dirty-projectors-solo-portland-polaris-hall",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age",
+        "sourceBilling",
+        "subtitle"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -121740,13 +123948,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-05-22T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -121754,7 +123962,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/98799535/zouz-portland-mississippi-studios",
@@ -121783,6 +123991,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-05-22T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/98799535/zouz-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {
@@ -123435,13 +125657,13 @@ window.SHOWS_EVENTS = [
     "category": "Unclassified",
     "tags": [
       "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Format needs confirmation",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-06-19T21:00:00-07:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -123449,7 +125671,7 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/38357185/vlad-holiday-portland-mississippi-studios",
@@ -123478,6 +125700,20 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-06-19T20:00:00-07:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "mississippi-polaris",
+      "sourceUrl": "https://www.etix.com/ticket/p/38357185/vlad-holiday-portland-mississippi-studios",
+      "checkedAt": "2026-12-22",
+      "fields": [
+        "startTimeKind",
+        "tags",
+        "doorsAt",
+        "age"
+      ],
+      "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
   },
   {

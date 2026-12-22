@@ -58,3 +58,8 @@ console.log("PASS — Kenton official dated bills, matching weekdays, year bound
 const notices=parseKenton(fixture.replace("<p>Saturday November</p>", "<p>Friday December 25</p><p>Closed Merry Christmas</p><p>Saturday December 26</p><p>NO Show</p><p>Sunday December 27</p><p>Closed Circuit Trio</p><p>Saturday November</p>"),{now});
 assert.equal(notices.filter(x=>x.skip).length,2);
 assert(notices.find(x=>x.title==="Closed Circuit Trio")?.sourceVerifiedMusic);
+const holiday=parseKenton(fixture.replace('<p>Saturday November</p>','<p>Saturday December 26</p><p>NO Show</p><p>New Years Eve Celebration</p><p>featuring</p><p>Lab Rat-War Hero-Conspire</p><p>Friday January 8</p><p>DJ Action Slacks</p>'),{now});
+assert(holiday.some(x=>x.skip&&x.title==='NO Show'&&x.date==='2026-12-26'));
+assert(holiday.some(x=>x.hold&&x.title.includes('Lab Rat')&&!x.dateOnly),'Undated holiday is a distinct hold, not attached to December 26');
+assert(!holiday.some(x=>x.dateOnly==='2026-12-26'&&x.title.includes('Lab Rat')));
+assert(holiday.some(x=>x.title==='DJ Action Slacks'&&x.dateOnly==='2027-01-08'));

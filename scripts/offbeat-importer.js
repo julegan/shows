@@ -52,6 +52,16 @@ function parseDetail(html,card){
  // Source prose prints e.g. "6:30 Doors 7:00 Show"; the dated schema
  // independently establishes AM/PM. Require the printed clock to agree.
  const clockAgrees=!!show&&Number(show[1].split(':')[0])===((Number(card.startDate.slice(11,13))+11)%12+1)&&Number(show[1].split(':')[1]||0)===Number(card.startDate.slice(14,16));
+ // Only a separately printed AM/PM doors label from the event details can
+ // supply the doors clock; an unlabeled clock cannot be substituted.
+ const date=card.startDate.slice(0,10),[year,month,day]=date.split('-').map(Number);
+ const doorLabel=text.match(/\bDoors\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)\b/i);
+ let doorsDate;
+ if(clockAgrees&&doorLabel){const h=Number(doorLabel[1]),m=Number(doorLabel[2]||0);
+  if(h>=1&&h<=12&&m<60){const clock=String(h%12+(doorLabel[3].toLowerCase()==='pm'?12:0)).padStart(2,'0')+':'+String(m).padStart(2,'0');
+   const door=wallToPacific(year,month,day,clock);if(door&&Date.parse(door)<=Date.parse(card.startDate))doorsDate=door;}
+ }
+ const sourceAge=/\bAges\s+All Ages\s+Price\b/i.test(text)?'All ages':/\bAges\s+21\+\s+Price\b/i.test(text)?'21+':undefined;
  const slug=new URL(card.fullUrl).pathname.split('/').pop();
  const ticketLinks=[...String(html).matchAll(/href="(https:\/\/app\.opendate\.io\/e\/[^"<>]+)"/g)].map(m=>m[1]);
  if(!ticketLinks.some(raw=>{try{const u=new URL(raw.replace(/&amp;/g,'&'));return u.hostname==='app.opendate.io'&&u.pathname==='/e/'+slug&&!u.username&&!u.password;}catch{return false;}}))return fail('Missing matching organizer ticket permalink');
@@ -59,7 +69,7 @@ function parseDetail(html,card){
  try{const u=new URL(raw),id=slug.match(/-(\d+)$/)[1].padStart(9,'0').match(/.{3}/g).join('/');
  if(u.protocol==='https:'&&u.hostname==='s3.amazonaws.com'&&!u.username&&!u.password&&!u.port&&u.pathname.startsWith('/opendate-aws-assets/confirms/website_event_images/'+id+'/compressed/')&&/\.(?:jpg|jpeg|png|webp)$/i.test(u.pathname))artwork={url:u.href,sourceUrl:card.fullUrl,origin:'official-event-page',credit:'Friends of Noise / The Off Beat — source-provided event image',usageApproved:null};
  }catch{}
- return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',verifiedOriginalShowTime:clockAgrees,
+ return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',verifiedOriginalShowTime:clockAgrees,...(clockAgrees?{doorsDate,sourceAge}:{}),
  // Roster, detail, status, location and ticket identity already agree. Stage a
  // review-only date without a clock; never expose a disputed show/doors time.
  ...(clockAgrees?{}:{startDate:undefined,sourceDateOnly:true,dateOnly:card.startDate.slice(0,10)}),

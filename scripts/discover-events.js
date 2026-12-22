@@ -261,7 +261,7 @@ function extract(item,src,now){
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
  const dj=["realm-calendar","six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="dj";
  const live=["six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="live";
- const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
+ const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json","offbeat-official-html"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
  return {event:{
   id,title,subtitle:["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,
   tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),exactShow?"Source-confirmed show time":"Time needs confirmation",dj?"Source-listed DJ set":live?"Source-listed live music":"Format needs confirmation"],
@@ -987,7 +987,7 @@ async function run(opts={}){
  const featureUpdates=featuredCoverage.proposeRechecks(turnUpdates.events,found,{today:localDay(now),now,sources:registry.sources});
  if(opts.write!==false)fs.writeFileSync(path.join(root,"discovery/verified-corrections-review.md"),renderVerifiedCorrections(corrections)+featuredCoverage.recheckReview(featureUpdates));
  console.log("FEATURED FRESHNESS: "+featureUpdates.proposals.length+" exact source rechecks prepared; "+featureUpdates.heldBatch+" deferred by bounded batch. Review-only.");
- console.log("VERIFIED CORRECTIONS: "+corrections.proposals.length+" source-confirmed edits prepared; "+
+ console.log("VERIFIED CORRECTIONS: "+corrections.proposals.length+" source-confirmed clock edits and "+corrections.details.length+" same-clock detail edits prepared; "+
   corrections.heldBatch+" held as source drift. No historical data auto-published.");
  // Compare the source's valid future candidates to the *approved* dataset;
  // never count newly proposed bills as published coverage.
@@ -1016,7 +1016,7 @@ async function run(opts={}){
   (billing.edits.length?"\n## Original Dante's billing updates for review\n\n"+billing.edits.map(e=>"- "+e.title.replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n":"")+
   "\n## Original Turn OpenDate billing updates for review\n\n"+turnUpdates.edits.length+" prepared corrections; "+turnUpdates.heldBatch+" held as bulk drift. Same provider ID, room, date and clock required; curated/ambiguous changes stay held.\n"+turnUpdates.edits.map(e=>"- "+(e.previousTitle+" → "+e.title).replace(/[\r\n|]/g," ")+" — "+e.url).join("\n")+"\n");
  const reviewResult={...result,errors,sourceRuns,changes,triage,corrections,billingEdits:billing.edits,turnBillingEdits:turnUpdates.edits,featuredRechecks:featureUpdates.proposals,treetixReview,independentMusicReview,artistPilot};
- if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length&&!billing.edits.length&&!turnUpdates.edits.length&&!featureUpdates.proposals.length)return reviewResult;
+ if(!result.accepted.length&&!karaoke.changed.length&&!corrections.proposals.length&&!corrections.details.length&&!billing.edits.length&&!turnUpdates.edits.length&&!featureUpdates.proposals.length)return reviewResult;
  const newEvents=[...featureUpdates.events,...result.accepted].sort((a,b)=>a.startsAt.localeCompare(b.startsAt)||a.title.localeCompare(b.title));
  const batch="auto-discovery-"+localDay(now)+"-"+(process.env.GITHUB_RUN_NUMBER||"local"),prev=[...(parsed.meta.previousBatches||[])];
  if(parsed.meta.batchId!==batch)prev.push({batchId:parsed.meta.batchId,addedOccurrences:parsed.meta.addedOccurrences});

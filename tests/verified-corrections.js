@@ -62,3 +62,19 @@ assert.equal(proposeCorrections(collision,mass,{today:now}).heldBatch,9);
 assert.equal(proposeCorrections(collision,mass,{today:now}).proposals.length,0,"Bulk source drift held rather than rewriting all records");
 assert.throws(()=>proposeCorrections([],[],{}),/current Pacific date/);
 console.log("PASS — evidence-backed official showtime correction proposals hold ambiguity, dates, cancellations, identity mismatches, bulk drift and unsupported metadata");
+// Current Mississippi parser emits a genuinely labeled SHOW time, rather
+// than the legacy listed-clock representation. Same clock is enrichment,
+// while actual clock changes retain the original drift cap and review lane.
+const same={event:{...old,startTimeKind:'show',doorsAt:'2026-11-21T19:00:00-08:00',age:'21+',sourceBilling:'Verified Support'}};
+const enriched=proposeCorrections([old],[same],{today:now});
+assert.equal(enriched.proposals.length,0);assert.equal(enriched.details.length,1);
+assert.equal(enriched.events[0].startTimeKind,'show');assert.equal(enriched.events[0].doorsAt,same.event.doorsAt);assert.equal(enriched.events[0].age,'21+');assert.equal(enriched.events[0].sourceBilling,'Verified Support');assert.equal(enriched.events[0].sourceCheckedAt,old.sourceCheckedAt);assert.deepEqual(enriched.events[0].musicStyles,old.musicStyles);assert.equal(proposeCorrections(enriched.events,[same],{today:now}).details.length,0,'Replay idempotent');
+assert.equal(proposeCorrections([old],[{event:{...same.event,doorsAt:'2026-11-21T21:00:00-08:00'}}],{today:now}).details.length,0,'Doors after show held');
+assert.equal(proposeCorrections([{...old,age:'All ages'}],[same],{today:now}).details.length,0,'Conflicting editorial age held');
+assert.equal(proposeCorrections([{...old,sourceBilling:'Original Support'}],[same],{today:now}).details.length,0,'Do not replace existing support lineup');
+assert.equal(proposeCorrections([{...old,statusReview:'Possible cancellation'}],[same],{today:now}).details.length,0);
+assert.equal(proposeCorrections([old],[{event:{...same.event,sourceCheckedAt:'2026-11-05'}}],{today:now}).details.length,0,'Stale observations cannot enrich');
+assert.equal(proposeCorrections([old],[{event:{...same.event,startsAt:'2026-11-21T19:30:00-08:00'}}],{today:now}).proposals.length,1,'Explicit show representation is accepted by existing review correction guard');
+const off=sources.find(s=>s.id==='the-off-beat');const offOld=make(off,'off','The Off Beat','https://calendar.friendsofnoise.org/shows/correct-bill-november-21-2026-123456','2026-11-21T20:00:00-08:00');const offNew={event:{...offOld,startTimeKind:'show',doorsAt:'2026-11-21T19:00:00-08:00',age:'All ages'}};
+assert.equal(proposeCorrections([offOld],[offNew],{today:now}).details.length,1);
+assert.equal(proposeCorrections([offOld],[{event:{...offNew.event,startsAt:'2026-11-21T19:30:00-08:00'}}],{today:now}).proposals.length,0,'Off Beat clock changes still require separate research');
