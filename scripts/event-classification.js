@@ -73,6 +73,12 @@ function classifyEvent(item){
  const type=item.sourceEventType;
  if(type==="ComedyEvent")return {category:"Performance",musicStyles:[],evidence:"Source event type: ComedyEvent"};
  for(const [category,regex] of Object.entries(EVENT_TYPES)){
+  // A named performing band can include "Happy Hour Band" in its
+  // actual original bill. Do not treat that exact program as drink specials.
+  if(category==="Other"&&item.sourceId==="starday-tavern"&&/\bhappy hour band$/i.test(title)&&
+      /(?:&|\band\b|\bwith\b)\s+(?:the\s+)?[^\n]{0,100}happy hour band$/i.test(title)&&
+      !/\b(?:trivia|quiz|bingo|tournament|game night)\b/i.test(words))
+   return {category:"Music",musicStyles:[],evidence:"Original venue title names a performing Happy Hour Band"};
   if(regex.test(words))return {category,musicStyles:[],evidence:"Event-specific source wording"};
  }
  const program=verifiedPrograms.forEvent(item);
