@@ -380,7 +380,7 @@ window.SHOWS_DATASET = {
   ],
   "newLiveBills": 3,
   "newDjNights": 1,
-  "musicOccurrences": 819
+  "musicOccurrences": 822
 };
 window.SHOWS_EVENTS = [
   {
@@ -69838,36 +69838,43 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-roseland-2026-12-30-e9b883896dc5",
     "title": "High On Fire",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With ZEKE",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Artist-evidenced Metal",
+      "Artist-evidenced Punk",
+      "Artist-evidenced Hardcore",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Metal",
+      "Punk",
+      "Hardcore"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
     "startsAt": "2026-12-30T19:50:00-08:00",
     "endsAt": null,
     "venue": "Roseland Theater",
     "neighborhood": "Not confirmed",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Roseland Theater dated event page; verify the time, format and status before approval",
+    "age": "All ages floor · 21+ reserved balcony",
+    "description": "Original dated Roseland Theater event confirms the live show, separate doors and performance time. With ZEKE.",
     "source": "Roseland Theater",
     "url": "https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original dated Roseland event recheck; published doors and show clocks, exact room and bill. Genre evidence from reviewed artist/label identity.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Roseland Theater",
         "url": "https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -69882,7 +69889,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "roseland",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2026-12-30T19:00:00-08:00"
   },
   {
     "id": "auto-jack-london-revue-2026-12-30-420fbf09fbce",
@@ -80102,38 +80110,48 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-roseland-2027-01-16-cc924c660bea",
-    "title": "Elvin Bishop’s Raisin’ Hell Revue",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "title": "Elvin Bishop & The Hell Raisin’ Revue",
+    "subtitle": "Blues show",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Artist-evidenced Blues",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-16T19:30:00-08:00",
     "endsAt": null,
     "venue": "Roseland Theater",
     "neighborhood": "Not confirmed",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Roseland Theater dated event page; verify the time, format and status before approval",
+    "age": "21+",
+    "description": "Original dated Roseland Theater event confirms the live show, separate doors and performance time.",
     "source": "Roseland Theater",
     "url": "https://roselandpdx.com/event/elvin-bishops-raisin-hell-review/roseland-theater/portland-oregon/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-03",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original dated Roseland event recheck; published doors and show clocks, exact room and bill. Genre evidence from reviewed artist/label identity.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Roseland Theater",
         "url": "https://roselandpdx.com/event/elvin-bishops-raisin-hell-review/roseland-theater/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-11-03",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "Mammoth NW",
+        "url": "https://mammothnw.com/event/elvin-bishop-the-hell-raisin-revue/roseland-theater/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -80148,7 +80166,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "roseland",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2027-01-16T18:30:00-08:00",
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "56351388"
   },
   {
     "id": "auto-aladdin-theater-2027-01-16-f21ec54f7e3a",
@@ -112805,37 +112826,51 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-roseland-2027-04-19-3293915cacd4",
     "title": "Power Trip",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With Nails, 200 Stab Wounds, & Steel Bearing Hand",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Artist-evidenced Metal",
+      "Artist-evidenced Hardcore",
+      "Artist-evidenced Punk",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Metal",
+      "Hardcore",
+      "Punk"
+    ],
+    "eventFormat": "live",
     "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-04-19T19:00:00-07:00",
     "endsAt": null,
     "venue": "Roseland Theater",
     "neighborhood": "Not confirmed",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Roseland Theater dated event page; verify the time, format and status before approval",
+    "age": "All ages floor · 21+ reserved balcony",
+    "description": "Original dated Roseland Theater event confirms the live show, separate doors and performance time. With Nails, 200 Stab Wounds, & Steel Bearing Hand.",
     "source": "Roseland Theater",
     "url": "https://roselandpdx.com/event/power-trip/roseland-theater/portland-oregon/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original dated Roseland event recheck; published doors and show clocks, exact room and bill. Genre evidence from reviewed artist/label identity.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Roseland Theater",
         "url": "https://roselandpdx.com/event/power-trip/roseland-theater/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "Roseland Theater — duplicate original listing",
+        "url": "https://roselandpdx.com/event/power-trip-2/roseland-theater/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -112850,7 +112885,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "roseland",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2027-04-19T18:00:00-07:00",
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "88781676"
   },
   {
     "id": "auto-showdown-2027-04-19-701b7e6500d3",

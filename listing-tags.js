@@ -3074,6 +3074,19 @@
   }
 };
   const artists = {
+  "elvin-bishop": {
+    "name": "Elvin Bishop",
+    "styles": ["Blues"],
+    "url": "https://www.alligator.com/artists/Elvin-Bishop/",
+    "basis": "Artist's label identifies his blues career; dated Roseland and Mammoth listings confirm this bandleader and the same authorized Etix ID."
+  },
+  "power-trip-dallas": {
+    "name": "Power Trip",
+    "styles": ["Metal", "Hardcore", "Punk"],
+    "url": "https://southernlord.com/band/power-trip/",
+    "basis": "The band's label describes Dallas metal, hardcore and punk; exact April 19 Roseland event names this act and its supporting bill."
+  },
+
   "jack-white-detroit": {
     "name": "Jack White",
     "styles": [
@@ -4437,7 +4450,26 @@
     "identityUrls": [
       "https://highonfire.bandcamp.com/album/cometh-the-storm",
       "https://highonfire.bandcamp.com/"
-    ]
+    ],
+    "sceneProfile": {
+      "formedIn": "Oakland, California",
+      "originEvidenceUrl": "https://www.highonfire.com/pressrelease.html",
+      "portlandRelationship": "documented-member-connection",
+      "relationshipBasis": "Frontman Matt Pike discussed relocating from the Bay Area to Portland in a 2018 Revolver interview. This establishes a historical Portland scene connection, not a current band-wide place of residence.",
+      "relationshipEvidenceUrl": "https://www.revolvermag.com/music/high-fire-psychedelic-visions-and-esoteric-wisdom-matt-pike/",
+      "checkedAt": "2026-12-21"
+    },
+    "featuredPriority": {
+      "level": "standing",
+      "approvedAt": "2026-12-21",
+      "basis": "Owner explicitly approved standing priority for verified future Portland appearances, not only the December 30 show."
+    }
+  },
+  "zeke-seattle": {
+    "name": "ZEKE",
+    "styles": ["Punk", "Hardcore"],
+    "url": "https://houndgawd.com/pages/zeke",
+    "basis": "The band's label identifies the Seattle hardcore punk and speedrock act; the original December 30 Roseland bill explicitly names ZEKE as support."
   },
   "tesseract": {
     "name": "TesseracT",
@@ -4857,6 +4889,22 @@
   }
 };
   const artistBills = {
+  "auto-roseland-2027-01-16-cc924c660bea": {
+    "title": "Elvin Bishop & The Hell Raisin’ Revue",
+    "venue": "Roseland Theater",
+    "date": "2027-01-16",
+    "url": "https://roselandpdx.com/event/elvin-bishops-raisin-hell-review/roseland-theater/portland-oregon/",
+    "artists": ["elvin-bishop"],
+    "remaining": ["Individual ensemble musicians not published"]
+  },
+  "auto-roseland-2027-04-19-3293915cacd4": {
+    "title": "Power Trip",
+    "venue": "Roseland Theater",
+    "date": "2027-04-19",
+    "url": "https://roselandpdx.com/event/power-trip/roseland-theater/portland-oregon/",
+    "artists": ["power-trip-dallas"],
+    "remaining": ["Nails", "200 Stab Wounds", "Steel Bearing Hand"]
+  },
   "auto-stumptown-music-hall-2027-04-27-9c5fea17764a": {
     "title": "Jack White",
     "venue": "Stumptown Music Hall",
@@ -6516,11 +6564,10 @@
     "date": "2026-12-30",
     "url": "https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
     "artists": [
-      "high-on-fire"
+      "high-on-fire",
+      "zeke-seattle"
     ],
-    "remaining": [
-      "Full supporting lineup not verified"
-    ]
+    "remaining": []
   },
   "auto-roseland-2027-01-26-b6554e94fbdd": {
     "title": "TesseracT",
@@ -8141,6 +8188,32 @@
     }
     return [...result.values()];
   }
+  // Local-scene knowledge is factual evidence; standing priority is a separate,
+  // explicitly owner-approved editorial decision. Neither uses popularity metrics.
+  const standingArtists = Object.entries(artists).filter(([,a]) =>
+    a.featuredPriority?.level === "standing" && a.featuredPriority.approvedAt && a.featuredPriority.basis);
+  function priorityArtistMatches(e) {
+    if (!(e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) return [];
+    const bill = reviewedArtistBill(e), audit = reviewedListeningBill(e), review = bills[e.id];
+    const sourceNames = [...(e.sourcePerformers || []), ...(e.performerTags || []), ...(e.performerLinks || [])].map(p => identityName(p?.name));
+    // Avoid rebuilding the full identity inventory for events that cannot have
+    // a priority artist binding. The hint is never sufficient to award priority.
+    const possible = standingArtists.some(([id,a]) =>
+      bill?.artists.includes(id) || audit?.acts.some(p=>p.artistId===id) ||
+      review?.listeningArtists?.some(p=>p.artistId===id) || sourceNames.includes(identityName(a.name)));
+    if (!possible) return [];
+    const ids = new Set(reviewedArtistIdentities(e).map(a=>a.artistId));
+    return standingArtists.filter(([id])=>ids.has(id)).map(([artistId,a])=>({artistId,name:a.name,sceneProfile:a.sceneProfile,priority:a.featuredPriority}));
+  }
+  function priorityArtistLeads(e) {
+    const matched = new Set(priorityArtistMatches(e).map(a=>a.artistId));
+    // Name occurrences can surface a review lead, not an artist assignment.
+    const words = value => identityName(value).replace(/[^\p{L}\p{N}]+/gu," ").trim();
+    const title = " "+words(e.title)+" ";
+    const names = [...(e.sourcePerformers||[]),...(e.performerTags||[]),...(e.performerLinks||[])].map(a=>words(a?.name));
+    return standingArtists.filter(([id,a])=>!matched.has(id) &&
+      (title.includes(" "+words(a.name)+" ") || names.includes(words(a.name)))).map(([artistId,a])=>({artistId,name:a.name}));
+  }
   function artistReview(e) {
     const binding = reviewedArtistBill(e);
     if (!binding) return e.category === "Music" ? sourceArtistReview(e.sourcePerformers) : null;
@@ -8210,7 +8283,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill};
+  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, priorityArtistMatches, priorityArtistLeads};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();
