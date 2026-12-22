@@ -27,12 +27,16 @@ function image(imageUrl,showId,source){
   return {url:u.href,sourceUrl:source,origin:"official-event-page",credit:"The 1905 original ticket listing",usageApproved:null};
  }catch(_){return null}
 }
+function pinia(html){
+ if(typeof html!=="string"||html.length>1600000)throw Error("Original ticket page exceeds size bounds");
+ const m=[...html.matchAll(/<script\b[^>]*>\s*window\.__pinia\s*=\s*(\{[\s\S]*?\});\s*<\/script>/gi)];
+ if(m.length!==1)throw Error("Original public SSR state missing or ambiguous");
+ return JSON.parse(m[0][1]);
+}
 function stateOf(html){
  if(typeof html!=="string"||html.length>1600000||!/<title>Shows\s+-\s+The 1905<\/title>/i.test(html))
   throw Error("The 1905 original ticket page changed or exceeds size bounds");
- const m=[...html.matchAll(/<script\b[^>]*>\s*window\.__pinia\s*=\s*(\{[\s\S]*?\});\s*<\/script>/gi)];
- if(m.length!==1)throw Error("Original public SSR state missing or ambiguous");
- const state=JSON.parse(m[0][1]),pp=state.performancePaginate;
+ const state=pinia(html),pp=state.performancePaginate;
  if(!pp||pp.ssrPrefetchDone!==true||!Array.isArray(pp.performances)||pp.performances.length<1||pp.performances.length>80||typeof pp.hasMore!=="boolean")
   throw Error("The 1905 public event batch unavailable or unexpected");
  return {performances:pp.performances,hasMore:pp.hasMore};
@@ -93,9 +97,12 @@ function row(p,permittedLinks,today){
   ...(art?{artwork:art}:{})
  };
 }
+function publicLinks(html){
+ return new Set([...html.matchAll(/<a\b[^>]*href=["'](\/shows\/[1-9]\d{2,8}\/20\d\d-\d\d-\d\d)["'][^>]*>/gi)].map(x=>x[1]));
+}
 function parse(html,opts={}){
  const {performances,hasMore}=stateOf(html);
- const links=new Set([...html.matchAll(/<a\b[^>]*href=["'](\/shows\/[1-9]\d{2,8}\/20\d\d-\d\d-\d\d)["'][^>]*>/gi)].map(x=>x[1]));
+ const links=publicLinks(html);
  if(!links.size)throw Error("Original venue show permalinks not found");
  const records=[],seen=new Set(),today=pacificDay(opts.now||new Date());
  for(const item of performances){
@@ -113,6 +120,23 @@ function parse(html,opts={}){
 
  return {records,partial:hasMore};
 }
+// Only follow actual public event links from the venue home page. Detail
+// pages use a different rendered state than the paginated home roster.
+function parseDetail(html,path,today){
+ const url=showUrl(path);
+ if(!url||new URL(url).pathname!==path||!/<title>[^<]+ - The 1905<\/title>/i.test(html))throw Error("Unexpected original event detail page");
+ const {setting,performancePaginate:pp}=pinia(html);
+ const [, , showId,date]=path.split("/");
+ if(setting?.ssrCanonicalPath!==path||setting.venue_name!=="The 1905"||setting.timezone!=="US/Pacific"||
+   !Array.isArray(pp?.detailPerformances)||!pp.detailPerformances.length||pp.detailPerformances.length>20)
+  throw Error("Original event detail venue, path or public performance state not verified");
+ const seen=new Set(),records=[];
+ for(const p of pp.detailPerformances){
+  if(String(p.show_id)!==showId||p.date!==date||seen.has(p.id))throw Error("Original event detail performance identity disagrees");
+  seen.add(p.id); records.push(row(p,new Set([path]),today));
+ }
+ return records;
+}
 async function fetchEvents(src,request=fetch,opts={}){
  if(src?.id!=="the-1905"||src.adapter!=="turntable-1905-ssr"||src.baseUrl!==BASE||src.url!==BASE+"/")
   throw Error("Unexpected The 1905 source configuration");
@@ -120,7 +144,28 @@ async function fetchEvents(src,request=fetch,opts={}){
   redirect:"error",signal:AbortSignal.timeout(17000)});
  if(!res.ok||!res.headers.get("content-type")?.includes("text/html"))throw Error("Original The 1905 ticket source returned HTTP "+res.status);
  const html=await res.text(),out=parse(html,opts);
- if(out.partial)console.warn("THE 1905 source is paginated: only verified first SSR batch checked; NOT complete calendar coverage");
+ const today=pacificDay(opts.now||new Date());
+ const represented=new Set(out.records.filter(r=>r.startDate||r.skip&&r.date).map(r=>new URL(r.fullUrl||r.url).pathname));
+ const missing=[...publicLinks(html)].filter(path=>path.split("/").pop()>=today&&!represented.has(path));
+ let blocked=false;
+ for(const path of missing.slice(0,12)){
+  const url=showUrl(path),date=path.split("/").pop();
+  const hold=reason=>out.records.push({hold:reason,url,date,venue:"The 1905"});
+  if(blocked){hold("Public event detail not requested after source access restriction");continue;}
+  try{
+   const r=await request(url,{headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"},
+    redirect:"error",signal:AbortSignal.timeout(17000)});
+   if(!r.ok||!r.headers.get("content-type")?.includes("text/html")){
+    if([401,403,429].includes(r.status))blocked=true;
+    hold("Original public event detail returned HTTP "+r.status);continue;
+   }
+   const rows=parseDetail(await r.text(),path,today);
+   const known=new Set(out.records.filter(x=>x.startDate||x.skip).map(x=>x.sourcePerformanceId));
+   out.records.push(...rows.filter(x=>!x.sourcePerformanceId||!known.has(x.sourcePerformanceId)));
+  }catch(e){hold("Original public event detail could not be verified: "+e.message);}
+ }
+ for(const path of missing.slice(12))out.records.push({hold:"Original public event detail exceeds bounded 12-page review",url:showUrl(path),date:path.split("/").pop(),venue:"The 1905"});
+ if(out.partial||missing.length>12||blocked)console.warn("THE 1905 source is partial: public home batch and bounded linked details checked; NOT complete calendar coverage");
  return out.records;
 }
-module.exports={BASE,clean,showUrl,image,stateOf,row,pacificDay,parse,fetchEvents};
+module.exports={BASE,clean,showUrl,image,stateOf,row,pacificDay,publicLinks,parse,parseDetail,fetchEvents};
