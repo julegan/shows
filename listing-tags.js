@@ -2,6 +2,118 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-the-six-2027-01-08-0cfc3a78f2d4": {
+    "title": "ASILO: Portland Goth Club",
+    "venue": "The Six (Midnight PDX Bar)",
+    "date": "2027-01-08",
+    "eventUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM",
+      "Post-punk"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+    "basis": "Exact January 8 venue page lists darkwave, goth, industrial, EBM, post-punk and deathrock, DJ Final Girl with resident DJs Lissex and Dead Steady. Original dated card identifies this event image.",
+    "checkedAt": "2026-12-21"
+  },
+  "auto-turn-turn-turn-2026-12-21-e98141c7f8c3": {
+    "title": "The Windshields (Wipers) w/ Karaoke After",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-21",
+    "eventUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
+    "styles": [],
+    "types": [
+      "Live music",
+      "Tributes",
+      "Karaoke"
+    ],
+    "url": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
+    "basis": "Previous dated original OpenDate review established live Wipers tribute followed by karaoke; do not relabel the complete mixed bill as karaoke only.",
+    "checkedAt": "2026-12-20"
+  },
+  "auto-atlantis-lounge-2026-12-26-f648d1b8cf42": {
+    "title": "Interro",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-26",
+    "eventUrl": "https://mississippipizza.com/event/interro/",
+    "styles": [
+      "Indie & alternative",
+      "Punk",
+      "Jazz",
+      "Funk & disco"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/interro/",
+    "basis": "Original December 26 Atlantis Lounge page describes the Portland alternative rock band and punk, jazz and funk influences and identifies the stage performance.",
+    "checkedAt": "2026-12-21"
+  },
+  "review-goodfoot-2026-12-22-7881fe1030f8": {
+    "title": "Farnell Newton & The Othership Connection",
+    "venue": "The Goodfoot",
+    "date": "2026-12-22",
+    "eventUrl": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+    "styles": [
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "types": [
+      "Live music",
+      "Tributes"
+    ],
+    "url": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+    "basis": "Original December 22 venue page confirms the horn-driven Parliament/Funkadelic homage.",
+    "checkedAt": "2026-12-21"
+  },
+  "review-goodfoot-2026-12-21-d1cf98bc84a6": {
+    "title": "Laugh Basement Stand-up Comedy Showcase with DJ Bholt",
+    "venue": "The Goodfoot",
+    "date": "2026-12-21",
+    "eventUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+    "styles": [],
+    "types": [
+      "Comedy",
+      "DJ sets"
+    ],
+    "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+    "basis": "Original December 21 venue page explicitly names DJ Bholt as co-host of the stand-up showcase.",
+    "checkedAt": "2026-12-21"
+  },
+  "auto-the-1905-2026-12-21-3b6a9219980a": {
+    "title": "Tony Glausi Quartet — 6:30 PM show",
+    "venue": "The 1905",
+    "date": "2026-12-21",
+    "eventUrl": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "basis": "Original December 21 ticket lists the quartet and trumpet, piano, bass and drums, swing and avant-garde program; representative Jazz release and reviewed musician identity.",
+    "checkedAt": "2026-12-21"
+  },
+  "auto-the-1905-2026-12-21-0d582f536500": {
+    "title": "Tony Glausi Quartet — 8:30 PM show",
+    "venue": "The 1905",
+    "date": "2026-12-21",
+    "eventUrl": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "basis": "Original December 21 ticket lists the quartet and trumpet, piano, bass and drums, swing and avant-garde program; representative Jazz release and reviewed musician identity.",
+    "checkedAt": "2026-12-21"
+  },
   "auto-coffin-club-2026-12-26-46293df65c93": {
     "title": "DEADWAVE",
     "venue": "The Coffin Club",
@@ -2736,6 +2848,33 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "farnell-newton-pdx": {
+    "name": "Farnell Newton",
+    "styles": [
+      "Jazz"
+    ],
+    "url": "https://farnellnewton.bandcamp.com/album/feel-the-love",
+    "checkedAt": "2026-12-21",
+    "basis": "Posi-Tone label identifies Portland trumpeter and publishes Feel The Love Bandcamp iframe with album ID 1250316727 and matching direct release; exact Goodfoot bill identifies him as bandleader.",
+    "evidenceUrl": "https://www.posi-tone.com/albums/feel-the-love",
+    "identityUrls": [
+      "https://farnellnewton.bandcamp.com/"
+    ]
+  },
+  "othership-connection-pdx": {
+    "name": "The Othership Connection",
+    "styles": [
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "url": "https://othershipfunk.bandcamp.com/track/d-d-molitor-live-at-the-goodfoot",
+    "checkedAt": "2026-12-21",
+    "basis": "Artist-owned Portland ensemble catalog names trumpeter Farnell Newton as leader; release was recorded at the same venue. No independently published player ID verified.",
+    "evidenceUrl": "https://othershipfunk.bandcamp.com/",
+    "identityUrls": [
+      "https://othershipfunk.bandcamp.com/"
+    ]
+  },
   "dan-duval-pdx": {
     "name": "Dan Duval",
     "styles": ["Jazz"],
@@ -2935,6 +3074,19 @@
   }
 };
   const artists = {
+  "elvin-bishop": {
+    "name": "Elvin Bishop",
+    "styles": ["Blues"],
+    "url": "https://www.alligator.com/artists/Elvin-Bishop/",
+    "basis": "Artist's label identifies his blues career; dated Roseland and Mammoth listings confirm this bandleader and the same authorized Etix ID."
+  },
+  "power-trip-dallas": {
+    "name": "Power Trip",
+    "styles": ["Metal", "Hardcore", "Punk"],
+    "url": "https://southernlord.com/band/power-trip/",
+    "basis": "The band's label describes Dallas metal, hardcore and punk; exact April 19 Roseland event names this act and its supporting bill."
+  },
+
   "jack-white-detroit": {
     "name": "Jack White",
     "styles": [
@@ -4298,7 +4450,26 @@
     "identityUrls": [
       "https://highonfire.bandcamp.com/album/cometh-the-storm",
       "https://highonfire.bandcamp.com/"
-    ]
+    ],
+    "sceneProfile": {
+      "formedIn": "Oakland, California",
+      "originEvidenceUrl": "https://www.highonfire.com/pressrelease.html",
+      "portlandRelationship": "documented-member-connection",
+      "relationshipBasis": "Frontman Matt Pike discussed relocating from the Bay Area to Portland in a 2018 Revolver interview. This establishes a historical Portland scene connection, not a current band-wide place of residence.",
+      "relationshipEvidenceUrl": "https://www.revolvermag.com/music/high-fire-psychedelic-visions-and-esoteric-wisdom-matt-pike/",
+      "checkedAt": "2026-12-21"
+    },
+    "featuredPriority": {
+      "level": "standing",
+      "approvedAt": "2026-12-21",
+      "basis": "Owner explicitly approved standing priority for verified future Portland appearances, not only the December 30 show."
+    }
+  },
+  "zeke-seattle": {
+    "name": "ZEKE",
+    "styles": ["Punk", "Hardcore"],
+    "url": "https://houndgawd.com/pages/zeke",
+    "basis": "The band's label identifies the Seattle hardcore punk and speedrock act; the original December 30 Roseland bill explicitly names ZEKE as support."
   },
   "tesseract": {
     "name": "TesseracT",
@@ -4718,6 +4889,22 @@
   }
 };
   const artistBills = {
+  "auto-roseland-2027-01-16-cc924c660bea": {
+    "title": "Elvin Bishop & The Hell Raisin’ Revue",
+    "venue": "Roseland Theater",
+    "date": "2027-01-16",
+    "url": "https://roselandpdx.com/event/elvin-bishops-raisin-hell-review/roseland-theater/portland-oregon/",
+    "artists": ["elvin-bishop"],
+    "remaining": ["Individual ensemble musicians not published"]
+  },
+  "auto-roseland-2027-04-19-3293915cacd4": {
+    "title": "Power Trip",
+    "venue": "Roseland Theater",
+    "date": "2027-04-19",
+    "url": "https://roselandpdx.com/event/power-trip/roseland-theater/portland-oregon/",
+    "artists": ["power-trip-dallas"],
+    "remaining": ["Nails", "200 Stab Wounds", "Steel Bearing Hand"]
+  },
   "auto-stumptown-music-hall-2027-04-27-9c5fea17764a": {
     "title": "Jack White",
     "venue": "Stumptown Music Hall",
@@ -6377,11 +6564,10 @@
     "date": "2026-12-30",
     "url": "https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
     "artists": [
-      "high-on-fire"
+      "high-on-fire",
+      "zeke-seattle"
     ],
-    "remaining": [
-      "Full supporting lineup not verified"
-    ]
+    "remaining": []
   },
   "auto-roseland-2027-01-26-b6554e94fbdd": {
     "title": "TesseracT",
@@ -6706,6 +6892,78 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-six-2026-12-22-8c6a558a068c",
+        "title": "Dark Karaoke",
+        "venue": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Original dated page explicitly describes karaoke open to participants; no named KJ, host or performer is published. Calendar end says 11:55 PM, description says midnight; end remains unknown.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-goodfoot-2026-12-22-7881fe1030f8",
+        "title": "Farnell Newton & The Othership Connection",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Dated official event page names Farnell Newton and The Othership Connection; other musicians mentioned are prior collaborators, not tonight’s lineup. Current ensemble members are not named; direct original request HTTP 403, indexed venue page and roster independently retrieved. Label publishes the exact Farnell album player; ensemble release verified separately without published player ID.",
+    "acts": [
+      {
+        "name": "Farnell Newton",
+        "artistId": "farnell-newton-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://www.posi-tone.com/albums/feel-the-love"
+      },
+      {
+        "name": "The Othership Connection",
+        "artistId": "othership-connection-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://othershipfunk.bandcamp.com/track/d-d-molitor-live-at-the-goodfoot",
+        "note": "Artist-owned release and profile explicitly identify Portland band led by Farnell Newton. No independently published numeric player ID verified."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-goodfoot-2026-12-21-d1cf98bc84a6",
+        "title": "Laugh Basement Stand-up Comedy Showcase with DJ Bholt",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Dated official page names DJ Bholt as music co-host; other named people are billed comedians, not musical performers. No additional music lineup published. Direct source HTTP 403; dated indexed original event and roster agree.",
+    "acts": [
+      {
+        "name": "DJ Bholt",
+        "status": "searched-unverified",
+        "researchUrl": "https://letshopscotch.com/events/adult-night-halloween-2026",
+        "note": "Portland DJ identity corroborated by original Hopscotch event. Exact-name Bandcamp searches did not identify a matching release; no absence claim."
+      }
+    ]
+  },
   {
     "occurrences": [
       {
@@ -7930,6 +8188,32 @@
     }
     return [...result.values()];
   }
+  // Local-scene knowledge is factual evidence; standing priority is a separate,
+  // explicitly owner-approved editorial decision. Neither uses popularity metrics.
+  const standingArtists = Object.entries(artists).filter(([,a]) =>
+    a.featuredPriority?.level === "standing" && a.featuredPriority.approvedAt && a.featuredPriority.basis);
+  function priorityArtistMatches(e) {
+    if (!(e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) return [];
+    const bill = reviewedArtistBill(e), audit = reviewedListeningBill(e), review = bills[e.id];
+    const sourceNames = [...(e.sourcePerformers || []), ...(e.performerTags || []), ...(e.performerLinks || [])].map(p => identityName(p?.name));
+    // Avoid rebuilding the full identity inventory for events that cannot have
+    // a priority artist binding. The hint is never sufficient to award priority.
+    const possible = standingArtists.some(([id,a]) =>
+      bill?.artists.includes(id) || audit?.acts.some(p=>p.artistId===id) ||
+      review?.listeningArtists?.some(p=>p.artistId===id) || sourceNames.includes(identityName(a.name)));
+    if (!possible) return [];
+    const ids = new Set(reviewedArtistIdentities(e).map(a=>a.artistId));
+    return standingArtists.filter(([id])=>ids.has(id)).map(([artistId,a])=>({artistId,name:a.name,sceneProfile:a.sceneProfile,priority:a.featuredPriority}));
+  }
+  function priorityArtistLeads(e) {
+    const matched = new Set(priorityArtistMatches(e).map(a=>a.artistId));
+    // Name occurrences can surface a review lead, not an artist assignment.
+    const words = value => identityName(value).replace(/[^\p{L}\p{N}]+/gu," ").trim();
+    const title = " "+words(e.title)+" ";
+    const names = [...(e.sourcePerformers||[]),...(e.performerTags||[]),...(e.performerLinks||[])].map(a=>words(a?.name));
+    return standingArtists.filter(([id,a])=>!matched.has(id) &&
+      (title.includes(" "+words(a.name)+" ") || names.includes(words(a.name)))).map(([artistId,a])=>({artistId,name:a.name}));
+  }
   function artistReview(e) {
     const binding = reviewedArtistBill(e);
     if (!binding) return e.category === "Music" ? sourceArtistReview(e.sourcePerformers) : null;
@@ -7999,7 +8283,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill};
+  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, priorityArtistMatches, priorityArtistLeads};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();

@@ -84,7 +84,9 @@
       types.some(t=>t==="DJ sets"||t==="Dance parties") && !types.includes("Karaoke") &&
       styles.some(t=>core.test(t)) && styles.every(t=>core.test(t)||adjacent.test(t)));
   }
-  const featureOverride=e=>featuredRank.has(e.id);
+  const explicitEventOverride=e=>featuredRank.has(e.id);
+  const priorityArtists=e=>listingTags.priorityArtistMatches(e);
+  const featureOverride=e=>explicitEventOverride(e)||priorityArtists(e).length>0;
   const billKey=e=>String(e.title||"").toLowerCase().replace(/\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:am|pm)\s*show\s*$/i,"").trim();
   const hash=s=>{let n=2166136261;for(const c of s)n=Math.imul(n^c.charCodeAt(0),16777619);return n>>>0;};
   function featuredFailures(e,now=new Date()) {
@@ -128,7 +130,10 @@
       }
     }
     // Explicit owner ordering wins, but never bypasses the evidence gates.
-    add(candidates.filter(featureOverride).sort((a,b)=>overrideRank(a.id)-overrideRank(b.id)),false);
+    add(candidates.filter(explicitEventOverride).sort((a,b)=>overrideRank(a.id)-overrideRank(b.id)),false);
+    // A verified named priority artist is a standing owner override, not an
+    // inferred local act. Exact occurrence overrides remain most specific.
+    add(candidates.filter(e=>!explicitEventOverride(e)&&priorityArtists(e).length),true);
     // Exhaust the stronger genre tier before broadening or favoring variety.
     for(const t of [0,1])add(candidates.filter(e=>tier(e)===t&&!featureOverride(e)));
     // A broad verified show is a review option, not an automatic filler.
@@ -139,6 +144,14 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "farnell-newton-pdx": {
+    "name": "Farnell Newton",
+    "release": "Feel The Love",
+    "albumId": "1250316727",
+    "checkedAt": "2026-12-21",
+    "url": "https://farnellnewton.bandcamp.com/album/feel-the-love",
+    "evidenceUrl": "https://www.posi-tone.com/albums/feel-the-love"
+  },
   "dan-duval-pdx": {
     "name": "Dan Duval",
     "release": "Dub Orquestra: Jazz Edition",
@@ -917,7 +930,7 @@
     if (id === sagal && sagalDestination(records)) return sagalDestination(records).id;
     return id === formerFrost && records.some(e => e.id === frost) ? frost : id;
   }
-  const program = {prepare, resolveId, selectFeatured, featuredFailures, featureTier:tier, featureVenue, featureOverride, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
+  const program = {prepare, resolveId, selectFeatured, featuredFailures, featureTier:tier, featureVenue, featureOverride, priorityArtists, weekBounds, venues, listeningEvidence, playerType, isMusicEvent, listingDestination};
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();

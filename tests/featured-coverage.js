@@ -86,3 +86,43 @@ assert.equal(broadReport.blockers.length,0);
 assert.equal(broadReport.editorialOptions.length,1);
 assert.equal(broadReport.editorialOptions[0].editorialTier,"broader");
 console.log("PASS — shared feature selection gates, next-Monday preflight, expiry risks, original-source freshness and ambiguity guards");
+
+// Owner-approved priority is reusable by verified artist identity, not by
+// title/name resemblance, popularity, venue, or raw injected priority flags.
+const tags=require("../listing-tags"),fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+const records=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+const high=records.find(e=>e.id==="auto-roseland-2026-12-30-e9b883896dc5");
+const week=new Date("2026-12-28T15:00:00Z"),preparedHigh=program.prepare([high])[0];
+assert.equal(program.priorityArtists(preparedHigh)[0].artistId,"high-on-fire");
+assert.equal(program.priorityArtists(preparedHigh)[0].sceneProfile.formedIn,"Oakland, California");
+assert.equal(program.priorityArtists(preparedHigh)[0].sceneProfile.portlandRelationship,"documented-member-connection");
+assert.equal(program.selectFeatured(program.prepare(records),week)[0].id,high.id,"Standing artist outranks ordinary genre/venue ranking");
+assert(program.selectFeatured(program.prepare(records),new Date("2026-12-30T19:00:00Z")).some(e=>e.id===high.id));
+const future=make("jack-london-revue","verified-future-hof","https://www.jacklondonrevue.com/tm-event/future-high-on-fire/",{
+ title:"Future performance",startsAt:"2026-12-31T20:00:00-08:00",sourceCheckedAt:today,category:"Music",
+ sourcePerformers:[{name:"High on Fire",urls:["https://highonfire.bandcamp.com/"]}]
+});
+assert.equal(program.priorityArtists(program.prepare([future])[0])[0].artistId,"high-on-fire");
+const ordinary=Array.from({length:7},(_,i)=>make("jack-london-revue","ordinary-"+i,"https://www.jacklondonrevue.com/tm-event/ordinary-"+i+"/",{startsAt:"2026-12-31T20:00:00-08:00",sourceCheckedAt:today}));
+assert.equal(program.selectFeatured(program.prepare([...ordinary,future]),week)[0].id,future.id);
+const nameOnly={...future,title:"High On Fire",sourcePerformers:[{name:"High on Fire",urls:[]}],featuredPriority:{level:"standing"}};
+assert.equal(program.priorityArtists(program.prepare([nameOnly])[0]).length,0);
+assert.equal(coverage([nameOnly],week).current.priorityIdentityLeads[0].leads[0],"High on Fire");
+assert.equal(program.priorityArtists({...preparedHigh,id:"copy"}).length,0);
+assert.equal(program.priorityArtists({...preparedHigh,title:"Another act"}).length,0);
+assert.equal(program.priorityArtists({...preparedHigh,startsAt:"2027-01-02T19:50:00-08:00"}).length,0);
+assert.equal(program.priorityArtists({...future,sourcePerformers:[{name:"High on Fire",urls:["https://other-band.example/"]}]}).length,0);
+for(const unsafe of [
+ {...future,sourceCheckedAt:"2026-11-01"},
+ {...future,status:"canceled"},
+ {...future,artwork:null},
+ {...future,sources:[]},
+ {...future,endsAt:null,startsAt:"2026-12-25T20:00:00-08:00"}
+])assert.equal(program.selectFeatured(program.prepare([unsafe]),week).length,0);
+assert(coverage([{...future,artwork:null}],week).current.priorityOmissions[0].reason.includes("artwork-review"));
+const overflow=Array.from({length:6},(_,i)=>({...future,id:"priority-"+i,title:"Different bill "+i,url:"https://example.invalid/event/"+i,sources:[{kind:"organizer",url:"https://example.invalid/event/"+i,checkedAt:today}],artwork:{...future.artwork,sourceUrl:"https://example.invalid/event/"+i}}));
+const overflowReport=coverage(overflow,week).current;
+assert.equal(overflowReport.selected.length,5);
+assert.equal(overflowReport.priorityOmissions.length,1);
+assert.match(overflowReport.priorityOmissions[0].reason,/capacity/);
+console.log("PASS — standing artist identity, future reuse, same-name holds, hard eligibility gates, and priority overflow");

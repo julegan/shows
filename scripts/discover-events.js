@@ -24,6 +24,7 @@ const alberta=require("./alberta-street-pub-importer");
 const rose=require("./alberta-rose-importer");
 const doug=require("./doug-fir-importer");
 const promoter=require("./monqui-stumptown-importer");
+const six=require("./six-importer");
 const jlr=require("./jack-london-importer");
 const atlantis=require("./atlantis-importer");
 const abh=require("./a-beat-happening-importer");
@@ -38,7 +39,7 @@ const mammoth=require("./mammoth-importer");
 const the1905=require("./the-1905-importer");
 const sceneCalendars=require("./scene-calendar-importers");
 const sceneAdapters=["realm-calendar","occ-calendar","sos-booking-calendar"];
-const {classifyEvent}=require("./event-classification");
+const {classifyEvent,STYLE_LABELS}=require("./event-classification");
 const {sourceArtistReview,diagnoseSourceArtist}=require("../listing-tags");
 const {collapsedLineup}=require("./lineup-candidates");
 const {reclassifyKaraoke}=require("./karaoke-format-review");
@@ -103,6 +104,7 @@ function urlOf(item,src){
   if(src.adapter==="alberta-rose-original-html")return rose.eventUrl(u.href)||rose.ticketUrl(u.href)?.url||null;
   if(src.adapter==="doug-fir-original-html")return doug.eventUrl(u.href);
   if(src.adapter==="monqui-promoter-html")return promoter.monquiEventUrl(u.href);
+  if(src.adapter==="six-original-html")return six.eventUrl(u.href);
   if(src.adapter==="stumptown-axs-html")return promoter.axsEvent(u.href)?.url||null;
   if(src.adapter==="jack-london-original-html")return jlr.eventUrl(u.href);
   if(src.adapter==="atlantis-original-html")return atlantis.eventUrl(u.href);
@@ -200,6 +202,10 @@ function extract(item,src,now){
   classification.evidence="Explicit primary genre category from the exact authorized AXS event listing";
   classification.evidenceUrl=url;
  }
+ if(src.adapter==="six-original-html"&&!sourceMatch&&category==="Music"){
+  classification.musicStyles=[...new Set([...classification.musicStyles,...(item.sourceMusicStyles||[]).filter(s=>STYLE_LABELS.includes(s))])];
+  classification.evidence="Original dated event-specific genre wording";classification.evidenceUrl=url;
+ }
  // Pilot only on the official Twilight adapter, which extracts typed musical
  // performers from its event schema. This never changes the source trust lane.
  const sourcePerformers=["twilight-html","stumptown-axs-html"].includes(src.adapter)&&category==="Music"&&Array.isArray(item.sourcePerformers)?item.sourcePerformers:null;
@@ -210,12 +216,13 @@ function extract(item,src,now){
  const identity=src.adapter==="stumptown-axs-html"?"axs:"+promoter.axsEvent(url).id:src.adapter==="turntable-1905-ssr"?url+"|performance:"+String(item.sourcePerformanceId||""):src.adapter==="black-water-ics"?String(item.uid||url)+"|"+date:src.adapter==="kenton-official-html"?url+"|"+norm(title):url;
  const id="auto-"+src.id+"-"+date+"-"+crypto.createHash("sha256").update(identity).digest("hex").slice(0,12);
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
- const dj=src.adapter==="realm-calendar"&&item.sourceFormat==="dj";
- const exactShow=verifiedTicket&&item.verifiedOriginalShowTime===true;
+ const dj=["realm-calendar","six-original-html"].includes(src.adapter)&&item.sourceFormat==="dj";
+ const live=src.adapter==="six-original-html"&&item.sourceFormat==="live";
+ const exactShow=(verifiedTicket||src.adapter==="six-original-html")&&item.verifiedOriginalShowTime===true;
  return {event:{
   id,title,subtitle:src.adapter==="stumptown-axs-html"&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,
-  tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),exactShow?"Source-confirmed show time":"Time needs confirmation",dj?"Source-listed DJ set":"Format needs confirmation"],
-  musicStyles,eventFormat:dj?"dj":"unverified",
+  tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),exactShow?"Source-confirmed show time":"Time needs confirmation",dj?"Source-listed DJ set":live?"Source-listed live music":"Format needs confirmation"],
+  musicStyles,eventFormat:dj?"dj":live?"live":"unverified",
   ...(sourcePerformers?.length?{sourcePerformers}:{}),
   ...(artistReview?.evidence.length?{artistGenreEvidence:artistReview.evidence}:{}),
   classificationEvidence:classification.evidence,
@@ -236,7 +243,7 @@ function extract(item,src,now){
    ...(src.adapter==="turntable-1905-ssr"?{sourcePerformanceId:item.sourcePerformanceId,sourceShowId:item.sourceShowId}:{}),
    ...(src.adapter==="alberta-rose-original-html"&&item.sourceTicketId?{sourceTicketId:item.sourceTicketId}:{}) ,
   addedIn:"auto-discovery-"+asof,discovery:{sourceId:src.id,method:"primary-source-collection",
-    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
+    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html","six-original-html"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
        {verifiedOriginalShowTime:true}:{})}
  },...(item.sourceDates?{sourceDates:item.sourceDates}:{}),
  ...(src.id==="coffin-club"&&item.description?{sourceContext:tidy(item.description,400)}:{})};
@@ -267,6 +274,7 @@ function reconcile(existing,records){
    if(sourceId==="twilight")valid=host==="twilightcafeandbar.com"&&/^\/event\/\d{4,}(?:\/[^/]+)?\/?$/i.test(p);
    if(sourceId==="star-theater")valid=host==="startheaterportland.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="monqui-presents")valid=!!promoter.monquiEventUrl(u.href);
+   if(sourceId==="the-six")valid=[six.ROOM,six.COMPLEX].includes(event.venue)&&!!six.eventUrl(u.href);
    if(sourceId==="stumptown-music-hall"){const t=promoter.axsEvent(u.href);return event.venue==="Stumptown Music Hall"&&t?"axs:"+t.id:null;}
    if(sourceId==="doug-fir")valid=event.venue==="Doug Fir Lounge"&&!!doug.eventUrl(u.href);
    if(sourceId==="dantes")valid=host==="danteslive.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
@@ -416,6 +424,12 @@ function reconcile(existing,records){
   }
   // A reworded lineup at the SAME original event URL is an existing bill,
   // rather than a mystery duplicate that stalls review on every refresh.
+  if(source==="the-six"&&identity){
+   const prior=[...existing,...accepted].filter(v=>v.startsAt.slice(0,10)===day&&eventIdentity(v,source)===identity);
+   if(prior.length&&(prior.length!==1||prior[0].venue!==e.venue||Date.parse(prior[0].startsAt)!==Date.parse(e.startsAt))){
+    held.push({sourceId:source,hold:"Original Six permalink/date matches but the room or listed start changed; review the existing occurrence",title:e.title,url:e.url,date:day,venue:e.venue,...(prior.length===1?{approvedMatchId:prior[0].id}:{})});continue;
+   }
+  }
   if(identity&&[...existing,...accepted].some(v=>sameDay(v,e)&&eventIdentity(v,source)===identity)){
    skipped.push({sourceId:source,skip:"Already present (same original event permalink)",title:e.title,url:e.url,date:day,venue:e.venue});continue;
   }
@@ -492,6 +506,7 @@ async function fetchItems(source){
  if(source.adapter==="alberta-rose-original-html")return rose.fetchEvents(source);
  if(source.adapter==="doug-fir-original-html")return doug.fetchEvents(source);
  if(source.adapter==="monqui-promoter-html")return promoter.fetchMonqui(source);
+ if(source.adapter==="six-original-html")return six.fetchEvents(source);
  if(source.adapter==="stumptown-axs-html")return promoter.fetchStumptown(source);
  if(source.adapter==="jack-london-original-html")return jlr.fetchEvents(source);
   if(source.adapter==="atlantis-original-html")return atlantis.fetchEvents(source);
@@ -880,7 +895,7 @@ async function run(opts={}){
     items=opts.load?await opts.load(src):await fetchItems(src);
    }
    if(!Array.isArray(items))throw Error("Source did not return an array");
-   const partial=["showdown","monqui-presents","stumptown-music-hall"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
+   const partial=["showdown","monqui-presents","stumptown-music-hall","the-six"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
    if(partial){
     errors.push({source:src.id,error:partial});
     sourceRuns.push({id:src.id,status:"failed",partial:true,examined:items.length,errorCode:errorCode(partial)});

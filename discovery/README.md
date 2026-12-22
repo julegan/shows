@@ -2,6 +2,8 @@
 
 This guide describes the current operating process, not the historical implementation record. Read [PRODUCT.md](../PRODUCT.md), [ARCHITECTURE.md](../ARCHITECTURE.md), [ROADMAP.md](../ROADMAP.md) and [EDITORIAL.md](../EDITORIAL.md) for product direction, target architecture, priorities and policy.
 
+**The Six / Midnight Society:** the review-only original dated HTML adapter consumes upcoming event cards only, checks each event-specific page's title, Portland room/address and zoned date/clock, and never synthesizes repeating events. Explicit show vs doors times are preserved only when the original text and calendar clock agree; shared two-floor events remain one complex-wide occurrence. Detail failures are partial source failures, not evidence of an empty calendar. The Goodfoot remains adapter-needed after direct HTTP 403 on Dec 21; indexed dated original links may support manual review proposals, not automatic ingestion or source trust.
+
 ## Sources of truth
 
 | Item | Where to look |
@@ -101,5 +103,8 @@ The scene scout watches three original Portland runway producer pages: Muse Beha
 
 
 ### Featured readiness and editorial follow-up
+
+The artist registry in `listing-tags.js` stores evidence-backed scene profiles separately from explicit owner-approved standing priorities. `priorityArtistMatches` uses the existing exact occurrence/artist-identity resolver; `priorityArtistLeads` surfaces title or performer-name research leads without conferring any priority. The selector and readiness report flag priority acts omitted by eligibility, capacity, or repeated-bill constraints, including when all five slots are filled. Exact-date owner overrides remain first, then standing-priority artists, then ordinary genre and venue ranking. No new trust, provider APIs, geography, or scheduled task changes.
+
 
 The current/next-week readiness report imports the same prepared-event selector used by the site. It ranks core then adjacent genres, favors canonical preferred venues within the tier (exact room name or alias; unregistered venues compete on genre), and separates on-voice evidence follow-ups from broader, evidence-ready owner review choices. Explicitly dated core-scene dance-program reviews qualify, whereas generic DJ nights and karaoke do not. Five remains the target, not permission to fill gaps with off-voice events. Freshness risks before the event date remain distinct from the Monday preflight. Preserve original evidence and source holds; current supported automated freshness rechecks are review-only. A missing-show submission enters the existing review queue by date; the receiver does not automatically verify, classify or publish it. Submitted records that have completed approval compete under the same selector. Emerging venue leads belong in the existing discovery inventory; review preferred status rather than infer it from the venue name.
