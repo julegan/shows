@@ -57,7 +57,9 @@ function parseItem(x){
   ...(reviewDay?{date:reviewDay,dateEvidence:x.start_timezone==="America/Los_Angeles"?
    "Original calendar date; event details not verified":"Reported date or Pacific-offset start; source timezone unconfirmed or conflicting"}:{})});
  if(!title)return hold("Missing source event title");
- if(/\b(?:CLOSED|postponed|cancelled|canceled|rescheduled|moved to)\b/i.test(title))return hold("Source lists closure or schedule change");
+ if(url&&reviewDay&&/^(?:closed(?: for (?:the )?(?:christmas|holidays?|new year(?:['’]s)?(?: day| eve)?))?|limited hours)$/i.test(title))
+  return {skip:"Explicit venue operations notice; not a public event",title,url,date:reviewDay,venue:"Starday Tavern"};
+ if(/\b(?:postponed|cancelled|canceled|rescheduled|moved to)\b/i.test(title))return hold("Source lists schedule change");
  if(x.start_timezone!=="America/Los_Angeles")return hold("Event lacks independently verified Portland source timezone");
  if(!url)return hold("Invalid original public Google Calendar permalink");
  const allDay=x.allDay===true||x.allDay==="true"||x.allDay==="on";
@@ -76,7 +78,9 @@ function parseItem(x){
  if(!startDate)return hold("Invalid source timezone or start date");
  if(x.end&&(!startISO(x.end)||Date.parse(x.end)<Date.parse(startDate)))return hold("Invalid source event end time");
  return {title,fullUrl:url,google_event_id:x.google_event_id,startDate,venue:"Starday Tavern",
-  sourceVerifiedMusic:false,
+  // Use narrowly explicit music evidence for classification, never publish
+  // the entire description (it may contain staff-only booking instructions).
+  sourceVerifiedMusic:/\bmusic (?:starts?|start time|cutoff|cut-off)\b/i.test(String(x.description||"").slice(0,3500)),
   timeEvidence:"Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime",
   description:"Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification"};
 }
