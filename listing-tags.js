@@ -2,6 +2,343 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-coffin-club-2026-12-26-46293df65c93": {
+    "title": "DEADWAVE",
+    "venue": "The Coffin Club",
+    "date": "2026-12-26",
+    "eventUrl": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
+    "basis": "Official dated VenuePilot event page lists DJ GHOST, 8 PM doors and 10 PM show. Its original Dec 26 flyer explicitly advertises goth, darkwave, EBM and industrial on the main level. Flyer: https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_92ad1fdb63a07cf2852079485689858e84cf505fabac8539ae679c78c1045958.png Checked 2026-12-21."
+  },
+  "auto-stumptown-music-hall-2027-04-27-9c5fea17764a": {
+    "title": "Jack White",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-27",
+    "eventUrl": "https://www.axs.com/events/1731006/jack-white-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731006/jack-white-tickets",
+    "basis": "Authorized event bio documents his rock recordings and band performances; exact AXS concert roster names Jack White. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-04-28-8fb18ada5994": {
+    "title": "Jack White",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-28",
+    "eventUrl": "https://www.axs.com/events/1731010/jack-white-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731010/jack-white-tickets",
+    "basis": "Authorized event bio documents his rock recordings and band performances; exact AXS concert roster names Jack White. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-04-29-dcdb8871f902": {
+    "title": "The Shins",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-29",
+    "eventUrl": "https://www.axs.com/events/1731014/the-shins-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731014/the-shins-tickets",
+    "basis": "Authorized event artist bio identifies the indie-rock band and its recordings. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-04-30-1c9a4cd994ff": {
+    "title": "Of The Trees",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-30",
+    "eventUrl": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+    "styles": [],
+    "types": [],
+    "url": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+    "basis": "Authorized artist bio identifies bass music and dubstep; exact performance format and support genres are not confirmed. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-01-8717396a748c": {
+    "title": "The Decemberists",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-01",
+    "eventUrl": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+    "basis": "Authorized event bio identifies Portland folk-rock band and Kill Rock Stars recordings. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-02-1ccf2469d8e3": {
+    "title": "The Decemberists",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-02",
+    "eventUrl": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+    "basis": "Authorized event bio identifies Portland folk-rock band and Kill Rock Stars recordings. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-03-d3e0c8ad0159": {
+    "title": "Tove Lo",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-03",
+    "eventUrl": "https://www.axs.com/events/1731018/tove-lo-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731018/tove-lo-tickets",
+    "basis": "Authorized event profile identifies Swedish pop artist; support genres remain unreviewed. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-05-781d18741d40": {
+    "title": "Sam Fender",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-05",
+    "eventUrl": "https://www.axs.com/events/1731020/sam-fender-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/sam-fender-mn0003776943",
+    "basis": "AllMusic identifies the Newcastle singer-songwriter as indie rock. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-08-48dfe0493a9c": {
+    "title": "TINASHE",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-08",
+    "eventUrl": "https://www.axs.com/events/1731022/tinashe-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731022/tinashe-tickets",
+    "basis": "Authorized artist bio describes R&B, pop, hip-hop and dance music. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-09-32d318a4a82f": {
+    "title": "Fontaines D.C.",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-09",
+    "eventUrl": "https://www.axs.com/events/1731024/fontaines-dc-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/mn0003768677",
+    "basis": "AllMusic identifies the Dublin band with post-punk and alternative/indie rock; not inferred from the AXS Alternative / Punk bucket. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-10-bc306b0f6678": {
+    "title": "Panchiko",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-10",
+    "eventUrl": "https://www.axs.com/events/1731025/panchiko-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/panchiko-mn0004747666",
+    "basis": "AllMusic identifies the reunited Nottingham experimental indie rock band. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-16-2926b992f1a9": {
+    "title": "Two Door Cinema Club",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-16",
+    "eventUrl": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+    "basis": "Authorized artist bio describes guitar music with dance/electronic textures. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-22-0e5e2cf25c9c": {
+    "title": "PORTUGAL. THE MAN",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-22",
+    "eventUrl": "https://www.axs.com/events/1731028/portugal-the-man-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/mn0000716469",
+    "basis": "AllMusic identifies the Alaska-born Portland band as psychedelic indie rock. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-23-0e2ce9d4bf9a": {
+    "title": "Remi Wolf",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-23",
+    "eventUrl": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+    "basis": "Authorized event primary pop category and artist album/performance bio verify pop music. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-05-30-af36d974363b": {
+    "title": "BUNT.",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-30",
+    "eventUrl": "https://www.axs.com/events/1731031/bunt-tickets",
+    "styles": [],
+    "types": [
+      "DJ sets"
+    ],
+    "url": "https://www.axs.com/events/1731031/bunt-tickets",
+    "basis": "Authorized event bio identifies German DJ and producer performing DJ sets. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-07-15-d743ff726ec9": {
+    "title": "Hum",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-07-15",
+    "eventUrl": "https://www.axs.com/events/1731032/hum-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731032/hum-tickets",
+    "basis": "Authorized event bio explicitly identifies the Champaign rock band. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-07-20-826366640e89": {
+    "title": "Nathaniel Rateliff",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-07-20",
+    "eventUrl": "https://www.axs.com/events/1744539/nathaniel-rateliff-tickets",
+    "styles": [],
+    "types": [],
+    "url": "https://stumptownmusichall.com/events/detail/?event_id=1744539",
+    "basis": "Official dated venue page includes solo folk singer-songwriter bio; bio references an old tour, so 2027 acoustic/full band format and old support are not inferred. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-07-23-1a810f736303": {
+    "title": "All Time Low",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-07-23",
+    "eventUrl": "https://www.axs.com/events/1731033/all-time-low-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/all-time-low-mn0000736318/biography",
+    "basis": "AllMusic identifies pop-punk and emo as the Baltimore band’s sound. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-08-10-6207faee298d": {
+    "title": "Leon Bridges",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-10",
+    "eventUrl": "https://www.axs.com/events/1731034/leon-bridges-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.sonymusic.co.uk/artist/leon-bridges/",
+    "basis": "Artist’s label identifies gospel/soul singer-songwriter. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-08-13-1fcc679f4b7d": {
+    "title": "Joe Russo's Almost Dead",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-13",
+    "eventUrl": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+    "styles": [],
+    "types": [
+      "Live music",
+      "Tributes"
+    ],
+    "url": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+    "basis": "Authorized event bio identifies Grateful Dead cover band. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-08-15-a712696f9c07": {
+    "title": "Death Cab for Cutie",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-15",
+    "eventUrl": "https://www.axs.com/events/1731043/death-cab-for-cutie-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/death-cab-for-cutie-mn0000812711",
+    "basis": "AllMusic identifies the Seattle-area indie band with indie and emo songwriting. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-08-19-60dd931aebf2": {
+    "title": "King Gizzard & the Lizard Wizard",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-19",
+    "eventUrl": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+    "basis": "Authorized artist bio identifies Australian rock band; exact 2027 set style is not advertised. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-stumptown-music-hall-2027-09-05-79c6f9aaede0": {
+    "title": "Sienna Spiro",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-09-05",
+    "eventUrl": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+    "basis": "Authorized event bio identifies soul and symphonic pop singer-songwriter. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-monqui-presents-2027-05-14-39d0a1da89e1": {
+    "title": "LEO MIDDEA – Notícias de Puglia Tour",
+    "venue": "Wonder Ballroom",
+    "date": "2027-05-14",
+    "eventUrl": "https://monqui.com/event/leo-middea-not%c3%adcias-de-puglia-tour/wonder-ballroom/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://wonderballroom.com/event/leo-middea-not%C3%ADcias-de-puglia-tour/wonder-ballroom/portland-oregon/",
+    "basis": "Original dated Wonder Ballroom promoter copy identifies Leo Middea as Brazilian MPB, samba, bossa nova and pop singer-songwriter. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-monqui-presents-2027-06-01-fb85d4698fc4": {
+    "title": "A Perfect Circle",
+    "venue": "Veterans Memorial Coliseum",
+    "date": "2027-06-01",
+    "eventUrl": "https://monqui.com/event/a-perfect-circle-3/veterans-memorial-coliseum/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/a-perfect-circle-mn0000479149",
+    "basis": "AllMusic identifies the American alternative metal band. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-monqui-presents-2027-06-12-672323abdbe0": {
+    "title": "Yo La Tengo",
+    "venue": "Revolution Hall",
+    "date": "2027-06-12",
+    "eventUrl": "https://monqui.com/event/yo-la-tengo-6/revolution-hall/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/yo-la-tengo-mn0000687487",
+    "basis": "AllMusic identifies the Hoboken indie rock band. Exact date and original source matched; support identity review is tracked separately."
+  },
+  "auto-monqui-presents-2027-06-13-e63b900a9483": {
+    "title": "Yo La Tengo",
+    "venue": "Revolution Hall",
+    "date": "2027-06-13",
+    "eventUrl": "https://monqui.com/event/yo-la-tengo-7/revolution-hall/portland-oregon/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.allmusic.com/artist/yo-la-tengo-mn0000687487",
+    "basis": "AllMusic identifies the Hoboken indie rock band. Exact date and original source matched; support identity review is tracked separately."
+  },
   "auto-turn-turn-turn-2026-12-18-5216d777247b": {
     "title": "Icecaps + Afraid Of Women + All This At Hometown Prices + Billy Cracraft",
     "venue": "Turn! Turn! Turn!",
@@ -2598,6 +2935,348 @@
   }
 };
   const artists = {
+  "jack-white-detroit": {
+    "name": "Jack White",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.axs.com/events/1731006/jack-white-tickets",
+    "basis": "Authorized event bio documents his rock recordings and band performances; exact AXS concert roster names Jack White.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/121152/jack-white-tickets"
+    ]
+  },
+  "the-shins": {
+    "name": "The Shins",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "url": "https://www.axs.com/events/1731014/the-shins-tickets",
+    "basis": "Authorized event artist bio identifies the indie-rock band and its recordings.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/104879/the-shins-tickets"
+    ]
+  },
+  "of-the-trees-tyler-coombs": {
+    "name": "Of The Trees",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+    "basis": "Authorized artist bio identifies bass music and dubstep; exact performance format and support genres are not confirmed.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1106268/of-the-trees-tickets"
+    ]
+  },
+  "the-decemberists-pdx": {
+    "name": "The Decemberists",
+    "styles": [
+      "Folk & bluegrass",
+      "Indie & alternative",
+      "Rock"
+    ],
+    "url": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+    "basis": "Authorized event bio identifies Portland folk-rock band and Kill Rock Stars recordings.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/201088/the-decemberists-tickets"
+    ]
+  },
+  "tove-lo": {
+    "name": "Tove Lo",
+    "styles": [
+      "Pop"
+    ],
+    "url": "https://www.axs.com/events/1731018/tove-lo-tickets",
+    "basis": "Authorized event profile identifies Swedish pop artist; support genres remain unreviewed.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1066092/tove-lo-tickets"
+    ]
+  },
+  "sam-fender": {
+    "name": "Sam Fender",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "url": "https://www.allmusic.com/artist/sam-fender-mn0003776943",
+    "basis": "AllMusic identifies the Newcastle singer-songwriter as indie rock.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1107049/sam-fender-tickets"
+    ]
+  },
+  "tinashe": {
+    "name": "TINASHE",
+    "styles": [
+      "R&B & soul",
+      "Pop",
+      "Hip-hop & rap",
+      "Electronic & dance"
+    ],
+    "url": "https://www.axs.com/events/1731022/tinashe-tickets",
+    "basis": "Authorized artist bio describes R&B, pop, hip-hop and dance music.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/252389/tinashe-tickets"
+    ]
+  },
+  "fontaines-dc-dublin": {
+    "name": "Fontaines D.C.",
+    "styles": [
+      "Post-punk",
+      "Indie & alternative"
+    ],
+    "url": "https://www.allmusic.com/artist/mn0003768677",
+    "basis": "AllMusic identifies the Dublin band with post-punk and alternative/indie rock; not inferred from the AXS Alternative / Punk bucket.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1106362/fontaines-d-c-tickets"
+    ]
+  },
+  "westside-cowboy-manchester": {
+    "name": "Westside Cowboy",
+    "styles": [
+      "Indie & alternative",
+      "Country",
+      "Americana"
+    ],
+    "url": "https://www.allmusic.com/artist/westside-cowboy-mn0004863995",
+    "basis": "AllMusic identifies Manchester indie/alt-rock and Americana/country band; dated AXS support names the act.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1121134/westside-cowboy-tickets"
+    ]
+  },
+  "panchiko-nottingham": {
+    "name": "Panchiko",
+    "styles": [
+      "Indie & alternative",
+      "Noise & experimental"
+    ],
+    "url": "https://www.allmusic.com/artist/panchiko-mn0004747666",
+    "basis": "AllMusic identifies the reunited Nottingham experimental indie rock band.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1113115/panchiko-tickets"
+    ]
+  },
+  "two-door-cinema-club": {
+    "name": "Two Door Cinema Club",
+    "styles": [
+      "Rock",
+      "Pop",
+      "Electronic & dance"
+    ],
+    "url": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+    "basis": "Authorized artist bio describes guitar music with dance/electronic textures.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/111484/two-door-cinema-club-tickets"
+    ]
+  },
+  "big-freedia-new-orleans": {
+    "name": "Big Freedia",
+    "styles": [
+      "Hip-hop & rap"
+    ],
+    "url": "https://www.bigfreedia.com/bio/",
+    "basis": "Artist’s own bio identifies New Orleans bounce and hip-hop; dated AXS support names the act.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": []
+  },
+  "remi-wolf": {
+    "name": "Remi Wolf",
+    "styles": [
+      "Pop"
+    ],
+    "url": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+    "basis": "Authorized event primary pop category and artist album/performance bio verify pop music.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1108463/remi-wolf-tickets"
+    ]
+  },
+  "bunt-dj": {
+    "name": "BUNT.",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "url": "https://www.axs.com/events/1731031/bunt-tickets",
+    "basis": "Authorized event bio identifies German DJ and producer performing DJ sets.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1114592/bunt-tickets"
+    ]
+  },
+  "hum-champaign": {
+    "name": "Hum",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.axs.com/events/1731032/hum-tickets",
+    "basis": "Authorized event bio explicitly identifies the Champaign rock band.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1031588/hum-tickets"
+    ]
+  },
+  "spotlights-ipecac": {
+    "name": "Spotlights",
+    "styles": [
+      "Metal",
+      "Indie & alternative"
+    ],
+    "url": "https://www.allmusic.com/artist/spotlights-mn0000905225",
+    "basis": "AllMusic identifies the Ipecac-signed trio with doom/post-metal and shoegaze; dated AXS support names the act.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/451505/spotlights-tickets"
+    ]
+  },
+  "nathaniel-rateliff": {
+    "name": "Nathaniel Rateliff",
+    "styles": [
+      "Folk & bluegrass",
+      "Singer-songwriter"
+    ],
+    "url": "https://stumptownmusichall.com/events/detail/?event_id=1744539",
+    "basis": "Official dated venue page includes solo folk singer-songwriter bio; bio references an old tour, so 2027 acoustic/full band format and old support are not inferred.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/250819/nathaniel-rateliff-tickets"
+    ]
+  },
+  "all-time-low-baltimore": {
+    "name": "All Time Low",
+    "styles": [
+      "Punk",
+      "Emo",
+      "Pop"
+    ],
+    "url": "https://www.allmusic.com/artist/all-time-low-mn0000736318/biography",
+    "basis": "AllMusic identifies pop-punk and emo as the Baltimore band’s sound.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/103875/all-time-low-tickets"
+    ]
+  },
+  "leon-bridges": {
+    "name": "Leon Bridges",
+    "styles": [
+      "R&B & soul"
+    ],
+    "url": "https://www.sonymusic.co.uk/artist/leon-bridges/",
+    "basis": "Artist’s label identifies gospel/soul singer-songwriter.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1100620/leon-bridges-tickets"
+    ]
+  },
+  "kokoroko-london": {
+    "name": "Kokoroko",
+    "styles": [
+      "Jazz",
+      "Global & traditional",
+      "Funk & disco"
+    ],
+    "url": "https://www.sfjazz.org/tickets/productions/summer-2026/kokoroko/",
+    "basis": "SFJAZZ documents London jazz group with highlife, Afrobeat and funk; dated AXS support names the act.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1116397/kokoroko-tickets"
+    ]
+  },
+  "joe-russos-almost-dead": {
+    "name": "Joe Russo's Almost Dead",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+    "basis": "Authorized event bio identifies Grateful Dead cover band.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/467627/joe-russo-s-almost-dead-tickets"
+    ]
+  },
+  "death-cab-for-cutie": {
+    "name": "Death Cab for Cutie",
+    "styles": [
+      "Indie & alternative",
+      "Emo"
+    ],
+    "url": "https://www.allmusic.com/artist/death-cab-for-cutie-mn0000812711",
+    "basis": "AllMusic identifies the Seattle-area indie band with indie and emo songwriting.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/104128/death-cab-for-cutie-tickets"
+    ]
+  },
+  "king-gizzard-lizard-wizard": {
+    "name": "King Gizzard & the Lizard Wizard",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+    "basis": "Authorized artist bio identifies Australian rock band; exact 2027 set style is not advertised.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1075815/king-gizzard-the-lizard-wizard-tickets"
+    ]
+  },
+  "sienna-spiro": {
+    "name": "Sienna Spiro",
+    "styles": [
+      "R&B & soul",
+      "Pop"
+    ],
+    "url": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+    "basis": "Authorized event bio identifies soul and symphonic pop singer-songwriter.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": [
+      "https://www.axs.com/artists/1119668/sienna-spiro-tickets"
+    ]
+  },
+  "leo-middea-rio": {
+    "name": "Leo Middea",
+    "styles": [
+      "Global & traditional",
+      "Pop",
+      "Singer-songwriter"
+    ],
+    "url": "https://wonderballroom.com/event/leo-middea-not%C3%ADcias-de-puglia-tour/wonder-ballroom/portland-oregon/",
+    "basis": "Original dated Wonder Ballroom promoter copy identifies Leo Middea as Brazilian MPB, samba, bossa nova and pop singer-songwriter.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": []
+  },
+  "a-perfect-circle": {
+    "name": "A Perfect Circle",
+    "styles": [
+      "Metal",
+      "Rock",
+      "Indie & alternative"
+    ],
+    "url": "https://www.allmusic.com/artist/a-perfect-circle-mn0000479149",
+    "basis": "AllMusic identifies the American alternative metal band.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": []
+  },
+  "yo-la-tengo-hoboken": {
+    "name": "Yo La Tengo",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "url": "https://www.allmusic.com/artist/yo-la-tengo-mn0000687487",
+    "basis": "AllMusic identifies the Hoboken indie rock band.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": []
+  },
   "tracey-nelson-ny": {
     "name": "Tracey Nelson",
     "styles": [
@@ -2716,10 +3395,13 @@
   "portugal-the-man": {
     "name": "Portugal. The Man",
     "styles": [
-      "Rock"
+      "Rock",
+      "Indie & alternative"
     ],
     "url": "https://fearlessrecords.com/artists/portugal-the-man/",
-    "basis": "Record label identifies rock band; exact original Star Theater bill identifies special performance."
+    "basis": "Record label identifies rock band; exact original Star Theater bill identifies special performance. AllMusic (https://www.allmusic.com/artist/mn0000716469) describes psychedelic indie rock; exact Stumptown ticket bill confirms the same artist.",
+    "checkedAt": "2026-12-21",
+    "identityUrls": ["https://www.axs.com/artists/116703/portugal-the-man-tickets"]
   },
   "couch-dog-california": {
     "name": "Couch Dog",
@@ -4036,6 +4718,345 @@
   }
 };
   const artistBills = {
+  "auto-stumptown-music-hall-2027-04-27-9c5fea17764a": {
+    "title": "Jack White",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-27",
+    "url": "https://www.axs.com/events/1731006/jack-white-tickets",
+    "artists": [
+      "jack-white-detroit"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-04-28-8fb18ada5994": {
+    "title": "Jack White",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-28",
+    "url": "https://www.axs.com/events/1731010/jack-white-tickets",
+    "artists": [
+      "jack-white-detroit"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-04-29-dcdb8871f902": {
+    "title": "The Shins",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-29",
+    "url": "https://www.axs.com/events/1731014/the-shins-tickets",
+    "artists": [
+      "the-shins"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-04-30-1c9a4cd994ff": {
+    "title": "Of The Trees",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-04-30",
+    "url": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+    "artists": [
+      "of-the-trees-tyler-coombs"
+    ],
+    "remaining": [
+      "Chmura",
+      "Saka",
+      "Curra",
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-01-8717396a748c": {
+    "title": "The Decemberists",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-01",
+    "url": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+    "artists": [
+      "the-decemberists-pdx"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-02-1ccf2469d8e3": {
+    "title": "The Decemberists",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-02",
+    "url": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+    "artists": [
+      "the-decemberists-pdx"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-03-d3e0c8ad0159": {
+    "title": "Tove Lo",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-03",
+    "url": "https://www.axs.com/events/1731018/tove-lo-tickets",
+    "artists": [
+      "tove-lo"
+    ],
+    "remaining": [
+      "Coco & Clair Clair",
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-05-781d18741d40": {
+    "title": "Sam Fender",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-05",
+    "url": "https://www.axs.com/events/1731020/sam-fender-tickets",
+    "artists": [
+      "sam-fender"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-08-48dfe0493a9c": {
+    "title": "TINASHE",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-08",
+    "url": "https://www.axs.com/events/1731022/tinashe-tickets",
+    "artists": [
+      "tinashe"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-09-32d318a4a82f": {
+    "title": "Fontaines D.C.",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-09",
+    "url": "https://www.axs.com/events/1731024/fontaines-dc-tickets",
+    "artists": [
+      "fontaines-dc-dublin",
+      "westside-cowboy-manchester"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-10-bc306b0f6678": {
+    "title": "Panchiko",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-10",
+    "url": "https://www.axs.com/events/1731025/panchiko-tickets",
+    "artists": [
+      "panchiko-nottingham"
+    ],
+    "remaining": [
+      "Puzzle",
+      "Korea Girl",
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-16-2926b992f1a9": {
+    "title": "Two Door Cinema Club",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-16",
+    "url": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+    "artists": [
+      "two-door-cinema-club"
+    ],
+    "remaining": [
+      "Friendly Fires",
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-22-0e5e2cf25c9c": {
+    "title": "PORTUGAL. THE MAN",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-22",
+    "url": "https://www.axs.com/events/1731028/portugal-the-man-tickets",
+    "artists": [
+      "portugal-the-man",
+      "big-freedia-new-orleans"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-23-0e2ce9d4bf9a": {
+    "title": "Remi Wolf",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-23",
+    "url": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+    "artists": [
+      "remi-wolf"
+    ],
+    "remaining": [
+      "Annabelle Dinda",
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-05-30-af36d974363b": {
+    "title": "BUNT.",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-05-30",
+    "url": "https://www.axs.com/events/1731031/bunt-tickets",
+    "artists": [
+      "bunt-dj"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-07-15-d743ff726ec9": {
+    "title": "Hum",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-07-15",
+    "url": "https://www.axs.com/events/1731032/hum-tickets",
+    "artists": [
+      "hum-champaign",
+      "spotlights-ipecac"
+    ],
+    "remaining": [
+      "The Life & Times",
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-07-20-826366640e89": {
+    "title": "Nathaniel Rateliff",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-07-20",
+    "url": "https://www.axs.com/events/1744539/nathaniel-rateliff-tickets",
+    "artists": [
+      "nathaniel-rateliff"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-07-23-1a810f736303": {
+    "title": "All Time Low",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-07-23",
+    "url": "https://www.axs.com/events/1731033/all-time-low-tickets",
+    "artists": [
+      "all-time-low-baltimore"
+    ],
+    "remaining": [
+      "3OH!3",
+      "We The Kings",
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-08-10-6207faee298d": {
+    "title": "Leon Bridges",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-10",
+    "url": "https://www.axs.com/events/1731034/leon-bridges-tickets",
+    "artists": [
+      "leon-bridges",
+      "kokoroko-london"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-08-13-1fcc679f4b7d": {
+    "title": "Joe Russo's Almost Dead",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-13",
+    "url": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+    "artists": [
+      "joe-russos-almost-dead"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-08-15-a712696f9c07": {
+    "title": "Death Cab for Cutie",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-15",
+    "url": "https://www.axs.com/events/1731043/death-cab-for-cutie-tickets",
+    "artists": [
+      "death-cab-for-cutie"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-08-19-60dd931aebf2": {
+    "title": "King Gizzard & the Lizard Wizard",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-08-19",
+    "url": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+    "artists": [
+      "king-gizzard-lizard-wizard"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-stumptown-music-hall-2027-09-05-79c6f9aaede0": {
+    "title": "Sienna Spiro",
+    "venue": "Stumptown Music Hall",
+    "date": "2027-09-05",
+    "url": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+    "artists": [
+      "sienna-spiro"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-monqui-presents-2027-05-14-39d0a1da89e1": {
+    "title": "LEO MIDDEA – Notícias de Puglia Tour",
+    "venue": "Wonder Ballroom",
+    "date": "2027-05-14",
+    "url": "https://monqui.com/event/leo-middea-not%c3%adcias-de-puglia-tour/wonder-ballroom/portland-oregon/",
+    "artists": [
+      "leo-middea-rio"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-monqui-presents-2027-06-01-fb85d4698fc4": {
+    "title": "A Perfect Circle",
+    "venue": "Veterans Memorial Coliseum",
+    "date": "2027-06-01",
+    "url": "https://monqui.com/event/a-perfect-circle-3/veterans-memorial-coliseum/portland-oregon/",
+    "artists": [
+      "a-perfect-circle"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-monqui-presents-2027-06-12-672323abdbe0": {
+    "title": "Yo La Tengo",
+    "venue": "Revolution Hall",
+    "date": "2027-06-12",
+    "url": "https://monqui.com/event/yo-la-tengo-6/revolution-hall/portland-oregon/",
+    "artists": [
+      "yo-la-tengo-hoboken"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
+  "auto-monqui-presents-2027-06-13-e63b900a9483": {
+    "title": "Yo La Tengo",
+    "venue": "Revolution Hall",
+    "date": "2027-06-13",
+    "url": "https://monqui.com/event/yo-la-tengo-7/revolution-hall/portland-oregon/",
+    "artists": [
+      "yo-la-tengo-hoboken"
+    ],
+    "remaining": [
+      "Full source lineup not independently verified"
+    ]
+  },
   "auto-turn-turn-turn-2026-12-15-4d1cdfcd848e": {
     "title": "Tracey Nelson + friends",
     "venue": "Turn! Turn! Turn!",

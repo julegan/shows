@@ -414,5 +414,12 @@ window.SHOWS_PLACES = [
     "aliases": [],
     "editorialPreference": "scene",
     "calendarUrl": "https://www.oregoncc.org/attend/events"
+  },
+  {
+    "id": "stumptown-music-hall",
+    "name": "Stumptown Music Hall",
+    "aliases": [],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://www.stumptownmusichall.com/calendar/"
   }
 ];
