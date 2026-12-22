@@ -35,7 +35,7 @@ function reportPriorityCoverage(snapshot=audit()){
   }
  }
  const secondary=sources.sources.find(s=>s.id==="no-fun");
- out.push("","**No Fun:** "+secondary.status+" — existing approved events stay in the calendar; daily intake is not run.","",
+ out.push("","**No Fun:** "+secondary.status+" — secondary review-only collection; existing approved events stay in the calendar.","",
   "**Research backlog:** Find first-party dated event lists at ALL active venues (preferred and scene) marked *Adapter needed* or *No registered importer*, with equal priority. Keep Doug Fir on reopening watch instead of generating shows.",
   "**Source health:** A blocked or inaccessible venue site is not a claim that it has zero upcoming events.",
   "**Approval:** Imported events and original artwork require review PRs. No automatic publishing.","");

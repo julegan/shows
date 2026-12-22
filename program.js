@@ -144,6 +144,14 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "tara-clerkin-trio-bristol": {
+    "name": "Tara Clerkin Trio",
+    "release": "On The Turning Ground",
+    "albumId": "2716304609",
+    "checkedAt": "2026-12-22",
+    "url": "https://taraclerkintrio.bandcamp.com/album/on-the-turning-ground",
+    "evidenceUrl": "https://ra.co/news/79500"
+  },
   "farnell-newton-pdx": {
     "name": "Farnell Newton",
     "release": "Feel The Love",

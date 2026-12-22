@@ -116,7 +116,38 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
    change={kind:previous.startTimeKind==="show"?"Source-confirmed SHOW time changed":"Listed time changed",
     detail:previous.startsAt.slice(11,16)+" → "+entry.startsAt.slice(11,16)};
   }
+  // Metadata improvement is advisory, scoped to uniquely matched exact
+  // original venue event URLs; no absence implies removal of an artist.
+  if(!change&&found.event&&["no-fun","mississippi-polaris"].includes(sourceId)&&oldDate===newDate&&oldVenue===newVenue){
+   const detail=[];
+   if(entry.discovery?.verifiedOriginalShowTime&&previous.startTimeKind!=="show")detail.push("explicit performance time now available");
+   if(entry.doorsAt&&entry.doorsAt!==previous.doorsAt)detail.push("doors "+(previous.doorsAt?.slice(11,16)||"unconfirmed")+" → "+entry.doorsAt.slice(11,16));
+   if(entry.age&&entry.age!=="Not published"&&entry.age!==previous.age)detail.push("age "+entry.age);
+   if(entry.sourceBilling&&entry.sourceBilling!==previous.sourceBilling)detail.push("billing: "+entry.sourceBilling);
+   if(entry.sourcePerformers?.length){
+    const a=new Set((previous.sourcePerformers||[]).flatMap(p=>[p.name,...(p.urls||[]).map(u=>p.name+"|"+u)]));
+    const b=entry.sourcePerformers.flatMap(p=>[p.name,...(p.urls||[]).map(u=>p.name+"|"+u)]);
+    if(b.some(v=>!a.has(v)))detail.push("new source-billed artists or artist links");
+   }
+   if(detail.length)change={kind:"Original listing details require review",detail:detail.join("; ")};
+  }
   if(change)changes.push({sourceId,venue:previous.venue,title:previous.title,url,kind:change.kind,detail:change.detail,approvedStartsAt:previous.startsAt,observedStartsAt:entry.startsAt||null});
+ }
+ // The venue may rename a TBA placeholder's readable Squarespace slug.
+ // A uniquely matching same-day venue bill that retains one exact named
+ // artist is an identity *lead*, not permission to edit or add an event.
+ const noFunUrl=e=>{try{const u=new URL(e.url);return e.venue==="No Fun"&&u.origin==="https://www.nofunportland.com"&&/^\/events\/[a-z0-9-]+$/.test(u.pathname)&&!u.search&&!u.hash}catch(_){return false}};
+ const noFunDay=e=>noFunUrl(e)&&e.startsAt?.slice(0,10);
+ const oldNoFun=uniqueMatches(approved.filter(e=>e.startsAt?.slice(0,10)>=today&&/\bTBA\b/i.test(e.title)),noFunDay);
+ const newNoFun=uniqueMatches(observations.filter(x=>x.event&&idOf(x)==="no-fun"),x=>noFunDay(field(x)));
+ const billNames=e=>new Set(String(e.title||"").split(/\s*•\s*/).map(n=>n.trim().toLowerCase()).filter(n=>n&&n!=="tba"));
+ for(const [date,prior] of oldNoFun){
+  const next=newNoFun.get(date);if(!next)continue;
+  if(prior.length!==1||next.length!==1)continue;
+  const a=prior[0],b=field(next[0]);
+  if(a.url===b.url||![...billNames(a)].some(n=>billNames(b).has(n)))continue;
+  changes.push({sourceId:"no-fun",venue:a.venue,title:a.title,url:b.url,kind:"No Fun placeholder billing / permalink review",
+   detail:a.title+" → "+b.title+" (same dated venue and named artist; verify occurrence identity)",approvedStartsAt:a.startsAt,observedStartsAt:b.startsAt});
  }
  // Renamed Off Beat permalinks are not fresh shows. Report, do not edit.
  const oldOffbeat=uniqueMatches(approved.filter(e=>e.startsAt?.slice(0,10)>=today),offbeatOccurrence);

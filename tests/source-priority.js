@@ -31,11 +31,12 @@ assert.equal(byId["soundcontrol-pdx"].venue,null,"Promoter is never treated as a
 assert.equal(byId["black-water"].status,"pilot-enabled","Keep public Google Calendar intake on");
 assert.equal(byId["high-water"].status,"pilot-enabled","Provider-approved TreeTix feed is read-only; direct venue host is still blocked");
 assert.equal(byId["no-fun"].priority,"secondary");
-assert.equal(byId["no-fun"].status,"paused-secondary","No Fun must not dominate scheduled discovery");
+assert.equal(byId["no-fun"].status,"pilot-enabled","No Fun review-only discovery is restored");
+assert(!require("../discovery/trusted-sources.json").sources.some(s=>s.id==="no-fun"),"No Fun remains review-only");
 assert.equal(byVenue["no-fun"].tier,"expansion","No Fun is secondary, not a top core source");
 const enabled=sources.filter(s=>s.status==="pilot-enabled");
-assert.deepEqual(enabled.map(s=>s.id),["black-water","high-water","soundcontrol-pdx","twilight","coffin-club","star-theater","dantes","roseland","wonder-ballroom","hawthorne-theatre","crystal-ballroom","revolution-hall","turn-turn-turn","kenton-club","mississippi-polaris","holocene","starday-tavern","the-off-beat","aladdin-theater","mission-theater","nova-pdx","lolas-room","showdown","45-east","doug-fir","the-six","mammoth-nw","the-1905","jack-london-revue","alberta-street-pub","alberta-rose-theatre","a-beat-happening","atlantis-lounge","realm-pdx","oregon-convention-center","sos-booking","stumptown-music-hall","monqui-presents"]);
-assert(enabled.every(s=>["venuepilot-public-api","black-water-ics","treetix-public-json","promoter-list-html","twilight-html","star-theater-html","hosted-venue-html","dantes-live-html","wonder-ballroom-html","revolution-events-html","crystal-official-html","mississippi-polaris-html","holocene-event-html","starday-google-html","kenton-official-html","turnturnturn-opendate","offbeat-official-html","aladdin-official-html","mission-official-html","nova-official-schema","lolas-mcmenamins-html","showdown-original-html","45east-redcube-original","mammoth-original-promoter","turntable-1905-ssr","alberta-squarespace-json","jack-london-original-html","alberta-rose-original-html","doug-fir-original-html","a-beat-happening-squarespace","atlantis-original-html","realm-calendar","occ-calendar","sos-booking-calendar","stumptown-axs-html","monqui-promoter-html","six-original-html"].includes(s.adapter)),"Never run unverified adapters");
+assert.deepEqual(enabled.map(s=>s.id),["black-water","high-water","soundcontrol-pdx","twilight","coffin-club","star-theater","dantes","roseland","wonder-ballroom","hawthorne-theatre","crystal-ballroom","revolution-hall","turn-turn-turn","kenton-club","mississippi-polaris","holocene","starday-tavern","no-fun","the-off-beat","aladdin-theater","mission-theater","nova-pdx","lolas-room","showdown","45-east","doug-fir","the-six","mammoth-nw","the-1905","jack-london-revue","alberta-street-pub","alberta-rose-theatre","a-beat-happening","atlantis-lounge","realm-pdx","oregon-convention-center","sos-booking","stumptown-music-hall","monqui-presents"]);
+assert(enabled.every(s=>["squarespace-json","venuepilot-public-api","black-water-ics","treetix-public-json","promoter-list-html","twilight-html","star-theater-html","hosted-venue-html","dantes-live-html","wonder-ballroom-html","revolution-events-html","crystal-official-html","mississippi-polaris-html","holocene-event-html","starday-google-html","kenton-official-html","turnturnturn-opendate","offbeat-official-html","aladdin-official-html","mission-official-html","nova-official-schema","lolas-mcmenamins-html","showdown-original-html","45east-redcube-original","mammoth-original-promoter","turntable-1905-ssr","alberta-squarespace-json","jack-london-original-html","alberta-rose-original-html","doug-fir-original-html","a-beat-happening-squarespace","atlantis-original-html","realm-calendar","occ-calendar","sos-booking-calendar","stumptown-axs-html","monqui-promoter-html","six-original-html"].includes(s.adapter)),"Never run unverified adapters");
 assert.equal(byId["high-limit"].status,"adapter-needed","High Limit is research/implementation work, not a working importer");
 assert.equal(byId["coffin-club"].status,"pilot-enabled");
 assert.equal(byId["coffin-club"].adapter,"venuepilot-public-api");
@@ -48,10 +49,10 @@ const {reportPriorityCoverage}=require("../scripts/report-priority-coverage");
 const {audit}=require("../scripts/audit-venue-coverage");
 const summary=reportPriorityCoverage(audit("2026-10-21"));
 assert(summary.includes("Black Water")&&summary.includes("High Water Mark Lounge")&&summary.includes("Hawthorne Theatre"),"Summary must cover owner-selected venues");
-assert(summary.includes("No Fun:** paused-secondary"),"Summary must clearly disclose paused secondary ingest");
+assert(summary.includes("No Fun:** pilot-enabled"),"Summary must clearly disclose review-only secondary intake");
 assert(summary.includes("Adapter needed"),"Gaps must not appear as complete integration");
 for(const id of ["roseland","hawthorne-theatre","dantes","wonder-ballroom","crystal-ballroom","revolution-hall"])assert.equal(byId[id].status,"pilot-enabled",id+" passed a live GitHub-runner probe");
-console.log("PASS — owner-ranked venues, current verified calendar coverage, and No Fun daily intake paused.");
+console.log("PASS — owner-ranked venues, current verified calendar coverage, and No Fun secondary review-only intake restored.");
 
 assert.equal(byVenue["show-bar"].ingestionStatus,"active-adapter","Show Bar has independent venue identity backed by verified original event cards");
 assert(!byVenue["revolution-hall"].aliases?.some(s=>/show\s*bar/i.test(s)),"Never merge Show Bar into main-hall venue aliases");

@@ -45,6 +45,11 @@ function coverage(records, from) {
     // A plus-delimited title is a research lead only, never identity evidence.
     for(const a of [...(e.sourcePerformers||[]),...(e.performerLinks||[])]) add({name:a.name},"research-needed");
     if(!review) {
+      // Untyped support text is a research lead, not an identity assertion.
+      if(e.discovery?.sourceId==="mississippi-polaris"&&e.sourceBilling){
+        const bill=extractLineupCandidates(e.title+" with "+e.sourceBilling);
+        for(const name of bill.candidates)add({name},"research-needed");
+      }
       for(const name of unresolved) add({name},"research-needed");
       if(e.title.includes(" + ")) for(const name of e.title.split(" + ")) add({name:name.trim()},"research-needed");
       else if(e.title.includes(",")) {
@@ -76,10 +81,10 @@ function coverage(records, from) {
   const p0=events.filter(e=>e.priority==="P0");
   const punch = new Map();
   for (const e of events) for (const a of e.actionableEmbeds) {
-    // Source-only URL hashes are occurrence leads, not reusable artist identities.
-    if (!a.artistId || a.artistId.startsWith("bandcamp-link-")) continue;
+    // Include exact source-linked artists as research leads, not global identities.
+    if (!a.artistId) continue;
     const item = punch.get(a.artistId) || {artistId:a.artistId,name:a.name,url:a.url,
-      nearestDate:e.date,appearances:0,events:[]};
+      nearestDate:e.date,sourceOnly:a.artistId.startsWith("bandcamp-link-"),appearances:0,events:[]};
     item.appearances += 1;
     item.events.push({id:e.id,date:e.date,title:e.title,venue:e.venue,url:e.url});
     punch.set(a.artistId,item);
@@ -122,7 +127,7 @@ function report(c) {
   }
   lines.push("","## Verified links awaiting independently retrievable players","");
   if (!c.embedPunchList.length) lines.push("None.");
-  for (const item of c.embedPunchList) lines.push("- "+safe(item.name)+" · "+item.url+" · nearest "+item.nearestDate+
+  for (const item of c.embedPunchList) lines.push("- "+safe(item.name)+" · "+item.url+" · nearest "+item.nearestDate+(item.sourceOnly?" · source-linked research lead":"")+
     " · "+item.appearances+" affected appearance"+(item.appearances===1?"":"s")+" · "+
     item.events.map(e=>safe(e.venue)+" / "+safe(e.title)+" ("+e.id+")").join("; "));
   lines.push("","## Review queue — earliest first","");

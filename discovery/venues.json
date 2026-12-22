@@ -356,7 +356,7 @@
       "ingestionStatus": "active-adapter",
       "calendarUrl": "https://www.nofunportland.com/events",
       "aliases": [],
-      "notes": "Technically working Squarespace adapter, but daily automated intake is paused by editorial priority. Keep previously approved events; source can be re-enabled intentionally later. Explicitly secondary for fresh discovery; editorial group and technical source pause are separate.",
+      "notes": "Secondary Squarespace calendar intake restored for editorial review only after missing and stale bills were found; existing conflict holds remain. No automatic publication or feature priority.",
       "editorialPreference": "secondary"
     },
     {
@@ -715,7 +715,7 @@
   "editorialPreferencePolicy": {
     "preferred": "Explicit user favorites and previously selected priority venues. Research and intake these at the same full-active priority as other relevant scene venues; do not treat this list as a strict rank.",
     "scene": "Fully relevant additional venues: just as eligible for active coverage, source research, and adapter investment as preferred venues. This category distinguishes provenance of preference, NOT lower editorial priority.",
-    "secondary": "Keep approved events; do not prioritize fresh broad discovery at the changed-purpose Fixin' To or paused No Fun unless a bill merits special consideration or user requests it.",
+    "secondary": "Keep approved events; No Fun is collected for review at secondary priority. Do not prioritize fresh broad discovery at the changed-purpose Fixin' To unless a bill merits special consideration or user requests it.",
     "access": "An absent, blocked, unfinished, or unopenable feed is an engineering gap, never evidence of zero shows or a reason to lower editorial priority."
   },
   "editorialActiveVenueIds": [

@@ -88,7 +88,7 @@ assert.equal(audit.totals.withPlayer,3);
 assert.equal(audit.totals.withBandcamp,5);
 assert.equal(audit.distinctPlayableArtists,2);
 assert.equal(audit.windows.P2.withPlayer,1);
-assert.deepEqual(audit.embedPunchList,[]);
+assert.deepEqual(audit.embedPunchList.map(a=>[a.name,a.url,a.sourceOnly]),[["Other Act","https://other-act.bandcamp.com",true],["Sample DJ","https://another-dj.bandcamp.com",true]],"Exact source-linked leads appear in research queue but remain source-only");
 assert.match(report(audit),/No absence of Bandcamp/);
 
 const danDuval=make("auto-starday-tavern-2026-12-22-72715d852167",{
@@ -491,3 +491,57 @@ for(const e of [winter,best]){
  assert(canonicalP0.events.some(r=>r.id===e.id&&r.reviewed));
 }
 assert.equal(canonicalP0.p0Resolved,false,"Classification repair never proves full roster or recording coverage");
+
+ 
+// December 22/23: verified link-only recordings and complete scope dispositions
+// are not equivalent to resolved rosters or actual embedded players.
+const dec23ReviewIds = [
+  "auto-alberta-street-pub-2026-12-23-ce40741db366",
+  "auto-starday-tavern-2026-12-23-633a3072d3da",
+  "auto-alberta-rose-theatre-2026-12-23-7e71027fff48",
+  "auto-atlantis-lounge-2026-12-23-43af7e692119",
+  "auto-no-fun-2026-12-23-7cd598c24013",
+  "auto-starday-tavern-2026-12-23-4d786bb9412f",
+  "auto-jack-london-revue-2026-12-23-68fcf95c01d1",
+  "auto-turn-turn-turn-2026-12-23-0e2444459225",
+  "auto-showdown-2026-12-23-c9c52384b153",
+  "auto-twilight-2026-12-23-aaef1bbc17bd",
+  "auto-nova-pdx-2026-12-23-27c7b5a7a0f6",
+  "auto-coffin-club-2026-12-23-369e4655b1a5"
+];
+const dec23ReviewRecords = dec23ReviewIds.map(byId);
+assert(dec23ReviewRecords.every(Boolean));
+const dec23Review = coverage(dec23ReviewRecords,"2026-12-22");
+assert.equal(dec23Review.p0Scope.length,12);
+assert(dec23Review.p0ReviewComplete);
+assert(!dec23Review.p0Resolved);
+const expectedLinkNames = [
+  ["Ben Rice’s Christmas Guitar Summit",["Ben Rice","PDX Hustle"]],
+  ["THE THREE DS",["The Three Ds","Jessica Dover","John Dover","Mike Doolin"]],
+  ["Whiskey Wednesday with Intermediate Two-Step Lessons and The James Sasser Quintet",["James Sasser"]]
+];
+const dec23Prepared=program.prepare(dec23ReviewRecords);
+for(const [title,names] of expectedLinkNames) {
+  const e=dec23Prepared.find(e=>e.title===title);
+  const row=dec23Review.events.find(r=>r.id===e.id);
+  assert.deepEqual(row.linkOnly.map(a=>a.name),names);
+  assert.deepEqual(row.playable,[]);
+  assert.deepEqual(row.unreviewedNames,[]);
+  for(const act of e.musicLineup) assert.equal(program.playerType(act),null);
+  assert(!program.prepare([{...e,url:"https://invalid.example/changed",musicLineup:undefined}])[0].musicLineup?.length);
+}
+const showdownDec23=dec23Review.events.find(e=>e.title.startsWith("Whiskey Wednesday"));
+assert(showdownDec23.acts.some(a=>a.name==="TK's Four Dollars Short"&&a.status==="identity-hold"),"Support added in original dated heading must appear in acceptance audit");
+const jlrDec23=dec23Review.events.find(e=>e.title==="THE THREE DS");
+assert(jlrDec23.rosterUnverified,"Additional unnamed full-band personnel remain held");
+assert.equal(dec23Review.windows.P0.linkOnlyArtistOccurrences,7);
+for(const name of ["Ben Rice","PDX Hustle","The Three Ds","Jessica Dover","John Dover","Mike Doolin","James Sasser"]) {
+  const row=dec23Review.embedPunchList.find(a=>a.name===name);
+  assert(row && row.artistId && row.appearances===1 && row.url.includes("/album/"));
+}
+// An unrelated same-name artist does not inherit the reviewed link. A shared
+// label/artist catalog root is not enough to identify the co-front vocalist.
+for (const [name, url] of [["Ben Rice","https://benricemusic.bandcamp.com/"],["Jessica Dover","https://johndover.bandcamp.com/"]]) {
+  const other=make("different-"+name,{title:name,sourcePerformers:[{name,urls:[url]}]});
+  assert(!reviewedArtistIdentities(other).some(a=>a.name===name));
+}

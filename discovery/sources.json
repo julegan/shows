@@ -296,7 +296,7 @@
     {
       "id": "no-fun",
       "name": "No Fun",
-      "status": "paused-secondary",
+      "status": "pilot-enabled",
       "adapter": "squarespace-json",
       "url": "https://www.nofunportland.com/events?format=json-pretty",
       "baseUrl": "https://www.nofunportland.com",
@@ -316,7 +316,7 @@
           "reason": "Prior conflicting When We Met venue date and competing listing; organizer clarification required"
         }
       ],
-      "reason": "Pause automatic daily intake to prevent a secondary venue from dominating review queues. Keep existing approved SHOWS listings and this tested adapter for future opt-in/manual use; do not auto-fetch until the owner explicitly re-enables it.",
+      "reason": "Owner-approved restoration of secondary, review-only intake after the December lookahead found missing and stale bills. Historical conflict holds remain; no trusted publication.",
       "venueRegistryId": "no-fun"
     },
     {

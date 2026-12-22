@@ -140,11 +140,54 @@ function urlOf(item,src){
   if(!promoterLink)u.search="";u.hash="";return u.href;
  }catch(_){return null;}
 }
+// Source-specific: only copy labeled clocks and Bandcamp links tied to a named
+// artist in a single original source paragraph. Unmatched names remain leads.
+function normalizeNoFun(item){
+ const raw=String(item.body||item.description||"");
+ const decode=v=>String(v||"").replace(/&amp;/gi,"&").replace(/&(?:nbsp|#160);/gi," ").replace(/&#39;|&apos;|&#8217;|&rsquo;/gi,"'").replace(/&bull;|&#8226;/gi,"•").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+ const body=decode(raw),title=decode(item.title);
+ if(/\b(cancelled|canceled|postponed|rescheduled)\b/i.test(title))return {...item,noFunHold:"Original title indicates status change"};
+ let date;try{date=localTime(item.startDate??item.startTime??item.start).slice(0,10).split("-").map(Number)}catch(_){return item;}
+ const clock=(re)=>{const m=body.match(re);return m?adapters.wallToPacific(...date,adapters.time24(m[1])):null};
+ const doorsDate=clock(/\b(\d{1,2}(?::\d{2})?\s*[ap]m)\s*doors\b/i)||clock(/\bdoors\s*:?\s*(\d{1,2}(?::\d{2})?\s*[ap]m)\b/i);
+ const show=clock(/\b(\d{1,2}(?::\d{2})?\s*[ap]m)\s*(?:music|show)\b/i)||clock(/\b(?:music|show)\s*(?:at|:)?\s*(\d{1,2}(?::\d{2})?\s*[ap]m)\b/i);
+ const names=title.split(/\s*[•]\s*/).filter(n=>n&&!/^TBA$/i.test(n));
+ const paras=[...raw.matchAll(/<(p|h[1-6])\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(m=>m[2]);
+ const paragraphs=paras.map(decode);
+ const sourcePerformers=names.map(name=>{
+  const key=name.toLowerCase(),urls=new Set();
+  for(let i=0;i<paras.length;i++){
+   // A name-only heading followed by its link-only paragraphs is also a
+   // valid source card; stop as soon as prose or another name begins.
+   const label=paragraphs[i].toLowerCase();
+   if(!label.includes(key)||names.filter(n=>label.includes(n.toLowerCase())).length!==1)continue;
+   let p=paras[i];
+   if(label===key)for(let j=i+1;j<Math.min(i+5,paras.length);j++){
+    if(!/^https?:\/\/\S+$/i.test(paragraphs[j])&&!/^(?:bandcamp|instagram|facebook|website|linktree|soundcloud|youtube)$/i.test(paragraphs[j]))break;
+    p+=" "+paras[j];
+   }
+   for(const m of p.matchAll(/<a\b[^>]*href=["']([^"']+)["']/gi)){
+    try{const u=new URL(m[1].replace(/&amp;/gi,"&"));
+     if(u.protocol==="https:"&&/^[a-z0-9-]+\.bandcamp\.com$/i.test(u.hostname)&&!u.username&&!u.password&&!u.port)urls.add(u.origin+u.pathname);
+    }catch(_){}
+   }
+  }
+  return {name,urls:urls.size===1?[...urls]:[]};
+ });
+ const live=!!show&&(title.includes("•")||/\blive (?:electronic )?music\b/i.test(body))&&!/\b(?:karaoke|trivia|DJ|disco night)\b/i.test(title);
+ const exact=!!show&&(!doorsDate||Date.parse(doorsDate)<=Date.parse(show));
+ const price=body.match(/\$\d+(?:\.\d{2})?\s*(?:at the door\s*)?(?:cash(?: only)?)/i)?.[0];
+ return {...item,...(exact?{startDate:show,verifiedOriginalShowTime:true,doorsDate,timeEvidence:"Original event explicitly labels music/show time"}:{}),
+  sourceVerifiedMusic:live,sourceFormat:live?"live":undefined,sourceAge:/\b21\s*\+/.test(body)?"21+":undefined,sourcePrice:price,
+  ...(live&&title.includes("•")?{sourcePerformers,sourceBilling:names.join(" • ")}:{})};
+}
 function music(item){return classifyEvent(item).category==="Music";}
 function categoryOf(item){return classifyEvent(item).category;}
 function extract(item,src,now){
  if(!item||typeof item!=="object")return {hold:"Unusable source object"};
  const title=tidy(item.title),url=urlOf(item,src);
+ if(src.id==="no-fun"&&item.noFunHold)return {hold:item.noFunHold,title,url};
+ if(src.id==="no-fun"&&/^closed$/i.test(title))return {skip:"Venue closure, not an event",title,url};
  if(!title||!url)return {hold:"Missing title or primary event permalink",title};
  // Every dated venue event is eligible; classify rather than discard unrelated categories.
  const stamp=item.startDate??item.startTime??item.start;
@@ -208,7 +251,7 @@ function extract(item,src,now){
  }
  // Pilot only on the official Twilight adapter, which extracts typed musical
  // performers from its event schema. This never changes the source trust lane.
- const sourcePerformers=["twilight-html","stumptown-axs-html"].includes(src.adapter)&&category==="Music"&&Array.isArray(item.sourcePerformers)?item.sourcePerformers:null;
+ const sourcePerformers=["twilight-html","stumptown-axs-html","squarespace-json"].includes(src.adapter)&&category==="Music"&&Array.isArray(item.sourcePerformers)?item.sourcePerformers:null;
  const artistReview=sourceArtistReview(sourcePerformers);
  const artistStyles=artistReview?.evidence.flatMap(a=>a.styles)||[];
  const musicStyles=[...new Set([...classification.musicStyles,...artistStyles])];
@@ -216,11 +259,11 @@ function extract(item,src,now){
  const identity=src.adapter==="stumptown-axs-html"?"axs:"+promoter.axsEvent(url).id:src.adapter==="turntable-1905-ssr"?url+"|performance:"+String(item.sourcePerformanceId||""):src.adapter==="black-water-ics"?String(item.uid||url)+"|"+date:src.adapter==="kenton-official-html"?url+"|"+norm(title):url;
  const id="auto-"+src.id+"-"+date+"-"+crypto.createHash("sha256").update(identity).digest("hex").slice(0,12);
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
- const dj=["realm-calendar","six-original-html"].includes(src.adapter)&&item.sourceFormat==="dj";
- const live=src.adapter==="six-original-html"&&item.sourceFormat==="live";
- const exactShow=(verifiedTicket||src.adapter==="six-original-html")&&item.verifiedOriginalShowTime===true;
+ const dj=["realm-calendar","six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="dj";
+ const live=["six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="live";
+ const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
  return {event:{
-  id,title,subtitle:src.adapter==="stumptown-axs-html"&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,
+  id,title,subtitle:["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,
   tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),exactShow?"Source-confirmed show time":"Time needs confirmation",dj?"Source-listed DJ set":live?"Source-listed live music":"Format needs confirmation"],
   musicStyles,eventFormat:dj?"dj":live?"live":"unverified",
   ...(sourcePerformers?.length?{sourcePerformers}:{}),
@@ -229,9 +272,9 @@ function extract(item,src,now){
   ...(classification.evidenceUrl?{classificationSourceUrl:classification.evidenceUrl}:{}),
   startTimeKind:dateOnly?"date-only":exactShow?"show":"listed",startsAt:start,endsAt:null,
   ...(exactShow&&item.doorsDate?{doorsAt:localTime(item.doorsDate)}:{}),venue:item.venue||src.venue,address:item.address===undefined?src.address:item.address,neighborhood:item.neighborhood||src.neighborhood||"Not confirmed",
-  price:"See organizer for current admission",free:null,age:exactShow&&item.sourceAge?tidy(item.sourceAge,100):"Not published",
+  price:src.id==="no-fun"&&item.sourcePrice?item.sourcePrice:"See organizer for current admission",free:null,age:exactShow&&item.sourceAge?tidy(item.sourceAge,100):"Not published",
   ...(exactShow&&item.sourceTicket?{sourceTicketProvider:item.sourceTicket.provider,sourceTicketId:item.sourceTicket.id,sourceTicketUrl:item.sourceTicket.url}:{}),
-  ...(src.adapter==="stumptown-axs-html"&&item.sourceBilling?{sourceBilling:tidy(item.sourceBilling,500)}:{}),
+  ...(["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?{sourceBilling:tidy(item.sourceBilling,500)}:{}),
   description:"Automatically discovered from a primary venue or promoter listing. "+tidy(item.timeEvidence||"The listed time may mean doors instead of performance; confirm with organizer.")+" "+tidy(item.description||item.excerpt||item.body||""),
   source:src.name,url,icon:category==="Music"?"♫":"◇",sourceCheckedAt:asof,verificationMethod:"Automated venue data; editorial date, time, event type and cancellation verification required",
   ...(item.venueLocationEvidence?{venueLocationEvidence:item.venueLocationEvidence}:{}),
@@ -243,7 +286,7 @@ function extract(item,src,now){
    ...(src.adapter==="turntable-1905-ssr"?{sourcePerformanceId:item.sourcePerformanceId,sourceShowId:item.sourceShowId}:{}),
    ...(src.adapter==="alberta-rose-original-html"&&item.sourceTicketId?{sourceTicketId:item.sourceTicketId}:{}) ,
   addedIn:"auto-discovery-"+asof,discovery:{sourceId:src.id,method:"primary-source-collection",
-    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html","six-original-html"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
+    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html","six-original-html","squarespace-json"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
        {verifiedOriginalShowTime:true}:{})}
  },...(item.sourceDates?{sourceDates:item.sourceDates}:{}),
  ...(src.id==="coffin-club"&&item.description?{sourceContext:tidy(item.description,400)}:{})};
@@ -308,7 +351,8 @@ function reconcile(existing,records){
   const is1905Session=b.discovery?.sourceId==="the-1905"&&a.venue==="The 1905"&&b.venue==="The 1905"&&
    /^\d+$/.test(String(a.sourcePerformanceId||""))&&/^\d+$/.test(String(b.sourcePerformanceId||""))&&
    String(a.sourcePerformanceId)!==String(b.sourcePerformanceId);
-  if(a.venue!==b.venue||a.startTimeKind!=="listed"||b.startTimeKind!=="listed"||a.startsAt===b.startsAt||(a.url===b.url&&!is1905Session))return false;
+  const confirmedMississippi=[a,b].every(e=>e.discovery?.sourceId==="mississippi-polaris"&&e.startTimeKind==="show"&&e.discovery?.verifiedOriginalShowTime===true);
+  if(a.venue!==b.venue||(!confirmedMississippi&&(a.startTimeKind!=="listed"||b.startTimeKind!=="listed"))||a.startsAt===b.startsAt||(a.url===b.url&&!is1905Session))return false;
   if(a.venue==="Holocene"&&b.discovery?.sourceId==="holocene"){
    const official=url=>/^https:\/\/www\.holocene\.org\/(?:events\/20\d\d-\d\d-\d\d-[^?#/]+|event\/[^?#]+\/holocene\/portland\/?)(?:[?#].*)?$/i.test(url||"");
    const minutes=Math.abs(Date.parse(a.startsAt)-Date.parse(b.startsAt))/60000;
@@ -745,6 +789,7 @@ async function fetchItems(source){
  }
  let json;try{json=JSON.parse(body)}catch(_){throw Error("Venue returned non-JSON response");}
  return itemsOf(json).map(item=>{
+  if(source.id==="no-fun")item=normalizeNoFun(item);
   const raw=item.assetUrl||item.image?.assetUrl||item.image?.url||item.thumbnailUrl;
   const url=adapters.artworkCandidate(raw,source.url);
   return url?{...item,artwork:{url,sourceUrl:source.url,origin:"official-event-page",credit:"Venue event listing",usageApproved:null}}:item;
@@ -986,4 +1031,4 @@ async function run(opts={}){
  return {...reviewResult,karaokeReclassified:karaoke.changed,output};
 }
 if(require.main===module)run().catch(e=>{console.error("Discovery failed: "+e.message);process.exitCode=1;});
-module.exports={localTime,localDay,discoveryEndDay,DISCOVERY_HORIZON_DAYS,parseFile,itemsOf,urlOf,music,categoryOf,extract,reconcile,fetchItems,run,artistPilotMetrics,renderArtistPilot};
+module.exports={normalizeNoFun,localTime,localDay,discoveryEndDay,DISCOVERY_HORIZON_DAYS,parseFile,itemsOf,urlOf,music,categoryOf,extract,reconcile,fetchItems,run,artistPilotMetrics,renderArtistPilot};

@@ -40,14 +40,18 @@ function parseCard(chunk,source){
  if(!title||!tm)return {hold:"Original listing missing title or labeled showtime",title,url:fullUrl};
  const startDate=wallToPacific(year,month,day,time24(tm[1]));
  if(!startDate)return {hold:"Invalid Pacific dated performance time",title,url:fullUrl};
+ let doorsDate;
  if(doors){
   const doorStart=wallToPacific(year,month,day,time24(doors[1]));
   if(!doorStart||Date.parse(startDate)<Date.parse(doorStart))return {hold:"Showtime earlier than doors",title,url:fullUrl};
+  doorsDate=doorStart;
  }
  const image=chunk.match(/<div\b[^>]*class=["']event__image["'][^>]*>[\s\S]*?<img\b[^>]*src=["']([^"']+)["']/i)?.[1];
  const imageUrl=image&&artworkCandidate(image,source.url);
+ const ageText=decode(chunk);
+ const sourceAge=/\b(?:ages?\s*21\s*(?:and up|\+)|21\s*\+)(?:\s|$)/i.test(ageText)?"21+":/\ball ages\b/i.test(ageText)?"All ages":null;
  const supporting=decode(chunk.match(/<h4\b[^>]*>([\s\S]*?)<\/h4>/i)?.[1]);
- return {title,fullUrl,venue,startDate,address:source.addresses?.[venue]||null,neighborhood:venue==="Polaris Hall"?"Humboldt":"Boise",sourceVerifiedMusic:!!(/live band|concert|music/i.test(supporting)),verifiedOriginalShowTime:true,
+ return {title,fullUrl,venue,startDate,address:source.addresses?.[venue]||null,neighborhood:venue==="Polaris Hall"?"Humboldt":"Boise",sourceVerifiedMusic:!!(/live band|concert|music/i.test(supporting)),verifiedOriginalShowTime:true,doorsDate,sourceAge,sourceBilling:supporting||undefined,
    description:"Original Mississippi/Polaris room-verified official event listing"+(supporting?". Supporting artists: "+supporting.slice(0,180):""),
    timeEvidence:"Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue",
    ...(imageUrl?{artwork:{url:imageUrl,sourceUrl:source.url,origin:"official-venue-calendar",credit:"Venue-provided event flyer",usageApproved:null}}:{})};
