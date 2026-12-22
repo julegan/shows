@@ -32,6 +32,8 @@ assert.equal(parsed.length,2,"Repeated cards deduplicated");
 assert.equal(parsed[0].title,"The Fourth Wall");
 assert.equal(parsed[1].venue,"Polaris Hall");
 assert.equal(parsed[0].startDate,"2026-10-23T03:00:00.000Z");
+assert.equal(parsed[0].doorsDate,"2026-10-23T02:00:00.000Z");
+assert.equal(parsed[0].sourceBilling,"Supporting Act");
 assert.equal(parsed[0].artwork.usageApproved,null);
 assert.equal(parsed[0].artwork.sourceUrl,src.url);
 assert.match(parseCard(card("Polaris Hall","16896",ph,"Bedouine","Thursday, October 22, 2026"),src).hold,/room disagree/);
@@ -42,6 +44,9 @@ assert.match(parseCard(card("Mississippi Studios","16896",ms,"The Fourth Wall","
 const {extract,reconcile}=require("../scripts/discover-events");
 const now=new Date("2026-10-21T20:00:00-07:00");
 const rows=parsed.map(x=>extract(x,{...src,adapter:"mississippi-polaris-html",name:"Mississippi / Polaris",address:null,neighborhood:"Portland"},now));
+assert.equal(rows[0].event.startTimeKind,"show");
+assert.equal(rows[0].event.doorsAt,"2026-10-22T19:00:00-07:00");
+assert.equal(rows[0].event.sourceBilling,"Supporting Act");
 assert(rows.every(x=>x.event),"Both independent rooms produce review candidates");
 assert.equal(reconcile([],rows).accepted.length,2);
 const early=rows[0].event;

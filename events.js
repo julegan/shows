@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-21",
+  "sourceCheckedAt": "2026-12-22",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2411,
-  "addedOccurrences": 17,
-  "batchId": "review-2026-12-21-holiday-coverage",
+  "totalOccurrences": 2432,
+  "addedOccurrences": 21,
+  "batchId": "review-2026-12-22-lookahead-coverage",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -380,11 +380,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "review-2026-12-21-six-goodfoot",
       "addedOccurrences": 6
+    },
+    {
+      "batchId": "review-2026-12-21-holiday-coverage",
+      "addedOccurrences": 17
     }
   ],
-  "newLiveBills": 7,
-  "newDjNights": 3,
-  "musicOccurrences": 864
+  "newLiveBills": 20,
+  "newDjNights": 1,
+  "musicOccurrences": 897
 };
 window.SHOWS_EVENTS = [
   {
@@ -69932,10 +69936,12 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-no-fun-2026-12-29-32edecf7f70d",
     "title": "Alexa Lee • Fleur Du Mal • Etta Dean",
-    "subtitle": "Music",
+    "subtitle": "Alexa Lee • Fleur Du Mal • Etta Dean",
     "category": "Music",
     "tags": [
-      "Music"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
     "musicStyles": [],
     "eventFormat": "live",
@@ -69945,61 +69951,51 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "$10 at the door",
+    "price": "$10 at the door (cash only)",
     "free": false,
     "age": "21+",
-    "description": "Current original No Fun bill names Alexa Lee • Fleur Du Mal • Etta Dean. Doors 7 PM, music 8 PM; $10 cash at the door.",
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Alexa Lee • Fleur Du Mal • Etta Dean.",
     "source": "No Fun",
     "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "No Fun",
-        "url": "https://www.nofunportland.com/events/etta-dean-tba-tba",
-        "kind": "organizer",
-        "checkedAt": "2026-10-18",
-        "originalCategories": []
-      },
-      {
-        "name": "No Fun",
         "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-18",
     "discovery": {
       "sourceId": "no-fun",
-      "method": "primary-source-collection"
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     },
     "doorsAt": "2026-12-29T19:00:00-08:00",
-    "classificationEvidence": "Current dated original venue lineup and music start time.",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
     "classificationSourceUrl": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
     "sourcePerformers": [
       {
         "name": "Alexa Lee",
-        "urls": [
-          "https://www.instagram.com/softspot_band/"
-        ]
+        "urls": []
       },
       {
         "name": "Fleur Du Mal",
-        "urls": [
-          "https://www.instagram.com/fleurdumalmusic/"
-        ]
+        "urls": []
       },
       {
         "name": "Etta Dean",
         "urls": [
-          "https://ettadean.bandcamp.com/",
-          "https://www.instagram.com/ettatheghost/"
+          "https://ettadean.bandcamp.com/"
         ]
       }
-    ]
+    ],
+    "sourceBilling": "Alexa Lee • Fleur Du Mal • Etta Dean"
   },
   {
     "id": "auto-jack-london-revue-2026-12-29-d3a54ad007e5",
@@ -73500,10 +73496,12 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-no-fun-2027-01-02-a604e3510c8d",
     "title": "Tito Padrino • 61TO16 • First-Class Martians",
-    "subtitle": "Music",
+    "subtitle": "Tito Padrino • 61TO16 • First-Class Martians",
     "category": "Music",
     "tags": [
-      "Music"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
     "musicStyles": [],
     "eventFormat": "live",
@@ -73513,62 +73511,53 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "$10 at the door",
+    "price": "$10 at the door (cash only)",
     "free": false,
     "age": "21+",
-    "description": "Current original No Fun bill names Tito Padrino • 61TO16 • First-Class Martians. Doors 7 PM, music 8 PM; $10 cash at the door.",
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Tito Padrino • 61TO16 • First-Class Martians.",
     "source": "No Fun",
     "url": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "No Fun",
-        "url": "https://www.nofunportland.com/events/tito-padrino-61to16-tba",
-        "kind": "organizer",
-        "checkedAt": "2026-10-18",
-        "originalCategories": []
-      },
-      {
-        "name": "No Fun",
         "url": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-18",
     "discovery": {
       "sourceId": "no-fun",
-      "method": "primary-source-collection"
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     },
     "doorsAt": "2027-01-02T19:00:00-08:00",
-    "classificationEvidence": "Current dated original venue lineup and music start time.",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
     "classificationSourceUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
     "sourcePerformers": [
       {
         "name": "Tito Padrino",
         "urls": [
-          "https://titopadrino.bandcamp.com/",
-          "https://www.titopadrino.com/"
+          "https://titopadrino.bandcamp.com/"
         ]
       },
       {
         "name": "61TO16",
-        "urls": [
-          "https://www.61to16.com/"
-        ]
+        "urls": []
       },
       {
         "name": "First-Class Martians",
         "urls": [
-          "https://firstclassmartians.bandcamp.com/music",
-          "https://linktr.ee/firstclassmartians"
+          "https://firstclassmartians.bandcamp.com/music"
         ]
       }
-    ]
+    ],
+    "sourceBilling": "Tito Padrino • 61TO16 • First-Class Martians"
   },
   {
     "id": "auto-dantes-2027-01-02-e33bc93ed486",
@@ -77055,10 +77044,12 @@ window.SHOWS_EVENTS = [
   {
     "id": "review-no-fun-2027-01-08-26d73b8f6e34",
     "title": "Brazen Bull • The Fine Print • Pothole Hotline",
-    "subtitle": "Music",
+    "subtitle": "Brazen Bull • The Fine Print • Pothole Hotline",
     "category": "Music",
     "tags": [
-      "Music"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
     "musicStyles": [],
     "eventFormat": "live",
@@ -77068,40 +77059,36 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR",
     "neighborhood": "Buckman",
-    "price": "$10 at the door",
+    "price": "$10 at the door (cash only)",
     "free": false,
     "age": "21+",
-    "description": "Current original dated bill. Doors 7 PM; music 8 PM; cash only.",
-    "source": "Portland Show-Guide (PC-PDX)",
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Brazen Bull • The Fine Print • Pothole Hotline.",
+    "source": "No Fun",
     "url": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sources": [
       {
-        "name": "Portland Show-Guide (PC-PDX)",
+        "name": "No Fun",
         "url": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
     "addedIn": "review-2026-12-21-holiday-coverage",
     "sourceCategories": [],
-    "classificationEvidence": "Current original dated bill. Doors 7 PM; music 8 PM; cash only.",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
     "classificationSourceUrl": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
     "sourcePerformers": [
       {
         "name": "Brazen Bull",
-        "urls": [
-          "https://www.instagram.com/brazenbullpdx/"
-        ]
+        "urls": []
       },
       {
         "name": "The Fine Print",
-        "urls": [
-          "https://www.thefineprintpdx.com/"
-        ]
+        "urls": []
       },
       {
         "name": "Pothole Hotline",
@@ -77110,7 +77097,13 @@ window.SHOWS_EVENTS = [
         ]
       }
     ],
-    "doorsAt": "2027-01-08T19:00:00-08:00"
+    "doorsAt": "2027-01-08T19:00:00-08:00",
+    "sourceBilling": "Brazen Bull • The Fine Print • Pothole Hotline",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
   },
   {
     "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
@@ -77845,53 +77838,69 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-no-fun-2027-01-09-7dd9d3e98652",
-    "title": "Walter Moses Band • TBA • TBA",
-    "subtitle": "Source-discovered venue event · details need review",
+    "title": "Zero Cool • Walter Moses Band • Cawblin",
+    "subtitle": "Zero Cool • Walter Moses Band • Cawblin",
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-09T19:00:00-08:00",
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T20:00:00-08:00",
     "endsAt": null,
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The listed time may mean doors instead of performance; confirm with organizer. $10 at the door Cash Only, 21+, 7PM Doors/8PM Music __________________________________ Walter Moses Band https://waltermosesband.bandcamp.com/ https://linktr.ee/waltermosesband https://www.instagram.com/waltermosesband #block-9bd85dd6727ba0c2960d { --stroke-style: none;--stroke-t",
+    "price": "$10 at the door (cash only)",
+    "free": false,
+    "age": "21+",
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Zero Cool • Walter Moses Band • Cawblin.",
     "source": "No Fun",
-    "url": "https://www.nofunportland.com/events/walter-moses-band-tba-tba",
+    "url": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin",
     "icon": "♫",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "No Fun",
-        "url": "https://www.nofunportland.com/events/walter-moses-band-tba-tba",
+        "url": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
-    "artwork": {
-      "url": "https://static1.squarespace.com/static/65973d9d92af572923b87cfc/659742a51cb0463477baafcc/6ad55cc4b3004363167baed4/1792367848748/",
-      "sourceUrl": "https://www.nofunportland.com/events?format=json-pretty",
-      "origin": "official-event-page",
-      "credit": "Venue event listing",
-      "usageApproved": null
-    },
     "addedIn": "auto-discovery-2026-10-21",
     "discovery": {
       "sourceId": "no-fun",
-      "method": "primary-source-collection"
-    }
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-09T19:00:00-08:00",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin",
+    "sourcePerformers": [
+      {
+        "name": "Zero Cool",
+        "urls": [
+          "https://zerocoolpdx.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Walter Moses Band",
+        "urls": [
+          "https://waltermosesband.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Cawblin",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Zero Cool • Walter Moses Band • Cawblin"
   },
   {
     "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
@@ -79807,17 +79816,20 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-13-427534e97dec",
     "title": "Local Love Letter #32: Unspeakable Carnage",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With Miracle Max, Hallucinator",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Artist-evidenced Metal",
+      "Source-confirmed show time"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Metal"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
+    "startTimeKind": "show",
     "startsAt": "2027-01-13T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -79825,20 +79837,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Miracle Max, Hallucinator",
+    "age": "21+",
+    "description": "Original venue calendar confirms separately labeled doors and performance times. Supporting artists: Miracle Max, Hallucinator.",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -79854,7 +79866,10 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "sourceBilling": "Miracle Max, Hallucinator",
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
+    "doorsAt": "2027-01-13T19:00:00-08:00"
   },
   {
     "id": "auto-showdown-2027-01-13-ee4c3c0fd3a1",
@@ -80700,46 +80715,71 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-no-fun-2027-01-15-bbbbf0c1aa98",
-    "title": "Jake Soffer • Jarrett Tetsuo Domen • TBA",
-    "subtitle": "Source-discovered music listing · format and time need review",
+    "title": "Electric Izakaya • Alex Callenberger • Jake Soffer",
+    "subtitle": "Electric Izakaya • Alex Callenberger • Jake Soffer",
     "category": "Music",
     "tags": [
-      "Music listing",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-15T19:00:00-08:00",
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T20:00:00-08:00",
     "endsAt": null,
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The listed time may mean doors instead of performance; confirm with organizer. $10 at the door Cash Only, 21+, 7PM Doors/8PM Music __________________________________ Jake Soffer https://jakesoffer.bandcamp.com/ https://distrokid.com/hyperfollow/jakesoffer/solo-electric-guitar https://www.instagram.com/jake_soffer/ Jarrett Tetsuo Domen https://tetsuo2000.ban",
+    "price": "$10 at the door (cash only)",
+    "free": false,
+    "age": "21+",
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Electric Izakaya • Alex Callenberger • Jake Soffer.",
     "source": "No Fun",
-    "url": "https://www.nofunportland.com/events/jake-soffer-jarrett-tetsuo-domen-tba",
+    "url": "https://www.nofunportland.com/events/electric-izakaya-alex-callenberger-jake-soffer",
     "icon": "♫",
-    "sourceCheckedAt": "2026-10-18",
-    "verificationMethod": "Automated venue data; editorial date, time, live-show and cancellation verification required",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "No Fun",
-        "url": "https://www.nofunportland.com/events/jake-soffer-jarrett-tetsuo-domen-tba",
+        "url": "https://www.nofunportland.com/events/electric-izakaya-alex-callenberger-jake-soffer",
         "kind": "organizer",
-        "checkedAt": "2026-10-18",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-18",
     "discovery": {
       "sourceId": "no-fun",
-      "method": "primary-source-collection"
-    }
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-15T19:00:00-08:00",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/electric-izakaya-alex-callenberger-jake-soffer",
+    "sourcePerformers": [
+      {
+        "name": "Electric Izakaya",
+        "urls": [
+          "https://tetsuo2000.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Alex Callenberger",
+        "urls": [
+          "https://alexcallenbergermusic.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Jake Soffer",
+        "urls": [
+          "https://jakesoffer.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Electric Izakaya • Alex Callenberger • Jake Soffer"
   },
   {
     "id": "auto-jack-london-revue-2027-01-15-4352f72b0bbf",
@@ -81000,17 +81040,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-15-141c071cb4bb",
     "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With Times Infinity, Sang Bleu",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
+    "startTimeKind": "show",
     "startsAt": "2027-01-15T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -81018,20 +81058,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Times Infinity, Sang Bleu",
+    "age": "21+",
+    "description": "Original venue calendar confirms separately labeled doors and performance times. Supporting artists: Times Infinity, Sang Bleu.",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -81047,7 +81087,10 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "sourceBilling": "Times Infinity, Sang Bleu",
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
+    "doorsAt": "2027-01-15T19:00:00-08:00"
   },
   {
     "id": "auto-dantes-2027-01-15-994729e5f0a0",
@@ -81562,46 +81605,71 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-no-fun-2027-01-16-6d787a26791b",
-    "title": "BLISTER • TBA • TBA",
-    "subtitle": "Source-discovered music listing · format and time need review",
+    "title": "The Eye See You's • BLISTER • Sluzz",
+    "subtitle": "The Eye See You's • BLISTER • Sluzz",
     "category": "Music",
     "tags": [
-      "Music listing",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-16T19:00:00-08:00",
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-16T20:00:00-08:00",
     "endsAt": null,
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The listed time may mean doors instead of performance; confirm with organizer. $10 at the door Cash Only, 21+, 7PM Doors/8PM Music __________________________________ BLISTER https://blisterpdx.bandcamp.com/ https://linktr.ee/blisterpdx https://www.instagram.com/blister_scripture/ #block-e76bb4dd47a50909fc4d { --stroke-style: none;--stroke-thickness: 2px; --",
+    "price": "$10 at the door (cash only)",
+    "free": false,
+    "age": "21+",
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: The Eye See You's • BLISTER • Sluzz.",
     "source": "No Fun",
-    "url": "https://www.nofunportland.com/events/blister-tba-tba",
+    "url": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz",
     "icon": "♫",
-    "sourceCheckedAt": "2026-10-18",
-    "verificationMethod": "Automated venue data; editorial date, time, live-show and cancellation verification required",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "No Fun",
-        "url": "https://www.nofunportland.com/events/blister-tba-tba",
+        "url": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz",
         "kind": "organizer",
-        "checkedAt": "2026-10-18",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-18",
     "discovery": {
       "sourceId": "no-fun",
-      "method": "primary-source-collection"
-    }
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "doorsAt": "2027-01-16T19:00:00-08:00",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz",
+    "sourcePerformers": [
+      {
+        "name": "The Eye See You's",
+        "urls": [
+          "https://theeyeseeyous.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "BLISTER",
+        "urls": [
+          "https://blisterpdx.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Sluzz",
+        "urls": [
+          "https://sluzz.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "The Eye See You's • BLISTER • Sluzz"
   },
   {
     "id": "auto-dantes-2027-01-16-d06529bf7f08",
@@ -82130,17 +82198,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-16-d000d9cbd8ab",
     "title": "Immersion",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With WL",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
+    "startTimeKind": "show",
     "startsAt": "2027-01-16T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -82148,20 +82216,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "age": "21+",
+    "description": "Original venue calendar confirms separately labeled doors and performance times. Supporting artists: WL.",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -82177,7 +82245,10 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "sourceBilling": "WL",
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
+    "doorsAt": "2027-01-16T20:00:00-08:00"
   },
   {
     "id": "auto-holocene-2027-01-16-031b8a5653b4",
@@ -83725,17 +83796,20 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-21-061bf7561144",
     "title": "Tara Clerkin Trio",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Live music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Artist-evidenced Jazz",
+      "Source-confirmed show time"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
+    "startTimeKind": "show",
     "startsAt": "2027-01-21T20:00:00-08:00",
     "endsAt": null,
     "venue": "Polaris Hall",
@@ -83743,20 +83817,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Humboldt",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "age": "21+",
+    "description": "Original venue calendar confirms separately labeled doors and performance times. ",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -83772,7 +83846,9 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall",
+    "doorsAt": "2027-01-21T19:00:00-08:00"
   },
   {
     "id": "auto-holocene-2027-01-21-4950cc40bdad",
@@ -84483,7 +84559,10 @@ window.SHOWS_EVENTS = [
     "title": "The Crawlers / No Red Flags / Velvet Merkin",
     "category": "Music",
     "tags": [
-      "Live music"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music",
+      "Reviewed Rock"
     ],
     "musicStyles": [
       "Rock"
@@ -84502,47 +84581,55 @@ window.SHOWS_EVENTS = [
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "$10 at the door, cash only",
-    "free": null,
+    "price": "$10 at the door (cash only)",
+    "free": false,
     "age": "21+",
-    "description": "No Fun confirms the full lineup, 7 PM doors and 8 PM music.",
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: The Crawlers • No Red Flags • Velvet Merkin.",
     "source": "No Fun",
     "url": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-14",
-    "verificationMethod": "Original dated event flyer and event-specific venue details where available",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sourceCategories": [],
     "sources": [
       {
-        "name": "PDX//SUBVERT — dated submission",
-        "url": "https://subvert.blackwaterpdx.com/",
-        "kind": "original-scene-listing",
-        "checkedAt": "2026-12-14",
-        "originalCategories": []
-      },
-      {
-        "name": "Original event flyer",
-        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797046603/subvert/gpz86fvlcnvpqnnxqdyr.jpg",
-        "kind": "organizer",
-        "checkedAt": "2026-12-14",
-        "originalCategories": []
-      },
-      {
-        "name": "Artist or label genre evidence",
-        "url": "https://noredflags.bandcamp.com/",
-        "kind": "artist",
-        "checkedAt": "2026-12-14",
-        "originalCategories": []
-      },
-      {
-        "name": "No Fun — official event",
+        "name": "No Fun",
         "url": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
         "kind": "organizer",
-        "checkedAt": "2026-12-14",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
-    "addedIn": "2026-12-14-subvert-original-review"
+    "addedIn": "2026-12-14-subvert-original-review",
+    "subtitle": "The Crawlers • No Red Flags • Velvet Merkin",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
+    "sourcePerformers": [
+      {
+        "name": "The Crawlers",
+        "urls": [
+          "https://amokrecords1.bandcamp.com/album/the-crawlers-planned-obsolescence-e-p"
+        ]
+      },
+      {
+        "name": "No Red Flags",
+        "urls": [
+          "https://noredflags.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Velvet Merkin",
+        "urls": [
+          "https://volumebomb.bandcamp.com/track/gentrification"
+        ]
+      }
+    ],
+    "sourceBilling": "The Crawlers • No Red Flags • Velvet Merkin",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
   },
   {
     "id": "auto-soundcontrol-pdx-2027-01-22-cbd3d172e62c",
@@ -85707,17 +85794,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-23-c419130227f8",
     "title": "Youth Fountain",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With Relate",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
+    "startTimeKind": "show",
     "startsAt": "2027-01-23T21:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -85725,20 +85812,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Relate",
+    "age": "21+",
+    "description": "Original venue calendar confirms separately labeled doors and performance times. Supporting artists: Relate.",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -85754,7 +85841,10 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "sourceBilling": "Relate",
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
+    "doorsAt": "2027-01-23T20:00:00-08:00"
   },
   {
     "id": "auto-holocene-2027-01-23-decec3e52d97",
@@ -87265,17 +87355,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-28-07c37fe62d90",
     "title": "Death Valley Girls",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With L.A. Exes",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Source-confirmed show time"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
+    "startTimeKind": "show",
     "startsAt": "2027-01-28T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Studios",
@@ -87283,20 +87373,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
+    "age": "21+",
+    "description": "Original venue calendar confirms separately labeled doors and performance times. Supporting artists: L.A. Exes.",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -87312,7 +87402,10 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "sourceBilling": "L.A. Exes",
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
+    "doorsAt": "2027-01-28T19:00:00-08:00"
   },
   {
     "id": "auto-crystal-ballroom-2027-01-28-c2dd83391821",
@@ -89669,16 +89762,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-31-1d4d981029db",
     "title": "Sama Dams",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Live music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
     "startTimeKind": "listed",
     "startsAt": "2027-01-31T20:00:00-08:00",
     "endsAt": null,
@@ -89687,20 +89780,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -89716,7 +89809,8 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios"
   },
   {
     "id": "auto-holocene-2027-02-01-330f4a8c9cbf",
@@ -90027,16 +90121,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-02-03-086f53dcb03a",
     "title": "Elephant Stone",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With Sun Atoms",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
     "startTimeKind": "listed",
     "startsAt": "2027-02-03T20:00:00-08:00",
     "endsAt": null,
@@ -90045,20 +90139,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Sun Atoms",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -90074,7 +90168,9 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "sourceBilling": "Sun Atoms",
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios"
   },
   {
     "id": "auto-aladdin-theater-2027-02-03-dd02f165f179",
@@ -103756,16 +103852,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-10-1ec68dce6431",
     "title": "Holy Fawn",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Live music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
     "startTimeKind": "listed",
     "startsAt": "2027-03-10T19:30:00-08:00",
     "endsAt": null,
@@ -103778,16 +103874,16 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -103803,7 +103899,8 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios"
   },
   {
     "id": "auto-hawthorne-theatre-2027-03-10-86e9079ff7e5",
@@ -104416,16 +104513,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-03-11-fd3027717600",
     "title": "The Body & Cel Genesis",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Collaborative performance",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
     "startTimeKind": "listed",
     "startsAt": "2027-03-11T20:00:00-08:00",
     "endsAt": null,
@@ -104438,16 +104535,16 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -104463,7 +104560,8 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios"
   },
   {
     "id": "auto-aladdin-theater-2027-03-11-309ed059da4c",
@@ -111185,16 +111283,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-04-02-91c7814ee9f9",
     "title": "Radio Free Alice",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Live music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
     "startTimeKind": "listed",
     "startsAt": "2027-04-02T21:00:00-07:00",
     "endsAt": null,
@@ -111207,16 +111305,16 @@ window.SHOWS_EVENTS = [
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -111232,7 +111330,8 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios"
   },
   {
     "id": "auto-realm-pdx-2027-04-03-f29f2086cee8",
@@ -117278,16 +117377,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-05-04-6629c9a115fc",
     "title": "The Chameleons",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With Rosegarden Funeral Party",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-listed live music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original venue bill and artist/catalog research confirm performing music artists",
     "startTimeKind": "listed",
     "startsAt": "2027-05-04T20:00:00-07:00",
     "endsAt": null,
@@ -117296,20 +117395,20 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Boise",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Original venue calendar explicitly labels doors and a separate showtime, plus exact date and venue Original Mississippi/Polaris room-verified official event listing. Supporting artists: Rosegarden Funeral Party",
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original room-specific venue calendar and exact named artist research reviewed",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-22",
         "originalCategories": []
       }
     ],
@@ -117325,7 +117424,9 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "sourceBilling": "Rosegarden Funeral Party",
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios"
   },
   {
     "id": "auto-high-water-2027-05-04-81e03c10c567",
@@ -124033,5 +124134,1282 @@ window.SHOWS_EVENTS = [
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-no-fun-2027-01-10-d0d319e3e57f",
+    "title": "Somna • The Slow Blade • Death Smoke",
+    "subtitle": "Somna • The Slow Blade • Death Smoke",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-10T20:00:00-08:00",
+    "doorsAt": "2027-01-10T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Somna • The Slow Blade • Death Smoke.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+    "sourcePerformers": [
+      {
+        "name": "Somna",
+        "urls": [
+          "https://somnapdx.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "The Slow Blade",
+        "urls": [
+          "https://theslowbladepdx.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Death Smoke",
+        "urls": [
+          "https://deathsmoke.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Somna • The Slow Blade • Death Smoke",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-01-23-f85889786d9c",
+    "title": "The Hatchets • Los Spooks • Tawny Blue",
+    "subtitle": "The Hatchets • Los Spooks • Tawny Blue",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-23T20:00:00-08:00",
+    "doorsAt": "2027-01-23T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: The Hatchets • Los Spooks • Tawny Blue.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
+    "sourcePerformers": [
+      {
+        "name": "The Hatchets",
+        "urls": [
+          "https://thehatchetspdx.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Los Spooks",
+        "urls": [
+          "https://losspooks.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Tawny Blue",
+        "urls": [
+          "https://tawnyblue.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "The Hatchets • Los Spooks • Tawny Blue",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-01-30-913215985db4",
+    "title": "The Misfortunes of Mr. Teal • Roxbury Saints • The Stonettes",
+    "subtitle": "The Misfortunes of Mr. Teal • Roxbury Saints • The Stonettes",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-30T20:00:00-08:00",
+    "doorsAt": "2027-01-30T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: The Misfortunes of Mr. Teal • Roxbury Saints • The Stonettes.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/the-misfortunes-of-mr-teal-roxbury-saints-the-stonettes",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/the-misfortunes-of-mr-teal-roxbury-saints-the-stonettes",
+    "sourcePerformers": [
+      {
+        "name": "The Misfortunes of Mr. Teal",
+        "urls": [
+          "https://themisfortunesofmrteal.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Roxbury Saints",
+        "urls": [
+          "https://roxburysaints.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "The Stonettes",
+        "urls": [
+          "https://thestonettes.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "The Misfortunes of Mr. Teal • Roxbury Saints • The Stonettes",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/the-misfortunes-of-mr-teal-roxbury-saints-the-stonettes",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-05-d594dd210f91",
+    "title": "Sin City Ramblers • TBA • TBA",
+    "subtitle": "Sin City Ramblers",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-05T20:00:00-08:00",
+    "doorsAt": "2027-02-05T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Sin City Ramblers; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/sin-city-ramblers-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/sin-city-ramblers-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "Sin City Ramblers",
+        "urls": [
+          "https://sincityramblers.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Sin City Ramblers",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/sin-city-ramblers-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-06-fc3a3590f0a7",
+    "title": "Radio Spaceman • BOMF! • Squandary",
+    "subtitle": "Radio Spaceman • BOMF! • Squandary",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-06T20:00:00-08:00",
+    "doorsAt": "2027-02-06T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Radio Spaceman • BOMF! • Squandary.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/radio-spaceman-bomf-squandary",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/radio-spaceman-bomf-squandary",
+    "sourcePerformers": [
+      {
+        "name": "Radio Spaceman",
+        "urls": []
+      },
+      {
+        "name": "BOMF!",
+        "urls": [
+          "https://bomf.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Squandary",
+        "urls": [
+          "https://squandary.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Radio Spaceman • BOMF! • Squandary",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/radio-spaceman-bomf-squandary",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-12-07d2a768d667",
+    "title": "Lake Inferior • TBA • TBA",
+    "subtitle": "Lake Inferior",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "doorsAt": "2027-02-12T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Lake Inferior; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "Lake Inferior",
+        "urls": [
+          "https://lakeinferiorpdx.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Lake Inferior",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-13-16b19b94da9c",
+    "title": "Electric Disco Night: Kidd Nostalgia • Shaneco • DJ Joshy D",
+    "subtitle": "Kidd Nostalgia • Shaneco • DJ Joshy D",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed DJ set"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-13T20:00:00-08:00",
+    "doorsAt": "2027-02-13T19:00:00-08:00",
+    "endsAt": "2027-02-14T00:00:00-08:00",
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Kidd Nostalgia • Shaneco • DJ Joshy D.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
+    "sourcePerformers": [
+      {
+        "name": "Kidd Nostalgia",
+        "urls": []
+      },
+      {
+        "name": "Shaneco",
+        "urls": []
+      },
+      {
+        "name": "DJ Joshy D",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kidd Nostalgia • Shaneco • DJ Joshy D",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-14-05168357e096",
+    "title": "Hyper Minds • TBA • TBA",
+    "subtitle": "Hyper Minds",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-14T20:00:00-08:00",
+    "doorsAt": "2027-02-14T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Hyper Minds; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/hyper-minds-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/hyper-minds-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "Hyper Minds",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Hyper Minds",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/hyper-minds-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-19-dc05d96f648e",
+    "title": "Space Vampires • Girl Drink Drunks • The Shitfits",
+    "subtitle": "Space Vampires • Girls Drink Drunks • The Shitfits",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-19T20:00:00-08:00",
+    "doorsAt": "2027-02-19T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Space Vampires • Girls Drink Drunks • The Shitfits.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
+    "sourcePerformers": [
+      {
+        "name": "Space Vampires",
+        "urls": [
+          "https://spacevampires.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Girls Drink Drunks",
+        "urls": [
+          "https://girldrinkdrunks.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "The Shitfits",
+        "urls": [
+          "https://theshitfits.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Space Vampires • Girls Drink Drunks • The Shitfits",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-20-2ac16c08cfd3",
+    "title": "Early Worms • TBA • TBA",
+    "subtitle": "Early Worms",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-20T20:00:00-08:00",
+    "doorsAt": "2027-02-20T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Early Worms; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/early-worms-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/early-worms-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "Early Worms",
+        "urls": [
+          "https://earlyworms.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Early Worms",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/early-worms-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-21-128e83373464",
+    "title": "Plastic Shadow • GUY Patterson",
+    "subtitle": "Plastic Shadow • GUY Patterson",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-21T20:00:00-08:00",
+    "doorsAt": "2027-02-21T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Plastic Shadow • GUY Patterson.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/plastic-shadow-guy-patterson",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/plastic-shadow-guy-patterson",
+    "sourcePerformers": [
+      {
+        "name": "Plastic Shadow",
+        "urls": [
+          "https://plasticshadow.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "GUY Patterson",
+        "urls": [
+          "https://guypatterson.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Plastic Shadow • GUY Patterson",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/plastic-shadow-guy-patterson",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-26-7f7516d2d5f3",
+    "title": "MIDNIGHTCHOIR • LICORICE CHAMBER • GRAVEYARD GOSSIP",
+    "subtitle": "MIDNIGHTCHOIR • LICORICE CHAMBER • GRAVEYARD GOSSIP",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-26T20:00:00-08:00",
+    "doorsAt": "2027-02-26T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: MIDNIGHTCHOIR • LICORICE CHAMBER • GRAVEYARD GOSSIP.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/midnightchoir-licorice-chamber-graveyard-gossip",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/midnightchoir-licorice-chamber-graveyard-gossip",
+    "sourcePerformers": [
+      {
+        "name": "MIDNIGHTCHOIR",
+        "urls": [
+          "https://midnightchoirusa.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "LICORICE CHAMBER",
+        "urls": [
+          "https://licoricechamber.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "GRAVEYARD GOSSIP",
+        "urls": [
+          "https://graveyardgossip.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "MIDNIGHTCHOIR • LICORICE CHAMBER • GRAVEYARD GOSSIP",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/midnightchoir-licorice-chamber-graveyard-gossip",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-02-27-0bd0d58b6bed",
+    "title": "Ding Mao • Mad Gods • Bayou Brewing Co.",
+    "subtitle": "Ding Mao • Mad Gods • Bayou Brewing Co.",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-27T20:00:00-08:00",
+    "doorsAt": "2027-02-27T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Ding Mao • Mad Gods • Bayou Brewing Co..",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/ding-maos-bayou-brewing-co-mad-god",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/ding-maos-bayou-brewing-co-mad-god",
+    "sourcePerformers": [
+      {
+        "name": "Ding Mao",
+        "urls": [
+          "https://dingmao.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Mad Gods",
+        "urls": [
+          "https://madgods.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Bayou Brewing Co.",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Ding Mao • Mad Gods • Bayou Brewing Co.",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/ding-maos-bayou-brewing-co-mad-god",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-03-02-7a0204468ec9",
+    "title": "Rich Halley 4 • TBA",
+    "subtitle": "Rich Halley 4",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-02T20:00:00-08:00",
+    "doorsAt": "2027-03-02T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Rich Halley 4; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/rich-halley-4-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/rich-halley-4-tba",
+    "sourcePerformers": [
+      {
+        "name": "Rich Halley 4",
+        "urls": [
+          "https://richhalley.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Rich Halley 4",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/rich-halley-4-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-03-05-e558065aa2e5",
+    "title": "Strangle the Priest • TBA • TBA",
+    "subtitle": "Strangle the Priest",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-05T20:00:00-08:00",
+    "doorsAt": "2027-03-05T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Strangle the Priest; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/strangle-the-priest-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/strangle-the-priest-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "Strangle the Priest",
+        "urls": [
+          "https://stranglethepriest.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Strangle the Priest",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/strangle-the-priest-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-03-06-9f070b8de2f2",
+    "title": "EQUALIZER",
+    "subtitle": "Quarterly live electronic music event hosted by Heterodox Records",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-06T20:00:00-08:00",
+    "doorsAt": "2027-03-06T19:00:00-08:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Quarterly live electronic music event; performer roster not yet published.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/equalizer",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/equalizer",
+    "sourcePerformers": [],
+    "sourceBilling": "",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/equalizer",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [
+      "Electronic"
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-03-20-ae2436c8cde5",
+    "title": "Thief Motif • TBA • TBA",
+    "subtitle": "Thief Motif",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-20T20:00:00-07:00",
+    "doorsAt": "2027-03-20T19:00:00-07:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Thief Motif; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/thief-motif-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/thief-motif-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "Thief Motif",
+        "urls": [
+          "https://thiefmotif.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Thief Motif",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/thief-motif-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-03-27-c4c114b197d5",
+    "title": "When We Met • TBA • TBA",
+    "subtitle": "When We Met",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-27T20:00:00-07:00",
+    "doorsAt": "2027-03-27T19:00:00-07:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: When We Met; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/when-we-met-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/when-we-met-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "When We Met",
+        "urls": [
+          "https://whenwemet.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "When We Met",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/when-we-met-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-03-28-14d0bb9b47c8",
+    "title": "Gravewitch • Gathering",
+    "subtitle": "Gravewitch • Gathering",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-28T20:00:00-07:00",
+    "doorsAt": "2027-03-28T19:00:00-07:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Gravewitch • Gathering.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/gravewitch-gathering",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/gravewitch-gathering",
+    "sourcePerformers": [
+      {
+        "name": "Gravewitch",
+        "urls": [
+          "https://gravewitchofficial.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Gathering",
+        "urls": [
+          "https://gatheringbm.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Gravewitch • Gathering",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/gravewitch-gathering",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-04-09-35593268997d",
+    "title": "Disbeware • TBA • TBA",
+    "subtitle": "Disbeware",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-09T20:00:00-07:00",
+    "doorsAt": "2027-04-09T19:00:00-07:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Disbeware; additional artists TBA.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/disbeware-tba-tba",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/disbeware-tba-tba",
+    "sourcePerformers": [
+      {
+        "name": "Disbeware",
+        "urls": [
+          "https://disbeware.bandcamp.com/"
+        ]
+      }
+    ],
+    "sourceBilling": "Disbeware",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/disbeware-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-no-fun-2027-04-10-9176b843fbc5",
+    "title": "Pink Tornado • Desert Shame • Charming Birds",
+    "subtitle": "Pink Tornado • Desert Shame • Charming Birds",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-10T20:00:00-07:00",
+    "doorsAt": "2027-04-10T19:00:00-07:00",
+    "endsAt": null,
+    "price": "$10 at the door (cash only)",
+    "age": "21+",
+    "free": false,
+    "description": "Original dated No Fun event listing confirms 7 PM doors, 8 PM music, $10 cash admission, ages 21+. Billed artists: Pink Tornado • Desert Shame • Charming Birds.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/pink-tornado-desert-shame-charming-birds",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Original dated venue event page and published billing reviewed",
+    "classificationEvidence": "Organizer explicitly lists music and artist billing",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/pink-tornado-desert-shame-charming-birds",
+    "sourcePerformers": [
+      {
+        "name": "Pink Tornado",
+        "urls": [
+          "https://pinktornado.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Desert Shame",
+        "urls": [
+          "https://desertshame.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Charming Birds",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Pink Tornado • Desert Shame • Charming Birds",
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/pink-tornado-desert-shame-charming-birds",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "icon": "♫",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "musicStyles": [],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-22-lookahead-coverage"
   }
 ];

@@ -88,7 +88,7 @@ assert.equal(audit.totals.withPlayer,3);
 assert.equal(audit.totals.withBandcamp,5);
 assert.equal(audit.distinctPlayableArtists,2);
 assert.equal(audit.windows.P2.withPlayer,1);
-assert.deepEqual(audit.embedPunchList,[]);
+assert.deepEqual(audit.embedPunchList.map(a=>[a.name,a.url,a.sourceOnly]),[["Other Act","https://other-act.bandcamp.com",true],["Sample DJ","https://another-dj.bandcamp.com",true]],"Exact source-linked leads appear in research queue but remain source-only");
 assert.match(report(audit),/No absence of Bandcamp/);
 
 const danDuval=make("auto-starday-tavern-2026-12-22-72715d852167",{

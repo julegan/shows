@@ -2848,6 +2848,175 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "unspeakable-carnage-lookahead": {
+    "name": "Unspeakable Carnage",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://unspeakablecarnage.bandcamp.com/album/degenerates-like-you-blood-avenged",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://unspeakablecarnage.bandcamp.com/album/degenerates-like-you-blood-avenged",
+    "identityUrls": [
+      "https://unspeakablecarnage.bandcamp.com/"
+    ]
+  },
+  "the-builders-and-the-butchers-lookahead": {
+    "name": "The Builders and the Butchers",
+    "styles": [],
+    "url": "https://thebuildersandthebutchers.bandcamp.com/album/the-builders-and-the-butchers",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://thebuildersandthebutchers.bandcamp.com/album/the-builders-and-the-butchers",
+    "identityUrls": [
+      "https://thebuildersandthebutchers.bandcamp.com/"
+    ]
+  },
+  "sang-bleu-lookahead": {
+    "name": "Sang Bleu",
+    "styles": [],
+    "url": "https://sangbleupdx.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://sangbleupdx.bandcamp.com/",
+    "identityUrls": [
+      "https://sangbleupdx.bandcamp.com/"
+    ]
+  },
+  "wl-lookahead": {
+    "name": "WL",
+    "styles": [],
+    "url": "https://wellwell.bandcamp.com/music",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://wellwell.bandcamp.com/music",
+    "identityUrls": [
+      "https://wellwell.bandcamp.com/"
+    ]
+  },
+  "tara-clerkin-trio-bristol": {
+    "name": "Tara Clerkin Trio",
+    "styles": [
+      "Jazz"
+    ],
+    "url": "https://taraclerkintrio.bandcamp.com/album/on-the-turning-ground",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://taraclerkintrio.bandcamp.com/album/on-the-turning-ground",
+    "identityUrls": [
+      "https://taraclerkintrio.bandcamp.com/"
+    ]
+  },
+  "youth-fountain-lookahead": {
+    "name": "Youth Fountain",
+    "styles": [],
+    "url": "https://youthfountainmusic.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://youthfountainmusic.bandcamp.com/",
+    "identityUrls": [
+      "https://youthfountainmusic.bandcamp.com/"
+    ]
+  },
+  "death-valley-girls-lookahead": {
+    "name": "Death Valley Girls",
+    "styles": [],
+    "url": "https://deathvalleygirls.bandcamp.com/music",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://deathvalleygirls.bandcamp.com/music",
+    "identityUrls": [
+      "https://deathvalleygirls.bandcamp.com/"
+    ]
+  },
+  "l-a-exes-lookahead": {
+    "name": "L.A. Exes",
+    "styles": [],
+    "url": "https://laexes.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://laexes.bandcamp.com/",
+    "identityUrls": [
+      "https://laexes.bandcamp.com/"
+    ]
+  },
+  "sama-dams-lookahead": {
+    "name": "Sama Dams",
+    "styles": [],
+    "url": "https://samadams.bandcamp.com/music",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://samadams.bandcamp.com/music",
+    "identityUrls": [
+      "https://samadams.bandcamp.com/"
+    ]
+  },
+  "elephant-stone-lookahead": {
+    "name": "Elephant Stone",
+    "styles": [],
+    "url": "https://elephantstonemusic.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://elephantstonemusic.bandcamp.com/",
+    "identityUrls": [
+      "https://elephantstonemusic.bandcamp.com/"
+    ]
+  },
+  "sun-atoms-lookahead": {
+    "name": "Sun Atoms",
+    "styles": [],
+    "url": "https://sunatoms.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://sunatoms.bandcamp.com/",
+    "identityUrls": [
+      "https://sunatoms.bandcamp.com/"
+    ]
+  },
+  "holy-fawn-lookahead": {
+    "name": "Holy Fawn",
+    "styles": [],
+    "url": "https://holyfawn.bandcamp.com/music",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://holyfawn.bandcamp.com/music",
+    "identityUrls": [
+      "https://holyfawn.bandcamp.com/"
+    ]
+  },
+  "the-body-lookahead": {
+    "name": "The Body",
+    "styles": [],
+    "url": "https://thebody.bandcamp.com/music",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://thebody.bandcamp.com/music",
+    "identityUrls": [
+      "https://thebody.bandcamp.com/"
+    ]
+  },
+  "cel-genesis-lookahead": {
+    "name": "Cel Genesis",
+    "styles": [],
+    "url": "https://celgenesis.bandcamp.com/album/initiative-release",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://celgenesis.bandcamp.com/album/initiative-release",
+    "identityUrls": [
+      "https://celgenesis.bandcamp.com/"
+    ]
+  },
+  "rosegarden-funeral-party-lookahead": {
+    "name": "Rosegarden Funeral Party",
+    "styles": [],
+    "url": "https://rosegardenfuneralparty.bandcamp.com/track/void",
+    "checkedAt": "2026-12-22",
+    "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
+    "evidenceUrl": "https://rosegardenfuneralparty.bandcamp.com/track/void",
+    "identityUrls": [
+      "https://rosegardenfuneralparty.bandcamp.com/"
+    ]
+  },
   "farnell-newton-pdx": {
     "name": "Farnell Newton",
     "styles": [
@@ -6892,6 +7061,1030 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-01-13-427534e97dec",
+      "title": "Local Love Letter #32: Unspeakable Carnage",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
+      "date": "2027-01-13"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Unspeakable Carnage",
+      "artistId": "unspeakable-carnage-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://unspeakablecarnage.bandcamp.com/album/degenerates-like-you-blood-avenged"
+    },
+    {
+      "name": "Miracle Max",
+      "status": "identity-hold",
+      "researchUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
+      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+    },
+    {
+      "name": "Hallucinator",
+      "status": "identity-hold",
+      "researchUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
+      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-01-15-141c071cb4bb",
+      "title": "The Builders and the Butchers - 20th Anniversary of Debut Album",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
+      "date": "2027-01-15"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "The Builders and the Butchers",
+      "artistId": "the-builders-and-the-butchers-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://thebuildersandthebutchers.bandcamp.com/album/the-builders-and-the-butchers"
+    },
+    {
+      "name": "Times Infinity",
+      "status": "identity-hold",
+      "researchUrl": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
+      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+    },
+    {
+      "name": "Sang Bleu",
+      "artistId": "sang-bleu-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://sangbleupdx.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-01-16-d000d9cbd8ab",
+      "title": "Immersion",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
+      "date": "2027-01-16"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Immersion",
+      "status": "identity-hold",
+      "researchUrl": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
+      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+    },
+    {
+      "name": "WL",
+      "artistId": "wl-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://wellwell.bandcamp.com/music"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-01-21-061bf7561144",
+      "title": "Tara Clerkin Trio",
+      "venue": "Polaris Hall",
+      "url": "https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall",
+      "date": "2027-01-21"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/35763427/tara-clerkin-trio-portland-polaris-hall",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Tara Clerkin Trio",
+      "artistId": "tara-clerkin-trio-bristol",
+      "status": "player-verified",
+      "researchUrl": "https://taraclerkintrio.bandcamp.com/album/on-the-turning-ground"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-01-23-c419130227f8",
+      "title": "Youth Fountain",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
+      "date": "2027-01-23"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Youth Fountain",
+      "artistId": "youth-fountain-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://youthfountainmusic.bandcamp.com/"
+    },
+    {
+      "name": "Relate",
+      "status": "identity-hold",
+      "researchUrl": "https://www.etix.com/ticket/p/89518340/youth-fountain-portland-mississippi-studios",
+      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-01-28-07c37fe62d90",
+      "title": "Death Valley Girls",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
+      "date": "2027-01-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Death Valley Girls",
+      "artistId": "death-valley-girls-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://deathvalleygirls.bandcamp.com/music"
+    },
+    {
+      "name": "L.A. Exes",
+      "artistId": "l-a-exes-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://laexes.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-01-31-1d4d981029db",
+      "title": "Sama Dams",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
+      "date": "2027-01-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Sama Dams",
+      "artistId": "sama-dams-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://samadams.bandcamp.com/music"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-02-03-086f53dcb03a",
+      "title": "Elephant Stone",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios",
+      "date": "2027-02-03"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Elephant Stone",
+      "artistId": "elephant-stone-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://elephantstonemusic.bandcamp.com/"
+    },
+    {
+      "name": "Sun Atoms",
+      "artistId": "sun-atoms-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://sunatoms.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-03-10-1ec68dce6431",
+      "title": "Holy Fawn",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
+      "date": "2027-03-10"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Holy Fawn",
+      "artistId": "holy-fawn-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://holyfawn.bandcamp.com/music"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-03-11-fd3027717600",
+      "title": "The Body & Cel Genesis",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios",
+      "date": "2027-03-11"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "The Body",
+      "artistId": "the-body-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://thebody.bandcamp.com/music"
+    },
+    {
+      "name": "Cel Genesis",
+      "artistId": "cel-genesis-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://celgenesis.bandcamp.com/album/initiative-release"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-04-02-91c7814ee9f9",
+      "title": "Radio Free Alice",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
+      "date": "2027-04-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "Radio Free Alice",
+      "status": "identity-hold",
+      "researchUrl": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
+      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mississippi-polaris-2027-05-04-6629c9a115fc",
+      "title": "The Chameleons",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios",
+      "date": "2027-05-04"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original venue bill; independently checked artist links, remaining performer and embed questions retained.",
+  "acts": [
+    {
+      "name": "The Chameleons",
+      "status": "identity-hold",
+      "researchUrl": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios",
+      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+    },
+    {
+      "name": "Rosegarden Funeral Party",
+      "artistId": "rosegarden-funeral-party-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://rosegardenfuneralparty.bandcamp.com/track/void"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-01-09-7dd9d3e98652",
+      "title": "Zero Cool • Walter Moses Band • Cawblin",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin",
+      "date": "2027-01-09"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Zero Cool",
+      "status": "link-verified",
+      "researchUrl": "https://zerocoolpdx.bandcamp.com/"
+    },
+    {
+      "name": "Walter Moses Band",
+      "status": "link-verified",
+      "researchUrl": "https://waltermosesband.bandcamp.com/"
+    },
+    {
+      "name": "Cawblin",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-01-10-d0d319e3e57f",
+      "title": "Somna • The Slow Blade • Death Smoke",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+      "date": "2027-01-10"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Somna",
+      "status": "link-verified",
+      "researchUrl": "https://somnapdx.bandcamp.com/"
+    },
+    {
+      "name": "The Slow Blade",
+      "status": "link-verified",
+      "researchUrl": "https://theslowbladepdx.bandcamp.com/"
+    },
+    {
+      "name": "Death Smoke",
+      "status": "link-verified",
+      "researchUrl": "https://deathsmoke.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-01-15-bbbbf0c1aa98",
+      "title": "Electric Izakaya • Alex Callenberger • Jake Soffer",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/electric-izakaya-alex-callenberger-jake-soffer",
+      "date": "2027-01-15"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/electric-izakaya-alex-callenberger-jake-soffer",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Electric Izakaya",
+      "status": "link-verified",
+      "researchUrl": "https://tetsuo2000.bandcamp.com/"
+    },
+    {
+      "name": "Alex Callenberger",
+      "status": "link-verified",
+      "researchUrl": "https://alexcallenbergermusic.bandcamp.com/"
+    },
+    {
+      "name": "Jake Soffer",
+      "status": "link-verified",
+      "researchUrl": "https://jakesoffer.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-01-16-6d787a26791b",
+      "title": "The Eye See You's • BLISTER • Sluzz",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz",
+      "date": "2027-01-16"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "The Eye See You's",
+      "status": "link-verified",
+      "researchUrl": "https://theeyeseeyous.bandcamp.com/"
+    },
+    {
+      "name": "BLISTER",
+      "status": "link-verified",
+      "researchUrl": "https://blisterpdx.bandcamp.com/"
+    },
+    {
+      "name": "Sluzz",
+      "status": "link-verified",
+      "researchUrl": "https://sluzz.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-01-23-f85889786d9c",
+      "title": "The Hatchets • Los Spooks • Tawny Blue",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
+      "date": "2027-01-23"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "The Hatchets",
+      "status": "link-verified",
+      "researchUrl": "https://thehatchetspdx.bandcamp.com/"
+    },
+    {
+      "name": "Los Spooks",
+      "status": "link-verified",
+      "researchUrl": "https://losspooks.bandcamp.com/"
+    },
+    {
+      "name": "Tawny Blue",
+      "status": "link-verified",
+      "researchUrl": "https://tawnyblue.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-01-30-913215985db4",
+      "title": "The Misfortunes of Mr. Teal • Roxbury Saints • The Stonettes",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/the-misfortunes-of-mr-teal-roxbury-saints-the-stonettes",
+      "date": "2027-01-30"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/the-misfortunes-of-mr-teal-roxbury-saints-the-stonettes",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "The Misfortunes of Mr. Teal",
+      "status": "link-verified",
+      "researchUrl": "https://themisfortunesofmrteal.bandcamp.com/"
+    },
+    {
+      "name": "Roxbury Saints",
+      "status": "link-verified",
+      "researchUrl": "https://roxburysaints.bandcamp.com/"
+    },
+    {
+      "name": "The Stonettes",
+      "status": "link-verified",
+      "researchUrl": "https://thestonettes.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-05-d594dd210f91",
+      "title": "Sin City Ramblers • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/sin-city-ramblers-tba-tba",
+      "date": "2027-02-05"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/sin-city-ramblers-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Sin City Ramblers",
+      "status": "link-verified",
+      "researchUrl": "https://sincityramblers.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-06-fc3a3590f0a7",
+      "title": "Radio Spaceman • BOMF! • Squandary",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/radio-spaceman-bomf-squandary",
+      "date": "2027-02-06"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/radio-spaceman-bomf-squandary",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Radio Spaceman",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/radio-spaceman-bomf-squandary"
+    },
+    {
+      "name": "BOMF!",
+      "status": "link-verified",
+      "researchUrl": "https://bomf.bandcamp.com/"
+    },
+    {
+      "name": "Squandary",
+      "status": "link-verified",
+      "researchUrl": "https://squandary.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-12-07d2a768d667",
+      "title": "Lake Inferior • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
+      "date": "2027-02-12"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Lake Inferior",
+      "status": "link-verified",
+      "researchUrl": "https://lakeinferiorpdx.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-13-16b19b94da9c",
+      "title": "Electric Disco Night: Kidd Nostalgia • Shaneco • DJ Joshy D",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
+      "date": "2027-02-13"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Kidd Nostalgia",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d"
+    },
+    {
+      "name": "Shaneco",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d"
+    },
+    {
+      "name": "DJ Joshy D",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-14-05168357e096",
+      "title": "Hyper Minds • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/hyper-minds-tba-tba",
+      "date": "2027-02-14"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/hyper-minds-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Hyper Minds",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/hyper-minds-tba-tba"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-19-dc05d96f648e",
+      "title": "Space Vampires • Girl Drink Drunks • The Shitfits",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
+      "date": "2027-02-19"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Space Vampires",
+      "status": "link-verified",
+      "researchUrl": "https://spacevampires.bandcamp.com/"
+    },
+    {
+      "name": "Girls Drink Drunks",
+      "status": "link-verified",
+      "researchUrl": "https://girldrinkdrunks.bandcamp.com/"
+    },
+    {
+      "name": "The Shitfits",
+      "status": "link-verified",
+      "researchUrl": "https://theshitfits.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-20-2ac16c08cfd3",
+      "title": "Early Worms • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/early-worms-tba-tba",
+      "date": "2027-02-20"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/early-worms-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Early Worms",
+      "status": "link-verified",
+      "researchUrl": "https://earlyworms.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-21-128e83373464",
+      "title": "Plastic Shadow • GUY Patterson",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/plastic-shadow-guy-patterson",
+      "date": "2027-02-21"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/plastic-shadow-guy-patterson",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Plastic Shadow",
+      "status": "link-verified",
+      "researchUrl": "https://plasticshadow.bandcamp.com/"
+    },
+    {
+      "name": "GUY Patterson",
+      "status": "link-verified",
+      "researchUrl": "https://guypatterson.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-26-7f7516d2d5f3",
+      "title": "MIDNIGHTCHOIR • LICORICE CHAMBER • GRAVEYARD GOSSIP",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/midnightchoir-licorice-chamber-graveyard-gossip",
+      "date": "2027-02-26"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/midnightchoir-licorice-chamber-graveyard-gossip",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "MIDNIGHTCHOIR",
+      "status": "link-verified",
+      "researchUrl": "https://midnightchoirusa.bandcamp.com/"
+    },
+    {
+      "name": "LICORICE CHAMBER",
+      "status": "link-verified",
+      "researchUrl": "https://licoricechamber.bandcamp.com/"
+    },
+    {
+      "name": "GRAVEYARD GOSSIP",
+      "status": "link-verified",
+      "researchUrl": "https://graveyardgossip.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-02-27-0bd0d58b6bed",
+      "title": "Ding Mao • Mad Gods • Bayou Brewing Co.",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/ding-maos-bayou-brewing-co-mad-god",
+      "date": "2027-02-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/ding-maos-bayou-brewing-co-mad-god",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Ding Mao",
+      "status": "link-verified",
+      "researchUrl": "https://dingmao.bandcamp.com/"
+    },
+    {
+      "name": "Mad Gods",
+      "status": "link-verified",
+      "researchUrl": "https://madgods.bandcamp.com/"
+    },
+    {
+      "name": "Bayou Brewing Co.",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/ding-maos-bayou-brewing-co-mad-god"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-03-02-7a0204468ec9",
+      "title": "Rich Halley 4 • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/rich-halley-4-tba",
+      "date": "2027-03-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/rich-halley-4-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Rich Halley 4",
+      "status": "link-verified",
+      "researchUrl": "https://richhalley.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-03-05-e558065aa2e5",
+      "title": "Strangle the Priest • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/strangle-the-priest-tba-tba",
+      "date": "2027-03-05"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/strangle-the-priest-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Strangle the Priest",
+      "status": "link-verified",
+      "researchUrl": "https://stranglethepriest.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-03-06-9f070b8de2f2",
+      "title": "EQUALIZER",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/equalizer",
+      "date": "2027-03-06"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/equalizer",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-03-20-ae2436c8cde5",
+      "title": "Thief Motif • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/thief-motif-tba-tba",
+      "date": "2027-03-20"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/thief-motif-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Thief Motif",
+      "status": "link-verified",
+      "researchUrl": "https://thiefmotif.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-03-27-c4c114b197d5",
+      "title": "When We Met • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/when-we-met-tba-tba",
+      "date": "2027-03-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/when-we-met-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "When We Met",
+      "status": "link-verified",
+      "researchUrl": "https://whenwemet.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-03-28-14d0bb9b47c8",
+      "title": "Gravewitch • Gathering",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/gravewitch-gathering",
+      "date": "2027-03-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/gravewitch-gathering",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Gravewitch",
+      "status": "link-verified",
+      "researchUrl": "https://gravewitchofficial.bandcamp.com/"
+    },
+    {
+      "name": "Gathering",
+      "status": "link-verified",
+      "researchUrl": "https://gatheringbm.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-04-09-35593268997d",
+      "title": "Disbeware • TBA • TBA",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/disbeware-tba-tba",
+      "date": "2027-04-09"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/disbeware-tba-tba",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Disbeware",
+      "status": "link-verified",
+      "researchUrl": "https://disbeware.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2027-04-10-9176b843fbc5",
+      "title": "Pink Tornado • Desert Shame • Charming Birds",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/pink-tornado-desert-shame-charming-birds",
+      "date": "2027-04-10"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/pink-tornado-desert-shame-charming-birds",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "acts": [
+    {
+      "name": "Pink Tornado",
+      "status": "link-verified",
+      "researchUrl": "https://pinktornado.bandcamp.com/"
+    },
+    {
+      "name": "Desert Shame",
+      "status": "link-verified",
+      "researchUrl": "https://desertshame.bandcamp.com/"
+    },
+    {
+      "name": "Charming Birds",
+      "status": "identity-hold",
+      "researchUrl": "https://www.nofunportland.com/events/pink-tornado-desert-shame-charming-birds"
+    }
+  ]
+},
 {
   "occurrences": [
     {

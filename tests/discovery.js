@@ -38,6 +38,15 @@ assert(!e.artwork);
 const blocked=extract({...item,title:"A live concert bill",startDate:Date.parse("2026-11-14T04:00:00Z")},source,now);
 assert.equal(blocked.hold?.startsWith("Historical source conflict"),true);
 assert.match(e.verificationMethod,/editorial/i);
+const venueBill= require("../scripts/discover-events").normalizeNoFun({title:"Artist One • Artist Two • TBA",urlId:"artist-one-artist-two",startDate:"2026-11-03T03:00:00Z",body:' <p>7pm doors / 8pm music / $10 cash / 21+</p><p>Artist One <a href="https://artist-one.bandcamp.com/">Bandcamp</a></p><p>Artist Two <a href="https://artist-two.bandcamp.com/">Bandcamp</a></p>'});
+const enriched=extract(venueBill,source,now).event;
+assert.equal(enriched.startsAt,"2026-11-02T20:00:00-08:00");
+assert.equal(enriched.startTimeKind,"show");
+assert.equal(enriched.doorsAt,"2026-11-02T19:00:00-08:00");
+assert.equal(enriched.age,"21+");
+assert.equal(enriched.category,"Music");
+assert.deepEqual(enriched.sourcePerformers.map(x=>x.urls),[["https://artist-one.bandcamp.com/"],["https://artist-two.bandcamp.com/"]]);
+assert.equal(extract({...venueBill,title:"CLOSED"},source,now).skip,"Venue closure, not an event");
 const original=parseFile(fs.readFileSync(path.join(root,"events.js"),"utf8"));
 assert(Array.isArray(original.events));
 // Test duplicate handling in isolation: live discovery can add another No Fun bill
@@ -146,7 +155,7 @@ assert.deepEqual(jazzFound.event?.musicStyles,["Jazz"]);
 const moved=reconcile([{...e,id:"existing",startsAt:"2026-11-03T20:00:00-08:00"}],[candidate]);
 assert.equal(moved.held.length,1);
 (async()=>{
- // End-to-end fixture uses an enabled priority venue, not the now-paused No Fun pilot.
+ // End-to-end fixture uses an enabled priority venue, rather than the secondary No Fun pilot.
  const twilightFixture={title:item.title,fullUrl:"https://www.twilightcafeandbar.com/event/987123/fixture-live-show",startDate:item.startDate};
  const result=await run({now,write:false,load:async src=>src.id==="twilight"?[twilightFixture]:[]});
  // A dated fixture may conflict with a previously approved venue bill; both outcomes are safe.

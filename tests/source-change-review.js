@@ -79,3 +79,13 @@ assert.equal(detectPublishedChanges([oldBill],observed(conflict),checkOptions).c
 assert.equal(validatePublished([oldBill],observed(conflict),checkRun,checkOptions).counts.held,1);
 assert.equal(detectPublishedChanges([conflict],observed(conflict),checkOptions).changes.length,0);
 assert.match(detectPublishedChanges([oldBill],observed({...updated,startTimeKind:conflict.startTimeKind,startsAt:conflict.startsAt}),checkOptions).changes[0].detail,/clock unconfirmed/);
+
+const detailOld={id:"no-fun-detail",title:"Artist • TBA",venue:"No Fun",url:"https://www.nofunportland.com/events/artist-tba",startsAt:"2027-02-15T19:00:00-08:00",startTimeKind:"listed",discovery:{sourceId:"no-fun"}};
+const detailNew={...detailOld,startsAt:"2027-02-15T20:00:00-08:00",startTimeKind:"show",doorsAt:detailOld.startsAt,sourceBilling:"Artist • Support",sourcePerformers:[{name:"Artist",urls:["https://example-artist.bandcamp.com/"]},{name:"Support",urls:[]}],discovery:{sourceId:"no-fun",verifiedOriginalShowTime:true}};
+assert.equal(detectPublishedChanges([detailOld],[{event:detailNew}],{today:"2026-12-22"}).changes[0].kind,"Original listing details require review");
+assert.equal(detectPublishedChanges([detailNew],[{event:detailNew}],{today:"2026-12-22"}).changes.length,0);
+assert.equal(detectPublishedChanges([detailOld],[{event:detailNew},{event:detailNew}],{today:"2026-12-22"}).changes.length,0);
+
+const renamedDetail={...detailNew,title:"Artist • Support",url:"https://www.nofunportland.com/events/artist-support"};
+assert.equal(detectPublishedChanges([detailOld],[{event:renamedDetail}],{today:"2026-12-22"}).changes[0].kind,"No Fun placeholder billing / permalink review");
+assert.equal(detectPublishedChanges([detailOld],[{event:{...renamedDetail,title:"Unrelated • Support"}}],{today:"2026-12-22"}).changes.length,0);
