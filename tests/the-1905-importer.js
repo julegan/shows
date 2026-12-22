@@ -92,9 +92,28 @@ for(const name of ["Closed Circuit Trio","Holiday Jazz Spectacular","Closed for 
 (async()=>{
  const src=require("../discovery/sources.json").sources.find(s=>s.id==="the-1905");
  const mock=async()=>({ok:true,status:200,headers:{get:()=>"text/html"},text:async()=>fixture()});
- const fetched=await m.fetchEvents(src,mock);
+ const fetched=await m.fetchEvents(src,mock,{now:testNow});
  assert.equal(fetched.length,2);
  assert.deepEqual(fetched.map(e=>e.sourcePerformanceId),["48287","48289"]);
+ // Actual source drift: homepage first batch contains old performances while
+ // public rendered event links point to separately rendered upcoming shows.
+ const current=performance(50241,"18:30",{date:"2026-12-23",datetime:"2026-12-24T02:30:00Z",show_id:13790,show:{id:13790,name:"New Quartet",description:"Live jazz"}});
+ const path="/shows/13790/2026-12-23", path2="/shows/13791/2026-12-24";
+ const page=(canonical,event,venue="The 1905")=>'<title>Event - Wed, Dec 23 - The 1905</title><script>window.__pinia='+JSON.stringify({setting:{ssrCanonicalPath:canonical,venue_name:venue,timezone:"US/Pacific"},performancePaginate:{detailPerformances:[event],ssrPrefetchDone:false}})+';</script>';
+ const drift=fixture([oldShow]).replace("<body>",'<body><a href="'+path+'">New Quartet</a><a href="'+path2+'">Closure</a>');
+ const response=body=>({ok:true,status:200,headers:{get:()=>"text/html"},text:async()=>body});
+ const now=new Date("2026-12-21T12:00:00-08:00"),requests=[];
+ const recovered=await m.fetchEvents(src,async url=>{requests.push(url);return response(url===src.url?drift:url.endsWith(path)?page(path,current):page(path2,closures[1]));},{now});
+ assert.equal(requests.length,3);
+ assert(recovered.some(x=>x.title==="New Quartet — 6:30 PM show"&&x.startDate));
+ assert(recovered.some(x=>x.title==="CLOSED FOR THE HOLIDAYS"&&x.skip));
+ assert.throws(()=>m.parseDetail(page(path,current,"Other club"),path,"2026-12-21"),/venue, path/);
+ assert.throws(()=>m.parseDetail(page(path,{...current,date:"2026-12-25"}),path,"2026-12-21"),/identity disagrees/);
+ let calls=0;
+ const denied=await m.fetchEvents(src,async url=>{calls++;return url===src.url?response(drift):{ok:false,status:403};},{now});
+ assert.equal(calls,2,"Do not continue requests after provider forbids access");
+ assert(denied.some(x=>x.hold?.includes("HTTP 403")));
+ assert(denied.some(x=>x.hold?.includes("access restriction")));
  await assert.rejects(()=>m.fetchEvents({...src,url:"https://bad.example/"},mock),/Unexpected/);
  console.log("PASS — The 1905 original ticketed jazz performance IDs, year/clock/Pacific UTC agreement, standalone source links, artwork review, pagination caveat");
 })().catch(e=>{console.error(e);process.exitCode=1});
