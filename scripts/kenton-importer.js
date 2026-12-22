@@ -57,6 +57,10 @@ function parseKenton(html,{now=new Date()}={}){
   if(!title||title.length>250){holds.push({hold:"Missing or implausibly long bill title",dateOnly:active.date,title:title.slice(0,100)});active=null;return;}
   const unsafe=/^(?:https?:\/\/|mailto:|contact|wfkcbooking|copyright|2025 N Kilpatrick)/i;
   if(unsafe.test(title)){active=null;return;}
+  if(/^(?:no show|closed(?: merry christmas| for (?:the )?(?:holidays?|christmas(?: day| eve)?|new year(?:['’]s)?(?: day| eve)?))?)$/i.test(title)){
+   rows.push({skip:"Explicit venue operations notice; not a public event",title,url:SOURCE_URL,date:active.date,venue:"Kenton Club"});
+   active=null;return;
+  }
   rows.push({
     title,fullUrl:SOURCE_URL,dateOnly:active.date,sourceDateOnly:true,venue:"Kenton Club",
     sourceVerifiedMusic:true,

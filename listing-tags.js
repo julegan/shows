@@ -6892,6 +6892,36 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "review-no-fun-2026-12-22-b1d6a0026f6b",
+      "title": "1000ThreadCount: DJ TrashCans & Tron Daly",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/1000threadcount-dj-trashcans-tron-daly",
+      "date": "2026-12-22"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/1000threadcount-dj-trashcans-tron-daly",
+  "checkedAt": "2026-12-21",
+  "rosterComplete": true,
+  "notes": "Original dated venue page identifies both vinyl DJs. Independent searches for each DJ returned the venue bill but no independently verified artist-owned Bandcamp release or numeric player ID; remain unresolved.",
+  "acts": [
+    {
+      "name": "DJ TrashCans",
+      "status": "searched-unverified",
+      "researchUrl": "https://www.nofunportland.com/events/1000threadcount-dj-trashcans-tron-daly",
+      "note": "Dated venue roster verifies name; public independent recording identity search did not verify a matching Bandcamp release. No claim of absence."
+    },
+    {
+      "name": "Tron Daly",
+      "status": "searched-unverified",
+      "researchUrl": "https://www.nofunportland.com/events/1000threadcount-dj-trashcans-tron-daly",
+      "note": "Dated venue roster verifies name; public independent recording identity search did not verify a matching Bandcamp release. No claim of absence."
+    }
+  ]
+},
   {
     "occurrences": [
       {
@@ -8216,7 +8246,14 @@
   }
   function artistReview(e) {
     const binding = reviewedArtistBill(e);
-    if (!binding) return e.category === "Music" ? sourceArtistReview(e.sourcePerformers) : null;
+    if (!binding) {
+      // A stale reviewed occurrence cannot fall through to its old performer
+      // roster. For unreviewed occurrences, require provenance for the current
+      // event URL before reusing independently matched artist identities.
+      if (Object.hasOwn(artistBills, e.id)) return null;
+      if (e.category !== "Music" || !(e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) return null;
+      return sourceArtistReview(e.sourcePerformers);
+    }
     const evidence = binding.artists.map(id => artists[id]);
     if (!evidence.length || evidence.some(a => !a)) return null;
     return {evidence, remaining: [...binding.remaining]};
@@ -8258,6 +8295,8 @@
     Performance:"Performance", "Arts & DIY":"Arts & DIY"};
   function eligible(e) {
     if (/^(?:closed|closure|venue closed|no events?)\b/i.test(String(e.title || "").trim())) return false;
+    if ((e.venue === "Starday Tavern" && /^limited hours$/i.test(e.title.trim())) ||
+        (e.venue === "Kenton Club" && /^no show$/i.test(e.title.trim()))) return false;
     return e.category !== "Markets" || !/farmers? markets?|produce market|farm stand/i.test([e.title,e.subtitle,...(e.tags || [])].join(" "));
   }
   function apply(e) {

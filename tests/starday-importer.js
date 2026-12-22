@@ -21,6 +21,9 @@ const p=s.parseStarday(html([row(id),row(id2,"2026-10-24T22:00:00-07:00","Late S
 assert.equal(p.length,2,"Same public event link deduped");
 assert.equal(p[0].title,"Hermit Crab + Gladys");
 assert.equal(p[0].google_event_id,id);
+const withAdvance=s.parseItem({...row(id),description:"8pm start, calendar booking until 11:30; latest music cutoff 12:30. Staff instructions."});
+assert.equal(withAdvance.sourceVerifiedMusic,true);
+assert(!withAdvance.description.includes("Staff instructions"));
 assert.match(p[0].timeEvidence,/doors or showtime/);
 const dateOnlyRow={...row(id),allDay:"true",start:"2026-10-24T00:00:00-07:00",end:"2026-10-25T00:00:00-07:00"};
 const dateOnly=s.parseItem(dateOnlyRow);
@@ -35,8 +38,8 @@ assert.match(s.parseItem({...dateOnlyRow,start:"2026-02-30"}).hold,/Invalid all-
 assert.match(s.parseItem({...dateOnlyRow,start:"2026-10-24T00:00:00-08:00"}).hold,/Invalid all-day/,"Incorrect DST cannot create a venue listing");
 assert.match(s.parseItem({...dateOnlyRow,start_timezone:"America/New_York"}).hold,/timezone/,"Wrong source timezone stays held");
 assert.match(s.parseItem({...dateOnlyRow,url:"https://example.com/event"}).hold,/permalink/,"All-day records still require a unique public official URL");
-assert.match(s.parseItem({...dateOnlyRow,title:"CLOSED"}).hold,/closure/,"Closure is not a date-only show");
-assert.match(s.parseItem({...row(id),title:"CLOSED"}).hold,/closure/);
+assert.match(s.parseItem({...dateOnlyRow,title:"CLOSED"}).skip,/operations notice/,"Closure is not a date-only show");
+assert.match(s.parseItem({...row(id),title:"CLOSED"}).skip,/operations notice/);
 assert.match(s.parseItem({...row(id),start:"2026-10-24T21:00:00-08:00"}).hold,/timezone/);
 // Retain a usable date and verified permalink for REVIEW without admitting
 // a record with a missing/contradictory zone or a closure/status hold.
@@ -50,7 +53,11 @@ const unknownAllDay=s.parseItem({...dateOnlyRow,start:"2026-10-24",start_timezon
 assert.equal(unknownAllDay.date,"2026-10-24");
 assert(unknownAllDay.hold&&!unknownAllDay.sourceDateOnly);
 const closed=s.parseItem({...row(id),title:"CLOSED"});
-assert.equal(closed.date,"2026-10-24");assert(closed.hold&&!closed.startDate);
+assert.equal(closed.date,"2026-10-24");assert(closed.skip&&!closed.startDate);
+assert(s.parseItem({...row(id),title:"Limited Hours"}).skip);
+assert(s.parseItem({...dateOnlyRow,start:"2026-12-25",end:"2026-12-26",title:"CLOSED FOR CHRISTMAS",start_timezone:"",allDay:"yes"}).skip);
+assert(s.parseItem({...row(id),title:"Closed Circuit Trio"}).startDate);
+assert(s.parseItem({...row(id),title:"Postponed — concert"}).hold);
 const wrongOffset=s.parseItem({...row(id),start:"2026-10-24T21:00:00-08:00",start_timezone:null});
 assert(wrongOffset.hold);assert.equal(wrongOffset.date,undefined);
 assert.equal(s.parseItem({...row(id),start:"2026-02-30",start_timezone:null}).date,undefined);

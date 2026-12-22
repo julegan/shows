@@ -54,3 +54,7 @@ assert.equal(sameBatch.held.length,1,"The same ambiguous pair is held even withi
 assert.throws(()=>parseKenton("<h1>Kenton Club</h1><p>No roster</p>",{now}),/heading missing/);
 assert(visibleLines("<div><script>evil</script><p>A&amp;B</p></div>").includes("A&B"));
 console.log("PASS — Kenton official dated bills, matching weekdays, year bounds, unknown times, markets, unique IDs and fail closed.");
+
+const notices=parseKenton(fixture.replace("<p>Saturday November</p>", "<p>Friday December 25</p><p>Closed Merry Christmas</p><p>Saturday December 26</p><p>NO Show</p><p>Sunday December 27</p><p>Closed Circuit Trio</p><p>Saturday November</p>"),{now});
+assert.equal(notices.filter(x=>x.skip).length,2);
+assert(notices.find(x=>x.title==="Closed Circuit Trio")?.sourceVerifiedMusic);

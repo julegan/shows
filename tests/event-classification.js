@@ -276,6 +276,27 @@ for(const [id,expected] of Object.entries(coreBatchTwo)){
 }
 console.log("PASS — second core-scene evidence batch");
 
+// Keep the actual regression's source roster intact when changing the
+// reviewed occurrence: it must not be treated as fresh evidence.
+const roselandNYE=objects.find(e=>e.id==="auto-roseland-2026-12-31-935c7a7a8b0f");
+assert(roselandNYE.sourcePerformers.length);
+assert(listingTags.apply(roselandNYE).artistGenreEvidence.length);
+for(const variant of [{title:"Different bill"},{venue:"Wrong venue"},{startsAt:"2027-01-01T20:00:00-08:00"},{url:"https://example.org/unverified"}]){
+ assert(!listingTags.apply({...roselandNYE,...variant}).artistGenreEvidence,
+  "An invalid reviewed occurrence cannot fall back to a stale source roster");
+}
+const sourceOccurrence={id:"fresh-source-artist",title:"Wizzerd",venue:"Example Venue",
+ startsAt:"2027-01-01T20:00:00-08:00",category:"Music",url:"https://example.org/verified",
+ sources:[{kind:"organizer",url:"https://example.org/verified"}],
+ sourcePerformers:[{name:"Wizzerd",urls:["https://wizzerd.bandcamp.com/album/wizzerd"]}]};
+assert(listingTags.apply(sourceOccurrence).artistGenreEvidence.some(a=>a.name==="Wizzerd"),
+ "Verified fresh source performer identity remains reusable");
+for(const variant of [{url:"https://example.org/unverified"},{sources:[]},{sources:[{kind:"secondary",url:sourceOccurrence.url}]}]){
+ assert(!listingTags.apply({...sourceOccurrence,...variant}).artistGenreEvidence,
+  "Source performer evidence requires a matching organizer URL");
+}
+
+
 const newTwilightReviews={
  "auto-twilight-2026-12-11-a8be39e679a1":["Americana","Folk & bluegrass"],
  "auto-twilight-2026-12-13-29015bf556f4":["Indie & alternative","R&B & soul"],
@@ -339,3 +360,7 @@ for(const [id,styles] of Object.entries(completedCoreBills)){
  }
 }
 console.log("PASS — verified core metal bills and supporting artist coverage");
+
+assert.equal(classifyEvent({title:"Noah Powell & The Fantastic Happy Hour Band",sourceId:"starday-tavern"}).category,"Music");
+assert.equal(classifyEvent({title:"Happy Hour",sourceId:"starday-tavern"}).category,"Other");
+assert.equal(classifyEvent({title:"Trivia with the Happy Hour Band",sourceId:"starday-tavern"}).category,"Other");
