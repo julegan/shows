@@ -4,7 +4,7 @@
 
 Submitted UTC instants are shown below in America/Los_Angeles. The date and doors/show label require original corroboration; submitted dates and flyers can disagree. All-ages flags and possible locations remain source claims.
 
-**Black Water priority:** 6 dated source leads; 6 original flyer references available for rights and event-identity review. PDX//SUBVERT is a cross-venue scene guide, not the official calendar for every listed venue.
+**Black Water priority:** 5 dated source leads; 5 original flyer references available for rights and event-identity review. PDX//SUBVERT is a cross-venue scene guide, not the official calendar for every listed venue.
 
 ## Proposed Black Water matches to already listed SHOWS events
 
@@ -15,7 +15,7 @@ These links are **review-only**, not approved for embedding. Match checks compar
 - **Jonny Fest 2: Thee Cormans / Guantanamo Baywatch / Observers / Sloppy Kisses / Dark/Light / Rickets / Queens of Punk / Noxeema / DJ Truhn Juice** (2027-01-16) — SHOWS id `pdx-subvert-6afb41fd1d6647febd8712f3`; [original PDX//SUBVERT source](https://subvert.blackwaterpdx.com/); [view source flyer](https://res.cloudinary.com/gksbz5nt/image/upload/v1794851168/subvert/tabz1bjrrli2qqdbrukt.jpg). **Rights not yet approved.**
 - **Home Front / Long Knife / Defiance / Baby Killer** (2027-02-11) — SHOWS id `pdx-subvert-6b13462eff81c22f9a654a51`; [original PDX//SUBVERT source](https://subvert.blackwaterpdx.com/); [view source flyer](https://res.cloudinary.com/gksbz5nt/image/upload/v1796425138/subvert/xvv5gxewnwva0d4nmkri.png). **Rights not yet approved.**
 
-**8 direct scene listings; 8 parsed leads, 0 source-field holds; 0 proposed additions; 0 automatically approved.**
+**7 direct scene listings; 7 parsed leads, 0 source-field holds; 0 proposed additions; 0 automatically approved.**
 
 | Submitted Portland date and clock | Bands / format | Source venue | Age | Calendar reconciliation |
 | --- | --- | --- | --- | --- |
@@ -25,8 +25,7 @@ These links are **review-only**, not approved for embedding. Match checks compar
 | 2027-01-16 16:00 | Thee Cormans / Guantanamo Baywatch / observers / Sloppy Kisses / Dark/Light / Rickets / Queens of Punk / Noxeema / Dj Truhn Juice | Black Water | All ages (source claim) | Already in the approved calendar; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1794851168/subvert/tabz1bjrrli2qqdbrukt.jpg |
 | 2027-01-22 19:00 | Crawlers | No Fun | Age policy not confirmed | Already in the approved calendar; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1797046603/subvert/gpz86fvlcnvpqnnxqdyr.jpg |
 | 2027-01-22 20:00 | All Out (record release) / Not Here (record release) / Proleterror / Scontro | Dante’s, 350 W Burnside St, Portland, OR | Age policy not confirmed | Already in the approved calendar; Notes: Show details: https://pc-pdx.com/show-detail/138949.; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1797029852/subvert/nvjwr0g7b7qp0qpv8qx9.png |
-| 2027-02-11 19:00 | Home Front / Long Knife / Defiance / Baby Killer | Black Water | All ages (source claim) | Hold: Duplicate submission for the February 11 Home Front bill; the other row supplies the verified occurrence.; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796084307/subvert/rhgcowdcldhef1aezrem.png |
-| 2027-02-11 19:00 | Home Front / Long Knife / Defiance / Baby Killer | Black Water 5115 NE Sandy Blvd | All ages (source claim) | Already in the approved calendar; Notes: lmtd umber of pre-sale tickets available in-store at Black Water Records; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796425138/subvert/xvv5gxewnwva0d4nmkri.png |
+| 2027-02-11 19:00 | Home Front / Long Knife / Defiance / Baby Killer | Black Water 5115 NE Sandy Blvd | All ages (source claim) | Already in the approved calendar; Original source flyer for manual review (reuse rights unverified): https://res.cloudinary.com/gksbz5nt/image/upload/v1796425138/subvert/xvv5gxewnwva0d4nmkri.png |
 
 ## High Limit Room — integrated date-first lead queue
 

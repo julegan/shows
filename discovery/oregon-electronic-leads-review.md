@@ -2,7 +2,7 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**143 public table rows checked; 78 distinct relevant research leads (75 preferred-venue, 3 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
+**143 public table rows checked; 80 distinct relevant research leads (77 preferred-venue, 3 other genre-relevant), 1 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
@@ -81,8 +81,10 @@
 | 2027-04-14 | [Hippie Sabotage](https://www.etix.com/ticket/p/85340458) | Roseland Theater | trap, bass music / Not listed | Preferred SHOWS venue |
 | 2027-04-22 | [DJ_Dave: Hardcore Software Tour - 21+](https://www.etix.com/ticket/p/73111126) | Holocene | dancepop / Not listed | Preferred SHOWS venue + relevant music tag |
 | 2027-04-24 | [Sidequest](https://www.tixr.com/groups/45east/events/sidequest-215865) | 45 East | house / Red Cube | Preferred SHOWS venue |
+| 2027-04-30 | [Of The Trees w/ Chmura, Saka](https://www.axs.com/events/1731016) | Stumptown Music Hall | glitch-hop / Not listed | Preferred SHOWS venue |
 | 2027-05-18 | [The Hellp](https://www.axs.com/events/1735680) | McMenamins Crystal Ballroom | synthpop / Showbox | Relevant electronic / dark music tag |
 | 2027-05-25 | [Carpenter Brut - The End Complete Tour + Drab Majesty & Sacred Skin](https://www.etix.com/ticket/p/40678721) | Roseland Theater | electro, synthwave / Not listed | Preferred SHOWS venue |
+| 2027-05-30 | [Bunt.](https://www.axs.com/events/1731031) | Stumptown Music Hall | house / Not listed | Preferred SHOWS venue |
 | 2027-06-11 | [Beauz](https://wl.eventim.us/event/beauz/701210) | Realm | future bass / Realm Nightclub | Preferred SHOWS venue |
 
 No outbound tickets were requested and no 19hz images were copied. Source may have duplicate or stale listings; event deduplication against approved SHOWS entries happens during a separate editorial review. A 'TBA' venue may appear in other listings and is excluded here without a confirmed location. Discovery filters prioritize active SHOWS venues and dark/experimental/underground electronic tags rather than generic mainstream EDM.
