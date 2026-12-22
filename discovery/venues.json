@@ -576,6 +576,16 @@
       "aliases": [],
       "notes": "Official RSS review for oddities, craft, zine, tattoo and vintage events. The RSS times can reflect venue bookings; verify public hours separately.",
       "editorialPreference": "scene"
+    },
+    {
+      "id": "stumptown-music-hall",
+      "name": "Stumptown Music Hall",
+      "tier": "core",
+      "ingestionStatus": "active-adapter",
+      "calendarUrl": "https://www.stumptownmusichall.com/calendar/",
+      "aliases": [],
+      "notes": "Announced opening April 27 2027. Authorized AXS public venue roster and dated event detail pages supply performance and doors times; Monqui is a separate original promoter crosscheck. New venue is scene-priority, not automatically preferred for featuring.",
+      "editorialPreference": "scene"
     }
   ],
   "supplementaryDiscovery": [
@@ -641,7 +651,8 @@
     "keys-lounge",
     "atlantis-lounge",
     "realm-pdx",
-    "oregon-convention-center"
+    "oregon-convention-center",
+    "stumptown-music-hall"
   ],
   "editorialPreferenceGroups": {
     "preferred": [
@@ -693,7 +704,8 @@
       "keys-lounge",
       "atlantis-lounge",
       "realm-pdx",
-      "oregon-convention-center"
+      "oregon-convention-center",
+      "stumptown-music-hall"
     ],
     "secondary": [
       "the-fixin-to",
@@ -753,6 +765,7 @@
     "keys-lounge",
     "atlantis-lounge",
     "realm-pdx",
-    "oregon-convention-center"
+    "oregon-convention-center",
+    "stumptown-music-hall"
   ]
 }

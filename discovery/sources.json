@@ -759,6 +759,36 @@
       "coverageTargetIds": [
         "high-limit-room"
       ]
+    },
+    {
+      "id": "stumptown-music-hall",
+      "name": "Stumptown Music Hall (official AXS)",
+      "status": "pilot-enabled",
+      "priority": "highest",
+      "reason": "Authorized public AXS venue roster 135169; exact public pagination links and event details, review-only. Direct venue calendar is client rendered and cannot be independently consumed as static HTML.",
+      "url": "https://www.axs.com/venues/135169/stumptown-music-hall-portland-tickets?staticDetails=staticDetails",
+      "baseUrl": "https://www.axs.com",
+      "venue": "Stumptown Music Hall",
+      "address": "1310 NE 9th Avenue, Portland, OR 97232",
+      "neighborhood": "Lloyd District",
+      "adapter": "stumptown-axs-html",
+      "venueRegistryId": "stumptown-music-hall",
+      "enabledReason": "2026-12-21 original public venue pages exhibit 23 distinct AXS event IDs over three linked pages; verify exact details, date and clocks before proposing."
+    },
+    {
+      "id": "monqui-presents",
+      "name": "Monqui Presents",
+      "status": "pilot-enabled",
+      "priority": "highest",
+      "reason": "Original promoter Oregon roster; retain only event-specific Portland OR evidence, verify dated detail page and reconcile overlaps. Stumptown shows use authorized AXS clock/identity rather than second listing.",
+      "url": "https://monqui.com/venues/oregon/",
+      "baseUrl": "https://monqui.com",
+      "venue": null,
+      "address": null,
+      "adapter": "monqui-promoter-html",
+      "type": "promoter",
+      "locationPolicy": "event-specific-portland",
+      "enabledReason": "2026-12-21 publicly rendered roster contains 112 unique Oregon event cards, 109 Portland links and three Troutdale links; dated detail schema and explicit clocks checked in local replay."
     }
   ],
   "editorialPriority": [
@@ -808,7 +838,8 @@
     "Keys Lounge",
     "Mississippi Pizza / Atlantis Lounge",
     "REALM PDX",
-    "Oregon Convention Center"
+    "Oregon Convention Center",
+    "Stumptown Music Hall"
   ],
   "discoveryPriority": "Full source-research priority includes BOTH canonical preferred venues and additional relevant scene venues, equally. These are editorially active even if their importer is blocked, not yet built, or a provider feed is missing. `sources` order and legacy twelve adapter baseline are only technical. New event publication requires human review.",
   "primaryVenuePriority": [
@@ -873,7 +904,8 @@
     "keys-lounge",
     "atlantis-lounge",
     "realm-pdx",
-    "oregon-convention-center"
+    "oregon-convention-center",
+    "stumptown-music-hall"
   ],
   "sharedSourceCoverage": {
     "mississippi": "mississippi-polaris",

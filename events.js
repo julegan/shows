@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-21",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2361,
-  "addedOccurrences": 4,
-  "batchId": "auto-discovery-2026-12-21-159",
+  "totalOccurrences": 2388,
+  "addedOccurrences": 27,
+  "batchId": "review-2026-12-21-monqui-stumptown",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -368,11 +368,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "review-2026-12-21-p0-ingestion",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "auto-discovery-2026-12-21-159",
+      "addedOccurrences": 4
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 787
+  "musicOccurrences": 815
 };
 window.SHOWS_EVENTS = [
   {
@@ -67622,38 +67626,42 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-coffin-club-2026-12-26-46293df65c93",
     "title": "DEADWAVE",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "DJ Ghost · main level",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Goth & darkwave",
+      "Industrial & EBM",
+      "Source-confirmed DJ set",
+      "Source-confirmed show time"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Official dated VenuePilot event page lists DJ GHOST, 8 PM doors and 10 PM show. Its original Dec 26 flyer explicitly advertises goth, darkwave, EBM and industrial on the main level.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-26T22:00:00-08:00",
     "endsAt": null,
     "venue": "The Coffin Club",
     "address": "421 SE Grand Ave, Portland, OR",
     "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "price": "$10 cover",
+    "free": false,
+    "age": "21+",
+    "description": "DJ Ghost on the main level. Official dated flyer lists goth, darkwave, EBM and industrial. Doors at 8 PM, show at 10 PM; $10 cover on original flyer.",
     "source": "The Coffin Club",
     "url": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original dated VenuePilot ticket page and linked official event flyer checked 2026-12-21.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
         "url": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67670,7 +67678,16 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceBilling": "DJ GHOST",
+    "sourcePerformers": [
+      {
+        "name": "DJ GHOST",
+        "urls": []
+      }
+    ],
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139",
+    "doorsAt": "2026-12-26T20:00:00-08:00"
   },
   {
     "id": "auto-jack-london-revue-2026-12-26-9128dcc602c2",
@@ -75866,6 +75883,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-12-12",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Earlybirds Club – Hip-Hop & R&B Night"
       }
     ],
     "artwork": {
@@ -75879,7 +75904,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "67299691",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/67299691/earlybirds-club-hiphop-rb-night-portland-wonder-ballroom"
   },
   {
     "id": "auto-dantes-2027-01-09-e379eec660b0",
@@ -77512,6 +77540,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-21",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/anna-von-hausswolff-iconoclasts-tour/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Anna von Hausswolff: Iconoclasts Tour"
       }
     ],
     "artwork": {
@@ -77525,7 +77561,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "32782327",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/32782327/annavonhausswolfficonoclasts-tour-portland-wonder-ballroom"
   },
   {
     "id": "auto-the-off-beat-2027-01-12-2aaa80e79f3a",
@@ -88299,6 +88338,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/rare-americans-welcome-to-crooked-city-tour/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Rare Americans – Welcome to Crooked City Tour"
       }
     ],
     "artwork": {
@@ -88312,7 +88359,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "74129427",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/74129427/rare-americans-welcome-to-crooked-city-tour-portland-wonder-ballroom"
   },
   {
     "id": "auto-holocene-2027-02-03-4b3e02a7f1ab",
@@ -94359,6 +94409,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/the-movement-tour-winter-2027/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "THE MOVEMENT TOUR: WINTER 2027"
       }
     ],
     "artwork": {
@@ -94372,7 +94430,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "52972807",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/52972807/the-movement-tourwinter-2027-portland-wonder-ballroom"
   },
   {
     "id": "auto-jack-london-revue-2027-02-19-2a900193f26f",
@@ -98465,6 +98526,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/valley-do-you-need-to-be-entertained-tour/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "VALLEY – Do You Need to Be Entertained Tour"
       }
     ],
     "artwork": {
@@ -98478,7 +98547,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "43112266",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/43112266/valley-do-you-need-to-be-entertained-tour-portland-wonder-ballroom"
   },
   {
     "id": "auto-holocene-2027-02-27-0e4d5f9e0d5f",
@@ -98870,6 +98942,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-12-12",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/jack-kays-jack-kays-and-his-band/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Jack Kays – Jack Kays And His Band"
       }
     ],
     "artwork": {
@@ -98883,7 +98963,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "98634606",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/98634606/jackkaysjackkaysand-his-band-portland-wonder-ballroom"
   },
   {
     "id": "auto-doug-fir-2027-02-28-cb310cc2a902",
@@ -104112,6 +104195,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-29",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/bo-staloch-the-too-big-too-big-tour/holocene/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Bo Staloch – The ‘Too Big, Too Big’ Tour"
       }
     ],
     "artwork": {
@@ -104125,7 +104216,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "38131370",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/38131370/bo-staloch-the-too-big-too-big-tour-portland-holocene"
   },
   {
     "id": "auto-aladdin-theater-2027-03-16-9a40376fd46d",
@@ -104518,6 +104612,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-11-11",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/sophia-stel-the-greatest-tour-of-all-time/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "sophia stel: the greatest tour of all time"
       }
     ],
     "artwork": {
@@ -104531,7 +104633,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "48278541",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/48278541/sophia-stelthe-greatest-tour-of-all-time-portland-wonder-ballroom"
   },
   {
     "id": "auto-holocene-2027-03-18-0b9291d44b67",
@@ -105931,6 +106036,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-12-12",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/yoke-lore-kisses-fists-tour/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Yoke Lore – Kisses + Fists Tour"
       }
     ],
     "artwork": {
@@ -105944,7 +106057,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "80501574",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/80501574/yoke-lore-kisses-fists-tour-portland-wonder-ballroom"
   },
   {
     "id": "auto-high-water-2027-03-23-ceea31353119",
@@ -109945,6 +110061,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-11-02",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/boy-throbs-real-tour/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Boy Throb’s Real Tour"
       }
     ],
     "artwork": {
@@ -109958,7 +110082,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "46356512",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/46356512/boy-throbs-real-tour-portland-wonder-ballroom"
   },
   {
     "id": "auto-aladdin-theater-2027-04-05-f461fbc8ac55",
@@ -111061,6 +111188,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-29",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/gus-dapperton-4-dear-life-tour/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Gus Dapperton: 4 Dear Life Tour"
       }
     ],
     "artwork": {
@@ -111074,7 +111209,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "99922294",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/99922294/gus-dapperton4-dear-life-tour-portland-wonder-ballroom"
   },
   {
     "id": "auto-aladdin-theater-2027-04-10-954bbc982815",
@@ -113689,6 +113827,82 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-04-27-9c5fea17764a",
+    "title": "Jack White",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Rock",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Jack White",
+        "urls": [
+          "https://www.axs.com/artists/121152/jack-white-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event bio documents his rock recordings and band performances; exact AXS concert roster names Jack White.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731006/jack-white-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-27T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-04-27T18:30:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731006",
+    "sourceTicketUrl": "https://www.axs.com/events/1731006/jack-white-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731006/jack-white-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Rock",
+      "Alternative / Punk",
+      "Indie / Emo"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731006/jack-white-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Rock",
+          "Alternative / Punk",
+          "Indie / Emo"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/jack-white-tickets_04-27-27_1_6b2323dee7c5e.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731006/jack-white-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-04-27-40b2d454fe9f",
     "title": "Ron Gallo",
     "subtitle": "Source-discovered venue event · details need review",
@@ -113993,6 +114207,82 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-04-28-8fb18ada5994",
+    "title": "Jack White",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Rock",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Jack White",
+        "urls": [
+          "https://www.axs.com/artists/121152/jack-white-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event bio documents his rock recordings and band performances; exact AXS concert roster names Jack White.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731010/jack-white-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-28T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-04-28T18:30:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731010",
+    "sourceTicketUrl": "https://www.axs.com/events/1731010/jack-white-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731010/jack-white-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Rock",
+      "Alternative / Punk",
+      "Indie / Emo"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731010/jack-white-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Rock",
+          "Alternative / Punk",
+          "Indie / Emo"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/04/jack-white_04-09-26_5_69d7eeda7bf59.png",
+      "sourceUrl": "https://www.axs.com/events/1731010/jack-white-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-roseland-2027-04-29-dbda0bc56384",
     "title": "Mayday Parade",
     "subtitle": "Source-discovered venue event · details need review",
@@ -114092,6 +114382,75 @@ window.SHOWS_EVENTS = [
       "sourceId": "aladdin-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-04-29-dcdb8871f902",
+    "title": "The Shins",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "The Shins",
+        "urls": [
+          "https://www.axs.com/artists/104879/the-shins-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event artist bio identifies the indie-rock band and its recordings.",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-29T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-04-29T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731014",
+    "sourceTicketUrl": "https://www.axs.com/events/1731014/the-shins-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731014/the-shins-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Indie / Emo"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731014/the-shins-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Indie / Emo"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/the-shins-tickets_04-29-27_1_6b21c3d55f079.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731014/the-shins-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.axs.com/events/1731014/the-shins-tickets"
   },
   {
     "id": "auto-dantes-2027-04-30-80a63d9f929d",
@@ -114354,6 +114713,96 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-04-30-1c9a4cd994ff",
+    "title": "Of The Trees",
+    "subtitle": "with Chmura, Saka, Curra",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Electronic & dance",
+      "Source-confirmed show time",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "Of The Trees",
+        "urls": [
+          "https://www.axs.com/artists/1106268/of-the-trees-tickets"
+        ]
+      },
+      {
+        "name": "Chmura",
+        "urls": [
+          "https://www.axs.com/artists/1121190/chmura-tickets"
+        ]
+      },
+      {
+        "name": "Saka",
+        "urls": [
+          "https://www.axs.com/artists/1111570/saka-tickets"
+        ]
+      },
+      {
+        "name": "Curra",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Authorized artist bio identifies bass music and dubstep; exact performance format and support genres are not confirmed.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-30T21:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-04-30T20:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "16 & Over",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731016",
+    "sourceTicketUrl": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+    "sourceBilling": "with Chmura, Saka, Curra",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Dance / Electronic"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Dance / Electronic"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/of-the-trees-tickets_04-30-27_1_6b232bf8c67e7.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731016/of-the-trees-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-aladdin-theater-2027-05-01-efcf0b03cc1d",
     "title": "CG5 Presents: The GAMER Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -114405,6 +114854,77 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-05-01-8717396a748c",
+    "title": "The Decemberists",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "The Decemberists",
+        "urls": [
+          "https://www.axs.com/artists/201088/the-decemberists-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event bio identifies Portland folk-rock band and Kill Rock Stars recordings.",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-01T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-01T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1730998",
+    "sourceTicketUrl": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Indie / Emo",
+      "Folk / Acoustic"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Indie / Emo",
+          "Folk / Acoustic"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/the-decemberists-tickets_05-01-27_1_6b16ef7088f66.png",
+      "sourceUrl": "https://www.axs.com/events/1730998/the-decemberists-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.axs.com/events/1730998/the-decemberists-tickets"
+  },
+  {
     "id": "auto-star-theater-2027-05-01-97f34192d231",
     "title": "Amanti",
     "subtitle": "Source-discovered venue event · details need review",
@@ -114452,6 +114972,154 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-19",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-05-02-1ccf2469d8e3",
+    "title": "The Decemberists",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "The Decemberists",
+        "urls": [
+          "https://www.axs.com/artists/201088/the-decemberists-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event bio identifies Portland folk-rock band and Kill Rock Stars recordings.",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-02T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-02T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731001",
+    "sourceTicketUrl": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Indie / Emo",
+      "Folk / Acoustic"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Indie / Emo",
+          "Folk / Acoustic"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/the-decemberists-tickets_05-01-27_1_6b16ef7088f66.png",
+      "sourceUrl": "https://www.axs.com/events/1731001/the-decemberists-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.axs.com/events/1731001/the-decemberists-tickets"
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-05-03-d3e0c8ad0159",
+    "title": "Tove Lo",
+    "subtitle": "with Coco & Clair Clair",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Pop",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Pop"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Tove Lo",
+        "urls": [
+          "https://www.axs.com/artists/1066092/tove-lo-tickets"
+        ]
+      },
+      {
+        "name": "Coco & Clair Clair",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Authorized event profile identifies Swedish pop artist; support genres remain unreviewed.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731018/tove-lo-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-03T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-03T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731018",
+    "sourceTicketUrl": "https://www.axs.com/events/1731018/tove-lo-tickets",
+    "sourceBilling": "with Coco & Clair Clair",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731018/tove-lo-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Pop"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731018/tove-lo-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Pop"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/05/tove-lo_05-12-26_5_6a035c7390aa6.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731018/tove-lo-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
       "method": "primary-source-collection"
     }
   },
@@ -114763,6 +115431,78 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-05-05-781d18741d40",
+    "title": "Sam Fender",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Rock",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Sam Fender",
+        "urls": [
+          "https://www.axs.com/artists/1107049/sam-fender-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "AllMusic identifies the Newcastle singer-songwriter as indie rock.",
+    "classificationSourceUrl": "https://www.allmusic.com/artist/sam-fender-mn0003776943",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-05T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-05T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731020",
+    "sourceTicketUrl": "https://www.axs.com/events/1731020/sam-fender-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731020/sam-fender-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Rock"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731020/sam-fender-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Rock"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/11/sam-fender_11-17-26_5_6afcaee492281.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731020/sam-fender-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-05-06-c5f639590bfa",
     "title": "The Barbarians of California",
     "subtitle": "Source-discovered venue event · details need review",
@@ -114965,6 +115705,80 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-05-08-48dfe0493a9c",
+    "title": "TINASHE",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Hip-hop & rap",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Hip-hop & rap"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "TINASHE",
+        "urls": [
+          "https://www.axs.com/artists/252389/tinashe-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized artist bio describes R&B, pop, hip-hop and dance music.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731022/tinashe-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-08T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-08T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731022",
+    "sourceTicketUrl": "https://www.axs.com/events/1731022/tinashe-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731022/tinashe-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Hip Hop / Rap",
+      "Pop"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731022/tinashe-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Hip Hop / Rap",
+          "Pop"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/tinashe-tickets_05-08-27_1_6b16f188478e9.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731022/tinashe-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-05-08-4a589a976d1f",
     "title": "Laura Gibson with full band",
     "subtitle": "Source-discovered venue event · details need review",
@@ -115015,6 +115829,84 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-05-09-32d318a4a82f",
+    "title": "Fontaines D.C.",
+    "subtitle": "Westside Cowboy",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Fontaines D.C.",
+        "urls": [
+          "https://www.axs.com/artists/1106362/fontaines-d-c-tickets"
+        ]
+      },
+      {
+        "name": "Westside Cowboy",
+        "urls": [
+          "https://www.axs.com/artists/1121134/westside-cowboy-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "AllMusic identifies the Dublin band with post-punk and alternative/indie rock; not inferred from the AXS Alternative / Punk bucket.",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-09T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-09T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731024",
+    "sourceTicketUrl": "https://www.axs.com/events/1731024/fontaines-dc-tickets",
+    "sourceBilling": "Westside Cowboy",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731024/fontaines-dc-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Indie / Emo",
+      "Alternative / Punk"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731024/fontaines-dc-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Indie / Emo",
+          "Alternative / Punk"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/08/fontaines-d-c_08-28-26_5_6a91530aa29ce.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731024/fontaines-dc-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/mn0003768677"
   },
   {
     "id": "auto-crystal-ballroom-2027-05-09-cc5af3d6a70d",
@@ -115117,6 +116009,84 @@ window.SHOWS_EVENTS = [
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-05-10-bc306b0f6678",
+    "title": "Panchiko",
+    "subtitle": "Puzzle, Korea Girl",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Panchiko",
+        "urls": [
+          "https://www.axs.com/artists/1113115/panchiko-tickets"
+        ]
+      },
+      {
+        "name": "Puzzle",
+        "urls": []
+      },
+      {
+        "name": "Korea Girl",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "AllMusic identifies the reunited Nottingham experimental indie rock band.",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-10T19:30:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-10T18:30:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731025",
+    "sourceTicketUrl": "https://www.axs.com/events/1731025/panchiko-tickets",
+    "sourceBilling": "Puzzle, Korea Girl",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731025/panchiko-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Alternative / Punk"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731025/panchiko-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Alternative / Punk"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2024/12/panchiko_12-09-24_88_675714dd09f0c.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731025/panchiko-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/panchiko-mn0004747666"
   },
   {
     "id": "auto-wonder-ballroom-2027-05-10-5447824c3f4b",
@@ -115812,6 +116782,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-12-12",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/marc-scibilia-buffalo-summer-world-tour-2027/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "Marc Scibilia – Buffalo Summer World Tour 2027"
       }
     ],
     "artwork": {
@@ -115825,7 +116803,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "44883472",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/44883472/marc-scibilia-buffalo-summer-world-tour-2027-portland-wonder-ballroom"
   },
   {
     "id": "auto-holocene-2027-05-14-e744906d3fe2",
@@ -115877,6 +116858,67 @@ window.SHOWS_EVENTS = [
       "sourceId": "holocene",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-monqui-presents-2027-05-14-39d0a1da89e1",
+    "title": "LEO MIDDEA – Notícias de Puglia Tour",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Artist-evidenced Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated Wonder Ballroom promoter copy identifies Leo Middea as Brazilian MPB, samba, bossa nova and pop singer-songwriter.",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-14T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-14T19:00:00-07:00",
+    "venue": "Wonder Ballroom",
+    "address": "128 NE Russell, Portland, OR",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "88083761",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/88083761/leo-middea-not%C3%ADcias-de-puglia-tour-portland-wonder-ballroom",
+    "description": "Automatically discovered from a primary venue or promoter listing. Monqui's original dated roster and event detail agree on the stated SHOW clock; compare authorized ticket details where available. Original Monqui promoter listing.",
+    "source": "Monqui Presents",
+    "url": "https://monqui.com/event/leo-middea-not%c3%adcias-de-puglia-tour/wonder-ballroom/portland-oregon/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Wonder Ballroom",
+      "registered": true
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Monqui Presents",
+        "url": "https://monqui.com/event/leo-middea-not%c3%adcias-de-puglia-tour/wonder-ballroom/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://monqui.com/wp-content/uploads/2026/11/leo-middea-noticias-de-puglia-tour.jpeg",
+      "sourceUrl": "https://monqui.com/event/leo-middea-not%c3%adcias-de-puglia-tour/wonder-ballroom/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Monqui Presents original event artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "monqui-presents",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://wonderballroom.com/event/leo-middea-not%C3%ADcias-de-puglia-tour/wonder-ballroom/portland-oregon/"
   },
   {
     "id": "auto-crystal-ballroom-2027-05-14-a0576924d2bc",
@@ -116182,6 +117224,83 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "aladdin-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-05-16-2926b992f1a9",
+    "title": "Two Door Cinema Club",
+    "subtitle": "Friendly Fires",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Pop",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Pop"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Two Door Cinema Club",
+        "urls": [
+          "https://www.axs.com/artists/111484/two-door-cinema-club-tickets"
+        ]
+      },
+      {
+        "name": "Friendly Fires",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Authorized artist bio describes guitar music with dance/electronic textures.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-16T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-16T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731027",
+    "sourceTicketUrl": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+    "sourceBilling": "Friendly Fires",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Pop"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Pop"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/09/uploadedimage-jpg_6abd7b0e33f27.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731027/two-door-cinema-club-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
       "method": "primary-source-collection"
     }
   },
@@ -116848,6 +117967,82 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-05-22-0e5e2cf25c9c",
+    "title": "PORTUGAL. THE MAN",
+    "subtitle": "Big Freedia",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "PORTUGAL. THE MAN",
+        "urls": [
+          "https://www.axs.com/artists/116703/portugal-the-man-tickets"
+        ]
+      },
+      {
+        "name": "Big Freedia",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "AllMusic identifies the Alaska-born Portland band as psychedelic indie rock.",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-22T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-22T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731028",
+    "sourceTicketUrl": "https://www.axs.com/events/1731028/portugal-the-man-tickets",
+    "sourceBilling": "Big Freedia",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731028/portugal-the-man-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Indie / Emo",
+      "Alternative / Punk"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731028/portugal-the-man-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Indie / Emo",
+          "Alternative / Punk"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/10/portugal-the-man_10-27-26_5_6adfebad0da49.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731028/portugal-the-man-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/mn0000716469"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-05-22-9e2071f3a910",
     "title": "zouz",
     "subtitle": "Source-discovered venue event · details need review",
@@ -116897,6 +118092,85 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-05-23-0e2ce9d4bf9a",
+    "title": "Remi Wolf",
+    "subtitle": "Annabelle Dinda",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Pop",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Pop"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Remi Wolf",
+        "urls": [
+          "https://www.axs.com/artists/1108463/remi-wolf-tickets"
+        ]
+      },
+      {
+        "name": "Annabelle Dinda",
+        "urls": [
+          "https://www.axs.com/artists/1122309/annabelle-dinda-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event primary pop category and artist album/performance bio verify pop music.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-23T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-23T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731029",
+    "sourceTicketUrl": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+    "sourceBilling": "Annabelle Dinda",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Pop"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Pop"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/08/remi-wolf_08-24-26_5_6a8c77f0e79f2.png",
+      "sourceUrl": "https://www.axs.com/events/1731029/remi-wolf-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -117300,6 +118574,78 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-05-30-af36d974363b",
+    "title": "BUNT.",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Electronic & dance",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "sourcePerformers": [
+      {
+        "name": "BUNT.",
+        "urls": [
+          "https://www.axs.com/artists/1114592/bunt-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event bio identifies German DJ and producer performing DJ sets.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731031/bunt-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-05-30T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-05-30T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "18 & Over",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731031",
+    "sourceTicketUrl": "https://www.axs.com/events/1731031/bunt-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731031/bunt-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Dance / Electronic"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731031/bunt-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Dance / Electronic"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/02/uploadedimage-jpg_698fc11a2295d.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731031/bunt-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-06-01-1aae2350f811",
     "title": "OMSI Science Pub",
     "subtitle": "Source-discovered venue event · details need review",
@@ -117353,6 +118699,64 @@ window.SHOWS_EVENTS = [
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-monqui-presents-2027-06-01-fb85d4698fc4",
+    "title": "A Perfect Circle",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Artist-evidenced Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "AllMusic identifies the American alternative metal band.",
+    "startTimeKind": "show",
+    "startsAt": "2027-06-01T19:30:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-06-01T18:30:00-07:00",
+    "venue": "Veterans Memorial Coliseum",
+    "address": "300 Winning Way, Portland, OR",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Monqui's original dated roster and event detail agree on the stated SHOW clock; compare authorized ticket details where available. Original Monqui promoter listing.",
+    "source": "Monqui Presents",
+    "url": "https://monqui.com/event/a-perfect-circle-3/veterans-memorial-coliseum/portland-oregon/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Veterans Memorial Coliseum",
+      "registered": false
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Monqui Presents",
+        "url": "https://monqui.com/event/a-perfect-circle-3/veterans-memorial-coliseum/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://monqui.com/wp-content/uploads/2026/09/APC-Photo.jpeg",
+      "sourceUrl": "https://monqui.com/event/a-perfect-circle-3/veterans-memorial-coliseum/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Monqui Presents original event artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "monqui-presents",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/a-perfect-circle-mn0000479149"
   },
   {
     "id": "auto-high-water-2027-06-01-3f8b60d8d590",
@@ -117985,6 +119389,14 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-29",
         "originalCategories": []
+      },
+      {
+        "name": "Monqui Presents",
+        "kind": "organizer",
+        "url": "https://monqui.com/event/nsqk-presents-mosca/wonder-ballroom/portland-oregon/",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [],
+        "originalTitle": "NSQK PRESENTS: MOSCA"
       }
     ],
     "artwork": {
@@ -117998,7 +119410,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "93841018",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/93841018/nsqk-presentsmosca-portland-wonder-ballroom"
   },
   {
     "id": "auto-showdown-2027-06-12-ec3435b23aa9",
@@ -118050,6 +119465,128 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-monqui-presents-2027-06-12-672323abdbe0",
+    "title": "Yo La Tengo",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Artist-evidenced Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "AllMusic identifies the Hoboken indie rock band.",
+    "startTimeKind": "show",
+    "startsAt": "2027-06-12T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-06-12T19:00:00-07:00",
+    "venue": "Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "61365603",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/61365603/an-evening-with-yo-la-tengo-portland-revolution-hall",
+    "description": "Automatically discovered from a primary venue or promoter listing. Monqui's original dated roster and event detail agree on the stated SHOW clock; compare authorized ticket details where available. Original Monqui promoter listing.",
+    "source": "Monqui Presents",
+    "url": "https://monqui.com/event/yo-la-tengo-6/revolution-hall/portland-oregon/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Revolution Hall",
+      "registered": true
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Monqui Presents",
+        "url": "https://monqui.com/event/yo-la-tengo-6/revolution-hall/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://monqui.com/wp-content/uploads/2026/12/Yo-La-Tengo-main3-870x580-1.jpg",
+      "sourceUrl": "https://monqui.com/event/yo-la-tengo-6/revolution-hall/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Monqui Presents original event artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "monqui-presents",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/yo-la-tengo-mn0000687487"
+  },
+  {
+    "id": "auto-monqui-presents-2027-06-13-e63b900a9483",
+    "title": "Yo La Tengo",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Artist-evidenced Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "AllMusic identifies the Hoboken indie rock band.",
+    "startTimeKind": "show",
+    "startsAt": "2027-06-13T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-06-13T19:00:00-07:00",
+    "venue": "Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "sourceTicketProvider": "etix",
+    "sourceTicketId": "88011014",
+    "sourceTicketUrl": "https://www.etix.com/ticket/p/88011014/an-evening-with-yo-la-tengo-portland-revolution-hall",
+    "description": "Automatically discovered from a primary venue or promoter listing. Monqui's original dated roster and event detail agree on the stated SHOW clock; compare authorized ticket details where available. Original Monqui promoter listing.",
+    "source": "Monqui Presents",
+    "url": "https://monqui.com/event/yo-la-tengo-7/revolution-hall/portland-oregon/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Revolution Hall",
+      "registered": true
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Monqui Presents",
+        "url": "https://monqui.com/event/yo-la-tengo-7/revolution-hall/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://monqui.com/wp-content/uploads/2026/12/Yo-La-Tengo-main3-870x580-1.jpg",
+      "sourceUrl": "https://monqui.com/event/yo-la-tengo-7/revolution-hall/portland-oregon/",
+      "origin": "official-event-page",
+      "credit": "Monqui Presents original event artwork",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "monqui-presents",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/yo-la-tengo-mn0000687487"
   },
   {
     "id": "auto-mission-theater-2027-06-14-f70cd4a23859",
@@ -118698,6 +120235,161 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-07-15-d743ff726ec9",
+    "title": "Hum",
+    "subtitle": "Spotlights, The Life & Times",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Rock",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Hum",
+        "urls": [
+          "https://www.axs.com/artists/1031588/hum-tickets"
+        ]
+      },
+      {
+        "name": "Spotlights",
+        "urls": [
+          "https://www.axs.com/artists/451505/spotlights-tickets"
+        ]
+      },
+      {
+        "name": "The Life & Times",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Authorized event bio explicitly identifies the Champaign rock band.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731032/hum-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-07-15T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-07-15T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731032",
+    "sourceTicketUrl": "https://www.axs.com/events/1731032/hum-tickets",
+    "sourceBilling": "Spotlights, The Life & Times",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731032/hum-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Rock",
+      "Other"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731032/hum-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Rock",
+          "Other"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/10/hum_10-27-26_5_6adfeec02e680.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731032/hum-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-07-20-826366640e89",
+    "title": "Nathaniel Rateliff",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "Nathaniel Rateliff",
+        "urls": [
+          "https://www.axs.com/artists/250819/nathaniel-rateliff-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Official dated venue page includes solo folk singer-songwriter bio; bio references an old tour, so 2027 acoustic/full band format and old support are not inferred.",
+    "startTimeKind": "show",
+    "startsAt": "2027-07-20T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-07-20T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1744539",
+    "sourceTicketUrl": "https://www.axs.com/events/1744539/nathaniel-rateliff-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1744539/nathaniel-rateliff-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Folk / Acoustic"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1744539/nathaniel-rateliff-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Folk / Acoustic"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/nathaniel-rateliff-tickets_07-20-27_1_6b1c722b68309.jpg",
+      "sourceUrl": "https://www.axs.com/events/1744539/nathaniel-rateliff-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://stumptownmusichall.com/events/detail/?event_id=1744539"
+  },
+  {
     "id": "auto-high-water-2027-07-20-f1b09e8e823f",
     "title": "Karaoke Night - Free!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -118743,6 +120435,88 @@ window.SHOWS_EVENTS = [
       "sourceId": "high-water",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-07-23-1a810f736303",
+    "title": "All Time Low",
+    "subtitle": "3OH!3 We The Kings",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "All Time Low",
+        "urls": [
+          "https://www.axs.com/artists/103875/all-time-low-tickets"
+        ]
+      },
+      {
+        "name": "3OH!3",
+        "urls": [
+          "https://www.axs.com/artists/106332/3oh-3-tickets"
+        ]
+      },
+      {
+        "name": "We The Kings",
+        "urls": [
+          "https://www.axs.com/artists/105730/we-the-kings-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "AllMusic identifies pop-punk and emo as the Baltimore band’s sound.",
+    "startTimeKind": "show",
+    "startsAt": "2027-07-23T19:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-07-23T18:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731033",
+    "sourceTicketUrl": "https://www.axs.com/events/1731033/all-time-low-tickets",
+    "sourceBilling": "3OH!3 We The Kings",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731033/all-time-low-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Alternative / Punk"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731033/all-time-low-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Alternative / Punk"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/all-time-low_12-04-26_5_6b12cc1f9154e.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731033/all-time-low-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/all-time-low-mn0000736318/biography"
   },
   {
     "id": "auto-crystal-ballroom-2027-07-24-23c313dcbb26",
@@ -119099,6 +120873,82 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-08-10-6207faee298d",
+    "title": "Leon Bridges",
+    "subtitle": "Kokoroko",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Leon Bridges",
+        "urls": [
+          "https://www.axs.com/artists/1100620/leon-bridges-tickets"
+        ]
+      },
+      {
+        "name": "Kokoroko",
+        "urls": [
+          "https://www.axs.com/artists/1116397/kokoroko-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Artist’s label identifies gospel/soul singer-songwriter.",
+    "startTimeKind": "show",
+    "startsAt": "2027-08-10T19:30:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-08-10T18:30:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731034",
+    "sourceTicketUrl": "https://www.axs.com/events/1731034/leon-bridges-tickets",
+    "sourceBilling": "Kokoroko",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731034/leon-bridges-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Folk / Acoustic"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731034/leon-bridges-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Folk / Acoustic"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/10/leon-bridges_10-08-26_5_6ac7cf3cbdcde.png",
+      "sourceUrl": "https://www.axs.com/events/1731034/leon-bridges-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.sonymusic.co.uk/artist/leon-bridges/"
+  },
+  {
     "id": "auto-high-water-2027-08-10-61f3d5597d13",
     "title": "Karaoke Night - Free!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -119193,6 +121043,147 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-stumptown-music-hall-2027-08-13-1fcc679f4b7d",
+    "title": "Joe Russo's Almost Dead",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Rock",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Joe Russo's Almost Dead",
+        "urls": [
+          "https://www.axs.com/artists/467627/joe-russo-s-almost-dead-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event bio identifies Grateful Dead cover band.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-08-13T19:30:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-08-13T18:30:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731038",
+    "sourceTicketUrl": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Rock"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Rock"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/joe-russo-s-almost-dead-tickets_08-13-27_1_6b16f2b71003b.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731038/joe-russos-almost-dead-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-08-15-a712696f9c07",
+    "title": "Death Cab for Cutie",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Death Cab for Cutie",
+        "urls": [
+          "https://www.axs.com/artists/104128/death-cab-for-cutie-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "AllMusic identifies the Seattle-area indie band with indie and emo songwriting.",
+    "startTimeKind": "show",
+    "startsAt": "2027-08-15T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-08-15T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731043",
+    "sourceTicketUrl": "https://www.axs.com/events/1731043/death-cab-for-cutie-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731043/death-cab-for-cutie-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Indie / Emo"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731043/death-cab-for-cutie-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Indie / Emo"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/01/death-cab-for-cutie_01-22-26_5_69729de16a534.png",
+      "sourceUrl": "https://www.axs.com/events/1731043/death-cab-for-cutie-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.allmusic.com/artist/death-cab-for-cutie-mn0000812711"
+  },
+  {
     "id": "auto-high-water-2027-08-17-5ce597a5f2cf",
     "title": "Karaoke Night - Free!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -119236,6 +121227,78 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-08-19-60dd931aebf2",
+    "title": "King Gizzard & the Lizard Wizard",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Rock",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "King Gizzard & the Lizard Wizard",
+        "urls": [
+          "https://www.axs.com/artists/1075815/king-gizzard-the-lizard-wizard-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized artist bio identifies Australian rock band; exact 2027 set style is not advertised.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-08-19T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-08-19T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731039",
+    "sourceTicketUrl": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Rock"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Rock"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2023/10/king-gizzard-the-lizard-wizard_10-17-23_5_652eacea64da3.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731039/king-gizzard-the-lizard-wizard-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
       "method": "primary-source-collection"
     }
   },
@@ -119330,6 +121393,78 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-stumptown-music-hall-2027-09-05-79c6f9aaede0",
+    "title": "Sienna Spiro",
+    "subtitle": "Original concert listing",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Pop",
+      "Source-confirmed show time"
+    ],
+    "musicStyles": [
+      "Pop"
+    ],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Sienna Spiro",
+        "urls": [
+          "https://www.axs.com/artists/1119668/sienna-spiro-tickets"
+        ]
+      }
+    ],
+    "classificationEvidence": "Authorized event bio identifies soul and symphonic pop singer-songwriter.",
+    "classificationSourceUrl": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+    "startTimeKind": "show",
+    "startsAt": "2027-09-05T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-09-05T19:00:00-07:00",
+    "venue": "Stumptown Music Hall",
+    "address": "1310 NE 9th Avenue, Portland, OR 97232",
+    "neighborhood": "Lloyd District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All Ages to Enter, 21 & Over to Drink",
+    "sourceTicketProvider": "axs",
+    "sourceTicketId": "1731041",
+    "sourceTicketUrl": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+    "description": "Automatically discovered from a primary venue or promoter listing. Authorized ticket event and venue roster agree on the published show clock. Stumptown Music Hall official ticket listing.",
+    "source": "Stumptown Music Hall (official AXS)",
+    "url": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Pop"
+    ],
+    "sources": [
+      {
+        "name": "Stumptown Music Hall (official AXS)",
+        "url": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Pop"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.discovery-prod.axs.com/2026/12/sienna-spiro-tickets_09-08-27_1_6b16f467eb82f.jpg",
+      "sourceUrl": "https://www.axs.com/events/1731041/sienna-spiro-tickets",
+      "origin": "official-event-page",
+      "credit": "Authorized AXS event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "stumptown-music-hall",
       "method": "primary-source-collection"
     }
   },
