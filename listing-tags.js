@@ -2,6 +2,100 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-turn-turn-turn-2026-12-21-e98141c7f8c3": {
+    "title": "The Windshields (Wipers) w/ Karaoke After",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-21",
+    "eventUrl": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
+    "styles": [],
+    "types": [
+      "Live music",
+      "Tributes",
+      "Karaoke"
+    ],
+    "url": "https://app.opendate.io/e/the-windshields-wipers-w-karaoke-after-december-21-2026-814228",
+    "basis": "Previous dated original OpenDate review established live Wipers tribute followed by karaoke; do not relabel the complete mixed bill as karaoke only.",
+    "checkedAt": "2026-12-20"
+  },
+  "auto-atlantis-lounge-2026-12-26-f648d1b8cf42": {
+    "title": "Interro",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-26",
+    "eventUrl": "https://mississippipizza.com/event/interro/",
+    "styles": [
+      "Indie & alternative",
+      "Punk",
+      "Jazz",
+      "Funk & disco"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/interro/",
+    "basis": "Original December 26 Atlantis Lounge page describes the Portland alternative rock band and punk, jazz and funk influences and identifies the stage performance.",
+    "checkedAt": "2026-12-21"
+  },
+  "review-goodfoot-2026-12-22-7881fe1030f8": {
+    "title": "Farnell Newton & The Othership Connection",
+    "venue": "The Goodfoot",
+    "date": "2026-12-22",
+    "eventUrl": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+    "styles": [
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "types": [
+      "Live music",
+      "Tributes"
+    ],
+    "url": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+    "basis": "Original December 22 venue page confirms the horn-driven Parliament/Funkadelic homage.",
+    "checkedAt": "2026-12-21"
+  },
+  "review-goodfoot-2026-12-21-d1cf98bc84a6": {
+    "title": "Laugh Basement Stand-up Comedy Showcase with DJ Bholt",
+    "venue": "The Goodfoot",
+    "date": "2026-12-21",
+    "eventUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+    "styles": [],
+    "types": [
+      "Comedy",
+      "DJ sets"
+    ],
+    "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+    "basis": "Original December 21 venue page explicitly names DJ Bholt as co-host of the stand-up showcase.",
+    "checkedAt": "2026-12-21"
+  },
+  "auto-the-1905-2026-12-21-3b6a9219980a": {
+    "title": "Tony Glausi Quartet — 6:30 PM show",
+    "venue": "The 1905",
+    "date": "2026-12-21",
+    "eventUrl": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "basis": "Original December 21 ticket lists the quartet and trumpet, piano, bass and drums, swing and avant-garde program; representative Jazz release and reviewed musician identity.",
+    "checkedAt": "2026-12-21"
+  },
+  "auto-the-1905-2026-12-21-0d582f536500": {
+    "title": "Tony Glausi Quartet — 8:30 PM show",
+    "venue": "The 1905",
+    "date": "2026-12-21",
+    "eventUrl": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
+    "basis": "Original December 21 ticket lists the quartet and trumpet, piano, bass and drums, swing and avant-garde program; representative Jazz release and reviewed musician identity.",
+    "checkedAt": "2026-12-21"
+  },
   "auto-coffin-club-2026-12-26-46293df65c93": {
     "title": "DEADWAVE",
     "venue": "The Coffin Club",
@@ -2736,6 +2830,33 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "farnell-newton-pdx": {
+    "name": "Farnell Newton",
+    "styles": [
+      "Jazz"
+    ],
+    "url": "https://farnellnewton.bandcamp.com/album/feel-the-love",
+    "checkedAt": "2026-12-21",
+    "basis": "Posi-Tone label identifies Portland trumpeter and publishes Feel The Love Bandcamp iframe with album ID 1250316727 and matching direct release; exact Goodfoot bill identifies him as bandleader.",
+    "evidenceUrl": "https://www.posi-tone.com/albums/feel-the-love",
+    "identityUrls": [
+      "https://farnellnewton.bandcamp.com/"
+    ]
+  },
+  "othership-connection-pdx": {
+    "name": "The Othership Connection",
+    "styles": [
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "url": "https://othershipfunk.bandcamp.com/track/d-d-molitor-live-at-the-goodfoot",
+    "checkedAt": "2026-12-21",
+    "basis": "Artist-owned Portland ensemble catalog names trumpeter Farnell Newton as leader; release was recorded at the same venue. No independently published player ID verified.",
+    "evidenceUrl": "https://othershipfunk.bandcamp.com/",
+    "identityUrls": [
+      "https://othershipfunk.bandcamp.com/"
+    ]
+  },
   "dan-duval-pdx": {
     "name": "Dan Duval",
     "styles": ["Jazz"],
@@ -6706,6 +6827,78 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-six-2026-12-22-8c6a558a068c",
+        "title": "Dark Karaoke",
+        "venue": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Original dated page explicitly describes karaoke open to participants; no named KJ, host or performer is published. Calendar end says 11:55 PM, description says midnight; end remains unknown.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-goodfoot-2026-12-22-7881fe1030f8",
+        "title": "Farnell Newton & The Othership Connection",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+        "date": "2026-12-22"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Dated official event page names Farnell Newton and The Othership Connection; other musicians mentioned are prior collaborators, not tonight’s lineup. Current ensemble members are not named; direct original request HTTP 403, indexed venue page and roster independently retrieved. Label publishes the exact Farnell album player; ensemble release verified separately without published player ID.",
+    "acts": [
+      {
+        "name": "Farnell Newton",
+        "artistId": "farnell-newton-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://www.posi-tone.com/albums/feel-the-love"
+      },
+      {
+        "name": "The Othership Connection",
+        "artistId": "othership-connection-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://othershipfunk.bandcamp.com/track/d-d-molitor-live-at-the-goodfoot",
+        "note": "Artist-owned release and profile explicitly identify Portland band led by Farnell Newton. No independently published numeric player ID verified."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-goodfoot-2026-12-21-d1cf98bc84a6",
+        "title": "Laugh Basement Stand-up Comedy Showcase with DJ Bholt",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+        "date": "2026-12-21"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+    "checkedAt": "2026-12-21",
+    "rosterComplete": false,
+    "notes": "Dated official page names DJ Bholt as music co-host; other named people are billed comedians, not musical performers. No additional music lineup published. Direct source HTTP 403; dated indexed original event and roster agree.",
+    "acts": [
+      {
+        "name": "DJ Bholt",
+        "status": "searched-unverified",
+        "researchUrl": "https://letshopscotch.com/events/adult-night-halloween-2026",
+        "note": "Portland DJ identity corroborated by original Hopscotch event. Exact-name Bandcamp searches did not identify a matching release; no absence claim."
+      }
+    ]
+  },
   {
     "occurrences": [
       {

@@ -2,6 +2,8 @@
 
 This guide describes the current operating process, not the historical implementation record. Read [PRODUCT.md](../PRODUCT.md), [ARCHITECTURE.md](../ARCHITECTURE.md), [ROADMAP.md](../ROADMAP.md) and [EDITORIAL.md](../EDITORIAL.md) for product direction, target architecture, priorities and policy.
 
+**The Six / Midnight Society:** the review-only original dated HTML adapter consumes upcoming event cards only, checks each event-specific page's title, Portland room/address and zoned date/clock, and never synthesizes repeating events. Explicit show vs doors times are preserved only when the original text and calendar clock agree; shared two-floor events remain one complex-wide occurrence. Detail failures are partial source failures, not evidence of an empty calendar. The Goodfoot remains adapter-needed after direct HTTP 403 on Dec 21; indexed dated original links may support manual review proposals, not automatic ingestion or source trust.
+
 ## Sources of truth
 
 | Item | Where to look |

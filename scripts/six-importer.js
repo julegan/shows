@@ -1,0 +1,81 @@
+"use strict";
+// The public Squarespace HTML roster, never recurring schedules or private endpoints.
+const {clean}=require("./alberta-street-pub-importer");
+const {wallToPacific}=require("./priority-importers");
+const {musicStylesFromSource}=require("./event-classification");
+const BASE="https://themidnightsocietypdx.net",CALENDAR=BASE+"/the-sx/";
+const ROOM="The Six (Midnight PDX Bar)",COMPLEX="The Midnight Society",ADDRESS="3341 SE Belmont Street, Portland, OR 97214";
+const norm=s=>clean(s,300).normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'");
+function eventUrl(raw){
+ try{const u=new URL(raw,BASE);return u.origin===BASE&&!u.username&&!u.password&&!u.search&&!u.hash&&/^\/the-sx\/[a-z0-9][a-z0-9-]{1,220}\/?$/i.test(u.pathname)?u.origin+u.pathname.replace(/\/$/,""):null;}catch{return null;}
+}
+const clock=s=>{const m=clean(s).match(/^(\d{1,2})(?::(\d{2}))?\s*([ap])m$/i);if(!m||+m[1]<1||+m[1]>12||+(m[2]||0)>59)return null;return String(+m[1]%12+(m[3].toLowerCase()==="p"?12:0)).padStart(2,"0")+":"+(m[2]||"00");};
+function dateAt(stamp){return new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(stamp));}
+function timeAt(stamp){return new Intl.DateTimeFormat("en-GB",{timeZone:"America/Los_Angeles",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date(stamp));}
+const validStamp=s=>typeof s==="string"&&/^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\d(?:-0[78]:?00)$/.test(s)&&Number.isFinite(Date.parse(s));
+const wall=(date,t)=>wallToPacific(+date.slice(0,4),+date.slice(5,7),+date.slice(8,10),t);
+function parseRoster(html){
+ if(typeof html!=="string"||html.length>3000000||!/<title>[^<]*The Midnight Society/i.test(html))throw Error("Six original calendar identity/schema failed");
+ const cards=[...html.matchAll(/<article\b[^>]*class="[^"]*\beventlist-event--upcoming\b[^"]*"[^>]*>([\s\S]*?)<\/article>/gi)];
+ if(!cards.length||cards.length>100)throw Error("Six dated upcoming-card inventory missing or oversized");
+ const rows=new Map();
+ for(const [,body] of cards){
+  const heading=body.match(/<h1\b[^>]*class="[^"]*eventlist-title[^"]*"[^>]*>\s*<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/i);
+  const date=body.match(/<time\b[^>]*class="event-date"[^>]*datetime="(20\d\d-\d\d-\d\d)"[^>]*>/i)?.[1];
+  const localClock=clock(body.match(/<time\b[^>]*class="event-time-localized(?:-start)?"[^>]*>([^<]+)<\/time>/i)?.[1]);
+  const url=eventUrl(heading?.[1]),title=clean(heading?.[2],220);
+  if(!url||!title||!date||!localClock)throw Error("Six upcoming card missing event identity/date/clock");
+  const key=url+"|"+date;
+  if(rows.has(key)&&(rows.get(key).title!==title||rows.get(key).localClock!==localClock))throw Error("Six repeated roster card disagrees");
+  rows.set(key,{url,title,date,localClock});
+ }
+ return [...rows.values()];
+}
+function parseDetail(html,row){
+ const hold=reason=>({hold:reason,title:row.title,url:row.url,date:row.date,venue:ROOM});
+ if(typeof html!=="string"||html.length>3000000)return hold("Six original detail unavailable or oversized");
+ const events=[];for(const m of html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)){
+  try{const data=JSON.parse(m[1]);for(const j of Array.isArray(data)?data:data["@graph"]||[data])if(j["@type"]==="Event")events.push(j);}catch{}
+ }
+ const e=events.length===1?events[0]:null;
+ const shown=clean(html.match(/<h1\b[^>]*class="[^"]*eventitem-title[^"]*"[^>]*>([\s\S]*?)<\/h1>/i)?.[1],220);
+ const body=clean(html.match(/class="eventitem-column-content"[^>]*>([\s\S]*?)<\/article>/i)?.[1],6000);
+ if(!e||norm(e.name?.replace(/\s+-\s+The Midnight Society\s*$/i,""))!==norm(row.title)||norm(shown)!==norm(row.title)||
+    norm(e.location?.name)!==norm(COMPLEX)||!/^3341 Southeast Belmont Street Portland, OR, 97214 United States$/i.test(clean(e.location?.address))||
+    !validStamp(e.startDate)||dateAt(e.startDate)!==row.date||timeAt(e.startDate)!==row.localClock||!body||
+    /\b(?:cancelled|canceled|postponed|rescheduled)\b/i.test(row.title+" "+body))
+  return hold("Six original detail disagrees with roster title, room, date, status or clock");
+ // A shared event is a single occurrence, not two independent stages.
+ const complexWide=/\b(?:two|2) floors?\b/i.test(body)&&/\b(?:upstairs|downstairs)\b/i.test(body);
+ const venue=complexWide?COMPLEX:ROOM;
+ const doorMusic=[...body.matchAll(/\bdoors\s+(\d{1,2}(?::\d\d)?\s*[ap]m?)\b\s*(?:[,;\/|–-]\s*)?music\s+(\d{1,2}(?::\d\d)?\s*[ap]m?)\b/gi)];
+ const normalizeClock=s=>clock(/m$/i.test(s)?s:s+"m");
+ // Some first-party event descriptions explicitly use “DOORS 8:30 MUSIC 9”
+ // with no meridiem; use the roster PM only with the unambiguous same-evening pair.
+ const shorthand=body.match(/\bdoors\s+(\d{1,2}(?::\d\d)?)\s+music\s+(\d{1,2}(?::\d\d)?)\b/i);
+ let show=null;
+ if(doorMusic.length===1||shorthand){
+  const a=doorMusic[0]||shorthand,door=doorMusic.length===1?normalizeClock(a[1]):clock(a[1]+"pm"),music=doorMusic.length===1?normalizeClock(a[2]):clock(a[2]+"pm");
+  if(!door||!music||door!==row.localClock||music<door||Date.parse(wall(row.date,music))-Date.parse(wall(row.date,door))>4*3600000)return hold("Original doors/music pair conflicts with calendar time");
+  show=wall(row.date,music);
+ }
+ const dj=/\b(?:DJ\s+[A-Z][A-Za-z]|DJs\b|DJ, all Dance)\b/i.test(body)&&!show;
+ const karaoke=/\bkaraoke\b/i.test(row.title);
+ const categories=karaoke?["Karaoke"]:show||dj?["Music",...musicStylesFromSource({title:row.title,tags:[body.slice(0,1200)]})]:[];
+ return {title:row.title,fullUrl:row.url,venue,address:ADDRESS,neighborhood:"Sunnyside",startDate:show||e.startDate,
+  ...(show?{doorsDate:e.startDate,verifiedOriginalShowTime:true}:{}),sourceFormat:show?"live":dj&&!karaoke?"dj":null,categories,sourceMusicStyles:categories.filter(s=>s!=="Music"&&s!=="Karaoke"),
+  description:body.slice(0,1200),timeEvidence:show?"The original dated event explicitly distinguishes doors and music start.":"The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed."};
+}
+async function fetchEvents(src,request=fetch){
+ if(src.id!=="the-six"||src.adapter!=="six-original-html"||src.url!==CALENDAR||src.baseUrl!==BASE)throw Error("Unapproved Six source");
+ async function get(url){const r=await request(url,{redirect:"manual",signal:AbortSignal.timeout(20000),headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"}});if(!r.ok||!r.headers.get("content-type")?.includes("text/html"))throw Error("Original Six page HTTP "+r.status);return r.text();}
+ const rows=parseRoster(await get(CALENDAR)),out=[];let blocked=false;
+ for(const row of rows){
+  if(blocked){out.push({hold:"Remaining original details not requested after access restriction",...row,venue:ROOM});continue;}
+  try{out.push(parseDetail(await get(row.url),row));}catch(e){if(/\b(?:401|403|429)\b/.test(e.message))blocked=true;out.push({hold:"Original detail unavailable: "+e.message,...row,venue:ROOM});}
+ }
+ if(!out.some(r=>r.startDate))throw Error("Six original source verified no dated events");
+ if(blocked||out.some(r=>r.hold))out.partialError="Six original detail coverage incomplete; inspect held records";
+ return out;
+}
+module.exports={BASE,CALENDAR,ROOM,COMPLEX,eventUrl,parseRoster,parseDetail,fetchEvents};

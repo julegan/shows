@@ -139,6 +139,14 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "farnell-newton-pdx": {
+    "name": "Farnell Newton",
+    "release": "Feel The Love",
+    "albumId": "1250316727",
+    "checkedAt": "2026-12-21",
+    "url": "https://farnellnewton.bandcamp.com/album/feel-the-love",
+    "evidenceUrl": "https://www.posi-tone.com/albums/feel-the-love"
+  },
   "dan-duval-pdx": {
     "name": "Dan Duval",
     "release": "Dub Orquestra: Jazz Edition",

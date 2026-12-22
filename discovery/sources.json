@@ -588,10 +588,15 @@
       "name": "The Six (Midnight PDX Bar)",
       "venue": "The Six (Midnight PDX Bar)",
       "venueRegistryId": "the-six",
-      "status": "adapter-needed",
+      "status": "pilot-enabled",
       "priority": "editorial-active",
       "url": "https://themidnightsocietypdx.net/the-sx/",
-      "reason": "Official public Midnight Society /the-sx/ event collection and five event-specific dated pages verified December 11, 2026. Event pages identify Portland address and original program evidence. Stage reviewed dark-scene bills now; automated adapter still needs runner verification of public calendar format and exact room mapping. Do not activate or infer recurrence."
+      "reason": "Original public HTML calendar and all six dated event details independently retrieved December 21, 2026. Review-only pilot; no recurring expansion or trust change.",
+      "adapter": "six-original-html",
+      "baseUrl": "https://themidnightsocietypdx.net",
+      "address": "3341 SE Belmont Street, Portland, OR 97214",
+      "neighborhood": "Sunnyside",
+      "enabledReason": "Six original dated cards and exact detail pages verified December 21, 2026, including shared-floor NYE and explicit doors/music clocks. Fixture and PR exact-head live probe required."
     },
     {
       "id": "mammoth-nw",
@@ -649,7 +654,7 @@
       "status": "adapter-needed",
       "priority": "editorial-active",
       "url": "https://thegoodfoot.com/music/",
-      "reason": "Original source verified, but event-specific importer is not yet validated. Daily source scout records candidate links for editorial review. Original music calendar includes funk, soul, jazz, DJs, global and other live music; also lists trivia and comedy. Keep format distinctions and individual original show links."
+      "reason": "Original dated event and venue roster indexed by search; direct official calendar and event requests returned HTTP 403 Dec 21, 2026. No enabled importer or access bypass. Keep indexed first-party exact dates as review-only evidence, preserve mixed comedy/DJ formats and individual original show links."
     },
     {
       "id": "alberta-street-pub",

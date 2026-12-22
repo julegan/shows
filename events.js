@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-21",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2388,
-  "addedOccurrences": 27,
-  "batchId": "review-2026-12-21-monqui-stumptown",
+  "totalOccurrences": 2394,
+  "addedOccurrences": 6,
+  "batchId": "review-2026-12-21-six-goodfoot",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -372,11 +372,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-21-159",
       "addedOccurrences": 4
+    },
+    {
+      "batchId": "review-2026-12-21-monqui-stumptown",
+      "addedOccurrences": 27
     }
   ],
-  "newLiveBills": 0,
-  "newDjNights": 0,
-  "musicOccurrences": 815
+  "newLiveBills": 3,
+  "newDjNights": 1,
+  "musicOccurrences": 819
 };
 window.SHOWS_EVENTS = [
   {
@@ -64921,6 +64925,47 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-goodfoot-2026-12-21-d1cf98bc84a6",
+    "title": "Laugh Basement Stand-up Comedy Showcase with DJ Bholt",
+    "subtitle": "Comedy and DJ host",
+    "category": "Performance",
+    "tags": [
+      "Performance"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-21T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark Street, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Stand-up hosted by Hewitt Pagenstecehr and DJ Bholt; Jeff Richards headlines, with Arlo Weierhauser, Chase Brockett, Stevie Baek, Anthony Martin and Käthe Mae. Original listing specifies doors at 7 PM.",
+    "source": "The Goodfoot",
+    "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Owner-review proposal: indexed event-specific original venue page and dated official roster agree. Direct venue request returned HTTP 403; no automated source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-10/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "addedIn": "review-2026-12-21-six-goodfoot",
+    "sourceCategories": [
+      "Comedy"
+    ]
+  },
+  {
     "id": "auto-showdown-2026-12-21-7aa9eab702b5",
     "title": "Winter Solstice Celebration: Butterchurch/Smörkyrka with Scandi Dance Lessons and A Winter Song Circle",
     "subtitle": "Live music and dance",
@@ -65499,6 +65544,100 @@ window.SHOWS_EVENTS = [
     },
     "doorsAt": "2026-12-22T19:00:00-08:00",
     "classificationSourceUrl": "https://bestintentionsband.com/bio"
+  },
+  {
+    "id": "auto-the-six-2026-12-22-8c6a558a068c",
+    "title": "Dark Karaoke",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Karaoke",
+    "tags": [
+      "Source-listed Karaoke",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-22T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Six (Midnight PDX Bar)",
+    "address": "3341 SE Belmont Street, Portland, OR 97214",
+    "neighborhood": "Sunnyside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed. Karaoke every Tuesday from 8 PM to midnight at The Six Below Midnight. Take the stage with full concert lighting, fog, and all the theatrics of a live show.",
+    "source": "The Six (Midnight PDX Bar)",
+    "url": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Karaoke"
+    ],
+    "sources": [
+      {
+        "name": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Karaoke"
+        ]
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "the-six",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "review-goodfoot-2026-12-22-7881fe1030f8",
+    "title": "Farnell Newton & The Othership Connection",
+    "subtitle": "Live funk and soul",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-22T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark Street, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$8",
+    "free": false,
+    "age": "Not published",
+    "description": "Farnell Newton leads The Othership Connection in a horn-driven tribute to Parliament/Funkadelic. Listed time is doors; performance start and individual lineup are not published.",
+    "source": "The Goodfoot",
+    "url": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Owner-review proposal: indexed event-specific original venue page and dated official roster agree. Direct venue request returned HTTP 403; no automated source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Live Music"
+        ]
+      }
+    ],
+    "addedIn": "review-2026-12-21-six-goodfoot",
+    "sourceCategories": [
+      "Live Music"
+    ]
   },
   {
     "id": "auto-high-water-2026-12-22-51fb481de39b",
@@ -67333,15 +67472,16 @@ window.SHOWS_EVENTS = [
       "Source-mentioned Jazz",
       "Source-mentioned Funk & disco",
       "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Separate same-day source listing; review bill and room",
+      "Source-listed live music"
     ],
     "musicStyles": [
+      "Indie & alternative",
       "Punk",
       "Jazz",
       "Funk & disco"
     ],
-    "eventFormat": "unverified",
+    "eventFormat": "live",
     "classificationEvidence": "Event-specific source genre wording",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T20:00:00-08:00",
@@ -67349,22 +67489,22 @@ window.SHOWS_EVENTS = [
     "venue": "Mississippi Pizza / Atlantis Lounge",
     "address": "3552 N Mississippi Ave, Portland, OR 97227",
     "neighborhood": "Mississippi",
-    "price": "See organizer for current admission",
+    "price": "$10",
     "free": null,
-    "age": "Not published",
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Interro is a Portland-based alternative rock band blending the theatrical edge of performance rock with funk, jazz, grunge, and punk influences. Born from college jam sessions and forged in the fires of DIY music culture, they&rsquo;ve spent five years sha",
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/interro/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Original dated organizer event checked Dec 21: live band, genres, 8 PM listed time and admission; show vs doors unspecified.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Pizza / Atlantis Lounge",
         "url": "https://mississippipizza.com/event/interro/",
         "kind": "organizer",
-        "checkedAt": "2026-12-18",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67372,6 +67512,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://mississippipizza.com/wp-content/uploads/2026/12/interro.jpeg",
+      "sourceUrl": "https://mississippipizza.com/event/interro/",
+      "origin": "official-event-page",
+      "credit": "Atlantis Lounge official event image",
+      "usageApproved": null
     }
   },
   {
@@ -75405,6 +75552,68 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
+    "title": "ASILO: Portland Goth Club",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Post-punk",
+      "Source-mentioned Goth & darkwave",
+      "Source-mentioned Industrial & EBM",
+      "Time needs confirmation",
+      "Source-listed DJ set"
+    ],
+    "musicStyles": [
+      "Post-punk",
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated event-specific genre wording",
+    "classificationSourceUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Six (Midnight PDX Bar)",
+    "address": "3341 SE Belmont Street, Portland, OR 97214",
+    "neighborhood": "Sunnyside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed. Darkwave, Goth, Industrial, EBM, Post-punk, Deathrock & everything in between ASILO: Portland Goth Club transforms into Gotham's notorious facility for the criminally insane!ARKHAM ASILO for one night only: Dress as your favorite villain and escape into the city's underground for",
+    "source": "The Six (Midnight PDX Bar)",
+    "url": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Post-punk",
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "sources": [
+      {
+        "name": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Post-punk",
+          "Goth & darkwave",
+          "Industrial & EBM"
+        ]
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "the-six",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-08-17afd51e0a1e",
     "title": "Family Worship Center & White Lightning Co. (Album Release)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79371,6 +79580,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-six-2027-01-15-658a17f320c9",
+    "title": "Gunk w/ Robots of The Ancient world and Viral Tyrant + Smoker By",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Metal",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "musicStyles": [
+      "Metal"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated event-specific genre wording",
+    "classificationSourceUrl": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T21:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-15T20:30:00-08:00",
+    "venue": "The Six (Midnight PDX Bar)",
+    "address": "3341 SE Belmont Street, Portland, OR 97214",
+    "neighborhood": "Sunnyside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. The original dated event explicitly distinguishes doors and music start. A night of Pacific Northwest heavy music spanning sludge, heavy psych, stoner rock and blackened doom. Gunk - PDX SLUDGE Robots of The Ancient World - Heavy Psych Stoner Rock Doom Metal Desert Rock Viral Tyrant - a powerful and compelling new voice not often seen in today's doom ",
+    "source": "The Six (Midnight PDX Bar)",
+    "url": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Metal"
+    ],
+    "sources": [
+      {
+        "name": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Metal"
+        ]
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "the-six",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
     "id": "auto-holocene-2027-01-15-f5a4c47ef6fb",
     "title": "SORRY FOR PARTY ROCKING: (2010-2015 Pop & EDM All Night Long!)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80372,6 +80637,70 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-six-2027-01-16-3f8b6c5a1328",
+    "title": "Lesser Demons w/ Void Dancer and Wet Temple + Slither",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Hardcore",
+      "Source-mentioned Metal",
+      "Source-mentioned Indie & alternative",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "musicStyles": [
+      "Hardcore",
+      "Metal",
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated event-specific genre wording",
+    "classificationSourceUrl": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-16T21:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-16T20:30:00-08:00",
+    "venue": "The Six (Midnight PDX Bar)",
+    "address": "3341 SE Belmont Street, Portland, OR 97214",
+    "neighborhood": "Sunnyside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. The original dated event explicitly distinguishes doors and music start. A night of alternative rock, blackened metal, stoner doom, sludge and metallic post-hardcore from across the Pacific Northwest. Lesser Demons - Alternative rock from Portland, Oregon Void Dancer - From the dreary cascades just north of Seattle, WA - Drawing influence from melodea",
+    "source": "The Six (Midnight PDX Bar)",
+    "url": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Music",
+      "Hardcore",
+      "Metal",
+      "Indie & alternative"
+    ],
+    "sources": [
+      {
+        "name": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": [
+          "Music",
+          "Hardcore",
+          "Metal",
+          "Indie & alternative"
+        ]
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-21",
+    "discovery": {
+      "sourceId": "the-six",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
