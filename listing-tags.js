@@ -2848,6 +2848,48 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "times-infinity-pdx-lookahead": {
+    "name": "Times Infinity",
+    "url": "https://timesinfinitymusic.bandcamp.com/album/party-to-extinction",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://timesinfinitymusic.bandcamp.com/album/party-to-extinction",
+    "basis": "Artist-owned Portland catalog verifies name, members, rock and indie tags.",
+    "identityUrls": [
+      "https://timesinfinitymusic.bandcamp.com/"
+    ]
+  },
+  "radio-free-alice-melbourne-lookahead": {
+    "name": "Radio Free Alice",
+    "url": "https://radiofreealice.bandcamp.com/",
+    "styles": [
+      "Post-punk",
+      "Indie & alternative"
+    ],
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.doubledrummermusic.com/radio-free-alice",
+    "basis": "Official label identifies Melbourne band and independent punk catalog; artist profile matches artist website.",
+    "identityUrls": [
+      "https://radiofreealice.bandcamp.com/"
+    ]
+  },
+  "chameleons-uk-lookahead": {
+    "name": "The Chameleons",
+    "url": "https://chameleonsuk.bandcamp.com/music",
+    "styles": [
+      "Post-punk",
+      "Indie & alternative"
+    ],
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://metropolis-records.com/artist/chameleons",
+    "basis": "Official label confirms Manchester band and post-punk scene; artist catalog carries current Metropolis releases.",
+    "identityUrls": [
+      "https://chameleonsuk.bandcamp.com/"
+    ]
+  },
   "unspeakable-carnage-lookahead": {
     "name": "Unspeakable Carnage",
     "styles": [
@@ -2896,9 +2938,7 @@
   },
   "tara-clerkin-trio-bristol": {
     "name": "Tara Clerkin Trio",
-    "styles": [
-      "Jazz"
-    ],
+    "styles": ["Jazz","Electronic & dance","Noise & experimental"],
     "url": "https://taraclerkintrio.bandcamp.com/album/on-the-turning-ground",
     "checkedAt": "2026-12-22",
     "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
@@ -2909,7 +2949,7 @@
   },
   "youth-fountain-lookahead": {
     "name": "Youth Fountain",
-    "styles": [],
+    "styles": ["Emo","Punk"],
     "url": "https://youthfountainmusic.bandcamp.com/",
     "checkedAt": "2026-12-22",
     "basis": "Exact dated venue bill and independently checked matching artist or label catalog; identity retained for this reviewed bill.",
@@ -7121,9 +7161,9 @@
     },
     {
       "name": "Times Infinity",
-      "status": "identity-hold",
-      "researchUrl": "https://www.etix.com/ticket/p/32301403/the-builders-and-the-butchers-20th-anniversary-of-debut-album-portland-mississippi-studios",
-      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+      "artistId": "times-infinity-pdx-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://timesinfinitymusic.bandcamp.com/album/party-to-extinction"
     },
     {
       "name": "Sang Bleu",
@@ -7373,9 +7413,9 @@
   "acts": [
     {
       "name": "Radio Free Alice",
-      "status": "identity-hold",
-      "researchUrl": "https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios",
-      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+      "artistId": "radio-free-alice-melbourne-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://radiofreealice.bandcamp.com/"
     }
   ]
 },
@@ -7397,9 +7437,9 @@
   "acts": [
     {
       "name": "The Chameleons",
-      "status": "identity-hold",
-      "researchUrl": "https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios",
-      "note": "Exact named bill; a matching Bandcamp identity or player has not yet been verified. No claim of absence."
+      "artistId": "chameleons-uk-lookahead",
+      "status": "link-verified",
+      "researchUrl": "https://chameleonsuk.bandcamp.com/music"
     },
     {
       "name": "Rosegarden Funeral Party",
