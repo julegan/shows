@@ -8246,7 +8246,14 @@
   }
   function artistReview(e) {
     const binding = reviewedArtistBill(e);
-    if (!binding) return e.category === "Music" ? sourceArtistReview(e.sourcePerformers) : null;
+    if (!binding) {
+      // A stale reviewed occurrence cannot fall through to its old performer
+      // roster. For unreviewed occurrences, require provenance for the current
+      // event URL before reusing independently matched artist identities.
+      if (Object.hasOwn(artistBills, e.id)) return null;
+      if (e.category !== "Music" || !(e.sources || []).some(s => s.kind === "organizer" && s.url === e.url)) return null;
+      return sourceArtistReview(e.sourcePerformers);
+    }
     const evidence = binding.artists.map(id => artists[id]);
     if (!evidence.length || evidence.some(a => !a)) return null;
     return {evidence, remaining: [...binding.remaining]};
