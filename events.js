@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-21",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2394,
-  "addedOccurrences": 6,
-  "batchId": "review-2026-12-21-six-goodfoot",
+  "totalOccurrences": 2411,
+  "addedOccurrences": 17,
+  "batchId": "review-2026-12-21-holiday-coverage",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -376,11 +376,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "review-2026-12-21-monqui-stumptown",
       "addedOccurrences": 27
+    },
+    {
+      "batchId": "review-2026-12-21-six-goodfoot",
+      "addedOccurrences": 6
     }
   ],
-  "newLiveBills": 3,
-  "newDjNights": 1,
-  "musicOccurrences": 822
+  "newLiveBills": 7,
+  "newDjNights": 3,
+  "musicOccurrences": 864
 };
 window.SHOWS_EVENTS = [
   {
@@ -64578,16 +64582,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-alberta-street-pub-2026-12-21-dd51c2d6886f",
     "title": "Monday Night Football Hosted by Hazel Dell Hottie",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Community event",
+    "category": "Other",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Other",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Official dated listing is hosted Monday Night Football viewing on the heated patio; no music stated.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T17:00:00-08:00",
     "endsAt": null,
@@ -64601,15 +64604,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh",
         "kind": "organizer",
-        "checkedAt": "2026-11-18",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -64624,21 +64627,25 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh"
   },
   {
     "id": "auto-atlantis-lounge-2026-12-21-abf9847cd797",
     "title": "Drunken Angel",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Rock",
+      "Folk & bluegrass",
+      "Americana"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue description explicitly states local band blends rock, folk and Americana, with originals and covers.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T18:00:00-08:00",
     "endsAt": null,
@@ -64652,15 +64659,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/drunken-angel/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-08",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Pizza / Atlantis Lounge",
         "url": "https://mississippipizza.com/event/drunken-angel/",
         "kind": "organizer",
-        "checkedAt": "2026-11-08",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -64668,7 +64675,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/drunken-angel/",
+    "sourcePerformers": [
+      {
+        "name": "Drunken Angel",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-starday-tavern-2026-12-21-3faa56515b4b",
@@ -64685,26 +64699,26 @@ window.SHOWS_EVENTS = [
     "classificationEvidence": "No verified event type or genre",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T18:30:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-21T23:00:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Open Mic with Lucas Benoit. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjJUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjJUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
         "kind": "organizer",
-        "checkedAt": "2026-10-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -64717,16 +64731,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-the-1905-2026-12-21-3b6a9219980a",
     "title": "Tony Glausi Quartet — 6:30 PM show",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original The 1905 ticketed set; Tony Glausi Quartet jazz identity established in existing listening review.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T18:30:00-08:00",
     "endsAt": null,
@@ -64740,15 +64755,15 @@ window.SHOWS_EVENTS = [
     "source": "The 1905",
     "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-19",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The 1905",
         "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
         "kind": "organizer",
-        "checkedAt": "2026-12-19",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -64765,7 +64780,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-1905",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://the1905.turntabletickets.com/shows/13936/2026-12-21"
   },
   {
     "id": "auto-the-off-beat-2026-12-21-064fe0f81f04",
@@ -65022,16 +65038,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2026-12-21-fbf9abe66d9d",
     "title": "MAE.SUN 6th Annual Winter Solstice Party",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Official calendar confirms MAE.SUN with Elly; artist biography identifies jazz roots and eclectic music.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T20:00:00-08:00",
     "endsAt": null,
@@ -65045,15 +65062,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/78436853/maesun-6th-annual-winter-solstice-party-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65069,7 +65086,18 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.maesunmusic.com/about-2",
+    "sourcePerformers": [
+      {
+        "name": "MAE.SUN",
+        "urls": []
+      },
+      {
+        "name": "Elly",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-turn-turn-turn-2026-12-21-e98141c7f8c3",
@@ -65125,17 +65153,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-the-1905-2026-12-21-0d582f536500",
     "title": "Tony Glausi Quartet — 8:30 PM show",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Exact original The 1905 ticketed set; Tony Glausi Quartet jazz identity established in existing listening review.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-21T20:30:00-08:00",
     "endsAt": null,
@@ -65149,15 +65177,15 @@ window.SHOWS_EVENTS = [
     "source": "The 1905",
     "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-19",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The 1905",
         "url": "https://the1905.turntabletickets.com/shows/13936/2026-12-21",
         "kind": "organizer",
-        "checkedAt": "2026-12-19",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65174,7 +65202,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-1905",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://the1905.turntabletickets.com/shows/13936/2026-12-21"
   },
   {
     "id": "auto-dantes-2026-12-21-2e0e190ce4c9",
@@ -65381,42 +65410,40 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-starday-tavern-2026-12-22-72715d852167",
     "title": "Dan Duval's Free Jazz Christmas",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Source-mentioned Jazz",
+      "Music",
       "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Format needs confirmation"
     ],
     "musicStyles": [
       "Jazz"
     ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
+    "classificationEvidence": "Exact dated original bill names free jazz Christmas.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-22T19:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-22T21:00:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Dan Duval's Free Jazz Christmas. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65424,7 +65451,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=Mml1aG5ocGE2Nm05ZmRmNXVzcG9tcGlsMmUgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "sourcePerformers": [
+      {
+        "name": "Dan Duval",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-twilight-2026-12-22-96d38eeaf4bb",
@@ -65476,6 +65510,61 @@ window.SHOWS_EVENTS = [
       "sourceId": "twilight",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-no-fun-2026-12-22-b1d6a0026f6b",
+    "title": "1000ThreadCount: DJ TrashCans & Tron Daly",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Electronic & dance",
+      "R&B & soul",
+      "Jazz"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-22T19:00:00-08:00",
+    "endsAt": "2026-12-22T23:00:00-08:00",
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "All-vinyl sets by DJ TrashCans and Tron Daly; electronica, downtempo, trip-hop, ambient breaks, soul and jazz. Music 7–11 PM.",
+    "source": "Portland Show-Guide (PC-PDX)",
+    "url": "https://www.nofunportland.com/events/1000threadcount-dj-trashcans-tron-daly",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sources": [
+      {
+        "name": "Portland Show-Guide (PC-PDX)",
+        "url": "https://www.nofunportland.com/events/1000threadcount-dj-trashcans-tron-daly",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "All-vinyl sets by DJ TrashCans and Tron Daly; electronica, downtempo, trip-hop, ambient breaks, soul and jazz. Music 7–11 PM.",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/1000threadcount-dj-trashcans-tron-daly",
+    "sourcePerformers": [
+      {
+        "name": "DJ TrashCans",
+        "urls": [
+          "https://www.instagram.com/djtrashcans/"
+        ]
+      },
+      {
+        "name": "Tron Daly",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-showdown-2026-12-22-82cbc6cb26dc",
@@ -65708,26 +65797,26 @@ window.SHOWS_EVENTS = [
     "classificationEvidence": "No verified event type or genre",
     "startTimeKind": "listed",
     "startsAt": "2026-12-22T22:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-22T23:30:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Romo's Party Portal Shaqtime. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=MXRtdHYwc2FwZWczdWI3amVzMXBjaThqMzhfMjAyNjEyMjNUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=MXRtdHYwc2FwZWczdWI3amVzMXBjaThqMzhfMjAyNjEyMjNUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
         "kind": "organizer",
-        "checkedAt": "2026-10-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65740,38 +65829,38 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-starday-tavern-2026-12-23-633a3072d3da",
     "title": "Noah Powell & The Fantastic Happy Hour Band",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Other",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Source-listed Other",
+      "Music",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
+    "classificationEvidence": "Original dated venue calendar identifies a band bill; individual genres and format still unverified.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-23T18:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-23T20:00:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Noah Powell & The Fantastic Happy Hour Band. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=MDFlZ2FsaG5tazFyYmpyZnUxNGI2NmdoZjBfMjAyNjEyMjRUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=MDFlZ2FsaG5tazFyYmpyZnUxNGI2NmdoZjBfMjAyNjEyMjRUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
         "kind": "organizer",
-        "checkedAt": "2026-10-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65779,7 +65868,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=MDFlZ2FsaG5tazFyYmpyZnUxNGI2NmdoZjBfMjAyNjEyMjRUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "sourcePerformers": [
+      {
+        "name": "Noah Powell & The Fantastic Happy Hour Band",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-alberta-street-pub-2026-12-23-ce40741db366",
@@ -65886,15 +65982,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-alberta-rose-theatre-2026-12-23-7e71027fff48",
     "title": "Ben Rice’s Christmas Guitar Summit",
-    "subtitle": "Original venue listing · showtime verified",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Format needs confirmation"
+      "Music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated guitar summit bill; existing verified Ben Rice blues identity; named support published on venue page.",
     "startTimeKind": "show",
     "startsAt": "2026-12-23T19:30:00-08:00",
     "endsAt": null,
@@ -65908,15 +66005,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Rose Theatre",
     "url": "https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-17",
-    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Rose Theatre",
         "url": "https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-11-17",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65930,21 +66027,47 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "alberta-rose-theatre"
-    }
+    },
+    "classificationSourceUrl": "https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/",
+    "sourcePerformers": [
+      {
+        "name": "Ben Rice",
+        "urls": []
+      },
+      {
+        "name": "Johnny Wheels",
+        "urls": []
+      },
+      {
+        "name": "Ty Curtis",
+        "urls": []
+      },
+      {
+        "name": "Jake Blair",
+        "urls": []
+      },
+      {
+        "name": "Glenn Hoover",
+        "urls": []
+      },
+      {
+        "name": "PDX Hustle",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-atlantis-lounge-2026-12-23-43af7e692119",
     "title": "Ménage Àh Twats",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Performance",
+    "category": "Performance",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Performance",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue describes Portland musical comedy trio performing harmonies and comedy.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-23T20:00:00-08:00",
     "endsAt": null,
@@ -65958,15 +66081,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Pizza / Atlantis Lounge",
         "url": "https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/",
         "kind": "organizer",
-        "checkedAt": "2026-12-18",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -65974,7 +66097,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/",
+    "sourcePerformers": [
+      {
+        "name": "Ménage Àh Twats",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-no-fun-2026-12-23-7cd598c24013",
@@ -66030,18 +66160,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-starday-tavern-2026-12-23-4d786bb9412f",
     "title": "The Skrimps",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "eventFormat": "live",
+    "classificationEvidence": "Original calendar explicitly states music starts at 8 PM.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-23T20:00:00-08:00",
     "endsAt": null,
     "venue": "Starday Tavern",
@@ -66050,19 +66177,19 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "The original venue calendar explicitly confirms music starts at 8 PM, after Noah Powell’s happy-hour set; 11:30 PM is the calendar booking end, not a confirmed performance end.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=NXBzcXBjdWg5anZyMGtucHI0MWNkbzNjZjMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-20",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=NXBzcXBjdWg5anZyMGtucHI0MWNkbzNjZjMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
         "kind": "organizer",
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -66070,7 +66197,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=NXBzcXBjdWg5anZyMGtucHI0MWNkbzNjZjMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "sourcePerformers": [
+      {
+        "name": "The Skrimps",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-jack-london-revue-2026-12-23-68fcf95c01d1",
@@ -66126,16 +66260,18 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-turn-turn-turn-2026-12-23-0e2444459225",
     "title": "Xmas Dance Night w/ DJ's Nosewitheyes + Miz Kitty + Space Cadet + Black Shelton",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "Funk & disco",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Opendate description specifies funk, disco, Italo and electronic DJ sets.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-23T20:00:00-08:00",
     "endsAt": null,
@@ -66149,15 +66285,15 @@ window.SHOWS_EVENTS = [
     "source": "Turn! Turn! Turn!",
     "url": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Turn! Turn! Turn!",
         "url": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
         "kind": "organizer",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -66172,7 +66308,26 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "turn-turn-turn",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
+    "sourcePerformers": [
+      {
+        "name": "Nosewitheyes",
+        "urls": []
+      },
+      {
+        "name": "Miz Kitty",
+        "urls": []
+      },
+      {
+        "name": "Space Cadet",
+        "urls": []
+      },
+      {
+        "name": "Black Shelton",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-showdown-2026-12-23-c9c52384b153",
@@ -66330,16 +66485,21 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-coffin-club-2026-12-23-369e4655b1a5",
     "title": "NIGHT CREATURES",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Goth & darkwave",
+      "Post-punk",
+      "Industrial & EBM",
+      "Electronic & dance",
+      "Pop"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-23T22:00:00-08:00",
     "endsAt": null,
@@ -66353,15 +66513,15 @@ window.SHOWS_EVENTS = [
     "source": "The Coffin Club",
     "url": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
         "url": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -66378,7 +66538,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804",
+    "sourcePerformers": [
+      {
+        "name": "DJ SHDWLF",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-no-fun-2026-12-24-2d391355e748",
@@ -66433,16 +66600,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mission-theater-2026-12-24-bd2f4079e774",
     "title": "Mission Theater History & Art Tour",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Arts & culture",
+    "category": "Arts & DIY",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Arts & DIY",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original specific dated page describes a guided history and art tour, not a concert.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-24T13:00:00-08:00",
     "endsAt": null,
@@ -66456,15 +66622,15 @@ window.SHOWS_EVENTS = [
     "source": "Mission Theater",
     "url": "https://www.mcmenamins.com/events/279694-mission-theater-history-art-tour",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-02",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mission Theater",
         "url": "https://www.mcmenamins.com/events/279694-mission-theater-history-art-tour",
         "kind": "organizer",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -66479,44 +66645,43 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/279694-mission-theater-history-art-tour"
   },
   {
     "id": "auto-starday-tavern-2026-12-24-7fde8b342c6d",
     "title": "Limited Hours",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Community event",
+    "category": "Other",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Other",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Venue operating hours notice only, excluded from event feed.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-24T17:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-24T22:00:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Limited Hours. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=MGFkZnIwYnNpczMxdjg0aW5tdnRlZWQyMm8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=MGFkZnIwYnNpczMxdjg0aW5tdnRlZWQyMm8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
         "kind": "organizer",
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -66524,7 +66689,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=MGFkZnIwYnNpczMxdjg0aW5tdnRlZWQyMm8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw"
   },
   {
     "id": "auto-starday-tavern-2026-12-24-b6b74622aeef",
@@ -66562,13 +66728,61 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Starday Tavern",
+        "url": "https://stardaytavern.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "statusReview": "Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans."
+  },
+  {
+    "id": "review-starday-tavern-2026-12-24-01cd1a57e852",
+    "title": "Elvis' Christmas Eve Special!",
+    "subtitle": "Event details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-24T17:30:00-08:00",
+    "endsAt": "2026-12-24T19:30:00-08:00",
+    "venue": "Starday Tavern",
+    "address": "6517 SE Foster Rd, Portland, OR 97206",
+    "neighborhood": "Foster-Powell",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "The current official calendar lists this event from 5:30 to 7:30 PM; performer identity and format not specified.",
+    "source": "Starday Tavern",
+    "url": "https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sources": [
+      {
+        "name": "Starday Tavern",
+        "url": "https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "The current official calendar lists this event from 5:30 to 7:30 PM; performer identity and format not specified.",
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw"
   },
   {
     "id": "auto-coffin-club-2026-12-24-92e744026f44",
@@ -66753,13 +66967,22 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Starday Tavern",
+        "url": "https://stardaytavern.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "statusReview": "Venue closed December 25 — the current official calendar explicitly states CLOSED FOR CHRISTMAS; this earlier event is not taking place at Starday as listed.",
+    "eventStatus": "canceled"
   },
   {
     "id": "auto-alberta-rose-theatre-2026-12-25-e2b918b90d12",
@@ -66895,27 +67118,38 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Starday Tavern",
+        "url": "https://stardaytavern.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "statusReview": "Venue closed December 25 — the current official calendar explicitly states CLOSED FOR CHRISTMAS; this earlier event is not taking place at Starday as listed.",
+    "eventStatus": "canceled"
   },
   {
     "id": "auto-coffin-club-2026-12-25-ee0abcdfcf34",
     "title": "GOTHMAS",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-25T22:00:00-08:00",
     "endsAt": null,
@@ -66929,15 +67163,15 @@ window.SHOWS_EVENTS = [
     "source": "The Coffin Club",
     "url": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
         "url": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -66954,7 +67188,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d",
+    "sourcePerformers": [
+      {
+        "name": "DJ Sinead",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-dantes-2026-12-25-0bb698dfaf1a",
@@ -67107,39 +67348,38 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-starday-tavern-2026-12-26-f283b878f00a",
     "title": "Josh mckoswky band",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Music",
       "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Format needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original dated venue calendar identifies a band bill; individual genres and format still unverified.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T16:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-26T19:00:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Josh mckoswky band. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=ZnR2OTlkYWhldWV0bGEycDFlcDE3bWw0NnMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=ZnR2OTlkYWhldWV0bGEycDFlcDE3bWw0NnMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67147,21 +67387,27 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=ZnR2OTlkYWhldWV0bGEycDFlcDE3bWw0NnMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "sourcePerformers": [
+      {
+        "name": "Josh mckoswky band",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-alberta-street-pub-2026-12-26-79aa3446280a",
     "title": "JT WISE BAND PLAYS DEAD",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue describes Grateful Dead tribute, jam music and named quartet.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T17:00:00-08:00",
     "endsAt": null,
@@ -67175,15 +67421,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
         "kind": "organizer",
-        "checkedAt": "2026-11-18",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67198,28 +67444,47 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+    "sourcePerformers": [
+      {
+        "name": "JT Wise Band",
+        "urls": []
+      },
+      {
+        "name": "JT Wise",
+        "urls": []
+      },
+      {
+        "name": "Maggie Wise",
+        "urls": []
+      },
+      {
+        "name": "Byron Ady",
+        "urls": []
+      },
+      {
+        "name": "Ken Woodside",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-atlantis-lounge-2026-12-26-df7aab63bdce",
     "title": "Isaac Briare Trio",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Source-mentioned Jazz",
-      "Source-mentioned Blues",
-      "Source-mentioned Funk & disco",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [
       "Jazz",
-      "Blues",
-      "Funk & disco"
+      "Funk & disco",
+      "R&B & soul"
     ],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue describes pianist Isaac Briare’s jazz, funk and soul roots and trio performance.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T17:30:00-08:00",
     "endsAt": null,
@@ -67233,15 +67498,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/isaac-briare-trio/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Pizza / Atlantis Lounge",
         "url": "https://mississippipizza.com/event/isaac-briare-trio/",
         "kind": "organizer",
-        "checkedAt": "2026-12-18",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67249,7 +67514,18 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://mississippipizza.com/event/isaac-briare-trio/",
+    "sourcePerformers": [
+      {
+        "name": "Isaac Briare Trio",
+        "urls": []
+      },
+      {
+        "name": "Isaac Briare",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-the-off-beat-2026-12-26-2924605b8c5f",
@@ -67312,16 +67588,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-high-water-2026-12-26-5a7a8812c07a",
     "title": "DJ Autism Kitty",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
+    "eventFormat": "dj",
+    "classificationEvidence": "Exact original ticket listing identifies DJ Autism Kitty; genre not specified.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T19:00:00-08:00",
     "endsAt": null,
@@ -67335,15 +67610,15 @@ window.SHOWS_EVENTS = [
     "source": "High Water Mark",
     "url": "https://www.treetix.com/event/204966/highwatermark",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "High Water Mark",
         "url": "https://www.treetix.com/event/204966/highwatermark",
         "kind": "organizer",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67361,22 +67636,27 @@ window.SHOWS_EVENTS = [
       "origin": "official-event-page",
       "credit": "Official event page",
       "usageApproved": null
-    }
+    },
+    "classificationSourceUrl": "https://www.treetix.com/event/204966/highwatermark",
+    "sourcePerformers": [
+      {
+        "name": "DJ Autism Kitty",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-jack-london-revue-2026-12-26-40619b7a1f06",
     "title": "HOLIDAY HANGOVER",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
+    "subtitle": "Performance",
+    "category": "Performance",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Performance",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue explicitly describes mixed comedy and live music; performers and style not named.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T19:00:00-08:00",
     "endsAt": null,
@@ -67390,15 +67670,15 @@ window.SHOWS_EVENTS = [
     "source": "Jack London Revue",
     "url": "https://www.jacklondonrevue.com/tm-event/holiday-hangover/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-05",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Jack London Revue",
         "url": "https://www.jacklondonrevue.com/tm-event/holiday-hangover/",
         "kind": "organizer",
-        "checkedAt": "2026-12-05",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67414,6 +67694,51 @@ window.SHOWS_EVENTS = [
       "sourceId": "jack-london-revue",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "classificationSourceUrl": "https://www.jacklondonrevue.com/tm-event/holiday-hangover/"
+  },
+  {
+    "id": "auto-starday-tavern-2026-12-26-d7e0e8d48bae",
+    "title": "Ringer & The Bells",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T19:00:00-08:00",
+    "endsAt": "2026-12-26T23:30:00-08:00",
+    "venue": "Starday Tavern",
+    "address": "6517 SE Foster Rd, Portland, OR 97206",
+    "neighborhood": "Foster-Powell",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Current original venue calendar lists Ringer & The Bells. Listed event start and calendar end; performance/doors distinction not published.",
+    "source": "Starday Tavern",
+    "url": "https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Starday Tavern",
+        "url": "https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-11-19",
+    "discovery": {
+      "sourceId": "starday-tavern",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -67580,62 +67905,25 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-starday-tavern-2026-12-26-d7e0e8d48bae",
-    "title": "Ringer & The Bells",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-26T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "Starday Tavern",
-    "address": "6517 SE Foster Rd, Portland, OR 97206",
-    "neighborhood": "Foster-Powell",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
-    "source": "Starday Tavern",
-    "url": "https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-19",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Starday Tavern",
-        "url": "https://www.google.com/calendar/event?eid=MWR1YjNmOWJsOXJuMXNuMWJvbnVqdXE5OW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
-        "kind": "organizer",
-        "checkedAt": "2026-11-19",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "auto-discovery-2026-11-19",
-    "discovery": {
-      "sourceId": "starday-tavern",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "auto-holocene-2026-12-26-a0c849ea2cb3",
     "title": "SNAP! '90s Dance Party!: Ugly Sweater Party",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
+      "Music",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Rock",
+      "Electronic & dance",
+      "Pop",
+      "Hip-hop & rap",
+      "Indie & alternative",
+      "R&B & soul"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Official event description specifies grunge, rave, pop, hip-hop, alternative rock and R&B; no DJ names asserted.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T20:00:00-08:00",
     "endsAt": null,
@@ -67649,15 +67937,15 @@ window.SHOWS_EVENTS = [
     "source": "Holocene",
     "url": "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Holocene",
         "url": "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67672,7 +67960,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.holocene.org/events/2026-12-26-snap-90s-dance-party-ugly-sweater-party"
   },
   {
     "id": "auto-showdown-2026-12-26-fd7d1eadad23",
@@ -67778,6 +68067,106 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-goodfoot-2026-12-26-938fb4b32a2a",
+    "title": "Get On Up with Takimba & Friends",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Hip-hop & rap",
+      "Funk & disco",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-26T21:00:00-08:00",
+    "endsAt": "2026-12-27T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$12",
+    "free": false,
+    "age": "Not published",
+    "description": "DJ night with Takimba & Friends; funk, soul, hip-hop and electronic selections. Doors 9 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "DJ night with Takimba & Friends; funk, soul, hip-hop and electronic selections. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/",
+    "sourcePerformers": [
+      {
+        "name": "Takimba",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "id": "review-alberta-street-pub-2026-12-26-b047a1ba3008",
+    "title": "Ms Vee",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Time needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T21:00:00-08:00",
+    "endsAt": "2026-12-26T23:59:00-08:00",
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "$20 at the door",
+    "free": false,
+    "age": "Not published",
+    "description": "Dated official venue bill directly links Ms Vee’s artist site, which identifies her blues band and delta blues sound.",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2026/12/26/ms-vee",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/26/ms-vee",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Dated official venue bill directly links Ms Vee’s artist site, which identifies her blues band and delta blues sound.",
+    "classificationSourceUrl": "https://www.msveesings.com/",
+    "sourcePerformers": [
+      {
+        "name": "Ms Vee",
+        "urls": [
+          "https://www.msveesings.com/"
+        ]
+      }
+    ]
+  },
+  {
     "id": "auto-coffin-club-2026-12-26-46293df65c93",
     "title": "DEADWAVE",
     "subtitle": "DJ Ghost · main level",
@@ -67846,16 +68235,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-jack-london-revue-2026-12-26-9128dcc602c2",
     "title": "BURLY-Q REVUE",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Performance",
+    "category": "Performance",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Performance",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original venue identifies cabaret/dance performance separate from earlier concert.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-26T22:30:00-08:00",
     "endsAt": null,
@@ -67869,15 +68257,15 @@ window.SHOWS_EVENTS = [
     "source": "Jack London Revue",
     "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Jack London Revue",
         "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/",
         "kind": "organizer",
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -67893,7 +68281,8 @@ window.SHOWS_EVENTS = [
       "sourceId": "jack-london-revue",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/"
   },
   {
     "id": "auto-dantes-2026-12-26-817a6a98fcd2",
@@ -67958,16 +68347,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mission-theater-2026-12-27-f36e2079d8b7",
     "title": "Mission Theater History & Art Tour",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Arts & culture",
+    "category": "Arts & DIY",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Arts & DIY",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original specific dated page describes a guided history and art tour, not a concert.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-27T13:00:00-08:00",
     "endsAt": null,
@@ -67981,15 +68369,15 @@ window.SHOWS_EVENTS = [
     "source": "Mission Theater",
     "url": "https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-02",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mission Theater",
         "url": "https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour",
         "kind": "organizer",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68004,7 +68392,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour"
   },
   {
     "id": "auto-alberta-street-pub-2026-12-27-ea79d446e970",
@@ -68093,13 +68482,61 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Starday Tavern",
+        "url": "https://stardaytavern.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "statusReview": "Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans."
+  },
+  {
+    "id": "review-goodfoot-2026-12-27-3a0c8460990b",
+    "title": "ShanRock’s Triviology",
+    "subtitle": "Community event",
+    "category": "Other",
+    "tags": [
+      "Other"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-27T18:00:00-08:00",
+    "endsAt": "2026-12-27T20:30:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$5 per team",
+    "free": false,
+    "age": "Not published",
+    "description": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+    "doorsAt": "2026-12-27T17:00:00-08:00"
   },
   {
     "id": "auto-atlantis-lounge-2026-12-27-9866f3f6528f",
@@ -68147,40 +68584,39 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-starday-tavern-2026-12-27-a1c64a5d7675",
-    "title": "El Sobrante & The Remainders",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "title": "El Sobrante & The Remainders + Los Duendes Malos",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Music",
       "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Format needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original dated venue calendar identifies a band bill; individual genres and format still unverified.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-27T19:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-27T21:00:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists El Sobrante & The Remainders + Los Duendes Malos. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=dWkyZ2J0Z3NubjZramxhNGs1Z2Z2Z3M1ajRfMjAyNjEyMjhUMDMwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=dWkyZ2J0Z3NubjZramxhNGs1Z2Z2Z3M1ajRfMjAyNjEyMjhUMDMwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68188,7 +68624,18 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=dWkyZ2J0Z3NubjZramxhNGs1Z2Z2Z3M1ajRfMjAyNjEyMjhUMDMwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "sourcePerformers": [
+      {
+        "name": "El Sobrante & The Remainders",
+        "urls": []
+      },
+      {
+        "name": "Los Duendes Malos",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-no-fun-2026-12-27-3a50f6cec19f",
@@ -68225,13 +68672,21 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-18",
         "originalCategories": []
+      },
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-18",
     "discovery": {
       "sourceId": "no-fun",
       "method": "primary-source-collection"
-    }
+    },
+    "statusReview": "Status unconfirmed — the December 27 placeholder bill is absent from the current No Fun calendar. Check with the venue before making plans."
   },
   {
     "id": "auto-high-water-2026-12-27-d706d74caf6a",
@@ -68383,6 +68838,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-dantes-2026-12-27-4f72d5bc5ae6",
+    "title": "Baz Moto",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-27T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "$21.09",
+    "free": false,
+    "age": "21+",
+    "description": "Separate concert before the 10 PM Sinferno Cabaret. Original dated venue page identifies Baz Moto and doors at 7:30 PM.",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Separate concert before the 10 PM Sinferno Cabaret. Original dated venue page identifies Baz Moto and doors at 7:30 PM.",
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/",
+    "sourcePerformers": [
+      {
+        "name": "Baz Moto",
+        "urls": []
+      }
+    ],
+    "doorsAt": "2026-12-27T19:30:00-08:00"
+  },
+  {
     "id": "auto-star-theater-2026-12-27-1dde8794898c",
     "title": "CHURCH OF HIVE : SKULLY : AURORA",
     "subtitle": "Skully and Aurora",
@@ -68451,16 +68952,19 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-coffin-club-2026-12-27-164d098fcf1e",
     "title": "Genesis",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Goth & darkwave",
+      "Post-punk",
+      "Industrial & EBM"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-27T21:00:00-08:00",
     "endsAt": null,
@@ -68474,15 +68978,15 @@ window.SHOWS_EVENTS = [
     "source": "The Coffin Club",
     "url": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
         "url": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68499,7 +69003,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+    "sourcePerformers": [
+      {
+        "name": "DJ Dark Duchess",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-starday-tavern-2026-12-27-7be0fb74805a",
@@ -68537,28 +69048,37 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-24",
         "originalCategories": []
+      },
+      {
+        "name": "Starday Tavern",
+        "url": "https://stardaytavern.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "statusReview": "Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans."
   },
   {
     "id": "auto-alberta-street-pub-2026-12-27-9fbbbf497906",
     "title": "SUNDAY SESSIONS PRESENTS DJ RENZ",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "R&B & soul",
+      "Funk & disco"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Dated venue page confirms DJ Renz and Sunday Sessions soul, funk and R&B programming.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-27T21:00:00-08:00",
     "endsAt": null,
@@ -68572,15 +69092,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
         "kind": "organizer",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68595,20 +69115,26 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
+    "sourcePerformers": [
+      {
+        "name": "DJ Renz",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-dantes-2026-12-27-0db7e10bdf41",
     "title": "SINFERNO CABARET",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Performance",
+    "category": "Performance",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Performance",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
+    "eventFormat": "dj",
     "startTimeKind": "listed",
     "startsAt": "2026-12-27T22:00:00-08:00",
     "endsAt": null,
@@ -68622,15 +69148,15 @@ window.SHOWS_EVENTS = [
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Dante's",
         "url": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68645,22 +69171,22 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "dantes",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationEvidence": "Original listing specifies burlesque, fire dance and DJs; DJ artists/genres not named.",
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/"
   },
   {
     "id": "auto-alberta-street-pub-2026-12-28-fc98da0adad8",
     "title": "Monday Night Football Hosted by Hazel Dell Hottie",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Community event",
+    "category": "Other",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Other",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Official dated listing is hosted Monday Night Football viewing on the heated patio; no music stated.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-28T17:00:00-08:00",
     "endsAt": null,
@@ -68674,15 +69200,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph",
         "kind": "organizer",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68697,7 +69223,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph"
   },
   {
     "id": "auto-starday-tavern-2026-12-28-1e6488c48248",
@@ -68714,26 +69241,26 @@ window.SHOWS_EVENTS = [
     "classificationEvidence": "No verified event type or genre",
     "startTimeKind": "listed",
     "startsAt": "2026-12-28T18:30:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-28T23:00:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Open Mic with Lucas Benoit. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjlUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjlUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
         "kind": "organizer",
-        "checkedAt": "2026-10-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68947,17 +69474,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-alberta-rose-theatre-2026-12-28-8243908a1e2d",
-    "title": "Queer Eye for the Magi – A Holigay Cabaret",
-    "subtitle": "Original venue listing · showtime verified",
-    "category": "Unclassified",
+    "id": "review-goodfoot-2026-12-28-38a7443773d6",
+    "title": "Laugh Basement Stand-up Comedy Showcase",
+    "subtitle": "Performance",
+    "category": "Performance",
     "tags": [
-      "Category needs review",
-      "Format needs confirmation"
+      "Performance"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-28T19:00:00-08:00",
+    "endsAt": "2026-12-28T22:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Stand-up comedy showcase hosted by Hewitt Pagenstecher. Doors 7 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-11/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-11/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Stand-up comedy showcase hosted by Hewitt Pagenstecher. Doors 7 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-11/"
+  },
+  {
+    "id": "auto-alberta-rose-theatre-2026-12-28-8243908a1e2d",
+    "title": "Queer Eye for the Magi – A Holigay Cabaret",
+    "subtitle": "Performance",
+    "category": "Performance",
+    "tags": [
+      "Performance"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original cabaret description identifies singing, drag and pianist Matt Katz; Jimmy not performing.",
     "startTimeKind": "show",
     "startsAt": "2026-12-28T19:30:00-08:00",
     "endsAt": null,
@@ -68971,15 +69536,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Rose Theatre",
     "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-19",
-    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Rose Theatre",
         "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -68993,7 +69558,8 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "alberta-rose-theatre"
-    }
+    },
+    "classificationSourceUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/"
   },
   {
     "id": "auto-turn-turn-turn-2026-12-28-b2c0d0cd4dc2",
@@ -69202,49 +69768,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-no-fun-2026-12-29-32edecf7f70d",
-    "title": "Etta Dean • TBA • TBA",
-    "subtitle": "Source-discovered music listing · format and time need review",
-    "category": "Music",
-    "tags": [
-      "Music listing",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-29T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "No Fun",
-    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The listed time may mean doors instead of performance; confirm with organizer. $10 at the door Cash Only, 21+, 7PM Doors/8PM Music __________________________________ Etta Dean https://ettadean.bandcamp.com/ https://www.instagram.com/ettatheghost/ #block-82660837b5176b9ed8a5 { --stroke-style: none;--stroke-thickness: 2px; --tweak-text-block-stroke-color: hsl",
-    "source": "No Fun",
-    "url": "https://www.nofunportland.com/events/etta-dean-tba-tba",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-10-18",
-    "verificationMethod": "Automated venue data; editorial date, time, live-show and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "No Fun",
-        "url": "https://www.nofunportland.com/events/etta-dean-tba-tba",
-        "kind": "organizer",
-        "checkedAt": "2026-10-18",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "auto-discovery-2026-10-18",
-    "discovery": {
-      "sourceId": "no-fun",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "auto-alberta-street-pub-2026-12-29-8204974bf20a",
     "title": "JASON TATE & THE SURLY UNCLES",
     "subtitle": "Source-discovered venue event · details need review",
@@ -69298,16 +69821,18 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-alberta-rose-theatre-2026-12-29-50d4b9489412",
     "title": "Kat Edmonson",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Jazz",
+      "Pop"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Official dated page describes songwriter’s jazz, cabaret and vintage pop.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-29T19:00:00-08:00",
     "endsAt": null,
@@ -69321,15 +69846,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Rose Theatre",
     "url": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Rose Theatre",
         "url": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-11-06",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -69344,7 +69869,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-rose-theatre",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
+    "sourcePerformers": [
+      {
+        "name": "Kat Edmonson",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-showdown-2026-12-29-2fe4073010a9",
@@ -69398,18 +69930,92 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-jack-london-revue-2026-12-29-d3a54ad007e5",
-    "title": "The Sean Holmes Band",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "id": "auto-no-fun-2026-12-29-32edecf7f70d",
+    "title": "Alexa Lee • Fleur Du Mal • Etta Dean",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-29T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$10 at the door",
+    "free": false,
+    "age": "21+",
+    "description": "Current original No Fun bill names Alexa Lee • Fleur Du Mal • Etta Dean. Doors 7 PM, music 8 PM; $10 cash at the door.",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/etta-dean-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-10-18",
+        "originalCategories": []
+      },
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-10-18",
+    "discovery": {
+      "sourceId": "no-fun",
+      "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-29T19:00:00-08:00",
+    "classificationEvidence": "Current dated original venue lineup and music start time.",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+    "sourcePerformers": [
+      {
+        "name": "Alexa Lee",
+        "urls": [
+          "https://www.instagram.com/softspot_band/"
+        ]
+      },
+      {
+        "name": "Fleur Du Mal",
+        "urls": [
+          "https://www.instagram.com/fleurdumalmusic/"
+        ]
+      },
+      {
+        "name": "Etta Dean",
+        "urls": [
+          "https://ettadean.bandcamp.com/",
+          "https://www.instagram.com/ettatheghost/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "auto-jack-london-revue-2026-12-29-d3a54ad007e5",
+    "title": "The Sean Holmes Band",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Time needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue identifies jazz/R&B first set and dance second set, naming five ensemble musicians.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-29T20:00:00-08:00",
     "endsAt": null,
@@ -69423,15 +70029,15 @@ window.SHOWS_EVENTS = [
     "source": "Jack London Revue",
     "url": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Jack London Revue",
         "url": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
         "kind": "organizer",
-        "checkedAt": "2026-11-06",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -69446,7 +70052,38 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "jack-london-revue",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
+    "sourcePerformers": [
+      {
+        "name": "The Sean Holmes Band",
+        "urls": []
+      },
+      {
+        "name": "Sean Holmes",
+        "urls": []
+      },
+      {
+        "name": "Edwin Leon Coleman III",
+        "urls": []
+      },
+      {
+        "name": "Brian Pelky",
+        "urls": []
+      },
+      {
+        "name": "Carl Falls",
+        "urls": []
+      },
+      {
+        "name": "Dave Aston",
+        "urls": []
+      },
+      {
+        "name": "Renato Caranto",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-turn-turn-turn-2026-12-29-ff81229b5917",
@@ -69498,6 +70135,75 @@ window.SHOWS_EVENTS = [
       "sourceId": "turn-turn-turn",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2026-12-29-8d34d0ae0bb6",
+    "title": "OFOSHO + Liquid Sun",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Funk & disco",
+      "Noise & experimental"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-29T20:00:00-08:00",
+    "endsAt": "2026-12-30T00:30:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$8",
+    "free": false,
+    "age": "Not published",
+    "description": "Live experimental jazz/funk bill featuring OFOSHO and Liquid Sun. OFOSHO names Sean Vinson, Chris Parkman, Justin Chase and Zach Dunham. Doors 8 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Live experimental jazz/funk bill featuring OFOSHO and Liquid Sun. OFOSHO names Sean Vinson, Chris Parkman, Justin Chase and Zach Dunham. Doors 8 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "OFOSHO",
+        "urls": []
+      },
+      {
+        "name": "Liquid Sun",
+        "urls": []
+      },
+      {
+        "name": "Sean Vinson",
+        "urls": []
+      },
+      {
+        "name": "Chris Parkman",
+        "urls": []
+      },
+      {
+        "name": "Justin Chase",
+        "urls": []
+      },
+      {
+        "name": "Zach Dunham",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-high-water-2026-12-29-7c563399179a",
@@ -69759,26 +70465,26 @@ window.SHOWS_EVENTS = [
     "classificationEvidence": "No verified event type or genre",
     "startTimeKind": "listed",
     "startsAt": "2026-12-30T19:30:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-30T21:30:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Evelynn's CRY CORE show case. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=NmVtcXA5b3NtZThoajR1MzNoMm8za3Z0aHIgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-08",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=NmVtcXA5b3NtZThoajR1MzNoMm8za3Z0aHIgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
         "kind": "organizer",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -69995,18 +70701,97 @@ window.SHOWS_EVENTS = [
     "classificationEvidence": "Event-specific source wording"
   },
   {
-    "id": "auto-coffin-club-2026-12-30-a3aae1c23784",
-    "title": "Return to the Coffin - Batcave Edition",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "id": "review-goodfoot-2026-12-30-51c4e2256ae1",
+    "title": "Thirsty City",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
+      "Music",
       "Format needs confirmation"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Hip-hop & rap",
+      "Electronic & dance"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-30T20:00:00-08:00",
+    "endsAt": "2026-12-31T00:30:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$15",
+    "free": false,
+    "age": "Not published",
+    "description": "Beat and producer showcase: Toy Machine (Kenneth Masters and NorthernDraw), Mat Randal, Cheyne Queezy, Tux, Lana Shea and Luvjonez; live painting by Eatcho. Doors 8 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Beat and producer showcase: Toy Machine (Kenneth Masters and NorthernDraw), Mat Randal, Cheyne Queezy, Tux, Lana Shea and Luvjonez; live painting by Eatcho. Doors 8 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "Toy Machine",
+        "urls": []
+      },
+      {
+        "name": "Kenneth Masters",
+        "urls": []
+      },
+      {
+        "name": "NorthernDraw",
+        "urls": []
+      },
+      {
+        "name": "Mat Randal",
+        "urls": []
+      },
+      {
+        "name": "Cheyne Queezy",
+        "urls": []
+      },
+      {
+        "name": "Tux",
+        "urls": []
+      },
+      {
+        "name": "Lana Shea",
+        "urls": []
+      },
+      {
+        "name": "Luvjonez",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "id": "auto-coffin-club-2026-12-30-a3aae1c23784",
+    "title": "Return to the Coffin - Batcave Edition",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Time needs confirmation"
+    ],
+    "musicStyles": [
+      "Goth & darkwave",
+      "Post-punk"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-30T20:30:00-08:00",
     "endsAt": null,
@@ -70020,15 +70805,15 @@ window.SHOWS_EVENTS = [
     "source": "The Coffin Club",
     "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
         "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -70045,7 +70830,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+    "sourcePerformers": [
+      {
+        "name": "DJ AGITIATOR",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-showdown-2026-12-30-fa5ea73db433",
@@ -70152,38 +70944,40 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-starday-tavern-2026-12-30-b632631cc475",
     "title": "Emo Night w Reggie",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Music",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Emo"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original dated title identifies Emo Night; DJ/live distinction not stated.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-30T22:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-30T23:30:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Emo Night w Reggie. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=ajg1NWhhbzU1M2lvbWJqcWI1azdjYjhkdTlfMjAyNjEyMzFUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=ajg1NWhhbzU1M2lvbWJqcWI1azdjYjhkdTlfMjAyNjEyMzFUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
         "kind": "organizer",
-        "checkedAt": "2026-10-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -70191,7 +70985,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "starday-tavern",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.google.com/calendar/event?eid=ajg1NWhhbzU1M2lvbWJqcWI1azdjYjhkdTlfMjAyNjEyMzFUMDYwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+    "sourcePerformers": [
+      {
+        "name": "Reggie",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-realm-pdx-2026-12-31-8c1aeaae7990",
@@ -70338,16 +71139,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mission-theater-2026-12-31-336d0da257f7",
     "title": "Mission Theater History & Art Tour",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Arts & culture",
+    "category": "Arts & DIY",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Arts & DIY",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original specific dated page describes a guided history and art tour, not a concert.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T13:00:00-08:00",
     "endsAt": null,
@@ -70361,15 +71161,15 @@ window.SHOWS_EVENTS = [
     "source": "Mission Theater",
     "url": "https://www.mcmenamins.com/events/279697-mission-theater-history-art-tour",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-02",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mission Theater",
         "url": "https://www.mcmenamins.com/events/279697-mission-theater-history-art-tour",
         "kind": "organizer",
-        "checkedAt": "2026-11-02",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -70384,7 +71184,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/279697-mission-theater-history-art-tour"
   },
   {
     "id": "auto-starday-tavern-2026-12-31-02fc4517cc23",
@@ -70401,26 +71202,26 @@ window.SHOWS_EVENTS = [
     "classificationEvidence": "No verified event type or genre",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T17:30:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-31T19:30:00-08:00",
     "venue": "Starday Tavern",
     "address": "6517 SE Foster Rd, Portland, OR 97206",
     "neighborhood": "Foster-Powell",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "description": "Current original venue calendar lists Reverb Brothers. Listed event start and calendar end; performance/doors distinction not published.",
     "source": "Starday Tavern",
     "url": "https://www.google.com/calendar/event?eid=M251MDFpcmI1anFsN3M5OWJsaXVmNmdoMXEgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Starday Tavern",
         "url": "https://www.google.com/calendar/event?eid=M251MDFpcmI1anFsN3M5OWJsaXVmNmdoMXEgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -70783,16 +71584,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mission-theater-2026-12-31-2d4f0ff350af",
     "title": "New Year's Eve with Garcia Birthday Band",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue specifies live improvisational Grateful Dead repertoire.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T20:00:00-08:00",
     "endsAt": null,
@@ -70806,15 +71606,15 @@ window.SHOWS_EVENTS = [
     "source": "Mission Theater",
     "url": "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-29",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mission Theater",
         "url": "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band",
         "kind": "organizer",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -70829,7 +71629,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band",
+    "sourcePerformers": [
+      {
+        "name": "Garcia Birthday Band",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-revolution-hall-2026-12-31-6ec0d6aad149",
@@ -70939,10 +71746,10 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-crystal-ballroom-2026-12-31-7b14a6bb573a",
     "title": "2000s New Year’s Eve Y2K Ball",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Music",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
@@ -70961,15 +71768,15 @@ window.SHOWS_EVENTS = [
     "source": "Crystal Ballroom",
     "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Crystal Ballroom",
         "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -70984,7 +71791,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationEvidence": "Original dated page explicitly confirms dance party with music videos across two floors; named DJ not published.",
+    "classificationSourceUrl": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/"
   },
   {
     "id": "auto-nova-pdx-2026-12-31-eab1481c7ab5",
@@ -71040,16 +71849,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-alberta-rose-theatre-2026-12-31-30b300d0acc3",
     "title": "Glitterfox with special guests Camp Crush – New Year’s Eve",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Pop"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Dated venue listing confirms Glitterfox and synth-pop opening duo Camp Crush.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -71063,15 +71873,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Rose Theatre",
     "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Rose Theatre",
         "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-11-06",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -71086,7 +71896,18 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-rose-theatre",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+    "sourcePerformers": [
+      {
+        "name": "Glitterfox",
+        "urls": []
+      },
+      {
+        "name": "Camp Crush",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-dantes-2026-12-31-acc28d246b17",
@@ -71220,16 +72041,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2026-12-31-bcf1616412f4",
     "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
+    "eventFormat": "dj",
+    "classificationEvidence": "Official calendar confirms DJ Anjali and The Incredible Kid.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -71243,15 +72063,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -71267,7 +72087,18 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
+    "sourcePerformers": [
+      {
+        "name": "DJ Anjali",
+        "urls": []
+      },
+      {
+        "name": "The Incredible Kid",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-revolution-hall-2026-12-31-cd9019be38c4",
@@ -71323,16 +72154,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-alberta-street-pub-2026-12-31-0a89152e8ada",
     "title": "SUITS, SIPS & SLOW JAMS",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "R&B & soul"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Exact venue description identifies DJ O.G.ONE and slow jams/R&B.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -71346,15 +72178,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
         "kind": "organizer",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -71369,20 +72201,29 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+    "sourcePerformers": [
+      {
+        "name": "DJ O.G.ONE",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-roseland-2026-12-31-935c7a7a8b0f",
     "title": "The Bridge City Sinners",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Jazz",
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -71395,15 +72236,15 @@ window.SHOWS_EVENTS = [
     "source": "Roseland Theater",
     "url": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Roseland Theater",
         "url": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -71418,21 +72259,36 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "roseland",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationEvidence": "Original Roseland bill names Riley Downing and Roselit Bone; Bridge City Sinners official artist bio describes old-time jazz and Appalachian folk.",
+    "classificationSourceUrl": "https://www.bridgecitysinners.com/press",
+    "sourcePerformers": [
+      {
+        "name": "The Bridge City Sinners",
+        "urls": []
+      },
+      {
+        "name": "Riley Downing",
+        "urls": []
+      },
+      {
+        "name": "Roselit Bone",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-mississippi-polaris-2026-12-31-6c59fc829cb6",
     "title": "The Macks",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original Mississippi Studios calendar confirms The Macks with OGRE and The Apricots.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -71446,15 +72302,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -71470,7 +72326,22 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
+    "sourcePerformers": [
+      {
+        "name": "The Macks",
+        "urls": []
+      },
+      {
+        "name": "OGRE",
+        "urls": []
+      },
+      {
+        "name": "The Apricots",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-showdown-2026-12-31-bc329fec9475",
@@ -71588,18 +72459,175 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-star-theater-2026-12-31-8514db2e6d08",
-    "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
-    "subtitle": "Source-discovered venue event · details need review",
+    "id": "review-no-fun-2026-12-31-d5542b779791",
+    "title": "A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music"
+    ],
+    "musicStyles": [
+      "Rock",
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2027-01-01T00:00:00-08:00",
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Full-band Nirvana tribute by Sludge Formation and solo acoustic Nirvana tribute by Creep O-Negative. Doors 8 PM; music 9 PM–midnight.",
+    "source": "Portland Show-Guide (PC-PDX)",
+    "url": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sources": [
+      {
+        "name": "Portland Show-Guide (PC-PDX)",
+        "url": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Full-band Nirvana tribute by Sludge Formation and solo acoustic Nirvana tribute by Creep O-Negative. Doors 8 PM; music 9 PM–midnight.",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+    "sourcePerformers": [
+      {
+        "name": "Sludge Formation",
+        "urls": []
+      },
+      {
+        "name": "Creep O-Negative",
+        "urls": []
+      }
+    ],
+    "doorsAt": "2026-12-31T20:00:00-08:00"
+  },
+  {
+    "id": "review-goodfoot-2026-12-31-773ccbf27291",
+    "title": "New Year’s Eve with Yak Attack (downstairs)",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Electronic & dance",
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2027-01-01T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$30",
+    "free": false,
+    "age": "Not published",
+    "description": "Separate downstairs NYE live electronic bill: Yak Attack blends jungle, house, drum and bass and funk. Doors 9 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Separate downstairs NYE live electronic bill: Yak Attack blends jungle, house, drum and bass and funk. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "Yak Attack",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "id": "review-goodfoot-2026-12-31-57f583d34a1b",
+    "title": "New Year’s Eve with the Soul Stew DJs (upstairs)",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2027-01-01T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Separate upstairs NYE DJ party: Aquaman, Brad Vachal and guest Soul Mechanic; funk, soul, disco and breakbeats. Doors 9 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/new-yaers-eve-with-the-soul-stew-djs-upstairs-pub-9pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/new-yaers-eve-with-the-soul-stew-djs-upstairs-pub-9pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Separate upstairs NYE DJ party: Aquaman, Brad Vachal and guest Soul Mechanic; funk, soul, disco and breakbeats. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/new-yaers-eve-with-the-soul-stew-djs-upstairs-pub-9pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "Aquaman",
+        "urls": []
+      },
+      {
+        "name": "Brad Vachal",
+        "urls": []
+      },
+      {
+        "name": "Soul Mechanic",
+        "urls": []
+      }
+    ]
+  },
+  {
+    "id": "auto-star-theater-2026-12-31-8514db2e6d08",
+    "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
+    "subtitle": "Performance",
+    "category": "Performance",
+    "tags": [
+      "Performance",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "eventFormat": "dj",
+    "classificationEvidence": "Official source identifies drag show with DJ Lyta.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T22:00:00-08:00",
     "endsAt": null,
@@ -71613,15 +72641,15 @@ window.SHOWS_EVENTS = [
     "source": "Star Theater",
     "url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Star Theater",
         "url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -71636,7 +72664,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
+    "sourcePerformers": [
+      {
+        "name": "DJ Lyta",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-realm-pdx-2027-01-01-8c1aeaae7990",
@@ -71939,16 +72974,19 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-holocene-2027-01-01-b9d458d054ee",
     "title": "Emo Nite at Holocene presented by Emo Nite LA",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
+      "Music",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Emo",
+      "Punk"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Exact venue page describes emo/pop-punk sing-along party and explicitly says not a band or DJs.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-01T21:00:00-08:00",
     "endsAt": null,
@@ -71962,15 +73000,15 @@ window.SHOWS_EVENTS = [
     "source": "Holocene",
     "url": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-08",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Holocene",
         "url": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event",
         "kind": "organizer",
-        "checkedAt": "2026-12-08",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -71985,7 +73023,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event"
   },
   {
     "id": "auto-nova-pdx-2027-01-01-12d3c7a106fd",
@@ -72041,16 +73080,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-01-987ea8535393",
     "title": "Tezeta Band",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original calendar names Tezeta Band and The Get Tight!; genres pending.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-01T21:00:00-08:00",
     "endsAt": null,
@@ -72064,15 +73102,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -72088,7 +73126,18 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
+    "sourcePerformers": [
+      {
+        "name": "Tezeta Band",
+        "urls": []
+      },
+      {
+        "name": "The Get Tight!",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-alberta-street-pub-2027-01-01-4af0d836c981",
@@ -72191,37 +73240,38 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-crystal-ballroom-2027-01-02-c556e909959f",
     "title": "2nd Annual Dry January Fest",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Americana"
+    ],
+    "eventFormat": "live",
     "startTimeKind": "listed",
-    "startsAt": "2027-01-02T11:00:00-08:00",
-    "endsAt": null,
+    "startsAt": "2027-01-02T14:00:00-08:00",
+    "endsAt": "2027-01-02T18:00:00-08:00",
     "venue": "Crystal Ballroom",
     "address": "1332 W Burnside St, Portland, OR 97209",
     "neighborhood": "West End",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Crystal Ballroom Event structured data publishes exact Pacific date/year and starting time Original Crystal Ballroom event page; verify doors versus event start, lineup, event status and artwork rights before approval",
+    "description": "Nonalcoholic beverage festival with live music: Camp Crush 2–4 PM and Matt Mitchell Music Co. 4–6 PM. Original venue lists 2–6 PM.",
     "source": "Crystal Ballroom",
     "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Crystal Ballroom",
         "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -72236,7 +73286,19 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationEvidence": "Original venue names scheduled live sets and describes Matt Mitchell Music Co. Americana.",
+    "classificationSourceUrl": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
+    "sourcePerformers": [
+      {
+        "name": "Camp Crush",
+        "urls": []
+      },
+      {
+        "name": "Matt Mitchell Music Co.",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-atlantis-lounge-2027-01-02-ed039d883e64",
@@ -72437,31 +73499,29 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-no-fun-2027-01-02-a604e3510c8d",
-    "title": "Tito Padrino • 61TO16 • TBA",
-    "subtitle": "Source-discovered music listing · format and time need review",
+    "title": "Tito Padrino • 61TO16 • First-Class Martians",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Music listing",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-02T19:00:00-08:00",
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
     "venue": "No Fun",
     "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The listed time may mean doors instead of performance; confirm with organizer. $10 at the door Cash Only, 21+, 7PM Doors/8PM Music __________________________________ Tito Padrino https://titopadrino.bandcamp.com/ https://www.titopadrino.com/ https://www.instagram.com/tito_padrino/ 61TO16 https://www.61to16.com/ https://www.instagram.com/61to16/ #block-80ff8",
+    "price": "$10 at the door",
+    "free": false,
+    "age": "21+",
+    "description": "Current original No Fun bill names Tito Padrino • 61TO16 • First-Class Martians. Doors 7 PM, music 8 PM; $10 cash at the door.",
     "source": "No Fun",
-    "url": "https://www.nofunportland.com/events/tito-padrino-61to16-tba",
+    "url": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
     "icon": "♫",
-    "sourceCheckedAt": "2026-10-18",
-    "verificationMethod": "Automated venue data; editorial date, time, live-show and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
@@ -72470,27 +73530,60 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-10-18",
         "originalCategories": []
+      },
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-10-18",
     "discovery": {
       "sourceId": "no-fun",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2027-01-02T19:00:00-08:00",
+    "classificationEvidence": "Current dated original venue lineup and music start time.",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+    "sourcePerformers": [
+      {
+        "name": "Tito Padrino",
+        "urls": [
+          "https://titopadrino.bandcamp.com/",
+          "https://www.titopadrino.com/"
+        ]
+      },
+      {
+        "name": "61TO16",
+        "urls": [
+          "https://www.61to16.com/"
+        ]
+      },
+      {
+        "name": "First-Class Martians",
+        "urls": [
+          "https://firstclassmartians.bandcamp.com/music",
+          "https://linktr.ee/firstclassmartians"
+        ]
+      }
+    ]
   },
   {
     "id": "auto-dantes-2027-01-02-e33bc93ed486",
     "title": "CHRONIC ILLNESS with When Empires Fall, Conjuring Up Monsterz, & Object Unto Earth",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Metal"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original Dante’s page identifies full metal band lineup and Chronic Illness’s instruments/official metal handle.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
@@ -72504,15 +73597,15 @@ window.SHOWS_EVENTS = [
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Dante's",
         "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
         "kind": "organizer",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -72527,7 +73620,26 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "dantes",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+    "sourcePerformers": [
+      {
+        "name": "Chronic Illness",
+        "urls": []
+      },
+      {
+        "name": "When Empires Fall",
+        "urls": []
+      },
+      {
+        "name": "Conjuring Up Monsterz",
+        "urls": []
+      },
+      {
+        "name": "Object Unto Earth",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "pdx-subvert-6b1f75a21a000ff53db909bd",
@@ -72839,16 +73951,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-high-water-2027-01-02-18beeb1320e0",
     "title": "Fixin to Die, Beast Parade, Heaper",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated venue bill names Fixin to Die, Beast Parade and Heaper, shows time 8:30 PM.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T20:30:00-08:00",
     "endsAt": null,
@@ -72862,15 +73973,15 @@ window.SHOWS_EVENTS = [
     "source": "High Water Mark",
     "url": "https://www.treetix.com/event/204958/highwatermark",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-11",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "High Water Mark",
         "url": "https://www.treetix.com/event/204958/highwatermark",
         "kind": "organizer",
-        "checkedAt": "2026-11-11",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -72881,21 +73992,37 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.treetix.com/event/204958/highwatermark",
+    "sourcePerformers": [
+      {
+        "name": "Fixin to Die",
+        "urls": []
+      },
+      {
+        "name": "Beast Parade",
+        "urls": [
+          "https://beastparade.bandcamp.com/"
+        ]
+      },
+      {
+        "name": "Heaper",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-mississippi-polaris-2027-01-02-2f5e01b7bc69",
     "title": "50 First Jokes",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Performance",
+    "category": "Performance",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Performance",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Official venue calendar confirms 50 First Jokes comedy program.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T21:00:00-08:00",
     "endsAt": null,
@@ -72909,15 +74036,15 @@ window.SHOWS_EVENTS = [
     "source": "Mississippi Studios / Polaris Hall",
     "url": "https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Studios / Polaris Hall",
         "url": "https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -72933,7 +74060,8 @@ window.SHOWS_EVENTS = [
       "sourceId": "mississippi-polaris",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "classificationSourceUrl": "https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios"
   },
   {
     "id": "auto-lolas-room-2027-01-02-78f6e25254f3",
@@ -73143,18 +74271,78 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-goodfoot-2027-01-02-907d0155d248",
+    "title": "Brett’s House Party + DJ Wicked",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Electronic & dance",
+      "Hip-hop & rap"
+    ],
+    "eventFormat": "unverified",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-02T21:00:00-08:00",
+    "endsAt": "2027-01-03T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$12 advance / $15 door",
+    "free": false,
+    "age": "Not published",
+    "description": "Live electronic house project led by Brett McConnell with Aniana, plus DJ Wicked. Doors 9 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/bretts-house-party-disco-biscuits-afterparty-with-dj-wicked-9pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/bretts-house-party-disco-biscuits-afterparty-with-dj-wicked-9pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Live electronic house project led by Brett McConnell with Aniana, plus DJ Wicked. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/bretts-house-party-disco-biscuits-afterparty-with-dj-wicked-9pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "Brett’s House Party",
+        "urls": []
+      },
+      {
+        "name": "Brett McConnell",
+        "urls": []
+      },
+      {
+        "name": "Aniana",
+        "urls": []
+      },
+      {
+        "name": "DJ Wicked",
+        "urls": []
+      }
+    ]
+  },
+  {
     "id": "auto-mission-theater-2027-01-03-289c9dfbd950",
     "title": "Mission Theater History & Art Tour",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Arts & culture",
+    "category": "Arts & DIY",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Arts & DIY",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original specific dated page describes a guided history and art tour, not a concert.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-03T13:00:00-08:00",
     "endsAt": null,
@@ -73168,15 +74356,15 @@ window.SHOWS_EVENTS = [
     "source": "Mission Theater",
     "url": "https://www.mcmenamins.com/events/280794-mission-theater-history-art-tour",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mission Theater",
         "url": "https://www.mcmenamins.com/events/280794-mission-theater-history-art-tour",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -73191,7 +74379,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/280794-mission-theater-history-art-tour"
   },
   {
     "id": "auto-atlantis-lounge-2027-01-03-05f827ccf03c",
@@ -73283,6 +74472,46 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-01-03-d78abc0048a0",
+    "title": "ShanRock’s Triviology",
+    "subtitle": "Community event",
+    "category": "Other",
+    "tags": [
+      "Other"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-03T18:00:00-08:00",
+    "endsAt": "2027-01-03T20:30:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$5 per team",
+    "free": false,
+    "age": "Not published",
+    "description": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-5/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-5/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-5/",
+    "doorsAt": "2027-01-03T17:00:00-08:00"
   },
   {
     "id": "auto-atlantis-lounge-2027-01-03-87e3a887bda3",
@@ -73482,6 +74711,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-goodfoot-2027-01-03-7939729a3c09",
+    "title": "Under the Deku Tree + Bass Pancake",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-03T20:00:00-08:00",
+    "endsAt": "2027-01-04T00:30:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$12",
+    "free": false,
+    "age": "Not published",
+    "description": "Two live bands playing jazz/funk arrangements of video game music. Doors 8 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Two live bands playing jazz/funk arrangements of video game music. Doors 8 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "Under the Deku Tree",
+        "urls": []
+      },
+      {
+        "name": "Bass Pancake",
+        "urls": []
+      }
+    ]
+  },
+  {
     "id": "auto-star-theater-2027-01-03-bf02f63cae43",
     "title": "CHURCH OF HIVE",
     "subtitle": "Gothic, industrial and darkwave dance party",
@@ -73540,16 +74821,20 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-coffin-club-2027-01-03-3e69a521541d",
     "title": "Church of Sound",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Pop",
+      "Electronic & dance",
+      "Industrial & EBM",
+      "Indie & alternative"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-03T21:00:00-08:00",
     "endsAt": null,
@@ -73563,15 +74848,15 @@ window.SHOWS_EVENTS = [
     "source": "The Coffin Club",
     "url": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
         "url": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -73588,22 +74873,35 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/church-of-sound-2027-01-03-the-coffin-portland-552dfe",
+    "sourcePerformers": [
+      {
+        "name": "Art Of Hot",
+        "urls": []
+      },
+      {
+        "name": "Poncho",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-alberta-street-pub-2027-01-03-e4c24d519ed0",
     "title": "SUNDAY SESSIONS FEATURING CHARLIE BROWN III",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Music",
       "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Format needs confirmation"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "R&B & soul",
+      "Funk & disco"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Dated original Sunday Sessions description explicitly lists soul, funk and R&B acts and Charlie Brown III.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-03T21:00:00-08:00",
     "endsAt": null,
@@ -73617,15 +74915,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2027/1/3/sunday-sessions-featuring-charlie-brown-iii",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2027/1/3/sunday-sessions-featuring-charlie-brown-iii",
         "kind": "organizer",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -73640,21 +74938,27 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2027/1/3/sunday-sessions-featuring-charlie-brown-iii",
+    "sourcePerformers": [
+      {
+        "name": "Charlie Brown III",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-alberta-street-pub-2027-01-04-c8fcdc9ff559",
     "title": "Monday Night Football Hosted by Hazel Dell Hottie",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Community event",
+    "category": "Other",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Other",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Official dated listing is hosted Monday Night Football viewing on the heated patio; no music stated.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-04T17:00:00-08:00",
     "endsAt": null,
@@ -73668,15 +74972,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph-edj56",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph-edj56",
         "kind": "organizer",
-        "checkedAt": "2026-12-09",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -73691,7 +74995,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph-edj56"
   },
   {
     "id": "auto-showdown-2027-01-04-8cfca436615f",
@@ -73743,6 +75048,45 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-01-04-4bda6fa10c32",
+    "title": "Laugh Basement Stand-up Comedy Showcase",
+    "subtitle": "Performance",
+    "category": "Performance",
+    "tags": [
+      "Performance"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-04T19:00:00-08:00",
+    "endsAt": "2027-01-04T22:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Stand-up comedy showcase hosted by Hewitt Pagenstecher. Doors 7 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-12/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-12/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Stand-up comedy showcase hosted by Hewitt Pagenstecher. Doors 7 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-12/"
   },
   {
     "id": "auto-high-water-2027-01-04-153f0732e652",
@@ -73997,14 +75341,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-crystal-ballroom-2027-01-05-21d462426e80",
     "title": "Ninajirachi",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Music",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
     "eventFormat": "unverified",
     "startTimeKind": "listed",
     "startsAt": "2027-01-05T20:00:00-08:00",
@@ -74019,15 +75365,15 @@ window.SHOWS_EVENTS = [
     "source": "Crystal Ballroom",
     "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Crystal Ballroom",
         "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -74042,7 +75388,19 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationEvidence": "Original dated Crystal Ballroom listing describes Ninajirachi’s electronic music and iKeda support.",
+    "classificationSourceUrl": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
+    "sourcePerformers": [
+      {
+        "name": "Ninajirachi",
+        "urls": []
+      },
+      {
+        "name": "iKeda",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-high-water-2027-01-05-b5af73007ca2",
@@ -74506,16 +75864,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mission-theater-2027-01-07-b4fed93e832a",
     "title": "Mission Theater History & Art Tour",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Arts & culture",
+    "category": "Arts & DIY",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Arts & DIY",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Original specific dated page describes a guided history and art tour, not a concert.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-07T13:00:00-08:00",
     "endsAt": null,
@@ -74529,15 +75886,15 @@ window.SHOWS_EVENTS = [
     "source": "Mission Theater",
     "url": "https://www.mcmenamins.com/events/280618-mission-theater-history-art-tour",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mission Theater",
         "url": "https://www.mcmenamins.com/events/280618-mission-theater-history-art-tour",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -74552,7 +75909,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/280618-mission-theater-history-art-tour"
   },
   {
     "id": "auto-jack-london-revue-2027-01-07-a16f7f75a33e",
@@ -74813,16 +76171,21 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-holocene-2027-01-07-0b2e90e25736",
     "title": "Tenants // New Body Electric // Good Time Cowboy",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "musicStyles": [
+      "Funk & disco",
+      "Rock",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Official event bio names Tenants alt-disco, art rock, electro-funk and New Body Electric electro-pop, indie pop, funk and psych rock.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-07T20:00:00-08:00",
     "endsAt": null,
@@ -74836,15 +76199,15 @@ window.SHOWS_EVENTS = [
     "source": "Holocene",
     "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-04",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Holocene",
         "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -74859,7 +76222,34 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "sourcePerformers": [
+      {
+        "name": "Tenants",
+        "urls": []
+      },
+      {
+        "name": "New Body Electric",
+        "urls": []
+      },
+      {
+        "name": "Good Time Cowboy",
+        "urls": []
+      },
+      {
+        "name": "Ryan Logan",
+        "urls": []
+      },
+      {
+        "name": "Michi Maestre",
+        "urls": []
+      },
+      {
+        "name": "Nate Martin",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-alberta-street-pub-2027-01-07-0f35270bf773",
@@ -74919,16 +76309,18 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-coffin-club-2027-01-07-99a8100a453e",
     "title": "SHADOWPLAY",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Goth & darkwave",
+      "Industrial & EBM"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-07T22:00:00-08:00",
     "endsAt": null,
@@ -74942,15 +76334,15 @@ window.SHOWS_EVENTS = [
     "source": "The Coffin Club",
     "url": "https://tickets.venuepilot.com/e/shadowplay-2027-01-07-the-coffin-portland-8c1ae5",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-15",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
         "url": "https://tickets.venuepilot.com/e/shadowplay-2027-01-07-the-coffin-portland-8c1ae5",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -74967,7 +76359,14 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/shadowplay-2027-01-07-the-coffin-portland-8c1ae5",
+    "sourcePerformers": [
+      {
+        "name": "DJ Crankenstein",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-kenton-club-2027-01-08-04afddadf63d",
@@ -75209,16 +76608,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-dantes-2027-01-08-f7fca6845ce9",
     "title": "WINTERFEST 2027 - DAY 1",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Metal"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue identifies six-band lineup and explicitly describes Dead Nexus technical death/thrash metal.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-08T18:30:00-08:00",
     "endsAt": null,
@@ -75232,15 +76632,15 @@ window.SHOWS_EVENTS = [
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Dante's",
         "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
         "kind": "organizer",
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -75255,7 +76655,34 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "dantes",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
+    "sourcePerformers": [
+      {
+        "name": "Before The Fallen",
+        "urls": []
+      },
+      {
+        "name": "Drawn By Knives",
+        "urls": []
+      },
+      {
+        "name": "Pretty Suspect",
+        "urls": []
+      },
+      {
+        "name": "Set in Stone",
+        "urls": []
+      },
+      {
+        "name": "Dead Nexus",
+        "urls": []
+      },
+      {
+        "name": "Nerve Damage",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-the-off-beat-2027-01-08-01d30431bb05",
@@ -75311,16 +76738,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-crystal-ballroom-2027-01-08-5bf206eae5e4",
     "title": "Battle of the McMenamins Bands",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Music",
+      "Time needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue lists six performing bands in order.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-08T19:00:00-08:00",
     "endsAt": null,
@@ -75334,15 +76760,15 @@ window.SHOWS_EVENTS = [
     "source": "Crystal Ballroom",
     "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Crystal Ballroom",
         "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
         "kind": "organizer",
-        "checkedAt": "2026-11-18",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -75357,7 +76783,34 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
+    "sourcePerformers": [
+      {
+        "name": "Flying Nimbus",
+        "urls": []
+      },
+      {
+        "name": "Corliss",
+        "urls": []
+      },
+      {
+        "name": "Rackashack",
+        "urls": []
+      },
+      {
+        "name": "Serpents of Heresy",
+        "urls": []
+      },
+      {
+        "name": "Cherry Dragon",
+        "urls": []
+      },
+      {
+        "name": "Wired to Burn",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "pdx-subvert-6b1dd30f95e25a5af83b2c2a",
@@ -75420,15 +76873,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-alberta-rose-theatre-2027-01-08-462fb9b8807f",
     "title": "Asher Fulero & Friends featuring Curtis Salgado",
-    "subtitle": "Original venue listing · showtime verified",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Format needs confirmation"
+      "Music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Venue description confirms Asher Fulero & Friends with Curtis Salgado and Ben Rice opening songs and stories.",
     "startTimeKind": "show",
     "startsAt": "2027-01-08T20:00:00-08:00",
     "endsAt": null,
@@ -75442,15 +76896,15 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Rose Theatre",
     "url": "https://albertarosetheatre.com/event/asher-fulero-friends-featuring-curtis-salgado/alberta-rose-theatre/portland-oregon/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-17",
-    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Rose Theatre",
         "url": "https://albertarosetheatre.com/event/asher-fulero-friends-featuring-curtis-salgado/alberta-rose-theatre/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-11-17",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -75464,20 +76918,41 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "alberta-rose-theatre"
-    }
+    },
+    "classificationSourceUrl": "https://albertarosetheatre.com/event/asher-fulero-friends-featuring-curtis-salgado/alberta-rose-theatre/portland-oregon/",
+    "sourcePerformers": [
+      {
+        "name": "Asher Fulero & Friends",
+        "urls": []
+      },
+      {
+        "name": "Asher Fulero",
+        "urls": []
+      },
+      {
+        "name": "Curtis Salgado",
+        "urls": []
+      },
+      {
+        "name": "Ben Rice",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-jack-london-revue-2027-01-08-3ee497fb98b7",
     "title": "HENRY IVIE-GARDNER",
-    "subtitle": "Original venue listing · showtime verified",
-    "category": "Unclassified",
+    "subtitle": "Music",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Format needs confirmation"
+      "Music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Jazz",
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue identifies solo composer/guitarist and trio; folk, jazz and ambient influences.",
     "startTimeKind": "show",
     "startsAt": "2027-01-08T20:00:00-08:00",
     "endsAt": null,
@@ -75491,15 +76966,15 @@ window.SHOWS_EVENTS = [
     "source": "Jack London Revue",
     "url": "https://www.jacklondonrevue.com/tm-event/henry-ivie-gardner/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-12",
-    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Jack London Revue",
         "url": "https://www.jacklondonrevue.com/tm-event/henry-ivie-gardner/",
         "kind": "organizer",
-        "checkedAt": "2026-12-12",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -75513,7 +76988,18 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
-    }
+    },
+    "classificationSourceUrl": "https://www.jacklondonrevue.com/tm-event/henry-ivie-gardner/",
+    "sourcePerformers": [
+      {
+        "name": "Henry Ivie-Gardner Trio",
+        "urls": []
+      },
+      {
+        "name": "Henry Ivie-Gardner",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-showdown-2027-01-08-da243b1f84b5",
@@ -75565,6 +77051,66 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-no-fun-2027-01-08-26d73b8f6e34",
+    "title": "Brazen Bull • The Fine Print • Pothole Hotline",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-08T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10 at the door",
+    "free": false,
+    "age": "21+",
+    "description": "Current original dated bill. Doors 7 PM; music 8 PM; cash only.",
+    "source": "Portland Show-Guide (PC-PDX)",
+    "url": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sources": [
+      {
+        "name": "Portland Show-Guide (PC-PDX)",
+        "url": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Current original dated bill. Doors 7 PM; music 8 PM; cash only.",
+    "classificationSourceUrl": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
+    "sourcePerformers": [
+      {
+        "name": "Brazen Bull",
+        "urls": [
+          "https://www.instagram.com/brazenbullpdx/"
+        ]
+      },
+      {
+        "name": "The Fine Print",
+        "urls": [
+          "https://www.thefineprintpdx.com/"
+        ]
+      },
+      {
+        "name": "Pothole Hotline",
+        "urls": [
+          "https://pothole-hotline.bandcamp.com/"
+        ]
+      }
+    ],
+    "doorsAt": "2027-01-08T19:00:00-08:00"
   },
   {
     "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
@@ -75690,16 +77236,18 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-holocene-2027-01-08-438a13e05a0b",
     "title": "Party Girl: A Night of Party Girl Anthems",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
+      "Music",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Official event description specifies remixes and club hits.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-08T21:00:00-08:00",
     "endsAt": null,
@@ -75713,15 +77261,15 @@ window.SHOWS_EVENTS = [
     "source": "Holocene",
     "url": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Holocene",
         "url": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
@@ -75736,7 +77284,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "holocene",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems"
   },
   {
     "id": "auto-realm-pdx-2027-01-09-eec6c92b2603",
