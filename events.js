@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-22",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2432,
-  "addedOccurrences": 21,
-  "batchId": "review-2026-12-22-lookahead-coverage",
+  "totalOccurrences": 2438,
+  "addedOccurrences": 6,
+  "batchId": "auto-discovery-2026-12-22-164",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -384,11 +384,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "review-2026-12-21-holiday-coverage",
       "addedOccurrences": 17
+    },
+    {
+      "batchId": "review-2026-12-22-lookahead-coverage",
+      "addedOccurrences": 21
     }
   ],
-  "newLiveBills": 20,
-  "newDjNights": 1,
-  "musicOccurrences": 897
+  "newLiveBills": 0,
+  "newDjNights": 0,
+  "musicOccurrences": 900
 };
 window.SHOWS_EVENTS = [
   {
@@ -68783,7 +68787,14 @@ window.SHOWS_EVENTS = [
         "urls": []
       }
     ],
-    "doorsAt": "2026-12-27T19:30:00-08:00"
+    "doorsAt": "2026-12-27T19:30:00-08:00",
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/66/98/23_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-showdown-2026-12-27-39440a0612a6",
@@ -73998,7 +74009,14 @@ window.SHOWS_EVENTS = [
         "name": "Heaper",
         "urls": []
       }
-    ]
+    ],
+    "artwork": {
+      "url": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-02-204958-1000019128.jpg",
+      "sourceUrl": "https://www.treetix.com/event/204958/highwatermark",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-mississippi-polaris-2027-01-02-2f5e01b7bc69",
@@ -88646,6 +88664,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-high-water-2027-01-29-e87668720ee3",
+    "title": "X Suns, Yelm, Goldwing, Mend",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-29T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204979/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204979/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-29-204979-yelm.png",
+    "sourceEventId": 204979,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-22",
+    "discovery": {
+      "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-01-29-f04656f99fb6",
     "title": "NB Ridaz",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88737,6 +88802,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-17",
     "discovery": {
       "sourceId": "kenton-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-45-east-2027-01-30-e9c3748fadd1",
+    "title": "OPEN HOUSE: JAMIE MEUSHAW BDAY BASH",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-30T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "45 East",
+    "address": "315 SE 3rd Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Red Cube Presents confirms the full date and 45 East venue. Event show/doors start clock is NOT published on this card; no clock was inferred. Original Red Cube Presents 45 East show; music style, doors, show start, admission, cancellation and flyer permission need editorial review.",
+    "source": "45 East",
+    "url": "https://tixr.com/groups/45east/freejamiemeushaw0130",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "45 East",
+        "url": "https://tixr.com/groups/45east/freejamiemeushaw0130",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://www.redcubepresents.com/wp-content/uploads/2026/12/45-JAMIE-MEUSHAW-640X359.png",
+      "sourceUrl": "https://www.redcubepresents.com/events/",
+      "origin": "organizer-published-promo-art",
+      "credit": "Red Cube Presents original event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-22",
+    "discovery": {
+      "sourceId": "45-east",
       "method": "primary-source-collection"
     }
   },
@@ -97077,6 +97193,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-dantes-2027-02-19-4d2dcd39035f",
+    "title": "Drift Away with Tested , Spirits , True Fear",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-19T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/drift-away-with-tested-spirits-true-fear/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/drift-away-with-tested-spirits-true-fear/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/11/03_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/drift-away-with-tested-spirits-true-fear/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "sourceBilling": {
+      "headliner": "Drift Away",
+      "support": "with Tested , Spirits , True Fear"
+    },
+    "addedIn": "auto-discovery-2026-12-22",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-doug-fir-2027-02-19-efba97e10acf",
     "title": "Horse Feathers",
     "subtitle": "Source-discovered venue event · details need review",
@@ -97700,6 +97871,58 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-06",
     "discovery": {
       "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-revolution-hall-2027-02-20-5ddb0bd21140",
+    "title": "CHARLIE BERENS: THE LOST AND FOUND TOUR",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-20T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/83277371/charlie-berensthe-lost-and-found-tour-portland-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/83277371/charlie-berensthe-lost-and-found-tour-portland-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/9d0d2910f253d2a58ac3c5e956ce5bda.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-22",
+    "discovery": {
+      "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
   },
@@ -106829,6 +107052,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2027-03-13-4e1a14af10e9",
+    "title": "YOI TOKI: Future Funk & Vaporwave Dance Party",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-13T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-03-13-yoi-toki-future-funk-vaporwave-dance-party",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-03-13-yoi-toki-future-funk-vaporwave-dance-party",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/1bbdaccced9f2c0e061806e2a87062c6.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-03-13-yoi-toki-future-funk-vaporwave-dance-party",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-22",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-03-14-abc285d8be04",
     "title": "NERVOSA with Castrator & Anger Within",
     "subtitle": "Source-discovered venue event · details need review",
@@ -115665,6 +115942,68 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-01",
     "discovery": {
       "sourceId": "mississippi-polaris",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-no-fun-2027-04-17-9e7fff8ebc77",
+    "title": "Rackashack • TBA • TBA",
+    "subtitle": "Rackashack",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "sourcePerformers": [
+      {
+        "name": "Rackashack",
+        "urls": [
+          "https://rackashack.bandcamp.com/"
+        ]
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-17T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-04-17T19:00:00-07:00",
+    "venue": "No Fun",
+    "address": "1709 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$10 at the door Cash Only",
+    "free": null,
+    "age": "21+",
+    "sourceBilling": "Rackashack",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original event explicitly labels music/show time $10 at the door Cash Only, 21+, 7PM Doors/8PM Music __________________________________ Rackashack https://rackashack.bandcamp.com/ https://linktr.ee/rackashack https://www.instagram.com/rackashackmusic/ #block-be8e646f93f0bf794161 { --stroke-style: none;--stroke-thickness: 2px; -",
+    "source": "No Fun",
+    "url": "https://www.nofunportland.com/events/rackashack-tba-tba",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-22",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "No Fun",
+        "url": "https://www.nofunportland.com/events/rackashack-tba-tba",
+        "kind": "organizer",
+        "checkedAt": "2026-12-22",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://static1.squarespace.com/static/65973d9d92af572923b87cfc/659742a51cb0463477baafcc/6b08e1bd2b3ce74d314aaa03/1795744252902/",
+      "sourceUrl": "https://www.nofunportland.com/events?format=json-pretty",
+      "origin": "official-event-page",
+      "credit": "Venue event listing",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-22",
+    "discovery": {
+      "sourceId": "no-fun",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     }
