@@ -339,3 +339,7 @@ for(const [id,styles] of Object.entries(completedCoreBills)){
  }
 }
 console.log("PASS — verified core metal bills and supporting artist coverage");
+
+assert.equal(classifyEvent({title:"Noah Powell & The Fantastic Happy Hour Band",sourceId:"starday-tavern"}).category,"Music");
+assert.equal(classifyEvent({title:"Happy Hour",sourceId:"starday-tavern"}).category,"Other");
+assert.equal(classifyEvent({title:"Trivia with the Happy Hour Band",sourceId:"starday-tavern"}).category,"Other");
