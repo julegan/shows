@@ -2,6 +2,24 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-the-six-2027-01-08-0cfc3a78f2d4": {
+    "title": "ASILO: Portland Goth Club",
+    "venue": "The Six (Midnight PDX Bar)",
+    "date": "2027-01-08",
+    "eventUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+    "styles": [
+      "Goth & darkwave",
+      "Industrial & EBM",
+      "Post-punk"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+    "basis": "Exact January 8 venue page lists darkwave, goth, industrial, EBM, post-punk and deathrock, DJ Final Girl with resident DJs Lissex and Dead Steady. Original dated card identifies this event image.",
+    "checkedAt": "2026-12-21"
+  },
   "auto-turn-turn-turn-2026-12-21-e98141c7f8c3": {
     "title": "The Windshields (Wipers) w/ Karaoke After",
     "venue": "Turn! Turn! Turn!",

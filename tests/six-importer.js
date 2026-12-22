@@ -4,6 +4,11 @@ const src=require("../discovery/sources.json").sources.find(s=>s.id==="the-six")
 const card=(title,slug,date="2027-01-15",clock="8:30 PM")=>'<article class="eventlist-event eventlist-event--upcoming"><h1 class="eventlist-title"><a href="/the-sx/'+slug+'">'+title+'</a></h1><time class="event-date" datetime="'+date+'">'+date+'</time><time class="event-time-localized-start" datetime="'+date+'">'+clock+'</time></article>';
 const roster='<title>The Six - The Midnight Society</title>'+card("Gunk w/ Robots and Viral Tyrant","gunk")+card("Dark Karaoke","karaoke","2027-01-19","8:00 PM");
 const [row,k]=m.parseRoster(roster);
+const withArt=roster.replace("</article>",'<img alt="Gunk w/ Robots and Viral Tyrant" data-image="https://images.squarespace-cdn.com/content/v1/611ddf21a599ba5f28de5e88/1796602593616-FLS4OMJ5BAVPTYD9P4U0/gunkkk.jpg"></article>');
+assert.equal(m.parseRoster(withArt)[0].artwork.sourceUrl,row.url);
+assert.equal(m.parseRoster(withArt)[0].artwork.usageApproved,null);
+assert(!m.parseRoster(withArt.replace("611ddf21a599ba5f28de5e88","unrelated-site"))[0].artwork);
+assert(!m.parseRoster(withArt.replace('alt="Gunk w/ Robots and Viral Tyrant"','alt="Other event"'))[0].artwork);
 const detail=(r,body,stamp="2027-01-15T20:30:00-0800",location="3341 Southeast Belmont Street\nPortland, OR, 97214\nUnited States")=>'<script type="application/ld+json">'+JSON.stringify({"@type":"Event",name:r.title+" - The Midnight Society",startDate:stamp,location:{name:"The Midnight Society ",address:location}})+'</script><article><h1 class="eventitem-title">'+r.title+'</h1><div class="eventitem-column-content">'+body+'</div></article>';
 const band=detail(row,"A night of sludge metal. DOORS 8:30 Music 9");
 const a=m.parseDetail(band,row);

@@ -65591,6 +65591,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-six",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/611ddf21a599ba5f28de5e88/1797880913407-B1D0T524SCWLG0PRX092/kate_bush.jpg",
+      "sourceUrl": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-1",
+      "origin": "official-venue-calendar",
+      "credit": "The Midnight Society official dated event card",
+      "usageApproved": null
     }
   },
   {
@@ -75611,6 +75618,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "the-six",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/611ddf21a599ba5f28de5e88/1797365546509-JGQ1UAW8OEY8NAIUNBR3/arkham_website.jpg",
+      "sourceUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+      "origin": "official-venue-calendar",
+      "credit": "The Midnight Society official dated event card",
+      "usageApproved": null
     }
   },
   {
@@ -79633,6 +79647,13 @@ window.SHOWS_EVENTS = [
       "sourceId": "the-six",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/611ddf21a599ba5f28de5e88/1796602593616-FLS4OMJ5BAVPTYD9P4U0/gunkkk.jpg",
+      "sourceUrl": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
+      "origin": "official-venue-calendar",
+      "credit": "The Midnight Society official dated event card",
+      "usageApproved": null
     }
   },
   {
@@ -80701,6 +80722,13 @@ window.SHOWS_EVENTS = [
       "sourceId": "the-six",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    },
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/611ddf21a599ba5f28de5e88/1797367023354-IE1QGLSET5VQWVJG0P2O/Jan+16+-+The+Six+PDX+-+1x1%28Web%29.jpg",
+      "sourceUrl": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+      "origin": "official-venue-calendar",
+      "credit": "The Midnight Society official dated event card",
+      "usageApproved": null
     }
   },
   {

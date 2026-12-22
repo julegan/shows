@@ -14,6 +14,17 @@ function dateAt(stamp){return new Intl.DateTimeFormat("en-CA",{timeZone:"America
 function timeAt(stamp){return new Intl.DateTimeFormat("en-GB",{timeZone:"America/Los_Angeles",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date(stamp));}
 const validStamp=s=>typeof s==="string"&&/^20\d\d-\d\d-\d\dT\d\d:\d\d:\d\d(?:-0[78]:?00)$/.test(s)&&Number.isFinite(Date.parse(s));
 const wall=(date,t)=>wallToPacific(+date.slice(0,4),+date.slice(5,7),+date.slice(8,10),t);
+// Link only the event card’s original, site-owned image. Never mirror or infer an image.
+function cardArtwork(body,title,url){
+ for(const m of body.matchAll(/<img\b[^>]*>/gi)){
+  const tag=m[0],alt=tag.match(/\balt="([^"]*)"/i)?.[1],raw=tag.match(/\bdata-image="([^"]+)"/i)?.[1];
+  if(norm(alt)!==norm(title)||!raw)continue;
+  try{const u=new URL(raw);if(u.origin==="https://images.squarespace-cdn.com"&&!u.username&&!u.password&&!u.search&&!u.hash&&
+    /^\/content\/v1\/611ddf21a599ba5f28de5e88\/[a-z0-9-]+\/[^/]+\.(?:jpe?g|png|webp)$/i.test(u.pathname))
+    return {url:u.href,sourceUrl:url,origin:"official-venue-calendar",credit:"The Midnight Society official dated event card",usageApproved:null};}catch{}
+ }
+ return null;
+}
 function parseRoster(html){
  if(typeof html!=="string"||html.length>3000000||!/<title>[^<]*The Midnight Society/i.test(html))throw Error("Six original calendar identity/schema failed");
  const cards=[...html.matchAll(/<article\b[^>]*class="[^"]*\beventlist-event--upcoming\b[^"]*"[^>]*>([\s\S]*?)<\/article>/gi)];
@@ -27,7 +38,8 @@ function parseRoster(html){
   if(!url||!title||!date||!localClock)throw Error("Six upcoming card missing event identity/date/clock");
   const key=url+"|"+date;
   if(rows.has(key)&&(rows.get(key).title!==title||rows.get(key).localClock!==localClock))throw Error("Six repeated roster card disagrees");
-  rows.set(key,{url,title,date,localClock});
+  const artwork=cardArtwork(body,title,url);
+  rows.set(key,{url,title,date,localClock,...(artwork?{artwork}:{})});
  }
  return [...rows.values()];
 }
@@ -64,7 +76,7 @@ function parseDetail(html,row){
  const categories=karaoke?["Karaoke"]:show||dj?["Music",...musicStylesFromSource({title:row.title,tags:[body.slice(0,1200)]})]:[];
  return {title:row.title,fullUrl:row.url,venue,address:ADDRESS,neighborhood:"Sunnyside",startDate:show||e.startDate,
   ...(show?{doorsDate:e.startDate,verifiedOriginalShowTime:true}:{}),sourceFormat:show?"live":dj&&!karaoke?"dj":null,categories,sourceMusicStyles:categories.filter(s=>s!=="Music"&&s!=="Karaoke"),
-  description:body.slice(0,1200),timeEvidence:show?"The original dated event explicitly distinguishes doors and music start.":"The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed."};
+  ...(row.artwork?{artwork:row.artwork}:{}),description:body.slice(0,1200),timeEvidence:show?"The original dated event explicitly distinguishes doors and music start.":"The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed."};
 }
 async function fetchEvents(src,request=fetch){
  if(src.id!=="the-six"||src.adapter!=="six-original-html"||src.url!==CALENDAR||src.baseUrl!==BASE)throw Error("Unapproved Six source");
