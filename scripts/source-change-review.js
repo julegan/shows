@@ -118,7 +118,7 @@ function detectPublishedChanges(approved,observations,{today=nowDate()}={}){
   }
   // Metadata improvement is advisory, scoped to uniquely matched exact
   // original venue event URLs; no absence implies removal of an artist.
-  if(!change&&found.event&&["no-fun","mississippi-polaris"].includes(sourceId)&&oldDate===newDate&&oldVenue===newVenue){
+  if(!change&&found.event&&["no-fun","mississippi-polaris","the-off-beat"].includes(sourceId)&&oldDate===newDate&&oldVenue===newVenue){
    const detail=[];
    if(entry.discovery?.verifiedOriginalShowTime&&previous.startTimeKind!=="show")detail.push("explicit performance time now available");
    if(entry.doorsAt&&entry.doorsAt!==previous.doorsAt)detail.push("doors "+(previous.doorsAt?.slice(11,16)||"unconfirmed")+" → "+entry.doorsAt.slice(11,16));

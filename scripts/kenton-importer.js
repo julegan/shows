@@ -50,7 +50,8 @@ function parseKenton(html,{now=new Date()}={}){
  const start=lines.findIndex(s=>/^all shows \$10 cover unless noted$/i.test(s));
  if(start<0||!lines.some(s=>/Kenton Club/i.test(s)))throw Error("Official Kenton show-roster heading missing");
  const rows=[],holds=[];
- let active=null;
+ let active=null,undated=null;
+ const finishUndated=()=>{if(!undated)return;holds.push({hold:"Standalone undated holiday bill; verify dated organizer evidence before intake",title:undated.join(" ").slice(0,250),url:SOURCE_URL,venue:"Kenton Club"});undated=null;};
  const finish=()=>{
   if(!active)return;
   const title=active.title.filter(x=>!/^\s*$/.test(x)&&!/^\d{1,2}-\d{1,2}$/.test(x)).join(" ").replace(/\s+/g," ").trim();
@@ -74,16 +75,21 @@ function parseKenton(html,{now=new Date()}={}){
   if(/(?:wfkcbooking\s*@|2025 N Kilpatrick|^Copyright\b|^Current Hours$)/i.test(line))break;
   const match=line.match(HEADING);
   if(match){
+   finishUndated();
    finish();
    const date=resolvedDay(match[1],match[2],match[3],now);
    active=date?{date,title:[]}:null;
    continue;
   }
+  // The venue sometimes prints a separate holiday bill after a No Show
+  // notice without a dated heading. Preserve it as an undated research hold.
+  if(/^new year[’']?s eve\b/i.test(line)&&active?.title.length===1&&/^no show$/i.test(active.title[0])){finish();undated=[line];continue;}
+  if(undated){if(undated.length<8)undated.push(line);continue;}
   // Malformed date-like headings and missing day numbers must never be swallowed into a previous bill.
   if(/^(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\s+[A-Z][a-z]+(?:\s|$)/.test(line)){finish();active=null;continue;}
   if(active&&active.title.length<8)active.title.push(line);
  }
- finish();
+ finish();finishUndated();
  if(rows.length>45)throw Error("Kenton public show roster exceeds 45 entries; review parser bounds");
  return [...rows,...holds];
 }

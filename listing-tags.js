@@ -2,6 +2,633 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-atlantis-lounge-2026-12-27-9866f3f6528f": {
+    "title": "zephyr + friends",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2026-12-27",
+    "eventUrl": "https://mississippipizza.com/event/zephyr-friends/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/zephyr-friends/",
+    "basis": "Original dated Atlantis listing explicitly announces live local artists taking the stage; genre unconfirmed.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-dantes-2026-12-27-0db7e10bdf41": {
+    "title": "SINFERNO CABARET",
+    "venue": "Dante's",
+    "date": "2026-12-27",
+    "eventUrl": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
+    "styles": [],
+    "types": [
+      "Cabaret",
+      "Drag & burlesque",
+      "DJ sets"
+    ],
+    "url": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
+    "basis": "Original dated Dante’s program explicitly lists burlesque, fire dancing and DJs; DJ repertoire unknown.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-the-off-beat-2026-12-29-14a5e906769f": {
+    "title": "12/29 Melt The Sound, Melt The System",
+    "venue": "The Off Beat",
+    "date": "2026-12-29",
+    "eventUrl": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets",
+      "Benefits"
+    ],
+    "url": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
+    "basis": "Original Friends of Noise dated fundraiser describes jungle, footwork, UKG and dubstep with xBulletNymphx and PLMS.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-alberta-street-pub-2026-12-30-742db7422db3": {
+    "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-30",
+    "eventUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
+    "styles": [],
+    "types": [
+      "Live music",
+      "DJ sets"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
+    "basis": "Original dated venue social program explicitly describes DJs and musicians; named guest repertoire not independently verified.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-dantes-2026-12-31-acc28d246b17": {
+    "title": "JERRY JOSEPH",
+    "venue": "Dante's",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.danteslive.com/tm-event/jerry-joseph/",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
+    "basis": "Exact original Dante’s bill and official Showdown four-night run description establish Jerry Joseph & The Jackmormons rock performances.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-crystal-ballroom-2026-12-31-7b14a6bb573a": {
+    "title": "2000s New Year’s Eve Y2K Ball",
+    "venue": "Crystal Ballroom",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
+    "styles": [],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
+    "basis": "Crystal Ballroom exact original listing describes two dance floors with 2000s and 2010s music videos; no uniform genre asserted.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-mississippi-polaris-2026-12-31-bcf1616412f4": {
+    "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
+    "venue": "Polaris Hall",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
+    "styles": [
+      "Electronic & dance",
+      "Global & traditional",
+      "Reggae & ska"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://anjaliandthekid.com/",
+    "basis": "Headlining DJs’ own Dec 31 Polaris announcement names bhangra, cumbia, reggae/dancehall, global bass, and guest performers. Doors 8pm, headliner 9pm; venue lists the program starting 8pm.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-star-theater-2026-12-31-8514db2e6d08": {
+    "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
+    "venue": "Star Theater",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
+    "styles": [],
+    "types": [
+      "Drag & burlesque",
+      "DJ sets"
+    ],
+    "url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
+    "basis": "Original dated Star Theater cast includes drag performers and DJ Lyta; genre not confirmed.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-atlantis-lounge-2027-01-01-79860c91a8a5": {
+    "title": "Mr. Hoo",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-01",
+    "eventUrl": "https://mississippipizza.com/event/mr-hoo-3/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/mr-hoo-3/",
+    "basis": "Original dated Atlantis page identifies the performing local musician; genres unknown.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-showdown-2027-01-01-78c1e0f04bee": {
+    "title": "JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith",
+    "venue": "The Showdown",
+    "date": "2027-01-01",
+    "eventUrl": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
+    "basis": "Original Showdown dated bill explicitly describes the four-night rock and roll run and support.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-atlantis-lounge-2027-01-02-ed039d883e64": {
+    "title": "Make Music With Matt",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-02",
+    "eventUrl": "https://mississippipizza.com/event/make-music-with-matt-2/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/make-music-with-matt-2/",
+    "basis": "Original dated Atlantis listing explicitly identifies family music performer Tallulah’s Daddy.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-star-theater-2027-01-02-b28ee40ab6dc": {
+    "title": "Jerry Joseph",
+    "venue": "Star Theater",
+    "date": "2027-01-02",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/jerry-joseph/",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
+    "basis": "Original Star Theater dated performance and original Showdown run description identify rock and roll.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-no-fun-2027-01-02-a604e3510c8d": {
+    "title": "Tito Padrino • 61TO16 • First-Class Martians",
+    "venue": "No Fun",
+    "date": "2027-01-02",
+    "eventUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.titopadrino.com/videos-1-3",
+    "basis": "No Fun original dated lineup links Tito Padrino’s own site, which describes garage rock; other acts not classified.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-holocene-2027-01-03-7a64550f36b5": {
+    "title": "The Hugs // Brites // Tradie – 21+",
+    "venue": "Holocene",
+    "date": "2027-01-03",
+    "eventUrl": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
+    "styles": [
+      "Indie & alternative",
+      "Pop"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
+    "basis": "Official Holocene dated bill explicitly describes the Hugs alternative pop and Britpop influences.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-atlantis-lounge-2027-01-05-3ae8fa4e9603": {
+    "title": "Atlantis Open Mic",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-05",
+    "eventUrl": "https://mississippipizza.com/event/atlantis-open-mic-11/",
+    "styles": [
+      "Singer-songwriter"
+    ],
+    "types": [
+      "Open mics",
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/atlantis-open-mic-11/",
+    "basis": "Dated Atlantis listing explicitly describes an original-song songwriter and musician open mic.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-showdown-2027-01-05-af709ece1f73": {
+    "title": "Two-Step Tuesday with Patsy's Decline and Two Step Lessons with Robbie",
+    "venue": "The Showdown",
+    "date": "2027-01-05",
+    "eventUrl": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-patsys-decline-and-two-step-lessons-with-robbie/",
+    "styles": [
+      "Country"
+    ],
+    "types": [
+      "Classes & workshops",
+      "Live music",
+      "Dance parties"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-patsys-decline-and-two-step-lessons-with-robbie/",
+    "basis": "Original dated Showdown performance describes Patsy’s Decline western swing and an earlier dance lesson.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-alberta-street-pub-2027-01-06-74e863096f86": {
+    "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring DJ Luv One",
+    "venue": "Alberta Street Pub",
+    "date": "2027-01-06",
+    "eventUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc",
+    "styles": [],
+    "types": [
+      "DJ sets",
+      "Live music"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc",
+    "basis": "Original dated patio social advertises DJ Luv One and a rotating cast of musicians and DJs; genre unconfirmed.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-atlantis-lounge-2027-01-06-f9498bc3bfa9": {
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-06",
+    "eventUrl": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-4/",
+    "styles": [],
+    "types": [
+      "Trivia & games"
+    ],
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-4/",
+    "basis": "Original dated Atlantis page explicitly describes a pub quiz.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-showdown-2027-01-07-b882aa74b7bf": {
+    "title": "Line Dancing Lessons with Kat",
+    "venue": "The Showdown",
+    "date": "2027-01-07",
+    "eventUrl": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-17/",
+    "styles": [],
+    "types": [
+      "Classes & workshops",
+      "Dance parties"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-17/",
+    "basis": "Original dated Showdown listing states a beginner line-dancing lesson followed by social dance.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-atlantis-lounge-2027-01-08-b370a94e6814": {
+    "title": "FREE Jon Meyer and Nathan Earle",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-08",
+    "eventUrl": "https://mississippipizza.com/event/free-jon-meyer-and-nathan-earle/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://mississippipizza.com/event/free-jon-meyer-and-nathan-earle/",
+    "basis": "Dated original venue program describes Jon Meyer’s songs and vocals; genre not explicitly stated.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-crystal-ballroom-2027-01-08-5bf206eae5e4": {
+    "title": "Battle of the McMenamins Bands",
+    "venue": "Crystal Ballroom",
+    "date": "2027-01-08",
+    "eventUrl": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
+    "styles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Hardcore",
+      "Emo",
+      "Metal",
+      "Punk",
+      "Indie & alternative",
+      "Rock",
+      "Pop"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.crystalballroompdx.com/events/280282-battle-of-the-mcmenamins-bands/",
+    "basis": "Original dated venue program names six bands and publishes their own biographies, including psychedelic funk, soul and disco; post-hardcore, emo, metal, punk, electro-pop and alternative rock.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-the-off-beat-2027-01-08-01d30431bb05": {
+    "title": "1/8 Business of Misery, Futures, Sour, Sintillation",
+    "venue": "The Off Beat",
+    "date": "2027-01-08",
+    "eventUrl": "https://calendar.friendsofnoise.org/shows/1-8-business-of-misery-futures-sour-sintillation-january-08-2027-778927",
+    "styles": [],
+    "types": [
+      "Live music",
+      "Tributes"
+    ],
+    "url": "https://calendar.friendsofnoise.org/shows/1-8-business-of-misery-futures-sour-sintillation-january-08-2027-778927",
+    "basis": "Original Friends of Noise dated listing confirms tributes to Paramore, Jimmy Eat World and Olivia Rodrigo plus Sintillation; genres remain unasserted.",
+    "checkedAt": "2026-12-22"
+  },
+  "review-no-fun-2027-01-08-26d73b8f6e34": {
+    "title": "Brazen Bull • The Fine Print • Pothole Hotline",
+    "venue": "No Fun",
+    "date": "2027-01-08",
+    "eventUrl": "https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline",
+    "styles": [
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.thefineprintpdx.com/",
+    "basis": "Exact dated No Fun bill links The Fine Print own site describing art-rock; other artists unresolved.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-showdown-2027-01-08-da243b1f84b5": {
+    "title": "Rose Gerber and The Lowtimers",
+    "venue": "The Showdown",
+    "date": "2027-01-08",
+    "eventUrl": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
+    "styles": [
+      "Country",
+      "Folk & bluegrass",
+      "Rock",
+      "Indie & alternative",
+      "Americana"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
+    "basis": "Original dated Showdown artist profiles describe Rose Gerber’s country, folk, rock and alt-country and Lowtimers Americana.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-holocene-2027-01-09-738c8b5a1b02": {
+    "title": "RHYTHM IS A DANCER: An early evening 90s Dance Party hosted by SNAP!",
+    "venue": "Holocene",
+    "date": "2027-01-09",
+    "eventUrl": "https://www.holocene.org/events/2027-01-09-rhythm-is-a-dancer-an-early-evening-90s-dance-party-hosted-by-snap",
+    "styles": [
+      "Rock",
+      "Hip-hop & rap",
+      "R&B & soul",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://www.holocene.org/events/2027-01-09-rhythm-is-a-dancer-an-early-evening-90s-dance-party-hosted-by-snap",
+    "basis": "Original dated Holocene program lists grunge, rave, pop, hip-hop, alt rock and R&B.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-wonder-ballroom-2027-01-09-61fae2d6618a": {
+    "title": "Earlybirds Club",
+    "venue": "Wonder Ballroom",
+    "date": "2027-01-09",
+    "eventUrl": "https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/",
+    "styles": [
+      "Hip-hop & rap",
+      "R&B & soul"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://wonderballroom.com/event/earlybirds-club-hip-hop-rb-night/wonder-ballroom/portland-oregon/",
+    "basis": "Exact dated Wonder Ballroom event description identifies hip-hop/R&B DJ night.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-dantes-2027-01-09-e379eec660b0": {
+    "title": "WINTERFEST 2027 - DAY 2",
+    "venue": "Dante's",
+    "date": "2027-01-09",
+    "eventUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+    "styles": [
+      "Metal"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.ligaturemarks.com/bio",
+    "basis": "Original dated Dante’s bill names Ligature Marks; artist’s own biography identifies Portland metalcore. Other lineup genre evidence remains unreviewed.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-no-fun-2027-01-09-7dd9d3e98652": {
+    "title": "Zero Cool • Walter Moses Band • Cawblin",
+    "venue": "No Fun",
+    "date": "2027-01-09",
+    "eventUrl": "https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin",
+    "styles": [
+      "Emo",
+      "Rock",
+      "Indie & alternative",
+      "Punk"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://linktr.ee/zerocoolpdx",
+    "basis": "Original No Fun dated bill links Zero Cool’s self-described Portland emo account and Walter Moses Band’s Seattle garage rock/indie-punk catalog. Cawblin genre unknown.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-turn-turn-turn-2027-01-09-d7c18b8838f2": {
+    "title": "Grrrizzly (Oly) + Whisper Hiss + Piggy Bank + Splanx",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2027-01-09",
+    "eventUrl": "https://app.opendate.io/e/grrrizzly-oly-whisper-hiss-piggy-bank-splanx-january-09-2027-820184",
+    "styles": [
+      "Post-punk",
+      "Punk",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://whisperhiss.bandcamp.com/album/split",
+    "basis": "Original exact dated event names Whisper Hiss; Portland band’s own release lists post-punk, punk, indie and new wave. Other acts unresolved.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-no-fun-2027-01-10-d0d319e3e57f": {
+    "title": "Somna • The Slow Blade • Death Smoke",
+    "venue": "No Fun",
+    "date": "2027-01-10",
+    "eventUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+    "styles": [
+      "Metal"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://theslowbladepdx.bandcamp.com/",
+    "basis": "Exact dated No Fun bill links The Slow Blade’s self-described Portland stoner metal catalog; other acts still unreviewed.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-no-fun-2027-01-23-f85889786d9c": {
+    "title": "The Hatchets • Los Spooks • Tawny Blue",
+    "venue": "No Fun",
+    "date": "2027-01-23",
+    "eventUrl": "https://www.nofunportland.com/events/the-hatchets-los-spooks-tba",
+    "styles": [
+      "Punk",
+      "Blues",
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://thehatchetspdx.bandcamp.com/album/the-hatchets",
+    "basis": "Exact dated No Fun lineup links The Hatchets own garage/blues-punk record. Other artists remain unreviewed.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-star-theater-2027-01-24-37da9a31c73a": {
+    "title": "Lydia Lunch",
+    "venue": "Star Theater",
+    "date": "2027-01-24",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/lydia-lunch/",
+    "styles": [],
+    "types": [
+      "Talks & tours"
+    ],
+    "url": "https://www.startheaterportland.com/tm-event/lydia-lunch/",
+    "basis": "Original dated Star Theater announcement explicitly says book reading and conversation, with a separate Church of Hive event afterward. Not a Lydia Lunch concert.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-doug-fir-2027-02-12-422cfa4fcd33": {
+    "title": "Forty Feet Tall",
+    "venue": "Doug Fir Lounge",
+    "date": "2027-02-12",
+    "eventUrl": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/",
+    "styles": [
+      "Post-punk",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://dougfirlounge.com/event/forty-feet-tall/doug-fir/portland-oregon/",
+    "basis": "Original dated Doug Fir bill explicitly describes post-punk and indie headliner Forty Feet Tall and identifies supporting acts.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-no-fun-2027-02-12-07d2a768d667": {
+    "title": "Lake Inferior • TBA • TBA",
+    "venue": "No Fun",
+    "date": "2027-02-12",
+    "eventUrl": "https://www.nofunportland.com/events/lake-inferior-tba-tba",
+    "styles": [
+      "Post-punk",
+      "Noise & experimental",
+      "Hardcore",
+      "Rock",
+      "Punk",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://lakeinferiorpdx.bandcamp.com/album/this-is-not-a-winning-strategy",
+    "basis": "Exact dated No Fun bill links Lake Inferior’s own catalog describing Portland noise rock, post-punk, hardcore and underground rock.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-hawthorne-theatre-2027-02-12-75064dd50662": {
+    "title": "2000’s Rave",
+    "venue": "Hawthorne Theatre",
+    "date": "2027-02-12",
+    "eventUrl": "https://hawthornetheatre.com/event/2000s-rave/hawthorne-theatre/portland-oregon/",
+    "styles": [
+      "Electronic & dance"
+    ],
+    "types": [
+      "Dance parties",
+      "DJ sets"
+    ],
+    "url": "https://hawthornetheatre.com/event/2000s-rave/hawthorne-theatre/portland-oregon/",
+    "basis": "Original Hawthorne dated listing explicitly advertises a rave with EDM remixes.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-no-fun-2027-02-13-16b19b94da9c": {
+    "title": "Electric Disco Night: Kidd Nostalgia • Shaneco • DJ Joshy D",
+    "venue": "No Fun",
+    "date": "2027-02-13",
+    "eventUrl": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
+    "styles": [
+      "Funk & disco"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d",
+    "basis": "Exact dated No Fun announcement names an electric disco program and DJs; other genre evidence unresolved.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-no-fun-2027-02-19-dc05d96f648e": {
+    "title": "Space Vampires • Girl Drink Drunks • The Shitfits",
+    "venue": "No Fun",
+    "date": "2027-02-19",
+    "eventUrl": "https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits",
+    "styles": [
+      "Punk",
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://girldrinkdrunks.bandcamp.com/album/after-9pm",
+    "basis": "Original dated No Fun bill links Girl Drink Drunks own punk rock release; other genres not independently checked.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-star-theater-2027-02-20-efcddc6c88ad": {
+    "title": "JOS&Eacute; JAMES SINGS SINATRA",
+    "venue": "Star Theater",
+    "date": "2027-02-20",
+    "eventUrl": "https://www.startheaterportland.com/tm-event/jose-james-sings-sinatra/",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music",
+      "Tributes"
+    ],
+    "url": "https://www.startheaterportland.com/tm-event/jose-james-sings-sinatra/",
+    "basis": "Original dated Star Theater event explicitly identifies renowned jazz vocalist José James performing a Sinatra project.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-hawthorne-theatre-2027-02-20-7b5cbf001d58": {
+    "title": "Heated Rivalry Night",
+    "venue": "Hawthorne Theatre",
+    "date": "2027-02-20",
+    "eventUrl": "https://hawthornetheatre.com/event/heated-rivalry-night-3/hawthorne-theatre/portland-oregon/",
+    "styles": [
+      "Pop"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://hawthornetheatre.com/event/heated-rivalry-night-3/hawthorne-theatre/portland-oregon/",
+    "basis": "Original dated Hawthorne listing states pop throwbacks and soundtrack songs at a dance event.",
+    "checkedAt": "2026-12-22"
+  },
+  "auto-dantes-2027-02-20-cfd498cd4dc3": {
+    "title": "Reverend Horton Heat with The Brainiax",
+    "venue": "Dante's",
+    "date": "2027-02-20",
+    "eventUrl": "https://www.danteslive.com/tm-event/reverend-horton-heat-with-special-guest/",
+    "styles": [
+      "Rock",
+      "Punk"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.danteslive.com/tm-event/reverend-horton-heat-with-special-guest/",
+    "basis": "Original dated Dante’s show describes support The Brainiax as psychobilly (punk/rockabilly). Sold out label observed; current availability not guaranteed.",
+    "checkedAt": "2026-12-22"
+  },
   "auto-the-six-2027-01-08-0cfc3a78f2d4": {
     "title": "ASILO: Portland Goth Club",
     "venue": "The Six (Midnight PDX Bar)",

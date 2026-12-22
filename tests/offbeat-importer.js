@@ -76,3 +76,8 @@ assert.equal(reconcile([],[{event:transformed.event},{event:renamed}]).accepted.
  }finally{global.fetch=original;}
  console.log('PASS — Off Beat original venue, matching roster/detail/show clock, DST, cancellation holds, original artwork, deduplication and redirect boundaries');
 })().catch(e=>{console.error(e);process.exitCode=1;});
+const explicitDetails=a.parseDetail(page({},'The Off Beat 8440 N Interstate Ave Doors 6:30 pm 6:30 Doors 7:00 Show Ages All Ages Price $10'),item);
+const explicitEvent=extract(explicitDetails,src,new Date('2026-10-29T12:00:00-07:00')).event;
+assert.equal(explicitEvent.startTimeKind,'show');assert.equal(explicitEvent.doorsAt,'2026-10-30T18:30:00-07:00');assert.equal(explicitEvent.age,'All ages');
+const contradictoryDoor=a.parseDetail(page({},'The Off Beat 8440 N Interstate Ave Doors 8:30 pm 7:00 Show'),item);
+assert.equal(contradictoryDoor.doorsDate,undefined);
