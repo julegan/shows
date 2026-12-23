@@ -3751,9 +3751,10 @@
     "url": "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
     "checkedAt": "2026-12-22",
     "evidenceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
-    "basis": "Official ticket description identifies deathrock band Altar De Fey; artist-owned catalog identifies San Francisco deathrock band. No independently verified numeric player ID.",
+    "basis": "Official ticket description identifies deathrock band Altar De Fey; artist-owned catalog identifies San Francisco deathrock band. Post-Punk.com publishes the And May Love Conquer All iframe and its album destination resolves to the matching artist release.",
     "identityUrls": [
       "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
+      "https://altar-de-fey.bandcamp.com/album/and-may-love-conquer-all",
       "https://altar-de-fey.bandcamp.com/"
     ]
   },
@@ -8830,7 +8831,7 @@
     "sourceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
     "checkedAt": "2026-12-22",
     "rosterComplete": true,
-    "notes": "Current original VenuePilot listing confirms both deathrock bands and names all three DJs: Crankenstein in the crypt; Tobias and Queen Amygdala on the main level. No new numeric player IDs independently verified.",
+    "notes": "Current original VenuePilot listing confirms both deathrock bands and names all three DJs: Crankenstein in the crypt; Tobias and Queen Amygdala on the main level. Altar De Fey album ID recovered from published editorial iframe; Deathcharge ID remains unverified.",
     "acts": [
       {
         "artistId": "altar-de-fey",
