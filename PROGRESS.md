@@ -8,7 +8,7 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 One temporary calendar header for December 23, 2026 through January 1, 2027 in Portland. Keep the regular home link, footer and page titles. A brief arrow hints at the mirror ball. Tap, flick or use the keyboard to spin it. Reduced motion gives a still glint. No new storage, tracking, services or changes to events.
 
-Local Chromium checks covered both Portland midnight boundaries on an open page with a different browser timezone, the January 2 reload, focus recovery, target alignment at 320, 390 and 1280 px, activation, reduced motion and search. The preview uses the same bundled art as the calendar. Review on a phone and owner merge remain pending. The calendar restores the regular mark automatically. The embedded asset can be removed in a later cleanup.
+Local Chromium, WebKit and Firefox checks covered both Portland midnight boundaries on an open page with a different browser timezone, the January 2 reload, focus recovery, target alignment at 320, 390 and 1280 px, activation, reduced motion and search. The Cloudflare preview on #382 also passed simulated mobile tap, flick, vertical scroll, search and the January 2 rollover and reload in Chromium. Review on a phone and owner merge remain pending. The calendar restores the regular mark automatically. The embedded asset can be removed in a later cleanup.
 
 ## December 22 — Coffin Club NYE feature and next listening evidence batch (proposal)
 

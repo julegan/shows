@@ -41,13 +41,24 @@ test('the mirror ball spins independently of the link and respects reduced motio
   const spin = page.getByRole('button', { name: 'Spin the disco ball' });
   const canvas = page.locator('.midnight canvas');
   await expect(spin).toBeVisible();
-  await expect(page.locator('.midnight-art')).toHaveJSProperty('naturalWidth', 462);
+  // WebKit may report the rendered SVG width as naturalWidth. Check the
+  // source dimensions separately from the decoded image and responsive fit.
+  const art = page.locator('.midnight-art');
+  await expect(art).toBeVisible();
+  const source = await art.evaluate(img => {
+    const svg = new DOMParser().parseFromString(atob(img.src.split(',')[1]), 'image/svg+xml').documentElement;
+    return [img.complete, img.naturalWidth > 0, svg.getAttribute('width'), svg.getAttribute('height')];
+  });
+  expect(source).toEqual([true, true, '462', '120']);
   for (const width of [320, 390, 1280]) {
     await page.setViewportSize({ width, height: 844 });
     await expect.poll(async () => {
       const target = await spin.boundingBox();
       const logo = await page.locator('h1 img').boundingBox();
-      return target.width >= 44 && Math.abs(target.x + target.width / 2 - logo.x - logo.width * .4697) < 1;
+      const image = await art.boundingBox();
+      return target.width >= 44 && Math.abs(target.x + target.width / 2 - logo.x - logo.width * .4697) < 1 &&
+        Math.abs(image.width - logo.width) < 1 && Math.abs(image.height - image.width * 120 / 462) < 1 &&
+        Math.abs(target.y + target.height / 2 - image.y - image.height * .5292) < 1;
     }).toBe(true);
   }
   await spin.click();
