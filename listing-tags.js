@@ -3495,7 +3495,7 @@
     "styles": [],
     "url": "https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep",
     "checkedAt": "2026-12-22",
-    "basis": "Artist-owned catalog identifies Portland Conspire; original Mother Foucault's Bookshop listing links this release for Conspire. The New Year's Brawl organizer and Lab Rat artist catalog name Conspire. The supplied City of Industry album is not this artist; correct player ID pending.",
+    "basis": "Artist-owned catalog identifies Portland Conspire; original Mother Foucault's Bookshop listing links this release for Conspire. The New Year's Brawl organizer and Lab Rat artist catalog name Conspire. Owner supplied the matching original Conspire Share/Embed after the unrelated City of Industry album was rejected.",
     "evidenceUrl": "https://www.motherfoucaultsbookshop.com/calendar-list/punk-and-shoegaze-night-fell-off-from-seattledwelling-unit-boryconspire",
     "identityUrls": [
       "https://conspirepdx.bandcamp.com/",
@@ -7861,7 +7861,7 @@
   "sourceUrl": "https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/",
   "checkedAt": "2026-12-22",
   "rosterComplete": false,
-  "notes": "Original dated organizer confirms the three billed acts; Lab Rat's own Bandcamp confirms the same show. American Spectrum appears on venue roster with role unconfirmed, so full roster remains held. Conspire's correct Portland release is link-only pending verified embed.",
+  "notes": "Original dated organizer confirms the three billed acts; Lab Rat's own Bandcamp confirms the same show. American Spectrum appears on venue roster with role unconfirmed, so full roster remains held. Owner supplied matching original Share/Embed codes for all three named artists.",
   "acts": [
     {
       "name": "LAB RAT",

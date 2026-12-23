@@ -168,7 +168,7 @@ test('December 30 High on Fire bill offers both verified Bandcamp players', asyn
   await expect(lineup.locator('iframe')).toHaveAttribute('src',/album=4293275129\/size=large\/tracklist=false\/artwork=small\//);
 });
 
-test('December 31 New Years Brawl offers both verified players and correct Conspire link', async ({page}) => {
+test('December 31 New Years Brawl offers all three verified players', async ({page}) => {
   await page.clock.setFixedTime(new Date('2026-12-22T12:00:00-08:00'));
   await page.route('**/analytics.js*', route => route.fulfill({contentType:'application/javascript',body:''}));
   await page.route('https://**/*', route => route.abort());
@@ -177,8 +177,8 @@ test('December 31 New Years Brawl offers both verified players and correct Consp
   const lineup=page.locator('#eventDialog').getByRole('region',{name:'Listen to the lineup'});
   await expect(lineup.getByRole('link',{name:'Open on Bandcamp'})).toHaveCount(3);
   await expect(lineup.locator('a[href="https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep"]')).toBeVisible();
-  await expect(lineup.getByRole('button',{name:'Load player for Conspire'})).toHaveCount(0);
-  for(const [name,id] of [['LAB RAT','2633184677'],['WAR HERO','2247715634']]){
+  await expect(lineup.getByRole('button',{name:/Load player for/})).toHaveCount(3);
+  for(const [name,id] of [['LAB RAT','2633184677'],['Conspire','908239145'],['WAR HERO','2247715634']]){
     await lineup.getByRole('button',{name:'Load player for '+name}).click();
     await expect(lineup.locator('iframe')).toHaveAttribute('src',new RegExp('album='+id+'/size=large/tracklist=false/artwork=small/'));
   }

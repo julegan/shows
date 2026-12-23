@@ -145,6 +145,14 @@
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
   // Owner-supplied original Share/Embed codes for the Dec 31 Kenton Club bill.
+  "conspire-pdx": {
+    "name": "Conspire",
+    "release": "Turn A Blind Eye EP",
+    "albumId": "908239145",
+    "checkedAt": "2026-12-22",
+    "url": "https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=908239145/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
   "lab-rat-pdx": {
     "name": "LAB RAT",
     "release": "LAB RAT",
