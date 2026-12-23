@@ -149,6 +149,16 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // Post-Punk.com published the album/track iframe; its album destination
+  // independently resolves to the artist's exact EP (audio not tested).
+  "altar-de-fey": {
+    "name": "Altar De Fey",
+    "release": "And May Love Conquer All",
+    "albumId": "1333725734",
+    "checkedAt": "2026-12-22",
+    "url": "https://altar-de-fey.bandcamp.com/album/and-may-love-conquer-all",
+    "evidenceUrl": "https://post-punk.com/five-more-current-deathrock-bands-you-should-definitely-be-listening-to/"
+  },
   // Owner-supplied original Share/Embed codes for the Dec 31 Kenton Club bill.
   "conspire-pdx": {
     "name": "Conspire",
