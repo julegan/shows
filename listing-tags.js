@@ -3475,6 +3475,237 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "st-celfer": {
+    "name": "St Celfer",
+    "styles": [],
+    "url": "https://stcelfer.bandcamp.com/album/i-thought-u-thought-i",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://stcelfer.bandcamp.com/track/the-good-needs-the-bad",
+    "basis": "Artist-owned release profile explicitly names Marcia Bassett as a collaborator; Dec 26 Lonely God bill pairs them. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://stcelfer.bandcamp.com/album/i-thought-u-thought-i",
+      "https://stcelfer.bandcamp.com/",
+      "https://stcelfer.com/"
+    ]
+  },
+  "interro-pdx": {
+    "name": "Interro",
+    "styles": [],
+    "url": "https://interro.bandcamp.com/track/phantom-fears-demo",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://mississippipizza.com/event/interro/",
+    "basis": "Exact venue identifies Portland alternative rock group; artist-owned profile independently identifies Portland indie rock group and its studio demos. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://interro.bandcamp.com/track/phantom-fears-demo",
+      "https://interro.bandcamp.com/"
+    ]
+  },
+  "takimba-pdx": {
+    "name": "Takimba",
+    "styles": [],
+    "url": "https://takimba.bandcamp.com/track/feel-like-a-stranger-remix",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/",
+    "basis": "Original Goodfoot event describes Takimba’s funk, hip-hop and electronic remix sets; Portland artist catalog identifies Takimba as a co-producer of the named remix. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://takimba.bandcamp.com/track/feel-like-a-stranger-remix",
+      "https://takimba.bandcamp.com/"
+    ]
+  },
+  "etta-dean-pdx": {
+    "name": "Etta Dean",
+    "styles": [],
+    "url": "https://ettadean.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+    "basis": "Current No Fun bill explicitly links this profile and @ettatheghost; March 17 original listing https://www.nofunportland.com/events/etta-dean-olivia-lyon-skrdycat links the same social account and older rubydoobie profile. Current catalog release not retrievable; no assumed release. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://ettadean.bandcamp.com/",
+      "https://www.instagram.com/ettatheghost/",
+      "https://rubydoobie.bandcamp.com/"
+    ]
+  },
+  "ofosho-pdx": {
+    "name": "OFOSHO",
+    "styles": [],
+    "url": "https://ofosho.bandcamp.com/album/wont-you-stay",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+    "basis": "Original event identifies Portland experimental jazz-funk band; artist-owned catalog identifies Portland OFOSHO and named release. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://ofosho.bandcamp.com/album/wont-you-stay",
+      "https://ofosho.bandcamp.com/"
+    ]
+  },
+  "jerry-joseph-jackmormons": {
+    "name": "Jerry Joseph & The Jackmormons",
+    "styles": [],
+    "url": "https://jerryjosephthejackmormons.bandcamp.com/album/mouthful-of-copper",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+    "basis": "Bandleader’s own announcement verifies all four Portland dates, venue and supporting acts. Album credits Jerry Joseph on guitar/vocals. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://jerryjosephthejackmormons.bandcamp.com/album/mouthful-of-copper",
+      "https://jerryjosephthejackmormons.bandcamp.com/",
+      "https://www.jerryjoseph.com/"
+    ]
+  },
+  "northerndraw-pdx": {
+    "name": "NorthernDraw",
+    "styles": [],
+    "url": "https://thirstycityrecords.bandcamp.com/album/one-for-one",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+    "basis": "Original Goodfoot Thirsty City bill explicitly identifies NorthernDraw as half of Toy Machine; Thirsty City label credits NorthernDraw as co-lead on this split. Exact release only, not shared label root. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://thirstycityrecords.bandcamp.com/album/one-for-one"
+    ]
+  },
+  "lana-shea-pdx": {
+    "name": "Lana Shea",
+    "styles": [],
+    "url": "https://lanashea.bandcamp.com/album/aesthetic",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+    "basis": "Venue lists Lana Shea’s set; artist-owned catalog identifies Portland/Los Angeles singer and rapper Lana Shea. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://lanashea.bandcamp.com/album/aesthetic",
+      "https://lanashea.bandcamp.com/"
+    ]
+  },
+  "luvjonez-pdx": {
+    "name": "Luvjonez",
+    "styles": [],
+    "url": "https://luvjonez.bandcamp.com/track/same-waze",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://abeathappening.org/abh-faqs",
+    "basis": "Goodfoot Thirsty City bill names Luvjonez of A Beat Happening; organizer identifies its producer as Portland artist Luvjonez (Jonas Angelet), matching artist-owned recording. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://luvjonez.bandcamp.com/track/same-waze",
+      "https://luvjonez.bandcamp.com/"
+    ]
+  },
+  "tahirah-memory-pdx": {
+    "name": "Tahirah Memory",
+    "styles": [],
+    "url": "https://tahirahmemory.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.albertastreetpub.com/music",
+    "basis": "Venue calendar explicitly features Tahirah Memory; artist-owned profile states Portland and links official artist website; profile release catalog confirmed. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://tahirahmemory.bandcamp.com/",
+      "https://www.tahirahmemory.com/"
+    ]
+  },
+  "sad-horse-pdx": {
+    "name": "Sad Horse",
+    "styles": [],
+    "url": "https://sadhorse.bandcamp.com/album/greatest-hits",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.eofilmfest.com/sad-horse/",
+    "basis": "Original Lonely God bill names Sad Horse; prior original festival identifies Portland duo Geoff Soule and Elizabeth Venable, same members in release credits. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://sadhorse.bandcamp.com/album/greatest-hits",
+      "https://sadhorse.bandcamp.com/"
+    ]
+  },
+  "rllrbll-pdx": {
+    "name": "RLLRBLL",
+    "styles": [],
+    "url": "https://rllrbll.bandcamp.com/track/lanegan-21",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://corb.in/artists/rllrbll/",
+    "basis": "Original Lonely God bill names RLLRBLL; Portland concert photographer identifies band members/alias Rollerball and explicitly links artist-owned Bandcamp. Historical recording by former member corroborates Portland origin. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://rllrbll.bandcamp.com/track/lanegan-21",
+      "https://rllrbll.bandcamp.com/"
+    ]
+  },
+  "glitterfox-pdx": {
+    "name": "Glitterfox",
+    "styles": [],
+    "url": "https://glitterfoxband.bandcamp.com/album/decoder",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+    "basis": "Original venue bills Portland indie rock Glitterfox with Camp Crush; artist-owned catalog identifies Portland band and Jealous Butcher release. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://glitterfoxband.bandcamp.com/album/decoder",
+      "https://glitterfoxband.bandcamp.com/",
+      "https://glitterfoxband.com/"
+    ]
+  },
+  "riley-downing": {
+    "name": "Riley Downing",
+    "styles": [],
+    "url": "https://rileydowning.bandcamp.com/album/start-it-over",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+    "basis": "Original venue confirms Riley Downing with Bridge City Sinners, corroborated by headliner tour page https://www.bridgecitysinners.com/shows; artist catalog credits Riley Downing. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://rileydowning.bandcamp.com/album/start-it-over",
+      "https://rileydowning.bandcamp.com/"
+    ]
+  },
+  "roselit-bone": {
+    "name": "Roselit Bone",
+    "styles": [],
+    "url": "https://roselitbone.bandcamp.com/album/ofrenda-2",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+    "basis": "Original venue and headliner tour page confirm Roselit Bone; artist-owned release and profile identify established touring band now based in New Orleans. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://roselitbone.bandcamp.com/album/ofrenda-2",
+      "https://roselitbone.bandcamp.com/"
+    ]
+  },
+  "altar-de-fey": {
+    "name": "Altar De Fey",
+    "styles": [],
+    "url": "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
+    "basis": "Official ticket description identifies deathrock band Altar De Fey; artist-owned catalog identifies San Francisco deathrock band. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
+      "https://altar-de-fey.bandcamp.com/"
+    ]
+  },
+  "deathcharge-pdx": {
+    "name": "Deathcharge",
+    "styles": [],
+    "url": "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
+    "basis": "Official ticket bill names Deathcharge with Altar De Fey; artist-owned catalog identifies Portland Deathcharge. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+      "https://deathchargepdx.bandcamp.com/"
+    ]
+  },
+  "tezeta-band-pdx": {
+    "name": "Tezeta Band",
+    "styles": [],
+    "url": "https://tezeta-band.bandcamp.com/album/the-origin-of-nightlife",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
+    "basis": "Original ticket bill and venue calendar identify Tezeta Band, artist release identifies Portland Ethiopian-jazz inspired ensemble. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://tezeta-band.bandcamp.com/album/the-origin-of-nightlife",
+      "https://tezeta-band.bandcamp.com/"
+    ]
+  },
+  "the-get-tight-pdx": {
+    "name": "The Get Tight!",
+    "styles": [],
+    "url": "https://thegettight.bandcamp.com/album/the-get-tight",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://mississippistudios.com/",
+    "basis": "Venue calendar identifies support act for Tezeta Band; artist release explicitly identifies Portland instrumental funk. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://thegettight.bandcamp.com/album/the-get-tight",
+      "https://thegettight.bandcamp.com/"
+    ]
+  },
   "lab-rat-pdx": {
     "name": "LAB RAT",
     "styles": [
@@ -5033,8 +5264,15 @@
       "Folk & bluegrass",
       "Rock"
     ],
-    "url": "https://www.theapricotsband.com/epk",
-    "basis": "Portland band's own press kit describes indie-folk-rock; May 28 Doug Fir bill confirmed by Monqui https://monqui.com/event/the-apricots/doug-fir-lounge/portland-oregon/."
+    "url": "https://apricotsband.bandcamp.com/album/the-apricots-ep",
+    "basis": "Portland band's own press kit describes indie-folk-rock; May 28 Doug Fir bill confirmed by Monqui https://monqui.com/event/the-apricots/doug-fir-lounge/portland-oregon/. Artist-owned press kit identifies Portland group and Bandcamp catalog identifies same Portland band; original Mississippi Studios lineup. No independently verified numeric player ID.",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.theapricotsband.com/epk",
+    "identityUrls": [
+      "https://www.theapricotsband.com/epk",
+      "https://apricotsband.bandcamp.com/",
+      "https://apricotsband.bandcamp.com/album/the-apricots-ep"
+    ]
   },
   "aname-nordic": {
     "name": "anamē",
@@ -5615,8 +5853,15 @@
       "Folk & bluegrass",
       "Jazz"
     ],
-    "url": "https://www.earshotmedia.com/bridge-city-sinners/",
-    "basis": "The artist's publicity agency describes its blend of punk, Appalachian folk, bluegrass and early jazz."
+    "url": "https://bridgecitysinners.bandcamp.com/album/the-bridge-city-sinners",
+    "basis": "The artist's publicity agency describes its blend of punk, Appalachian folk, bluegrass and early jazz. Original venue and official tour confirm dates and supporting lineup; artist-owned catalog identifies Portland Bridge City Sinners. No independently verified numeric player ID.",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+    "identityUrls": [
+      "https://www.earshotmedia.com/bridge-city-sinners/",
+      "https://bridgecitysinners.bandcamp.com/",
+      "https://bridgecitysinners.bandcamp.com/album/the-bridge-city-sinners"
+    ]
   },
   "ignite-oc": {
     "name": "Ignite",
@@ -7805,10 +8050,9 @@
     return typeof value === "string" ? value.normalize("NFC").trim().replace(/\s+/g," ").toLowerCase() : "";
   }
   // Share the exact same match logic between ingestion and diagnostics.
-  function inspectArtistIdentity(performer) {
+  function inspectArtistIdentity(performer, registry = Object.values(artists)) {
     const name = typeof performer?.name === "string" ? performer.name.trim() : "";
     const links = new Set((Array.isArray(performer?.urls) ? performer.urls : []).map(identityUrl).filter(Boolean));
-    const registry = Object.values(artists);
     const nameMatches = registry.filter(a => identityName(a.name) === identityName(name));
     const linkMatches = registry.filter(a => [a.url, ...(a.identityUrls || [])].some(url => links.has(identityUrl(url))));
     const matches = name ? nameMatches.filter(a => linkMatches.includes(a)) : [];
@@ -7821,6 +8065,17 @@
   function diagnoseSourceArtist(performer) {
     const {matches, ...diagnostic} = inspectArtistIdentity(performer);
     return diagnostic;
+  }
+  // This diagnostic includes listening-only identities, without changing genre
+  // classification or authorizing a match on name alone.
+  function diagnoseListeningArtist(performer) {
+    const {matches, ...diagnostic} = inspectArtistIdentity(performer, Object.values({...artists,...listeningArtists}));
+    return diagnostic;
+  }
+  function listeningIdentityLeads(name) {
+    return Object.entries({...artists,...listeningArtists})
+      .filter(([,a])=>identityName(a.name)===identityName(name))
+      .map(([artistId,a])=>({artistId,name:a.name,url:a.url,checkedAt:a.checkedAt,evidenceUrl:a.evidenceUrl,basis:a.basis}));
   }
   function sourceArtistReview(performers) {
     if (!Array.isArray(performers) || !performers.length) return null;
@@ -7847,6 +8102,935 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "auto-atlantis-lounge-2026-12-26-f648d1b8cf42",
+        "title": "Interro",
+        "venue": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/interro/",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippipizza.com/event/interro/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original venue bills one named band; no additional support listed.",
+    "acts": [
+      {
+        "artistId": "interro-pdx",
+        "name": "Interro",
+        "status": "link-verified",
+        "researchUrl": "https://interro.bandcamp.com/track/phantom-fears-demo",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-turn-turn-turn-2026-12-26-f567046b4579",
+        "title": "Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",
+        "venue": "Turn! Turn! Turn!",
+        "url": "https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.lonelygodpdx.com/events/marcia-bassett-st-celfer-nowhere-flower-the-tenses/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Promoter confirms all four named performers; Marcia Bassett and St Celfer appear together. Preserve their separate catalogs.",
+    "acts": [
+      {
+        "artistId": "marcia-bassett",
+        "name": "Marcia Bassett",
+        "status": "link-verified",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "st-celfer",
+        "name": "St Celfer",
+        "status": "link-verified",
+        "researchUrl": "https://stcelfer.bandcamp.com/album/i-thought-u-thought-i",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "nowhere-flower-pdx",
+        "name": "Nowhere Flower",
+        "status": "link-verified",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "The Tenses",
+        "status": "identity-hold",
+        "researchUrl": "https://www.holocene.org/event/mshr-the-tenses-dj-the-garbage-man-early-show-21/holocene/portland/",
+        "note": "Prior Holocene bill identifies the Portland duo Ju Suk Reet Meate and Jackie Oblivia of Smegma. Searches found no verified Tenses release; do not substitute Smegma or another band.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-goodfoot-2026-12-26-938fb4b32a2a",
+        "title": "Get On Up with Takimba & Friends",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Original Goodfoot bills Takimba & Friends; guest roster unspecified.",
+    "acts": [
+      {
+        "artistId": "takimba-pdx",
+        "name": "Takimba",
+        "status": "link-verified",
+        "researchUrl": "https://takimba.bandcamp.com/track/feel-like-a-stranger-remix",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-no-fun-2026-12-29-32edecf7f70d",
+        "title": "Alexa Lee • Fleur Du Mal • Etta Dean",
+        "venue": "No Fun",
+        "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original dated bill names these three artists and their individual links. Older venue listing corroborates Etta Dean’s profile change.",
+    "acts": [
+      {
+        "name": "Alexa Lee",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+        "note": "Original venue links @softspot_band; targeted search did not verify a catalog for this identity.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Fleur Du Mal",
+        "status": "identity-hold",
+        "researchUrl": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+        "note": "Venue links @fleurdumalmusic; same-name catalogs not sufficiently corroborated.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "etta-dean-pdx",
+        "name": "Etta Dean",
+        "status": "link-verified",
+        "researchUrl": "https://ettadean.bandcamp.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-goodfoot-2026-12-29-8d34d0ae0bb6",
+        "title": "OFOSHO + Liquid Sun",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Original venue confirms OFOSHO and descriptions of members; Liquid Sun identity and full personnel unverified.",
+    "acts": [
+      {
+        "artistId": "ofosho-pdx",
+        "name": "OFOSHO",
+        "status": "link-verified",
+        "researchUrl": "https://ofosho.bandcamp.com/album/wont-you-stay",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Liquid Sun",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+        "note": "Namesake Bandcamp identifies Greek trance artist, not this Portland bill.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Sean Vinson",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+        "note": "Venue describes OFOSHO lineup; no own/co-led representative catalog verified in this pass.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Chris Parkman",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+        "note": "Venue describes OFOSHO lineup; no own/co-led representative catalog verified in this pass.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Justin Chase",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+        "note": "Venue describes OFOSHO lineup; no own/co-led representative catalog verified in this pass.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Zach Dunham",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
+        "note": "Venue describes OFOSHO lineup; no own/co-led representative catalog verified in this pass.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-30-742db7422db3",
+        "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.albertastreetpub.com/music",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Original calendar names featured singer; rotating cast not fully specified.",
+    "acts": [
+      {
+        "artistId": "tahirah-memory-pdx",
+        "name": "Tahirah Memory",
+        "status": "link-verified",
+        "researchUrl": "https://tahirahmemory.bandcamp.com/",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-goodfoot-2026-12-30-51c4e2256ae1",
+        "title": "Thirsty City",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original event names the musical acts and duo members. Eatcho is advertised for live painting, not billed as music.",
+    "acts": [
+      {
+        "name": "Toy Machine",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+        "note": "Venue names debut duo with Kenneth Masters and NorthernDraw; joint release not located.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Kenneth Masters",
+        "status": "identity-hold",
+        "researchUrl": "https://kennethmasters.bandcamp.com/album/ninja-gaiden",
+        "note": "Same named rapper catalog found, but no independent connection to this joint Portland bill established.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "northerndraw-pdx",
+        "name": "NorthernDraw",
+        "status": "link-verified",
+        "researchUrl": "https://thirstycityrecords.bandcamp.com/album/one-for-one",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Mat Randal",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+        "note": "Original venue names this performer; targeted release search did not confirm catalog/identity.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Cheyne Queezy",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+        "note": "Original venue names this performer; targeted release search did not confirm catalog/identity.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Tux",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
+        "note": "Original venue names this performer; targeted release search did not confirm catalog/identity.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "lana-shea-pdx",
+        "name": "Lana Shea",
+        "status": "link-verified",
+        "researchUrl": "https://lanashea.bandcamp.com/album/aesthetic",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "luvjonez-pdx",
+        "name": "Luvjonez",
+        "status": "link-verified",
+        "researchUrl": "https://luvjonez.bandcamp.com/track/same-waze",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-turn-turn-turn-2026-12-31-bd7f5be03643",
+        "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
+        "venue": "Turn! Turn! Turn!",
+        "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original promoter confirms four named acts.",
+    "acts": [
+      {
+        "name": "Dirt Twins",
+        "status": "searched-unverified",
+        "researchUrl": "https://themidnightsocietypdx.net/the-sx/fluid-druid-with-heirloom-monsters-and-dirt-twins",
+        "note": "Earlier venue identifies five-piece; no artist catalog independently identified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "the-fur-coats-pdx",
+        "name": "The Fur Coats",
+        "status": "link-verified",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "sad-horse-pdx",
+        "name": "Sad Horse",
+        "status": "link-verified",
+        "researchUrl": "https://sadhorse.bandcamp.com/album/greatest-hits",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "rllrbll-pdx",
+        "name": "RLLRBLL",
+        "status": "link-verified",
+        "researchUrl": "https://rllrbll.bandcamp.com/track/lanegan-21",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-rose-theatre-2026-12-31-30b300d0acc3",
+        "title": "Glitterfox with special guests Camp Crush – New Year’s Eve",
+        "venue": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original venue confirms two acts.",
+    "acts": [
+      {
+        "artistId": "glitterfox-pdx",
+        "name": "Glitterfox",
+        "status": "link-verified",
+        "researchUrl": "https://glitterfoxband.bandcamp.com/album/decoder",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "camp-crush-pdx",
+        "name": "Camp Crush",
+        "status": "link-verified",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-roseland-2026-12-31-935c7a7a8b0f",
+        "title": "The Bridge City Sinners",
+        "venue": "Roseland Theater",
+        "url": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original venue and headliner tour corroborate exact headliner and both support acts.",
+    "acts": [
+      {
+        "artistId": "bridge-city-sinners",
+        "name": "Bridge City Sinners",
+        "aliases": ["The Bridge City Sinners"],
+        "status": "link-verified",
+        "researchUrl": "https://bridgecitysinners.bandcamp.com/album/the-bridge-city-sinners",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "riley-downing",
+        "name": "Riley Downing",
+        "status": "link-verified",
+        "researchUrl": "https://rileydowning.bandcamp.com/album/start-it-over",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "roselit-bone",
+        "name": "Roselit Bone",
+        "status": "link-verified",
+        "researchUrl": "https://roselitbone.bandcamp.com/album/ofrenda-2",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "the-coffin-club-new-years-eve-ball-2026-12-31",
+        "title": "New Year's Eve Ball: Altar De Fey / Deathcharge",
+        "venue": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Original VenuePilot listing confirms two deathrock bands and DJs on both floors; DJ names remain unverified.",
+    "acts": [
+      {
+        "artistId": "altar-de-fey",
+        "name": "Altar De Fey",
+        "status": "link-verified",
+        "researchUrl": "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "deathcharge-pdx",
+        "name": "Deathcharge",
+        "status": "link-verified",
+        "researchUrl": "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-mississippi-polaris-2026-12-31-6c59fc829cb6",
+        "title": "The Macks",
+        "venue": "Mississippi Studios",
+        "url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippistudios.com/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original ticket and venue calendar list three acts; do not attach Maine namesake.",
+    "acts": [
+      {
+        "artistId": "the-macks-pdx",
+        "name": "The Macks",
+        "status": "link-verified",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "OGRE",
+        "status": "identity-hold",
+        "researchUrl": "https://ogrereal.bandcamp.com/track/ogre",
+        "note": "Search surfaced Portland, Maine metal band; no corroboration for Portland Oregon bill.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "the-apricots-pdx",
+        "name": "The Apricots",
+        "status": "link-verified",
+        "researchUrl": "https://apricotsband.bandcamp.com/album/the-apricots-ep",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-mississippi-polaris-2027-01-01-987ea8535393",
+        "title": "Tezeta Band",
+        "venue": "Mississippi Studios",
+        "url": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippistudios.com/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original calendar names two acts.",
+    "acts": [
+      {
+        "artistId": "tezeta-band-pdx",
+        "name": "Tezeta Band",
+        "status": "link-verified",
+        "researchUrl": "https://tezeta-band.bandcamp.com/album/the-origin-of-nightlife",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "the-get-tight-pdx",
+        "name": "The Get Tight!",
+        "status": "link-verified",
+        "researchUrl": "https://thegettight.bandcamp.com/album/the-get-tight",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-jack-london-revue-2026-12-30-420fbf09fbce",
+        "title": "JERRY JOSEPH & THE JACKMORMONS",
+        "venue": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/jerry-joseph/",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Bandleader’s announcement verifies dated run and distinct support act. Full individual performer roster remains incomplete.",
+    "acts": [
+      {
+        "artistId": "jerry-joseph-jackmormons",
+        "name": "Jerry Joseph & The Jackmormons",
+        "status": "link-verified",
+        "researchUrl": "https://jerryjosephthejackmormons.bandcamp.com/album/mouthful-of-copper",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Jerry Joseph",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve James",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve Drizos",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Freddy Trujillo Band",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Artist’s own announcement confirms support; representative Bandcamp release not independently verified.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-dantes-2026-12-31-acc28d246b17",
+        "title": "JERRY JOSEPH",
+        "venue": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/jerry-joseph/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Bandleader’s announcement verifies dated run and distinct support act. Full individual performer roster remains incomplete.",
+    "acts": [
+      {
+        "artistId": "jerry-joseph-jackmormons",
+        "name": "Jerry Joseph & The Jackmormons",
+        "status": "link-verified",
+        "researchUrl": "https://jerryjosephthejackmormons.bandcamp.com/album/mouthful-of-copper",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Jerry Joseph",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve James",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve Drizos",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Brooklyn Del & The Revelators",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Artist’s own announcement confirms support; representative Bandcamp release not independently verified.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-showdown-2027-01-01-78c1e0f04bee",
+        "title": "JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith",
+        "venue": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Bandleader’s announcement verifies dated run and distinct support act. Full individual performer roster remains incomplete.",
+    "acts": [
+      {
+        "artistId": "jerry-joseph-jackmormons",
+        "name": "Jerry Joseph & The Jackmormons",
+        "status": "link-verified",
+        "researchUrl": "https://jerryjosephthejackmormons.bandcamp.com/album/mouthful-of-copper",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Jerry Joseph",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve James",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve Drizos",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Ezra Meredith & The Deer Lodge All-Stars",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Artist’s own announcement confirms support; representative Bandcamp release not independently verified.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-star-theater-2027-01-02-b28ee40ab6dc",
+        "title": "Jerry Joseph",
+        "venue": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/jerry-joseph/",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Bandleader’s announcement verifies dated run and distinct support act. Full individual performer roster remains incomplete.",
+    "acts": [
+      {
+        "artistId": "jerry-joseph-jackmormons",
+        "name": "Jerry Joseph & The Jackmormons",
+        "status": "link-verified",
+        "researchUrl": "https://jerryjosephthejackmormons.bandcamp.com/album/mouthful-of-copper",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Jerry Joseph",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve James",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Steve Drizos",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Named band member; independent representative catalog not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Lordymama",
+        "status": "identity-hold",
+        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
+        "note": "Artist’s own announcement confirms support; representative Bandcamp release not independently verified.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-atlantis-lounge-2026-12-26-df7aab63bdce",
+        "title": "Isaac Briare Trio",
+        "venue": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/isaac-briare-trio/",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippipizza.com/event/isaac-briare-trio/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Trio personnel incomplete.",
+    "acts": [
+      {
+        "name": "Isaac Briare Trio",
+        "status": "searched-unverified",
+        "researchUrl": "https://mississippipizza.com/event/isaac-briare-trio/",
+        "note": "Venue identifies pianist from Portland now based in New Orleans. No verified trio catalog.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Isaac Briare",
+        "status": "searched-unverified",
+        "researchUrl": "https://mississippipizza.com/event/isaac-briare-trio/",
+        "note": "Same pianist confirmed, no representative release located.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-26-79aa3446280a",
+        "title": "JT WISE BAND PLAYS DEAD",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Date confirmed; individual personnel and catalog incomplete.",
+    "acts": [
+      {
+        "name": "JT Wise Band",
+        "status": "identity-hold",
+        "researchUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+        "note": "Original venue names band; band biography identifies members but exact individual recordings not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "JT Wise",
+        "status": "identity-hold",
+        "researchUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+        "note": "Original venue names band; band biography identifies members but exact individual recordings not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Maggie Wise",
+        "status": "identity-hold",
+        "researchUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+        "note": "Original venue names band; band biography identifies members but exact individual recordings not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Byron Ady",
+        "status": "identity-hold",
+        "researchUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+        "note": "Original venue names band; band biography identifies members but exact individual recordings not verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Ken Woodside",
+        "status": "identity-hold",
+        "researchUrl": "https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead",
+        "note": "Original venue names band; band biography identifies members but exact individual recordings not verified.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-no-fun-2026-12-27-3a50f6cec19f",
+        "title": "Henry Ivie-Gardner • TBA • TBA",
+        "venue": "No Fun",
+        "url": "https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Support TBA; no invented names.",
+    "acts": [
+      {
+        "name": "Henry Ivie-Gardner",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba",
+        "note": "Venue identifies guitarist; exact-name research did not find a verified Bandcamp release.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-27-de4871b7f806",
+        "title": "12/27 Jack 10, Pomegranate",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original ticket titles two artists.",
+    "acts": [
+      {
+        "name": "Jack 10",
+        "status": "identity-hold",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+        "note": "Original bill confirms name; no reliable catalog found.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Pomegranate",
+        "status": "identity-hold",
+        "researchUrl": "https://pomegranateband.bandcamp.com/music",
+        "note": "Search returned Oakland band; no independently confirmed connection to this Portland bill.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-28-31b67e5831df",
+        "title": "The Saratoga St. Band, Dovetail, Ona",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+        "date": "2026-12-28"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Original ticket names three acts.",
+    "acts": [
+      {
+        "name": "The Saratoga St. Band",
+        "status": "identity-hold",
+        "researchUrl": "https://app.opendate.io/e/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+        "note": "Original ticket names artist. Similar search hits do not establish identity.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Dovetail",
+        "status": "identity-hold",
+        "researchUrl": "https://app.opendate.io/e/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+        "note": "Original ticket names artist. Similar search hits do not establish identity.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Ona",
+        "status": "identity-hold",
+        "researchUrl": "https://app.opendate.io/e/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+        "note": "Original ticket names artist. Similar search hits do not establish identity.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-mission-theater-2026-12-31-2d4f0ff350af",
+        "title": "New Year's Eve with Garcia Birthday Band",
+        "venue": "Mission Theater",
+        "url": "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Official artist band/media page identifies Portland Grateful Dead interpreters; no verified Bandcamp release. Support unspecified.",
+    "acts": [
+      {
+        "artistId": "garcia-birthday-band-pdx",
+        "name": "Garcia Birthday Band",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.garciabirthdayband.com/band-media",
+        "note": "Confirmed band identity; targeted search found no verified Bandcamp release.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
 {
   "occurrences": [
     {
@@ -10729,7 +11913,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, priorityArtistMatches, priorityArtistLeads};
+  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, diagnoseListeningArtist, listeningIdentityLeads, priorityArtistMatches, priorityArtistLeads};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();
