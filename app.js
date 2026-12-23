@@ -1055,3 +1055,330 @@
     if (e) detail(e);
   }
 })();
+
+// Midnight is a one-off edition of the calendar masthead. Leave the home link
+// and original wordmark in place for other dates and if the artwork fails.
+(() => {
+  "use strict";
+  const template = document.getElementById("midnight-template");
+  if (!template?.content || !window.ResizeObserver) return;
+  const header = document.querySelector(".handbill-masthead");
+  const home = header.querySelector("h1 .shows-lockup");
+  const mark = home.querySelector("img");
+  // Both boundaries are midnight in Portland (PST), regardless of the visitor's zone.
+  const start = Date.parse("2026-12-23T00:00:00-08:00");
+  const end = Date.parse("2027-01-02T00:00:00-08:00");
+  let remove, timer;
+  function sync() {
+    clearTimeout(timer);
+    const now = Date.now();
+    if (now >= start && now < end) {
+      if (!remove) remove = mount();
+    } else if (remove) {
+      remove();
+      remove = null;
+    }
+    if (now < end) timer = setTimeout(sync, Math.min(86400000, (now < start ? start : end) - now));
+  }
+  if (Date.now() >= end) return;
+  window.addEventListener("pageshow", sync);
+  document.addEventListener("visibilitychange", sync);
+  sync();
+
+  function mount() {
+    const layer = document.importNode(template.content.firstElementChild, true);
+    const art = layer.querySelector("img");
+    const btn = layer.querySelector("button");
+    const canvas = layer.querySelector("canvas");
+    const ctx = canvas.getContext("2d");
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    let scale = 1;
+    function align() {
+      const box = mark.getBoundingClientRect(),
+        parent = header.getBoundingClientRect();
+      layer.style.left = box.left - parent.left + "px";
+      layer.style.top = box.top - parent.top + box.height / 2 + "px";
+      layer.style.width = box.width + "px";
+      // Render only at display resolution, capped at the source coordinate space.
+      const resolution = Math.min(640, Math.ceil(((box.width * 640) / 1848) * window.devicePixelRatio));
+      if (resolution !== canvas.width && resolution > 0) {
+        canvas.width = canvas.height = resolution;
+        scale = resolution / 640;
+      }
+    }
+    const observer = new ResizeObserver(align);
+    const controller = new AbortController();
+    const options = { signal: controller.signal };
+    let cueTimer, hideTimer, stillTimer;
+    function reveal() {
+      if (controller.signal.aborted || !art.naturalWidth || !ctx) return;
+      header.querySelector("h1").after(layer);
+      align();
+      observer.observe(header);
+      observer.observe(mark);
+      cueTimer = setTimeout(
+        () => {
+          btn.classList.add("hint");
+          hideTimer = setTimeout(() => btn.classList.remove("hint"), 1800);
+        },
+        reduced.matches ? 450 : 3500,
+      );
+    }
+    const clamp = (n, a, b) => Math.min(b, Math.max(a, n));
+    const R = 192,
+      side = 640;
+    function bloom(x, y, r, red, intensity) {
+      const g = ctx.createRadialGradient(x, y, 0, x, y, r),
+        color = red ? "255,12,25" : "255,239,217";
+      g.addColorStop(0, "rgba(" + color + "," + intensity + ")");
+      g.addColorStop(0.28, "rgba(" + color + "," + intensity * 0.48 + ")");
+      g.addColorStop(1, "rgba(" + color + ",0)");
+      ctx.fillStyle = g;
+      ctx.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+    function star(x, y, s, a) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(a);
+      ctx.scale(s, s);
+      bloom(0, 0, 58, false, 0.84);
+      ctx.fillStyle = "#fffdf3";
+      for (let i = 0; i < 4; i++) {
+        ctx.rotate(Math.PI / 4);
+        let l = i % 2 ? 66 : 32;
+        ctx.beginPath();
+        ctx.moveTo(-l, 0);
+        ctx.lineTo(0, -3);
+        ctx.lineTo(l, 0);
+        ctx.lineTo(0, 3);
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+    const PI = Math.PI,
+      sin = Math.sin,
+      cos = Math.cos;
+    const rows = 16,
+      columns = 32,
+      step = (2 * PI) / columns;
+    // Project a fixed grid of mirror tiles onto the visible hemisphere. Each tile
+    // keeps the same reflectivity as it passes the white and red stage lights.
+    const tiles = [];
+    for (let row = 0; row < rows; row++) {
+      let p = ((row - 8) * PI) / rows,
+        q = p + PI / rows;
+      for (let col = 0; col < columns; col++) {
+        let z = sin((row + 1) * 9.35 + col * 78.23) * 925.715;
+        tiles.push({
+          col,
+          variation: z - Math.floor(z),
+          y1: sin(p) * R,
+          y2: sin(q) * R,
+          r1: cos(p) * R,
+          r2: cos(q) * R,
+          y: sin((p + q) / 2),
+          r: cos((p + q) / 2),
+        });
+      }
+    }
+    function render(angle, litOnly = false) {
+      ctx.setTransform(scale, 0, 0, scale, canvas.width / 2, canvas.height / 2);
+      ctx.clearRect(-320, -320, 640, 640);
+      ctx.save();
+      ctx.globalAlpha = 1;
+      let lx = -0.46 + 0.24 * sin(angle * 1.72),
+        ly = -0.49 + 0.19 * sin(angle * 0.88),
+        rx = 0.68 + 0.19 * cos(angle * 1.35),
+        ry = 0.08 + 0.28 * sin(angle * 1.7);
+      if (!litOnly) {
+        ctx.beginPath();
+        ctx.arc(0, 0, R, 0, 2 * PI);
+        ctx.clip();
+        ctx.fillStyle = "#110a0b";
+        ctx.fillRect(-R, -R, R * 2, R * 2);
+        for (const f of tiles) {
+          let a = f.col * step + angle,
+            b = a + step,
+            mid = a + step / 2;
+          if (cos(mid) < -0.08) continue;
+          const x = sin(mid) * f.r,
+            y = f.y,
+            z = cos(mid) * f.r,
+            v = f.variation;
+          const sx = sin(a),
+            ex = sin(b);
+          const x1 = sx * f.r1,
+            x2 = ex * f.r1,
+            x3 = ex * f.r2,
+            x4 = sx * f.r2;
+          const y1 = f.y1 + 5 * (1 - cos(a)),
+            y2 = f.y2 + 5 * (1 - cos(a));
+          const ice = Math.exp(-((x - lx) ** 2 / 0.154 + (y - ly) ** 2 / 0.082));
+          const red = Math.exp(-((x - rx) ** 2 / 0.076 + (y - ry) ** 2 / 0.375));
+          const lower = Math.exp(-((x + 0.45) ** 2 / 0.09 + (y - 0.57) ** 2 / 0.032));
+          const rim = (1 - z) ** 3;
+          const stripes = (0.5 + 0.5 * sin(11 * x - 2 * y + f.variation * 3 + angle * 0.5)) ** 4;
+          let silver =
+            (10 + 30 * v * v + 48 * stripes + 140 * rim + 314 * ice + 142 * lower) * (0.48 + 0.76 * v);
+          let blood = (286 * red + rim * 140 + 45 * stripes) * (0.18 + v * 0.93);
+          if (x > 0.1) silver *= 0.22 + 0.25 * v;
+          if (x < -0.06) blood *= 0.1;
+          ctx.beginPath();
+          ctx.moveTo(x1, y1);
+          ctx.lineTo(x2, y1);
+          ctx.lineTo(x3, y2);
+          ctx.lineTo(x4, y2);
+          ctx.closePath();
+          ctx.fillStyle =
+            "rgb(" +
+            Math.round(silver + blood + 4) +
+            "," +
+            Math.round(silver * 0.97 + blood * 0.055) +
+            "," +
+            Math.round(silver * 0.91 + blood * 0.083) +
+            ")";
+          ctx.fill();
+          ctx.strokeStyle = "#0c0809";
+          ctx.lineWidth = 2.3;
+          ctx.stroke();
+          ctx.beginPath();
+          ctx.moveTo(x4 + 1, y2 - 2);
+          ctx.lineTo(x1 + 1, y1 + 1);
+          ctx.lineTo(x2 - 1, y1 + 1);
+          ctx.lineWidth = 1.18;
+          ctx.strokeStyle = x > 0 ? "rgba(255,156,147,.42)" : "rgba(255,248,233,.63)";
+          ctx.stroke();
+        }
+      }
+      ctx.restore();
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      bloom(rx * R, ry * R, 141, true, 0.62);
+      bloom(lx * R, ly * R, 90, false, 0.53);
+      bloom(205, 34 + 45 * sin(angle), 106, true, 0.33);
+      bloom(-205, -25 + 34 * cos(angle), 99, true, 0.24);
+      star(lx * R, ly * R, 1 + 0.29 * cos(angle * 1.7), angle * 0.31);
+      star(rx * R, ry * R, 0.85 + 0.28 * sin(angle * 2), -angle * 0.4);
+      star(-106 + 29 * sin(angle), 108, 0.52 + 0.26 * cos(angle * 1.2), angle * 0.47);
+      ctx.restore();
+    }
+
+    let angle = 0,
+      velocity = 0,
+      frame = 0,
+      last = 0,
+      blend = 0,
+      hold = null,
+      suppress = false;
+    function stop() {
+      cancelAnimationFrame(frame);
+      clearTimeout(stillTimer);
+      frame = velocity = blend = 0;
+      hold = null;
+      canvas.style.opacity = "0";
+    }
+    function advance(now) {
+      frame = 0;
+      const dt = clamp((now - last) / 1000, 0, 0.055);
+      last = now;
+      if (!hold) {
+        angle += velocity * dt;
+        velocity *= Math.exp(-1.42 * dt);
+      }
+      const moving = hold || Math.abs(velocity) > 0.23;
+      blend = clamp(blend + (moving ? dt * 8 : -dt * 3.7), 0, 1);
+      if (!moving && !blend) {
+        stop();
+        return;
+      }
+      render(angle);
+      canvas.style.opacity = String(blend);
+      if (!hold || blend < 1) frame = requestAnimationFrame(advance);
+    }
+    function animate() {
+      btn.classList.add("played");
+      if (!frame) {
+        last = performance.now();
+        frame = requestAnimationFrame(advance);
+      }
+    }
+    btn.addEventListener("click", (e) => {
+      // A completed drag also generates a click. Keyboard activation has no click count.
+      if (suppress && e.detail) {
+        suppress = false;
+        return;
+      }
+      if (reduced.matches) {
+        btn.classList.add("played");
+        stop();
+        angle += 1.9;
+        render(angle, true);
+        canvas.style.opacity = "1";
+        stillTimer = setTimeout(stop, 950);
+        return;
+      }
+      velocity = clamp(Math.abs(velocity) + 4.7, 4.7, 7.4) * (velocity < 0 ? -1 : 1);
+      animate();
+    });
+    btn.addEventListener("pointerdown", (e) => {
+      if (!e.isPrimary || e.button !== 0 || hold) return;
+      suppress = false;
+      if (reduced.matches) return;
+      hold = {
+        id: e.pointerId,
+        x: e.clientX,
+        y: e.clientY,
+        t: e.timeStamp,
+        drag: false,
+        width: btn.getBoundingClientRect().width,
+      };
+      btn.setPointerCapture(e.pointerId);
+    });
+    btn.addEventListener("pointermove", (e) => {
+      if (hold?.id !== e.pointerId) return;
+      const dx = e.clientX - hold.x,
+        dy = e.clientY - hold.y;
+      if (!hold.drag) {
+        if (Math.abs(dx) < 5 || Math.abs(dx) < Math.abs(dy)) return;
+        hold.drag = true;
+        velocity = 0;
+      }
+      const da = (dx / hold.width) * 2.65;
+      angle += da;
+      velocity = clamp(0.4 * velocity + (0.6 * da * 1000) / Math.max(12, e.timeStamp - hold.t), -7.4, 7.4);
+      hold.x = e.clientX;
+      hold.y = e.clientY;
+      hold.t = e.timeStamp;
+      animate();
+    });
+    function release(e) {
+      if (hold?.id !== e.pointerId) return;
+      const cancelled = e.type !== "pointerup";
+      suppress = hold.drag || cancelled;
+      if (hold.drag && (cancelled || e.timeStamp - hold.t > 120)) velocity = 0;
+      hold = null;
+      if (blend) animate();
+    }
+    for (const event of ["pointerup", "pointercancel", "lostpointercapture"])
+      btn.addEventListener(event, release);
+    document.addEventListener(
+      "visibilitychange",
+      () => {
+        if (document.hidden) stop();
+      },
+      options,
+    );
+    reduced.addEventListener("change", stop, options);
+    if (art.complete && art.naturalWidth) reveal();
+    else art.addEventListener("load", reveal, { once: true });
+    return () => {
+      controller.abort();
+      clearTimeout(cueTimer);
+      clearTimeout(hideTimer);
+      stop();
+      observer.disconnect();
+      if (document.activeElement === btn) home.focus({ preventScroll: true });
+      layer.remove();
+    };
+  }
+})();

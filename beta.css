@@ -118,3 +118,45 @@ html:has(.handbill-masthead) { overflow-anchor: none; }
 .feedback-file-summary span { flex: 1 1 80px; min-width: 0; overflow-wrap: anywhere; font-size: .875rem; }
 #feedbackRecovery { color: var(--ink); background: #342327; border: 1px solid #ce5f68; border-radius: 4px; padding: .7rem; line-height: 1.45; margin: .4rem 0; }
 #feedbackFlyerError { color: #f0a8ae; }
+
+/* Midnight sits over the calendar wordmark without changing the sticky header's height. */
+.midnight {
+  position: absolute;
+  pointer-events: none;
+  transform: translateY(-50%);
+  background: #171717;
+}
+.midnight .midnight-art { display: block; width: 100%; height: auto; }
+.midnight canvas, .midnight-spin {
+  position: absolute;
+  /* The ball is centered at (868, 254) in the 1848 × 480 artwork. */
+  left: 46.97%;
+  top: 52.92%;
+  transform: translate(-50%, -50%);
+  height: auto;
+}
+.midnight canvas { width: 34.63%; }
+.midnight-spin {
+  width: max(44px, 21.1%);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  pointer-events: auto;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.midnight-spin:active { cursor: grabbing; }
+.midnight-spin:focus-visible { outline: 2px solid #eeeae0; outline-offset: 2px; box-shadow: 0 0 0 5px #171717; }
+.midnight-cue { display: block; width: 100%; pointer-events: none; opacity: 0; transition: opacity .3s; }
+.midnight-spin:is(.hint, :focus-visible) .midnight-cue { opacity: .92; }
+@media (hover: hover) and (pointer: fine) {
+  .midnight-spin:hover .midnight-cue { opacity: .92; }
+}
+.midnight-spin.played .midnight-cue { opacity: 0; transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .midnight-cue { transition: none; }
+}

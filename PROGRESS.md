@@ -4,6 +4,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 23 — Midnight holiday masthead (proposed)
+
+One temporary calendar header for December 23, 2026 through January 1, 2027 in Portland. Keep the regular home link, footer and page titles. A brief arrow hints at the mirror ball. Tap, flick or use the keyboard to spin it. Reduced motion gives a still glint. No new storage, tracking, services or changes to events.
+
+Local Chromium checks covered both Portland midnight boundaries on an open page with a different browser timezone, the January 2 reload, focus recovery, target alignment at 320, 390 and 1280 px, activation, reduced motion and search. The preview uses the same bundled art as the calendar. Review on a phone and owner merge remain pending. The calendar restores the regular mark automatically. The embedded asset can be removed in a later cleanup.
+
 ## December 22 — Coffin Club NYE feature and next listening evidence batch (proposal)
 
 After #378 merged, owner requested the Dec 31 Altar De Fey / Deathcharge bill in Featured. Reopened the [venue's exact original VenuePilot listing](https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a): date, venue, roster, age, 8 PM doors and sold-out advance tickets are explicit. Earlier flyer said 8:30 PM performance, current ticket says 9 PM. Preserve both in the description and display only common 8 PM doors; do not infer door admission. The exact prior clock-discrepancy review is superseded by the doors-only representation; other status holds, changes to the dated identity, and newer source evidence are not cleared. Treat the exact currently confirmed original venue ticket listing as organizer evidence (no general trust changes). Retain the original poster reference and add a narrow owner occurrence override. Dec 28 selector replay includes this bill first and standing-priority High on Fire next, five total; no featured gates relaxed. It remains outside the current week.
