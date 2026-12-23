@@ -3475,6 +3475,45 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "lab-rat-pdx": {
+    "name": "LAB RAT",
+    "styles": [
+      "Punk",
+      "Hardcore"
+    ],
+    "url": "https://labratpdx.bandcamp.com/album/lab-rat",
+    "checkedAt": "2026-12-22",
+    "basis": "Artist's catalog identifies Portland hardcore punk and explicitly lists the New Year's Brawl with War Hero and Conspire. Owner supplied matching official Share/Embed.",
+    "evidenceUrl": "https://labratpdx.bandcamp.com/album/lab-rat",
+    "identityUrls": [
+      "https://labratpdx.bandcamp.com/",
+      "https://labratpdx.bandcamp.com/album/lab-rat"
+    ]
+  },
+  "conspire-pdx": {
+    "name": "Conspire",
+    "styles": [],
+    "url": "https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep",
+    "checkedAt": "2026-12-22",
+    "basis": "Artist-owned catalog identifies Portland Conspire; original Mother Foucault's Bookshop listing links this release for Conspire. The New Year's Brawl organizer and Lab Rat artist catalog name Conspire. Owner supplied the matching original Conspire Share/Embed after the unrelated City of Industry album was rejected.",
+    "evidenceUrl": "https://www.motherfoucaultsbookshop.com/calendar-list/punk-and-shoegaze-night-fell-off-from-seattledwelling-unit-boryconspire",
+    "identityUrls": [
+      "https://conspirepdx.bandcamp.com/",
+      "https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep"
+    ]
+  },
+  "war-hero-pdx": {
+    "name": "WAR HERO",
+    "styles": [],
+    "url": "https://503-war-hero.bandcamp.com/album/war-hero",
+    "checkedAt": "2026-12-22",
+    "basis": "Artist-owned release identifies Portland WAR HERO, recorded in Portland. Owner supplied matching official Share/Embed; exact dated organizer and Lab Rat artist catalog name War Hero.",
+    "evidenceUrl": "https://503-war-hero.bandcamp.com/album/war-hero",
+    "identityUrls": [
+      "https://503-war-hero.bandcamp.com/",
+      "https://503-war-hero.bandcamp.com/album/war-hero"
+    ]
+  },
   "pdx-hustle-pdx": {
     "name": "PDX Hustle",
     "styles": [],
@@ -5381,7 +5420,11 @@
     "name": "ZEKE",
     "styles": ["Punk", "Hardcore"],
     "url": "https://houndgawd.com/pages/zeke",
-    "basis": "The band's label identifies the Seattle hardcore punk and speedrock act; the original December 30 Roseland bill explicitly names ZEKE as support."
+    "basis": "The band's label identifies the Seattle hardcore punk and speedrock act; the original December 30 Roseland bill explicitly names ZEKE as support. Owner supplied the matching original Bandcamp Share/Embed on December 22.",
+    "identityUrls": [
+      "https://zekeband.bandcamp.com/",
+      "https://zekeband.bandcamp.com/album/hellbender"
+    ]
   },
   "tesseract": {
     "name": "TesseracT",
@@ -7804,6 +7847,36 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "review-kenton-club-2026-12-31-new-years-brawl",
+      "title": "New Years Brawl: Lab Rat / Conspire / War Hero",
+      "venue": "Kenton Club",
+      "url": "https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/",
+  "checkedAt": "2026-12-22",
+  "rosterComplete": false,
+  "notes": "Original dated organizer confirms the three billed acts; Lab Rat's own Bandcamp confirms the same show. American Spectrum appears on venue roster with role unconfirmed, so full roster remains held. Owner supplied matching original Share/Embed codes for all three named artists.",
+  "acts": [
+    {
+      "name": "LAB RAT",
+      "artistId": "lab-rat-pdx"
+    },
+    {
+      "name": "Conspire",
+      "artistId": "conspire-pdx"
+    },
+    {
+      "name": "WAR HERO",
+      "artistId": "war-hero-pdx"
+    }
+  ]
+},
 {
   "occurrences": [
     {

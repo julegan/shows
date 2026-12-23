@@ -144,6 +144,31 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // Owner-supplied original Share/Embed codes for the Dec 31 Kenton Club bill.
+  "conspire-pdx": {
+    "name": "Conspire",
+    "release": "Turn A Blind Eye EP",
+    "albumId": "908239145",
+    "checkedAt": "2026-12-22",
+    "url": "https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=908239145/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "lab-rat-pdx": {
+    "name": "LAB RAT",
+    "release": "LAB RAT",
+    "albumId": "2633184677",
+    "checkedAt": "2026-12-22",
+    "url": "https://labratpdx.bandcamp.com/album/lab-rat",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=2633184677/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "war-hero-pdx": {
+    "name": "WAR HERO",
+    "release": "WAR HERO",
+    "albumId": "2247715634",
+    "checkedAt": "2026-12-22",
+    "url": "https://503-war-hero.bandcamp.com/album/war-hero",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=2247715634/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
   "tara-clerkin-trio-bristol": {
     "name": "Tara Clerkin Trio",
     "release": "On The Turning Ground",
@@ -376,6 +401,12 @@
       name: "Marcia Bassett", genre: "Noise & experimental", release: "Endless Parabolas (with Bob Bellerue)", albumId: "3885736339", checkedAt: "2026-12-20",
       url: "https://humanhoodrecordings.bandcamp.com/album/endless-parabolas",
       evidenceUrl: "https://bandcampblog.wordpress.com/tag/marcia-bassett/"
+    },
+    // December 22: owner-supplied official Share/Embed on the Dec 30 Roseland bill.
+    "zeke-seattle": {
+      name: "ZEKE", genre: "Punk", release: "Hellbender", albumId: "4293275129", checkedAt: "2026-12-22",
+      url: "https://zekeband.bandcamp.com/album/hellbender",
+      evidenceUrl: "https://bandcamp.com/EmbeddedPlayer/album=4293275129/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
     },
     "high-on-fire": {
       name: "High on Fire", genre: "Metal", release: "Cometh The Storm", albumId: "3862597882", checkedAt: "2026-12-20",

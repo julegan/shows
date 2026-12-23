@@ -473,6 +473,31 @@ const canonicalContext={window:{}};
 require("node:vm").runInNewContext(require("node:fs").readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8"),canonicalContext);
 const canonical=canonicalContext.window.SHOWS_EVENTS;
 const byId=id=>canonical.find(e=>e.id===id);
+
+// Owner supplied ZEKE's original Hellbender Share/Embed for the exact Dec 30 bill.
+const highOnFire = byId("auto-roseland-2026-12-30-e9b883896dc5");
+assert(highOnFire, "Canonical Roseland bill must exist");
+const zekeRelease = "https://zekeband.bandcamp.com/album/hellbender";
+const zekeEmbed = "https://bandcamp.com/EmbeddedPlayer/album=4293275129/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/";
+const billLineup = program.prepare([highOnFire])[0].musicLineup;
+assert.deepEqual(billLineup.map(a=>[a.artistId,...program.playerType(a)]),[
+  ["high-on-fire","album","3862597882"],["zeke-seattle","album","4293275129"]
+]);
+const zeke = billLineup.find(a=>a.artistId==="zeke-seattle");
+assert.equal(zeke.release,"Hellbender");
+assert.equal(zeke.url,zekeRelease);
+assert.equal(zeke.evidenceUrl,zekeEmbed);
+assert.equal(zeke.checkedAt,"2026-12-22");
+for(const url of ["https://zekeband.bandcamp.com/",zekeRelease,"https://houndgawd.com/pages/zeke"]){
+  const event=make("future-zeke",{title:"ZEKE",startsAt:"2027-01-10T20:00:00-08:00",sourcePerformers:[{name:"Zeke",urls:[url]}]});
+  const act=program.prepare([event])[0].musicLineup.find(a=>a.artistId==="zeke-seattle");
+  assert.deepEqual(program.playerType(act),["album","4293275129"]);
+}
+for(const urls of [[],["https://unrelated-zeke.bandcamp.com/"]]){
+  const event=make("other-zeke",{title:"ZEKE",sourcePerformers:[{name:"ZEKE",urls}]});
+  assert(!program.prepare([event])[0].musicLineup?.some(a=>a.artistId==="zeke-seattle"||a.albumId==="4293275129"));
+}
+
 const patio=byId("auto-alberta-street-pub-2026-12-22-11897cf97a03");
 const cully=byId("auto-alberta-street-pub-2026-12-22-f6cb9aae5a00");
 const sagal=byId("auto-revolution-hall-2026-12-21-5527a62d0366");
@@ -545,3 +570,29 @@ for (const [name, url] of [["Ben Rice","https://benricemusic.bandcamp.com/"],["J
   const other=make("different-"+name,{title:name,sourcePerformers:[{name,urls:[url]}]});
   assert(!reviewedArtistIdentities(other).some(a=>a.name===name));
 }
+
+// Dec 31 Kenton Club: all three owner-supplied original embeds, matching
+// the exact bill and correct Portland Conspire identity.
+const newYearsBrawl=byId("review-kenton-club-2026-12-31-new-years-brawl");
+assert(newYearsBrawl);
+const brawlLineup=program.prepare([newYearsBrawl])[0].musicLineup;
+assert.deepEqual(brawlLineup.map(a=>[a.artistId,program.playerType(a)]),[
+  ["lab-rat-pdx",["album","2633184677"]],["conspire-pdx",["album","908239145"]],["war-hero-pdx",["album","2247715634"]]
+]);
+assert.equal(brawlLineup[1].url,"https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep");
+assert.equal(brawlLineup[1].release,"Turn A Blind Eye EP");
+assert.equal(brawlLineup[1].evidenceUrl,"https://bandcamp.com/EmbeddedPlayer/album=908239145/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/");
+for(const [id, name, url, albumId] of [["lab-rat-pdx","LAB RAT","https://labratpdx.bandcamp.com/album/lab-rat","2633184677"],["conspire-pdx","Conspire","https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep","908239145"],["war-hero-pdx","WAR HERO","https://503-war-hero.bandcamp.com/album/war-hero","2247715634"]]){
+  const act=brawlLineup.find(a=>a.artistId===id);
+  assert.equal(act.url,url);
+  if(albumId)assert.equal(act.evidenceUrl.startsWith("https://bandcamp.com/EmbeddedPlayer/album="+albumId+"/"),true);
+  const future=make("future-"+id,{title:name,sourcePerformers:[{name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),albumId?["album",albumId]:null);
+  assert(!program.prepare([make("name-only-"+id,{title:name,sourcePerformers:[{name,urls:[]} ]})])[0].musicLineup?.some(a=>a.artistId===id));
+}
+const changedBrawl={...newYearsBrawl,title:"Different bill"};
+assert.equal(reviewedListeningBill(changedBrawl),null);
+assert.deepEqual(program.prepare([changedBrawl])[0].musicLineup.map(a=>a.artistId),["lab-rat-pdx"],"Only independently source-linked Lab Rat may survive changed bill title");
+assert(!program.prepare([{...changedBrawl,sourcePerformers:[]}])[0].musicLineup?.length);
+const falseConspire=make("wrong-conspire",{title:"Conspire",sourcePerformers:[{name:"Conspire",urls:["https://cityofindustry.bandcamp.com/album/conspire-conspire-conspire"]}]});
+assert(!program.prepare([falseConspire])[0].musicLineup?.some(a=>a.artistId==="conspire-pdx"||a.albumId==="1786919796"));
