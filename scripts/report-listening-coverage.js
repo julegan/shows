@@ -4,7 +4,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const program = require("../program");
-const {eligible,reviewedArtistBill,reviewedListeningBill} = require("../listing-tags");
+const {eligible,reviewedArtistBill,reviewedListeningBill,listeningIdentityLeads} = require("../listing-tags");
 const {extractLineupCandidates} = require("./lineup-candidates");
 const offset = (from,day) => Math.round((Date.parse(day+"T12:00:00Z")-Date.parse(from+"T12:00:00Z"))/86400000);
 const priority = days => days <= 1 ? "P0" : days <= 6 ? "P1" : days <= 18 ? "P2" : "P3+";
@@ -32,10 +32,10 @@ function coverage(records, from) {
       const deferred = match && a.deferEmbedTo && a.deferEmbedTo!==a.artistId &&
         playable.some(p=>p.artistId===a.deferEmbedTo);
       return {...a,status:match?(program.playerType(match)?"player":deferred?"embed-deferred":"embed-needed"):
-        a.artistId?"player-or-link-missing":a.status,url:match?.url};
+        a.artistId&&!["identity-hold","searched-unverified"].includes(a.status)?"player-or-link-missing":a.status,url:match?.url};
     });
     const add = (a,status) => {
-      if (!a.name || acts.some(x=>a.artistId&&x.artistId===a.artistId||nameKey(x.name)===nameKey(a.name))) return;
+      if (!a.name || acts.some(x=>a.artistId&&x.artistId===a.artistId||nameKey(x.name)===nameKey(a.name)||(x.aliases||[]).some(n=>nameKey(n)===nameKey(a.name)))) return;
       acts.push({...a,status});
     };
     for(const a of playable) add(a,"player");
@@ -61,6 +61,12 @@ function coverage(records, from) {
         for(const name of candidates) add({name},"research-needed");
       }
     }
+    // Names in the queue may be homonyms. Prior research is a lead only;
+    // the actual exact bill or verified profile link must establish continuity.
+    for (const a of acts) {
+      if (["player","embed-needed","embed-deferred"].includes(a.status)) continue;
+      a.identityLeads = listeningIdentityLeads(a.name);
+    }
     const unreviewedNames = acts.filter(a=>a.status==="research-needed"||a.status==="player-or-link-missing");
     const deferredEmbeds = linkOnly.filter(a=>acts.some(r=>r.artistId===a.artistId&&r.status==="embed-deferred"));
     const actionableEmbeds = linkOnly.filter(a=>!deferredEmbeds.some(r=>r.artistId===a.artistId));
@@ -79,12 +85,19 @@ function coverage(records, from) {
     unresolvedArtistOccurrences:group.reduce((n,e)=>n+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).length,0),
     unverifiedRosters:group.filter(e=>e.rosterUnverified).length});
   const p0=events.filter(e=>e.priority==="P0");
+  const listingIdentityEvidence = (e,a) => {
+    const review = e.acts.find(x=>x.artistId===a.artistId);
+    const verified = listeningIdentityLeads(a.name).find(x=>x.artistId===a.artistId);
+    return {checkedAt:review?.checkedAt||verified?.checkedAt,sourceUrl:e.sourceUrl||e.url,
+      evidenceUrl:verified?.evidenceUrl||review?.researchUrl,basis:verified?.basis||review?.note};
+  };
   const punch = new Map();
   for (const e of events) for (const a of e.actionableEmbeds) {
     // Include exact source-linked artists as research leads, not global identities.
     if (!a.artistId) continue;
     const item = punch.get(a.artistId) || {artistId:a.artistId,name:a.name,url:a.url,
-      nearestDate:e.date,sourceOnly:a.artistId.startsWith("bandcamp-link-"),appearances:0,events:[]};
+      nearestDate:e.date,sourceOnly:a.artistId.startsWith("bandcamp-link-"),profileOnly:!/(?:\/album\/|\/track\/)/.test(a.url),
+      identityEvidence:listingIdentityEvidence(e,a),appearances:0,events:[]};
     item.appearances += 1;
     item.events.push({id:e.id,date:e.date,title:e.title,venue:e.venue,url:e.url});
     punch.set(a.artistId,item);
@@ -115,7 +128,7 @@ function report(c) {
     "; every named research obligation reviewed: "+(c.p0ReviewComplete?"yes":"no")+
     "; all actionable player/identity/roster gaps resolved: "+(c.p0Resolved?"yes":"no")+".");
   lines.push("Owner-deferred individual recordings are still direct links, never counted as players or globally resolved identities.");
-  lines.push("A hold is an explicit outstanding obligation, never a claim that the artist lacks Bandcamp. Do not advance to P1 while actionable P0 gaps remain.");
+  lines.push("A hold is an explicit outstanding obligation, never a claim that the artist lacks Bandcamp. Resolve actionable P0 gaps first; retain explicitly blocked gaps and continue identity research in later windows without marking P0 resolved.");
   for (const item of c.p0Scope) {
     const e=c.events.find(e=>e.id===item.id);
     lines.push("", "- "+safe(item.venue)+" · "+safe(item.title)+" · "+item.scope+
@@ -127,7 +140,7 @@ function report(c) {
   }
   lines.push("","## Verified links awaiting independently retrievable players","");
   if (!c.embedPunchList.length) lines.push("None.");
-  for (const item of c.embedPunchList) lines.push("- "+safe(item.name)+" · "+item.url+" · nearest "+item.nearestDate+(item.sourceOnly?" · source-linked research lead":"")+
+  for (const item of c.embedPunchList) lines.push("- "+safe(item.name)+" · "+item.url+" · nearest "+item.nearestDate+(item.sourceOnly?" · source-linked research lead":"")+(item.profileOnly?" · release selection also needed":"")+(item.identityEvidence?.evidenceUrl?" · identity evidence: "+item.identityEvidence.evidenceUrl:"")+
     " · "+item.appearances+" affected appearance"+(item.appearances===1?"":"s")+" · "+
     item.events.map(e=>safe(e.venue)+" / "+safe(e.title)+" ("+e.id+")").join("; "));
   lines.push("","## Review queue — earliest first","");
@@ -135,7 +148,7 @@ function report(c) {
     lines.push("- "+e.date+" · "+safe(e.venue)+" · "+safe(e.title)+" · "+e.url+
       (e.actionableEmbeds.length?" · embed needed: "+e.actionableEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
       (e.deferredEmbeds.length?" · deferred individual recordings: "+e.deferredEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
-      (e.acts.some(a=>!["player","embed-needed","embed-deferred"].includes(a.status))?" · Bandcamp/identity unverified: "+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).map(a=>safe(a.name)+" ("+a.status+")").join(", "):"")+
+      (e.acts.some(a=>!["player","embed-needed","embed-deferred"].includes(a.status))?" · Bandcamp/identity unverified: "+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).map(a=>safe(a.name)+" ("+a.status+(a.checkedAt?", checked "+a.checkedAt:"")+(a.researchUrl?", evidence "+a.researchUrl:"")+(a.identityLeads?.length?", prior identity leads: "+a.identityLeads.map(x=>safe(x.artistId)+" "+x.url).join("; "):"")+")").join(", "):"")+
       (e.rosterUnverified?" · roster incomplete/unverified"+(e.unresolved.length?": "+e.unresolved.map(safe).join(", "):""):""));
   }
   return lines.join("\n");
@@ -149,3 +162,4 @@ if (require.main === module) {
   process.stdout.write((process.argv.includes("--json")?JSON.stringify(result,null,2):report(result))+"\n");
 }
 module.exports={coverage,report};
+
