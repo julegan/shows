@@ -377,6 +377,12 @@
       url: "https://humanhoodrecordings.bandcamp.com/album/endless-parabolas",
       evidenceUrl: "https://bandcampblog.wordpress.com/tag/marcia-bassett/"
     },
+    // December 22: owner-supplied official Share/Embed on the Dec 30 Roseland bill.
+    "zeke-seattle": {
+      name: "ZEKE", genre: "Punk", release: "Hellbender", albumId: "4293275129", checkedAt: "2026-12-22",
+      url: "https://zekeband.bandcamp.com/album/hellbender",
+      evidenceUrl: "https://bandcamp.com/EmbeddedPlayer/album=4293275129/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+    },
     "high-on-fire": {
       name: "High on Fire", genre: "Metal", release: "Cometh The Storm", albumId: "3862597882", checkedAt: "2026-12-20",
       url: "https://highonfire.bandcamp.com/album/cometh-the-storm",

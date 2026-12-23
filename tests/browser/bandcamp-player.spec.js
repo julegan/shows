@@ -153,3 +153,17 @@ test('ordinary upcoming DJ listing offers a verified track and a profile link wi
   await expect(sheet).toBeHidden();
   await expect(sheet.locator('iframe')).toHaveCount(0);
 });
+
+test('December 30 High on Fire bill offers both verified Bandcamp players', async ({page}) => {
+  await page.clock.setFixedTime(new Date('2026-12-22T12:00:00-08:00'));
+  await page.route('**/analytics.js*', route => route.fulfill({contentType:'application/javascript',body:''}));
+  await page.route('https://**/*', route => route.abort());
+  await page.route('https://bandcamp.com/EmbeddedPlayer/**', route => route.fulfill({contentType:'text/html',body:'<p>Provider fixture</p>'}));
+  await page.goto('http://127.0.0.1:8000/?event=auto-roseland-2026-12-30-e9b883896dc5');
+  const lineup=page.locator('#eventDialog').getByRole('region',{name:'Listen to the lineup'});
+  await expect(lineup.getByRole('button',{name:'Load player for High on Fire'})).toBeVisible();
+  await expect(lineup.getByRole('link',{name:'Open on Bandcamp'})).toHaveCount(2);
+  await expect(lineup.locator('a[href="https://zekeband.bandcamp.com/album/hellbender"]')).toBeVisible();
+  await lineup.getByRole('button',{name:'Load player for ZEKE'}).click();
+  await expect(lineup.locator('iframe')).toHaveAttribute('src',/album=4293275129\/size=large\/tracklist=false\/artwork=small\//);
+});

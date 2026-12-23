@@ -5381,7 +5381,11 @@
     "name": "ZEKE",
     "styles": ["Punk", "Hardcore"],
     "url": "https://houndgawd.com/pages/zeke",
-    "basis": "The band's label identifies the Seattle hardcore punk and speedrock act; the original December 30 Roseland bill explicitly names ZEKE as support."
+    "basis": "The band's label identifies the Seattle hardcore punk and speedrock act; the original December 30 Roseland bill explicitly names ZEKE as support. Owner supplied the matching original Bandcamp Share/Embed on December 22.",
+    "identityUrls": [
+      "https://zekeband.bandcamp.com/",
+      "https://zekeband.bandcamp.com/album/hellbender"
+    ]
   },
   "tesseract": {
     "name": "TesseracT",

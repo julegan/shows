@@ -473,6 +473,31 @@ const canonicalContext={window:{}};
 require("node:vm").runInNewContext(require("node:fs").readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8"),canonicalContext);
 const canonical=canonicalContext.window.SHOWS_EVENTS;
 const byId=id=>canonical.find(e=>e.id===id);
+
+// Owner supplied ZEKE's original Hellbender Share/Embed for the exact Dec 30 bill.
+const highOnFire = byId("auto-roseland-2026-12-30-e9b883896dc5");
+assert(highOnFire, "Canonical Roseland bill must exist");
+const zekeRelease = "https://zekeband.bandcamp.com/album/hellbender";
+const zekeEmbed = "https://bandcamp.com/EmbeddedPlayer/album=4293275129/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/";
+const billLineup = program.prepare([highOnFire])[0].musicLineup;
+assert.deepEqual(billLineup.map(a=>[a.artistId,...program.playerType(a)]),[
+  ["high-on-fire","album","3862597882"],["zeke-seattle","album","4293275129"]
+]);
+const zeke = billLineup.find(a=>a.artistId==="zeke-seattle");
+assert.equal(zeke.release,"Hellbender");
+assert.equal(zeke.url,zekeRelease);
+assert.equal(zeke.evidenceUrl,zekeEmbed);
+assert.equal(zeke.checkedAt,"2026-12-22");
+for(const url of ["https://zekeband.bandcamp.com/",zekeRelease,"https://houndgawd.com/pages/zeke"]){
+  const event=make("future-zeke",{title:"ZEKE",startsAt:"2027-01-10T20:00:00-08:00",sourcePerformers:[{name:"Zeke",urls:[url]}]});
+  const act=program.prepare([event])[0].musicLineup.find(a=>a.artistId==="zeke-seattle");
+  assert.deepEqual(program.playerType(act),["album","4293275129"]);
+}
+for(const urls of [[],["https://unrelated-zeke.bandcamp.com/"]]){
+  const event=make("other-zeke",{title:"ZEKE",sourcePerformers:[{name:"ZEKE",urls}]});
+  assert(!program.prepare([event])[0].musicLineup?.some(a=>a.artistId==="zeke-seattle"||a.albumId==="4293275129"));
+}
+
 const patio=byId("auto-alberta-street-pub-2026-12-22-11897cf97a03");
 const cully=byId("auto-alberta-street-pub-2026-12-22-f6cb9aae5a00");
 const sagal=byId("auto-revolution-hall-2026-12-21-5527a62d0366");
