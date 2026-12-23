@@ -8,6 +8,13 @@ Only a uniquely matched first-party ticket and independently labeled SHOW time c
 | --- | --- | --- | --- |
 | No safe corrections this run | — | — | — |
 
+## Same-clock original detail proposals
+
+**Proposed detail enrichments: 0**. Missing fields only; no change in event identity or clock, no source freshness reset.
+
+| Event | Newly confirmed details | Original evidence |
+| --- | --- | --- |
+
 ## Strict boundaries
 
 - Explicit original year/day, room, full showtime distinct from doors, and an official ticket permalink.
