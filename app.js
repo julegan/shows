@@ -879,6 +879,15 @@
     }
   });
   $("fromDate").value = state.start;
+  // The styled date hides the browser's small calendar icon. Make the whole
+  // field open the picker, but never trigger it just by focusing the input.
+  $("fromDate").addEventListener("click", event => {
+    try {
+      event.currentTarget.showPicker?.();
+    } catch {
+      // Keep the native click behavior if the browser blocks showPicker.
+    }
+  });
   for (const el of document.querySelectorAll("[data-view]")) el.addEventListener("click", () => {
     if (venueKey) {
       venueKey=null;

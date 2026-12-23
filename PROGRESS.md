@@ -4,6 +4,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 23 — From date picker (proposed)
+
+On the live calendar after #382, clicking the displayed date focused the field but left the calendar closed in desktop and touch-emulated Chromium. Only the invisible calendar icon at the right edge worked. Request the native picker on a direct click or tap anywhere on the field. Opening Filters and tabbing into the date should leave it closed.
+
+Local Chromium reported the native picker open at the center and right edge at 1366 and 390 px. Changing the date to December 31 updated the label and listings. Browser tests cover intentional activation separately from focus. Physical phone verification remains open.
+
 ## December 23 — Midnight holiday masthead (proposed)
 
 One temporary calendar header for December 23, 2026 through January 1, 2027 in Portland. Keep the regular home link, footer and page titles. A brief arrow hints at the mirror ball. Tap, flick or use the keyboard to spin it. Reduced motion gives a still glint. No new storage, tracking, services or changes to events.
