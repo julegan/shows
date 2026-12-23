@@ -45,7 +45,12 @@
     }
   };
   const featuredExclusions = new Set(["auto-the-off-beat-2026-12-12-ccaeaa88a3da"]); // #288: unresolved status
+  const coffinNYE = "the-coffin-club-new-years-eve-ball-2026-12-31";
+  const coffinNYEUrl = "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a";
+  const coffinNYEIdentity = e => e.id===coffinNYE && e.title==="New Year's Eve Ball: Altar De Fey / Deathcharge" &&
+    e.venue==="The Coffin Club" && e.url===coffinNYEUrl && String(e.startsAt||"").slice(0,10)==="2026-12-31";
   const featuredOverrides = [
+    coffinNYE,
     "auto-black-water-2026-12-18-b020152f227a",
     "auto-twilight-2026-12-17-0e8fa286da6f",
     yob,
@@ -84,7 +89,7 @@
       types.some(t=>t==="DJ sets"||t==="Dance parties") && !types.includes("Karaoke") &&
       styles.some(t=>core.test(t)) && styles.every(t=>core.test(t)||adjacent.test(t)));
   }
-  const explicitEventOverride=e=>featuredRank.has(e.id);
+  const explicitEventOverride=e=>featuredRank.has(e.id) && (e.id!==coffinNYE || coffinNYEIdentity(e));
   const priorityArtists=e=>listingTags.priorityArtistMatches(e);
   const featureOverride=e=>explicitEventOverride(e)||priorityArtists(e).length>0;
   const billKey=e=>String(e.title||"").toLowerCase().replace(/\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:am|pm)\s*show\s*$/i,"").trim();
@@ -950,6 +955,23 @@
         sources:[...(e.sources||[]),{name:"Alberta Street Pub current calendar",url:calendar,kind:"organizer",checkedAt}]};
     return e;
   }
+  // The current promoter ticket explicitly confirms the event and 8 PM doors.
+  // The earlier flyer and ticket disagree on showtime, so display only the
+  // agreed doors clock. Do not clear unrelated status holds or newer evidence.
+  function reviewedCoffinNYE(e) {
+    const checkedAt="2026-12-22";
+    const priorClockHold="Showtime discrepancy: original flyer says 8:30 PM; ticket page says 9 PM. Confirm with venue.";
+    if(!coffinNYEIdentity(e)||e.sourceCheckedAt>checkedAt||
+       e.startsAt!=="2026-12-31T21:00:00-08:00"||e.doorsAt!=="2026-12-31T20:00:00-08:00"||
+       e.statusReview!==priorClockHold||
+       /cancel|postpon|reschedul|withdrawn|unconfirmed/i.test(String(e.status||e.eventStatus||"")))return e;
+    return {...e,startsAt:e.doorsAt,startTimeKind:"doors",statusReview:undefined,
+      sourceCheckedAt:checkedAt,subtitle:"Advance tickets sold out · confirm door availability",
+      price:"Advance sold out · check with venue for door availability",
+      description:"Altar De Fey and Deathcharge, plus DJ Crankenstein in the crypt and DJs Tobias and Queen Amygdala on the main level. Doors 8 PM. The current original ticket page lists a 9 PM show; the earlier flyer lists 8:30 PM. Confirm performance time and door admission with the venue; advance tickets are sold out.",
+      verificationMethod:"Rechecked the venue's official, event-specific VenuePilot ticket listing; date, venue and roster match, doors agree with prior flyer. Show clock remains disputed, so only doors are displayed. Advance ticket inventory explicitly sold out.",
+      sources:[...(e.sources||[]),{name:"The Coffin Club — current official event ticket listing",url:coffinNYEUrl,kind:"organizer",checkedAt}]};
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -958,7 +980,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedFeaturedOccurrence).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);
