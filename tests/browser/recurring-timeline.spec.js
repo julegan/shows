@@ -97,3 +97,34 @@ for (const width of [320,390,1280]) {
     await expect(guest).toHaveCount(0);
   });
 }
+
+test('reviewed Church of Hive Sundays retain Weekly across guest bills and categories', async ({page}) => {
+  const url = n=>'https://www.startheaterportland.com/tm-event/church-of-hive'+(n?'-'+n:'')+'/';
+  const hive=(id,title,date,n,extra={})=>listing(id,title,date,21,{
+    venue:'Star Theater',category:'Music',url:url(n),
+    sources:[{kind:'organizer',url:url(n),checkedAt:'2026-12-21'}],...extra});
+  const dates=[
+    hive('hive-guests','CHURCH OF HIVE : SKULLY : AURORA','2026-12-27','',{sourceBilling:'Skully and Aurora'}),
+    hive('hive-jan3','CHURCH OF HIVE','2027-01-03',2,{sourcePerformers:[{name:'Different DJ'}]}),
+    hive('hive-jan10','CHURCH OF HIVE','2027-01-10',3,{category:'Unclassified'}),
+    hive('hive-jan17','CHURCH OF HIVE','2027-01-17',4),
+    hive('hive-unverified','CHURCH OF HIVE','2026-12-27',5,{sources:[]}),
+    hive('hive-status','CHURCH OF HIVE','2026-12-27',6,{statusReview:'Postponed'}),
+    hive('hive-other-venue','CHURCH OF HIVE','2026-12-27',7,{venue:'Other Hall'}),
+    hive('hive-other-url','CHURCH OF HIVE','2026-12-27',8,{url:'https://example.org/other',sources:[{kind:'organizer',url:'https://example.org/other',checkedAt:'2026-12-21'}]}),
+    hive('hive-weekday','CHURCH OF HIVE','2026-12-28',9)
+  ];
+  await page.route('**/events.js',route=>route.fulfill({contentType:'application/javascript',body:'window.SHOWS_EVENTS='+JSON.stringify(dates)+';'}));
+  await page.goto(site+'?date=2026-12-27');
+  for (const id of ['hive-guests','hive-jan3','hive-jan10','hive-jan17']) {
+    const row=page.locator('.preview-event[data-event="'+id+'"]');
+    await expect(row.locator('.bill-frequency')).toHaveText('Weekly');
+  }
+  for (const id of ['hive-unverified','hive-status','hive-other-venue','hive-other-url','hive-weekday'])
+    await expect(page.locator('.preview-event[data-event="'+id+'"] .bill-frequency')).toHaveCount(0);
+  await expect(page.locator('.preview-event[data-event="hive-guests"]')).toContainText('SKULLY : AURORA');
+  await page.goto(site+'?view=places&date=2026-12-27');
+  const series=page.locator('.place-series').filter({hasText:'Church of Hive'});
+  await expect(series).toHaveCount(1);
+  await expect(series).toContainText('Weekly in listed dates · 4 upcoming');
+});

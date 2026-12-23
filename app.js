@@ -304,11 +304,31 @@
       for (const event of program.events) timelineRecurrence.set(event.id, program.frequency);
     }
   }
+  // The venue has independently published this recurring Sunday program:
+  // /tm-event/church-of-hive/ (Dec 27), -2/ (Jan 3), -3/ (Jan 10), -4/ (Jan 17).
+  // A guest DJ suffix or different source category does not change this
+  // reviewed series identity. Do not synthesize dates or relax other series' rules.
+  function reviewedRecurringProgram(event) {
+    if (event.venue !== "Star Theater" || event.movedFrom || event.statusReview ||
+        /cancel|postpon|reschedul|unconfirmed|withdrawn/i.test(String(event.status||event.eventStatus||"")) ||
+        !/^church of hive(?:\s*:\s*\S.*)?$/i.test(String(event.title||"").trim()) ||
+        !/^https:\/\/www\.startheaterportland\.com\/tm-event\/church-of-hive(?:-\d+)?\/$/i.test(event.url||"") ||
+        !event.sources?.some(s=>s.kind==="organizer" && s.url===event.url &&
+          /^\d{4}-\d{2}-\d{2}$/.test(s.checkedAt||"")) ||
+        new Date(ymd(event)+"T12:00:00Z").getUTCDay()!==0) return null;
+    return {id:"star-theater-church-of-hive",title:"Church of Hive",frequency:"Weekly"};
+  }
   function recurringPrograms(items, forTimeline=false) {
     // Do not call a series weekly/monthly based on a title or a single listing.
     // Require at least three verified occurrences at a consistent cadence.
-    const possible = new Map();
+    const possible = new Map(), reviewed = new Map();
     for (const event of items) {
+      const series = reviewedRecurringProgram(event);
+      if (series) {
+        if (!reviewed.has(series.id)) reviewed.set(series.id,{...series,events:[]});
+        reviewed.get(series.id).events.push(event);
+        continue;
+      }
       // Only independently source-backed dates count as recurrence evidence for
       // the timeline indicator. Never label changed/uncertain occurrences.
       if (forTimeline && (event.movedFrom || event.statusReview ||
@@ -320,7 +340,7 @@
       if (!possible.has(key)) possible.set(key,[]);
       possible.get(key).push(event);
     }
-    const programs = [], repeating = new Set();
+    const programs = [...reviewed.values()], repeating = new Set(programs.flatMap(series=>series.events.map(event=>event.id)));
     for (const list of possible.values()) {
       if (list.length < 3) continue;
       // Use Portland calendar dates for the timeline so DST or different
