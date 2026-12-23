@@ -3751,7 +3751,7 @@
     "url": "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
     "checkedAt": "2026-12-22",
     "evidenceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
-    "basis": "Official ticket description identifies deathrock band Altar De Fey; artist-owned catalog identifies San Francisco deathrock band. Post-Punk.com publishes the And May Love Conquer All iframe and its album destination resolves to the matching artist release.",
+    "basis": "Official ticket description identifies deathrock band Altar De Fey; artist-owned catalog identifies San Francisco deathrock band. Post-Punk.com publishes the And May Love Conquer All iframe and its album destination resolves to the matching artist release. Owner supplied the preferred The Insatiable Desire... For More album embed (604433852).",
     "identityUrls": [
       "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
       "https://altar-de-fey.bandcamp.com/album/and-may-love-conquer-all",
@@ -3761,12 +3761,13 @@
   "deathcharge-pdx": {
     "name": "Deathcharge",
     "styles": [],
-    "url": "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+    "url": "https://deathchargepdx.bandcamp.com/album/midnight-road",
     "checkedAt": "2026-12-22",
     "evidenceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
-    "basis": "Official ticket bill names Deathcharge with Altar De Fey; artist-owned catalog identifies Portland Deathcharge. No independently verified numeric player ID.",
+    "basis": "Official ticket bill names Deathcharge with Altar De Fey; artist-owned catalog identifies Portland Deathcharge. Owner supplied the MIDNIGHT ROAD album embed (4074023026).",
     "identityUrls": [
       "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+      "https://deathchargepdx.bandcamp.com/album/midnight-road",
       "https://deathchargepdx.bandcamp.com/"
     ]
   },
@@ -8831,7 +8832,7 @@
     "sourceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
     "checkedAt": "2026-12-22",
     "rosterComplete": true,
-    "notes": "Current original VenuePilot listing confirms both deathrock bands and names all three DJs: Crankenstein in the crypt; Tobias and Queen Amygdala on the main level. Altar De Fey album ID recovered from published editorial iframe; Deathcharge ID remains unverified.",
+    "notes": "Current original VenuePilot listing confirms both deathrock bands and names all three DJs: Crankenstein in the crypt; Tobias and Queen Amygdala on the main level. Owner supplied the exact album embeds for both Altar De Fey and Deathcharge.",
     "acts": [
       {
         "artistId": "altar-de-fey",
@@ -8844,7 +8845,7 @@
         "artistId": "deathcharge-pdx",
         "name": "Deathcharge",
         "status": "link-verified",
-        "researchUrl": "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+        "researchUrl": "https://deathchargepdx.bandcamp.com/album/midnight-road",
         "checkedAt": "2026-12-22"
       },
       {
