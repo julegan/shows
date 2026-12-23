@@ -96,7 +96,10 @@ const week=new Date("2026-12-28T15:00:00Z"),preparedHigh=program.prepare([high])
 assert.equal(program.priorityArtists(preparedHigh)[0].artistId,"high-on-fire");
 assert.equal(program.priorityArtists(preparedHigh)[0].sceneProfile.formedIn,"Oakland, California");
 assert.equal(program.priorityArtists(preparedHigh)[0].sceneProfile.portlandRelationship,"documented-member-connection");
-assert.equal(program.selectFeatured(program.prepare(records),week)[0].id,high.id,"Standing artist outranks ordinary genre/venue ranking");
+const nyeId="the-coffin-club-new-years-eve-ball-2026-12-31";
+const chosen=program.selectFeatured(program.prepare(records),week);
+assert.deepEqual(chosen.slice(0,2).map(e=>e.id),[nyeId,high.id],"Exact owner-picked NYE occurrence and standing High on Fire both lead the week");
+assert.equal(program.selectFeatured(program.prepare(records.filter(e=>e.id!==nyeId)),week)[0].id,high.id,"Standing artist outranks ordinary genre/venue ranking without the explicit occurrence override");
 assert(program.selectFeatured(program.prepare(records),new Date("2026-12-30T19:00:00Z")).some(e=>e.id===high.id));
 const future=make("jack-london-revue","verified-future-hof","https://www.jacklondonrevue.com/tm-event/future-high-on-fire/",{
  title:"Future performance",startsAt:"2026-12-31T20:00:00-08:00",sourceCheckedAt:today,category:"Music",
