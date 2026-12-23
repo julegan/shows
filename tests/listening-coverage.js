@@ -664,7 +664,13 @@ assert.equal(program.selectFeatured([nyePrepared],nyeNow)[0].id,coffinNYE.id);
 assert.equal(program.selectFeatured([nyePrepared],new Date("2026-12-22T10:00:00-08:00")).length,0);
 const nyeAudit=coverage([coffinNYE],"2026-12-22").events[0];
 assert.equal(nyeAudit.acts.length,5);
-assert.equal(nyeAudit.linkOnly.length,2);
+assert.deepEqual(nyeAudit.linkOnly.map(a=>a.artistId),["deathcharge-pdx"]);
+assert.deepEqual(nyeAudit.playable.map(a=>a.artistId),["altar-de-fey"]);
+assert.deepEqual(program.playerType(nyePrepared.musicLineup.find(a=>a.artistId==="altar-de-fey")),["album","1333725734"]);
+const altarFuture=make("altar-future",{title:"Altar De Fey",sourcePerformers:[{name:"Altar De Fey",urls:["https://altar-de-fey.bandcamp.com/"]}]});
+assert.deepEqual(program.playerType(program.prepare([altarFuture])[0].musicLineup[0]),["album","1333725734"]);
+const altarNamesake=make("altar-namesake",{title:"Altar De Fey",sourcePerformers:[{name:"Altar De Fey",urls:["https://wrong-altar.bandcamp.com/"]}]});
+assert(!program.prepare([altarNamesake])[0].musicLineup?.some(a=>program.playerType(a)));
 for(const changes of [{statusReview:"Event status unconfirmed"},{status:"cancelled"},{sourceCheckedAt:"2026-12-23"},{title:"Changed lineup"},{url:"https://example.org/different"}]){
  const event=program.prepare([{...coffinNYE,...changes}])[0];
  assert.equal(event.startsAt,coffinNYE.startsAt);
