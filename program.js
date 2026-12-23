@@ -144,6 +144,23 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // Owner-supplied original Share/Embed codes for the Dec 31 Kenton Club bill.
+  "lab-rat-pdx": {
+    "name": "LAB RAT",
+    "release": "LAB RAT",
+    "albumId": "2633184677",
+    "checkedAt": "2026-12-22",
+    "url": "https://labratpdx.bandcamp.com/album/lab-rat",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=2633184677/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
+  "war-hero-pdx": {
+    "name": "WAR HERO",
+    "release": "WAR HERO",
+    "albumId": "2247715634",
+    "checkedAt": "2026-12-22",
+    "url": "https://503-war-hero.bandcamp.com/album/war-hero",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/album=2247715634/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+  },
   "tara-clerkin-trio-bristol": {
     "name": "Tara Clerkin Trio",
     "release": "On The Turning Ground",

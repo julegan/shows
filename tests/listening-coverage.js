@@ -570,3 +570,27 @@ for (const [name, url] of [["Ben Rice","https://benricemusic.bandcamp.com/"],["J
   const other=make("different-"+name,{title:name,sourcePerformers:[{name,urls:[url]}]});
   assert(!reviewedArtistIdentities(other).some(a=>a.name===name));
 }
+
+// Dec 31 Kenton Club: exact billed line-up, two supplied original embeds,
+// and the correct Portland Conspire link (not City of Industry's album).
+const newYearsBrawl=byId("review-kenton-club-2026-12-31-new-years-brawl");
+assert(newYearsBrawl);
+const brawlLineup=program.prepare([newYearsBrawl])[0].musicLineup;
+assert.deepEqual(brawlLineup.map(a=>[a.artistId,program.playerType(a)]),[
+  ["lab-rat-pdx",["album","2633184677"]],["conspire-pdx",null],["war-hero-pdx",["album","2247715634"]]
+]);
+assert.equal(brawlLineup[1].url,"https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep");
+for(const [id, name, url, albumId] of [["lab-rat-pdx","LAB RAT","https://labratpdx.bandcamp.com/album/lab-rat","2633184677"],["conspire-pdx","Conspire","https://conspirepdx.bandcamp.com/album/turn-a-blind-eye-ep",null],["war-hero-pdx","WAR HERO","https://503-war-hero.bandcamp.com/album/war-hero","2247715634"]]){
+  const act=brawlLineup.find(a=>a.artistId===id);
+  assert.equal(act.url,url);
+  if(albumId)assert.equal(act.evidenceUrl.startsWith("https://bandcamp.com/EmbeddedPlayer/album="+albumId+"/"),true);
+  const future=make("future-"+id,{title:name,sourcePerformers:[{name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),albumId?["album",albumId]:null);
+  assert(!program.prepare([make("name-only-"+id,{title:name,sourcePerformers:[{name,urls:[]} ]})])[0].musicLineup?.some(a=>a.artistId===id));
+}
+const changedBrawl={...newYearsBrawl,title:"Different bill"};
+assert.equal(reviewedListeningBill(changedBrawl),null);
+assert.deepEqual(program.prepare([changedBrawl])[0].musicLineup.map(a=>a.artistId),["lab-rat-pdx"],"Only independently source-linked Lab Rat may survive changed bill title");
+assert(!program.prepare([{...changedBrawl,sourcePerformers:[]}])[0].musicLineup?.length);
+const falseConspire=make("wrong-conspire",{title:"Conspire",sourcePerformers:[{name:"Conspire",urls:["https://cityofindustry.bandcamp.com/album/conspire-conspire-conspire"]}]});
+assert(!program.prepare([falseConspire])[0].musicLineup?.some(a=>a.artistId==="conspire-pdx"||a.albumId==="1786919796"));
