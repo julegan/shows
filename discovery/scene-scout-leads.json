@@ -144,6 +144,17 @@
       "firstSeenOn": "2026-12-11"
     },
     {
+      "url": "https://calendar.google.com/calendar/r?cid=42bcfee24688c969f09bdaa13aa09c60d777b78f1b9b2223ec9cff343b1213eb%40group.calendar.google.com",
+      "titleHint": "Open the Past Lives calendar on Google",
+      "source": "past-lives-makerspace",
+      "from": "https://www.pastlives.space/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "un them, book a tour. Book a tour The event carousels need JavaScript. Open the Past Lives calendar on Google .",
+      "rank": 4,
+      "firstSeenOn": "2026-12-23"
+    },
+    {
       "url": "https://centrifugalforcemachine.bandcamp.com/",
       "titleHint": "Centrifugal Force Machine",
       "source": "registry-the-six",
@@ -742,6 +753,17 @@
       "why": "t-Punk. Gothic Rock. Industrial & everything in between! 9:00PM - 2:00AM. $10 cover all night. 21+ GET TIX HERE: https://tinyurl.com/Asilo103 <a href=\"/the-sx/d",
       "rank": 3,
       "firstSeenOn": "2026-12-19"
+    },
+    {
+      "url": "https://tours.pastlives.space/",
+      "titleHint": "Book a tour",
+      "source": "past-lives-makerspace",
+      "from": "https://www.pastlives.space/events",
+      "type": "possible-organizer-source",
+      "confidence": "research-only",
+      "why": "it\"> Come see the building Most of our events are open to everyone. To see the rest of Past Lives, the shops, the studios and the guilds that run them, book a t",
+      "rank": 5,
+      "firstSeenOn": "2026-12-23"
     },
     {
       "url": "https://wilfsrestaurant.com/event/1821/",
