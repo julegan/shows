@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-22",
+  "sourceCheckedAt": "2026-12-23",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2440,
-  "addedOccurrences": 2,
-  "batchId": "review-2026-12-22-holiday-deep-coverage",
+  "totalOccurrences": 2444,
+  "addedOccurrences": 4,
+  "batchId": "auto-discovery-2026-12-23-167",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -392,11 +392,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-22-164",
       "addedOccurrences": 6
+    },
+    {
+      "batchId": "review-2026-12-22-holiday-deep-coverage",
+      "addedOccurrences": 2
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 916
+  "musicOccurrences": 919
 };
 window.SHOWS_EVENTS = [
   {
@@ -79184,6 +79188,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-11-midnight-dark-scene-review"
   },
   {
+    "id": "auto-star-theater-2027-01-09-472d41c0b725",
+    "title": "ULTRA HIVE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/ultra-hive/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-23",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/ultra-hive/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-23",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/23/73_Original.jpg?v=2",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/ultra-hive/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-23",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-coffin-club-2027-01-09-0a8962d6a004",
     "title": "Sarcophagus Saloon",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80692,6 +80747,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-06",
     "discovery": {
       "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-realm-pdx-2027-01-14-6424cbccdab3",
+    "title": "Rose City Afro House (Free Event)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Electronic & dance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-14T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "REALM PDX",
+    "address": "615 SE Alder St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. REALM calendar confirms the date. Confirm doors and set times on the linked ticket page. ",
+    "source": "REALM PDX",
+    "url": "https://realmpdx.com/afrohouse/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-23",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "REALM PDX",
+        "url": "https://realmpdx.com/afrohouse/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-23",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-23",
+    "discovery": {
+      "sourceId": "realm-pdx",
       "method": "primary-source-collection"
     }
   },
@@ -93543,6 +93645,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-dantes-2027-02-06-baa0e4005381",
+    "title": "TOODY COLE & HER BAND with Special Guests",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-06T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/toody-cole-her-band-with-special-guests/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-23",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/toody-cole-her-band-with-special-guests/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-23",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/12/23_Original.jpg?v=4",
+      "sourceUrl": "https://www.danteslive.com/tm-event/toody-cole-her-band-with-special-guests/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-23",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-02-06-7b383784cb53",
     "title": "BURLY-Q REVUE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -100975,6 +101128,57 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
+    }
+  },
+  {
+    "id": "auto-star-theater-2027-02-25-1c3bf1e6fba8",
+    "title": "LAST EXIT FOR THE LOST &#8211; A Tribute to Fields of the Nephilim",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-25T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/last-exit-for-the-lost-a-tribute-to-fields-of-the-nephilim/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-23",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/last-exit-for-the-lost-a-tribute-to-fields-of-the-nephilim/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-23",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/27/73_Original.jpg?v=4",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/last-exit-for-the-lost-a-tribute-to-fields-of-the-nephilim/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-23",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
     }
   },
   {

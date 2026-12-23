@@ -1,4 +1,4 @@
-# SHOWS automated discovery review — 2026-12-22
+# SHOWS automated discovery review — 2026-12-23
 
 Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.
 
@@ -9,21 +9,21 @@ A hold connected to an approved listing needs detail/status review; a possible c
 
 | Window | Approved events | New candidates | Holds tied to approved events | Possible components of existing bills | Holds needing identity/date review | Approved source rechecks unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| P0 (2026-12-22 – 2026-12-23) | 24 | 0 | 0 | 0 | 0 | 1 |
-| P1 (2026-12-24 – 2026-12-28) | 60 | 0 | 0 | 0 | 2 | 14 |
-| P2 (2026-12-29 – 2027-01-09) | 168 | 0 | 2 | 0 | 7 | 16 |
-| remaining (2027-01-10 – horizon) | 894 | 6 | 42 | 0 | 45 | 79 |
+| P0 (2026-12-23 – 2026-12-24) | 19 | 0 | 0 | 0 | 0 | 3 |
+| P1 (2026-12-25 – 2026-12-29) | 65 | 0 | 0 | 0 | 1 | 12 |
+| P2 (2026-12-30 – 2027-01-10) | 169 | 1 | 2 | 0 | 7 | 16 |
+| remaining (2027-01-11 – horizon) | 890 | 3 | 42 | 0 | 45 | 80 |
 
-**25 holds lack a usable review date** (inspect separately; don't assume they are far away). 40 holds relate to an earlier date. 2 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
+**27 holds lack a usable review date** (inspect separately; don't assume they are far away). 40 holds relate to an earlier date. 2 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
 
 ### Known listing details (not missing events)
 
 | Window | Date only / time TBA | Doors or listed time, not confirmed showtime | Type unclassified | Music with no style evidence |
 | --- | ---: | ---: | ---: | ---: |
-| P0 | 0 | 20 | 5 | 6 |
-| P1 | 3 | 50 | 20 | 12 |
-| P2 | 12 | 140 | 52 | 42 |
-| remaining | 54 | 749 | 575 | 180 |
+| P0 | 0 | 16 | 7 | 5 |
+| P1 | 4 | 49 | 17 | 17 |
+| P2 | 11 | 129 | 48 | 34 |
+| remaining | 55 | 634 | 567 | 173 |
 
 These detail categories can overlap. Unknown optional fields such as price, end time or artwork do not themselves indicate a missing event. No coverage percentage is inferred from this run.
 
@@ -35,8 +35,10 @@ Review original links and resolve urgent records first. These examples are cappe
 
 **Source holds to investigate (0)**
 
-**Previously approved listings needing source recheck (1)**
-- 2026-12-22 · The Goodfoot · Farnell Newton & The Othership Connection — No active source observation for this occurrence https://thegoodfoot.com/events/farnell-newton-the-othership-connection-8pm-doors/
+**Previously approved listings needing source recheck (3)**
+- 2026-12-24 · No Fun · CLOSED — Venue closure, not an event https://www.nofunportland.com/events/closed-1
+- 2026-12-24 · Starday Tavern · Limited Hours — Explicit venue operations notice; not a public event https://www.google.com/calendar/event?eid=MGFkZnIwYnNpczMxdjg0aW5tdnRlZWQyMm8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
+- 2026-12-24 · Starday Tavern · Deer Lodge — Source returned listings but this occurrence was not matched https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
 
 ## Source health (this run)
 
@@ -45,40 +47,40 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Source | Result | Items checked | New | Music | Unclassified | With art | Held | Skipped |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Black Water | Checked | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| High Water Mark | Checked | 56 | 1 | 0 | 1 | 0 | 0 | 55 |
+| High Water Mark | Checked | 55 | 0 | 0 | 0 | 0 | 0 | 55 |
 | Soundcontrol PDX | Checked | 6 | 0 | 0 | 0 | 0 | 3 | 3 |
 | Twilight Cafe and Bar | Checked | 25 | 0 | 0 | 0 | 0 | 0 | 25 |
 | The Coffin Club | Checked | 24 | 0 | 0 | 0 | 0 | 6 | 18 |
-| Star Theater | Checked | 43 | 0 | 0 | 0 | 0 | 1 | 42 |
+| Star Theater | Checked | 45 | 2 | 2 | 0 | 2 | 1 | 42 |
 | Dante's | Checked | 37 | 1 | 0 | 1 | 1 | 0 | 36 |
 | Roseland Theater | Checked | 37 | 0 | 0 | 0 | 0 | 2 | 35 |
 | Wonder Ballroom | Checked | 28 | 0 | 0 | 0 | 0 | 1 | 27 |
 | Hawthorne Theatre | Checked | 39 | 0 | 0 | 0 | 0 | 1 | 38 |
 | Crystal Ballroom | Checked | 50 | 0 | 0 | 0 | 0 | 3 | 47 |
-| Revolution Hall | Checked | 30 | 1 | 0 | 1 | 1 | 3 | 26 |
+| Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 3 | 27 |
 | Turn! Turn! Turn! | Checked | 18 | 0 | 0 | 0 | 0 | 0 | 18 |
-| Kenton Club | Checked | 12 | 0 | 0 | 0 | 0 | 1 | 11 |
+| Kenton Club | Checked | 13 | 0 | 0 | 0 | 0 | 1 | 12 |
 | Mississippi Studios / Polaris Hall | Checked | 124 | 0 | 0 | 0 | 0 | 6 | 118 |
-| Holocene | Checked | 57 | 1 | 1 | 0 | 1 | 10 | 46 |
+| Holocene | Checked | 57 | 0 | 0 | 0 | 0 | 10 | 47 |
 | Starday Tavern | Checked | 1595 | 0 | 0 | 0 | 0 | 40 | 1555 |
-| No Fun | Checked | 37 | 1 | 1 | 0 | 1 | 0 | 36 |
+| No Fun | Checked | 36 | 0 | 0 | 0 | 0 | 0 | 36 |
 | The Off Beat / Friends of Noise | Checked | 17 | 0 | 0 | 0 | 0 | 0 | 17 |
 | Aladdin Theater | Checked | 78 | 0 | 0 | 0 | 0 | 5 | 73 |
 | Mission Theater | Checked | 55 | 0 | 0 | 0 | 0 | 3 | 52 |
 | Nova PDX | Checked | 12 | 0 | 0 | 0 | 0 | 0 | 12 |
 | Lola's Room | Checked | 13 | 0 | 0 | 0 | 0 | 1 | 12 |
-| The Showdown | Checked | 51 | 0 | 0 | 0 | 0 | 1 | 50 |
-| 45 East | Checked | 21 | 1 | 1 | 0 | 1 | 0 | 20 |
+| The Showdown | Checked | 50 | 0 | 0 | 0 | 0 | 1 | 49 |
+| 45 East | Checked | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
 | Doug Fir Lounge | Checked | 38 | 0 | 0 | 0 | 0 | 2 | 36 |
-| The Six (Midnight PDX Bar) | Checked | 6 | 0 | 0 | 0 | 0 | 0 | 6 |
+| The Six (Midnight PDX Bar) | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Mammoth Northwest | Checked | 70 | 0 | 0 | 0 | 0 | 6 | 64 |
-| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
+| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 1 | 7 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
-| Alberta Street Pub | Checked | 29 | 0 | 0 | 0 | 0 | 0 | 29 |
+| Alberta Street Pub | Checked | 27 | 0 | 0 | 0 | 0 | 0 | 27 |
 | Alberta Rose Theatre | Checked | 60 | 0 | 0 | 0 | 0 | 9 | 51 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | Checked | 37 | 0 | 0 | 0 | 0 | 7 | 30 |
-| REALM PDX | Checked | 29 | 0 | 0 | 0 | 0 | 0 | 29 |
+| REALM PDX | Checked | 30 | 1 | 1 | 0 | 0 | 0 | 29 |
 | Oregon Convention Center | Checked | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | SOS Booking & Production | Checked | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Stumptown Music Hall (official AXS) | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -86,12 +88,10 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 ### Classification review
 
-New candidate categories: **Music** 3 · **Unclassified** 3.
-**3 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 3 · **Unclassified** 1.
+**1 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- High Water Mark Lounge: X Suns, Yelm, Goldwing, Mend — https://www.treetix.com/event/204979/highwatermark
-- Dante's: Drift Away with Tested , Spirits , True Fear — https://www.danteslive.com/tm-event/drift-away-with-tested-spirits-true-fear/
-- Revolution Hall: CHARLIE BERENS: THE LOST AND FOUND TOUR — https://www.etix.com/ticket/p/83277371/charlie-berensthe-lost-and-found-tour-portland-revolution-hall
+- Dante's: TOODY COLE & HER BAND with Special Guests — https://www.danteslive.com/tm-event/toody-cole-her-band-with-special-guests/
 
 ### Connections requiring work
 
@@ -119,127 +119,15 @@ New candidate categories: **Music** 3 · **Unclassified** 3.
 
 Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix or Turn OpenDate event ID or Revolution Hall Etix ID (same room/date) found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 119** · Ambiguous matching source URLs: 6.
+**Potential changes: 7** · Ambiguous matching source URLs: 6.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
-| Original listing details require review | Mississippi Studios — Holiday Rehab Comedy Show | explicit performance time now available; doors unconfirmed → 18:30; age 21+ | https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios |
 | Original listing details require review | No Fun — A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative | billing: A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative; new source-billed artists or artist links | https://www.nofunportland.com/events/a-very-nirvana-new-year |
-| Original listing details require review | Polaris Hall — New Year's Eve with DJ Anjali and The Incredible Kid | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — The Macks | explicit performance time now available; doors unconfirmed → 20:00; age 21+; billing: OGRE, The Apricots | https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Tezeta Band | explicit performance time now available; doors unconfirmed → 20:00; age 21+; billing: The Get Tight! | https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios |
 | Listed time changed | Crystal Ballroom — 2nd Annual Dry January Fest | 14:00 → 11:00 | https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/ |
-| Original listing details require review | Mississippi Studios — 50 First Jokes | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/73176207/50-first-jokes-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Jacqueline Hyde (EP Release) | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: LASKA | https://www.etix.com/ticket/p/59417770/jacqueline-hyde-ep-release-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Family Worship Center & White Lightning Co. (Album Release) | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/65563353/family-worship-center-white-lightning-coalbum-release-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Stomptown | explicit performance time now available; doors unconfirmed → 18:00; age 21+ | https://www.etix.com/ticket/p/92800626/stomptown-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Low Bar Chorale | explicit performance time now available; doors unconfirmed → 18:30; age 21+ | https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Swirlies | explicit performance time now available; doors unconfirmed → 19:00; age All ages; billing: Seko | https://www.etix.com/ticket/p/68494828/swirlies-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Ismael Loutfi | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/75830664/ismael-loutfi-portland-mississippi-studios |
 | Listed time changed | Star Theater — Midwinter Indulgence | 18:00 → 19:00 | https://www.startheaterportland.com/tm-event/midwinter-indulgence/ |
-| Original listing details require review | Polaris Hall — The Magic Of 7 | explicit performance time now available; doors unconfirmed → 18:00; age 21+ | https://www.etix.com/ticket/p/83449465/the-magic-of-7-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Carmen Christopher | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/89316186/carmen-christopher-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Satsang | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Brian Ernst | https://www.etix.com/ticket/p/45761095/satsang-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Angela Autumn | explicit performance time now available; doors unconfirmed → 19:00; age All ages; billing: Rose Winter | https://www.etix.com/ticket/p/79070971/angela-autumn-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Taper's Choice | explicit performance time now available; doors unconfirmed → 20:00; age 21+; billing: Jeffrey Silverstein | https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — 80s New Wave Video Dance Attack: ALL REQUESTS! | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Sam Burton | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Shane S. Butler | https://www.etix.com/ticket/p/39215187/sam-burton-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Pocket | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Café Humm | https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Nat & Alex Wolff - The Soon Tour | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/79718693/nat-alex-wolff-the-soon-tour-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Port Velvet | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Cytrus | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Reb and The Good News (trio) | https://www.etix.com/ticket/p/34248095/cytrus-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Life During Wartime - Talking Heads Experience | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/31777798/life-during-wartime-talking-heads-experience-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Sama Dams | explicit performance time now available; doors unconfirmed → 19:00 | https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Elephant Stone | explicit performance time now available; doors unconfirmed → 19:00 | https://www.etix.com/ticket/p/92795681/elephant-stone-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — galdive & rum.gold - A Friend Tour | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/49234574/galdive-rumgold-a-friend-tour-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Pratt & Moody - 2027 Tour | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Beaches Crew | https://www.etix.com/ticket/p/68264366/pratt-moody-2027-tour-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Peter Bradley Adams | explicit performance time now available; doors unconfirmed → 20:00; age 21+; billing: Fretland | https://www.etix.com/ticket/p/61929359/peter-bradley-adams-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — The Sheepdogs - Out All Night Tour | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/73766197/the-sheepdogs-out-all-night-tour-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Jeremiah Coughlan’s Super Cool Sunday Live Special Taping | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/69253819/jeremiah-coughlans-super-cool-sunday-live-special-taping-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Broken Compass | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Fog Holler | https://www.etix.com/ticket/p/62354724/broken-compass-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Brainstory | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/75180596/brainstory-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Death Parade (Album Release) | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Black Ends, Geremiah | https://www.etix.com/ticket/p/68302471/death-parade-album-release-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Ages and Ages | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/59294158/ages-and-ages-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Generacion Suicida | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/41286494/generacion-suicida-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Aubory Bugg | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/80560698/aubory-bugg-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Bold Voices: Alberga & Beethoven | explicit performance time now available; doors unconfirmed → 18:00; age 21+ | https://www.etix.com/ticket/p/72924617/bold-voicesalberga-beethoven-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Local Love Letter #33: Queen Rodeo | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Little Dog | https://www.etix.com/ticket/p/66081032/local-love-letter-33queen-rodeo-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Kendall Lujan (Album Release) | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/87872087/kendall-lujan-album-release-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Kami Kehoe - Love Is A Weapon Tour 2027 | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/89187849/kami-kehoe-love-is-a-weapon-tour-2027-portland-polaris-hall |
 | Original listing details require review | No Fun — Space Vampires • Girl Drink Drunks • The Shitfits | billing: Space Vampires • Girl Drink Drunks • The Shitfits; new source-billed artists or artist links | https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits |
-| Original listing details require review | Mississippi Studios — Eddie 9V | explicit performance time now available; doors unconfirmed → 20:00; age 21+; billing: Jesse Roper | https://www.etix.com/ticket/p/72420045/eddie-9v-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Ryan Conner | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/47998328/ryan-conner-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Blu & Khrysis / R.A.P. Ferreira | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/41302365/blu-khrysis-rapferreira-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Powerplant | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Faze | https://www.etix.com/ticket/p/49245439/powerplant-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — An Evening with Low Cut Connie (SOLO) | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/76985740/an-evening-with-low-cut-connie-solo-portland-mississippi-studios |
 | Listed time changed | Hawthorne Theatre — CODEFENDANTS + Jakob Nowell and THE CASTLE | 20:00 → 19:00 | https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/ |
-| Original listing details require review | Mississippi Studios — Leroy From the North | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — HOT FREAKS - SOFT BODY TOUR | explicit performance time now available; doors unconfirmed → 19:30; age All ages | https://www.etix.com/ticket/p/79230493/hot-freaks-soft-body-tour-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Sparklmami | explicit performance time now available; doors unconfirmed → 20:00; age 21+; billing: Dani Offline | https://www.etix.com/ticket/p/64371383/sparklmami-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Cut Worms | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Keven Louis Lareau | https://www.etix.com/ticket/p/72747116/cut-worms-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Syd & Olivia Talk Sh*t | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/92834953/syd-olivia-talk-sht-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Sam Burchfield | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/43913540/sam-burchfield-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Tommy Lefroy | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Al Olender | https://www.etix.com/ticket/p/59594240/tommy-lefroy-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Claud and the Live Music | explicit performance time now available; doors unconfirmed → 19:00; age All ages; billing: Evil Adeline | https://www.etix.com/ticket/p/47231395/claud-and-the-live-music-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Bonny Doon | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/84410515/bonny-doon-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Lilly Hiatt & Trever M. Keith | explicit performance time now available; doors unconfirmed → 18:00; age 21+ | https://www.etix.com/ticket/p/92461949/lilly-hiatt-trever-mkeith-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Brooke Alexx - Dream Girl Tour | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/65853898/brooke-alexx-dream-girl-tour-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Darlingside | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/99773010/darlingside-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — May Erlewine with Packy Lundholm | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/42433332/may-erlewine-with-packy-lundholm-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Bobby Rush: An Intimate Night of Stories & Songs | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: with Norman Sylvester | https://www.etix.com/ticket/p/86110925/bobby-rushan-intimate-night-of-stories-songs-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Knoll | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Ragana, Old Machines | https://www.etix.com/ticket/p/43647584/knoll-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Colemine Revue feat. Parlor Greens, Kendra Morris, & Taylor Williams | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/33320640/colemine-revue-featparlor-greenskendra-morristaylor-williams-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Sparrow Smith and the Resonant Rogues | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/30903177/sparrow-smith-and-the-resonant-rogues-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Cursive - Happy Hollow 20th Anniversary | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Smidley | https://www.etix.com/ticket/p/94603946/cursive-happy-hollow-20th-anniversary-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — The Body & Cel Genesis | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/59855681/the-body-cel-genesis-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Christian Kuria: EAST TOUR | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/89304668/christian-kuriaeast-tour-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — HARD PROMISES: The Songs of Tom Petty | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/39566216/hard-promisesthe-songs-of-tom-petty-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — COMBAT | explicit performance time now available; doors unconfirmed → 19:00; age All ages; billing: Chris Farren, Hey Ily | https://www.etix.com/ticket/p/99014938/combat-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Bungalow Collect Presents Disco Rap: Disco Never Died Tour | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — REBOUNDER - The "Downtown People" Tour | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/63168005/rebounder-the-downtown-peopletour-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Luke Kidgell | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/42812493/luke-kidgell-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — The Music Of Tom Verlaine | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/48920297/the-music-of-tom-verlaine-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — S. Carey | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Hrishikesh Hirway | https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — The Mother Hips | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/54584960/the-mother-hips-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — All My Friends Tour with Pivot Gang | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/93050804/all-my-friends-tour-with-pivot-gang-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Bay Ledges | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/65192261/bay-ledges-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Islandman | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/54820713/islandman-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Benjamin Tod - Live & Alone 2027 Solo Tour | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Wes Shipp | https://www.etix.com/ticket/p/42299689/benjamin-tod-live-alone-2027-solo-tour-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Delicate Steve | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/70535588/delicate-steve-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Fenne Lily | explicit performance time now available; doors unconfirmed → 19:30; age 21+; billing: Trinity Ace | https://www.etix.com/ticket/p/30921138/fenne-lily-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Games We Play – "I Wish I Never Quit" US Tour | explicit performance time now available; doors unconfirmed → 19:00; age All ages; billing: Bears in Trees | https://www.etix.com/ticket/p/62479117/games-we-play-i-wish-i-never-quitus-tour-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Karen y Los Remedios | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/44145418/karen-y-los-remedios-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Rikas North America 2027 | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/46754874/rikas-north-america-2027-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Hudson Freeman - This Tour Is Doomed | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Sean Solomon | https://www.etix.com/ticket/p/58604952/hudson-freeman-this-tour-is-doomed-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Wild Pink | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Truth Club | https://www.etix.com/ticket/p/55888947/wild-pink-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — The Braymores | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Lesser Halves | https://www.etix.com/ticket/p/31536223/the-braymores-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Worldpeace DMT | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/92282133/worldpeace-dmt-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Oscar Lindsey - Sunshine Tour | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/69780875/oscar-lindsey-sunshine-tour-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Midrift | explicit performance time now available; doors unconfirmed → 19:00; age All ages; billing: Modern Color, Bleary Eyed | https://www.etix.com/ticket/p/33938580/midrift-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Radio Free Alice | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/57215424/radio-free-alice-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Brennan Wedl | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/51102104/brennan-wedl-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Nicole Atkins Drama 2027 Tour | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/45815316/nicole-atkins-drama-2027-tour-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Love Letter | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/45876528/love-letter-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Sadurn | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Emily Yacina | https://www.etix.com/ticket/p/43186261/sadurn-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Valencia Grace | explicit performance time now available; doors unconfirmed → 19:00; age All ages | https://www.etix.com/ticket/p/83463584/valencia-grace-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Peel Dream Magazine - North America 2027 | explicit performance time now available; doors unconfirmed → 19:00; age All ages; billing: Dari Bay | https://www.etix.com/ticket/p/58446890/peel-dream-magazine-north-america-2027-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Clap Your Hands Say Yeah | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/92934349/clap-your-hands-say-yeah-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — KOO KOO | explicit performance time now available; doors unconfirmed → 12:00; age All ages | https://www.etix.com/ticket/p/71453109/koo-koo-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — WAAX | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/32363175/waax-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Coming Together | explicit performance time now available; doors unconfirmed → 18:00; age 21+ | https://www.etix.com/ticket/p/87453810/coming-together-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — SOLD OUT: An Evening with Matt Nathanson - To The Point Solo Tour 2027 (Night 1) | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/95096640/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-1-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — SOLD OUT: An Evening with Matt Nathanson - To The Point Solo Tour 2027 (Night 2) | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/41106184/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-2-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — The F16s - All Dogs Go To Heaven North America ‘27 | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/69828668/the-f16s-all-dogs-go-to-heaven-north-america-27-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — SOLD OUT: An Evening with Matt Nathanson - To The Point Solo Tour 2027 (Night 3) | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/45683875/sold-outan-evening-with-matt-nathanson-to-the-point-solo-tour-2027-night-3-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — Ron Gallo | explicit performance time now available; doors unconfirmed → 19:00; age 21+ | https://www.etix.com/ticket/p/71590476/ron-gallo-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Gurriers | explicit performance time now available; doors unconfirmed → 18:30; age All ages | https://www.etix.com/ticket/p/45287656/gurriers-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — The Chameleons | explicit performance time now available; doors unconfirmed → 19:00 | https://www.etix.com/ticket/p/48850758/the-chameleons-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Laura Gibson with full band | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/54814591/laura-gibson-with-full-band-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Hotel Mira | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Pretty Bitter, Lisa Heller | https://www.etix.com/ticket/p/49730994/hotel-mira-portland-mississippi-studios |
-| Original listing details require review | Polaris Hall — Jealousy To Collaboration | explicit performance time now available; doors unconfirmed → 18:00; age 21+ | https://www.etix.com/ticket/p/55187444/jealousy-to-collaboration-portland-polaris-hall |
-| Original listing details require review | Polaris Hall — Dirty Projectors (Solo) | explicit performance time now available; doors unconfirmed → 19:00; age 21+; billing: Hannah Epperson | https://www.etix.com/ticket/p/84434265/dirty-projectors-solo-portland-polaris-hall |
-| Original listing details require review | Mississippi Studios — zouz | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/98799535/zouz-portland-mississippi-studios |
-| Original listing details require review | Mississippi Studios — Vlad Holiday | explicit performance time now available; doors unconfirmed → 20:00; age 21+ | https://www.etix.com/ticket/p/38357185/vlad-holiday-portland-mississippi-studios |
 | Original Revolution Hall ticket title / link changed | Revolution Hall — The Disco Biscuits NYE | The Disco Biscuits NYE → SOLD OUT: The Disco Biscuits NYE (same Etix event ID, date and room; review details); sold-out label observed, verify current availability | https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall |
 | Original Revolution Hall ticket title / link changed | Show Bar at Revolution Hall — Locked On Blazers (Live Podcast) | Locked On Blazers (Live Podcast) → SOLD OUT: Locked On Blazers (Live Podcast) (same Etix event ID, date and room; review details); sold-out label observed, verify current availability | https://www.etix.com/ticket/p/86641653/sold-outlocked-on-blazers-live-podcast-portland-show-bar-at-revolution-hall |
 
@@ -251,7 +139,7 @@ Distinct valid source occurrences before reconciliation, including already-publi
 
 | Source | Status | Observed | Known music | Structured roster | Matched bills | Performer records | Matched | Unmatched | New genre on bill | Lineup unverified |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| twilight | checked | 11 | 10 | 10 | 0 | 10 | 0 | 10 | 0 | 10 |
+| twilight | checked | 10 | 10 | 10 | 0 | 10 | 0 | 10 | 0 | 10 |
 
 ### Unmatched artist identity diagnostics
 
@@ -304,25 +192,20 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 6
+## New candidates: 4
 
-- high-water: 1 proposals
+- star-theater: 2 proposals
 - dantes: 1 proposals
-- revolution-hall: 1 proposals
-- holocene: 1 proposals
-- no-fun: 1 proposals
-- 45-east: 1 proposals
+- realm-pdx: 1 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2027-01-29 | X Suns, Yelm, Goldwing, Mend | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204979/highwatermark |
-| 2027-02-19 | Drift Away with Tested , Spirits , True Fear | Dante's | 20:00 (doors/show unverified) | https://www.danteslive.com/tm-event/drift-away-with-tested-spirits-true-fear/ |
-| 2027-02-20 | CHARLIE BERENS: THE LOST AND FOUND TOUR | Revolution Hall | 19:00 (doors/show unverified) | https://www.etix.com/ticket/p/83277371/charlie-berensthe-lost-and-found-tour-portland-revolution-hall |
-| 2027-03-13 | YOI TOKI: Future Funk & Vaporwave Dance Party | Holocene | 21:00 (doors/show unverified) | https://www.holocene.org/events/2027-03-13-yoi-toki-future-funk-vaporwave-dance-party |
-| 2027-04-17 | Rackashack • TBA • TBA | No Fun | 20:00 (doors/show unverified) | https://www.nofunportland.com/events/rackashack-tba-tba |
-| 2027-01-30 | OPEN HOUSE: JAMIE MEUSHAW BDAY BASH | 45 East | 00:00 (doors/show unverified) | https://tixr.com/groups/45east/freejamiemeushaw0130 |
+| 2027-01-09 | ULTRA HIVE | Star Theater | 21:00 (doors/show unverified) | https://www.startheaterportland.com/tm-event/ultra-hive/ |
+| 2027-02-25 | LAST EXIT FOR THE LOST &#8211; A Tribute to Fields of the Nephilim | Star Theater | 19:30 (doors/show unverified) | https://www.startheaterportland.com/tm-event/last-exit-for-the-lost-a-tribute-to-fields-of-the-nephilim/ |
+| 2027-02-06 | TOODY COLE & HER BAND with Special Guests | Dante's | 21:00 (doors/show unverified) | https://www.danteslive.com/tm-event/toody-cole-her-band-with-special-guests/ |
+| 2027-01-14 | Rose City Afro House (Free Event) | REALM PDX | 00:00 (doors/show unverified) | https://realmpdx.com/afrohouse/ |
 
-## Held for review: 163
+## Held for review: 164
 
 - [starday-tavern] (2023-12-31) 22RE + Martian Church + Labrat + Bottom Blade + Odor Eater — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MXUzY3E1NmZqYWdrMmE0cGdsZWRianZncTAgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
 - [starday-tavern] (2024-02-10) Volume Bomb — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2RoNmFlMWk2MHBqOGI5aWNjcWphYjlrNzBwNmNiYjE2NG9qZWI5bjZwZ2pncDFtY2NzbWFwaGo2byBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
@@ -365,7 +248,6 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [starday-tavern] (2026-12-12) Happy HoliGays! 2 Day Fest — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MzdyMHF0N3R0dXFjbzJhMGExMzhsdDhqZGcgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
 - [starday-tavern] (2026-12-17) CLOSED FOR REPAIR — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=bHUyc2ltZTZiMDllcWk0b3Q3b3NzbzQ1MDAgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
 - [coffin-club] (2026-12-26) Club Fashion — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review.
-- [kenton-club] (2026-12-26) NO Show New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Kenton roster already has a bill on this date; check for a lineup update or a separate event [No unique approved match established; check identity] https://www.kentonclub.com/
 - [coffin-club] (2026-12-31) New Year's Eve Ball — Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing [Related approved listing: New Year's Eve Ball: Altar De Fey / Deathcharge, 2026-12-31; review details] https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a
 - [jack-london-revue] (2026-12-31) STORYVILLE CONFIDENTIAL "WEST COAST" NYE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
 - [revolution-hall] (2026-12-31) SOLD OUT: The Disco Biscuits NYE — Original Revolution Hall Etix ID, date and room match an existing listing; review title, link, time and availability; sold-out label observed; verify current availability [Related approved listing: The Disco Biscuits NYE, 2026-12-31; review details] https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall
@@ -478,6 +360,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [doug-fir] (date unknown) Garcia Birthday Band 2-SHOW PACKAGE — Ticket package/add-on, not another performance [No unique approved match established; check identity] https://dougfirlounge.com/event/garcia-birthday-band-2-show-package/doug-fir/portland-oregon/
 - [doug-fir] (date unknown) Stephen Malkmus 3-SHOW PACKAGE — Ticket package/add-on, not another performance [No unique approved match established; check identity] https://dougfirlounge.com/event/stephen-malkmus-3-show-package/doug-fir/portland-oregon/
 - [holocene] (date unknown) MOVED TO WONDER BALLROOM: sophia stel: the greatest tour of all time — Source marks changed schedule or cancellation [No unique approved match established; check identity] https://www.holocene.org/events/2027-03-18-moved-to-wonder-ballroom-sophia-stel-the-greatest-tour-of-all-time
+- [kenton-club] (date unknown) New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Standalone undated holiday bill; verify dated organizer evidence before intake [No unique approved match established; check identity] https://www.kentonclub.com/
 - [lolas-room] (date unknown) 2000s New Year's Eve Y2K Ball 2010s in Lola's Room — Shared Crystal Ballroom and Lola's Room event needs room-specific review [No unique approved match established; check identity] https://www.mcmenamins.com/events/278503-2000s-new-years-eve-y2k-ball
 - [mammoth-nw] (date unknown) Jack Kays – Jack Kays And His Band — Full-year event date and weekday disagree [No unique approved match established; check identity] https://mammothnw.com/event/jack-kays-jack-kays-and-his-band/wonder-ballroom/portland-oregon/
 - [mission-theater] (date unknown) Forests Forest Pub — Original Mission search billing and card disagree [No unique approved match established; check identity] https://www.mcmenamins.com/events/280397-forests-3-lichen
@@ -486,6 +369,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [revolution-hall] (date unknown) Frankie Quiñones - Good Vibes Only Tour — Missing original Etix ticket URL, exact room or title [No unique approved match established; check identity] 
 - [roseland] (date unknown) Power Trip — No explicit year + dated performance time in venue detail [No unique approved match established; check identity] https://roselandpdx.com/event/power-trip-2/roseland-theater/portland-oregon/
 - [roseland] (date unknown) Smith & Myers – Early Entry Package ADD-ON (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event [No unique approved match established; check identity] https://roselandpdx.com/event/smith-myers-early-entry-package-add-on-entry-ticket-not-included/roseland-theater/portland-oregon/
+- [the-1905] (date unknown) CLOSED FOR THE HOLIDAYS — Original ticket performance lacks a linked event-specific page [No unique approved match established; check identity] https://the1905.turntabletickets.com/shows/13790/2026-12-23
 - [wonder-ballroom] (date unknown) *Rescheduled & Moved to Hawthorne Theatre* SiM – HOOMAN WORLD TOUR — Moved, postponed or canceled show; not at Wonder Ballroom [No unique approved match established; check identity] https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/
 
 ## Source errors: 1
