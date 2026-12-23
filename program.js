@@ -645,7 +645,7 @@
         const linked = Object.entries(bandcampRecordings).filter(([,r]) => bandcampUrl(r.url) === url);
         const found = linked.filter(([,r]) => artistName(r.name) === artistName(act.name));
         if (found.length === 1) { musicLineup(found[0][0]).forEach(add); continue; }
-        const identity = listingTags.diagnoseSourceArtist({name:act.name,urls:[url]});
+        const identity = listingTags.diagnoseListeningArtist({name:act.name,urls:[url]});
         if (linked.length || ["ambiguous-identity","link-known-name-mismatch","name-known-link-mismatch"].includes(identity.reason)) continue;
         const recording = act.recording || index.get(sourceKey(act.name,url));
         const reference = recording && bandcampUrl(recording.url);
@@ -973,3 +973,4 @@
   if (typeof module !== "undefined" && module.exports) module.exports = program;
   else window.SHOWS_PROGRAM = program;
 })();
+

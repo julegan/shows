@@ -596,3 +596,46 @@ assert.deepEqual(program.prepare([changedBrawl])[0].musicLineup.map(a=>a.artistI
 assert(!program.prepare([{...changedBrawl,sourcePerformers:[]}])[0].musicLineup?.length);
 const falseConspire=make("wrong-conspire",{title:"Conspire",sourcePerformers:[{name:"Conspire",urls:["https://cityofindustry.bandcamp.com/album/conspire-conspire-conspire"]}]});
 assert(!program.prepare([falseConspire])[0].musicLineup?.some(a=>a.artistId==="conspire-pdx"||a.albumId==="1786919796"));
+
+
+// Artist-first research: exact source evidence allows reuse without a new
+// catalog lookup. A verified link does not manufacture a player.
+const researchCases=[
+ ["st-celfer","St Celfer","https://stcelfer.bandcamp.com/","https://stcelfer.bandcamp.com/album/i-thought-u-thought-i"],
+ ["interro-pdx","Interro","https://interro.bandcamp.com/","https://interro.bandcamp.com/track/phantom-fears-demo"],
+ ["etta-dean-pdx","Etta Dean","https://www.instagram.com/ettatheghost/","https://ettadean.bandcamp.com"],
+ ["sad-horse-pdx","Sad Horse","https://sadhorse.bandcamp.com/","https://sadhorse.bandcamp.com/album/greatest-hits"],
+ ["bridge-city-sinners","Bridge City Sinners","https://bridgecitysinners.bandcamp.com/","https://bridgecitysinners.bandcamp.com/album/the-bridge-city-sinners"],
+ ["the-apricots-pdx","The Apricots","https://apricotsband.bandcamp.com/","https://apricotsband.bandcamp.com/album/the-apricots-ep"],
+ ["northerndraw-pdx","NorthernDraw","https://thirstycityrecords.bandcamp.com/album/one-for-one","https://thirstycityrecords.bandcamp.com/album/one-for-one"]
+];
+for(const [artistId,name,profile,url] of researchCases){
+  const event=make("research-"+artistId,{title:name,sourcePerformers:[{name,urls:[profile]}]});
+  const [act]=program.prepare([event])[0].musicLineup;
+  assert.equal(act.artistId,artistId); assert.equal(act.url,url); assert.equal(program.playerType(act),null);
+  const nameOnly=make("name-only-"+artistId,{title:name,sourcePerformers:[{name,urls:[]}]});
+  assert(!program.prepare([nameOnly])[0].musicLineup?.length);
+  const wrongProfile=make("namesake-"+artistId,{title:name,sourcePerformers:[{name,urls:["https://unrelated-band.bandcamp.com/"]}]});
+  assert(!program.prepare([wrongProfile])[0].musicLineup?.length);
+  const lead=coverage([nameOnly],"2026-12-20").events[0].acts.find(a=>a.name===name);
+  assert.equal(lead.status,"research-needed");
+  assert(lead.identityLeads.some(a=>a.artistId===artistId),"Prior names are research leads only");
+}
+const sharedLabel=make("shared-label-northern",{title:"NorthernDraw",sourcePerformers:[{name:"NorthernDraw",urls:["https://thirstycityrecords.bandcamp.com/"]}]});
+assert(!program.prepare([sharedLabel])[0].musicLineup?.length,"Shared label root never binds NorthernDraw");
+const oldEtta=make("etta-profile",{title:"Etta Dean",sourcePerformers:[{name:"Etta Dean",urls:["https://ettadean.bandcamp.com/"]}]});
+const ettaAudit=coverage([oldEtta],"2026-12-20");
+assert.equal(ettaAudit.embedPunchList[0].profileOnly,true);
+assert.match(ettaAudit.embedPunchList[0].identityEvidence.evidenceUrl,/nofunportland/);
+assert.match(report(ettaAudit),/release selection also needed/);
+const stBill=make("auto-turn-turn-turn-2026-12-26-f567046b4579",{
+ title:"Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",venue:"Turn! Turn! Turn!",
+ startsAt:"2026-12-26T20:00:00-08:00",
+ url:"https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257"
+});
+const stAudit=coverage([stBill],"2026-12-22").events[0];
+assert.deepEqual(stAudit.playable.map(a=>a.name),["Marcia Bassett","Nowhere Flower"]);
+assert.equal(stAudit.linkOnly[0].name,"St Celfer");
+assert.equal(stAudit.acts.find(a=>a.name==="The Tenses").status,"identity-hold");
+assert(!program.prepare([{...stBill,title:"Changed lineup"}])[0].musicLineup?.length);
+console.log("PASS — durable listening identities, profile-only research, prior evidence leads, and mismatch safeguards");
