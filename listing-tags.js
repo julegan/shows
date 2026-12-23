@@ -3475,6 +3475,93 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "when-empires-fall-pdx": {
+    "name": "When Empires Fall",
+    "styles": [],
+    "url": "https://whenempiresfall.bandcamp.com/track/purify",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+    "basis": "Dante’s exact dated original bill names When Empires Fall; artist-owned catalog identifies Portland metalcore band. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://whenempiresfall.bandcamp.com/track/purify",
+      "https://whenempiresfall.bandcamp.com/"
+    ]
+  },
+  "object-unto-earth-pdx": {
+    "name": "Object Unto Earth",
+    "styles": [],
+    "url": "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://objectuntoearth.com/",
+    "basis": "Original Dante’s bill names Object Unto Earth; artist website identifies Jonathan Zajdman and his debut album The Grim Village; Bandcamp credits same artist and Portland. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+      "https://objectuntoearth.bandcamp.com/",
+      "https://objectuntoearth.com/"
+    ]
+  },
+  "verdant-force": {
+    "name": "Verdant Force",
+    "styles": [],
+    "url": "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://blackwaterpdx.com/store/product/verdant-force-black-sites/",
+    "basis": "Previously reviewed dated Black Water flyer names Verdant Force; the venue-associated Black Water label independently credits the exact band and album. Only exact label release, not shared label profile. Flyer could not be reopened on this pass. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites"
+    ]
+  },
+  "zero-sanity-pdx": {
+    "name": "Zero Sanity",
+    "styles": [],
+    "url": "https://zerosanitypunk.bandcamp.com/album/demo-2026",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://zerosanitypunk.bandcamp.com/",
+    "basis": "Previously reviewed Black Water flyer names Zero Sanity; artist-owned catalog identifies Portland ZERO SANITY and demo. Flyer could not be reopened on this pass. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://zerosanitypunk.bandcamp.com/album/demo-2026",
+      "https://zerosanitypunk.bandcamp.com/"
+    ]
+  },
+  "tito-padrino": {
+    "name": "Tito Padrino",
+    "styles": [],
+    "url": "https://titopadrino.bandcamp.com/album/december-22-studio-ventura-sessions",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+    "basis": "Exact venue bill explicitly links Tito Padrino’s profile and artist website; recording credits Tito and Padrino. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://titopadrino.bandcamp.com/album/december-22-studio-ventura-sessions",
+      "https://titopadrino.bandcamp.com/",
+      "https://www.titopadrino.com/"
+    ]
+  },
+  "first-class-martians": {
+    "name": "First-Class Martians",
+    "styles": [],
+    "url": "https://firstclassmartians.bandcamp.com/track/tear-it-up-live-ish-demo",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+    "basis": "Exact venue bill explicitly links First-Class Martians artist catalog and linktree; artist release credits the band. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://firstclassmartians.bandcamp.com/track/tear-it-up-live-ish-demo",
+      "https://firstclassmartians.bandcamp.com/",
+      "https://firstclassmartians.bandcamp.com/music",
+      "https://linktr.ee/firstclassmartians"
+    ]
+  },
+  "beast-parade-pdx": {
+    "name": "Beast Parade",
+    "styles": [],
+    "url": "https://beastparade.bandcamp.com/",
+    "checkedAt": "2026-12-22",
+    "evidenceUrl": "https://www.treetix.com/event/204958/highwatermark",
+    "basis": "Canonical previously reviewed original performer card explicitly links the profile. Portland music press identifies the Portland duo. Profile could not be reopened; no release selection verified. No independently verified numeric player ID.",
+    "identityUrls": [
+      "https://beastparade.bandcamp.com/",
+      "https://beastparade.bandcamp.com/music"
+    ]
+  },
   "st-celfer": {
     "name": "St Celfer",
     "styles": [],
@@ -3664,21 +3751,23 @@
     "url": "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
     "checkedAt": "2026-12-22",
     "evidenceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
-    "basis": "Official ticket description identifies deathrock band Altar De Fey; artist-owned catalog identifies San Francisco deathrock band. No independently verified numeric player ID.",
+    "basis": "Official ticket description identifies deathrock band Altar De Fey; artist-owned catalog identifies San Francisco deathrock band. Post-Punk.com publishes the And May Love Conquer All iframe and its album destination resolves to the matching artist release. Owner supplied the preferred The Insatiable Desire... For More album embed (604433852).",
     "identityUrls": [
       "https://altar-de-fey.bandcamp.com/album/the-insatiable-desire-for-more",
+      "https://altar-de-fey.bandcamp.com/album/and-may-love-conquer-all",
       "https://altar-de-fey.bandcamp.com/"
     ]
   },
   "deathcharge-pdx": {
     "name": "Deathcharge",
     "styles": [],
-    "url": "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+    "url": "https://deathchargepdx.bandcamp.com/album/midnight-road",
     "checkedAt": "2026-12-22",
     "evidenceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
-    "basis": "Official ticket bill names Deathcharge with Altar De Fey; artist-owned catalog identifies Portland Deathcharge. No independently verified numeric player ID.",
+    "basis": "Official ticket bill names Deathcharge with Altar De Fey; artist-owned catalog identifies Portland Deathcharge. Owner supplied the MIDNIGHT ROAD album embed (4074023026).",
     "identityUrls": [
       "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+      "https://deathchargepdx.bandcamp.com/album/midnight-road",
       "https://deathchargepdx.bandcamp.com/"
     ]
   },
@@ -8105,6 +8194,225 @@
   {
     "occurrences": [
       {
+        "id": "review-dantes-2026-12-27-4f72d5bc5ae6",
+        "title": "Baz Moto",
+        "venue": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Artist confirms own dated performance; separately listed cabaret not folded into this bill.",
+    "acts": [
+      {
+        "name": "Baz Moto",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.bazmotomusic.com/event-details-registration/baz-moto-darkwave-show-at-dantes-2",
+        "note": "Artist website confirms this exact date/venue and darkwave show. No independently verified Bandcamp release.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-atlantis-lounge-2026-12-27-9866f3f6528f",
+        "title": "zephyr + friends",
+        "venue": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/zephyr-friends/",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://mississippipizza.com/event/zephyr-friends/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Original venue names zephyr, with other artists unspecified; friends is not an artist name.",
+    "acts": [
+      {
+        "name": "zephyr",
+        "status": "identity-hold",
+        "researchUrl": "https://mississippipizza.com/event/zephyr-friends/",
+        "note": "Original venue explicitly identifies After Hours Assembly showcase. Artist name not sufficient to select among Zephyr catalogs.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-dantes-2027-01-02-e33bc93ed486",
+        "title": "CHRONIC ILLNESS with When Empires Fall, Conjuring Up Monsterz, & Object Unto Earth",
+        "venue": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Original venue lists four acts and first names of Chronic Illness personnel; individual identities remain unresolved.",
+    "acts": [
+      {
+        "name": "Chronic Illness",
+        "status": "identity-hold",
+        "researchUrl": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+        "note": "Original venue names artist and four members (first names only) plus social handle; catalog not corroborated.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "when-empires-fall-pdx",
+        "name": "When Empires Fall",
+        "status": "link-verified",
+        "researchUrl": "https://whenempiresfall.bandcamp.com/track/purify",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Conjuring Up Monsterz",
+        "status": "searched-unverified",
+        "researchUrl": "https://linktr.ee/cumband",
+        "note": "Official artist link page lists other streaming services; Bandcamp not independently established.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "object-unto-earth-pdx",
+        "name": "Object Unto Earth",
+        "status": "link-verified",
+        "researchUrl": "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "pdx-subvert-6b1f75a21a000ff53db909bd",
+        "title": "Fake Dust / Level / Verdant Force / Zero Sanity",
+        "venue": "Black Water",
+        "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Existing original dated flyer reviewed December 14 confirms four named acts; original flyer could not be reopened in this pass. Do not refresh event source date.",
+    "acts": [
+      {
+        "artistId": "fake-dust-pdx",
+        "name": "Fake Dust",
+        "status": "player",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Level",
+        "status": "identity-hold",
+        "researchUrl": "https://subvert.blackwaterpdx.com/",
+        "note": "Multiple namesake bands; original recorded bill name alone does not identify a recording.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "verdant-force",
+        "name": "Verdant Force",
+        "status": "link-verified",
+        "researchUrl": "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "zero-sanity-pdx",
+        "name": "Zero Sanity",
+        "status": "link-verified",
+        "researchUrl": "https://zerosanitypunk.bandcamp.com/album/demo-2026",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-no-fun-2027-01-02-a604e3510c8d",
+        "title": "Tito Padrino • 61TO16 • First-Class Martians",
+        "venue": "No Fun",
+        "url": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": true,
+    "notes": "Current original listing confirms three named acts and their individual links.",
+    "acts": [
+      {
+        "artistId": "tito-padrino",
+        "name": "Tito Padrino",
+        "status": "link-verified",
+        "researchUrl": "https://titopadrino.bandcamp.com/album/december-22-studio-ventura-sessions",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "61TO16",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians",
+        "note": "Original venue links artist website and Instagram; no release verified.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "first-class-martians",
+        "name": "First-Class Martians",
+        "status": "link-verified",
+        "researchUrl": "https://firstclassmartians.bandcamp.com/track/tear-it-up-live-ish-demo",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-high-water-2027-01-02-18beeb1320e0",
+        "title": "Fixin to Die, Beast Parade, Heaper",
+        "venue": "High Water Mark Lounge",
+        "url": "https://www.treetix.com/event/204958/highwatermark",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.treetix.com/event/204958/highwatermark",
+    "checkedAt": "2026-12-22",
+    "rosterComplete": false,
+    "notes": "Canonical source has exact performer card; ticket detail could not be reopened; no source freshness change.",
+    "acts": [
+      {
+        "name": "Fixin to Die",
+        "status": "identity-hold",
+        "researchUrl": "https://fixintodie.bandcamp.com/album/fixin-to-die",
+        "note": "Namesake release identifies Montpelier, Vermont; no connection to Portland bill established.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "artistId": "beast-parade-pdx",
+        "name": "Beast Parade",
+        "status": "link-verified",
+        "researchUrl": "https://beastparade.bandcamp.com/",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "Heaper",
+        "status": "identity-hold",
+        "researchUrl": "https://www.highwatermarklounge.com/",
+        "note": "Previously reviewed original listing confirms billed name; no independently verified catalog.",
+        "checkedAt": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
         "id": "auto-atlantis-lounge-2026-12-26-f648d1b8cf42",
         "title": "Interro",
         "venue": "Mississippi Pizza / Atlantis Lounge",
@@ -8523,8 +8831,8 @@
     "scope": "music",
     "sourceUrl": "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a",
     "checkedAt": "2026-12-22",
-    "rosterComplete": false,
-    "notes": "Original VenuePilot listing confirms two deathrock bands and DJs on both floors; DJ names remain unverified.",
+    "rosterComplete": true,
+    "notes": "Current original VenuePilot listing confirms both deathrock bands and names all three DJs: Crankenstein in the crypt; Tobias and Queen Amygdala on the main level. Owner supplied the exact album embeds for both Altar De Fey and Deathcharge.",
     "acts": [
       {
         "artistId": "altar-de-fey",
@@ -8537,7 +8845,28 @@
         "artistId": "deathcharge-pdx",
         "name": "Deathcharge",
         "status": "link-verified",
-        "researchUrl": "https://deathchargepdx.bandcamp.com/album/love-was-born-to-an-early-death-2",
+        "researchUrl": "https://deathchargepdx.bandcamp.com/album/midnight-road",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "DJ Crankenstein",
+        "status": "searched-unverified",
+        "researchUrl": "https://doomtownpdx.com/05-29-25-at-coffin-club/",
+        "note": "Earlier promoter bill confirms resident DJ; no verified own catalog.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "DJ Tobias",
+        "status": "identity-hold",
+        "researchUrl": "https://pickathon.com/artist/dj-tobias/",
+        "note": "Pickathon identifies Portland vinyl DJ and Coffin Club regular; Holocene identifies Tobias Berblinger as half of Sylphide. Similar Tobias producer catalogs do not establish this identity.",
+        "checkedAt": "2026-12-22"
+      },
+      {
+        "name": "DJ Queen Amygdala",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.holocene.org/events/2026-07-08-mayray-perimeters-sylphide",
+        "note": "Holocene confirms synthpop duo Sylphide with Tobias Berblinger; McMenamins describes DJ Queen Amygdala's own music. No independently verified Sylphide or solo release.",
         "checkedAt": "2026-12-22"
       }
     ]

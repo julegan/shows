@@ -639,3 +639,62 @@ assert.equal(stAudit.linkOnly[0].name,"St Celfer");
 assert.equal(stAudit.acts.find(a=>a.name==="The Tenses").status,"identity-hold");
 assert(!program.prepare([{...stBill,title:"Changed lineup"}])[0].musicLineup?.length);
 console.log("PASS — durable listening identities, profile-only research, prior evidence leads, and mismatch safeguards");
+
+// Exact owner-requested NYE occurrence: preserve the common doors clock and
+// sold-out advance-ticket warning; never erase other/newer status evidence.
+const coffinURL="https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a";
+const coffinNYE=make("the-coffin-club-new-years-eve-ball-2026-12-31",{
+ title:"New Year's Eve Ball: Altar De Fey / Deathcharge",venue:"The Coffin Club",url:coffinURL,
+ startsAt:"2026-12-31T21:00:00-08:00",doorsAt:"2026-12-31T20:00:00-08:00",startTimeKind:"show",sourceCheckedAt:"2026-12-10",
+ statusReview:"Showtime discrepancy: original flyer says 8:30 PM; ticket page says 9 PM. Confirm with venue.",
+ musicStyles:["Goth & darkwave","Punk"],sources:[{kind:"official-ticketing",url:coffinURL}],
+ artwork:{url:"https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_58931e292839bfd24641cba8d55567f47b2ecefb61096e328b12da7682df787a.jpg",sourceUrl:coffinURL,origin:"official-event-page",usageApproved:null}
+});
+const nyeNow=new Date("2026-12-28T10:00:00-08:00");
+const nyePrepared=program.prepare([coffinNYE])[0];
+assert.equal(nyePrepared.startsAt,coffinNYE.doorsAt);
+assert.equal(nyePrepared.startTimeKind,"doors");
+assert.match(nyePrepared.price,/Advance sold out/);
+assert.match(nyePrepared.description,/8:30 PM/);
+assert.match(nyePrepared.description,/9 PM/);
+assert.equal(nyePrepared.sourceCheckedAt,"2026-12-22");
+assert.equal(nyePrepared.statusReview,undefined);
+assert.deepEqual(program.featuredFailures(nyePrepared,nyeNow),[]);
+assert.equal(program.selectFeatured([nyePrepared],nyeNow)[0].id,coffinNYE.id);
+assert.equal(program.selectFeatured([nyePrepared],new Date("2026-12-22T10:00:00-08:00")).length,0);
+const nyeAudit=coverage([coffinNYE],"2026-12-22").events[0];
+assert.equal(nyeAudit.acts.length,5);
+assert.deepEqual(nyeAudit.linkOnly.map(a=>a.artistId),[]);
+assert.deepEqual(nyeAudit.playable.map(a=>a.artistId),["altar-de-fey","deathcharge-pdx"]);
+assert.deepEqual(program.playerType(nyePrepared.musicLineup.find(a=>a.artistId==="altar-de-fey")),["album","604433852"]);
+assert.deepEqual(program.playerType(nyePrepared.musicLineup.find(a=>a.artistId==="deathcharge-pdx")),["album","4074023026"]);
+const deathFuture=make("death-future",{title:"Deathcharge",sourcePerformers:[{name:"Deathcharge",urls:["https://deathchargepdx.bandcamp.com/"]}]});
+assert.deepEqual(program.playerType(program.prepare([deathFuture])[0].musicLineup[0]),["album","4074023026"]);
+const deathNamesake=make("death-namesake",{title:"Deathcharge",sourcePerformers:[{name:"Deathcharge",urls:["https://wrong-deathcharge.bandcamp.com/"]}]});
+assert(!program.prepare([deathNamesake])[0].musicLineup?.some(a=>program.playerType(a)));
+const altarFuture=make("altar-future",{title:"Altar De Fey",sourcePerformers:[{name:"Altar De Fey",urls:["https://altar-de-fey.bandcamp.com/"]}]});
+assert.deepEqual(program.playerType(program.prepare([altarFuture])[0].musicLineup[0]),["album","604433852"]);
+const altarNamesake=make("altar-namesake",{title:"Altar De Fey",sourcePerformers:[{name:"Altar De Fey",urls:["https://wrong-altar.bandcamp.com/"]}]});
+assert(!program.prepare([altarNamesake])[0].musicLineup?.some(a=>program.playerType(a)));
+for(const changes of [{statusReview:"Event status unconfirmed"},{status:"cancelled"},{sourceCheckedAt:"2026-12-23"},{title:"Changed lineup"},{url:"https://example.org/different"}]){
+ const event=program.prepare([{...coffinNYE,...changes}])[0];
+ assert.equal(event.startsAt,coffinNYE.startsAt);
+ assert(program.featuredFailures(event,nyeNow).length);
+}
+const newLinks=[
+ ["when-empires-fall-pdx","When Empires Fall","https://whenempiresfall.bandcamp.com/"],
+ ["object-unto-earth-pdx","Object Unto Earth","https://objectuntoearth.com/"],
+ ["zero-sanity-pdx","Zero Sanity","https://zerosanitypunk.bandcamp.com/"],
+ ["tito-padrino","Tito Padrino","https://titopadrino.bandcamp.com/"],
+ ["first-class-martians","First-Class Martians","https://firstclassmartians.bandcamp.com/music"],
+ ["beast-parade-pdx","Beast Parade","https://beastparade.bandcamp.com/"]
+];
+for(const [id,name,url] of newLinks){
+ const e=make(id,{title:name,sourcePerformers:[{name,urls:[url]}]});
+ const act=program.prepare([e])[0].musicLineup[0];
+ assert.equal(act.artistId,id);
+ assert.equal(program.playerType(act),null);
+}
+const vf=make("verdant",{title:"Verdant Force",sourcePerformers:[{name:"Verdant Force",urls:["https://blackwaterrecords.bandcamp.com/"]}]});
+assert(!program.prepare([vf])[0].musicLineup?.length);
+console.log("PASS — exact Coffin Club NYE featuring, common doors time, status safeguards, and next listening batch");
