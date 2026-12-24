@@ -1,22 +1,22 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-23T21:29:01.478Z; Portland date: 2026-12-23. This workflow does not publish images.
+Generated 2026-12-24T21:24:54.798Z; Portland date: 2026-12-24. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
 - Upcoming music listings: **426**
-- Already have image references: **304**
-- Missing artwork: **122**
+- Already have image references: **307**
+- Missing artwork: **119**
 - Missing listings with supported individual source pages: **30**
-- Missing listings needing another source or individual permalink: **92**
-- Highest priority: **2026-12-23 and 2026-12-24** (all event types, including unknown)
-- Near-term events: **19**; eligible source pages: **7**
-- Near-term eligible source rechecks this run: **7** of **7** (never truncated by the backlog budget)
-- Missing music artwork beyond tomorrow: **2** in coming week, **28** beyond
-- Rotating older-art batch: **0** of **0** (requested 167; backlog budget 200; total requests include all eligible today/tomorrow)
+- Missing listings needing another source or individual permalink: **89**
+- Highest priority: **2026-12-24 and 2026-12-25** (all event types, including unknown)
+- Near-term events: **14**; eligible source pages: **5**
+- Near-term eligible source rechecks this run: **5** of **5** (never truncated by the backlog budget)
+- Missing music artwork beyond tomorrow: **3** in coming week, **27** beyond
+- Rotating older-art batch: **0** of **0** (requested 168; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **37**; artwork proposed: **0**; other responses: **31**
+- Total original event-page requests attempted: **35**; artwork proposed: **0**; other responses: **30**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -24,31 +24,25 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 | Event and venue | Previously checked | Current source-page result | Original URL |
 | --- | --- | --- | --- |
-| 12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr (The Off Beat) | 2026-11-06 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630 |
-| Xmas Dance Night w/ DJ's Nosewitheyes + Miz Kitty + Space Cadet + Black Shelton (Turn! Turn! Turn!) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362 |
-| NO FUN KARAOKE (No Fun) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.nofunportland.com/events/d4bmmebt388z342prcmb447degrm4d |
-| Alterlatino Night! (Twilight Cafe and Bar) | 2026-12-05 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/469752/alterlatino-night |
-| NIGHT CREATURES (The Coffin Club) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/night-creatures-2026-12-23-the-coffin-portland-85d804 |
 | CLOSED (No Fun) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.nofunportland.com/events/closed-1 |
 | The Night Before (The Coffin Club) | 2026-12-18 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/the-night-before-2026-12-24-the-coffin-portland-d1ffd9 |
-| PDX SMOKE Wednesday Night Cigar Social (Alberta Street Pub) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-t7sxx |
-| Noah Powell & The Fantastic Happy Hour Band (Starday Tavern) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MDFlZ2FsaG5tazFyYmpyZnUxNGI2NmdoZjBfMjAyNjEyMjRUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
-| Ben Rice’s Christmas Guitar Summit (Alberta Rose Theatre) | 2026-12-21 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/ben-rices-christmas-guitar-summit/alberta-rose-theatre/portland-oregon/ |
-| Ménage Àh Twats (Mississippi Pizza / Atlantis Lounge) | 2026-12-21 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/m%c3%a9nage-%c3%a0h-twats-2/ |
-| THE THREE DS (Jack London Revue) | 2026-11-06 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/the-three-ds/ |
-| The Skrimps (Starday Tavern) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=NXBzcXBjdWg5anZyMGtucHI0MWNkbzNjZjMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
-| Whiskey Wednesday with Intermediate Two-Step Lessons and The James Sasser Quintet (The Showdown) | 2026-11-14 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-james-sasser-quintet/ |
-| House Wednesday (Nova PDX) | 2026-11-10 | Source URL not eligible for original-page recheck | https://tixr.com/e/214352 |
+| CLOSED (No Fun) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.nofunportland.com/events/closed-2 |
+| GOTHMAS (The Coffin Club) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d |
+| HOTWAX disco~glam~metal~punk~hiphop (Dante's) | 2026-11-29 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/ |
 | Mission Theater History & Art Tour (Mission Theater) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279694-mission-theater-history-art-tour |
 | Limited Hours (Starday Tavern) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MGFkZnIwYnNpczMxdjg0aW5tdnRlZWQyMm8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
 | Deer Lodge (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
 | Elvis' Christmas Eve Special! (Starday Tavern) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
+| Closed Merry Christmas (Kenton Club) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.kentonclub.com/ |
+| Heather Christie & The Starlettes (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=OW92ZzFmMHJwM3ExbXJjYTJhZmFtdGRjb2NfMjAyNjEyMjZUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
+| STREAMING ONLINE: White Album Xmas 2026 – Christmas Day Broadcast (Alberta Rose Theatre) | 2026-12-08 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/streaming-online-white-album-xmas-2026-christmas-day-broadcast/alberta-rose-theatre/portland-oregon/ |
+| Silent Night, Naughty Night - Holiday Burlesque (Jack London Revue) | 2026-11-18 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/silent-night-naughty-night-holiday-burlesque/ |
+| Country Side Ride (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MzVmajJxa2w1a2FxamExcHYxNjRjYmN0cDJfMjAyNjEyMjZUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
 
 ## Event-specific original-page check outcomes
 
 - NO_EVENT_IMAGE: 29
-- SOURCE_TITLE_TOKEN_MATCH: 6
-- FETCH_ERROR: 1
+- SOURCE_TITLE_TOKEN_MATCH: 5
 - HTTP_404: 1
 
 ## Missing music artwork by venue
@@ -62,9 +56,9 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Jack London Revue | 7 | 0 |
 | The Goodfoot | 7 | 0 |
 | Black Water | 5 | 0 |
-| Starday Tavern | 5 | 0 |
-| Alberta Rose Theatre | 2 | 0 |
+| Starday Tavern | 3 | 0 |
 | Alberta Street Pub | 2 | 0 |
+| Alberta Rose Theatre | 1 | 0 |
 | High Limit Room | 1 | 0 |
 | High Water Mark Lounge | 1 | 0 |
 | The Midnight Society | 1 | 0 |
@@ -76,7 +70,6 @@ No new verified images proposed in this batch. The action completed successfully
 
 ## Unsupported or unavailable source pages
 
-- 12/23 Ant Kash, King E.D.O, Drew Dru, BBN Bosko, Burbya, Tai$hoku, Cask3tt Ashden Rain, Bxbymarr (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-23-ant-kash-king-e-d-o-drew-dru-bbn-bosko-burbya-tai-hoku-cask3tt-ashden-rain-bxbymarr-december-23-2026-798630
 - Henry Ivie-Gardner • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
 - Alexa Lee • Fleur Du Mal • Etta Dean (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean
 - A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/a-very-nirvana-new-year
