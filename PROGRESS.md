@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 24 — Christmas Eve listing correction (proposed)
+
+Owner flagged the unconfirmed Deer Lodge occurrence at Starday Tavern. The raw record is an October recurring calendar entry; the December 21 original-calendar review retained a status hold and separately verified Elvis' Christmas Eve Special! at the same 5:30 PM clock. Suppress only that exact stale occurrence from the prepared public program, without declaring cancellation, removing original evidence, affecting the November occurrence, or excluding other unknown listings. The direct embedded calendar could not be independently rendered in this check; the owner's observation and the prior original-calendar review support this narrow decision. Local weekly-feature tests pass, including the exact hold, confirmed replacement and reverified/different-occurrence controls. Hosted checks and preview pending. Coverage check found official dated listings for LaurelThirst, Wilfs, and Swan Dive; report only per owner request, no new event records or source changes.
+
 ## December 23 — From date picker (proposed)
 
 On the live calendar after #382, clicking the displayed date focused the field but left the calendar closed in desktop and touch-emulated Chromium. Only the invisible calendar icon at the right edge worked. Request the native picker on a direct click or tap anywhere on the field. Opening Filters and tabbing into the date should leave it closed.
