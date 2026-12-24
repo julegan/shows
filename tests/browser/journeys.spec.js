@@ -38,6 +38,29 @@ test('mobile filters do not activate date picker; multiple genres and reset', as
   await expect(page.locator('#styleChips [aria-pressed="true"]')).toHaveCount(0);
   await expect(page.locator('#results [data-event]').first()).toBeVisible();
 });
+for (const touch of [false, true]) {
+  test.describe(touch ? 'touch date filter' : 'desktop date filter', () => {
+    test.use({hasTouch:touch, viewport:{width:touch ? 390 : 1280, height:844}});
+    test('the center of From date opens the native calendar only on activation', async ({page, browserName}) => {
+      const input=page.locator('#fromDate');
+      const toggle=page.locator('#filterToggle');
+      // Chromium exposes the native popup state. Other engines may use OS UI.
+      if(browserName!=='chromium') {
+        await input.evaluate(el => { el.showPicker=()=>{ el.dataset.requested='yes'; }; });
+      }
+      const opened=()=>input.evaluate((el,native)=>native ? el.matches(':open') : el.dataset.requested==='yes',browserName==='chromium');
+      if(touch) await toggle.tap();
+      else await toggle.click();
+      await expect(input).toBeVisible();
+      expect(await opened()).toBe(false);
+      await input.focus();
+      expect(await opened()).toBe(false);
+      if(touch) await input.tap();
+      else await input.click();
+      await expect.poll(opened).toBe(true);
+    });
+  });
+}
 test('mobile masthead remains visible and document does not overflow', async ({page}) => {
   await page.setViewportSize({width:390,height:844});
   await page.evaluate(()=>window.scrollTo(0,Math.min(1200,document.documentElement.scrollHeight-innerHeight)));
