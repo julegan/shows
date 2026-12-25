@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-24",
+  "sourceCheckedAt": "2026-12-25",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2482,
-  "addedOccurrences": 38,
-  "batchId": "auto-discovery-2026-12-24-168",
+  "totalOccurrences": 2493,
+  "addedOccurrences": 11,
+  "batchId": "auto-discovery-2026-12-25-169",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -400,11 +400,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-23-167",
       "addedOccurrences": 4
+    },
+    {
+      "batchId": "auto-discovery-2026-12-24-168",
+      "addedOccurrences": 38
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 927
+  "musicOccurrences": 930
 };
 window.SHOWS_EVENTS = [
   {
@@ -73126,6 +73130,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-1905-2027-01-01-f3ec5221b985",
+    "title": "CLOSED ON NEW YEAR'S DAY — 1:00 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T13:00:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50248 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. The 1905 will be closed 12/23/26 - 1/1/27. We will be back for shows on 1/2/27! Have a wonderful holiday season and Happy New Year! Original tickets currently display sold out.",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13799/2027-01-01",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13799/2027-01-01",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13799/hap_n_y_day.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13799/2027-01-01",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50248",
+    "sourceShowId": "13799",
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-atlantis-lounge-2027-01-01-79860c91a8a5",
     "title": "Mr. Hoo",
     "subtitle": "Source-discovered venue event · details need review",
@@ -73390,6 +73447,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-20",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-high-water-2027-01-01-2ef2a0b0de42",
+    "title": "Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204981/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204981/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-01-204981-noah.jpg",
+    "sourceEventId": 204981,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "high-water",
       "method": "primary-source-collection"
     }
   },
@@ -75347,6 +75451,57 @@ window.SHOWS_EVENTS = [
         "urls": []
       }
     ]
+  },
+  {
+    "id": "auto-dantes-2027-01-03-e30c6d9b96df",
+    "title": "ARTHUR BUEZO followed by Sinferno Cabaret",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/51/73_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-star-theater-2027-01-03-bf02f63cae43",
@@ -77892,6 +78047,53 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/"
   },
   {
+    "id": "auto-high-water-2027-01-08-c34c0e4c1865",
+    "title": "National Diet, Exploding Whales, Sentient Meat",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204982/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204982/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-08-204982-national.jpg",
+    "sourceEventId": 204982,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
     "title": "ASILO: Portland Goth Club",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80184,6 +80386,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-jack-london-revue-2027-01-10-cde3d5deffb3",
+    "title": "BURLY-Q REVUE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-10T22:30:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Join us at the Jack London for the latest edition of our late-night cabaret spectacular, hosted by the Mad Marquis and featuring some of the finest dancers from the Rose City and beyond. Treat yourself to a sensational evening of sultry and exotic delights, ",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/71/16/93_Original.jpg?v=1",
+      "sourceUrl": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
+      "origin": "official-event-page",
+      "credit": "Original TicketWeb artwork linked by Jack London Revue",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -82505,6 +82759,53 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-15T19:00:00-08:00"
   },
   {
+    "id": "auto-high-water-2027-01-15-1427970d04aa",
+    "title": "Fatal State, Feversleep, Raw Force",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-15T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204983/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204983/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-15-204983-fatal.jpg",
+    "sourceEventId": 204983,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-dantes-2027-01-15-994729e5f0a0",
     "title": "MUSTARD PLUG with The Planet Smashers & The Venomous Pinks",
     "subtitle": "Source-discovered venue event · details need review",
@@ -83707,6 +84008,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-08",
     "discovery": {
       "sourceId": "turn-turn-turn",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-high-water-2027-01-16-3dd4315b12af",
+    "title": "Sandbath, Sleep Debts, Mouthbreather",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204984/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204984/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-16-204984-sandbath.jpg",
+    "sourceEventId": 204984,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "high-water",
       "method": "primary-source-collection"
     }
   },
@@ -89529,6 +89877,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-high-water-2027-01-27-92d52b3ed6d6",
+    "title": "Shady Pines Open Mic!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-27T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204985/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204985/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-27-204985-shady-pines-default.jpg",
+    "sourceEventId": 204985,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-holocene-2027-01-27-53553feb3207",
     "title": "Virtua x B.U.G. full venue activation Featuring Morgan Garrett",
     "subtitle": "Source-discovered venue event · details need review",
@@ -90343,6 +90738,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-01",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-high-water-2027-01-28-a7e00d3e2bfd",
+    "title": "Henderfest III",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-28T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204986/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204986/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-28-204986-hendersen.jpg",
+    "sourceEventId": 204986,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "high-water",
       "method": "primary-source-collection"
     }
   },
@@ -94057,6 +94499,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-star-theater-2027-02-05-b605e27ae561",
+    "title": "Honeydrome, Dopamean, Earkiller, Redfishbluefish",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-05T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/45/03_Original.jpg?v=3",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-02-05-3b231ffa64ee",
     "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
     "subtitle": "Source-discovered venue event · details need review",
@@ -97243,6 +97736,57 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
+  },
+  {
+    "id": "auto-star-theater-2027-02-12-1fb5e6b20a60",
+    "title": "Flirt Season starring Cuuhraig",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/44/83_Original.jpg?v=3",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
     }
   },
   {

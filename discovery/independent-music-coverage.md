@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-24
+# Independent original music source reconciliation — 2026-12-25
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -12,33 +12,33 @@ This audit covers observed first-party dated events at selected independent musi
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 5 |
 
-## 30-day window through 2027-01-23
+## 30-day window through 2027-01-24
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 11 | 11 | 0 | 0 | 10 |
-| Jack London Revue | 21 | 17 | 0 | 4 | 17 |
-| Alberta Street Pub | 45 | 23 | 22 | 0 | 39 |
+| Jack London Revue | 22 | 17 | 0 | 5 | 18 |
+| Alberta Street Pub | 47 | 47 | 0 | 0 | 41 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 25 | 23 | 0 | 2 | 14 |
+| Mississippi Pizza / Atlantis Lounge | 26 | 24 | 0 | 2 | 15 |
 
-## 60-day window through 2027-02-22
+## 60-day window through 2027-02-23
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 14 | 14 | 0 | 0 | 11 |
-| Jack London Revue | 42 | 36 | 0 | 6 | 35 |
-| Alberta Street Pub | 55 | 23 | 32 | 0 | 47 |
+| Jack London Revue | 44 | 37 | 0 | 7 | 37 |
+| Alberta Street Pub | 55 | 55 | 0 | 0 | 47 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 28 | 26 | 0 | 2 | 15 |
 
-## 90-day window through 2027-03-24
+## 90-day window through 2027-03-25
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 15 | 15 | 0 | 0 | 12 |
-| Jack London Revue | 50 | 43 | 0 | 7 | 41 |
-| Alberta Street Pub | 56 | 23 | 33 | 0 | 48 |
+| Jack London Revue | 50 | 42 | 0 | 8 | 41 |
+| Alberta Street Pub | 56 | 56 | 0 | 0 | 48 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 30 | 28 | 0 | 2 | 16 |
 
@@ -47,6 +47,7 @@ This audit covers observed first-party dated events at selected independent musi
 - 2026-12-31 · Jack London Revue · STORYVILLE CONFIDENTIAL "WEST COAST" NYE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
 - 2027-01-02 · Jack London Revue · BURLY-Q REVUE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/burly-q-revue/
 - 2027-01-09 · Jack London Revue · BURLY-Q REVUE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/burly-q-revue-2/
+- 2027-01-10 · Jack London Revue · BURLY-Q REVUE · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/
 - 2027-01-15 · Mississippi Pizza / Atlantis Lounge · FREE! The Portland Old Time Music Gathering · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://mississippipizza.com/event/free-the-portland-old-time-music-gathering-2/
 - 2027-01-16 · Jack London Revue · BURLY-Q REVUE · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/burly-q-revue-8/
 - 2027-01-16 · Mississippi Pizza / Atlantis Lounge · The Mitch Whitaker Band · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://mississippipizza.com/event/the-mitch-whitaker-band/

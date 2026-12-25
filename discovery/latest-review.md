@@ -1,4 +1,4 @@
-# SHOWS automated discovery review — 2026-12-24
+# SHOWS automated discovery review — 2026-12-25
 
 Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.
 
@@ -9,10 +9,10 @@ A hold connected to an approved listing needs detail/status review; a possible c
 
 | Window | Approved events | New candidates | Holds tied to approved events | Possible components of existing bills | Holds needing identity/date review | Approved source rechecks unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| P0 (2026-12-24 – 2026-12-25) | 14 | 0 | 0 | 0 | 0 | 7 |
-| P1 (2026-12-26 – 2026-12-30) | 71 | 0 | 0 | 0 | 1 | 9 |
-| P2 (2026-12-31 – 2027-01-11) | 159 | 7 | 2 | 0 | 7 | 16 |
-| remaining (2027-01-12 – horizon) | 890 | 31 | 42 | 0 | 46 | 80 |
+| P0 (2026-12-25 – 2026-12-26) | 28 | 0 | 0 | 0 | 1 | 7 |
+| P1 (2026-12-27 – 2026-12-31) | 85 | 0 | 2 | 0 | 1 | 11 |
+| P2 (2027-01-01 – 2027-01-12) | 141 | 5 | 0 | 0 | 7 | 14 |
+| remaining (2027-01-13 – horizon) | 912 | 6 | 42 | 0 | 45 | 80 |
 
 **27 holds lack a usable review date** (inspect separately; don't assume they are far away). 40 holds relate to an earlier date. 2 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
 
@@ -20,10 +20,10 @@ A hold connected to an approved listing needs detail/status review; a possible c
 
 | Window | Date only / time TBA | Doors or listed time, not confirmed showtime | Type unclassified | Music with no style evidence |
 | --- | ---: | ---: | ---: | ---: |
-| P0 | 1 | 11 | 8 | 1 |
-| P1 | 3 | 56 | 18 | 18 |
-| P2 | 11 | 121 | 46 | 33 |
-| remaining | 56 | 633 | 565 | 174 |
+| P0 | 3 | 20 | 7 | 8 |
+| P1 | 4 | 65 | 23 | 20 |
+| P2 | 8 | 110 | 49 | 26 |
+| remaining | 56 | 658 | 581 | 179 |
 
 These detail categories can overlap. Unknown optional fields such as price, end time or artwork do not themselves indicate a missing event. No coverage percentage is inferred from this run.
 
@@ -33,14 +33,15 @@ Review original links and resolve urgent records first. These examples are cappe
 
 **New candidates awaiting approval (0)**
 
-**Source holds to investigate (0)**
+**Source holds to investigate (1)**
+- 2026-12-26 · Club Fashion — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review.
 
 **Previously approved listings needing source recheck (7)**
-- 2026-12-24 · No Fun · CLOSED — Venue closure, not an event https://www.nofunportland.com/events/closed-1
-- 2026-12-24 · Starday Tavern · Limited Hours — Explicit venue operations notice; not a public event https://www.google.com/calendar/event?eid=MGFkZnIwYnNpczMxdjg0aW5tdnRlZWQyMm8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- 2026-12-24 · Starday Tavern · Deer Lodge — Source returned listings but this occurrence was not matched https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
 - 2026-12-25 · Kenton Club · Closed Merry Christmas — Source returned listings but this occurrence was not matched https://www.kentonclub.com/
 - 2026-12-25 · No Fun · CLOSED — Venue closure, not an event https://www.nofunportland.com/events/closed-2
+- 2026-12-25 · Starday Tavern · Country Side Ride — Source returned listings but this occurrence was not matched https://www.google.com/calendar/event?eid=MzVmajJxa2w1a2FxamExcHYxNjRjYmN0cDJfMjAyNjEyMjZUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
+- 2026-12-25 · Starday Tavern · Heather Christie & The Starlettes — Source returned listings but this occurrence was not matched https://www.google.com/calendar/event?eid=OW92ZzFmMHJwM3ExbXJjYTJhZmFtdGRjb2NfMjAyNjEyMjZUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
+- 2026-12-26 · Kenton Club · NO Show — Source returned listings but this occurrence was not matched https://www.kentonclub.com/
 - 2 more in the full report.
 
 ## Source health (this run)
@@ -50,12 +51,12 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Source | Result | Items checked | New | Music | Unclassified | With art | Held | Skipped |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Black Water | Checked | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| High Water Mark | Checked | 56 | 1 | 0 | 1 | 0 | 0 | 55 |
+| High Water Mark | Checked | 62 | 6 | 0 | 6 | 0 | 0 | 56 |
 | Soundcontrol PDX | Checked | 6 | 0 | 0 | 0 | 0 | 3 | 3 |
-| Twilight Cafe and Bar | Checked | 26 | 1 | 1 | 0 | 1 | 0 | 25 |
-| The Coffin Club | Checked | 23 | 0 | 0 | 0 | 0 | 6 | 17 |
-| Star Theater | Checked | 45 | 0 | 0 | 0 | 0 | 1 | 44 |
-| Dante's | Checked | 37 | 0 | 0 | 0 | 0 | 0 | 37 |
+| Twilight Cafe and Bar | Checked | 26 | 0 | 0 | 0 | 0 | 0 | 26 |
+| The Coffin Club | Checked | 22 | 0 | 0 | 0 | 0 | 6 | 16 |
+| Star Theater | Checked | 47 | 2 | 2 | 0 | 2 | 1 | 44 |
+| Dante's | Checked | 38 | 1 | 0 | 1 | 1 | 0 | 37 |
 | Roseland Theater | Checked | 37 | 0 | 0 | 0 | 0 | 2 | 35 |
 | Wonder Ballroom | Checked | 28 | 0 | 0 | 0 | 0 | 1 | 27 |
 | Hawthorne Theatre | Checked | 39 | 0 | 0 | 0 | 0 | 1 | 38 |
@@ -66,10 +67,10 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Mississippi Studios / Polaris Hall | Checked | 124 | 0 | 0 | 0 | 0 | 6 | 118 |
 | Holocene | Checked | 57 | 0 | 0 | 0 | 0 | 10 | 47 |
 | Starday Tavern | Checked | 1595 | 0 | 0 | 0 | 0 | 40 | 1555 |
-| No Fun | Checked | 35 | 0 | 0 | 0 | 0 | 0 | 35 |
+| No Fun | Checked | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
 | The Off Beat / Friends of Noise | Checked | 16 | 0 | 0 | 0 | 0 | 0 | 16 |
 | Aladdin Theater | Checked | 78 | 0 | 0 | 0 | 0 | 5 | 73 |
-| Mission Theater | Checked | 57 | 2 | 0 | 2 | 2 | 3 | 52 |
+| Mission Theater | Checked | 56 | 0 | 0 | 0 | 0 | 3 | 53 |
 | Nova PDX | Checked | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
 | Lola's Room | Checked | 13 | 0 | 0 | 0 | 0 | 1 | 12 |
 | The Showdown | Checked | 49 | 0 | 0 | 0 | 0 | 1 | 48 |
@@ -78,8 +79,8 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | The Six (Midnight PDX Bar) | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Mammoth Northwest | Checked | 70 | 0 | 0 | 0 | 0 | 6 | 64 |
 | The 1905 | Checked | 8 | 1 | 1 | 0 | 1 | 1 | 6 |
-| Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
-| Alberta Street Pub | Checked | 57 | 33 | 6 | 24 | 31 | 0 | 24 |
+| Jack London Revue | Checked | 50 | 1 | 0 | 1 | 1 | 7 | 42 |
+| Alberta Street Pub | Checked | 57 | 0 | 0 | 0 | 0 | 0 | 57 |
 | Alberta Rose Theatre | Checked | 60 | 0 | 0 | 0 | 0 | 10 | 50 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | Checked | 36 | 0 | 0 | 0 | 0 | 7 | 29 |
@@ -91,20 +92,17 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 ### Classification review
 
-New candidate categories: **Music** 8 · **Other** 3 · **Unclassified** 27.
-**27 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 3 · **Unclassified** 8.
+**8 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- High Water Mark Lounge: New Year New Boo! — https://www.treetix.com/event/204980/highwatermark
-- Mission Theater: Purple Rain — https://www.mcmenamins.com/events/281106-purple-rain
-- Mission Theater: Stop Making Sense — https://www.mcmenamins.com/events/281104-stop-making-sense
-- Alberta Street Pub: Sadboy Union // Elle Archer // Reptile Lovechild // Cassie Candles — https://www.albertastreetpub.com/music/2027/1/2/sadboy-union-elle-archer-reptile-lovechild-cassie-candles
-- Alberta Street Pub: PATIO - DESERT FANTASY — https://www.albertastreetpub.com/music/2027/1/3/patio-desert-fantasy
-- Alberta Street Pub: JACOB WESLEY // MIDNIGHT THEORY — https://www.albertastreetpub.com/music/2027/1/5/jacob-wesley-midnight-theory
-- Alberta Street Pub: THE WEIRD SHOW — https://www.albertastreetpub.com/music/2027/1/11/the-weird-show
-- Alberta Street Pub: ALBERTA BETTS — https://www.albertastreetpub.com/music/2027/1/12/alberta-betts
-- Alberta Street Pub: KILLMER // NEILSON FAMILY // MISTER HEAVY — https://www.albertastreetpub.com/music/2027/1/14/killmer-neilson-family-mister-heavy
-- Alberta Street Pub: ROCKAWAY — https://www.albertastreetpub.com/music/2027/1/15/rockaway
-- Plus 17 other unclassified candidates in the full event table below.
+- High Water Mark Lounge: Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms — https://www.treetix.com/event/204981/highwatermark
+- High Water Mark Lounge: National Diet, Exploding Whales, Sentient Meat — https://www.treetix.com/event/204982/highwatermark
+- High Water Mark Lounge: Fatal State, Feversleep, Raw Force — https://www.treetix.com/event/204983/highwatermark
+- High Water Mark Lounge: Sandbath, Sleep Debts, Mouthbreather — https://www.treetix.com/event/204984/highwatermark
+- High Water Mark Lounge: Shady Pines Open Mic! — https://www.treetix.com/event/204985/highwatermark
+- High Water Mark Lounge: Henderfest III — https://www.treetix.com/event/204986/highwatermark
+- Dante's: ARTHUR BUEZO followed by Sinferno Cabaret — https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/
+- Jack London Revue: BURLY-Q REVUE — https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/
 
 ### Connections requiring work
 
@@ -132,12 +130,14 @@ New candidate categories: **Music** 8 · **Other** 3 · **Unclassified** 27.
 
 Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix or Turn OpenDate event ID or Revolution Hall Etix ID (same room/date) found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 7** · Ambiguous matching source URLs: 6.
+**Potential changes: 9** · Ambiguous matching source URLs: 6.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
+| Listed time changed | The Showdown — The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy | 20:00 → 19:30 | https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/ |
 | Original listing details require review | No Fun — A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative | billing: A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative; new source-billed artists or artist links | https://www.nofunportland.com/events/a-very-nirvana-new-year |
 | Listed time changed | Crystal Ballroom — 2nd Annual Dry January Fest | 14:00 → 11:00 | https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/ |
+| Listed time changed | Dante's — DALARAN with Stunt Drummer, The Misery Science, & The Grenades& | 20:00 → 20:30 | https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/ |
 | Listed time changed | Star Theater — Midwinter Indulgence | 18:00 → 19:00 | https://www.startheaterportland.com/tm-event/midwinter-indulgence/ |
 | Original listing details require review | No Fun — Space Vampires • Girl Drink Drunks • The Shitfits | billing: Space Vampires • Girl Drink Drunks • The Shitfits; new source-billed artists or artist links | https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits |
 | Listed time changed | Hawthorne Theatre — CODEFENDANTS + Jakob Nowell and THE CASTLE | 20:00 → 19:00 | https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/ |
@@ -205,54 +205,27 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 38
+## New candidates: 11
 
-- high-water: 1 proposals
-- twilight: 1 proposals
-- mission-theater: 2 proposals
+- high-water: 6 proposals
+- star-theater: 2 proposals
+- dantes: 1 proposals
 - the-1905: 1 proposals
-- alberta-street-pub: 33 proposals
+- jack-london-revue: 1 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2026-12-31 | New Year New Boo! | High Water Mark Lounge | 21:00 (doors/show unverified) | https://www.treetix.com/event/204980/highwatermark |
-| 2027-02-17 | Ebenezer & The Scrooges w/ Jeshua Marshal, BAE | Twilight Cafe and Bar | 20:00 (doors/show unverified) | https://www.twilightcafeandbar.com/event/470355/ebenezer-the-scrooges-w-jeshua-marshal-bae |
-| 2027-01-08 | Purple Rain | Mission Theater | 19:00 (doors/show unverified) | https://www.mcmenamins.com/events/281106-purple-rain |
-| 2027-01-16 | Stop Making Sense | Mission Theater | 19:00 (doors/show unverified) | https://www.mcmenamins.com/events/281104-stop-making-sense |
-| 2026-12-31 | HAPPY NEW YEAR FROM THE 1905 — 1:00 PM show | The 1905 | 13:00 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13798/2026-12-31 |
-| 2027-01-02 | Sadboy Union // Elle Archer // Reptile Lovechild // Cassie Candles | Alberta Street Pub | 21:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/2/sadboy-union-elle-archer-reptile-lovechild-cassie-candles |
-| 2027-01-03 | PATIO - DESERT FANTASY | Alberta Street Pub | 18:30 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/3/patio-desert-fantasy |
-| 2027-01-05 | JACOB WESLEY // MIDNIGHT THEORY | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/5/jacob-wesley-midnight-theory |
-| 2027-01-11 | THE WEIRD SHOW | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/11/the-weird-show |
-| 2027-01-12 | Bridgetown Trivia on the Heated Patio! | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw |
-| 2027-01-12 | ALBERTA BETTS | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/12/alberta-betts |
-| 2027-01-13 | PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory | Alberta Street Pub | 18:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-382h7 |
-| 2027-01-14 | KILLMER // NEILSON FAMILY // MISTER HEAVY | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/14/killmer-neilson-family-mister-heavy |
-| 2027-01-15 | ROCKAWAY | Alberta Street Pub | 18:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/15/rockaway |
-| 2027-01-15 | LOUDER THAN MOZ // THE MOURNING SERVICE | Alberta Street Pub | 21:30 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/15/louder-than-moz-the-mourning-service |
-| 2027-01-16 | ARTHUR BUEZO // IT&I | Alberta Street Pub | 17:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/16/arthur-buezo-itampi |
-| 2027-01-16 | GRUPO MASATO | Alberta Street Pub | 21:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/16/grupo-masato |
-| 2027-01-17 | Sunday Session Presents Ms. Vee & A Badass Band | Alberta Street Pub | 21:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2026/11/22/sunday-session-presents-ms-vee-amp-a-badass-band-featuring-yella-p-65gne |
-| 2027-01-18 | Ben Rice & The PDX Hustle | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2026/1/19/ben-rice-amp-the-pdx-hustle-2bbf3 |
-| 2027-01-19 | Bridgetown Trivia on the Heated Patio! | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g |
-| 2027-01-20 | PDX SMOKE Wednesday Night Cigar Social | Alberta Street Pub | 18:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc-fzn5h |
-| 2027-01-21 | CHARLES & RITCHIE // BULL THISTLE // THE DOUBT | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/21/charles-amp-ritchie-bull-thistle-the-doubt |
-| 2027-01-22 | TITS UP | Alberta Street Pub | 17:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem-khgzc |
-| 2027-01-22 | THE SOMETHINGS AIN'T RIGHTS // DESERT SHAME // STEVE WILKINSON AND LUNAR SAMPLES | Alberta Street Pub | 21:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/22/the-somethings-aint-rights-desert-shame-steve-wilkinson-and-lunar-samples |
-| 2027-01-23 | Drag Brunch Hosted by Nicoleonoscopi! | Alberta Street Pub | 12:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2026/5/2/drag-brunch-hosted-by-nicoleonoscopi-t2lnw-lg249 |
-| 2027-01-23 | TELLTALE PRESENTS | Alberta Street Pub | 17:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2026/12/19/telltale-presents-rn5d3 |
-| 2027-01-23 | METTS RYAN COLLINS // ANDREW PAUL WOODWORTH | Alberta Street Pub | 21:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/23/metts-ryan-collins-andrew-paul-woodworth |
-| 2027-01-24 | CURIOPHONO SCHOOL OF MUSIC | Alberta Street Pub | 17:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/24/curiophono-school-of-music |
-| 2027-01-24 | Sunday Session Presents DJ Renz | Alberta Street Pub | 21:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2026/11/22/sunday-session-presents-ms-vee-amp-a-badass-band-featuring-yella-p-65gne-xy4t9 |
-| 2027-01-25 | COLLEEN JOHNSON // MOONROW // NAOMI MARCH | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/25/colleen-johnson-moonrow-naomi-march |
-| 2027-01-26 | Bridgetown Trivia on the Heated Patio! | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6 |
-| 2027-01-27 | PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory | Alberta Street Pub | 18:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-382h7-r54w2 |
-| 2027-01-28 | DJ ASPEN | Alberta Street Pub | 19:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/28/dj-aspen |
-| 2027-01-29 | PDX MEMOREX | Alberta Street Pub | 18:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/29/pdx-memorex |
-| 2027-01-29 | GOTH VIDEO DANCE NIGHT | Alberta Street Pub | 20:30 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/29/goth-video-dance-night |
-| 2027-01-30 | TEZETA | Alberta Street Pub | 21:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/30/tezeta |
-| 2027-01-31 | CHAMBERLAIN GONZALEZ // TIM KARPLUS | Alberta Street Pub | 17:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/1/31/chamberlain-gonzalez-tim-karplus |
-| 2027-03-20 | CHARMING DISASTER // STRANGE AND THE FAMILIARS | Alberta Street Pub | 17:00 (doors/show unverified) | https://www.albertastreetpub.com/music/2027/3/20/charming-disaster-strange-and-the-familiars |
+| 2027-01-01 | Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204981/highwatermark |
+| 2027-01-08 | National Diet, Exploding Whales, Sentient Meat | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204982/highwatermark |
+| 2027-01-15 | Fatal State, Feversleep, Raw Force | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204983/highwatermark |
+| 2027-01-16 | Sandbath, Sleep Debts, Mouthbreather | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204984/highwatermark |
+| 2027-01-27 | Shady Pines Open Mic! | High Water Mark Lounge | 19:00 (doors/show unverified) | https://www.treetix.com/event/204985/highwatermark |
+| 2027-01-28 | Henderfest III | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204986/highwatermark |
+| 2027-02-05 | Honeydrome, Dopamean, Earkiller, Redfishbluefish | Star Theater | 19:00 (doors/show unverified) | https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/ |
+| 2027-02-12 | Flirt Season starring Cuuhraig | Star Theater | 20:00 (doors/show unverified) | https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/ |
+| 2027-01-03 | ARTHUR BUEZO followed by Sinferno Cabaret | Dante's | 20:30 (doors/show unverified) | https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/ |
+| 2027-01-01 | CLOSED ON NEW YEAR'S DAY — 1:00 PM show | The 1905 | 13:00 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13799/2027-01-01 |
+| 2027-01-10 | BURLY-Q REVUE | Jack London Revue | 22:30 (doors/show unverified) | https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/ |
 
 ## Held for review: 165
 
@@ -307,7 +280,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [jack-london-revue] (2027-01-09) BURLY-Q REVUE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/burly-q-revue-2/
 - [mississippi-polaris] (2027-01-09) SOLD OUT: Lil' Lilith Fair — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.etix.com/ticket/p/69296420/sold-outlillilith-fair-portland-mississippi-studios
 - [mission-theater] (2027-01-12) OMSI Science Pub: Volcanos, Earthquakes, and Catastrophic Floods: The Geology of the Portland Under Our Feet OMSI Science Pub — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.mcmenamins.com/events/280310-omsi-science-pub-volcanos-earthquakes-and-catastrophic-floods-the-geology-of-the-portland-under-our-feet
-- [showdown] (2027-01-13) Whiskey Wednesday with Intermediate Two-Step Lessons and J. Killen — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-j-killen/
+- [showdown] (2027-01-13) Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts and J. Killen — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-j-killen/
 - [atlantis-lounge] (2027-01-15) FREE! The Portland Old Time Music Gathering — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://mississippipizza.com/event/free-the-portland-old-time-music-gathering-2/
 - [soundcontrol-pdx] (2027-01-15) Mustard Plug, The Planet Smashers, The Venomous Pinks — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.treetix.com/event/204952/soundcontrol
 - [atlantis-lounge] (2027-01-16) The Mitch Whitaker Band — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://mississippipizza.com/event/the-mitch-whitaker-band/
@@ -419,7 +392,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [revolution-hall] (date unknown) Frankie Quiñones - Good Vibes Only Tour — Missing original Etix ticket URL, exact room or title [No unique approved match established; check identity] 
 - [roseland] (date unknown) Power Trip — No explicit year + dated performance time in venue detail [No unique approved match established; check identity] https://roselandpdx.com/event/power-trip-2/roseland-theater/portland-oregon/
 - [roseland] (date unknown) Smith & Myers – Early Entry Package ADD-ON (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event [No unique approved match established; check identity] https://roselandpdx.com/event/smith-myers-early-entry-package-add-on-entry-ticket-not-included/roseland-theater/portland-oregon/
-- [the-1905] (date unknown) CLOSED FOR THE HOLIDAYS — Original ticket performance lacks a linked event-specific page [No unique approved match established; check identity] https://the1905.turntabletickets.com/shows/13791/2026-12-24
+- [the-1905] (date unknown) CLOSED FOR THE HOLIDAYS — Original ticket performance lacks a linked event-specific page [No unique approved match established; check identity] https://the1905.turntabletickets.com/shows/13792/2026-12-25
 - [wonder-ballroom] (date unknown) *Rescheduled & Moved to Hawthorne Theatre* SiM – HOOMAN WORLD TOUR — Moved, postponed or canceled show; not at Wonder Ballroom [No unique approved match established; check identity] https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/
 
 ## Source errors: 1
