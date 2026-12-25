@@ -989,10 +989,20 @@
       verificationMethod:"Rechecked the venue's official, event-specific VenuePilot ticket listing; date, venue and roster match, doors agree with prior flyer. Show clock remains disputed, so only doors are displayed. Advance ticket inventory explicitly sold out.",
       sources:[...(e.sources||[]),{name:"The Coffin Club — current official event ticket listing",url:coffinNYEUrl,kind:"organizer",checkedAt}]};
   }
+  // Owner-reviewed Christmas Eve conflict: hide only the stale, exact Deer Lodge occurrence.
+  // Retain the raw record and its evidence; do not infer cancellation or suppress the series.
+  function stardayChristmasHold(e) {
+    return e.id==="auto-starday-tavern-2026-12-24-b6b74622aeef"&&
+      e.title==="Deer Lodge"&&e.venue==="Starday Tavern"&&
+      e.startsAt==="2026-12-24T17:30:00-08:00"&&
+      e.url==="https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"&&
+      e.sourceCheckedAt==="2026-10-24"&&
+      e.statusReview==="Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans.";
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
-    const prepared = records.filter(e => (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
+    const prepared = records.filter(e => !stardayChristmasHold(e) && (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
       if (!notes[e.id]) return e;
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});

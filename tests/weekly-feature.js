@@ -90,3 +90,101 @@ assert.equal(program.prepare([{...hwm,title:"Another event"}])[0].artwork,undefi
 assert.equal(program.prepare([{...hwm,sourceArtworkUrl:"https://www.treetix.com/changed.png"}])[0].artwork,undefined);
 assert.deepEqual(program.prepare([{...hwm,artwork:{usageApproved:false}}])[0].artwork,{usageApproved:false});
 console.log("PASS — weekly selection, ordered editorial picks, featured artist recordings, source evidence and expiration");
+
+// Exact reviewed holiday conflict: raw evidence remains, only the old occurrence is hidden.
+const deerHoliday={
+  "id": "auto-starday-tavern-2026-12-24-b6b74622aeef",
+  "title": "Deer Lodge",
+  "subtitle": "Source-discovered venue event · details need review",
+  "category": "Unclassified",
+  "tags": [
+    "Category needs review",
+    "Time needs confirmation",
+    "Format needs confirmation"
+  ],
+  "musicStyles": [],
+  "eventFormat": "unverified",
+  "classificationEvidence": "No verified event type or genre",
+  "startTimeKind": "listed",
+  "startsAt": "2026-12-24T17:30:00-08:00",
+  "endsAt": null,
+  "venue": "Starday Tavern",
+  "address": "6517 SE Foster Rd, Portland, OR 97206",
+  "neighborhood": "Foster-Powell",
+  "price": "See organizer for current admission",
+  "free": null,
+  "age": "Not published",
+  "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+  "source": "Starday Tavern",
+  "url": "https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+  "icon": "◇",
+  "sourceCheckedAt": "2026-10-24",
+  "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+  "sourceCategories": [],
+  "sources": [
+    {
+      "name": "Starday Tavern",
+      "url": "https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+      "kind": "organizer",
+      "checkedAt": "2026-10-24",
+      "originalCategories": []
+    },
+    {
+      "name": "Starday Tavern",
+      "url": "https://stardaytavern.com/",
+      "kind": "organizer",
+      "checkedAt": "2026-12-21",
+      "originalCategories": []
+    }
+  ],
+  "addedIn": "auto-discovery-2026-10-24",
+  "discovery": {
+    "sourceId": "starday-tavern",
+    "method": "primary-source-collection"
+  },
+  "statusReview": "Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans."
+};
+const elvisHoliday={
+  "id": "review-starday-tavern-2026-12-24-01cd1a57e852",
+  "title": "Elvis' Christmas Eve Special!",
+  "subtitle": "Event details need review",
+  "category": "Unclassified",
+  "tags": [
+    "Category needs review",
+    "Time needs confirmation"
+  ],
+  "musicStyles": [],
+  "eventFormat": "unverified",
+  "startTimeKind": "listed",
+  "startsAt": "2026-12-24T17:30:00-08:00",
+  "endsAt": "2026-12-24T19:30:00-08:00",
+  "venue": "Starday Tavern",
+  "address": "6517 SE Foster Rd, Portland, OR 97206",
+  "neighborhood": "Foster-Powell",
+  "price": "See organizer for current admission",
+  "free": null,
+  "age": "Not published",
+  "description": "The current official calendar lists this event from 5:30 to 7:30 PM; performer identity and format not specified.",
+  "source": "Starday Tavern",
+  "url": "https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+  "icon": "◇",
+  "sourceCheckedAt": "2026-12-21",
+  "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+  "sources": [
+    {
+      "name": "Starday Tavern",
+      "url": "https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+      "kind": "organizer",
+      "checkedAt": "2026-12-21",
+      "originalCategories": []
+    }
+  ],
+  "addedIn": "review-2026-12-21-holiday-coverage",
+  "sourceCategories": [],
+  "classificationEvidence": "The current official calendar lists this event from 5:30 to 7:30 PM; performer identity and format not specified.",
+  "classificationSourceUrl": "https://www.google.com/calendar/event?eid=MWN1ZDNuanBqdGVqcmNzb3BkMjVzaG5xMW4gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw"
+};
+assert.deepEqual(program.prepare([deerHoliday,elvisHoliday]).map(e=>e.id),[elvisHoliday.id]);
+assert.equal(program.prepare([{...deerHoliday,sourceCheckedAt:"2026-12-24",statusReview:undefined}]).length,1);
+assert.equal(program.prepare([{...deerHoliday,id:"another-occurrence",startsAt:"2026-11-26T17:30:00-08:00"}]).length,1);
+assert.equal(program.prepare([{...deerHoliday,venue:"Different venue"}]).length,1);
