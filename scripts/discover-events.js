@@ -18,6 +18,7 @@ const starday=require("./starday-importer");
 const kenton=require("./kenton-importer");
 const turn=require("./turnturnturn-opendate");
 const lonely=require("./lonely-god-importer");
+const extradition=require("./extradition-importer");
 const turnBilling=require("./turn-billing-review");
 const offbeat=require("./offbeat-importer");
 const aladdin=require("./aladdin-importer");
@@ -100,6 +101,7 @@ function urlOf(item,src){
   if(src.adapter==="kenton-official-html")return u.href===kenton.SOURCE_URL?u.href:null;
   if(src.adapter==="turnturnturn-opendate")return turn.officialEventUrl(u.href);
   if(src.adapter==="lonely-god-original")return lonely.ticketUrl(u.href);
+  if(src.adapter==="extradition-original")return extradition.eventUrl(u.href);
   if(src.adapter==="offbeat-official-html")return offbeat.eventUrl(u.href);
   if(src.adapter==="aladdin-official-html")return aladdin.ticketUrl(u.href);
   if(src.adapter==="alberta-squarespace-json")return alberta.eventUrl(u.href);
@@ -262,7 +264,7 @@ function extract(item,src,now){
  const id="auto-"+src.id+"-"+date+"-"+crypto.createHash("sha256").update(identity).digest("hex").slice(0,12);
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
  const dj=["realm-calendar","six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="dj";
- const live=["six-original-html","squarespace-json","lonely-god-original"].includes(src.adapter)&&item.sourceFormat==="live";
+ const live=["six-original-html","squarespace-json","lonely-god-original","extradition-original"].includes(src.adapter)&&item.sourceFormat==="live";
  const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json","offbeat-official-html","lonely-god-original"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
  return {event:{
   id,title,subtitle:["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,
@@ -319,6 +321,7 @@ function reconcile(existing,records){
    if(sourceId==="twilight")valid=host==="twilightcafeandbar.com"&&/^\/event\/\d{4,}(?:\/[^/]+)?\/?$/i.test(p);
    if(sourceId==="star-theater")valid=host==="startheaterportland.com"&&/^\/tm-event\/[a-z0-9][a-z0-9-]*\/?$/i.test(p);
    if(sourceId==="monqui-presents")valid=!!promoter.monquiEventUrl(u.href);
+   if(sourceId==="extradition")valid=event.venue==="Leaven Community"&&!!extradition.eventUrl(u.href);
    if(sourceId==="the-six")valid=[six.ROOM,six.COMPLEX].includes(event.venue)&&!!six.eventUrl(u.href);
    if(sourceId==="stumptown-music-hall"){const t=promoter.axsEvent(u.href);return event.venue==="Stumptown Music Hall"&&t?"axs:"+t.id:null;}
    if(sourceId==="doug-fir")valid=event.venue==="Doug Fir Lounge"&&!!doug.eventUrl(u.href);
@@ -486,6 +489,14 @@ function reconcile(existing,records){
     held.push({sourceId:source,hold:"Original Six permalink/date matches but the room or listed start changed; review the existing occurrence",title:e.title,url:e.url,date:day,venue:e.venue,...(prior.length===1?{approvedMatchId:prior[0].id}:{})});continue;
    }
   }
+  if(source==="extradition"&&identity){
+   const prior=[...existing,...accepted].filter(v=>eventIdentity(v,source)===identity);
+   if(prior.length){
+    if(prior.length===1&&sameDay(prior[0],e)&&Date.parse(prior[0].startsAt)===Date.parse(e.startsAt)&&norm(prior[0].title)===norm(e.title))skipped.push({sourceId:source,skip:"Already present (same Extradition occurrence)",title:e.title,url:e.url,date:day,venue:e.venue});
+    else held.push({sourceId:source,hold:"Original Extradition permalink matches a changed date, clock or billing; review existing listing",title:e.title,url:e.url,date:day,venue:e.venue,...(prior.length===1&&existing.includes(prior[0])?{approvedMatchId:prior[0].id}:{})});
+    continue;
+   }
+  }
   if(identity&&[...existing,...accepted].some(v=>sameDay(v,e)&&eventIdentity(v,source)===identity)){
    skipped.push({sourceId:source,skip:"Already present (same original event permalink)",title:e.title,url:e.url,date:day,venue:e.venue});continue;
   }
@@ -548,6 +559,7 @@ function reconcile(existing,records){
 }
 async function fetchItems(source){
  if(source.adapter==="lonely-god-original")return lonely.fetchEvents(source);
+ if(source.adapter==="extradition-original")return extradition.fetchEvents(source);
  if(sceneAdapters.includes(source.adapter))return sceneCalendars.fetchEvents(source);
  if(source.adapter==="treetix-public-json")return treetix.fetchEvents(source);
  if(source.adapter==="mammoth-original-promoter")return mammoth.fetchEvents();
@@ -929,6 +941,23 @@ function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,a
   "- After approving and merging this PR, review the corresponding portfolio sync PR.");
  return lines.join("\n")+"\n";
 }
+function orderedSources(sources){
+ const enabled=sources.filter(s=>s.status==="pilot-enabled");
+ return [...enabled.filter(s=>s.priority!=="secondary"),...enabled.filter(s=>s.priority==="secondary")];
+}
+// Archive rows are not useful daily discovery work. Keep any undated row or
+// schedule/status hold whose date cannot be established; do not hide future holds.
+function scopeStarday(items,now){
+ const today=localDay(now),max=discoveryEndDay(now);
+ const active=[];let outside=0;
+ for(const item of items){
+  let day=item.dateOnly||item.date;
+  if(!day&&item.startDate)try{const d=new Date(item.startDate);if(Number.isFinite(+d))day=new Intl.DateTimeFormat("en-CA",{timeZone:zone,year:"numeric",month:"2-digit",day:"2-digit"}).format(d);}catch{}
+  if(/^20\d\d-\d\d-\d\d$/.test(day||"")&&Number.isFinite(Date.parse(day+"T12:00:00Z"))&&new Date(day+"T12:00:00Z").toISOString().slice(0,10)===day&&(day<today||day>max)){outside++;continue;}
+  active.push(item);
+ }
+ return {active,outside};
+}
 async function run(opts={}){
  const registry=JSON.parse(fs.readFileSync(path.join(root,"discovery/sources.json"),"utf8"));
  const parsed=parseFile(fs.readFileSync(path.join(root,"events.js"),"utf8"));
@@ -937,7 +966,7 @@ async function run(opts={}){
  const approvedEvents=parsed.events;
  const karaoke=reclassifyKaraoke(parsed.events);
  parsed.events=karaoke.events;
- const sources=registry.sources.filter(s=>s.status==="pilot-enabled");
+ const sources=orderedSources(registry.sources);
  if(!sources.length)throw Error("No active sources");
  const now=opts.now||new Date(),found=[],errors=[],sourceRuns=[];
  const fetchTreeTixSnapshot=opts.fetchTreeTixSnapshot||(!opts.load&&treetix.fetchSnapshot);
@@ -953,12 +982,14 @@ async function run(opts={}){
     items=opts.load?await opts.load(src):await fetchItems(src);
    }
    if(!Array.isArray(items))throw Error("Source did not return an array");
-   const partial=["showdown","monqui-presents","stumptown-music-hall","the-six","lonely-god"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
+   let archived=0;
+   if(src.id==="starday-tavern"){const scoped=scopeStarday(items,now);items=scoped.active;archived=scoped.outside;}
+   const partial=["showdown","monqui-presents","stumptown-music-hall","the-six","lonely-god","extradition"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
    if(partial){
     errors.push({source:src.id,error:partial});
-    sourceRuns.push({id:src.id,status:"failed",partial:true,examined:items.length,errorCode:errorCode(partial)});
+    sourceRuns.push({id:src.id,status:"failed",partial:true,examined:items.length,...(archived?{outsideReviewWindow:archived}:{}),errorCode:errorCode(partial)});
     console.error(src.id+": "+partial+"; retaining independently validated observations for review");
-   }else sourceRuns.push({id:src.id,status:items.length?"checked":"empty",examined:items.length});
+   }else sourceRuns.push({id:src.id,status:items.length?"checked":"empty",examined:items.length,...(archived?{outsideReviewWindow:archived}:{})});
    if(process.env.SHOWS_DISCOVERY_DEBUG==="1")console.log("SOURCE SAMPLE "+JSON.stringify(items.slice(0,7).map(i=>({title:tidy(i.title),urlId:i.urlId,fields:Object.keys(i).slice(0,20),tags:i.tags,categories:i.categories,excerpt:tidy(i.excerpt,120),body:tidy(i.body,160)}))));
    for(const item of items){
     if(item?.skip){found.push({...item,sourceId:src.id});continue;}
@@ -966,7 +997,7 @@ async function run(opts={}){
     const record=extract(item,src,now);
     found.push(record.event?record:{...record,sourceId:src.id});
    }
-   console.log(src.id+": "+items.length+" source items examined");
+   console.log(src.id+": "+items.length+" source items examined"+(archived?"; "+archived+" outside review window":""));
    }catch(e){
    // An all-held detail batch is still a failed source, but dropping its
    // individual observations hides actionable failures and existing matches.
@@ -1044,4 +1075,4 @@ async function run(opts={}){
  return {...reviewResult,karaokeReclassified:karaoke.changed,output};
 }
 if(require.main===module)run().catch(e=>{console.error("Discovery failed: "+e.message);process.exitCode=1;});
-module.exports={normalizeNoFun,localTime,localDay,discoveryEndDay,DISCOVERY_HORIZON_DAYS,parseFile,itemsOf,urlOf,music,categoryOf,extract,reconcile,fetchItems,run,artistPilotMetrics,renderArtistPilot};
+module.exports={orderedSources,scopeStarday,normalizeNoFun,localTime,localDay,discoveryEndDay,DISCOVERY_HORIZON_DAYS,parseFile,itemsOf,urlOf,music,categoryOf,extract,reconcile,fetchItems,run,artistPilotMetrics,renderArtistPilot};

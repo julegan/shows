@@ -16,6 +16,8 @@ function sourceHealthSummary({sourceRuns=[],sourceRegistry=[],accepted=[],held=[
    newEvents.filter(e=>e.category==="Music").length+" | "+newEvents.filter(e=>e.category==="Unclassified").length+" | "+
    newEvents.filter(e=>!!e.artwork?.url).length+" | "+count(held,src.id)+" | "+count(skipped,src.id)+" |");
  }
+ const archives=sourceRuns.filter(r=>r.outsideReviewWindow);
+ if(archives.length)out.push("","Historical/outside-window rows separated from actionable review counts: "+archives.map(r=>escapeCell(r.id)+" "+r.outsideReviewWindow).join(", ")+".");
  const categories=[...new Set(accepted.map(e=>e.category))].sort().map(category=>{
   const count=accepted.filter(e=>e.category===category).length;
   return "**"+escapeCell(category)+"** "+count;

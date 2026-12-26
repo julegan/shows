@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-26",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2509,
-  "addedOccurrences": 13,
-  "batchId": "2026-12-26-manual-scene-discovery",
+  "totalOccurrences": 2523,
+  "addedOccurrences": 14,
+  "batchId": "2026-12-26-independent-live-coverage",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -416,11 +416,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-26-171",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "2026-12-26-manual-scene-discovery",
+      "addedOccurrences": 13
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 945
+  "musicOccurrences": 959
 };
 window.SHOWS_EVENTS = [
   {
@@ -75382,6 +75386,67 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "music-millennium-mitch-whitaker-band-2027-01-03",
+    "title": "Mitch Whitaker Band — In-store performance & signing",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass",
+      "Singer-songwriter"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Artist describes his music as alt-folk.",
+      "urls": [
+        "https://mitchwhitakermusic.com/about",
+        "https://musicmillennium.com/Events"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Music Millennium",
+    "address": "3158 E Burnside St, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Live in-store performance and signing. The original record store calendar gives the date and listed start; check admission and access details with the store.",
+    "source": "Music Millennium · original event",
+    "url": "https://musicmillennium.com/Event/69944",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Music Millennium · original event",
+        "url": "https://musicmillennium.com/Event/69944",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Mitch Whitaker artist bio",
+        "url": "https://mitchwhitakermusic.com/about",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original store calendar",
+        "url": "https://musicmillennium.com/Events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "review-goodfoot-2027-01-03-d78abc0048a0",
     "title": "ShanRock’s Triviology",
     "subtitle": "Community event",
@@ -78452,6 +78517,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "laurelthirst-ac-sapphire-2027-01-08",
+    "title": "AC Sapphire & the Shoulder Pads / Rodeo Wilson / Madison True",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Americana",
+      "Folk & bluegrass",
+      "Rock"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original venue describes AC Sapphire’s Americana and folk-rock sound.",
+      "urls": [
+        "https://laurelthirst.com/events/ac-sapphire-the-shoulder-pads-rodeo-wilson/"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T21:00:00-08:00",
+    "endsAt": "2027-01-08T23:30:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$10",
+    "free": false,
+    "age": "21+",
+    "description": "Independent local live music bill; original venue event details confirm date, 9 PM listed start, cover and lineup.",
+    "source": "Laurelthirst · original event",
+    "url": "https://laurelthirst.com/events/ac-sapphire-the-shoulder-pads-rodeo-wilson/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst · original event",
+        "url": "https://laurelthirst.com/events/ac-sapphire-the-shoulder-pads-rodeo-wilson/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
     "title": "ASILO: Portland Goth Club",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79055,6 +79167,50 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "music-millennium-white-lightning-company-2027-01-09",
+    "title": "White Lightning Company — In-store performance & signing",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Music Millennium",
+    "address": "3158 E Burnside St, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Live in-store performance and signing. The original record store calendar gives the date and listed start; check admission and access details with the store.",
+    "source": "Music Millennium · original event",
+    "url": "https://musicmillennium.com/Event/71601",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Music Millennium · original event",
+        "url": "https://musicmillennium.com/Event/71601",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original store calendar",
+        "url": "https://musicmillennium.com/Events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
     "id": "auto-wonder-ballroom-2027-01-09-61fae2d6618a",
@@ -84687,6 +84843,55 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-16T20:00:00-08:00"
   },
   {
+    "id": "laurelthirst-kenzy-peach-2027-01-16",
+    "title": "Kenzy Peach / Park Hills Circle / Alexis Mahler",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Folk & bluegrass",
+      "Pop",
+      "Jazz",
+      "Classical & chamber"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original venue describes Kenzy Peach’s folk-pop, Park Hills Circle’s atmospheric indie, and Alexis Mahler’s classical, jazz and folk blend.",
+      "urls": [
+        "https://laurelthirst.com/events/kenzy-peach-park-hills-circle-alexis-mahler/"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T21:00:00-08:00",
+    "endsAt": "2027-01-16T23:30:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$15",
+    "free": false,
+    "age": "21+",
+    "description": "Independent local live music bill; original venue event details confirm date, 9 PM listed start, cover and lineup.",
+    "source": "Laurelthirst · original event",
+    "url": "https://laurelthirst.com/events/kenzy-peach-park-hills-circle-alexis-mahler/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst · original event",
+        "url": "https://laurelthirst.com/events/kenzy-peach-park-hills-circle-alexis-mahler/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "auto-holocene-2027-01-16-031b8a5653b4",
     "title": "Laffy Taffy: 2nd Annual Ratchet Anime CoSLAY!!!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88344,18 +88549,18 @@ window.SHOWS_EVENTS = [
     "startTimeKind": "show",
     "startsAt": "2027-01-23T19:30:00-08:00",
     "endsAt": null,
-    "venue": "Extradition",
+    "venue": "Leaven Community",
     "address": "5431 NE 20th Ave, Portland, OR 97211",
     "neighborhood": "Not confirmed",
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Extradition ensemble’s third concert of music by William Byrd. Original ensemble calendar and ticket page agree on date and start; ending time not confirmed.",
+    "description": "Extradition ensemble’s third concert devoted to avant-garde composer Joseph Byrd’s early-1960s compositions. Original calendar and ticket listing agree on date and start.",
     "source": "Extradition · original ensemble calendar",
     "url": "https://extraditionpdx.com/calendar/2027/1/23/extradition-plays-byrd-concert-3",
     "icon": "♫",
     "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "verificationMethod": "Original ensemble calendar and event details confirm Leaven Community and Joseph Byrd program; stable record ID preserved.",
     "sourceCategories": [],
     "sources": [
       {
@@ -93377,6 +93582,44 @@ window.SHOWS_EVENTS = [
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
   {
+    "id": "swan-dive-wornoutjoy-2027-01-30",
+    "title": "wornoutjoy + Herr God + Brood22 + Hewn",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-30T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-30T19:30:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Original promoter confirms the live bill, doors at 7:30 PM, show at 8 PM and 21+ entry.",
+    "source": "Lonely God · original promoter",
+    "url": "https://www.lonelygodpdx.com/events/wornoutjoy-herr-god-brood22-hewn/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Lonely God · original promoter",
+        "url": "https://www.lonelygodpdx.com/events/wornoutjoy-herr-god-brood22-hewn/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "auto-high-water-2027-01-30-ba45aa038420",
     "title": "Kill Michael, Ember Vale, Sonnam",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94307,6 +94550,50 @@ window.SHOWS_EVENTS = [
       "sourceId": "high-water",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "music-millennium-troll-hart-piano-2027-02-03",
+    "title": "Troll Hart Piano — In-store performance & signing",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-03T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Music Millennium",
+    "address": "3158 E Burnside St, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Live in-store performance and signing. The original record store calendar gives the date and listed start; check admission and access details with the store.",
+    "source": "Music Millennium · original event",
+    "url": "https://musicmillennium.com/Event/71607",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Music Millennium · original event",
+        "url": "https://musicmillennium.com/Event/71607",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original store calendar",
+        "url": "https://musicmillennium.com/Events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
     "id": "auto-revolution-hall-2027-02-03-bc06b98daa1f",
@@ -95983,6 +96270,75 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-two-piece-fest-2027-02-06",
+    "title": "Two Piece Fest: Remo Drive / Sea Moss / God Boat / Sleevies / Impermanence / Peter and Craig / Lena Luca / 2uo / Franklin Gothic / Lucidity / Soft Rumble / Rheumatoid Trapezoid / Free the Internet / Bear Spray",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Time needs confirmation"
+    ],
+    "musicStyles": [
+      "Noise & experimental"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Sea Moss’s label describes its noise and experimental electronics.",
+      "urls": [
+        "https://www.zumonline.com/collections/sea-moss",
+        "https://highlimitroompdx.com/info/",
+        "https://dopdx.com/venues/the-high-limit-room"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-02-06T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All ages",
+    "description": "Remo Drive, Sea Moss, God Boat, Sleevies, Impermanence, Peter and Craig, Lena Luca, 2uo, Franklin Gothic, Lucidity, Soft Rumble, Rheumatoid Trapezoid, Free the Internet and Bear Spray. Original label confirms date and bill; start time is not independently confirmed.",
+    "source": "Zum · original Sea Moss label show calendar",
+    "url": "https://www.zumonline.com/pages/shows",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Zum · original Sea Moss label show calendar",
+        "url": "https://www.zumonline.com/pages/shows",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Sea Moss label artist profile",
+        "url": "https://www.zumonline.com/collections/sea-moss",
+        "kind": "label",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room venue information",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Independent date corroboration",
+        "url": "https://dopdx.com/venues/the-high-limit-room",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-02-06-d2c2442bb0c6",
     "title": "Mortified — 5:00 PM show",
     "subtitle": "Source-discovered venue event · details need review",
@@ -96829,6 +97185,66 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     }
+  },
+  {
+    "id": "music-millennium-thee-daywalkers-2027-02-07",
+    "title": "Thee Daywalkers — In-store performance & signing",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original Portland venue bill identifies the five-piece garage rock group.",
+      "urls": [
+        "https://themidnightsocietypdx.net/the-sx/the-boars-sf-with-thee-daywalkers-and-los-spooks",
+        "https://musicmillennium.com/Events"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-07T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Music Millennium",
+    "address": "3158 E Burnside St, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Live in-store performance and signing. The original record store calendar gives the date and listed start; check admission and access details with the store.",
+    "source": "Music Millennium · original event",
+    "url": "https://musicmillennium.com/Event/71608",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Music Millennium · original event",
+        "url": "https://musicmillennium.com/Event/71608",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "The Midnight Society original artist description",
+        "url": "https://themidnightsocietypdx.net/the-sx/the-boars-sf-with-thee-daywalkers-and-los-spooks",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original store calendar",
+        "url": "https://musicmillennium.com/Events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
     "id": "auto-jack-london-revue-2027-02-07-16d49a50a6bd",
@@ -99137,6 +99553,50 @@ window.SHOWS_EVENTS = [
       "sourceId": "45-east",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "music-millennium-charli-cheek-2027-02-13",
+    "title": "Charli Cheek — In-store performance & signing",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-13T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Music Millennium",
+    "address": "3158 E Burnside St, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Live in-store performance and signing. The original record store calendar gives the date and listed start; check admission and access details with the store.",
+    "source": "Music Millennium · original event",
+    "url": "https://musicmillennium.com/Event/71609",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Music Millennium · original event",
+        "url": "https://musicmillennium.com/Event/71609",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original store calendar",
+        "url": "https://musicmillennium.com/Events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
     "id": "auto-alberta-rose-theatre-2027-02-13-a2f23c5dc6f6",
@@ -107510,6 +107970,59 @@ window.SHOWS_EVENTS = [
     "musicStyles": [],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "swan-dive-theodor-2027-03-02",
+    "title": "Theodor (DEU) + Night Heron",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Theodor’s booking agency describes psychedelic soul.",
+      "urls": [
+        "https://emerged-agency.com/portfolio/theodor"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-02T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-03-02T19:30:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Original promoter confirms the live bill, doors at 7:30 PM, show at 8 PM and 21+ entry.",
+    "source": "Lonely God · original promoter",
+    "url": "https://www.lonelygodpdx.com/events/theodor-deu-night-heron/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Lonely God · original promoter",
+        "url": "https://www.lonelygodpdx.com/events/theodor-deu-night-heron/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Theodor official booking agency",
+        "url": "https://emerged-agency.com/portfolio/theodor",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
     "id": "auto-high-water-2027-03-02-db61ec202c98",
@@ -120451,6 +120964,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "extradition-spring-2027-04-10",
+    "title": "Extradition — 2027 Spring Concert",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Noise & experimental"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original experimental music ensemble describes the program as composition and improvisation.",
+      "urls": [
+        "https://extraditionpdx.com/calendar/2027/4/10/2027-spring-concert"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-10T19:30:00-07:00",
+    "endsAt": "2027-04-10T21:30:00-07:00",
+    "venue": "Leaven Community",
+    "address": "5431 NE 20th Ave, Portland, OR 97211",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "New works by Extradition performers alongside compositions by Tom Baker and Michael Oesterle. Performers to be announced.",
+    "source": "Extradition · original ensemble calendar",
+    "url": "https://extraditionpdx.com/calendar/2027/4/10/2027-spring-concert",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Extradition · original ensemble calendar",
+        "url": "https://extraditionpdx.com/calendar/2027/4/10/2027-spring-concert",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "auto-wonder-ballroom-2027-04-10-50d287732311",
     "title": "Gus Dapperton",
     "subtitle": "Source-discovered venue event · details need review",
@@ -129111,6 +129669,51 @@ window.SHOWS_EVENTS = [
     "sourceTicketUrl": "https://www.etix.com/ticket/p/93841018/nsqk-presentsmosca-portland-wonder-ballroom"
   },
   {
+    "id": "extradition-summer-2027-06-12",
+    "title": "Extradition — 2027 Summer Concert",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Noise & experimental"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original experimental music ensemble describes the program as composition and improvisation.",
+      "urls": [
+        "https://extraditionpdx.com/calendar/2027/6/12/2027-summer-concert"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-06-12T19:30:00-07:00",
+    "endsAt": "2027-06-12T21:30:00-07:00",
+    "venue": "Leaven Community",
+    "address": "5431 NE 20th Ave, Portland, OR 97211",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Five works exploring listening, space and welcome. Performers to be announced; program subject to change.",
+    "source": "Extradition · original ensemble calendar",
+    "url": "https://extraditionpdx.com/calendar/2027/6/12/2027-summer-concert",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Extradition · original ensemble calendar",
+        "url": "https://extraditionpdx.com/calendar/2027/6/12/2027-summer-concert",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "auto-showdown-2027-06-12-ec3435b23aa9",
     "title": "Uncle Strut",
     "subtitle": "Source-discovered venue event · details need review",
@@ -131430,6 +132033,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "extradition-breathing-out-2027-09-18",
+    "title": "Extradition Recital Series: Breathing Out",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Noise & experimental"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original experimental music ensemble describes the program as composition and improvisation.",
+      "urls": [
+        "https://extraditionpdx.com/calendar/2027/9/18/extradition-special-event-breathing-out"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-09-18T19:30:00-07:00",
+    "endsAt": "2027-09-18T21:30:00-07:00",
+    "venue": "Leaven Community",
+    "address": "5431 NE 20th Ave, Portland, OR 97211",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Six works exploring vocalizations, flute and percussion. Performers to be announced; program subject to change.",
+    "source": "Extradition · original ensemble calendar",
+    "url": "https://extraditionpdx.com/calendar/2027/9/18/extradition-special-event-breathing-out",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Extradition · original ensemble calendar",
+        "url": "https://extraditionpdx.com/calendar/2027/9/18/extradition-special-event-breathing-out",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-09-29-af2a6dca752d",
     "title": "Science On Tap – Cloudy with a Chance of Starships: Odds of Life in the Cosmos",
     "subtitle": "Source-discovered venue event · details need review",
@@ -131586,6 +132234,51 @@ window.SHOWS_EVENTS = [
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "extradition-fall-2027-10-23",
+    "title": "Extradition — 2027 Fall Concert",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Noise & experimental"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original experimental music ensemble describes the program as composition and improvisation.",
+      "urls": [
+        "https://extraditionpdx.com/calendar/2027/10/23/2027-fall-concert"
+      ]
+    },
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-10-23T19:30:00-07:00",
+    "endsAt": "2027-10-23T21:30:00-07:00",
+    "venue": "Leaven Community",
+    "address": "5431 NE 20th Ave, Portland, OR 97211",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Five recent graphic and text pieces, primarily for ensemble. Performers to be announced; program subject to change.",
+    "source": "Extradition · original ensemble calendar",
+    "url": "https://extraditionpdx.com/calendar/2027/10/23/2027-fall-concert",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated organizer/artist evidence reviewed December 26; unpublished information left unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Extradition · original ensemble calendar",
+        "url": "https://extraditionpdx.com/calendar/2027/10/23/2027-fall-concert",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
     "id": "auto-crystal-ballroom-2027-10-30-f7b9c8636bbe",

@@ -178,12 +178,12 @@
     {
       "id": "starday-tavern",
       "name": "Starday Tavern",
-      "tier": "core",
+      "tier": "expansion",
       "ingestionStatus": "active-adapter",
       "calendarUrl": "https://stardaytavern.com/#calendar",
       "aliases": [],
-      "notes": "Original public Google event links/date/time with Pacific offsets verified by live GitHub runner. Start time may be doors; review-only.",
-      "editorialPreference": "preferred"
+      "notes": "Original public Google event links/date/time with Pacific offsets verified by live GitHub runner. Start time may be doors; review-only. December 26 owner clarification: secondary discovery priority, not an owner-preferred venue; eligible original music remains in review.",
+      "editorialPreference": "secondary"
     },
     {
       "id": "b-side",
@@ -632,7 +632,6 @@
     "kenton-club",
     "shanghai-tunnel",
     "turn-turn-turn",
-    "starday-tavern",
     "the-off-beat",
     "alleyway",
     "polaris-hall",
@@ -683,7 +682,6 @@
       "kenton-club",
       "shanghai-tunnel",
       "turn-turn-turn",
-      "starday-tavern",
       "the-off-beat"
     ],
     "scene": [
@@ -709,13 +707,14 @@
     ],
     "secondary": [
       "the-fixin-to",
-      "no-fun"
+      "no-fun",
+      "starday-tavern"
     ]
   },
   "editorialPreferencePolicy": {
     "preferred": "Explicit user favorites and previously selected priority venues. Research and intake these at the same full-active priority as other relevant scene venues; do not treat this list as a strict rank.",
     "scene": "Fully relevant additional venues: just as eligible for active coverage, source research, and adapter investment as preferred venues. This category distinguishes provenance of preference, NOT lower editorial priority.",
-    "secondary": "Keep approved events; No Fun is collected for review at secondary priority. Do not prioritize fresh broad discovery at the changed-purpose Fixin' To unless a bill merits special consideration or user requests it.",
+    "secondary": "Keep approved events; No Fun and Starday are collected for review at secondary priority, after active-scene sources. Do not prioritize fresh broad discovery at the changed-purpose Fixin' To unless a bill merits special consideration or user requests it.",
     "access": "An absent, blocked, unfinished, or unopenable feed is an engineering gap, never evidence of zero shows or a reason to lower editorial priority."
   },
   "editorialActiveVenueIds": [
@@ -746,7 +745,6 @@
     "kenton-club",
     "shanghai-tunnel",
     "turn-turn-turn",
-    "starday-tavern",
     "the-off-beat",
     "alleyway",
     "polaris-hall",
