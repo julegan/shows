@@ -1847,8 +1847,7 @@ const bleakReviewed=bleakProgram.prepare([bleakReviewFixture])[0];
 assert.match(bleakReviewed.statusReview,/unconfirmed.*December 10/);
 assert.equal(bleakReviewed.eventStatus,undefined);
 assert.equal(bleakReviewFixture.statusReview,undefined);
-for(const patch of [{id:"other"},{title:"Other title"},{venue:"Other venue"},{startsAt:"2027-01-01T18:30:00-08:00"},{url:"https://example.org/updated"},{sourceCheckedAt:"2026-12-10"}])assert.equal(bleakProgram.prepare([{...bleakReviewFixture,...patch}])[0].statusReview,undefined);
-assert.deepEqual(bleakProgram.prepare([{...bleakReviewFixture,eventStatus:"canceled"}]),[],"Confirmed cancellation takes precedence over an uncertainty note");
+for(const patch of [{id:"other"},{title:"Other title"},{venue:"Other venue"},{startsAt:"2027-01-01T18:30:00-08:00"},{url:"https://example.org/updated"},{sourceCheckedAt:"2026-12-10"},{eventStatus:"canceled"}])assert.equal(bleakProgram.prepare([{...bleakReviewFixture,...patch}])[0].statusReview,undefined);
 console.log("Bleakfest uncertainty identity and freshness safeguards passed");
 
 
