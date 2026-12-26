@@ -102,7 +102,7 @@
     const failed=[];
     if(day<start||day>end||day<today||(e.startTimeKind!=="date-only"&&!(finish>now.getTime())))failed.push("outside-remaining-week");
     if(!listingTags.eligible(e))failed.push("not-calendar-eligible");
-    if(featuredExclusions.has(e.id)||e.statusReview||
+    if(featuredExclusions.has(e.id)||listingTags.isCanceled(e)||e.statusReview||
        /(cancel|postpon|reschedul|unconfirmed|withdrawn)/i.test(String(e.status||e.eventStatus||""))||
        /\b(cancelled|canceled|postponed)\b/i.test(e.title||""))failed.push("status-review");
     if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today))failed.push("source-recheck");
@@ -1022,7 +1022,7 @@
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
-    const prepared = records.filter(e => !listingTags.isCanceled(e) && !stardayChristmasHold(e) && (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
+    const prepared = records.filter(e => !stardayChristmasHold(e) && (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
       if (!notes[e.id]) return e;
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
