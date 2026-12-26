@@ -11,17 +11,16 @@
 
 | Disposition | Records |
 | --- | ---: |
-| approved | 59 |
+| approved | 65 |
 | outside-geography | 18 |
 | possible-cross-source-match | 3 |
-| proposed | 6 |
 | unconnected-producer | 1 |
 
 ## Original producer calendars
 
 | Producer calendar | Source records in reporting scope | Approved by ID | Proposed by ID | Needs review |
 | --- | ---: | ---: | ---: | ---: |
-| highwatermark | 62 | 56 | 6 | 0 |
+| highwatermark | 62 | 62 | 0 | 0 |
 | soundcontrol | 6 | 3 | 0 | 3 |
 | wyrdwar | 1 | 0 | 0 | 1 |
 
@@ -31,22 +30,16 @@ Counts describe the observed feed, not an expected quota. Missing upstream pages
 
 | Horizon | Through | Provider records in scope | Approved by ID | Proposed by ID | Exception / investigation |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 30 days | 2027-01-24 | 19 | 13 | 4 | 2 |
-| 60 days | 2027-02-23 | 32 | 22 | 6 | 4 |
-| 90 days | 2027-03-25 | 38 | 28 | 6 | 4 |
+| 30 days | 2027-01-24 | 19 | 17 | 0 | 2 |
+| 60 days | 2027-02-23 | 32 | 28 | 0 | 4 |
+| 90 days | 2027-03-25 | 38 | 34 | 0 | 4 |
 
 ## Event-by-event exceptions
 
 This review queue shows pending and unresolved rows, with the nearest dated events first. Geographic and date exclusions are in the full inventory.
 
-- 2027-01-01 — [Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms](https://www.treetix.com/event/204981/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-01-2ef2a0b0de42
-- 2027-01-08 — [National Diet, Exploding Whales, Sentient Meat](https://www.treetix.com/event/204982/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-08-c34c0e4c1865
-- 2027-01-15 — [Fatal State, Feversleep, Raw Force](https://www.treetix.com/event/204983/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-15-1427970d04aa
 - 2027-01-15 — [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-15-994729e5f0a0
-- 2027-01-16 — [Sandbath, Sleep Debts, Mouthbreather](https://www.treetix.com/event/204984/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-16-3dd4315b12af
 - 2027-01-23 — [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-23-8e200ad20dfc
-- 2027-01-27 — [Shady Pines Open Mic!](https://www.treetix.com/event/204985/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-27-92d52b3ed6d6
-- 2027-01-28 — [Henderfest III](https://www.treetix.com/event/204986/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-28-a7e00d3e2bfd
 - 2027-01-30 — [NOSFERATU (1922) with live score by Attila Csihar](https://www.treetix.com/event/204978/wyrdwar) · Sanctuary Hall · producer wyrdwar · **unconnected-producer**: Portland-labeled original event from a provider calendar not connected to SHOWS; check actual venue and source scope
 - 2027-02-09 — [Wolves in the Throne Room, Stygian Bough, Spirit Possession](https://www.treetix.com/event/204942/soundcontrol) · Wonder Ballroom · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-wonder-ballroom-2027-02-09-cba3ae68a926
 
@@ -64,27 +57,27 @@ Each feed row appears once below. Matching SHOWS IDs are references for investig
 | 6 | highwatermark | 204728 | 2026-12-29 | [Karaoke Night - Free!](https://www.treetix.com/event/204728/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-29-7c563399179a | Exact original TreeTix event identity in approved SHOWS data |
 | 7 | highwatermark | 204968 | 2026-12-30 | [Free Show! Nate's birthday party!](https://www.treetix.com/event/204968/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-30-7d5660040c62 | Exact original TreeTix event identity in approved SHOWS data |
 | 8 | highwatermark | 204980 | 2026-12-31 | [New Year New Boo!](https://www.treetix.com/event/204980/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-31-7f8c68fff131 | Exact original TreeTix event identity in approved SHOWS data |
-| 9 | highwatermark | 204981 | 2027-01-01 | [Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms](https://www.treetix.com/event/204981/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-01-2ef2a0b0de42 | Present in pending discovery dataset, not yet approved |
+| 9 | highwatermark | 204981 | 2027-01-01 | [Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms](https://www.treetix.com/event/204981/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-01-2ef2a0b0de42 | Exact original TreeTix event identity in approved SHOWS data |
 | 10 | highwatermark | 204958 | 2027-01-02 | [Fixin to Die, Beast Parade, Heaper](https://www.treetix.com/event/204958/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-02-18beeb1320e0 | Exact original TreeTix event identity in approved SHOWS data |
 | 11 | whatssofunnynetwork | 204850 | 2027-01-03 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204850/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 12 | highwatermark | 204972 | 2027-01-04 | [Lenny's 50TH Birthday!](https://www.treetix.com/event/204972/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-04-153f0732e652 | Exact original TreeTix event identity in approved SHOWS data |
 | 13 | highwatermark | 204729 | 2027-01-05 | [Karaoke Night - Free!](https://www.treetix.com/event/204729/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-05-b5af73007ca2 | Exact original TreeTix event identity in approved SHOWS data |
-| 14 | highwatermark | 204982 | 2027-01-08 | [National Diet, Exploding Whales, Sentient Meat](https://www.treetix.com/event/204982/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-08-c34c0e4c1865 | Present in pending discovery dataset, not yet approved |
+| 14 | highwatermark | 204982 | 2027-01-08 | [National Diet, Exploding Whales, Sentient Meat](https://www.treetix.com/event/204982/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-08-c34c0e4c1865 | Exact original TreeTix event identity in approved SHOWS data |
 | 15 | highwatermark | 204963 | 2027-01-09 | [Less Light, Years of Sun, Smokeeater, World Three](https://www.treetix.com/event/204963/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-09-572effd458ea | Exact original TreeTix event identity in approved SHOWS data |
 | 16 | whatssofunnynetwork | 204851 | 2027-01-10 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204851/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 17 | highwatermark | 204730 | 2027-01-12 | [Karaoke Night - Free!](https://www.treetix.com/event/204730/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-12-e04539eaf485 | Exact original TreeTix event identity in approved SHOWS data |
 | 18 | highwatermark | 204908 | 2027-01-14 | [Hear You Loud & Queer!](https://www.treetix.com/event/204908/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-14-5be3ced904b9 | Exact original TreeTix event identity in approved SHOWS data |
-| 19 | highwatermark | 204983 | 2027-01-15 | [Fatal State, Feversleep, Raw Force](https://www.treetix.com/event/204983/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-15-1427970d04aa | Present in pending discovery dataset, not yet approved |
+| 19 | highwatermark | 204983 | 2027-01-15 | [Fatal State, Feversleep, Raw Force](https://www.treetix.com/event/204983/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-15-1427970d04aa | Exact original TreeTix event identity in approved SHOWS data |
 | 20 | soundcontrol | 204952 | 2027-01-15 | [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) | Dante's · Portland, OR | possible-cross-source-match | auto-dantes-2027-01-15-994729e5f0a0 | Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison |
-| 21 | highwatermark | 204984 | 2027-01-16 | [Sandbath, Sleep Debts, Mouthbreather](https://www.treetix.com/event/204984/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-16-3dd4315b12af | Present in pending discovery dataset, not yet approved |
+| 21 | highwatermark | 204984 | 2027-01-16 | [Sandbath, Sleep Debts, Mouthbreather](https://www.treetix.com/event/204984/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-16-3dd4315b12af | Exact original TreeTix event identity in approved SHOWS data |
 | 22 | whatssofunnynetwork | 204852 | 2027-01-17 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204852/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 23 | highwatermark | 204731 | 2027-01-19 | [Karaoke Night - Free!](https://www.treetix.com/event/204731/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-19-1fc717644e18 | Exact original TreeTix event identity in approved SHOWS data |
 | 24 | soundcontrol | 204971 | 2027-01-22 | [Great Falls, Lana del Rabies, Dry Wedding, Victory Over the Sun](https://www.treetix.com/event/204971/soundcontrol) | High Water Mark Lounge · Portland, OR | approved | auto-soundcontrol-pdx-2027-01-22-cbd3d172e62c | Exact original TreeTix event identity in approved SHOWS data |
 | 25 | soundcontrol | 204960 | 2027-01-23 | [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) | Dante's · Portland, OR | possible-cross-source-match | auto-dantes-2027-01-23-8e200ad20dfc | Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison |
 | 26 | whatssofunnynetwork | 204853 | 2027-01-24 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204853/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 27 | highwatermark | 204732 | 2027-01-26 | [Karaoke Night - Free!](https://www.treetix.com/event/204732/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-26-81ecf6dbb53f | Exact original TreeTix event identity in approved SHOWS data |
-| 28 | highwatermark | 204985 | 2027-01-27 | [Shady Pines Open Mic!](https://www.treetix.com/event/204985/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-27-92d52b3ed6d6 | Present in pending discovery dataset, not yet approved |
-| 29 | highwatermark | 204986 | 2027-01-28 | [Henderfest III](https://www.treetix.com/event/204986/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-28-a7e00d3e2bfd | Present in pending discovery dataset, not yet approved |
+| 28 | highwatermark | 204985 | 2027-01-27 | [Shady Pines Open Mic!](https://www.treetix.com/event/204985/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-27-92d52b3ed6d6 | Exact original TreeTix event identity in approved SHOWS data |
+| 29 | highwatermark | 204986 | 2027-01-28 | [Henderfest III](https://www.treetix.com/event/204986/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-28-a7e00d3e2bfd | Exact original TreeTix event identity in approved SHOWS data |
 | 30 | peacock | 204825 | 2027-01-29 | [Night Journey Rewind Presents](https://www.treetix.com/event/204825/peacock) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 31 | highwatermark | 204979 | 2027-01-29 | [X Suns, Yelm, Goldwing, Mend](https://www.treetix.com/event/204979/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-29-e87668720ee3 | Exact original TreeTix event identity in approved SHOWS data |
 | 32 | wyrdwar | 204978 | 2027-01-30 | [NOSFERATU (1922) with live score by Attila Csihar](https://www.treetix.com/event/204978/wyrdwar) | Sanctuary Hall · Portland, OR | unconnected-producer |  | Portland-labeled original event from a provider calendar not connected to SHOWS; check actual venue and source scope |

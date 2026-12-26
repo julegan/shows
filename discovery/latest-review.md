@@ -11,8 +11,8 @@ A hold connected to an approved listing needs detail/status review; a possible c
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | P0 (2026-12-25 – 2026-12-26) | 28 | 0 | 0 | 0 | 1 | 7 |
 | P1 (2026-12-27 – 2026-12-31) | 85 | 0 | 2 | 0 | 1 | 11 |
-| P2 (2027-01-01 – 2027-01-12) | 141 | 5 | 0 | 0 | 7 | 14 |
-| remaining (2027-01-13 – horizon) | 912 | 6 | 42 | 0 | 45 | 80 |
+| P2 (2027-01-01 – 2027-01-12) | 146 | 0 | 0 | 0 | 7 | 14 |
+| remaining (2027-01-13 – horizon) | 918 | 2 | 42 | 0 | 45 | 80 |
 
 **27 holds lack a usable review date** (inspect separately; don't assume they are far away). 40 holds relate to an earlier date. 2 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
 
@@ -22,8 +22,8 @@ A hold connected to an approved listing needs detail/status review; a possible c
 | --- | ---: | ---: | ---: | ---: |
 | P0 | 3 | 20 | 7 | 8 |
 | P1 | 4 | 65 | 23 | 20 |
-| P2 | 8 | 110 | 49 | 26 |
-| remaining | 56 | 658 | 581 | 179 |
+| P2 | 8 | 115 | 53 | 27 |
+| remaining | 56 | 664 | 585 | 181 |
 
 These detail categories can overlap. Unknown optional fields such as price, end time or artwork do not themselves indicate a missing event. No coverage percentage is inferred from this run.
 
@@ -51,12 +51,12 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Source | Result | Items checked | New | Music | Unclassified | With art | Held | Skipped |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Black Water | Checked | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
-| High Water Mark | Checked | 62 | 6 | 0 | 6 | 0 | 0 | 56 |
+| High Water Mark | Checked | 62 | 0 | 0 | 0 | 0 | 0 | 62 |
 | Soundcontrol PDX | Checked | 6 | 0 | 0 | 0 | 0 | 3 | 3 |
-| Twilight Cafe and Bar | Checked | 26 | 0 | 0 | 0 | 0 | 0 | 26 |
+| Twilight Cafe and Bar | Checked | 28 | 2 | 2 | 0 | 2 | 0 | 26 |
 | The Coffin Club | Checked | 22 | 0 | 0 | 0 | 0 | 6 | 16 |
-| Star Theater | Checked | 47 | 2 | 2 | 0 | 2 | 1 | 44 |
-| Dante's | Checked | 38 | 1 | 0 | 1 | 1 | 0 | 37 |
+| Star Theater | Checked | 47 | 0 | 0 | 0 | 0 | 1 | 46 |
+| Dante's | Checked | 38 | 0 | 0 | 0 | 0 | 0 | 38 |
 | Roseland Theater | Checked | 37 | 0 | 0 | 0 | 0 | 2 | 35 |
 | Wonder Ballroom | Checked | 28 | 0 | 0 | 0 | 0 | 1 | 27 |
 | Hawthorne Theatre | Checked | 39 | 0 | 0 | 0 | 0 | 1 | 38 |
@@ -78,8 +78,8 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Doug Fir Lounge | Checked | 38 | 0 | 0 | 0 | 0 | 2 | 36 |
 | The Six (Midnight PDX Bar) | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Mammoth Northwest | Checked | 70 | 0 | 0 | 0 | 0 | 6 | 64 |
-| The 1905 | Checked | 8 | 1 | 1 | 0 | 1 | 1 | 6 |
-| Jack London Revue | Checked | 50 | 1 | 0 | 1 | 1 | 7 | 42 |
+| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 1 | 7 |
+| Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
 | Alberta Street Pub | Checked | 57 | 0 | 0 | 0 | 0 | 0 | 57 |
 | Alberta Rose Theatre | Checked | 60 | 0 | 0 | 0 | 0 | 10 | 50 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -92,17 +92,9 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 ### Classification review
 
-New candidate categories: **Music** 3 · **Unclassified** 8.
-**8 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 2.
+**0 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- High Water Mark Lounge: Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms — https://www.treetix.com/event/204981/highwatermark
-- High Water Mark Lounge: National Diet, Exploding Whales, Sentient Meat — https://www.treetix.com/event/204982/highwatermark
-- High Water Mark Lounge: Fatal State, Feversleep, Raw Force — https://www.treetix.com/event/204983/highwatermark
-- High Water Mark Lounge: Sandbath, Sleep Debts, Mouthbreather — https://www.treetix.com/event/204984/highwatermark
-- High Water Mark Lounge: Shady Pines Open Mic! — https://www.treetix.com/event/204985/highwatermark
-- High Water Mark Lounge: Henderfest III — https://www.treetix.com/event/204986/highwatermark
-- Dante's: ARTHUR BUEZO followed by Sinferno Cabaret — https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/
-- Jack London Revue: BURLY-Q REVUE — https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/
 
 ### Connections requiring work
 
@@ -152,7 +144,7 @@ Distinct valid source occurrences before reconciliation, including already-publi
 
 | Source | Status | Observed | Known music | Structured roster | Matched bills | Performer records | Matched | Unmatched | New genre on bill | Lineup unverified |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| twilight | checked | 10 | 10 | 10 | 0 | 10 | 0 | 10 | 0 | 10 |
+| twilight | checked | 12 | 12 | 12 | 0 | 12 | 0 | 12 | 0 | 12 |
 
 ### Unmatched artist identity diagnostics
 
@@ -160,7 +152,7 @@ Reasons are evidence gaps, not genre assertions. Name and URL candidate counts a
 
 | Source | Reason | Performer observations |
 | --- | --- | ---: |
-| twilight | missing-identity-link | 10 |
+| twilight | missing-identity-link | 12 |
 
 #### twilight — individual unresolved performers
 
@@ -173,8 +165,10 @@ Reasons are evidence gaps, not genre assertions. Name and URL candidate counts a
 | 2027-01-06 | Wicked Wednesday w/ DJ Barbie Saint &amp; DJ Speedo | Wicked Wednesday w/ DJ Barbie Saint &amp; DJ Speedo | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/469884/wicked-wednesday-w-dj-barbie-saint-dj-speedo |
 | 2027-01-09 | Cumbia Night!!! | Cumbia Night!!! | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/470228/cumbia-night |
 | 2027-01-28 | Shanea w/ Cooler King, Scratching Tongues, Poptimism | Shanea w/ Cooler King, Scratching Tongues, Poptimism | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/470168/shanea-w-cooler-king-scratching-tongues-poptimism |
+| 2027-02-12 | Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There | Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/470417/benefit-for-bayan-peace-mission-w-scratching-tongues-cosmic-threats-hey-there |
 | 2027-02-13 | Scott Pilgrim vs. The Dance Floor-A night of Dance-Punk, Electroclash, Indietronic | Scott Pilgrim vs. The Dance Floor-A night of Dance-Punk, Electroclash, Indietronic | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/469290/scott-pilgrim-vs-the-dance-floor-a-night-of-dance-punk-electroclash-indietronic |
 | 2027-02-17 | Ebenezer &amp; The Scrooges w/ Jeshua Marshal, BAE | Ebenezer &amp; The Scrooges w/ Jeshua Marshal, BAE | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/470355/ebenezer-the-scrooges-w-jeshua-marshal-bae |
+| 2027-03-18 | Lesser Demons w/ Ray Ramano, Goodtime Cowboy | Lesser Demons w/ Ray Ramano, Goodtime Cowboy | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/470416/-lesser-demons-w-ray-ramano-goodtime-cowboy |
 | 2027-04-24 | Trans Panic w/ Lizz Shine &amp; The HRT, Juliet &amp; the East | Trans Panic w/ Lizz Shine &amp; The HRT, Juliet &amp; the East | missing-identity-link | 0 | 0 | (none) | https://www.twilightcafeandbar.com/event/470162/trans-panic-w-lizz-shine-the-hrt-juliet-the-east |
 
 ### Collapsed lineup research (candidates only)
@@ -183,7 +177,7 @@ These names are parsed from a source field that repeats the full event title wit
 
 | Source | Collapsed fields | Fields with candidates | Artist candidate observations | Unparsed fields |
 | --- | ---: | ---: | ---: | ---: |
-| twilight | 10 | 6 | 15 | 4 |
+| twilight | 12 | 8 | 21 | 4 |
 
 | Date | Original event title | Parsing status | Artist candidates (registry name candidates in parentheses) | Original listing |
 | --- | --- | --- | --- | --- |
@@ -194,8 +188,10 @@ These names are parsed from a source field that repeats the full event title wit
 | 2027-01-06 | Wicked Wednesday w/ DJ Barbie Saint &amp; DJ Speedo | candidate-lineup | Wicked Wednesday (0); DJ Barbie Saint &amp; DJ Speedo (0) | https://www.twilightcafeandbar.com/event/469884/wicked-wednesday-w-dj-barbie-saint-dj-speedo |
 | 2027-01-09 | Cumbia Night!!! | ambiguous-single-title | (manual review) | https://www.twilightcafeandbar.com/event/470228/cumbia-night |
 | 2027-01-28 | Shanea w/ Cooler King, Scratching Tongues, Poptimism | candidate-lineup | Shanea (0); Cooler King (0); Scratching Tongues (0); Poptimism (0) | https://www.twilightcafeandbar.com/event/470168/shanea-w-cooler-king-scratching-tongues-poptimism |
+| 2027-02-12 | Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There | candidate-lineup | Scratching Tongues (0); Cosmic Threats (0); Hey There (0) | https://www.twilightcafeandbar.com/event/470417/benefit-for-bayan-peace-mission-w-scratching-tongues-cosmic-threats-hey-there |
 | 2027-02-13 | Scott Pilgrim vs. The Dance Floor-A night of Dance-Punk, Electroclash, Indietronic | program-review | (manual review) | https://www.twilightcafeandbar.com/event/469290/scott-pilgrim-vs-the-dance-floor-a-night-of-dance-punk-electroclash-indietronic |
 | 2027-02-17 | Ebenezer &amp; The Scrooges w/ Jeshua Marshal, BAE | candidate-lineup | Ebenezer &amp; The Scrooges (0); Jeshua Marshal (0); BAE (0) | https://www.twilightcafeandbar.com/event/470355/ebenezer-the-scrooges-w-jeshua-marshal-bae |
+| 2027-03-18 | Lesser Demons w/ Ray Ramano, Goodtime Cowboy | candidate-lineup | Lesser Demons (0); Ray Ramano (0); Goodtime Cowboy (0) | https://www.twilightcafeandbar.com/event/470416/-lesser-demons-w-ray-ramano-goodtime-cowboy |
 | 2027-04-24 | Trans Panic w/ Lizz Shine &amp; The HRT, Juliet &amp; the East | candidate-lineup | Trans Panic (1); Lizz Shine &amp; The HRT (0); Juliet &amp; the East (0) | https://www.twilightcafeandbar.com/event/470162/trans-panic-w-lizz-shine-the-hrt-juliet-the-east |
 
 ### Prior approved performer evidence (identity research leads only)
@@ -205,27 +201,14 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 11
+## New candidates: 2
 
-- high-water: 6 proposals
-- star-theater: 2 proposals
-- dantes: 1 proposals
-- the-1905: 1 proposals
-- jack-london-revue: 1 proposals
+- twilight: 2 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2027-01-01 | Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204981/highwatermark |
-| 2027-01-08 | National Diet, Exploding Whales, Sentient Meat | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204982/highwatermark |
-| 2027-01-15 | Fatal State, Feversleep, Raw Force | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204983/highwatermark |
-| 2027-01-16 | Sandbath, Sleep Debts, Mouthbreather | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204984/highwatermark |
-| 2027-01-27 | Shady Pines Open Mic! | High Water Mark Lounge | 19:00 (doors/show unverified) | https://www.treetix.com/event/204985/highwatermark |
-| 2027-01-28 | Henderfest III | High Water Mark Lounge | 20:30 (doors/show unverified) | https://www.treetix.com/event/204986/highwatermark |
-| 2027-02-05 | Honeydrome, Dopamean, Earkiller, Redfishbluefish | Star Theater | 19:00 (doors/show unverified) | https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/ |
-| 2027-02-12 | Flirt Season starring Cuuhraig | Star Theater | 20:00 (doors/show unverified) | https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/ |
-| 2027-01-03 | ARTHUR BUEZO followed by Sinferno Cabaret | Dante's | 20:30 (doors/show unverified) | https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/ |
-| 2027-01-01 | CLOSED ON NEW YEAR'S DAY — 1:00 PM show | The 1905 | 13:00 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13799/2027-01-01 |
-| 2027-01-10 | BURLY-Q REVUE | Jack London Revue | 22:30 (doors/show unverified) | https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/ |
+| 2027-02-12 | Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There | Twilight Cafe and Bar | 20:00 (doors/show unverified) | https://www.twilightcafeandbar.com/event/470417/benefit-for-bayan-peace-mission-w-scratching-tongues-cosmic-threats-hey-there |
+| 2027-03-18 | Lesser Demons w/ Ray Ramano, Goodtime Cowboy | Twilight Cafe and Bar | 20:00 (doors/show unverified) | https://www.twilightcafeandbar.com/event/470416/-lesser-demons-w-ray-ramano-goodtime-cowboy |
 
 ## Held for review: 165
 
