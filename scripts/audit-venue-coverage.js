@@ -38,8 +38,8 @@ function report(a){
  line.push("","## Secondary coverage (not active discovery priorities)","","| Venue | Events listed | Music | Import status |","| --- | ---: | ---: | --- |");
  for(const v of a.rows.filter(x=>x.editorialPreference==="secondary"))line.push("| "+v.name+" | "+v.futureCount+" | "+v.futureMusic+" | "+v.ingestionStatus+" |");
  line.push("","## Events at unindexed venues","","These are not necessarily music-specific venues; review whether they belong in the permanent venue inventory.","",...a.notIndexed.map(x=>"- "+x));
- line.push("","## Collection order","","1. Research both preferred and other fully relevant scene venues at equal editorial priority, even when their source is blocked or no adapter exists. Record those gaps; a venue without an importer is NOT a lower priority.",
- "2. Discover every publicly announced future event at a supported venue; keep unknown genre and unverified times explicit.",
+ line.push("","## Collection order","","1. Research both preferred and other fully relevant scene venues actively, with musical relevance and missed bills leading research, even when their source is blocked or no adapter exists. Record those gaps; a venue without an importer is NOT a lower priority.",
+ "2. Discover relevant future music and selective independent-culture candidates at supported venues and promoters; keep unknown genre and unverified times explicit.",
  "3. Extract source-provided event image + origin on the same pass; distinguish a generic logo from an event-specific flyer.",
  "4. Review source conflicts, duplicates, age/time/venue and image usage before merging; the portfolio sync remains a separate review.",
  "5. Record last successful source fetch, last reviewed date, new events, holds and missing art for each adapter.",

@@ -55,6 +55,8 @@ jobs:
           node tests/workflow-review-queue.js
           node --check scripts/scene-source-scout.js
           node tests/scene-source-scout.js
+          node tests/editorial-research.js
+          node tests/independent-music-coverage.js
           node --check scripts/trusted-publication.js
           node tests/trusted-publication.js
           node --check scripts/report-venue-gap.js

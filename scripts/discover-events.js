@@ -941,10 +941,7 @@ function report(r,errors,now,sourceRuns=[],sourceRegistry=[],changeReview=null,a
   "- After approving and merging this PR, review the corresponding portfolio sync PR.");
  return lines.join("\n")+"\n";
 }
-function orderedSources(sources){
- const enabled=sources.filter(s=>s.status==="pilot-enabled");
- return [...enabled.filter(s=>s.priority!=="secondary"),...enabled.filter(s=>s.priority==="secondary")];
-}
+const {orderedSources}=require("./editorial-research");
 // Archive rows are not useful daily discovery work. Keep any undated row or
 // schedule/status hold whose date cannot be established; do not hide future holds.
 function scopeStarday(items,now){

@@ -4,6 +4,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const program = require("../program");
 const {eligible} = require("../listing-tags");
+const editorial=require("./editorial-research");
 
 function coverage(records, from, through) {
   const listings = program.prepare(records).filter(e => {
@@ -11,12 +12,7 @@ function coverage(records, from, through) {
     return eligible(e) && day >= from && (!through || day <= through);
   }).sort((a,b) => a.startsAt.localeCompare(b.startsAt));
   const missing = [], needStyle = [], incompleteBills = [], coreSceneReview = [];
-  // Research priority only: venue identity never supplies a genre.
-  const coreVenues = new Set(["Black Water","Twilight Cafe and Bar","High Water Mark Lounge",
-    "Hawthorne Theatre","Star Theater","Coffin Club","The Coffin Club","Dante's","Roseland Theater",
-    "Wonder Ballroom","Sound Control","Doug Fir Lounge"]);
-  const coreStyles = new Set(["Metal","Punk","Hardcore","Goth & darkwave","Post-punk",
-    "Industrial & EBM","Noise & experimental","Emo"]);
+  // Core-scene research is evidence-led; active venues may be music leads, not genre evidence.
   const byVenue = new Map(), byGenre = new Map();
   let withStyle = 0, musicWithArtistEvidence = 0, structuredMusic = 0;
   for (const e of listings) {
@@ -49,7 +45,7 @@ function coverage(records, from, through) {
       e.eventTypes.includes("Live music") || e.musicStyles.length > 0;
     // A tagged bill may still be missing genres. This is a candidate queue, not
     // a claim that all acts at a core venue are underground music.
-    if (musicCandidate && (coreVenues.has(e.venue) || e.musicStyles.some(g => coreStyles.has(g))) &&
+    if (musicCandidate && (editorial.group(e.venue)==="preferred" || editorial.coreStyle(e)) &&
         (!e.artistGenreEvidence || e.unreviewedArtists?.length)) coreSceneReview.push(e);
     if (e.musicStyles.length) { withStyle++; continue; }
     // A broad imported category alone is not evidence of someone's interests.
@@ -69,18 +65,12 @@ function researchQueue(c) {
     for (const e of occurrences) {
       if (!rows.has(e.id)) rows.set(e.id,{id:e.id,date:e.startsAt.slice(0,10),startsAt:e.startsAt,
         startTimeKind:e.startTimeKind ?? null,venue:e.venue,title:e.title,url:e.url,
-        coreSceneCandidate:coreIds.has(e.id),missingInterest:false,missingMusicGenre:false});
+        editorialFocus:editorial.focus(e),coreSceneCandidate:coreIds.has(e.id),missingInterest:false,missingMusicGenre:false});
       rows.get(e.id)[gap]=true;
     }
   }
-  // Unknown clocks (including midnight placeholders) must not outrank known times.
-  const clockKnown=e=>["show","doors","listed"].includes(e.startTimeKind) &&
-    !e.startsAt.slice(11,16).startsWith("00:00");
-  return [...rows.values()].sort((a,b)=>a.date.localeCompare(b.date)||
-    Number(clockKnown(b))-Number(clockKnown(a))||
-    (clockKnown(a)&&clockKnown(b)?a.startsAt.localeCompare(b.startsAt):0)||
-    Number(b.coreSceneCandidate)-Number(a.coreSceneCandidate)||
-    a.venue.localeCompare(b.venue)||a.id.localeCompare(b.id));
+  // Date is primary, music focus precedes lower-priority work on that date.
+  return [...rows.values()].sort(editorial.compare);
 }
 // Inclusive Portland-local date boundaries; UTC noon arithmetic avoids DST shifts.
 function addLocalDays(from,n) {
@@ -106,11 +96,17 @@ function queueReport(records,from) {
   const near=coverage(records,from,through);
   const windows=priorityWindows(from);
   const queue=researchQueue(full).map(row=>({...row,priority:priorityFor(row.date,windows)}));
+  // Separate evidence/roster review from actual missing classifications: a
+  // tagged core bill may still have supporting artists without evidence.
+  const rosterMap=new Map([...full.incompleteBills,...full.coreSceneReview.filter(editorial.coreStyle)].map(e=>[e.id,e]));
+  const artistEvidenceQueue=[...rosterMap.values()].map(e=>({id:e.id,date:e.startsAt.slice(0,10),startsAt:e.startsAt,startTimeKind:e.startTimeKind,venue:e.venue,title:e.title,url:e.url,editorialFocus:editorial.focus(e),priority:priorityFor(e.startsAt.slice(0,10),windows),incompleteRoster:!!e.unreviewedArtists?.length,coreEvidenceReview:editorial.coreStyle(e)})).sort(editorial.compare);
   const priorities=windows.map(w=>({...w,...metrics(coverage(records,w.from,w.through),w.from),
     distinctQueued:queue.filter(row=>row.priority===w.priority).length,
+    artistEvidenceReview:artistEvidenceQueue.filter(row=>row.priority===w.priority).length,
+    focusCounts:Object.fromEntries(editorial.order.map(lane=>[lane,queue.filter(row=>row.priority===w.priority&&row.editorialFocus===lane).length])),
     sourceCompleteness:null,classificationCorrectness:null}));
   // Legacy near/full observations retained for comparable historical metrics.
-  return {from,nearThrough:through,near:metrics(near,from),full:metrics(full,from),priorities,queue};
+  return {from,nearThrough:through,near:metrics(near,from),full:metrics(full,from),priorities,queue,artistEvidenceQueue};
 }
 function metrics(c,from) {
   const confirmedMusic=c.withStyle+c.needStyle.length;
@@ -122,14 +118,16 @@ function report(c, from) {
   const lines = ["# SHOWS discovery tag coverage", "",
     "Portland dates from "+from+". "+c.withInterest+" of "+c.listings+" listings have a specific event type or a music style.",
     c.withStyle+" listings have a genre. "+c.needStyle.length+" confirmed music listings still need genre evidence.",""];
+  const queue=researchQueue(c);
+  lines.push("## Music-first review queue","","Within each date, verified core music, other music and active-scene leads precede secondary programming. These are work priorities, never genre guesses or public eligibility filters.","", "| Research focus | Occurrences |","| --- | ---: |",...editorial.order.map(lane=>"| "+lane+" | "+queue.filter(r=>r.editorialFocus===lane).length+" |"),"","### Next 20 actionable classification gaps","",...queue.slice(0,20).map(r=>"- "+r.date+" · "+r.editorialFocus+" · "+r.venue+" · "+r.title.replace(/[\r\n]/g," ")+" · "+r.url),"");
   for (const [heading,rows] of [["Missing a specific interest tag",c.missing],["Music needing genre research",c.needStyle],["Explicitly incomplete artist rosters (including already tagged bills)",c.incompleteBills],["Core-scene review candidates (not confirmed missing genres)",c.coreSceneReview]]) {
     const groups = new Map();
-    for (const e of rows) {
+    for (const e of [...rows].sort(editorial.compare)) {
       const key = JSON.stringify([e.venue,e.title]);
       if (!groups.has(key)) groups.set(key,[]);
       groups.get(key).push(e);
     }
-    lines.push("## "+heading,"",rows.length+" dates across "+groups.size+" distinct venue and bill titles. Earliest date first.","");
+    lines.push("## "+heading,"",rows.length+" dates across "+groups.size+" distinct venue and bill titles. Earliest date first; music priorities within each date.","");
     for (const dates of groups.values()) {
       const e = dates[0];
       lines.push("- "+e.startsAt.slice(0,10)+" · "+e.venue+" · "+e.title.replace(/[\r\n]/g," ")+" · "+dates.length+" date(s) · "+e.url+(e.unreviewedArtists?.length?" · Remaining artists: "+e.unreviewedArtists.join(", "):""));

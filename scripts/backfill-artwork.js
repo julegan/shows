@@ -29,11 +29,7 @@ const permitted = [
  {host:"www.treetix.com",route:/^\/event\/[1-9]\d{0,11}\/highwatermark\/?$/,venues:["High Water Mark Lounge"]},
  {host:"www.rosequarter.com",route:/^\/calendar-events\/[^/]+\/?$/i,venues:["Moda Center"]}
 ];
-const venuePriority = ["Black Water","High Water Mark Lounge","Twilight Cafe and Bar",
- "The Coffin Club","Star Theater","Dante's","Hawthorne Theatre","Hawthorne Lounge",
- "Wonder Ballroom","Roseland Theater","Crystal Ballroom","Turn! Turn! Turn!",
- "High Limit Room","Moda Center","No Fun"];
-const priority = name => {const i=venuePriority.indexOf(name);return i<0?999:i;};
+const {compare:byStart}=require("./editorial-research");
 function supportedUrl(raw,venue) {
  try {
   const u=new URL(raw);
@@ -73,7 +69,6 @@ function addDays(day,offset){
  date.setUTCDate(date.getUTCDate()+offset);
  return date.toISOString().slice(0,10);
 }
-const byStart=(a,b)=>a.startsAt.localeCompare(b.startsAt)||priority(a.venue)-priority(b.venue)||a.id.localeCompare(b.id);
 function pendingForArtwork(input,options={}){
  const today=options.today||pacificDay(),tomorrow=addDays(today,1);
  return input.filter(e=>e.startsAt?.slice(0,10)>=today&&!e.artwork&&originalUrl(e)&&

@@ -24,3 +24,11 @@ assert.match(out,/30-day window/);assert.match(out,/60-day window/);assert.match
 assert.match(out,/Source status/);assert.match(out,/Original hold/);
 assert.throws(()=>analyze({today:"2027-02-31"}),/Invalid audit date/);
 console.log("PASS — source-level 30/60/90-day originals, exceptions, unknown style and failed feeds");
+const promoter="https://www.lonelygodpdx.com/events/wornoutjoy-herr-god-brood22-hewn";
+const manual={id:"manual",url:promoter+"/",venue:"Swan Dive",title:"Original concert",startsAt:"2027-01-30T20:00:00-08:00",category:"Music",musicStyles:[]};
+const observed={...manual,url:"https://app.opendate.io/e/example-january-30-2027-821798",sources:[{kind:"promoter",url:promoter}],discovery:{sourceId:"lonely-god"}};
+const exp={id:"extradition",url:"https://extraditionpdx.com/calendar/2027/2/1/recital",venue:"Leaven Community",title:"Original recital",startsAt:"2027-02-01T19:30:00-08:00",category:"Music",musicStyles:["Noise & experimental"],discovery:{sourceId:"extradition"}};
+const result=analyze({today:"2027-01-01",sources:[{id:"lonely-god",name:"Lonely God"},{id:"extradition",name:"Extradition"}],approved:[manual,exp],found:[{event:observed},{event:exp}],sourceRuns:[{id:"lonely-god",status:"checked"},{id:"extradition",status:"checked"}]});
+assert.deepEqual(result.rows.map(x=>x.disposition),["published","published"]);
+const moved=analyze({today:"2027-01-01",sources:[{id:"lonely-god",name:"Lonely God"}],approved:[manual],found:[{event:{...observed,venue:"Another venue"}}]});
+assert.equal(moved.rows[0].disposition,"unaccounted","Original promoter URL does not silently match another venue");

@@ -1,5 +1,6 @@
 "use strict";
 // Review-only per-source health. A successful page fetch is NOT proof of complete venue coverage.
+const {orderedSources}=require("./editorial-research");
 const escapeCell=value=>String(value??"").replace(/\|/g,"/").replace(/\r?\n/g," ").slice(0,130);
 function sourceHealthSummary({sourceRuns=[],sourceRegistry=[],accepted=[],held=[],skipped=[],errors=[]}={}){
  const byRun=new Map(sourceRuns.map(r=>[r.id,r]));
@@ -9,7 +10,7 @@ function sourceHealthSummary({sourceRuns=[],sourceRegistry=[],accepted=[],held=[
   "A successful fetch only confirms the configured endpoint responded; it does **not** establish complete venue coverage. Empty sources and failures require investigation. Held records include missing/ambiguous data, not just new-event conflicts.","",
   "| Source | Result | Items checked | New | Music | Unclassified | With art | Held | Skipped |",
   "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"];
- for(const src of sourceRegistry.filter(s=>s.status==="pilot-enabled")){
+ for(const src of orderedSources(sourceRegistry)){
   const run=byRun.get(src.id),newEvents=accepted.filter(e=>e.discovery?.sourceId===src.id);
   const status=run?.status==="failed"?(run.partial?"PARTIAL (FAILED)":"FAILED"):run?.status==="empty"?"EMPTY":run?.status==="checked"?"Checked":"NOT RUN";
   out.push("| "+escapeCell(src.name)+" | "+status+" | "+(run?.examined??0)+" | "+newEvents.length+" | "+

@@ -10,6 +10,12 @@ on:
     paths:
       - '.github/workflows/discover.yml'
       - 'scripts/discover-events.js'
+      - 'scripts/editorial-research.js'
+      - 'scripts/report-tag-coverage.js'
+      - 'scripts/independent-music-coverage.js'
+      - 'tests/independent-music-coverage.js'
+      - 'scripts/collect-performer-tags.js'
+      - 'tests/editorial-research.js'
       - 'scripts/stage-reviewed-additions.js'
       - 'scripts/source-health-history.js'
       - 'scripts/source-health-incidents.js'
@@ -162,10 +168,13 @@ jobs:
         run: node scripts/backfill-artwork.js
       - name: Collect original performer genre evidence for the review PR
         run: node scripts/collect-performer-tags.js
-      - name: Report discovery tag gaps
+      - name: Prioritize music classification and source research gaps
         run: |
           node scripts/report-tag-coverage.js > discovery/tag-coverage.md
-          head -n 4 discovery/tag-coverage.md >> "$GITHUB_STEP_SUMMARY"
+          node scripts/report-tag-coverage.js --queue-json > discovery/tag-coverage-queue.json
+          sed -n '1,/## Missing a specific interest tag/p' discovery/tag-coverage.md >> "$GITHUB_STEP_SUMMARY"
+          node -e 'const q=require("./discovery/tag-coverage-queue.json"); for(const w of q.priorities) console.log("- "+w.priority+" ("+w.from+" to "+(w.through||"horizon")+") — "+Object.entries(w.focusCounts).map(([k,v])=>k+": "+v).join("; ")+"; separate artist/roster evidence review: "+w.artistEvidenceReview);' >> "$GITHUB_STEP_SUMMARY"
+          echo "The full queue keeps all eligible gaps, with music focus within each local date; no coverage claim is made from source counts." >> "$GITHUB_STEP_SUMMARY"
       - name: Report calendar-wide artist listening coverage
         run: |
           node scripts/report-listening-coverage.js > discovery/listening-coverage.md
@@ -180,6 +189,8 @@ jobs:
       - name: Record source outcomes and monthly horizon
         run: |
           sed -n '1,/## New candidates:/p' discovery/latest-review.md >> "$GITHUB_STEP_SUMMARY"
+          echo "## Independent live music 30/60/90-day reconciliation" >> "$GITHUB_STEP_SUMMARY"
+          sed -n '1,/## Original event exceptions/p' discovery/independent-music-coverage.md >> "$GITHUB_STEP_SUMMARY"
           echo "## TreeTix provider-wide event reconciliation" >> "$GITHUB_STEP_SUMMARY"
           sed -n '1,34p' discovery/treetix-coverage-review.md >> "$GITHUB_STEP_SUMMARY"
           echo "The full artifact includes every observed TreeTix row and its disposition." >> "$GITHUB_STEP_SUMMARY"
@@ -217,6 +228,8 @@ jobs:
             discovery/treetix-coverage-review.md
             discovery/artwork-backfill-review.md
             discovery/tag-coverage.md
+            discovery/tag-coverage-queue.json
+            discovery/independent-music-coverage.md
             discovery/listening-coverage.md
             discovery/listening-coverage.json
             discovery/featured-coverage.md
@@ -241,6 +254,8 @@ jobs:
           node tests/venue-gap-audit.js
           node --check scripts/trusted-publication.js
           node tests/trusted-publication.js
+          node tests/editorial-research.js
+          node tests/independent-music-coverage.js
           node tests/classification-scorecard.js
           node tests/discovery-outcomes.js
           node --check app.js

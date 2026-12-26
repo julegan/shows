@@ -148,7 +148,7 @@ function analyze(args){
  return {...baseline,priorities:priorityAudit(args)};
 }
 function priorityLines(a){
- const out=["","## Date-first integrated coverage and classification","","P0–P2 are consecutive rolling Portland-local windows. Parsed source observations are partial; even zero unmatched records is not complete coverage. Failed/unconnected sources remain unknown; proposals are not published. Classification counts use prepared approved records. No window is certified complete.","",
+ const out=["","## Date-first integrated coverage and classification","","P0–P2 are consecutive rolling Portland-local windows; within each date music focus directs research order. Parsed source observations are partial; even zero unmatched records is not complete coverage. Failed/unconnected sources remain unknown; proposals are not published. Classification counts use prepared approved records. No window is certified complete.","",
  "| Priority | Dates | Known listings | Meaningful | Genre tagged / known music | Distinct classification gaps | Parsed / matched | Unmatched parsed | Unknown source venues | Completeness |",
  "|---|---|---:|---:|---:|---:|---:|---:|---:|---|"];
  for(const w of a.priorities||[]){const c=w.classification;out.push("| "+[w.priority,w.from+" to "+(w.through||"horizon"),c.listings,c.withInterest+"/"+c.listings,c.withStyle+"/"+c.confirmedMusic,w.distinctClassificationGaps,w.observedParsed+"/"+w.observedMatched,w.observedUnmatched,w.unknownSourceVenues,"Unknown"].join(" | ")+" |");}
@@ -189,7 +189,7 @@ function nextCoverageActions(a){
 function coverageActionLines(a){
  const task=nextCoverageActions(a);
  const out=["## Automated next coverage actions","",
-  "Generated daily from the *approved inventory* and source checks. This is a research and adapter-development worklist, **not proof that a venue has no shows or that every unmatched source record is missing**. Preferred and scene groups have equal editorial priority. Unknown original inventories never count as zero events.",""];
+  "Generated daily from the *approved inventory* and source checks. This is a research and adapter-development worklist, **not proof that a venue has no shows or that every unmatched source record is missing**. Preferred and scene groups both receive active research; prioritize evidenced music and unmet source gaps. Unknown original inventories never count as zero events.",""];
  const sections=[
   ["recover","Recover failed or empty sources"],
   ["connect","Build or verify missing original source integrations"],
@@ -214,7 +214,7 @@ function report(a){
   "| ---: | --- | ---: | ---: | ---: | ---: |"];
  for(const p of a.periods)lines.push("| "+p.days+" | "+p.end+" | "+p.total+" | "+p.music+" | "+p.unclassified+" | "+p.musicWithoutStyles+" |");
  lines.push("","## Preferred and scene venues — rolling 56 days","",
-  "Both groups have equal editorial priority. **Approved** counts all categories, not just music. **Parsed** means valid future records returned by the enabled source in this run, not every booking. **Review** = not conservatively matched to approved SHOWS; includes pending proposals and possible same-night conflicts, **not confirmed missing shows**. A non-enabled source has an unknown source inventory, not zero real events.","",
+  "Both groups receive active coverage; programming evidence and unresolved source gaps guide effort. **Approved** counts all categories, not just music. **Parsed** means valid future records returned by the enabled source in this run, not every booking. **Review** = not conservatively matched to approved SHOWS; includes pending proposals and possible same-night conflicts, **not confirmed missing shows**. A non-enabled source has an unknown source inventory, not zero real events.","",
   "| Group | Venue | Import / this run | Approved | Music | Unclassified | Missing music styles | Parsed source | Matched | Proposed | Review |",
   "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |");
  for(const r of a.rows){

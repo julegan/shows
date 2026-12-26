@@ -107,7 +107,7 @@ function registryVenueSeeds(sources=sourceRegistry,venues=venueRegistry,curated=
  const byVenue=new Map((venues.venues||[]).map(v=>[v.id,v]));
  const bySource=new Map((sources.sources||[]).filter(x=>x.venueRegistryId).map(x=>[x.venueRegistryId,x]));
  const existing=new Set(curated.map(x=>canon(x.url,x.url)).filter(Boolean));
- const visited=new Set(),next=[],withoutUrl=[];
+ const visited=new Set(),next=[],withoutUrl=[],blocked=[];
  for(const id of ids){
   const v=byVenue.get(id);if(!v)throw Error("Unknown editorial venue "+id);
   const src=bySource.get(id);
@@ -124,9 +124,35 @@ function registryVenueSeeds(sources=sourceRegistry,venues=venueRegistry,curated=
    kind:"original-venue",focus:"Editorially registered original venue source. Date/year, show clock, venue, promoter and room require independent event-specific review. "+
    (src?.status==="reopening-watch"?"Reopening unconfirmed.":"No complete active original importer.")});
  }
+ // Explicitly reviewed standalone music sources (e.g. record shops or DIY
+ // producers) need not have a registered physical venue to enter research.
+ // A denied connection is not retried or worked around by the scout.
+ for(const src of sources.sources||[]){
+  if(src.venueRegistryId||src.priority==="secondary")continue;
+  if(src.scoutWatch===false&&src.status==="source-blocked"){blocked.push({id:src.id,name:src.name,status:src.status});continue;}
+  if(src.scoutWatch!==true||src.status!=="adapter-needed")continue;
+  const url=canon(src.url,src.url);
+  if(!url||url!==src.url){withoutUrl.push({id:src.id,name:src.name,status:src.status});continue;}
+  if(existing.has(url)||visited.has(url))continue;
+  visited.add(url);
+  next.push({id:"registry-source-"+src.id,label:src.name+" — original music source watch",url,
+   kind:"original-venue",focus:"Explicitly reviewed original music calendar; event year, time, venue and identity still require verification."});
+ }
  if(next.length>MAX_REGISTRY_PAGES)throw Error("Too many registered original venue watches; review source scope before increasing bound");
- return {seeds:next,withoutUrl};
+ return {seeds:next,withoutUrl,blocked};
 }
+function rosterHint(seed,html){
+ if(seed.id!=="registry-source-my-vinyl-underground")return null;
+ const text=plain(html),start=text.search(/\bUPCOMING SHOWS\b/i);
+ if(start<0)return null;
+ const after=text.slice(start).replace(/^UPCOMING SHOWS\s*/i,"");
+ const boundary=after.search(/\b(?:Here are our past shows|PAST SHOWS|Flyers coming soon)\b/i);
+ if(boundary<0||boundary>550)return null;
+ const hint=after.slice(0,boundary).trim();
+ return hint||null;
+}
+function seedFocus(s){return /^(?:music-|registry-)/.test(s.id)?"music":"selective-culture";}
+function orderedSeeds(curated,registry){return [...curated,...registry].sort((a,b)=>Number(seedFocus(b)==="music")-Number(seedFocus(a)==="music"));}
 function localDay(now=new Date()){
  const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now).map(x=>[x.type,x.value]));
  return p.year+"-"+p.month+"-"+p.day;
@@ -163,11 +189,15 @@ async function retrieve(seed,request=fetch){
 function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],withoutUrl:[]}}){
  const out=["# Portland music & independent culture source scout — "+day,"",
   "**Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.","",
-  "This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.","",
+  "This scout checks music sources and unconnected active-scene venue watches first; selective culture sources follow. It reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.","",
   "**"+checked.length+" source pages attempted; "+failures.length+" inaccessible/changed; "+newLeads.length+" newly discovered links; "+allLeads.length+" total recorded research leads.**","",
   "## Source health","",
   "| Page | Result | Candidate links |","| --- | --- | ---: |"];
  for(const s of checked)out.push("| "+short(s.label)+" | "+(s.error?"Error — "+short(s.error):"Read-only check succeeded")+" | "+s.count+" |");
+ const musicPages=checked.filter(s=>s.focus==="music");
+ out.push("","Music sources: "+musicPages.length+" attempted, "+musicPages.filter(s=>s.error).length+" failed, "+musicPages.reduce((n,s)=>n+s.count,0)+" candidate links. Remaining pages are selective culture.");
+ const hints=checked.filter(s=>s.rosterHint);
+ if(hints.length){out.push("","### Text-only original music rosters (unverified; check year and clock)","");for(const s of hints)out.push("- ["+short(s.label)+"]("+s.url+") · "+short(s.rosterHint)+" — original event identity/date/time still need review.");}
  out.push("","## Newly surfaced unverified music and culture leads","",
   "| Found at | Page or possible organizer | Type | Context |","| --- | --- | --- | --- |");
  if(!newLeads.length)out.push("| — | No new unverified URLs beyond previously recorded sources | — | — |");
@@ -175,12 +205,13 @@ function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],witho
   out.push("| "+short(x.source)+" | ["+short(x.titleHint||"Open source")+"]("+x.url+") | "+short(x.type)+" | "+short(x.why)+" |");
  if(newLeads.length>65)out.push("","**"+(newLeads.length-65)+" additional links omitted from brief view; consult the JSON research queue.**");
  out.push("","## First-party venue connection watches","",
-  "**"+registry.seeds.length+"** additional official pages for unconnected preferred or scene venues were inspected; some are already included in the curated scout seeds. "+
+  "**"+registry.seeds.length+"** additional official pages for unconnected active scene venues or explicitly reviewed music sources were inspected; some are already included in the curated scout seeds. "+
   "**"+registry.withoutUrl.length+"** active venues still lack an original URL in the registry. Neither count proves there are any or no future shows.","");
  if(registry.withoutUrl.length){
   out.push("| Venue | Registry status | Next step |","| --- | --- | --- |");
   for(const v of registry.withoutUrl)out.push("| "+short(v.name)+" | "+short(v.status)+" | Find and independently verify a first-party source; do not infer dates |");
  }
+ if(registry.blocked?.length){out.push("","Blocked original music connections — not retried or bypassed:");for(const src of registry.blocked)out.push("- "+short(src.name)+" — seek permitted source feed or independently verified original announcement.");}
  out.push("","## Research requirements","",
  "- Determine if the linked page is the original organizer/venue announcement or a secondary directory/vendor mention.",
  "- Confirm Portland city/room, future local date with **explicit year**, actual event time semantics, event category and cancellation status. Inaccessible sources do not imply zero upcoming events.",
@@ -196,13 +227,13 @@ async function run({request=fetch,now=new Date(),write=true,pendingFile=process.
  const known=new Map([...existing.leads,...pending.leads].map(x=>[x.url,x]));
  const registry=registryVenueSeeds();
  const checked=[],found=new Map();
- for(const seed of [...seeds.seeds,...registry.seeds]){
+ for(const seed of orderedSeeds(seeds.seeds,registry.seeds)){
   try{
    const html=await retrieve(seed,request);
    const leads=inspect(seed,html,approved);
-   checked.push({id:seed.id,label:seed.label,count:leads.length});
+   checked.push({id:seed.id,label:seed.label,focus:seedFocus(seed),url:seed.url,count:leads.length,rosterHint:rosterHint(seed,html)});
    for(const x of leads)if(!known.has(x.url)&&!found.has(x.url))found.set(x.url,x);
-  }catch(e){checked.push({id:seed.id,label:seed.label,count:0,error:String(e.message||e)});}
+  }catch(e){checked.push({id:seed.id,label:seed.label,focus:seedFocus(seed),count:0,error:String(e.message||e)});}
  }
  const day=localDay(now),newLeads=[...found.values()].slice(0,MAX_NEW).map(x=>({...x,firstSeenOn:day}));
  if(found.size>MAX_NEW)throw Error("Unexpectedly many source-scout leads; review changing source HTML before storing");
@@ -216,4 +247,4 @@ async function run({request=fetch,now=new Date(),write=true,pendingFile=process.
  return {checked,newLeads,allLeads,report,registry};
 }
 if(require.main===module)run().catch(e=>{console.error("SCENE SOURCE SCOUT FAILED: "+e.message);process.exitCode=1});
-module.exports={canon,anchors,inspect,registryVenueSeeds,localDay,readState,baselineKnown,retrieve,render,run};
+module.exports={canon,anchors,inspect,registryVenueSeeds,rosterHint,seedFocus,orderedSeeds,localDay,readState,baselineKnown,retrieve,render,run};

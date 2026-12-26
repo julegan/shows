@@ -6,6 +6,7 @@ const {eventCalendar} = require("./treetix-importer");
 const {parseFile} = require("./discover-events");
 const {pacificDay} = require("./report-calendar-horizon");
 const {eligible} = require("../listing-tags");
+const {compare}=require("./editorial-research");
 
 const terms = {
   "Punk":["punk","punk rock","street punk","crust punk","pop punk","oi!"],
@@ -73,7 +74,7 @@ async function collect(events, today, getPage) {
   const candidates = events.filter(e => e.startsAt.slice(0,10) >= today && eligible(e) &&
     ["Music","Unclassified"].includes(e.category) && !e.performerLinks?.length &&
     ["highwatermark","soundcontrol"].includes(eventCalendar(e.url)?.calendar) && e.venue === "High Water Mark Lounge");
-  for (const e of candidates.sort((a,b) => a.startsAt.localeCompare(b.startsAt))) {
+  for (const e of candidates.sort(compare)) {
     let page;
     try { page = await getPage(e.url); } catch { unavailable++; continue; }
     const evidence = performerEvidence(page,e);
