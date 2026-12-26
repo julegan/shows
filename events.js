@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-26",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2496,
-  "addedOccurrences": 1,
-  "batchId": "auto-discovery-2026-12-26-171",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2509,
+  "addedOccurrences": 13,
+  "batchId": "2026-12-26-manual-scene-discovery",
+  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -412,11 +412,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-25-170",
       "addedOccurrences": 2
+    },
+    {
+      "batchId": "auto-discovery-2026-12-26-171",
+      "addedOccurrences": 1
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 932
+  "musicOccurrences": 945
 };
 window.SHOWS_EVENTS = [
   {
@@ -67993,6 +67997,73 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "spare-room-post-xmas-meltdown-2026-12-26",
+    "title": "Post-Xmas Meltdown: Girl Drink Drunks / Muscle Cats / Attention Earth-Dwellers",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-26T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave, Portland, OR 97218",
+    "neighborhood": "Not confirmed",
+    "price": "$10",
+    "free": null,
+    "age": "21+",
+    "description": "Girl Drink Drunks, Muscle Cats and Attention Earth-Dwellers. Headliner’s own Bandcamp confirms December 26 at Spare Room; mirrored host announcement lists 8 PM, $10 and 21+. PC-PDX lists 7 PM without a show/doors label; confirm clock with band.",
+    "source": "Girl Drink Drunks · artist Bandcamp show listing",
+    "url": "https://girldrinkdrunks.bandcamp.com/track/knuckle-dragger-2",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Girl Drink Drunks · artist Bandcamp show listing",
+        "url": "https://girldrinkdrunks.bandcamp.com/track/knuckle-dragger-2",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Girl Drink Drunks mirrored announcement",
+        "url": "https://stayhappening.com/e/post-xmas-meltdown-at-the-spare-room-E2IT08WNOLF",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "PC-PDX show listing",
+        "url": "https://pc-pdx.com/show-detail/138851",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://girldrinkdrunks.bandcamp.com/album/girl-drink-drunks",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Girl Drink Drunks artist release identifies garage punk and rock and roll.",
+      "urls": [
+        "https://girldrinkdrunks.bandcamp.com/album/girl-drink-drunks"
+      ]
+    }
+  },
+  {
     "id": "auto-holocene-2026-12-26-a0c849ea2cb3",
     "title": "SNAP! '90s Dance Party!: Ugly Sweater Party",
     "subtitle": "Music",
@@ -72665,6 +72736,87 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "auto-lonely-god-2026-12-31-0fa80f30f1aa",
+    "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
+    "subtitle": "Original promoter and ticket listing",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "$30",
+    "free": null,
+    "age": "21+",
+    "description": "2 floors of music with SLEAZE PLEASE: Indie Video Dance Party downstairs & live music upstairs",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/806/285/compressed/Untitled_Design_%281%29.jpg?1796205610",
+      "sourceUrl": "https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Swan Dive names indie video dance music and live Strokes tribute band.",
+      "urls": [
+        "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system"
+      ]
+    }
+  },
+  {
     "id": "auto-revolution-hall-2026-12-31-cd9019be38c4",
     "title": "NONBINARY GIRLFRIEND",
     "subtitle": "Source-discovered venue event · details need review",
@@ -74067,6 +74219,62 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "high-limit-lane-amore-2027-01-02",
+    "title": "Lane Amore — Sketch Death release / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk",
+      "Hardcore",
+      "Noise & experimental",
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "$10 advance / $12 at door",
+    "free": null,
+    "age": "All ages",
+    "description": "Lane Amore release show with Action Roadster, Lucidity, Christmas in Wisconsin and SabuNari. Doors 6:30 PM, show 7 PM.",
+    "source": "Lane Amore · original artist-organized event",
+    "url": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Lane Amore · original artist-organized event",
+        "url": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Lane Amore verified artist event",
+        "url": "https://www.bandsintown.com/e/109240320-lane-amore-at-high-limit-room?came_from=259",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "doorsAt": "2027-01-02T18:30:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "Artist event describes screamo, emo, punk, noise and shoegaze.",
+      "urls": [
+        "https://www.bandsintown.com/e/109240320-lane-amore-at-high-limit-room?came_from=259"
+      ]
     }
   },
   {
@@ -76945,6 +77153,88 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2027-01-07-76e71dfb7e5e",
+    "title": "Aurochs + Orange Vanilla + Summon Mystik Dan",
+    "subtitle": "Original promoter and ticket listing",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Noise & experimental",
+      "Indie & alternative",
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-07T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-07T19:30:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Aurochs + Orange Vanilla + Summon Mystik Dan — Thursday, January 7, 2027 at Swan Dive, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/aurochs-orange-vanilla-summon-mystik-dan-january-07-2027-818600",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/aurochs-orange-vanilla-summon-mystik-dan-january-07-2027-818600",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/aurochs-orange-vanilla-summon-mystik-dan",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://orangevanilla.bandcamp.com/album/orange-vanilla",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/818/600/compressed/Screenshot_2026-12-12_at_8.32.02%E2%80%AFPM.jpg?1797136370",
+      "sourceUrl": "https://app.opendate.io/e/aurochs-orange-vanilla-summon-mystik-dan-january-07-2027-818600",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Orange Vanilla artist release tags experimental art rock and indie punk.",
+      "urls": [
+        "https://orangevanilla.bandcamp.com/album/orange-vanilla"
+      ]
+    }
+  },
+  {
     "id": "auto-dantes-2027-01-07-3a1dae316bd6",
     "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
     "subtitle": "Source-discovered venue event · details need review",
@@ -78449,6 +78739,67 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wyrd-hut-shadowhouse-2027-01-09",
+    "title": "Shadowhouse",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Goth & darkwave",
+      "Post-punk",
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-09T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Wyrd Hut",
+    "address": null,
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Artist-listed Portland date. Showtime, venue address, admission and other performers not confirmed.",
+    "source": "Shadowhouse · verified artist show calendar",
+    "url": "https://www.bandsintown.com/a/861121-shadowhouse",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Shadowhouse · verified artist show calendar",
+        "url": "https://www.bandsintown.com/a/861121-shadowhouse",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Shadowhouse artist calendar",
+        "url": "https://shadowhouse.bandcamp.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://shadowhouse.bandcamp.com/album/walking-in-the-air-lathe-cut",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Shadowhouse release tags include darkwave, goth, punk and post-punk.",
+      "urls": [
+        "https://shadowhouse.bandcamp.com/album/walking-in-the-air-lathe-cut"
+      ]
+    }
+  },
+  {
     "id": "auto-kenton-club-2027-01-09-b32a87ccefd9",
     "title": "Slender Gems-Change Life-A Fish in the River American Spectrum",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79555,6 +79906,52 @@ window.SHOWS_EVENTS = [
       "origin": "official-event-page",
       "credit": "Official event page",
       "usageApproved": null
+    }
+  },
+  {
+    "id": "shanghai-tunnel-nowhere-fast-2027-01-09",
+    "title": "Nowhere Fast / Lucky As Us / Flying Whammy",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "Shanghai Tunnel Bar",
+    "address": "211 SW Ankeny St, Portland, OR 97204",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Three-band pop punk show. Doors at 8 PM, music at 8:30 PM.",
+    "source": "Shanghai Tunnel Bar · official Eventbrite",
+    "url": "https://www.eventbrite.com/e/nowhere-fast-lucky-as-us-flying-whammy-at-shanghai-tunnel-bar-tickets-2006041341654?aff=ebdssbdestsearch",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Shanghai Tunnel Bar · official Eventbrite",
+        "url": "https://www.eventbrite.com/e/nowhere-fast-lucky-as-us-flying-whammy-at-shanghai-tunnel-bar-tickets-2006041341654?aff=ebdssbdestsearch",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "doorsAt": "2027-01-09T20:00:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "Venue event describes pop punk.",
+      "urls": [
+        "https://www.eventbrite.com/e/nowhere-fast-lucky-as-us-flying-whammy-at-shanghai-tunnel-bar-tickets-2006041341654?aff=ebdssbdestsearch"
+      ]
     }
   },
   {
@@ -85298,6 +85695,88 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2027-01-19-3cd611681e8b",
+    "title": "Marinero (LA) + Salmon Doza + Slipper",
+    "subtitle": "Original promoter and ticket listing",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Global & traditional",
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-19T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-19T19:30:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Marinero (LA) + Salmon Doza + Slipper — Tuesday, January 19, 2027 at Swan Dive, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/marinero-la-salmon-doza-slipper-january-19-2027-803800",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/marinero-la-salmon-doza-slipper-january-19-2027-803800",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/marinero-la-salmon-doza-slipper",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://www.hardlyart.com/blogs/news/marinero-announces-new-album-la-la-la-out-february-14th-worldwide-from-hardly-art",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/803/800/compressed/Marinero_Press.jpg?1795139091",
+      "sourceUrl": "https://app.opendate.io/e/marinero-la-salmon-doza-slipper-january-19-2027-803800",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Marinero label describes a mixture of soul, Latin influences and indie pop.",
+      "urls": [
+        "https://www.hardlyart.com/blogs/news/marinero-announces-new-album-la-la-la-out-february-14th-worldwide-from-hardly-art"
+      ]
+    }
+  },
+  {
     "id": "auto-dantes-2027-01-19-41d35dee75e0",
     "title": "DOMINIQUE & THE DIAMONDS with Satán Es Real",
     "subtitle": "Source-discovered venue event · details need review",
@@ -87848,6 +88327,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "extradition-plays-byrd-2027-01-23",
+    "title": "Extradition Plays Byrd — Concert 3",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Noise & experimental"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-23T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Extradition",
+    "address": "5431 NE 20th Ave, Portland, OR 97211",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Extradition ensemble’s third concert of music by William Byrd. Original ensemble calendar and ticket page agree on date and start; ending time not confirmed.",
+    "source": "Extradition · original ensemble calendar",
+    "url": "https://extraditionpdx.com/calendar/2027/1/23/extradition-plays-byrd-concert-3",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Extradition · original ensemble calendar",
+        "url": "https://extraditionpdx.com/calendar/2027/1/23/extradition-plays-byrd-concert-3",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Extradition ticket page",
+        "url": "https://www.tickettailor.com/events/extraditionensemble/2253742",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Extradition is an experimental music ensemble; original event describes the concert format.",
+      "urls": [
+        "https://extraditionpdx.com/calendar/2027/1/23/extradition-plays-byrd-concert-3"
+      ]
     }
   },
   {
@@ -92580,6 +93111,87 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2027-01-30-a58a8e413e06",
+    "title": "Dreckig + Black Shelton & The American Dream + Dwelling Unit + Mr Boy + Mini Blinds",
+    "subtitle": "Original promoter and ticket listing",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Electronic & dance",
+      "Global & traditional"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-30T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-30T19:30:00-08:00",
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave, Portland, OR 97218",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Dreckig + Black Shelton & The American Dream + Dwelling Unit + Mr Boy + Mini Blinds — Saturday, January 30, 2027 at The Spare Room, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/dreckig-black-shelton-the-american-dream-dwelling-unit-mr-boy-mini-blinds-january-30-2027-806263",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "The Spare Room",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/dreckig-black-shelton-the-american-dream-dwelling-unit-mr-boy-mini-blinds-january-30-2027-806263",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/dreckig-black-shelton-the-american-dream-dwelling-unit-mr-boy-mini-blinds",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://dreckig.bandcamp.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/806/263/compressed/0038611933_10.jpg?1795999126",
+      "sourceUrl": "https://app.opendate.io/e/dreckig-black-shelton-the-american-dream-dwelling-unit-mr-boy-mini-blinds-january-30-2027-806263",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Dreckig artist bio describes electronic rhythms and Latin influences.",
+      "urls": [
+        "https://dreckig.bandcamp.com/"
+      ]
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-30-216ead964645",
     "title": "Life During Wartime - Talking Heads Experience",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94926,6 +95538,71 @@ window.SHOWS_EVENTS = [
       "sourceId": "wonder-ballroom",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-lonely-god-2027-02-05-27315963a60c",
+    "title": "Bloqueador Solar (album release) + Palmas del Sol + Collar de Lunas",
+    "subtitle": "Original promoter and ticket listing",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-05T20:30:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-02-05T20:00:00-08:00",
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave, Portland, OR 97218",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Bloqueador Solar (album release) + Palmas del Sol + Collar de Lunas — Friday, February 5, 2027 at The Spare Room, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/bloqueador-solar-album-release-palmas-del-sol-collar-de-lunas-february-05-2027-806718",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "The Spare Room",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/bloqueador-solar-album-release-palmas-del-sol-collar-de-lunas-february-05-2027-806718",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/bloqueador-solar-album-release-palmas-del-sol-collar-de-lunas",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/806/718/compressed/Screenshot_2026-11-30_at_4.12.38%E2%80%AFPM.jpg?1796084188",
+      "sourceUrl": "https://app.opendate.io/e/bloqueador-solar-album-release-palmas-del-sol-collar-de-lunas-february-05-2027-806718",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-26-manual-scene-discovery"
   },
   {
     "id": "auto-soundcontrol-pdx-2027-02-05-1ad5f024f25a",
@@ -116132,6 +116809,88 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2027-03-30-0c5d1669f01a",
+    "title": "Guitar Wolf + Amy Beth & Thee Creeps",
+    "subtitle": "Original promoter and ticket listing",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk",
+      "Rock",
+      "Noise & experimental"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-30T20:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-03-30T19:30:00-07:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Guitar Wolf + Amy Beth & Thee Creeps — Tuesday, March 30, 2027 at Swan Dive, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/guitar-wolf-amy-beth-thee-creeps-march-30-2027-818952",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/guitar-wolf-amy-beth-thee-creeps-march-30-2027-818952",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/guitar-wolf-amy-beth-thee-creeps",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://guitarwolf.bandcamp.com/album/more-jet",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/818/952/compressed/images-1.jpg?1797274489",
+      "sourceUrl": "https://app.opendate.io/e/guitar-wolf-amy-beth-thee-creeps-march-30-2027-818952",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "musicStyleEvidence": {
+      "basis": "Guitar Wolf artist release describes garage punk and noise rockabilly.",
+      "urls": [
+        "https://guitarwolf.bandcamp.com/album/more-jet"
+      ]
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-30-5e870062c067",
     "title": "Hudson Freeman - This Tour Is Doomed",
     "subtitle": "Sean Solomon",
@@ -117180,6 +117939,86 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2027-04-02-21c2466441ac",
+    "title": "Foolish Fun Fest — Friday",
+    "subtitle": "Original promoter and ticket listing",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-04-02T18:00:00-07:00",
+    "endsAt": null,
+    "doorsAt": "2027-04-02T17:00:00-07:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Friday: M.O.T.O., Bloodshot Bill, Gino and The Goons, Sex Faces, Head, Tomorrow’s Goners, Celebrity Telethon and DJ Tina Boom Boom. One ticket covers both nights.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/foolish-fun-fest-two-nights-april-2-3-april-02-2027-806690",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/foolish-fun-fest-two-nights-april-2-3-april-02-2027-806690",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/foolish-fun-fest-two-nights-april-2-3",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://girldrinkdrunks.bandcamp.com/album/girl-drink-drunks",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Swan Dive Friday venue listing",
+        "url": "https://www.swandivepdx.com/events-2-1/foolish-fun-fest-two-nights-april-2-3-xawyj",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/806/690/compressed/Untitled_Design.jpg?1796081214",
+      "sourceUrl": "https://app.opendate.io/e/foolish-fun-fest-two-nights-april-2-3-april-02-2027-806690",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "seriesId": "foolish-fun-fest-2027"
+  },
+  {
     "id": "auto-holocene-2027-04-02-bbf7f93553c2",
     "title": "Orca: Shed Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -117620,6 +118459,67 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "swan-dive-foolish-fun-fest-2027-04-03",
+    "title": "Foolish Fun Fest — Saturday",
+    "subtitle": "Original source · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-03T17:00:00-07:00",
+    "endsAt": null,
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Saturday: Dion Lunadon, Sick Thoughts, Carrion Kids, D. Sablu, Perfect Buzz, Girl Drink Drunks and DJ Sonic Moronic. The venue lists 5 PM; performance time not separately confirmed. One admission covers both nights.",
+    "source": "Swan Dive · Saturday venue event",
+    "url": "https://www.swandivepdx.com/events-2-1/foolish-fun-fest-two-nights-april-2-3",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Swan Dive · Saturday venue event",
+        "url": "https://www.swandivepdx.com/events-2-1/foolish-fun-fest-two-nights-april-2-3",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Lonely God two-night event",
+        "url": "https://www.lonelygodpdx.com/events/foolish-fun-fest-two-nights-april-2-3/",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or organizer genre evidence",
+        "url": "https://girldrinkdrunks.bandcamp.com/album/girl-drink-drunks",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-manual-scene-discovery",
+    "seriesId": "foolish-fun-fest-2027",
+    "musicStyleEvidence": {
+      "basis": "Girl Drink Drunks artist release identifies garage punk and rock and roll.",
+      "urls": [
+        "https://girldrinkdrunks.bandcamp.com/album/girl-drink-drunks"
+      ]
     }
   },
   {

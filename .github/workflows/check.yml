@@ -69,6 +69,7 @@ jobs:
           node tests/discovery.js
           node tests/kenton-importer.js
           node tests/turnturnturn-opendate.js
+          node tests/lonely-god-importer.js
           node tests/offbeat-importer.js
           node tests/aladdin-importer.js
           node tests/mission-importer.js
