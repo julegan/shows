@@ -17,6 +17,7 @@ const holocene=require("./holocene-importer");
 const starday=require("./starday-importer");
 const kenton=require("./kenton-importer");
 const turn=require("./turnturnturn-opendate");
+const lonely=require("./lonely-god-importer");
 const turnBilling=require("./turn-billing-review");
 const offbeat=require("./offbeat-importer");
 const aladdin=require("./aladdin-importer");
@@ -98,6 +99,7 @@ function urlOf(item,src){
   if(src.adapter==="dantes-live-html")return dantes.safeDantesUrl(u.href,src);
   if(src.adapter==="kenton-official-html")return u.href===kenton.SOURCE_URL?u.href:null;
   if(src.adapter==="turnturnturn-opendate")return turn.officialEventUrl(u.href);
+  if(src.adapter==="lonely-god-original")return lonely.ticketUrl(u.href);
   if(src.adapter==="offbeat-official-html")return offbeat.eventUrl(u.href);
   if(src.adapter==="aladdin-official-html")return aladdin.ticketUrl(u.href);
   if(src.adapter==="alberta-squarespace-json")return alberta.eventUrl(u.href);
@@ -260,8 +262,8 @@ function extract(item,src,now){
  const id="auto-"+src.id+"-"+date+"-"+crypto.createHash("sha256").update(identity).digest("hex").slice(0,12);
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
  const dj=["realm-calendar","six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="dj";
- const live=["six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="live";
- const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json","offbeat-official-html"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
+ const live=["six-original-html","squarespace-json","lonely-god-original"].includes(src.adapter)&&item.sourceFormat==="live";
+ const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json","offbeat-official-html","lonely-god-original"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
  return {event:{
   id,title,subtitle:["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,
   tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),exactShow?"Source-confirmed show time":"Time needs confirmation",dj?"Source-listed DJ set":live?"Source-listed live music":"Format needs confirmation"],
@@ -278,7 +280,7 @@ function extract(item,src,now){
   description:"Automatically discovered from a primary venue or promoter listing. "+tidy(item.timeEvidence||"The listed time may mean doors instead of performance; confirm with organizer.")+" "+tidy(item.description||item.excerpt||item.body||""),
   source:src.name,url,icon:category==="Music"?"♫":"◇",sourceCheckedAt:asof,verificationMethod:"Automated venue data; editorial date, time, event type and cancellation verification required",
   ...(item.venueLocationEvidence?{venueLocationEvidence:item.venueLocationEvidence}:{}),
-  sourceCategories:cat,sources:[{name:src.name,url,kind:"organizer",checkedAt:asof,originalCategories:cat}],
+  sourceCategories:cat,sources:[{name:src.name,url,kind:"organizer",checkedAt:asof,originalCategories:cat},...(src.adapter==="lonely-god-original"&&lonely.eventUrl(item.organizerUrl)?[{name:"Lonely God original promoter detail",url:lonely.eventUrl(item.organizerUrl),kind:"promoter",checkedAt:asof,originalCategories:cat}]:[])],
   ...(item.artwork?{artwork:item.artwork}:{}),
    ...(item.sourceArtworkUrl?{sourceArtworkUrl:item.sourceArtworkUrl}:{}),
    ...(item.originalEventId?{sourceEventId:item.originalEventId,sourceCalendar:item.originalCalendar}:{}),
@@ -286,7 +288,7 @@ function extract(item,src,now){
    ...(src.adapter==="turntable-1905-ssr"?{sourcePerformanceId:item.sourcePerformanceId,sourceShowId:item.sourceShowId}:{}),
    ...(src.adapter==="alberta-rose-original-html"&&item.sourceTicketId?{sourceTicketId:item.sourceTicketId}:{}) ,
   addedIn:"auto-discovery-"+asof,discovery:{sourceId:src.id,method:"primary-source-collection",
-    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html","six-original-html","squarespace-json"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
+    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html","six-original-html","squarespace-json","lonely-god-original"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
        {verifiedOriginalShowTime:true}:{})}
  },...(item.sourceDates?{sourceDates:item.sourceDates}:{}),
  ...(src.id==="coffin-club"&&item.description?{sourceContext:tidy(item.description,400)}:{})};
@@ -385,6 +387,16 @@ function reconcile(existing,records){
   }
   const e=x.event,day=e.startsAt.slice(0,10),source=e.discovery?.sourceId;
   const identity=eventIdentity(e,source);
+  if(source==="lonely-god"){
+   const matches=[...existing,...accepted].filter(v=>lonely.ticketUrl(v.url)===lonely.ticketUrl(e.url));
+   if(matches.length){
+    const prior=matches.length===1?matches[0]:null,record={sourceId:source,title:e.title,url:e.url,date:day,venue:e.venue,...(prior&&existing.includes(prior)?{approvedMatchId:prior.id}:{})};
+    if(prior&&sameDay(prior,e)&&Date.parse(prior.startsAt)===Date.parse(e.startsAt)&&(norm(prior.title)===norm(e.title)||prior.seriesId&&prior.sources?.some(s=>s.kind==="promoter"&&lonely.eventUrl(s.url)&&e.sources?.some(t=>t.url===s.url)))){
+     skipped.push({...record,skip:"Already present (same original promoter ticket, room and clock)"});
+    }else held.push({...record,hold:"Original promoter ticket matches an existing occurrence; review bill, venue and clock"});
+    continue;
+   }
+  }
   // Compare the official promoter's event-specific original ticket identity
   // against existing room/date occurrences. Do not create a second copy,
   // silently refresh a venue's date, or reinterpret Monqui's doors/show label.
@@ -535,6 +547,7 @@ function reconcile(existing,records){
  return {accepted,held,skipped};
 }
 async function fetchItems(source){
+ if(source.adapter==="lonely-god-original")return lonely.fetchEvents(source);
  if(sceneAdapters.includes(source.adapter))return sceneCalendars.fetchEvents(source);
  if(source.adapter==="treetix-public-json")return treetix.fetchEvents(source);
  if(source.adapter==="mammoth-original-promoter")return mammoth.fetchEvents();
@@ -940,7 +953,7 @@ async function run(opts={}){
     items=opts.load?await opts.load(src):await fetchItems(src);
    }
    if(!Array.isArray(items))throw Error("Source did not return an array");
-   const partial=["showdown","monqui-presents","stumptown-music-hall","the-six"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
+   const partial=["showdown","monqui-presents","stumptown-music-hall","the-six","lonely-god"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
    if(partial){
     errors.push({source:src.id,error:partial});
     sourceRuns.push({id:src.id,status:"failed",partial:true,examined:items.length,errorCode:errorCode(partial)});

@@ -794,6 +794,20 @@
       "type": "promoter",
       "locationPolicy": "event-specific-portland",
       "enabledReason": "2026-12-21 publicly rendered roster contains 112 unique Oregon event cards, 109 Portland links and three Troutdale links; dated detail schema and explicit clocks checked in local replay."
+    },
+    {
+      "id": "lonely-god",
+      "name": "Lonely God",
+      "type": "promoter",
+      "venue": null,
+      "status": "pilot-enabled",
+      "priority": "underground-music",
+      "url": "https://www.lonelygodpdx.com/events/",
+      "baseUrl": "https://www.lonelygodpdx.com",
+      "adapter": "lonely-god-original",
+      "locationPolicy": "event-specific-portland",
+      "reason": "Original promoter calendar and linked public OpenDate ticket details verify Portland location, distinct show and doors times, status and billing. Review-only; no new trust.",
+      "enabledReason": "Public original roster and ticket HTML replay verified December 26; new adapter proposed with fixture checks and partial failure reporting."
     }
   ],
   "editorialPriority": [
