@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-25",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2493,
-  "addedOccurrences": 11,
-  "batchId": "auto-discovery-2026-12-25-169",
+  "totalOccurrences": 2495,
+  "addedOccurrences": 2,
+  "batchId": "auto-discovery-2026-12-25-170",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -404,11 +404,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-24-168",
       "addedOccurrences": 38
+    },
+    {
+      "batchId": "auto-discovery-2026-12-25-169",
+      "addedOccurrences": 11
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 930
+  "musicOccurrences": 932
 };
 window.SHOWS_EVENTS = [
   {
@@ -97739,6 +97743,63 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-twilight-2027-02-12-426fdbb87fa0",
+    "title": "Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Twilight Cafe and Bar",
+    "address": "832 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
+    "source": "Twilight Cafe and Bar",
+    "url": "https://www.twilightcafeandbar.com/event/470417/benefit-for-bayan-peace-mission-w-scratching-tongues-cosmic-threats-hey-there",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470417/benefit-for-bayan-peace-mission-w-scratching-tongues-cosmic-threats-hey-there",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://files.holdmyticket.com/image/upload/q_68,dn_72,f_auto/v6/uploads/flyers2/qpqg7lx12fxfplczpy5r.jpg",
+      "sourceUrl": "https://www.twilightcafeandbar.com/event/470417/benefit-for-bayan-peace-mission-w-scratching-tongues-cosmic-threats-hey-there",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "twilight",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-02-12-1fb5e6b20a60",
     "title": "Flirt Season starring Cuuhraig",
     "subtitle": "Source-discovered venue event · details need review",
@@ -112087,6 +112148,63 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-twilight-2027-03-18-e2d9aee94ff8",
+    "title": "Lesser Demons w/ Ray Ramano, Goodtime Cowboy",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "Lesser Demons w/ Ray Ramano, Goodtime Cowboy",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-18T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "Twilight Cafe and Bar",
+    "address": "832 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
+    "source": "Twilight Cafe and Bar",
+    "url": "https://www.twilightcafeandbar.com/event/470416/-lesser-demons-w-ray-ramano-goodtime-cowboy",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-25",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470416/-lesser-demons-w-ray-ramano-goodtime-cowboy",
+        "kind": "organizer",
+        "checkedAt": "2026-12-25",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://files.holdmyticket.com/image/upload/q_68,dn_72,f_auto/v6/uploads/flyers2/gb5nfx6hzrvn1midlzi0.jpg",
+      "sourceUrl": "https://www.twilightcafeandbar.com/event/470416/-lesser-demons-w-ray-ramano-goodtime-cowboy",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-25",
+    "discovery": {
+      "sourceId": "twilight",
       "method": "primary-source-collection"
     }
   },
