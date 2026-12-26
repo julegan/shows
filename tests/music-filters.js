@@ -57,6 +57,8 @@ context.window.SHOWS_EVENTS.push(
     musicStyles:[],startsAt:"2026-10-18T13:30:00-07:00"},
   {...fixtureBase,id:"fixture-closed-mistagged",title:"Closed Merry Christmas",category:"Music",
     musicStyles:[],startsAt:"2026-10-18T13:35:00-07:00"},
+  {...fixtureBase,id:"fixture-canceled-concert",title:"Canceled Americana concert",category:"Music",eventStatus:"canceled",
+    musicStyles:["Americana"],startsAt:"2026-11-04T18:00:00-08:00"},
   {...fixtureBase,id:"fixture-country-concert",title:"Country concert",category:"Music",
     musicStyles:["Country"],startsAt:"2026-11-04T19:00:00-08:00"},
   {...fixtureBase,id:"fixture-americana-concert",title:"Americana concert",category:"Music",
@@ -142,14 +144,16 @@ assert(!renderedIds().some(id=>/farmers? market/i.test(eById.get(id)?.title||"")
 el("fromDate").change("2026-11-01");
 for(const style of ["Metal","Punk","Hardcore","Country","Americana","Country & Americana"]){
   clickStyle(style);
-  const expected=Array.from(events.filter(e=>e.startsAt.slice(0,10)>="2026-11-01"&&(e.musicStyles||[]).includes(style)),e=>e.id).sort();
+  const expected=Array.from(events.filter(e=>e.startsAt.slice(0,10)>="2026-11-01"&&(e.musicStyles||[]).includes(style)&&context.window.SHOWS_TAGS.eligible(e)),e=>e.id).sort();
   for (let i=60; i<expected.length; i+=60) el("showMore").click();
   assert.deepEqual(renderedIds(),expected,"Chronological feed respects "+style+" filter");
+  assert(!renderedIds().includes("fixture-canceled-concert"),"Explicitly canceled show never appears in filtered timeline");
   views.find(v=>v.dataset.view==="places").click();
   // Highlight/compact previews show at most six one-off events per place;
   // recurring series surface a representative occurrence, never phantom dates.
   const visiblePlaceIds=renderedIds();
-  const matchAll=events.filter(e=>e.startsAt.slice(0,10)>="2026-11-01"&&(e.musicStyles||[]).includes(style));
+  assert(!visiblePlaceIds.includes("fixture-canceled-concert"),"Explicitly canceled show never appears in Places");
+  const matchAll=events.filter(e=>e.startsAt.slice(0,10)>="2026-11-01"&&(e.musicStyles||[]).includes(style)&&context.window.SHOWS_TAGS.eligible(e));
   const allMatchingIds=new Set(matchAll.map(e=>e.id));
   assert(visiblePlaceIds.every(id=>allMatchingIds.has(id)),
     "Places may not leak events outside the selected genre "+style);

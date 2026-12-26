@@ -102,7 +102,7 @@
     const failed=[];
     if(day<start||day>end||day<today||(e.startTimeKind!=="date-only"&&!(finish>now.getTime())))failed.push("outside-remaining-week");
     if(!listingTags.eligible(e))failed.push("not-calendar-eligible");
-    if(featuredExclusions.has(e.id)||e.statusReview||
+    if(featuredExclusions.has(e.id)||listingTags.isCanceled(e)||e.statusReview||
        /(cancel|postpon|reschedul|unconfirmed|withdrawn)/i.test(String(e.status||e.eventStatus||""))||
        /\b(cancelled|canceled|postponed)\b/i.test(e.title||""))failed.push("status-review");
     if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today))failed.push("source-recheck");
@@ -838,6 +838,26 @@
     return {...e,artwork:{url:image,sourceUrl:source,origin:"official-event-page",
       credit:"High Water Mark Lounge via TreeTix",usageApproved:null}};
   }
+  // Exact organizer corroboration: preserve original TreeTix identity and use the
+  // inspected remote organizer flyer (no copy or rights assumption).
+  function reviewedPaintFight(e) {
+    const source = "https://www.eventbrite.com/e/paint-fight-pdx-wrasle-in-the-castle-championship-tickets-1995331512266";
+    const image = "https://www.eventbrite.com/_next/image?q=75&url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197227203%252F1210577153133%252F1%252Foriginal.20261104-020116%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.49%26fp-y%3D0.191%26s%3Dd48c3b3e5ca81b2a063dc373b13ccdad&w=1880";
+    if (e.id !== "auto-high-water-2026-12-27-d706d74caf6a" || e.title !== "Paint Fight! - Wrastle in the Castle" ||
+        e.venue !== "High Water Mark Lounge" || e.url !== "https://www.treetix.com/event/204956/highwatermark" ||
+        e.startsAt !== "2026-12-27T19:00:00-08:00" || e.sourceEventId !== 204956 ||
+        e.sourceCalendar !== "highwatermark" || e.sourceCheckedAt > "2026-12-25" ||
+        e.statusReview || /cancel|postpon|reschedul|withdrawn|unconfirmed/i.test([e.status,e.eventStatus].join(" "))) return e;
+    return {...e,category:"Arts & DIY",subtitle:"Live painting competition · Battle of Champions",
+      tags:[...new Set([...(e.tags||[]).filter(t=>!["Category needs review","Time needs confirmation","Format needs confirmation"].includes(t)),"Live painting","Art competition"])],
+      startTimeKind:"show",doorsAt:"2026-12-27T18:30:00-08:00",endsAt:"2026-12-27T21:30:00-08:00",
+      free:true,price:"Free",age:"21+",description:"Six previous champions compete in three rounds of live painting. Audience members vote for the winner; paintings are auctioned with all proceeds going to the artists.",
+      classificationEvidence:"Organizer's dated Eventbrite listing and matching original flyer confirm an in-person visual art competition.",
+      classificationSourceUrl:source,sourceCheckedAt:"2026-12-25",
+      verificationMethod:"Original organizer ticket listing and inspected event-specific flyer confirm date, room, doors, showtime, end time, free admission and age.",
+      sources:[...(e.sources||[]),{name:"Paint Fight PDX organizer listing",url:source,kind:"organizer",checkedAt:"2026-12-25"}],
+      ...(!e.artwork?{artwork:{url:image,sourceUrl:source,origin:"official-event-page",credit:"Paint Fight PDX via Eventbrite",usageApproved:null}}:{})};
+  }
   // Exact dated organizer rechecks for the weeks of Dec 21 and Dec 28. Do not reset
   // dates on a title match, reuse evidence across performances, or overwrite
   // a newer source observation. Keep original links and identity bindings.
@@ -989,14 +1009,18 @@
       verificationMethod:"Rechecked the venue's official, event-specific VenuePilot ticket listing; date, venue and roster match, doors agree with prior flyer. Show clock remains disputed, so only doors are displayed. Advance ticket inventory explicitly sold out.",
       sources:[...(e.sources||[]),{name:"The Coffin Club — current official event ticket listing",url:coffinNYEUrl,kind:"organizer",checkedAt}]};
   }
-  // Owner-reviewed Christmas Eve conflict: hide only the stale, exact Deer Lodge occurrence.
-  // Retain the raw record and its evidence; do not infer cancellation or suppress the series.
+  // Exact reviewed holiday holds: older recurring entries are absent from the
+  // current official calendar (rechecked Dec 25). Preserve original evidence
+  // and the confirmed replacement; never infer cancellation or hold new dates.
   function stardayChristmasHold(e) {
-    return e.id==="auto-starday-tavern-2026-12-24-b6b74622aeef"&&
-      e.title==="Deer Lodge"&&e.venue==="Starday Tavern"&&
-      e.startsAt==="2026-12-24T17:30:00-08:00"&&
-      e.url==="https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"&&
-      e.sourceCheckedAt==="2026-10-24"&&
+    const held = {
+      "auto-starday-tavern-2026-12-24-b6b74622aeef": {title:"Deer Lodge",startsAt:"2026-12-24T17:30:00-08:00",url:"https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"},
+      "auto-starday-tavern-2026-12-27-0268457e9af4": {title:"El Sobrente & The Remainders",startsAt:"2026-12-27T17:30:00-08:00",url:"https://www.google.com/calendar/event?eid=NWsybnNzaTQya2gzcDEzcjF2MXZzNjIzMWVfMjAyNjEyMjhUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"},
+      "auto-starday-tavern-2026-12-27-7be0fb74805a": {title:"Stankaroke",startsAt:"2026-12-27T21:00:00-08:00",url:"https://www.google.com/calendar/event?eid=N2ZvN2kxZWloN3ZtaW5tZjdkMm80YTF0dWhfMjAyNjEyMjhUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"}
+    }[e.id];
+    return !!held && e.title===held.title && e.venue==="Starday Tavern" &&
+      e.startsAt===held.startsAt && e.url===held.url &&
+      e.sourceCheckedAt==="2026-10-24" &&
       e.statusReview==="Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans.";
   }
   function prepare(records) {
@@ -1007,7 +1031,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);

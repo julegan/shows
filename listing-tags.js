@@ -12213,7 +12213,12 @@
   ];
   const categoryTypes = {Music:"Music", Karaoke:"Karaoke", Markets:"Markets", Workshops:"Classes & workshops",
     Performance:"Performance", "Arts & DIY":"Arts & DIY"};
+  // The reviewed status is authoritative; do not infer cancellation from a title or missing feed.
+  function isCanceled(e) {
+    return [e.status,e.eventStatus].some(value => /^(?:https?:\/\/schema\.org\/)?(?:event)?cancel(?:l)?ed$/i.test(String(value||"").trim()));
+  }
   function eligible(e) {
+    if (isCanceled(e)) return false;
     if (/^(?:closed|closure|venue closed|no events?)\b/i.test(String(e.title || "").trim())) return false;
     if ((e.venue === "Starday Tavern" && /^limited hours$/i.test(e.title.trim())) ||
         (e.venue === "Kenton Club" && /^no show$/i.test(e.title.trim()))) return false;
@@ -12242,7 +12247,7 @@
     return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, diagnoseListeningArtist, listeningIdentityLeads, priorityArtistMatches, priorityArtistLeads};
+  const api = {apply, eligible, isCanceled, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, diagnoseListeningArtist, listeningIdentityLeads, priorityArtistMatches, priorityArtistLeads};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();
