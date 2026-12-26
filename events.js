@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-25",
+  "sourceCheckedAt": "2026-12-26",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2495,
-  "addedOccurrences": 2,
-  "batchId": "auto-discovery-2026-12-25-170",
+  "totalOccurrences": 2496,
+  "addedOccurrences": 1,
+  "batchId": "auto-discovery-2026-12-26-171",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -408,6 +408,10 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-25-169",
       "addedOccurrences": 11
+    },
+    {
+      "batchId": "auto-discovery-2026-12-25-170",
+      "addedOccurrences": 2
     }
   ],
   "newLiveBills": 0,
@@ -68817,6 +68821,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://www.treetix.com/templates/highwatermark/images/events/2026-12-27-204956-Paint-Fight-12.26-Wrastle-in-the-Castle-Flyer-2026.jpg",
+      "sourceUrl": "https://www.treetix.com/event/204956/highwatermark",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
     }
   },
   {
@@ -74964,6 +74975,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-02-59f44a953c51",
+    "title": "ELECTRONOMICON",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_88218-be8d84a287384a79dfefc3735f941fdd62f8b252155621914ba23ff1779cb884.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67",
+      "origin": "official-event-page",
+      "credit": "straylight_IN.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "210986",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-26",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },

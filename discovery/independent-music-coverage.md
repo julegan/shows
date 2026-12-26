@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-25
+# Independent original music source reconciliation — 2026-12-26
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -12,35 +12,35 @@ This audit covers observed first-party dated events at selected independent musi
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 5 |
 
-## 30-day window through 2027-01-24
+## 30-day window through 2027-01-25
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 11 | 11 | 0 | 0 | 10 |
-| Jack London Revue | 22 | 18 | 0 | 4 | 18 |
-| Alberta Street Pub | 47 | 47 | 0 | 0 | 41 |
+| The Off Beat / Friends of Noise | 12 | 12 | 0 | 0 | 10 |
+| Jack London Revue | 21 | 17 | 0 | 4 | 18 |
+| Alberta Street Pub | 48 | 48 | 0 | 0 | 42 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 26 | 24 | 0 | 2 | 15 |
 
-## 60-day window through 2027-02-23
+## 60-day window through 2027-02-24
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 14 | 14 | 0 | 0 | 11 |
-| Jack London Revue | 44 | 38 | 0 | 6 | 37 |
+| Jack London Revue | 44 | 38 | 0 | 6 | 38 |
 | Alberta Street Pub | 55 | 55 | 0 | 0 | 47 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 28 | 26 | 0 | 2 | 15 |
 
-## 90-day window through 2027-03-25
+## 90-day window through 2027-03-26
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 15 | 15 | 0 | 0 | 12 |
-| Jack London Revue | 50 | 43 | 0 | 7 | 41 |
+| The Off Beat / Friends of Noise | 16 | 16 | 0 | 0 | 13 |
+| Jack London Revue | 50 | 43 | 0 | 7 | 42 |
 | Alberta Street Pub | 56 | 56 | 0 | 0 | 48 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 30 | 28 | 0 | 2 | 16 |
+| Mississippi Pizza / Atlantis Lounge | 31 | 29 | 0 | 2 | 17 |
 
 ## Original event exceptions (earliest first)
 
@@ -61,7 +61,6 @@ This audit covers observed first-party dated events at selected independent musi
 
 ## Verified original match samples
 
-- 2026-12-25 · Jack London Revue · Silent Night, Naughty Night - Holiday Burlesque · published · Style not verified
 - 2026-12-26 · The Off Beat / Friends of Noise · 12/26 Charli Cheek, NORIO, gu4fy · published · Style not verified
 - 2026-12-26 · Jack London Revue · HOLIDAY HANGOVER · published · Style not verified
 - 2026-12-26 · Jack London Revue · BURLY-Q REVUE · published · Style not verified
@@ -69,6 +68,7 @@ This audit covers observed first-party dated events at selected independent musi
 - 2026-12-26 · Alberta Street Pub · Ms Vee · published · Style not verified
 - 2026-12-26 · Mississippi Pizza / Atlantis Lounge · Isaac Briare Trio · published · Jazz, Blues, Funk & disco
 - 2026-12-26 · Mississippi Pizza / Atlantis Lounge · Interro · published · Punk, Jazz, Funk & disco
+- 2026-12-27 · The Off Beat / Friends of Noise · 12/27 Jack 10, Pomegranate · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 

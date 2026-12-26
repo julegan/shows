@@ -1,22 +1,22 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-26T02:11:24.234Z; Portland date: 2026-12-25. This workflow does not publish images.
+Generated 2026-12-26T20:15:50.904Z; Portland date: 2026-12-26. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **431**
-- Already have image references: **312**
-- Missing artwork: **119**
+- Upcoming music listings: **428**
+- Already have image references: **310**
+- Missing artwork: **118**
 - Missing listings with supported individual source pages: **30**
-- Missing listings needing another source or individual permalink: **89**
-- Highest priority: **2026-12-25 and 2026-12-26** (all event types, including unknown)
-- Near-term events: **28**; eligible source pages: **9**
-- Near-term eligible source rechecks this run: **9** of **9** (never truncated by the backlog budget)
-- Missing music artwork beyond tomorrow: **3** in coming week, **27** beyond
-- Rotating older-art batch: **0** of **0** (requested 170; backlog budget 200; total requests include all eligible today/tomorrow)
+- Missing listings needing another source or individual permalink: **88**
+- Highest priority: **2026-12-26 and 2026-12-27** (all event types, including unknown)
+- Near-term events: **37**; eligible source pages: **14**
+- Near-term eligible source rechecks this run: **14** of **14** (never truncated by the backlog budget)
+- Missing music artwork beyond tomorrow: **3** in coming week, **26** beyond
+- Rotating older-art batch: **0** of **0** (requested 171; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **39**; artwork proposed: **0**; other responses: **33**
+- Total original event-page requests attempted: **43**; artwork proposed: **1**; other responses: **33**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -24,20 +24,20 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 | Event and venue | Previously checked | Current source-page result | Original URL |
 | --- | --- | --- | --- |
-| CLOSED (No Fun) | 2026-10-21 | FETCH_ERROR | https://www.nofunportland.com/events/closed-2 |
-| GOTHMAS (The Coffin Club) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/gothmas-2026-12-25-the-coffin-portland-89c94d |
-| HOTWAX disco~glam~metal~punk~hiphop (Dante's) | 2026-11-29 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/ |
 | DJ Autism Kitty (High Water Mark Lounge) | 2026-12-21 | HTTP_403 | https://www.treetix.com/event/204966/highwatermark |
 | 12/26 Charli Cheek, NORIO, gu4fy (The Off Beat) | 2026-12-15 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-26-charli-cheek-norio-gu4fy-december-26-2026-805744 |
 | Marcia Bassett & St Celfer + Nowhere Flower + The Tenses (Turn! Turn! Turn!) | 2026-11-29 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257 |
 | CYPRESS JONES with The Westicana Collective (Dante's) | 2026-12-14 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/ |
 | DEADWAVE (The Coffin Club) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/deadwave-2026-12-26-the-coffin-portland-1cf139 |
 | SMASH disco~glam~metal~punk-hiphop (Dante's) | 2026-11-29 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/ |
-| Closed Merry Christmas (Kenton Club) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.kentonclub.com/ |
-| Heather Christie & The Starlettes (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=OW92ZzFmMHJwM3ExbXJjYTJhZmFtdGRjb2NfMjAyNjEyMjZUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
-| STREAMING ONLINE: White Album Xmas 2026 – Christmas Day Broadcast (Alberta Rose Theatre) | 2026-12-08 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/streaming-online-white-album-xmas-2026-christmas-day-broadcast/alberta-rose-theatre/portland-oregon/ |
-| Silent Night, Naughty Night - Holiday Burlesque (Jack London Revue) | 2026-11-18 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/silent-night-naughty-night-holiday-burlesque/ |
-| Country Side Ride (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=MzVmajJxa2w1a2FxamExcHYxNjRjYmN0cDJfMjAyNjEyMjZUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
+| Paint Fight! - Wrastle in the Castle (High Water Mark Lounge) | 2026-11-07 | PROPOSED | https://www.treetix.com/event/204956/highwatermark |
+| Henry Ivie-Gardner • TBA • TBA (No Fun) | 2026-10-18 | HTTP_404 | https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba |
+| 12/27 Jack 10, Pomegranate (The Off Beat) | 2026-12-22 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359 |
+| Baz Moto (Dante's) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/baz-moto-followed-by-sinferbno-cabaret/ |
+| The Grand Style Orchestra (Turn! Turn! Turn!) | 2026-12-17 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/the-grand-style-orchestra-december-27-2026-820278 |
+| Genesis (The Coffin Club) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e |
+| CHURCH OF HIVE : SKULLY : AURORA (Star Theater) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/church-of-hive/ |
+| SINFERNO CABARET (Dante's) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/sinferno-cabaret-17/ |
 | DJ SMOOTH HOPPERATOR (Black Water) | 2026-11-29 | Source URL not eligible for original-page recheck | https://bar.blackwaterpdx.com/ |
 | NO Show (Kenton Club) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.kentonclub.com/ |
 | Josh mckoswky band (Starday Tavern) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=ZnR2OTlkYWhldWV0bGEycDFlcDE3bWw0NnMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw |
@@ -52,14 +52,24 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Ms Vee (Alberta Street Pub) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/26/ms-vee |
 | Get On Up with Takimba & Friends (The Goodfoot) | 2026-12-21 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/ |
 | BURLY-Q REVUE (Jack London Revue) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/ |
+| Mission Theater History & Art Tour (Mission Theater) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour |
+| CONCRETE LEAF // EACH BOTH (Alberta Street Pub) | 2026-11-26 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both |
+| El Sobrente & The Remainders (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=NWsybnNzaTQya2gzcDEzcjF2MXZzNjIzMWVfMjAyNjEyMjhUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
+| ShanRock’s Triviology (The Goodfoot) | 2026-12-21 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/ |
+| zephyr + friends (Mississippi Pizza / Atlantis Lounge) | 2026-12-18 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/zephyr-friends/ |
+| El Sobrante & The Remainders + Los Duendes Malos (Starday Tavern) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=dWkyZ2J0Z3NubjZramxhNGs1Z2Z2Z3M1ajRfMjAyNjEyMjhUMDMwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
+| Casual Eddie (The Showdown) | 2026-11-02 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/casual-eddie-10/ |
+| SUNDAY SESSIONS PRESENTS DJ RENZ (Alberta Street Pub) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf |
+| Stankaroke (Starday Tavern) | 2026-10-24 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=N2ZvN2kxZWloN3ZtaW5tZjdkMm80YTF0dWhfMjAyNjEyMjhUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
 
 ## Event-specific original-page check outcomes
 
-- NO_EVENT_IMAGE: 26
-- SOURCE_TITLE_TOKEN_MATCH: 6
-- FETCH_ERROR: 5
+- NO_EVENT_IMAGE: 28
+- SOURCE_TITLE_TOKEN_MATCH: 9
+- FETCH_ERROR: 3
 - HTTP_403: 1
 - HTTP_404: 1
+- PROPOSED: 1
 
 ## Missing music artwork by venue
 
@@ -68,7 +78,7 @@ A source title match confirms the linked page still mentions this bill; it does 
 | No Fun | 30 | 30 |
 | REALM PDX | 30 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 17 | 0 |
-| Kenton Club | 13 | 0 |
+| Kenton Club | 12 | 0 |
 | Jack London Revue | 7 | 0 |
 | The Goodfoot | 7 | 0 |
 | Black Water | 5 | 0 |
@@ -82,15 +92,15 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 ## Proposed source-linked artwork
 
-No new verified images proposed in this batch. The action completed successfully but created no PR.
+- **Paint Fight! - Wrastle in the Castle** (High Water Mark Lounge): https://www.treetix.com/event/204956/highwatermark — image: https://www.treetix.com/templates/highwatermark/images/events/2026-12-27-204956-Paint-Fight-12.26-Wrastle-in-the-Castle-Flyer-2026.jpg
 
 ## Unsupported or unavailable source pages
 
-- DJ Autism Kitty (High Water Mark Lounge) — HTTP_403 — https://www.treetix.com/event/204966/highwatermark
-- CLOSED (No Fun) — FETCH_ERROR — https://www.nofunportland.com/events/closed-2
 - 12/26 Charli Cheek, NORIO, gu4fy (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-26-charli-cheek-norio-gu4fy-december-26-2026-805744
+- DJ Autism Kitty (High Water Mark Lounge) — HTTP_403 — https://www.treetix.com/event/204966/highwatermark
 - Henry Ivie-Gardner • TBA • TBA (No Fun) — HTTP_404 — https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
-- Alexa Lee • Fleur Du Mal • Etta Dean (No Fun) — FETCH_ERROR — https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean
+- 12/27 Jack 10, Pomegranate (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359
+- Alexa Lee • Fleur Du Mal • Etta Dean (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean
 - A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/a-very-nirvana-new-year
 - Tito Padrino • 61TO16 • First-Class Martians (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians
 - Brazen Bull • The Fine Print • Pothole Hotline (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline
@@ -106,13 +116,13 @@ No new verified images proposed in this batch. The action completed successfully
 - Lake Inferior • TBA • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/lake-inferior-tba-tba
 - Electric Disco Night: Kidd Nostalgia • Shaneco • DJ Joshy D (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/electric-disco-night-kidd-nostalgia-shaneco-dj-joshy-d
 - Hyper Minds • TBA • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/hyper-minds-tba-tba
-- Space Vampires • Girl Drink Drunks • The Shitfits (No Fun) — FETCH_ERROR — https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits
+- Space Vampires • Girl Drink Drunks • The Shitfits (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits
 - Early Worms • TBA • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/early-worms-tba-tba
-- Plastic Shadow • GUY Patterson (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/plastic-shadow-guy-patterson
+- Plastic Shadow • GUY Patterson (No Fun) — FETCH_ERROR — https://www.nofunportland.com/events/plastic-shadow-guy-patterson
 - MIDNIGHTCHOIR • LICORICE CHAMBER • GRAVEYARD GOSSIP (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/midnightchoir-licorice-chamber-graveyard-gossip
 - Ding Mao • Mad Gods • Bayou Brewing Co. (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/ding-maos-bayou-brewing-co-mad-god
 - Rich Halley 4 • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/rich-halley-4-tba
-- Strangle the Priest • TBA • TBA (No Fun) — FETCH_ERROR — https://www.nofunportland.com/events/strangle-the-priest-tba-tba
+- Strangle the Priest • TBA • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/strangle-the-priest-tba-tba
 - EQUALIZER (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/equalizer
 - Thief Motif • TBA • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/thief-motif-tba-tba
 - When We Met • TBA • TBA (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/when-we-met-tba-tba
