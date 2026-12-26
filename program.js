@@ -1009,14 +1009,18 @@
       verificationMethod:"Rechecked the venue's official, event-specific VenuePilot ticket listing; date, venue and roster match, doors agree with prior flyer. Show clock remains disputed, so only doors are displayed. Advance ticket inventory explicitly sold out.",
       sources:[...(e.sources||[]),{name:"The Coffin Club — current official event ticket listing",url:coffinNYEUrl,kind:"organizer",checkedAt}]};
   }
-  // Owner-reviewed Christmas Eve conflict: hide only the stale, exact Deer Lodge occurrence.
-  // Retain the raw record and its evidence; do not infer cancellation or suppress the series.
+  // Exact reviewed holiday holds: older recurring entries are absent from the
+  // current official calendar (rechecked Dec 25). Preserve original evidence
+  // and the confirmed replacement; never infer cancellation or hold new dates.
   function stardayChristmasHold(e) {
-    return e.id==="auto-starday-tavern-2026-12-24-b6b74622aeef"&&
-      e.title==="Deer Lodge"&&e.venue==="Starday Tavern"&&
-      e.startsAt==="2026-12-24T17:30:00-08:00"&&
-      e.url==="https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"&&
-      e.sourceCheckedAt==="2026-10-24"&&
+    const held = {
+      "auto-starday-tavern-2026-12-24-b6b74622aeef": {title:"Deer Lodge",startsAt:"2026-12-24T17:30:00-08:00",url:"https://www.google.com/calendar/event?eid=NG8wMG9vODU5ZTdyZzg2YWJyamZkZHFtbWJfMjAyNjEyMjVUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"},
+      "auto-starday-tavern-2026-12-27-0268457e9af4": {title:"El Sobrente & The Remainders",startsAt:"2026-12-27T17:30:00-08:00",url:"https://www.google.com/calendar/event?eid=NWsybnNzaTQya2gzcDEzcjF2MXZzNjIzMWVfMjAyNjEyMjhUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"},
+      "auto-starday-tavern-2026-12-27-7be0fb74805a": {title:"Stankaroke",startsAt:"2026-12-27T21:00:00-08:00",url:"https://www.google.com/calendar/event?eid=N2ZvN2kxZWloN3ZtaW5tZjdkMm80YTF0dWhfMjAyNjEyMjhUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn"}
+    }[e.id];
+    return !!held && e.title===held.title && e.venue==="Starday Tavern" &&
+      e.startsAt===held.startsAt && e.url===held.url &&
+      e.sourceCheckedAt==="2026-10-24" &&
       e.statusReview==="Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans.";
   }
   function prepare(records) {
