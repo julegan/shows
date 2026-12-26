@@ -1,4 +1,4 @@
-# SHOWS automated discovery review — 2026-12-25
+# SHOWS automated discovery review — 2026-12-26
 
 Proposed entries **must be approved before publishing**. Source-listed times are NOT verified as show times.
 
@@ -9,21 +9,21 @@ A hold connected to an approved listing needs detail/status review; a possible c
 
 | Window | Approved events | New candidates | Holds tied to approved events | Possible components of existing bills | Holds needing identity/date review | Approved source rechecks unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| P0 (2026-12-25 – 2026-12-26) | 28 | 0 | 0 | 0 | 1 | 7 |
-| P1 (2026-12-27 – 2026-12-31) | 85 | 0 | 2 | 0 | 1 | 11 |
-| P2 (2027-01-01 – 2027-01-12) | 146 | 0 | 0 | 0 | 7 | 14 |
-| remaining (2027-01-13 – horizon) | 918 | 2 | 42 | 0 | 45 | 80 |
+| P0 (2026-12-26 – 2026-12-27) | 37 | 0 | 0 | 0 | 1 | 8 |
+| P1 (2026-12-28 – 2027-01-01) | 80 | 0 | 2 | 0 | 2 | 10 |
+| P2 (2027-01-02 – 2027-01-13) | 141 | 1 | 0 | 0 | 6 | 22 |
+| remaining (2027-01-14 – horizon) | 913 | 0 | 42 | 0 | 44 | 130 |
 
-**27 holds lack a usable review date** (inspect separately; don't assume they are far away). 40 holds relate to an earlier date. 2 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
+**24 holds lack a usable review date** (inspect separately; don't assume they are far away). 40 holds relate to an earlier date. 4 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
 
 ### Known listing details (not missing events)
 
 | Window | Date only / time TBA | Doors or listed time, not confirmed showtime | Type unclassified | Music with no style evidence |
 | --- | ---: | ---: | ---: | ---: |
-| P0 | 3 | 20 | 7 | 8 |
-| P1 | 4 | 65 | 23 | 20 |
-| P2 | 8 | 115 | 53 | 27 |
-| remaining | 56 | 664 | 585 | 181 |
+| P0 | 2 | 28 | 9 | 13 |
+| P1 | 5 | 61 | 21 | 18 |
+| P2 | 7 | 112 | 52 | 24 |
+| remaining | 56 | 660 | 582 | 182 |
 
 These detail categories can overlap. Unknown optional fields such as price, end time or artwork do not themselves indicate a missing event. No coverage percentage is inferred from this run.
 
@@ -36,13 +36,13 @@ Review original links and resolve urgent records first. These examples are cappe
 **Source holds to investigate (1)**
 - 2026-12-26 · Club Fashion — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review.
 
-**Previously approved listings needing source recheck (7)**
-- 2026-12-25 · Kenton Club · Closed Merry Christmas — Source returned listings but this occurrence was not matched https://www.kentonclub.com/
-- 2026-12-25 · No Fun · CLOSED — Venue closure, not an event https://www.nofunportland.com/events/closed-2
-- 2026-12-25 · Starday Tavern · Country Side Ride — Source returned listings but this occurrence was not matched https://www.google.com/calendar/event?eid=MzVmajJxa2w1a2FxamExcHYxNjRjYmN0cDJfMjAyNjEyMjZUMDUwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- 2026-12-25 · Starday Tavern · Heather Christie & The Starlettes — Source returned listings but this occurrence was not matched https://www.google.com/calendar/event?eid=OW92ZzFmMHJwM3ExbXJjYTJhZmFtdGRjb2NfMjAyNjEyMjZUMDIwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
+**Previously approved listings needing source recheck (8)**
 - 2026-12-26 · Kenton Club · NO Show — Source returned listings but this occurrence was not matched https://www.kentonclub.com/
-- 2 more in the full report.
+- 2026-12-26 · The Showdown · The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy — Same-labeled clock differs from published occurrence https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/
+- 2026-12-26 · The Goodfoot · Get On Up with Takimba & Friends — No active source observation for this occurrence https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/
+- 2026-12-27 · Mission Theater · Mission Theater History & Art Tour — Source returned failed; event status unknown https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour
+- 2026-12-27 · No Fun · Henry Ivie-Gardner • TBA • TBA — Source returned listings but this occurrence was not matched https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
+- 3 more in the full report.
 
 ## Source health (this run)
 
@@ -53,35 +53,35 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Black Water | Checked | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | High Water Mark | Checked | 62 | 0 | 0 | 0 | 0 | 0 | 62 |
 | Soundcontrol PDX | Checked | 6 | 0 | 0 | 0 | 0 | 3 | 3 |
-| Twilight Cafe and Bar | Checked | 28 | 2 | 2 | 0 | 2 | 0 | 26 |
-| The Coffin Club | Checked | 22 | 0 | 0 | 0 | 0 | 6 | 16 |
+| Twilight Cafe and Bar | Checked | 28 | 0 | 0 | 0 | 0 | 0 | 28 |
+| The Coffin Club | Checked | 22 | 1 | 0 | 1 | 1 | 7 | 14 |
 | Star Theater | Checked | 47 | 0 | 0 | 0 | 0 | 1 | 46 |
-| Dante's | Checked | 38 | 0 | 0 | 0 | 0 | 0 | 38 |
+| Dante's | Checked | 37 | 0 | 0 | 0 | 0 | 0 | 37 |
 | Roseland Theater | Checked | 37 | 0 | 0 | 0 | 0 | 2 | 35 |
 | Wonder Ballroom | Checked | 28 | 0 | 0 | 0 | 0 | 1 | 27 |
 | Hawthorne Theatre | Checked | 39 | 0 | 0 | 0 | 0 | 1 | 38 |
 | Crystal Ballroom | Checked | 50 | 0 | 0 | 0 | 0 | 3 | 47 |
 | Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 3 | 27 |
 | Turn! Turn! Turn! | Checked | 17 | 0 | 0 | 0 | 0 | 0 | 17 |
-| Kenton Club | Checked | 13 | 0 | 0 | 0 | 0 | 1 | 12 |
+| Kenton Club | Checked | 12 | 0 | 0 | 0 | 0 | 1 | 11 |
 | Mississippi Studios / Polaris Hall | Checked | 124 | 0 | 0 | 0 | 0 | 6 | 118 |
 | Holocene | Checked | 57 | 0 | 0 | 0 | 0 | 10 | 47 |
 | Starday Tavern | Checked | 1595 | 0 | 0 | 0 | 0 | 40 | 1555 |
-| No Fun | Checked | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
+| No Fun | Checked | 33 | 0 | 0 | 0 | 0 | 0 | 33 |
 | The Off Beat / Friends of Noise | Checked | 16 | 0 | 0 | 0 | 0 | 0 | 16 |
 | Aladdin Theater | Checked | 78 | 0 | 0 | 0 | 0 | 5 | 73 |
-| Mission Theater | Checked | 56 | 0 | 0 | 0 | 0 | 3 | 53 |
+| Mission Theater | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Nova PDX | Checked | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
-| Lola's Room | Checked | 13 | 0 | 0 | 0 | 0 | 1 | 12 |
+| Lola's Room | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | The Showdown | Checked | 49 | 0 | 0 | 0 | 0 | 1 | 48 |
 | 45 East | Checked | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
 | Doug Fir Lounge | Checked | 38 | 0 | 0 | 0 | 0 | 2 | 36 |
 | The Six (Midnight PDX Bar) | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Mammoth Northwest | Checked | 70 | 0 | 0 | 0 | 0 | 6 | 64 |
-| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 1 | 7 |
+| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
 | Alberta Street Pub | Checked | 57 | 0 | 0 | 0 | 0 | 0 | 57 |
-| Alberta Rose Theatre | Checked | 60 | 0 | 0 | 0 | 0 | 10 | 50 |
+| Alberta Rose Theatre | Checked | 59 | 0 | 0 | 0 | 0 | 10 | 49 |
 | A Beat Happening | EMPTY | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | Checked | 36 | 0 | 0 | 0 | 0 | 7 | 29 |
 | REALM PDX | Checked | 30 | 0 | 0 | 0 | 0 | 0 | 30 |
@@ -92,9 +92,10 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 
 ### Classification review
 
-New candidate categories: **Music** 2.
-**0 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Unclassified** 1.
+**1 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
+- The Coffin Club: ELECTRONOMICON — https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67
 
 ### Connections requiring work
 
@@ -115,6 +116,8 @@ New candidate categories: **Music** 2.
 
 ### Failed source checks
 
+- mission-theater: The operation was aborted due to timeout
+- lolas-room: The operation was aborted due to timeout
 - stumptown-music-hall: Original page HTTP 403
 
 
@@ -201,16 +204,15 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 2
+## New candidates: 1
 
-- twilight: 2 proposals
+- coffin-club: 1 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2027-02-12 | Benefit for BAYAN Peace Mission w/ Scratching Tongues, Cosmic Threats, Hey There | Twilight Cafe and Bar | 20:00 (doors/show unverified) | https://www.twilightcafeandbar.com/event/470417/benefit-for-bayan-peace-mission-w-scratching-tongues-cosmic-threats-hey-there |
-| 2027-03-18 | Lesser Demons w/ Ray Ramano, Goodtime Cowboy | Twilight Cafe and Bar | 20:00 (doors/show unverified) | https://www.twilightcafeandbar.com/event/470416/-lesser-demons-w-ray-ramano-goodtime-cowboy |
+| 2027-01-02 | ELECTRONOMICON | The Coffin Club | 22:00 (doors/show unverified) | https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67 |
 
-## Held for review: 165
+## Held for review: 161
 
 - [starday-tavern] (2023-12-31) 22RE + Martian Church + Labrat + Bottom Blade + Odor Eater — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MXUzY3E1NmZqYWdrMmE0cGdsZWRianZncTAgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
 - [starday-tavern] (2024-02-10) Volume Bomb — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2RoNmFlMWk2MHBqOGI5aWNjcWphYjlrNzBwNmNiYjE2NG9qZWI5bjZwZ2pncDFtY2NzbWFwaGo2byBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
@@ -262,13 +264,13 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [alberta-rose-theatre] (2027-01-09) Fernando Viciconte – The Lucky House Album Release with special guest Luther Russell — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/fernando-viciconte-the-lucky-house-album-release-with-special-guest-luther-russell/alberta-rose-theatre/portland-oregon/
 - [jack-london-revue] (2027-01-09) BURLY-Q REVUE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/burly-q-revue-2/
 - [mississippi-polaris] (2027-01-09) SOLD OUT: Lil' Lilith Fair — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.etix.com/ticket/p/69296420/sold-outlillilith-fair-portland-mississippi-studios
-- [mission-theater] (2027-01-12) OMSI Science Pub: Volcanos, Earthquakes, and Catastrophic Floods: The Geology of the Portland Under Our Feet OMSI Science Pub — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.mcmenamins.com/events/280310-omsi-science-pub-volcanos-earthquakes-and-catastrophic-floods-the-geology-of-the-portland-under-our-feet
 - [showdown] (2027-01-13) Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts and J. Killen — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-j-killen/
 - [atlantis-lounge] (2027-01-15) FREE! The Portland Old Time Music Gathering — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://mississippipizza.com/event/free-the-portland-old-time-music-gathering-2/
 - [soundcontrol-pdx] (2027-01-15) Mustard Plug, The Planet Smashers, The Venomous Pinks — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.treetix.com/event/204952/soundcontrol
 - [atlantis-lounge] (2027-01-16) The Mitch Whitaker Band — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://mississippipizza.com/event/the-mitch-whitaker-band/
 - [jack-london-revue] (2027-01-16) BURLY-Q REVUE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/burly-q-revue-8/
 - [mammoth-nw] (2027-01-16) Elvin Bishop & His Raisin’ Hell Revue — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://mammothnw.com/event/elvin-bishop-his-raisin-hell-revue/roseland-theater/portland-oregon/
+- [coffin-club] (2027-01-20) Collision — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/collision-2027-01-20-the-coffin-portland-99ea36 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review. darkwave, EDM, industrial, hard beat dance. All genres and decades!
 - [coffin-club] (2027-01-23) SILENCE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/silence-2027-01-23-the-coffin-portland-bcc1ce — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review. SILENCE : DJ Tobias spinning all vinyl all night! Goth Ebm synth pop and post punk Once you are in the Coffin you’ll dance FOREVER …
 - [holocene] (2027-01-23) Dungeons & Drag Queens featuring Heidi N Closet — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.holocene.org/events/2027-01-23-dungeons-drag-queens-featuring-heidi-n-closet-early-show
 - [soundcontrol-pdx] (2027-01-23) Western Standard Time, The Cascadians, Weekend Kids, Impact Sound! — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.treetix.com/event/204960/soundcontrol
@@ -306,7 +308,6 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [monqui-presents] (2027-02-28) Stephen Malkmus — Original Monqui address conflicts with the registered Portland room: 830 E Burnside, Portland, Oregon [Related approved listing: Stephen Malkmus, 2027-02-28; review details] https://monqui.com/event/stephen-malkmus-2/doug-fir-lounge/portland-oregon/
 - [monqui-presents] (2027-03-01) Stephen Malkmus — Original Monqui address conflicts with the registered Portland room: 830 E Burnside, Portland, Oregon [Related approved listing: Stephen Malkmus, 2027-03-01; review details] https://monqui.com/event/stephen-malkmus-3/doug-fir-lounge/portland-oregon/
 - [holocene] (2027-03-06) Sam Gendel + Sam Wilkes — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.holocene.org/events/2027-03-06-sam-gendel-sam-wilkes
-- [mission-theater] (2027-03-08) Biamp Portland Jazz Festival Presented by PDX Jazz Stumptown Sirens Jazz Orchestra — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.mcmenamins.com/events/279176-biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra
 - [mississippi-polaris] (2027-03-09) SOLD OUT: Danielle Ponder - Everything Has Changed: The Tour — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.etix.com/ticket/p/52316729/sold-outdanielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios
 - [alberta-rose-theatre] (2027-03-10) Biamp Portland Jazz Festival: Particle Kid / Daniel Lanois with Cowboy Jazz — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/biamp-portland-jazz-festival-particle-kid-daniel-lanois-with-cowboy-jazz/alberta-rose-theatre/portland-oregon/
 - [alberta-rose-theatre] (2027-03-11) Biamp Portland Jazz Festival: Gretchen Parlato with M.A.I.N.S. — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/biamp-portland-jazz-festival-gretchen-parlato-with-m-a-i-n-s/alberta-rose-theatre/portland-oregon/
@@ -367,19 +368,18 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [doug-fir] (date unknown) Stephen Malkmus 3-SHOW PACKAGE — Ticket package/add-on, not another performance [No unique approved match established; check identity] https://dougfirlounge.com/event/stephen-malkmus-3-show-package/doug-fir/portland-oregon/
 - [holocene] (date unknown) MOVED TO WONDER BALLROOM: sophia stel: the greatest tour of all time — Source marks changed schedule or cancellation [No unique approved match established; check identity] https://www.holocene.org/events/2027-03-18-moved-to-wonder-ballroom-sophia-stel-the-greatest-tour-of-all-time
 - [kenton-club] (date unknown) New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Standalone undated holiday bill; verify dated organizer evidence before intake [No unique approved match established; check identity] https://www.kentonclub.com/
-- [lolas-room] (date unknown) 2000s New Year's Eve Y2K Ball 2010s in Lola's Room — Shared Crystal Ballroom and Lola's Room event needs room-specific review [No unique approved match established; check identity] https://www.mcmenamins.com/events/278503-2000s-new-years-eve-y2k-ball
 - [mammoth-nw] (date unknown) Jack Kays – Jack Kays And His Band — Full-year event date and weekday disagree [No unique approved match established; check identity] https://mammothnw.com/event/jack-kays-jack-kays-and-his-band/wonder-ballroom/portland-oregon/
-- [mission-theater] (date unknown) Forests Forest Pub — Original Mission search billing and card disagree [No unique approved match established; check identity] https://www.mcmenamins.com/events/280397-forests-3-lichen
 - [mississippi-polaris] (date unknown) Charlotte Adigéry & Bolis Pupul - Mainland Madinina — Source venue ID and original ticket room disagree [No unique approved match established; check identity] 
 - [mississippi-polaris] (date unknown) MOVED TO REVOLUTION HALL: Ruby Waters - Suppre$$ions North America Tour — Original listing indicates change or cancellation [No unique approved match established; check identity] 
 - [revolution-hall] (date unknown) Frankie Quiñones - Good Vibes Only Tour — Missing original Etix ticket URL, exact room or title [No unique approved match established; check identity] 
 - [roseland] (date unknown) Power Trip — No explicit year + dated performance time in venue detail [No unique approved match established; check identity] https://roselandpdx.com/event/power-trip-2/roseland-theater/portland-oregon/
 - [roseland] (date unknown) Smith & Myers – Early Entry Package ADD-ON (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event [No unique approved match established; check identity] https://roselandpdx.com/event/smith-myers-early-entry-package-add-on-entry-ticket-not-included/roseland-theater/portland-oregon/
-- [the-1905] (date unknown) CLOSED FOR THE HOLIDAYS — Original ticket performance lacks a linked event-specific page [No unique approved match established; check identity] https://the1905.turntabletickets.com/shows/13792/2026-12-25
 - [wonder-ballroom] (date unknown) *Rescheduled & Moved to Hawthorne Theatre* SiM – HOOMAN WORLD TOUR — Moved, postponed or canceled show; not at Wonder Ballroom [No unique approved match established; check identity] https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/
 
-## Source errors: 1
+## Source errors: 3
 
+- mission-theater: The operation was aborted due to timeout
+- lolas-room: The operation was aborted due to timeout
 - stumptown-music-hall: Original page HTTP 403
 
 ## Required editorial checks
