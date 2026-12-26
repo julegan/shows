@@ -838,6 +838,26 @@
     return {...e,artwork:{url:image,sourceUrl:source,origin:"official-event-page",
       credit:"High Water Mark Lounge via TreeTix",usageApproved:null}};
   }
+  // Exact organizer corroboration: preserve original TreeTix identity and use the
+  // inspected remote organizer flyer (no copy or rights assumption).
+  function reviewedPaintFight(e) {
+    const source = "https://www.eventbrite.com/e/paint-fight-pdx-wrasle-in-the-castle-championship-tickets-1995331512266";
+    const image = "https://www.eventbrite.com/_next/image?q=75&url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197227203%252F1210577153133%252F1%252Foriginal.20261104-020116%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.49%26fp-y%3D0.191%26s%3Dd48c3b3e5ca81b2a063dc373b13ccdad&w=1880";
+    if (e.id !== "auto-high-water-2026-12-27-d706d74caf6a" || e.title !== "Paint Fight! - Wrastle in the Castle" ||
+        e.venue !== "High Water Mark Lounge" || e.url !== "https://www.treetix.com/event/204956/highwatermark" ||
+        e.startsAt !== "2026-12-27T19:00:00-08:00" || e.sourceEventId !== 204956 ||
+        e.sourceCalendar !== "highwatermark" || e.sourceCheckedAt > "2026-12-25" ||
+        e.statusReview || /cancel|postpon|reschedul|withdrawn|unconfirmed/i.test([e.status,e.eventStatus].join(" "))) return e;
+    return {...e,category:"Arts & DIY",subtitle:"Live painting competition · Battle of Champions",
+      tags:[...new Set([...(e.tags||[]).filter(t=>!["Category needs review","Time needs confirmation","Format needs confirmation"].includes(t)),"Live painting","Art competition"])],
+      startTimeKind:"show",doorsAt:"2026-12-27T18:30:00-08:00",endsAt:"2026-12-27T21:30:00-08:00",
+      free:true,price:"Free",age:"21+",description:"Six previous champions compete in three rounds of live painting. Audience members vote for the winner; paintings are auctioned with all proceeds going to the artists.",
+      classificationEvidence:"Organizer's dated Eventbrite listing and matching original flyer confirm an in-person visual art competition.",
+      classificationSourceUrl:source,sourceCheckedAt:"2026-12-25",
+      verificationMethod:"Original organizer ticket listing and inspected event-specific flyer confirm date, room, doors, showtime, end time, free admission and age.",
+      sources:[...(e.sources||[]),{name:"Paint Fight PDX organizer listing",url:source,kind:"organizer",checkedAt:"2026-12-25"}],
+      ...(!e.artwork?{artwork:{url:image,sourceUrl:source,origin:"official-event-page",credit:"Paint Fight PDX via Eventbrite",usageApproved:null}}:{})};
+  }
   // Exact dated organizer rechecks for the weeks of Dec 21 and Dec 28. Do not reset
   // dates on a title match, reuse evidence across performances, or overwrite
   // a newer source observation. Keep original links and identity bindings.
@@ -1002,12 +1022,12 @@
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
-    const prepared = records.filter(e => !stardayChristmasHold(e) && (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
+    const prepared = records.filter(e => !listingTags.isCanceled(e) && !stardayChristmasHold(e) && (e.id !== formerFrost || !hasDestination) && (!sagalOriginal(e) || !sagalNew)).map(e => {
       if (!notes[e.id]) return e;
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);
