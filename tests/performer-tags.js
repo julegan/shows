@@ -35,7 +35,8 @@ assert.equal(currentParty.startsAt,nightBefore.startsAt);
 assert.equal(currentParty.url,nightBefore.url);
 assert.equal(currentParty.sourceCheckedAt,nightBefore.sourceCheckedAt);
 // A future source-backed cancellation is not overridden by the correction.
-const [cancelledParty] = program.prepare([{...nightBefore,eventStatus:"cancelled",statusReview:"Organizer confirms cancellation"}]);
+const cancelledParty = {...nightBefore,eventStatus:"cancelled",statusReview:"Organizer confirms cancellation"};
+assert.deepEqual(program.prepare([cancelledParty]),[],"A confirmed cancellation remains excluded rather than revived by a correction");
 assert.equal(cancelledParty.eventStatus,"cancelled");
 assert.equal(cancelledParty.statusReview,"Organizer confirms cancellation");
 const event = {id:"test",title:"Headliner, Support",startsAt:"2026-12-12T19:00:00-08:00",category:"Unclassified",
