@@ -144,7 +144,7 @@ function priorityAudit(args){
  });
 }
 function analyze(args){
- const baseline=analyzeWindow(args);
+ const baseline=analyzeWindow({...args,allVenues:true});
  return {...baseline,priorities:priorityAudit(args)};
 }
 function priorityLines(a){
@@ -189,7 +189,7 @@ function nextCoverageActions(a){
 function coverageActionLines(a){
  const task=nextCoverageActions(a);
  const out=["## Automated next coverage actions","",
-  "Generated daily from the *approved inventory* and source checks. This is a research and adapter-development worklist, **not proof that a venue has no shows or that every unmatched source record is missing**. Preferred and scene groups both receive active research; prioritize evidenced music and unmet source gaps. Unknown original inventories never count as zero events.",""];
+  "Generated daily from the *approved inventory* and source checks. This is a research and adapter-development worklist, **not proof that a venue has no shows or that every unmatched source record is missing**. All venue groups are accounted for; prioritize evidenced music and unmet source gaps. Unknown original inventories never count as zero events.",""];
  const sections=[
   ["recover","Recover failed or empty sources"],
   ["connect","Build or verify missing original source integrations"],
@@ -213,8 +213,8 @@ function report(a){
   "| Next days | Through | All approved | Music | Type unconfirmed | Music without style evidence |",
   "| ---: | --- | ---: | ---: | ---: | ---: |"];
  for(const p of a.periods)lines.push("| "+p.days+" | "+p.end+" | "+p.total+" | "+p.music+" | "+p.unclassified+" | "+p.musicWithoutStyles+" |");
- lines.push("","## Preferred and scene venues — rolling 56 days","",
-  "Both groups receive active coverage; programming evidence and unresolved source gaps guide effort. **Approved** counts all categories, not just music. **Parsed** means valid future records returned by the enabled source in this run, not every booking. **Review** = not conservatively matched to approved SHOWS; includes pending proposals and possible same-night conflicts, **not confirmed missing shows**. A non-enabled source has an unknown source inventory, not zero real events.","",
+ lines.push("","## All registered venues — rolling 56 days","",
+  "All venue groups remain in coverage; programming evidence and unresolved source gaps guide effort. **Approved** counts all categories, not just music. **Parsed** means valid future records returned by the enabled source in this run, not every booking. **Review** = not conservatively matched to approved SHOWS; includes pending proposals and possible same-night conflicts, **not confirmed missing shows**. A non-enabled source has an unknown source inventory, not zero real events.","",
   "| Group | Venue | Import / this run | Approved | Music | Unclassified | Missing music styles | Parsed source | Matched | Proposed | Review |",
   "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |");
  for(const r of a.rows){
@@ -231,7 +231,7 @@ function report(a){
   for(const e of r.unresolvedExamples)lines.push("- "+e.date+" — ["+safe(e.title)+"]("+e.url+") — "+e.status);
  }
  lines.push("","## Source uncertainty and gaps","",
-  "Connected parsers can miss listings, dates, and some rooms. Investigate these gaps instead of using event-count growth as a proxy for completeness.","");
+  "Connected parsers can miss listings, dates, and some rooms. Investigate these gaps and reconcile missing live music occurrences against original rosters.","");
  for(const r of a.rows.filter(r=>r.source!=="checked"||r.datedHolds||r.undatedHolds)){
   lines.push("- **"+safe(r.name)+"**: "+r.source+
     (r.datedHolds?"; "+r.datedHolds+" held records with a date in this window":"")+

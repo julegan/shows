@@ -10,8 +10,8 @@ const secondary=mk("secondary at 5pm","Starday Tavern","Music",[],"2026-12-26","
 const jazz=mk("independent jazz","Unregistered jazz room","Music",["Jazz"]);
 const diy=mk("new music lead","High Limit Room","Unclassified");
 const culture=mk("selective art","Other venue","Arts & DIY");
-assert.deepEqual([core,secondary,jazz,diy,culture].map(e.focus),["core-music","secondary","music","music-lead","selective-culture-or-unresolved"]);
-assert.deepEqual([secondary,culture,jazz,diy,core].sort(e.compare).map(x=>x.id),[core.id,jazz.id,diy.id,culture.id,secondary.id]);
+assert.deepEqual([core,secondary,jazz,diy,culture].map(e.focus),["core-music","music","music","music-lead","selective-culture-or-unresolved"]);
+assert.deepEqual([secondary,culture,jazz,diy,core].sort(e.compare).map(x=>x.id),[core.id,secondary.id,jazz.id,diy.id,culture.id]);
 const yesterday=mk("previous day secondary","Starday Tavern","Music",[],"2026-12-25");
 assert.equal([core,yesterday].sort(e.compare)[0].id,yesterday.id,"Date remains primary");
 assert.equal(e.group("Coffin Club"),"preferred");
@@ -30,7 +30,7 @@ assert(workflow.includes("discovery/tag-coverage-queue.json")&&workflow.includes
 const fixture=[{...secondary,url:"https://example.org/a",eventFormat:"live"},{...diy,url:"https://example.org/b",eventFormat:"unverified"},{...mk("other-music","New Room","Music"),url:"https://example.org/c",eventFormat:"live"}];
 const q=queueReport(fixture,"2026-12-26");
 assert.equal(q.queue.length,3);
-assert.deepEqual(q.queue.map(r=>r.id),["other-music","new music lead","secondary at 5pm"]);
+assert.deepEqual(q.queue.map(r=>r.id),["secondary at 5pm","other-music","new music lead"]);
 assert.equal(Object.values(q.priorities[0].focusCounts).reduce((a,b)=>a+b,0),3);
 console.log("PASS — music-first date work order, all gaps retained, no venue-derived genre, registry standalone music watches and denied-source safety.");
 const jigsaw=registry.seeds.find(s=>s.id==="registry-source-my-vinyl-underground");
@@ -38,3 +38,8 @@ const hint=scout.rosterHint(jigsaw,"<h2>UPCOMING SHOWS</h2><p>January 15: Baby G
 assert.equal(hint,"January 15: Baby Grendel / TBA January 16: Beepsters / TBA");
 assert.equal(scout.rosterHint(jigsaw,"<h2>UPCOMING SHOWS</h2>Unbounded text with no archive marker"),null);
 assert.equal(scout.rosterHint({id:"unknown"},"UPCOMING SHOWS 2027-01-15 Past shows"),null);
+
+const taggedJazz={...jazz,url:"https://example.org/jazz",eventFormat:"live"};
+const allGenres=queueReport([...fixture,taggedJazz],"2026-12-26");
+assert(allGenres.artistEvidenceQueue.some(r=>r.id===taggedJazz.id),"Already tagged non-core music is retained for artist evidence review");
+assert.equal(e.focus(mk("uncertain","Starday Tavern","Unclassified")),"music-lead");

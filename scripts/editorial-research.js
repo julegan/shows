@@ -11,9 +11,9 @@ function coreStyle(e){return (e.musicStyles||[]).some(x=>CORE_STYLES.has(x));}
 function music(e){return e.category==="Music"||(e.musicStyles||[]).length>0||(e.eventTypes||[]).some(t=>musicTypes.has(t));}
 function focus(e){
  if(coreStyle(e))return "core-music"; // evidence outranks a secondary room
- if(group(e.venue)==="secondary")return "secondary";
- if(music(e))return "music";
- if(e.category==="Unclassified"&&["preferred","scene"].includes(group(e.venue)))return "music-lead";
+ if(music(e))return "music"; // confirmed music has equal coverage eligibility at every venue
+ if(group(e.venue)==="secondary"&&e.category!=="Unclassified")return "secondary";
+ if(e.category==="Unclassified")return "music-lead"; // unresolved type is a lead, not an exclusion
  return "selective-culture-or-unresolved";
 }
 const order=["core-music","music","music-lead","selective-culture-or-unresolved","secondary"];

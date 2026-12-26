@@ -11,7 +11,7 @@ const SOURCE="https://19hz.info/eventlisting_ORE.php";
 const REPORT=path.join(__dirname,"../discovery/oregon-electronic-leads-review.md");
 const VENUES=require("../discovery/venues.json");
 const LIMIT=600000,MAX_ROWS=350;
-const ACTIVE=VENUES.venues.filter(v=>VENUES.editorialActiveVenueIds.includes(v.id));
+const REGISTERED=VENUES.venues;
 const TOKENS=/\b(?:goth|darkwave|industrial|ebm|post.punk|coldwave|noise|experimental|jungle|drum\s*(?:and|&|n)\s*bass|hard\s*techno|synthpop|electroclash|breaks?|techno|ambient|hardcore|queer)\b/i;
 function plain(s){return String(s||"").replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi," ").replace(/<[^>]*>/g," ").replace(/&(?:amp|#38);/gi,"&").replace(/&(?:quot|#34);/gi,'"').replace(/&#(?:39|x27);|&apos;/gi,"'").replace(/&nbsp;/gi," ").replace(/\s+/g," ").trim();}
 function clean(s){return plain(s).replace(/[\r\n|]/g," ").slice(0,170);}
@@ -29,7 +29,7 @@ function urlOf(text){
 }
 function venueMatch(name){
  const n=norm(name);
- return ACTIVE.find(v=>[v.name,...(v.aliases||[])].some(a=>norm(a)===n))||null;
+ return REGISTERED.find(v=>[v.name,...(v.aliases||[])].some(a=>norm(a)===n))||null;
 }
 function dateOf(value,dayLabel){
  const d=/^(20\d{2})\/(\d{2})\/(\d{2})$/.exec(plain(value));
@@ -67,31 +67,30 @@ function parse(html,now=new Date()){
   if(!venue||/[()]/.test(venue)||/^(?:TBA|unknown|undisclosed|secret)(?:\b|\s)/i.test(venue)||!title||!lead)continue;
   const tags=clean(c[2]),promoter=clean(c[4]),preferred=venueMatch(venue);
   const matchGenre=TOKENS.test(tags+" "+title+" "+promoter);
-  if(!preferred&&!matchGenre)continue;
+  // Genre and venue are research cues, not gates. Every valid Portland electronic lead is retained.
   const dedupKey=date+"|"+norm(venue)+"|"+norm(title.replace(/\s+(?:at|@)\s+.+$/i,""));
   if(seen.has(dedupKey))continue;
   seen.add(dedupKey);
   results.push({date,title,venue,priorityVenue:preferred?.id||null,genre:tags||"Not categorized",
     organizer:promoter||"Not listed",originalLeadUrl:lead,secondaryUrl:SOURCE,
-    why:preferred?"Preferred SHOWS venue"+(matchGenre?" + relevant music tag":""):"Relevant electronic / dark music tag",
+    why:matchGenre?"Core-scene music cue"+(preferred?" + registered venue":""):preferred?"Registered venue; verify music format":"Electronic music lead; verify bill and format",
     caveat:"Unverified secondary listing; original ticket/venue/artist must confirm year, venue, bill, show vs doors clock and art permission"});
  }
- if(!results.length)throw Error("No relevant source rows validated, not proof of zero underground shows");
+ if(!results.length)throw Error("No Portland source rows validated, not proof of zero shows");
  return {sourceRows:rows.length,leads:results.sort((a,b)=>a.date.localeCompare(b.date)),holds:held};
 }
 function report(out,error){
  const lines=["# Portland electronic scene leads — 19hz (review-only)","",
- "**19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an endorsement of every music genre or booking, and not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.",""];
+ "**19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.",""];
  if(error){lines.push("**Source unavailable/changed:** "+clean(error)+". No event changes or deletions were made.","");return lines.join("\n")+"\n";}
  const matches=out.leads.filter(x=>x.priorityVenue),genres=out.leads.filter(x=>!x.priorityVenue);
- lines.push("**"+out.sourceRows+" public table rows checked; "+out.leads.length+" distinct relevant research leads ("+matches.length+" preferred-venue, "+genres.length+" other genre-relevant), "+out.holds.length+" date/weekday holds; 0 automatically approved.**",
+ lines.push("**"+out.sourceRows+" public table rows checked; "+out.leads.length+" distinct relevant research leads ("+matches.length+" registered-venue, "+genres.length+" new/unregistered venue), "+out.holds.length+" date/weekday holds; 0 automatically approved.**",
  "",
  "| Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |",
  "| --- | --- | --- | --- | --- |");
- for(const x of out.leads.slice(0,90))lines.push("| "+x.date+" | ["+clean(x.title)+"]("+x.originalLeadUrl+") | "+clean(x.venue)+" | "+clean(x.genre)+" / "+clean(x.organizer)+" | "+clean(x.why)+" |");
- if(out.leads.length>90)lines.push("","**"+(out.leads.length-90)+" additional relevant entries omitted from this bounded report.**");
+ for(const x of out.leads)lines.push("| "+x.date+" | ["+clean(x.title)+"]("+x.originalLeadUrl+") | "+clean(x.venue)+" | "+clean(x.genre)+" / "+clean(x.organizer)+" | "+clean(x.why)+" |");
  lines.push("",
- "No outbound tickets were requested and no 19hz images were copied. Source may have duplicate or stale listings; event deduplication against approved SHOWS entries happens during a separate editorial review. A 'TBA' venue may appear in other listings and is excluded here without a confirmed location. Discovery filters prioritize active SHOWS venues and dark/experimental/underground electronic tags rather than generic mainstream EDM.","");
+ "No outbound tickets were requested and no 19hz images were copied. Source may have duplicate or stale listings; event deduplication against approved SHOWS entries happens during a separate editorial review. A 'TBA' venue may appear in other listings and is excluded here without a confirmed location. All Portland rows with usable dates, venue and original-link leads are retained regardless of electronic subgenre or venue preference. Genre and venue cues guide research, not admission or featured selection.","");
  return lines.join("\n")+"\n";
 }
 async function fetchLeads({request=fetch,now=new Date()}={}){

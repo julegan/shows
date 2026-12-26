@@ -11,7 +11,7 @@ function coverage(records, from, through) {
     const day = e.startsAt.slice(0,10);
     return eligible(e) && day >= from && (!through || day <= through);
   }).sort((a,b) => a.startsAt.localeCompare(b.startsAt));
-  const missing = [], needStyle = [], incompleteBills = [], coreSceneReview = [];
+  const missing = [], needStyle = [], incompleteBills = [], coreSceneReview = [], musicEvidenceReview = [];
   // Core-scene research is evidence-led; active venues may be music leads, not genre evidence.
   const byVenue = new Map(), byGenre = new Map();
   let withStyle = 0, musicWithArtistEvidence = 0, structuredMusic = 0;
@@ -45,8 +45,9 @@ function coverage(records, from, through) {
       e.eventTypes.includes("Live music") || e.musicStyles.length > 0;
     // A tagged bill may still be missing genres. This is a candidate queue, not
     // a claim that all acts at a core venue are underground music.
+    if (editorial.music(e) && (!e.artistGenreEvidence?.length || e.unreviewedArtists?.length)) musicEvidenceReview.push(e);
     if (musicCandidate && (editorial.group(e.venue)==="preferred" || editorial.coreStyle(e)) &&
-        (!e.artistGenreEvidence || e.unreviewedArtists?.length)) coreSceneReview.push(e);
+        (!e.artistGenreEvidence?.length || e.unreviewedArtists?.length)) coreSceneReview.push(e);
     if (e.musicStyles.length) { withStyle++; continue; }
     // A broad imported category alone is not evidence of someone's interests.
     if (!e.eventTypes.some(type => !["Music","Live music","Performance"].includes(type))) missing.push(e);
@@ -55,7 +56,7 @@ function coverage(records, from, through) {
   for(const e of coreSceneReview)byVenue.get(e.venue).coreReview++;
   const venues=[...byVenue.values()].sort((a,b)=>(b.knownMusic-b.withGenre)-(a.knownMusic-a.withGenre)||a.venue.localeCompare(b.venue));
   const genres=[...byGenre.values()].map(g=>({...g,bills:g.bills.size})).sort((a,b)=>a.genre.localeCompare(b.genre));
-  return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle, incompleteBills, coreSceneReview,venues,genres,musicWithArtistEvidence,structuredMusic};
+  return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle, incompleteBills, coreSceneReview,musicEvidenceReview,venues,genres,musicWithArtistEvidence,structuredMusic};
 }
 // One chronological occurrence queue across both overlapping gap types.
 function researchQueue(c) {
@@ -97,8 +98,8 @@ function queueReport(records,from) {
   const windows=priorityWindows(from);
   const queue=researchQueue(full).map(row=>({...row,priority:priorityFor(row.date,windows)}));
   // Separate evidence/roster review from actual missing classifications: a
-  // tagged core bill may still have supporting artists without evidence.
-  const rosterMap=new Map([...full.incompleteBills,...full.coreSceneReview.filter(editorial.coreStyle)].map(e=>[e.id,e]));
+  // tagged bill in any genre may still have supporting artists without evidence.
+  const rosterMap=new Map([...full.incompleteBills,...full.musicEvidenceReview].map(e=>[e.id,e]));
   const artistEvidenceQueue=[...rosterMap.values()].map(e=>({id:e.id,date:e.startsAt.slice(0,10),startsAt:e.startsAt,startTimeKind:e.startTimeKind,venue:e.venue,title:e.title,url:e.url,editorialFocus:editorial.focus(e),priority:priorityFor(e.startsAt.slice(0,10),windows),incompleteRoster:!!e.unreviewedArtists?.length,coreEvidenceReview:editorial.coreStyle(e)})).sort(editorial.compare);
   const priorities=windows.map(w=>({...w,...metrics(coverage(records,w.from,w.through),w.from),
     distinctQueued:queue.filter(row=>row.priority===w.priority).length,
@@ -119,8 +120,8 @@ function report(c, from) {
     "Portland dates from "+from+". "+c.withInterest+" of "+c.listings+" listings have a specific event type or a music style.",
     c.withStyle+" listings have a genre. "+c.needStyle.length+" confirmed music listings still need genre evidence.",""];
   const queue=researchQueue(c);
-  lines.push("## Music-first review queue","","Within each date, verified core music, other music and active-scene leads precede secondary programming. These are work priorities, never genre guesses or public eligibility filters.","", "| Research focus | Occurrences |","| --- | ---: |",...editorial.order.map(lane=>"| "+lane+" | "+queue.filter(r=>r.editorialFocus===lane).length+" |"),"","### Next 20 actionable classification gaps","",...queue.slice(0,20).map(r=>"- "+r.date+" · "+r.editorialFocus+" · "+r.venue+" · "+r.title.replace(/[\r\n]/g," ")+" · "+r.url),"");
-  for (const [heading,rows] of [["Missing a specific interest tag",c.missing],["Music needing genre research",c.needStyle],["Explicitly incomplete artist rosters (including already tagged bills)",c.incompleteBills],["Core-scene review candidates (not confirmed missing genres)",c.coreSceneReview]]) {
+  lines.push("## Music-first review queue","","Within each date, core music, all other music and unresolved music leads precede nonmusic research. Music at every venue enters the same coverage queue; featured preferences never exclude a lead.","", "| Research focus | Occurrences |","| --- | ---: |",...editorial.order.map(lane=>"| "+lane+" | "+queue.filter(r=>r.editorialFocus===lane).length+" |"),"","### Next 20 actionable classification gaps","",...queue.slice(0,20).map(r=>"- "+r.date+" · "+r.editorialFocus+" · "+r.venue+" · "+r.title.replace(/[\r\n]/g," ")+" · "+r.url),"");
+  for (const [heading,rows] of [["Missing a specific interest tag",c.missing],["Music needing genre research",c.needStyle],["Explicitly incomplete artist rosters (including already tagged bills)",c.incompleteBills],["Music artist-evidence review candidates across genres (not confirmed missing genres)",c.musicEvidenceReview],["Core-scene review candidates (not confirmed missing genres)",c.coreSceneReview]]) {
     const groups = new Map();
     for (const e of [...rows].sort(editorial.compare)) {
       const key = JSON.stringify([e.venue,e.title]);

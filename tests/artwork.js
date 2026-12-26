@@ -56,7 +56,7 @@ const fixtures=[
  {id:"wrong-url",category:"Music",venue:"No Fun",url:"https://external.invalid/events/test",startsAt:"2026-11-07T20:00:00-08:00"}
 ];
 const pending=pendingForArtwork(fixtures,{today:"2026-10-24"});
-assert.deepEqual(pending.map(e=>e.id),["high-limit","coffin","no-fun"],"Both active music sources before secondary at equal date, no presumed personal venue rank or past events");
+assert.deepEqual(pending.map(e=>e.id),["high-limit","no-fun","coffin"],"All music occurrences ordered by date and clock regardless of venue preference");
 const stats=summarize(fixtures,"2026-10-24");
 assert.equal(stats.music,5);
 assert.equal(stats.withArt,1);
