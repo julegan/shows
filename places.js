@@ -123,7 +123,7 @@ window.SHOWS_PLACES = [
     "id": "starday-tavern",
     "name": "Starday Tavern",
     "aliases": [],
-    "editorialPreference": "preferred",
+    "editorialPreference": "secondary",
     "calendarUrl": "https://stardaytavern.com/#calendar"
   },
   {

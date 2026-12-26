@@ -284,13 +284,13 @@
       "venue": "Starday Tavern",
       "venueRegistryId": "starday-tavern",
       "status": "pilot-enabled",
-      "priority": "editorial-active",
+      "priority": "secondary",
       "adapter": "starday-google-html",
       "url": "https://stardaytavern.com/",
       "baseUrl": "https://stardaytavern.com",
       "address": "6517 SE Foster Rd, Portland, OR 97206",
       "neighborhood": "Foster-Powell",
-      "reason": "Original Starday venue Google Calendar embedded public event feed, year-bearing Pacific dates, independently identified Google event permalinks. Calendar start can be doors rather than performance; require editorial review.",
+      "reason": "Original Starday venue Google Calendar embedded public event feed, year-bearing Pacific dates, independently identified Google event permalinks. Calendar start can be doors rather than performance; require editorial review. Secondary review after active-scene sources; historical items are scoped separately from upcoming review.",
       "enabledReason": "Read-only GitHub Actions probe 39895941675 checked 1,587 source objects, verified 1,544 individually linked dated/timed events, identified 82 future entries and held 43 without valid timed starts. Review-only proposals."
     },
     {
@@ -808,6 +808,50 @@
       "locationPolicy": "event-specific-portland",
       "reason": "Original promoter calendar and linked public OpenDate ticket details verify Portland location, distinct show and doors times, status and billing. Review-only; no new trust.",
       "enabledReason": "Public original roster and ticket HTML replay verified December 26; new adapter proposed with fixture checks and partial failure reporting."
+    },
+    {
+      "id": "extradition",
+      "name": "Extradition",
+      "type": "promoter",
+      "venue": null,
+      "status": "pilot-enabled",
+      "priority": "underground-music",
+      "url": "https://extraditionpdx.com/calendar",
+      "baseUrl": "https://extraditionpdx.com",
+      "adapter": "extradition-original",
+      "locationPolicy": "event-specific-portland",
+      "reason": "Original ensemble performance calendar, explicit Portland location, dated clock crosschecked against calendar export; review-only.",
+      "enabledReason": "December 26 public HTML replay: five future concert/recital cards. Original venue, clock and source identity validated."
+    },
+    {
+      "id": "music-millennium",
+      "name": "Music Millennium",
+      "venue": "Music Millennium",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "url": "https://musicmillennium.com/Events",
+      "baseUrl": "https://musicmillennium.com",
+      "reason": "Original calendar confirms five dated live in-store performances; direct importer request returned HTTP 403. Retain specific event pages for manual review; seek authorized feed without bypassing access restrictions."
+    },
+    {
+      "id": "laurelthirst",
+      "name": "Laurelthirst Public House",
+      "venue": "Laurelthirst Public House",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "url": "https://laurelthirst.com/",
+      "baseUrl": "https://laurelthirst.com",
+      "reason": "Original event detail and public calendar export confirm live independent bills. Export includes long historical archive and recurring entries; validate occurrence semantics before automated review. Select event-specific original listings in manual review."
+    },
+    {
+      "id": "my-vinyl-underground",
+      "name": "My Vinyl Underground / Jigsaw Records",
+      "venue": "My Vinyl Underground",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "url": "https://jigsaw-records.com/pages/shows-at-the-shop",
+      "baseUrl": "https://jigsaw-records.com",
+      "reason": "Original all-ages record-shop show roster identifies January 15 Baby Grendel, January 16 Beepsters and January 23 indiepop leads; the roster omits year/clock. Hold until dated artist or original flyer evidence confirms current occurrences."
     }
   ],
   "editorialPriority": [
@@ -838,7 +882,6 @@
     "Kenton Club",
     "Shanghai Tunnel",
     "Turn! Turn! Turn!",
-    "Starday Tavern",
     "The Off Beat",
     "The Alleyway",
     "Polaris Hall",
@@ -904,7 +947,6 @@
     "kenton-club",
     "shanghai-tunnel",
     "turn-turn-turn",
-    "starday-tavern",
     "the-off-beat",
     "alleyway",
     "polaris-hall",
