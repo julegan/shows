@@ -110,7 +110,7 @@ jobs:
             git switch -c "$branch"
           fi
           git add -- discovery/scene-scout-leads.json discovery/scene-scout-review.md
-          git commit -m "Propose newly discovered DIY and alternative-market sources for review"
+          git commit -m "Propose newly discovered music and independent culture sources for review"
           if [ -n "$number" ]; then
             git push --force-with-lease="refs/heads/$branch:$old_sha" origin "$branch"
           else
@@ -135,9 +135,9 @@ jobs:
             exit 1
           fi
           if [ -n "$number" ]; then
-            gh pr edit "$number" --body-file /tmp/shows-scene-scout-pr.md
+            gh pr edit "$number" --title "Review newly discovered Portland music and independent culture sources" --body-file /tmp/shows-scene-scout-pr.md
             echo "Refreshed rolling source research PR #$number." >> "$GITHUB_STEP_SUMMARY"
           else
-            gh pr create --title "Review newly discovered Portland DIY and alternative market sources" --head "$branch" --base main --body-file /tmp/shows-scene-scout-pr.md
+            gh pr create --title "Review newly discovered Portland music and independent culture sources" --head "$branch" --base main --body-file /tmp/shows-scene-scout-pr.md
             echo "Created source research PR, separate from canonical SHOWS publishing." >> "$GITHUB_STEP_SUMMARY"
           fi

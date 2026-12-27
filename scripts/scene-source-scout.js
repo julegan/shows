@@ -37,6 +37,8 @@ function canon(raw,base){
   if(/(?:^|\.)instagram\.com$/i.test(u.hostname))u.search=""; // Social permalink, not tracking or private API state.
   else for(const key of [...u.searchParams.keys()])if(TRACKING.test(key))u.searchParams.delete(key);
   u.hash="";
+  // Calendar export and category/filter navigation are not individual event leads.
+  if(/^(?:ical|ics)$/i.test(u.searchParams.get("format")||"")||u.searchParams.has("category"))return null;
   if(/^\/(?:tag|tags|category|categories|author|login|wp-admin|cart|checkout|privacy|terms|about|contact|subscribe|search)\b/i.test(u.pathname))return null;
   return u.href;
  }catch{return null;}
@@ -81,17 +83,21 @@ function inspect(seed,html,knownUrls=new Set()){
   const curated=seed.kind==="original-organizer"||seed.kind==="original-event";
   const venue=seed.kind==="original-venue";
   const directory=seed.kind==="secondary-discovery";
+  // On specifically watched original music calendars, event-specific provider
+  // paths are useful leads even if an artist name has no genre keywords.
+  const eventPath=seedFocus(seed)==="music"&&venue&&!external&&
+   /^(?:\/events?\/[^/]+(?:\/.*)?|\/groups\/[^/]+\/events\/[^/]+|\/productions\/\d+\/[^/]+)\/?$/i.test(parsed.pathname);
   // Secondary indexes contain ordinary shopping/holiday advertisements:
   // restrict them to independently scene-signaling anchor/URL text.
   if(directory&&!(CONCERT_RX.test(hint)||e&&scene))continue;
   if(vendor&&!(external&&near&&(scene||/\b(?:website|organizer|publisher|press|artist)\b/i.test(a.label))))continue;
   if(curated&&!(CONCERT_RX.test(hint)||e&&(scene||near||music||nearMusic)||external&&(scene||music)))continue;
-  if(venue&&!(CONCERT_RX.test(hint)||e||music||(external&&nearMusic)))continue;
+  if(venue&&!(eventPath||CONCERT_RX.test(hint)||e||music||(external&&nearMusic)))continue;
   if(!(directory||vendor||curated||venue))continue;
   if(/^(?:home|about|shop|contact|privacy|terms|menu|instagram|facebook|tiktok|subscribe|sign up|learn more)$/i.test(a.label)&&!scene&&!vendor)continue;
-  const rank=(CONCERT_RX.test(hint)?4:0)+(scene?3:0)+(e?2:0)+(near?1:0)+(curated?1:0)+(vendor&&external&&near?2:0)+(music?3:0)+(venue&&nearMusic?2:0);
+  const rank=(eventPath?12:0)+(CONCERT_RX.test(hint)?4:0)+(scene?3:0)+(e?2:0)+(near?1:0)+(curated?1:0)+(vendor&&external&&near?2:0)+(music?3:0)+(venue&&nearMusic?2:0);
   if(rank<3)continue;
-  const type=e?"possible-event-or-market-link":venue?"possible-music-ticket-or-organizer-source":"possible-organizer-source";
+  const type=eventPath?"possible-original-music-event-link":e?"possible-event-or-market-link":venue?"possible-music-ticket-or-organizer-source":"possible-organizer-source";
   const row={url,titleHint:short(title),source:seed.id,from:seed.url,
    type,confidence:"research-only",why:short(a.context),rank};
   if(!results.has(url)||rank>results.get(url).rank)results.set(url,row);
@@ -198,6 +204,8 @@ function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],witho
  for(const s of checked)out.push("| "+short(s.label)+" | "+(s.error?"Error — "+short(s.error):"Read-only check succeeded")+" | "+s.count+" |");
  const musicPages=checked.filter(s=>s.focus==="music");
  out.push("","Music sources: "+musicPages.length+" attempted, "+musicPages.filter(s=>s.error).length+" failed, "+musicPages.reduce((n,s)=>n+s.count,0)+" candidate links. Remaining pages are selective culture.");
+ const noLinks=musicPages.filter(s=>!s.error&&s.count===0);
+ if(noLinks.length)out.push("","**Music sources with no new links — coverage not established:** "+noLinks.map(s=>short(s.label)).join("; ")+". Check actual upcoming calendar/known events before treating a successful read as coverage.");
  const hints=checked.filter(s=>s.rosterHint);
  if(hints.length){out.push("","### Text-only original music rosters (unverified; check year and clock)","");for(const s of hints)out.push("- ["+short(s.label)+"]("+s.url+") · "+short(s.rosterHint)+" — original event identity/date/time still need review.");}
  out.push("","## Newly surfaced unverified music and culture leads","",

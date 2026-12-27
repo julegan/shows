@@ -39,6 +39,18 @@ assert(registryWatch.withoutUrl.some(x=>x.id==="b-side"),"Missing B-Side source 
 assert(registryWatch.withoutUrl.some(x=>x.id==="wyrd-hut"),"Missing Wyrd source is not silently counted as a working importer");
 assert(registryWatch.seeds.every(x=>x.url===scout.canon(x.url,x.url)&&x.kind==="original-venue"),
  "Registry watches use exact canonical original HTTPS pages only");
+for(const id of ["white-eagle-saloon","get-down-tixr","als-den","oregon-symphony"]){
+ assert(registryWatch.seeds.some(x=>x.id==="registry-source-"+id),"New original music source needs a daily research watch: "+id);
+}
+const orchestra={id:"registry-source-oregon-symphony",label:"Oregon Symphony",url:"https://orsymphony.org/calendar",kind:"original-venue"};
+const orchestraLeads=scout.inspect(orchestra,'<a href="/productions/2627/rhapsody-in-blue">Details</a><a href="/calendar?category=Pops">Pops</a><a href="/events/party?format=ical">ICS</a>');
+assert(orchestraLeads.some(x=>x.url.endsWith("/rhapsody-in-blue")&&x.type==="possible-original-music-event-link"),"Original production paths remain candidates even if anchor has no music keywords");
+assert(!orchestraLeads.some(x=>x.url.includes("category=")||x.url.includes("format=ical")),"Filter navigation and calendar export are not event leads");
+const venueCalendar={id:"registry-source-white-eagle-saloon",label:"White Eagle",url:"https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",kind:"original-venue"};
+const venueLeads=scout.inspect(venueCalendar,'<a href="/events/279799-talks-to-plants">Details</a><a href="https://artist.example.org/artist-review/">Artist review</a>');
+assert(venueLeads[0].url.endsWith("/279799-talks-to-plants"),"Event-specific venue card beats unrelated artist review links");
+const ticketCalendar={id:"registry-source-get-down-tixr",label:"The Get Down",url:"https://www.tixr.com/groups/thegetdownpdx",kind:"original-venue"};
+assert(scout.inspect(ticketCalendar,'<a href="/groups/thegetdownpdx/events/one-way-out-218422">Details</a>').some(x=>x.type==="possible-original-music-event-link"));
 const syntheticSources={sources:[
  {id:"a",venueRegistryId:"a",status:"adapter-needed",url:"https://safe.example.org/events"},
  {id:"b",venueRegistryId:"b",status:"pilot-enabled",url:"https://working.example.org/"},

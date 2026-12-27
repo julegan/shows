@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-26",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2527,
-  "addedOccurrences": 4,
-  "batchId": "auto-discovery-2026-12-26-174",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2589,
+  "addedOccurrences": 62,
+  "batchId": "2026-12-26-deep-live-music-coverage",
+  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -424,11 +424,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-26-independent-live-coverage",
       "addedOccurrences": 14
+    },
+    {
+      "batchId": "auto-discovery-2026-12-26-174",
+      "addedOccurrences": 4
     }
   ],
-  "newLiveBills": 0,
+  "newLiveBills": 62,
   "newDjNights": 0,
-  "musicOccurrences": 960
+  "musicOccurrences": 1022
 };
 window.SHOWS_EVENTS = [
   {
@@ -67600,6 +67604,53 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "laurelthirst-public-house-the-electric-stomp-2026-12-26",
+    "title": "The Electric Stomp",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Americana",
+      "Folk & bluegrass",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-26T18:00:00-08:00",
+    "endsAt": "2026-12-26T20:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Venue describes Americana and folk-rock.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/the-electric-stomp-15/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/the-electric-stomp-15/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes Americana and folk-rock.",
+      "urls": [
+        "https://laurelthirst.com/events/the-electric-stomp-15/"
+      ]
+    }
+  },
+  {
     "id": "auto-the-off-beat-2026-12-26-2924605b8c5f",
     "title": "12/26 Charli Cheek, NORIO, gu4fy",
     "subtitle": "Source-discovered venue event · details need review",
@@ -67669,6 +67720,51 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
+  },
+  {
+    "id": "wilfs-billie-eidson-friends-2026-12-26",
+    "title": "Billie Eidson & Friends",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-26T19:00:00-08:00",
+    "endsAt": "2026-12-26T21:30:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Minors welcome",
+    "description": "Billie Eidson & Friends at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/billie-eidson-friends-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/billie-eidson-friends-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes jazz standards and live ensemble.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/billie-eidson-friends-2/"
+      ]
     }
   },
   {
@@ -67828,6 +67924,54 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "al-s-den-russell-johnston-2026-12-26",
+    "title": "Russell Johnston",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass",
+      "Rock",
+      "Americana"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-26T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Original venue describes coastal folk-rock and Americana; originals and covers.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279506-russell-johnston",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279506-russell-johnston",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original venue describes coastal folk-rock and Americana; originals and covers.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279506-russell-johnston"
+      ]
+    },
+    "doorsAt": "2026-12-26T18:30:00-08:00"
+  },
+  {
     "id": "auto-mississippi-polaris-2026-12-26-17b828f69307",
     "title": "Holiday Rehab Comedy Show",
     "subtitle": "Source-discovered venue event · details need review",
@@ -67891,6 +68035,81 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "high-limit-room-carny-cumm-zap-pack-assistant-manager-fo-po-2026-12-26",
+    "title": "Carny Cumm / Zap Pack / Assistant Manager / Fo/Po",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-26T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$10 advance / $12 day of show (flyer)",
+    "free": null,
+    "age": "All ages",
+    "description": "Original flyer confirms the bill, date, advertised 7 PM and admission; dated secondary listing distinguishes doors at 7 and music at 8. Availability not reverified.",
+    "source": "High Limit Room · original Afton-hosted event flyer",
+    "url": "https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Limit Room · original Afton-hosted event flyer",
+        "url": "https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated event index (corroboration only)",
+        "url": "https://dopdx.com/events/2026/12/26/carny-cumm-zap-pack-assistant-manager-fopo-tickets",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Zap Pack · artist release genre metadata",
+        "url": "https://zappack.bandcamp.com/album/frenzied",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "doorsAt": "2026-12-26T19:00:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "Zap Pack’s own release tags identify Idaho egg punk and punk.",
+      "urls": [
+        "https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg",
+        "https://zappack.bandcamp.com/album/frenzied"
+      ]
+    },
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg",
+      "sourceUrl": "https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
     }
   },
   {
@@ -68350,6 +68569,51 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "laurelthirst-public-house-jerry-s-pickle-2026-12-26",
+    "title": "Jerry’s Pickle",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-26T21:00:00-08:00",
+    "endsAt": "2026-12-26T23:30:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$10",
+    "free": false,
+    "age": "21+",
+    "description": "Grateful Dead tribute band.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/jerrys-pickle-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/jerrys-pickle-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Grateful Dead tribute band.",
+      "urls": [
+        "https://laurelthirst.com/events/jerrys-pickle-2/"
+      ]
+    }
+  },
+  {
     "id": "review-alberta-street-pub-2026-12-26-b047a1ba3008",
     "title": "Ms Vee",
     "subtitle": "Music",
@@ -68629,6 +68893,59 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour"
   },
   {
+    "id": "laurelthirst-public-house-sleepy-lagoon-2026-12-27",
+    "title": "Sleepy Lagoon",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Global & traditional"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-27T13:00:00-08:00",
+    "endsAt": "2026-12-27T15:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Hawaiian and exotica jazz; original calendar confirms this dated recurrence.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/sleepy-lagoon-11/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/sleepy-lagoon-11/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original venue calendar · dated occurrence",
+        "url": "https://laurelthirst.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Hawaiian and exotica jazz; original calendar confirms this dated recurrence.",
+      "urls": [
+        "https://laurelthirst.com/events/sleepy-lagoon-11/"
+      ]
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2026-12-27-ea79d446e970",
     "title": "CONCRETE LEAF // EACH BOTH",
     "subtitle": "Source-discovered venue event · details need review",
@@ -68732,6 +69049,59 @@ window.SHOWS_EVENTS = [
     "statusReview": "Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans."
   },
   {
+    "id": "laurelthirst-public-house-freak-mountain-ramblers-2026-12-27",
+    "title": "Freak Mountain Ramblers",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock",
+      "Americana"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-27T18:00:00-08:00",
+    "endsAt": "2026-12-27T20:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Roots-rock group; original calendar confirms this dated recurrence.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-2.l-L1/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-2.l-L1/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original venue calendar · dated occurrence",
+        "url": "https://laurelthirst.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Roots-rock group; original calendar confirms this dated recurrence.",
+      "urls": [
+        "https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-2.l-L1/"
+      ]
+    }
+  },
+  {
     "id": "review-goodfoot-2026-12-27-3a0c8460990b",
     "title": "ShanRock’s Triviology",
     "subtitle": "Community event",
@@ -68814,6 +69184,53 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://mississippipizza.com/event/zephyr-friends/"
+  },
+  {
+    "id": "al-s-den-chance-hayden-s-desert-room-all-stars-jackie-gage-2026-12-27",
+    "title": "Chance Hayden’s Desert Room All Stars / Jackie Gage",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-27T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Live mid-century jazz and blues with original compositions.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/278166",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/278166",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live mid-century jazz and blues with original compositions.",
+      "urls": [
+        "https://www.mcmenamins.com/events/278166"
+      ]
+    },
+    "doorsAt": "2026-12-27T18:30:00-08:00"
   },
   {
     "id": "auto-starday-tavern-2026-12-27-a1c64a5d7675",
@@ -69531,6 +69948,104 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph"
   },
   {
+    "id": "laurelthirst-public-house-portland-country-underground-2026-12-28",
+    "title": "Portland Country Underground",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Country",
+      "Americana"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-28T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Original calendar shows this dated country music recurrence.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/portland-country-underground-60/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/portland-country-underground-60/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original venue calendar · dated occurrence",
+        "url": "https://laurelthirst.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original calendar shows this dated country music recurrence.",
+      "urls": [
+        "https://laurelthirst.com/events/portland-country-underground-60/"
+      ]
+    }
+  },
+  {
+    "id": "white-eagle-saloon-the-sugar-roots-blues-jam-2026-12-28",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-28T18:00:00-08:00",
+    "endsAt": "2026-12-28T21:00:00-08:00",
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "$5",
+    "free": false,
+    "age": "Minors welcome until 8 PM; 21+ after 8 PM",
+    "description": "Live blues jam led by Chad Rupp and Sugar Roots.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/274692-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/274692-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live blues jam led by Chad Rupp and Sugar Roots.",
+      "urls": [
+        "https://www.mcmenamins.com/events/274692-the-sugar-roots-blues-jam"
+      ]
+    }
+  },
+  {
     "id": "auto-starday-tavern-2026-12-28-1e6488c48248",
     "title": "Open Mic with Lucas Benoit",
     "subtitle": "Source-discovered venue event · details need review",
@@ -69931,6 +70446,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "laurelthirst-public-house-jeremy-james-meyer-adria-sharkey-matt-mitchell-friends-2026-12-28",
+    "title": "Jeremy James Meyer / Adria Sharkey / Matt Mitchell & friends",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Americana",
+      "Country"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-28T21:00:00-08:00",
+    "endsAt": "2026-12-28T23:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Original bill identifies the performers and dated 9 PM start; generic cover-price header conflicts, so admission is not asserted.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original bill identifies the performers and dated 9 PM start; generic cover-price header conflicts, so admission is not asserted.",
+      "urls": [
+        "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/"
+      ]
+    }
+  },
+  {
     "id": "auto-dantes-2026-12-28-53a5b8881201",
     "title": "KARAOKE FROM HELL",
     "subtitle": "Source-discovered venue event · details need review",
@@ -70036,6 +70597,44 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283"
+  },
+  {
+    "id": "laurelthirst-public-house-the-walkaways-2026-12-29",
+    "title": "The Walkaways",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-29T18:00:00-08:00",
+    "endsAt": "2026-12-29T21:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Extended live music set; genre not verified.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "classificationEvidence": "Original source confirms live music; specific style not verified."
   },
   {
     "id": "auto-alberta-street-pub-2026-12-29-f5a51fb66589",
@@ -70782,6 +71381,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wilfs-ron-steen-vocal-jazz-jam-with-rita-marquez-2026-12-30",
+    "title": "Ron Steen Vocal Jazz Jam with Rita Marquez",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-30T19:00:00-08:00",
+    "endsAt": "2026-12-30T21:00:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "Ron Steen Vocal Jazz Jam with Rita Marquez at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-3/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original title identifies live vocal jazz jam.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-3/"
+      ]
+    }
+  },
+  {
     "id": "auto-starday-tavern-2026-12-30-610d91e15c03",
     "title": "Evelynn's CRY CORE show case",
     "subtitle": "Source-discovered venue event · details need review",
@@ -70871,6 +71515,51 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "arlene-schnitzer-concert-hall-oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-2026-12-30",
+    "title": "Oregon Symphony: New Year’s Eve with Beethoven’s Ninth",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Classical & chamber"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-30T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Arlene Schnitzer Concert Hall",
+    "address": "1037 SW Broadway, Portland, OR 97205",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Original Oregon Symphony performance roster confirms both distinct Portland concerts.",
+    "source": "Arlene Schnitzer Concert Hall · original event listing",
+    "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Arlene Schnitzer Concert Hall · original event listing",
+        "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original Oregon Symphony performance roster confirms both distinct Portland concerts.",
+      "urls": [
+        "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth"
+      ]
     }
   },
   {
@@ -71031,6 +71720,54 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationEvidence": "Event-specific source wording"
+  },
+  {
+    "id": "the-get-down-the-motet-funk-is-dead-skerik-solo-a-v-2026-12-30",
+    "title": "The Motet: Funk Is Dead / Skerik solo A/V",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Jazz",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-30T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$38.19 starting",
+    "free": false,
+    "age": "21+",
+    "description": "Official ticket lists the funk, soul, jazz and rock bill.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-funk-is-dead-208943",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published listed clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-funk-is-dead-208943",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Official ticket lists the funk, soul, jazz and rock bill.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-funk-is-dead-208943"
+      ]
+    }
   },
   {
     "id": "review-goodfoot-2026-12-30-51c4e2256ae1",
@@ -71726,6 +72463,163 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-bloody-new-year-s-eve-2026-12-31",
+    "title": "Bloody New Year’s Eve",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$10 advance / $13 day of show (flyer)",
+    "free": null,
+    "age": "Not published",
+    "description": "Original High Limit Room flyer advertises four bands, 6:30 PM doors and 7 PM show. Artist names and genres not independently transcribed from stylized logos.",
+    "source": "High Limit Room · original Afton-hosted event flyer",
+    "url": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Limit Room · original Afton-hosted event flyer",
+        "url": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated event index (corroboration only)",
+        "url": "https://www.pdxafterdark.com/event/high-limit-room/2026/12/31/high-limit-room-bloody-new-years-eve-2027-01-01-1798772400000",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "doorsAt": "2026-12-31T18:30:00-08:00",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
+      "sourceUrl": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    }
+  },
+  {
+    "id": "wilfs-new-year-s-eve-tony-pacini-trio-with-tim-rapp-and-ed-bennett-2026-12-31",
+    "title": "New Year’s Eve: Tony Pacini Trio with Tim Rapp and Ed Bennett",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T19:00:00-08:00",
+    "endsAt": "2026-12-31T22:00:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$20 cover; reservation and non-refundable deposit required",
+    "free": null,
+    "age": "Not published",
+    "description": "Live trio 7–10 PM; dinner 5–9 PM. Venue requires reservations and a deposit.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Wilfs · Tony Pacini Jazz Piano January bill",
+        "url": "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Trio identified on the original New Year’s Eve and January jazz piano bills.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
+        "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/"
+      ]
+    }
+  },
+  {
+    "id": "arlene-schnitzer-concert-hall-oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-2026-12-31",
+    "title": "Oregon Symphony: New Year’s Eve with Beethoven’s Ninth",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Classical & chamber"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Arlene Schnitzer Concert Hall",
+    "address": "1037 SW Broadway, Portland, OR 97205",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Original Oregon Symphony performance roster confirms both distinct Portland concerts.",
+    "source": "Arlene Schnitzer Concert Hall · original event listing",
+    "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Arlene Schnitzer Concert Hall · original event listing",
+        "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original Oregon Symphony performance roster confirms both distinct Portland concerts.",
+      "urls": [
+        "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth"
+      ]
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2026-12-31-67dbcddee006",
     "title": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
     "subtitle": "Original venue listing · showtime verified",
@@ -72219,6 +73113,53 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-11-midnight-dark-scene-review"
+  },
+  {
+    "id": "the-get-down-the-motet-new-year-s-eve-2026-12-31",
+    "title": "The Motet: New Year’s Eve",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$57.21 starting",
+    "free": false,
+    "age": "21+",
+    "description": "Official ticket group and current event FAQ both list 8:30 PM; earlier cached listing showed 9 PM. Confirm current time with venue.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-new-year-s-eve-208944",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published listed clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-new-year-s-eve-208944",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Official ticket group and current event FAQ both list 8:30 PM; earlier cached listing showed 9 PM. Confirm current time with venue.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-new-year-s-eve-208944"
+      ]
+    }
   },
   {
     "id": "auto-crystal-ballroom-2026-12-31-7b14a6bb573a",
@@ -72942,6 +73883,44 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "laurelthirst-public-house-stragglers-jam-new-year-s-eve-party-2026-12-31",
+    "title": "Stragglers’ Jam New Year’s Eve Party",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2026-12-31T23:59:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free / donations",
+    "free": true,
+    "age": "21+",
+    "description": "Local musicians’ live jam session; performers to be announced.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "classificationEvidence": "Original source confirms live music; specific style not verified."
+  },
+  {
     "id": "auto-alberta-street-pub-2026-12-31-0a89152e8ada",
     "title": "SUITS, SIPS & SLOW JAMS",
     "subtitle": "Music",
@@ -73533,6 +74512,65 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-one-gladiator-fifty-leopards-claire-talking-doll-dial-2027-01-01",
+    "title": "One Gladiator, Fifty Leopards / Claire / Talking Doll / Dial",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-01T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$6 advance / $10 day of show (flyer)",
+    "free": null,
+    "age": "Not published",
+    "description": "Bottle Blonde Booking flyer explicitly confirms January 1, 2027, four acts, doors 7 PM and music 7:30 PM.",
+    "source": "High Limit Room · original Afton-hosted event flyer",
+    "url": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Limit Room · original Afton-hosted event flyer",
+        "url": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated event index (corroboration only)",
+        "url": "https://dopdx.com/events/2027/1/1/one-gladiator-fifty-leopards-claire-talking-doll-dial-tickets",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "doorsAt": "2027-01-01T19:00:00-08:00",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
+      "sourceUrl": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    }
+  },
+  {
     "id": "auto-lolas-room-2027-01-01-2eb024a1fd68",
     "title": "Decadent 80s Dance Party",
     "subtitle": "Source-discovered venue event · details need review",
@@ -74018,6 +75056,54 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "laurelthirst-public-house-blue-pine-2027-01-02",
+    "title": "Blue Pine",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Americana",
+      "Country",
+      "Rock",
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T13:00:00-08:00",
+    "endsAt": "2027-01-02T15:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Venue describes Americana and alt-country indie rock.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes Americana and alt-country indie rock.",
+      "urls": [
+        "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/"
+      ]
     }
   },
   {
@@ -74643,6 +75729,57 @@ window.SHOWS_EVENTS = [
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
     }
+  },
+  {
+    "id": "white-eagle-saloon-talks-to-plants-werewolf-diet-scratching-tongues-2027-01-02",
+    "title": "Talks to Plants / Werewolf Diet / Scratching Tongues",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock",
+      "Punk",
+      "Post-punk",
+      "Goth & darkwave",
+      "Indie & alternative",
+      "Pop"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Original venue lineup describes punk, post-punk, goth, indie rock and synth-pop.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original venue lineup describes punk, post-punk, goth, indie rock and synth-pop.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279799-talks-to-plants"
+      ]
+    },
+    "doorsAt": "2027-01-02T19:30:00-08:00"
   },
   {
     "id": "auto-revolution-hall-2027-01-02-9ff60ca0fca0",
@@ -75371,6 +76508,51 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "laurelthirst-public-house-ashley-seaton-tk-swing-all-stars-2027-01-03",
+    "title": "Ashley Seaton & TK Swing All-Stars",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-03T13:00:00-08:00",
+    "endsAt": null,
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Original source explicitly identifies January 3 recurrence of swing jazz matinee.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/ashley-seaton-tk-swing-all-stars-8/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/ashley-seaton-tk-swing-all-stars-8/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original source explicitly identifies January 3 recurrence of swing jazz matinee.",
+      "urls": [
+        "https://laurelthirst.com/events/ashley-seaton-tk-swing-all-stars-8/"
+      ]
     }
   },
   {
@@ -76211,6 +77393,51 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph-edj56"
   },
   {
+    "id": "white-eagle-saloon-the-sugar-roots-blues-jam-2027-01-04",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-04T18:00:00-08:00",
+    "endsAt": "2027-01-04T21:00:00-08:00",
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "$5",
+    "free": false,
+    "age": "Minors welcome until 8 PM; 21+ after 8 PM",
+    "description": "Live blues jam led by Chad Rupp and Sugar Roots.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/280889-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/280889-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live blues jam led by Chad Rupp and Sugar Roots.",
+      "urls": [
+        "https://www.mcmenamins.com/events/280889-the-sugar-roots-blues-jam"
+      ]
+    }
+  },
+  {
     "id": "review-goodfoot-2027-01-04-4bda6fa10c32",
     "title": "Laugh Basement Stand-up Comedy Showcase",
     "subtitle": "Performance",
@@ -76678,6 +77905,52 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "the-goodfoot-trio-of-boom-2027-01-05",
+    "title": "Trio of Boom",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-05T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$8",
+    "free": false,
+    "age": "Not published",
+    "description": "Live funk organ trio. Original page states doors, not performance start.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-5/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-5/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live funk organ trio. Original page states doors, not performance start.",
+      "urls": [
+        "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-5/"
+      ]
+    },
+    "doorsAt": "2027-01-05T20:00:00-08:00"
+  },
+  {
     "id": "auto-high-water-2027-01-05-b5af73007ca2",
     "title": "Karaoke Night - Free!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -76722,6 +77995,51 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "laurelthirst-public-house-the-litch-brothers-2027-01-05",
+    "title": "The Litch Brothers",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-05T21:00:00-08:00",
+    "endsAt": "2027-01-05T23:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$10",
+    "free": false,
+    "age": "21+",
+    "description": "Four-piece bluegrass band playing original and traditional material.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/the-litch-brothers-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/the-litch-brothers-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Four-piece bluegrass band playing original and traditional material.",
+      "urls": [
+        "https://laurelthirst.com/events/the-litch-brothers-2/"
+      ]
     }
   },
   {
@@ -77348,6 +78666,45 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "white-eagle-saloon-alpha-cricket-paulinna-coffin-2027-01-07",
+    "title": "Alpha Cricket / Paulinna Coffin",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-07T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Original venue-confirmed live bill; artist genres not independently established.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/280773-alpha-cricket",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/280773-alpha-cricket",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "classificationEvidence": "Original source confirms live music; specific style not verified.",
+    "doorsAt": "2027-01-07T19:30:00-08:00"
+  },
+  {
     "id": "auto-lonely-god-2027-01-07-76e71dfb7e5e",
     "title": "Aurochs + Orange Vanilla + Summon Mystik Dan",
     "subtitle": "Original promoter and ticket listing",
@@ -77479,6 +78836,54 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "the-goodfoot-darn-rad-jack-mcgrane-band-2027-01-07",
+    "title": "Darn Rad / Jack McGrane Band",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass",
+      "Jazz",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-07T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Original venue describes folk, bluegrass, jazz and psychedelia.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/darn-rad-jack-mcgrane-band-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/darn-rad-jack-mcgrane-band-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original venue describes folk, bluegrass, jazz and psychedelia.",
+      "urls": [
+        "https://thegoodfoot.com/events/darn-rad-jack-mcgrane-band-8pm-doors/"
+      ]
+    },
+    "doorsAt": "2027-01-07T20:00:00-08:00"
   },
   {
     "id": "auto-mississippi-polaris-2027-01-07-2a2f5e6dc042",
@@ -78230,6 +79635,51 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "wilfs-gordon-lee-band-2027-01-08",
+    "title": "Gordon Lee Band",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-08T19:00:00-08:00",
+    "endsAt": "2027-01-08T21:30:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "Gordon Lee Band at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/gordon-lee-quartet/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/gordon-lee-quartet/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes jazz piano.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/gordon-lee-quartet/"
+      ]
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-01-08-b6aa7a4acb44",
     "title": "Purple Rain",
     "subtitle": "Source-discovered venue event · details need review",
@@ -78930,6 +80380,64 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-red-room-fest-new-year-s-bash-of-27-2027-01-09",
+    "title": "Red Room Fest — New Year’s Bash of ’27",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-09T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Original festival artwork confirms January 9, 2027 and High Limit Room. Secondary clocks differ; exact start time and admission not verified. Midnight is a date-only sorting anchor.",
+    "source": "High Limit Room · original Afton-hosted event flyer",
+    "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Limit Room · original Afton-hosted event flyer",
+        "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated event index (corroboration only)",
+        "url": "https://dopdx.com/events/2027/1/9/red-room-fest-tickets",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
+      "sourceUrl": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    }
+  },
+  {
     "id": "auto-45-east-2027-01-09-d702b3735fbf",
     "title": "REGGAETON RAVE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79530,6 +81038,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wilfs-paul-k-ward-trio-2027-01-09",
+    "title": "Paul K Ward Trio",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": "2027-01-09T21:30:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "Paul K Ward Trio at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/paul-k-ward-solo-piano-holiday-style/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/paul-k-ward-solo-piano-holiday-style/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes jazz piano.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/paul-k-ward-solo-piano-holiday-style/"
+      ]
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-09-58245790d1b0",
     "title": "Stomptown",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79761,6 +81314,52 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "the-get-down-eldridge-gravy-the-court-supreme-super-secret-band-2027-01-09",
+    "title": "Eldridge Gravy & the Court Supreme / Super Secret Band",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Official ticket describes large funk band and live psychedelic rock/funk support.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/eldridge-gravy-the-court-supreme-214195",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published listed clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/eldridge-gravy-the-court-supreme-214195",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Official ticket describes large funk band and live psychedelic rock/funk support.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/eldridge-gravy-the-court-supreme-214195"
+      ]
     }
   },
   {
@@ -80024,6 +81623,53 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "white-eagle-saloon-the-hip-replacements-2027-01-09",
+    "title": "The Hip Replacements",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Venue describes funk and soul covers.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279781-the-hip-replacements",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279781-the-hip-replacements",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes funk and soul covers.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279781-the-hip-replacements"
+      ]
+    },
+    "doorsAt": "2027-01-09T19:30:00-08:00"
   },
   {
     "id": "auto-no-fun-2027-01-09-7dd9d3e98652",
@@ -81258,6 +82904,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "white-eagle-saloon-the-sugar-roots-blues-jam-2027-01-11",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-11T18:00:00-08:00",
+    "endsAt": "2027-01-11T21:00:00-08:00",
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "$5",
+    "free": false,
+    "age": "Minors welcome until 8 PM; 21+ after 8 PM",
+    "description": "Live blues jam led by Chad Rupp and Sugar Roots.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/280888-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/280888-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live blues jam led by Chad Rupp and Sugar Roots.",
+      "urls": [
+        "https://www.mcmenamins.com/events/280888-the-sugar-roots-blues-jam"
+      ]
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-01-11-5dbb8d08b984",
     "title": "Borneo's Forests & Elephants Forest Pub",
     "subtitle": "Source-discovered venue event · details need review",
@@ -81934,6 +83625,52 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
+  },
+  {
+    "id": "the-goodfoot-trio-of-boom-2027-01-12",
+    "title": "Trio of Boom",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$8",
+    "free": false,
+    "age": "Not published",
+    "description": "Live funk organ trio. Original page states doors, not performance start.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-4/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-4/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live funk organ trio. Original page states doors, not performance start.",
+      "urls": [
+        "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-4/"
+      ]
+    },
+    "doorsAt": "2027-01-12T20:00:00-08:00"
   },
   {
     "id": "auto-high-water-2027-01-12-e04539eaf485",
@@ -82636,6 +84373,45 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "white-eagle-saloon-bare-knuckle-boxer-dj-enoch-2027-01-14",
+    "title": "Bare Knuckle Boxer / DJ Enoch",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-14T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Original venue-confirmed live bill with DJ support; style not independently established.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279801-bare-knuckle-boxer",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279801-bare-knuckle-boxer",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "classificationEvidence": "Original source confirms live music; specific style not verified.",
+    "doorsAt": "2027-01-14T19:30:00-08:00"
+  },
+  {
     "id": "auto-atlantis-lounge-2027-01-14-a5420261fd63",
     "title": "Cautious Driver, Bory, Big Top",
     "subtitle": "Source-discovered venue event · details need review",
@@ -82795,6 +84571,53 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
+  },
+  {
+    "id": "the-goodfoot-mr-vale-s-math-class-2027-01-14",
+    "title": "Mr. Vale’s Math Class",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues",
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-14T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Original venue describes live blues and funk.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/mr-vales-math-class-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/mr-vales-math-class-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original venue describes live blues and funk.",
+      "urls": [
+        "https://thegoodfoot.com/events/mr-vales-math-class-8pm-doors/"
+      ]
+    },
+    "doorsAt": "2027-01-14T20:00:00-08:00"
   },
   {
     "id": "auto-turn-turn-turn-2027-01-14-a8a4ffd6ff2c",
@@ -83192,6 +85015,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wilfs-barbara-lusch-friends-2027-01-15",
+    "title": "Barbara Lusch & Friends",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T19:00:00-08:00",
+    "endsAt": "2027-01-15T21:30:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "Barbara Lusch & Friends at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/barbara-lusch-friends-saturday-october-7/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/barbara-lusch-friends-saturday-october-7/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Barbara Lusch official artist biography",
+        "url": "https://www.barbaralusch.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Artist describes jazz interpretations and American Songbook repertoire.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/barbara-lusch-friends-saturday-october-7/",
+        "https://www.barbaralusch.com/"
+      ]
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-01-15-4352f72b0bbf",
     "title": "BIG G and THE FUNKY FELLAS",
     "subtitle": "Original venue listing · showtime verified",
@@ -83463,6 +85339,98 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "the-get-down-one-way-out-pdx-2027-01-15",
+    "title": "One Way Out PDX",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$19.17 including fees",
+    "free": false,
+    "age": "21+",
+    "description": "Allman Brothers tribute.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/one-way-out-218422",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/one-way-out-218422",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Allman Brothers tribute.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/one-way-out-218422"
+      ]
+    },
+    "doorsAt": "2027-01-15T19:00:00-08:00"
+  },
+  {
+    "id": "white-eagle-saloon-rhapsody-in-red-2027-01-15",
+    "title": "Rhapsody in Red",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Grateful Dead and Jerry Garcia tribute.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279917-rhapsody-in-red",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279917-rhapsody-in-red",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Grateful Dead and Jerry Garcia tribute.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279917-rhapsody-in-red"
+      ]
+    },
+    "doorsAt": "2027-01-15T19:30:00-08:00"
   },
   {
     "id": "auto-mission-theater-2027-01-15-0b300b454546",
@@ -84084,6 +86052,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "laurelthirst-public-house-josh-cole-s-bluegrass-matinee-2027-01-16",
+    "title": "Josh Cole’s Bluegrass Matinee",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-16T13:00:00-08:00",
+    "endsAt": "2027-01-16T15:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Original calendar specifies this dated bluegrass matinee.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/josh-coles-bluegrass-matinee-11/var/ri-2.l-L1/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/josh-coles-bluegrass-matinee-11/var/ri-2.l-L1/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original calendar specifies this dated bluegrass matinee.",
+      "urls": [
+        "https://laurelthirst.com/events/josh-coles-bluegrass-matinee-11/var/ri-2.l-L1/"
+      ]
+    }
+  },
+  {
     "id": "pdx-subvert-6afb41fd1d6647febd8712f3",
     "title": "Jonny Fest 2: Thee Cormans / Guantanamo Baywatch / Observers / Sloppy Kisses / Dark/Light / Rickets / Queens of Punk / Noxeema / DJ Truhn Juice",
     "category": "Music",
@@ -84608,6 +86621,53 @@ window.SHOWS_EVENTS = [
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "the-goodfoot-jujuba-2027-01-16",
+    "title": "Jujuba",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Global & traditional",
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-16T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$20",
+    "free": false,
+    "age": "Not published",
+    "description": "Live Afrobeat, Juju and funk.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/jujuba-8pm-doors-note-early-show/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/jujuba-8pm-doors-note-early-show/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live Afrobeat, Juju and funk.",
+      "urls": [
+        "https://thegoodfoot.com/events/jujuba-8pm-doors-note-early-show/"
+      ]
+    },
+    "doorsAt": "2027-01-16T20:00:00-08:00"
   },
   {
     "id": "auto-showdown-2027-01-16-0184c923b951",
@@ -86178,6 +88238,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "the-goodfoot-trio-of-boom-2027-01-19",
+    "title": "Trio of Boom",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-19T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$8",
+    "free": false,
+    "age": "Not published",
+    "description": "Live funk organ trio. Original page states doors, not performance start.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-3/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live funk organ trio. Original page states doors, not performance start.",
+      "urls": [
+        "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-3/"
+      ]
+    },
+    "doorsAt": "2027-01-19T20:00:00-08:00"
+  },
+  {
     "id": "auto-dantes-2027-01-19-41d35dee75e0",
     "title": "DOMINIQUE & THE DIAMONDS with Satán Es Real",
     "subtitle": "Source-discovered venue event · details need review",
@@ -86744,6 +88850,43 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wilfs-john-jaqua-solo-piano-2027-01-21",
+    "title": "John Jaqua — Solo Piano",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-21T18:00:00-08:00",
+    "endsAt": "2027-01-21T20:00:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "John Jaqua — Solo Piano at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/john-jaqua/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/john-jaqua/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage"
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-21-1031e59ce634",
     "title": "CHARLES & RITCHIE // BULL THISTLE // THE DOUBT",
     "subtitle": "Source-discovered venue event · details need review",
@@ -87126,6 +89269,52 @@ window.SHOWS_EVENTS = [
       "sourceId": "holocene",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "the-goodfoot-wrath-of-kahn-jerry-garcia-tribute-2027-01-21",
+    "title": "Wrath of Kahn: Jerry Garcia Tribute",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-21T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$8",
+    "free": false,
+    "age": "Not published",
+    "description": "Jerry Garcia tribute.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/wrath-of-kahn-jerry-garcia-tribute-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/wrath-of-kahn-jerry-garcia-tribute-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Jerry Garcia tribute.",
+      "urls": [
+        "https://thegoodfoot.com/events/wrath-of-kahn-jerry-garcia-tribute-8pm-doors/"
+      ]
+    },
+    "doorsAt": "2027-01-21T20:00:00-08:00"
   },
   {
     "id": "auto-dantes-2027-01-21-067c1986923c",
@@ -87646,6 +89835,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "the-get-down-free-whenever-midpak-2027-01-22",
+    "title": "Free Whenever / Midpak",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock",
+      "Funk & disco",
+      "R&B & soul",
+      "Reggae & ska"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-22T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$19.17",
+    "free": false,
+    "age": "21+",
+    "description": "Venue describes psychedelic funk, soul and dub reggae.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/free-whenever-midpak-218464",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/free-whenever-midpak-218464",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes psychedelic funk, soul and dub reggae.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/free-whenever-midpak-218464"
+      ]
+    },
+    "doorsAt": "2027-01-22T19:00:00-08:00"
+  },
+  {
     "id": "auto-showdown-2027-01-22-d8e3688106dd",
     "title": "Jacob Weldon & the Cobras and Aaron McDonnell with Dance Lessons by Robbie",
     "subtitle": "Source-discovered venue event · details need review",
@@ -87792,6 +90030,73 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "high-limit-room-punks-at-the-high-limit-sad-time-productions-2027-01-22",
+    "title": "Punks at the High Limit — Sad Time Productions",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-22T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$10 advance / $12 day of show (flyer)",
+    "free": null,
+    "age": "All ages",
+    "description": "Sad Time Productions’ original flyer confirms Friday January 22, doors 7 PM, music 8 PM and all ages. Streetwalker Barbie, Kids on Fire, Of Wires and NOR/ME are billed.",
+    "source": "High Limit Room · original Afton-hosted event flyer",
+    "url": "https://cdn2.aftontickets.com/event_images/30062_701x397.68271797388872.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Limit Room · original Afton-hosted event flyer",
+        "url": "https://cdn2.aftontickets.com/event_images/30062_701x397.68271797388872.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated event index (corroboration only)",
+        "url": "https://www.pdxafterdark.com/venues/high-limit-room",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "doorsAt": "2027-01-22T19:00:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "Organizer’s titled punk bill is corroborated by venue-specific dated roster.",
+      "urls": [
+        "https://cdn2.aftontickets.com/event_images/30062_701x397.68271797388872.jpg"
+      ]
+    },
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/30062_701x397.68271797388872.jpg",
+      "sourceUrl": "https://cdn2.aftontickets.com/event_images/30062_701x397.68271797388872.jpg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
     }
   },
   {
@@ -88731,6 +91036,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wilfs-paula-byrne-friends-2027-01-23",
+    "title": "Paula Byrne & Friends",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-23T19:00:00-08:00",
+    "endsAt": "2027-01-23T21:30:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "Paula Byrne & Friends at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/paula-bryne/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/paula-bryne/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original venue listing describes jazz.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/paula-bryne/"
+      ]
+    }
+  },
+  {
     "id": "extradition-plays-byrd-2027-01-23",
     "title": "Extradition Plays Byrd — Concert 3",
     "subtitle": "Original source · editorial review",
@@ -88847,6 +91197,55 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
+  },
+  {
+    "id": "the-goodfoot-banshee-tree-sean-mclean-s-vibetenders-2027-01-23",
+    "title": "Banshee Tree / Sean McLean’s Vibetenders",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Rock",
+      "Funk & disco",
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$15",
+    "free": false,
+    "age": "Not published",
+    "description": "Live bill; original title establishes 8 PM doors, calendar lists 9 PM without explicitly labeling performance time.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/banshee-tree-sean-mcleans-vibetenders-8pm-doors-note-earlier-start-time/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/banshee-tree-sean-mcleans-vibetenders-8pm-doors-note-earlier-start-time/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live bill; original title establishes 8 PM doors, calendar lists 9 PM without explicitly labeling performance time.",
+      "urls": [
+        "https://thegoodfoot.com/events/banshee-tree-sean-mcleans-vibetenders-8pm-doors-note-earlier-start-time/"
+      ]
+    },
+    "doorsAt": "2027-01-23T20:00:00-08:00"
   },
   {
     "id": "auto-aladdin-theater-2027-01-23-2e1b0106ae44",
@@ -89283,6 +91682,52 @@ window.SHOWS_EVENTS = [
     ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "the-get-down-come-back-to-earth-mac-miller-live-band-tribute-2027-01-23",
+    "title": "Come Back to Earth: Mac Miller Live Band Tribute",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Hip-hop & rap"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-23T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$29.31",
+    "free": false,
+    "age": "21+",
+    "description": "Official ticket explicitly identifies a live band tribute.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/come-back-to-earth-mac-miller-live-band-tribute-211846",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/come-back-to-earth-mac-miller-live-band-tribute-211846",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Official ticket explicitly identifies a live band tribute.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/come-back-to-earth-mac-miller-live-band-tribute-211846"
+      ]
+    },
+    "doorsAt": "2027-01-23T20:00:00-08:00"
   },
   {
     "id": "auto-dantes-2027-01-23-8e200ad20dfc",
@@ -90013,6 +92458,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "the-get-down-city-of-the-sun-2027-01-24",
+    "title": "City of the Sun",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Original listing describes instrumental desert and surf rock.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/city-of-the-sun-198494",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published listed clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/city-of-the-sun-198494",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original listing describes instrumental desert and surf rock.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/city-of-the-sun-198494"
+      ]
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-24-f9a1c6b070d7",
     "title": "Sunday Session Presents DJ Renz",
     "subtitle": "Source-discovered venue event · details need review",
@@ -90684,6 +93174,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "the-goodfoot-trio-of-boom-2027-01-26",
+    "title": "Trio of Boom",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-26T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$8",
+    "free": false,
+    "age": "Not published",
+    "description": "Live funk organ trio. Original page states doors, not performance start.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live funk organ trio. Original page states doors, not performance start.",
+      "urls": [
+        "https://thegoodfoot.com/events/trio-of-boom-8pm-doors-2/"
+      ]
+    },
+    "doorsAt": "2027-01-26T20:00:00-08:00"
+  },
+  {
     "id": "auto-high-water-2027-01-26-81ecf6dbb53f",
     "title": "Karaoke Night - Free!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -91325,6 +93861,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wilfs-clay-giberson-solo-piano-2027-01-28",
+    "title": "Clay Giberson — Solo Piano",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-28T18:00:00-08:00",
+    "endsAt": "2027-01-28T20:00:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "Clay Giberson — Solo Piano at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/clay-giberson-solo-piano/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/clay-giberson-solo-piano/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original venue listing describes jazz piano.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/clay-giberson-solo-piano/"
+      ]
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-28-e46493e42711",
     "title": "DJ ASPEN",
     "subtitle": "Source-discovered venue event · details need review",
@@ -91425,6 +94006,53 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
+    }
+  },
+  {
+    "id": "the-get-down-champagne-bubblebath-2027-01-28",
+    "title": "Champagne Bubblebath",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Hip-hop & rap"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-28T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Get Down",
+    "address": "680 SE 6th Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Official listing describes psychedelic funk, soul and instrumental hip-hop.",
+    "source": "The Get Down · official ticket listing",
+    "url": "https://www.tixr.com/groups/thegetdownpdx/events/champagne-bubblebath-213475",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published listed clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Get Down · official ticket listing",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/champagne-bubblebath-213475",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Official listing describes psychedelic funk, soul and instrumental hip-hop.",
+      "urls": [
+        "https://www.tixr.com/groups/thegetdownpdx/events/champagne-bubblebath-213475"
+      ]
     }
   },
   {
@@ -92151,6 +94779,51 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "wilfs-tony-pacini-jazz-piano-with-ed-bennett-and-tim-rapp-2027-01-29",
+    "title": "Tony Pacini Jazz Piano with Ed Bennett and Tim Rapp",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-29T19:00:00-08:00",
+    "endsAt": "2027-01-29T21:30:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Not published",
+    "description": "Tony Pacini Jazz Piano with Ed Bennett and Tim Rapp at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Original title identifies jazz piano.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/"
+      ]
     }
   },
   {
@@ -93140,6 +95813,51 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "wilfs-billie-eidson-friends-2027-01-30",
+    "title": "Billie Eidson & Friends",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-30T19:00:00-08:00",
+    "endsAt": "2027-01-30T21:30:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$10 cover; $20 per person minimum purchase",
+    "free": null,
+    "age": "Minors welcome",
+    "description": "Billie Eidson & Friends at Wilfs. Published live performance time; venue requests reservations.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/billie-eidson-vocals-and-incredible-music/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/billie-eidson-vocals-and-incredible-music/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Venue describes jazz standards and live ensemble.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/billie-eidson-vocals-and-incredible-music/"
+      ]
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-01-30-0fcd73a773d5",
     "title": "Come On, Let’s Go! – Buddy Holly & Ritchie Valens Tribute",
     "subtitle": "Original venue listing · showtime verified",
@@ -93969,6 +96687,52 @@ window.SHOWS_EVENTS = [
       "sourceId": "holocene",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "the-goodfoot-shafty-the-walkaways-2027-01-30",
+    "title": "Shafty / The Walkaways",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-30T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Live rock bill; original listing states 9 PM doors.",
+    "source": "The Goodfoot · original event listing",
+    "url": "https://thegoodfoot.com/events/shafty-the-walkaways-9pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published doors clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · original event listing",
+        "url": "https://thegoodfoot.com/events/shafty-the-walkaways-9pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live rock bill; original listing states 9 PM doors.",
+      "urls": [
+        "https://thegoodfoot.com/events/shafty-the-walkaways-9pm-doors/"
+      ]
+    },
+    "doorsAt": "2027-01-30T21:00:00-08:00"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-30-3a9b84542ea7",
@@ -95762,6 +98526,64 @@ window.SHOWS_EVENTS = [
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "high-limit-room-sister-wife-sex-strike-2027-02-05",
+    "title": "Sister Wife Swan Song — Sister Wife Sex Strike / Doom Scroll",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-05T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Doom Scroll’s official tour confirms the February 5 Portland bill with Sister Wife Sex Strike and lists 7 PM. The Afton-hosted final Portland show image corroborates the headliner. Secondary doors and music clocks differ from artist tour; listed clock is not asserted as performance time.",
+    "source": "Doom Scroll · original tour date",
+    "url": "https://www.doomscrollband.com/tour",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Doom Scroll · original tour date",
+        "url": "https://www.doomscrollband.com/tour",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Original Afton-hosted final Portland show image",
+        "url": "https://cdn2.aftontickets.com/event_images/28586_701x397.62101790706095.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated bill",
+        "url": "https://dopdx.com/events/2027/2/5/sister-wife-swan-song-tickets",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage"
   },
   {
     "id": "auto-turn-turn-turn-2027-02-05-fc790c00d9ce",
@@ -108829,6 +111651,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "pdx-jazz-emmylou-harris-daniel-lanois-2027-03-05",
+    "title": "Emmylou Harris with The Daniel Lanois Trio",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Country",
+      "Folk & bluegrass",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-05T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Arlene Schnitzer Concert Hall",
+    "address": "1037 SW Broadway, Portland, OR 97205",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Portland Jazz Festival performance with Daniel Lanois Trio opening. Original Portland’5 event listing gives 7 PM; promoter confirms the date, venue and bill.",
+    "source": "Portland’5 original event",
+    "url": "https://www.portland5.com/event/emmylou-harris-special-guests-opening-night-daniel-lanois-trio",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Portland’5 original event",
+        "url": "https://www.portland5.com/event/emmylou-harris-special-guests-opening-night-daniel-lanois-trio",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "PDX Jazz official announcement",
+        "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "PDX Jazz original festival announcement describes Harris as spanning country, folk and rock.",
+      "urls": [
+        "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027"
+      ]
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-03-05-b0a8ace44ad0",
     "title": "Kneebody - Early Show",
     "subtitle": "Source-discovered venue event · details need review",
@@ -108979,6 +111855,58 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "pdx-jazz-christopher-brown-2027-03-05",
+    "title": "Christopher Brown Quartet — First Call Artist Showcase",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-05T20:00:00-08:00",
+    "endsAt": "2027-03-05T21:30:00-08:00",
+    "venue": "The Old Church Concert Hall",
+    "address": "1422 SW 11th Ave, Portland, OR 97201",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Portland Jazz Festival quartet with John Nastos, Greg Goebel, Garrett Baxter and Christopher Brown. Artist calendar confirms the 8–9:30 PM performance and address.",
+    "source": "Christopher Brown official event",
+    "url": "https://www.coutureofmusic.com/shows/2027/3/5/christopher-brown-quartet-pdx-jazz-festival",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Christopher Brown official event",
+        "url": "https://www.coutureofmusic.com/shows/2027/3/5/christopher-brown-quartet-pdx-jazz-festival",
+        "kind": "artist",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "PDX Jazz official performer event",
+        "url": "https://www.pdxjazz.org/christopher-brown",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "PDX Jazz identifies the quartet’s jazz program.",
+      "urls": [
+        "https://www.pdxjazz.org/christopher-brown"
+      ]
     }
   },
   {
@@ -110345,6 +113273,51 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "pdx-jazz-helen-sung-2027-03-09",
+    "title": "Helen Sung Oracles Quartet with Kerry Politzer",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-03-09T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Old Church Concert Hall",
+    "address": "1422 SW 11th Ave, Portland, OR 97201",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Portland Jazz Festival concert. Original promoter confirms the date, room and performers; exact performance time remains unverified.",
+    "source": "PDX Jazz official performer event",
+    "url": "https://www.pdxjazz.org/helen-sung",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "PDX Jazz official performer event",
+        "url": "https://www.pdxjazz.org/helen-sung",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Promoter identifies pianist and composer’s jazz program.",
+      "urls": [
+        "https://www.pdxjazz.org/helen-sung"
+      ]
     }
   },
   {
