@@ -776,3 +776,27 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert(auditRedRoom(snapshot));
  function auditRedRoom(rows){return rows.filter(e=>e.url==="https://aftontickets.com/event/buyticket/1g9gl1zwx8").length===2;}
 }
+
+// Follow-up: separate same-day Haywire occurrences, original clocks, no invented artists.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const batch=snapshot.filter(e=>e.addedIn==="2026-12-27-high-limit-followup-roster");
+ assert.equal(batch.length,8);
+ assert(batch.every(e=>e.eventFormat==="live" && e.url.startsWith("https://aftontickets.com/event/buyticket/")));
+ const haywire=batch.filter(e=>e.title.startsWith("Haywire"));
+ assert.equal(haywire.length,2);
+ assert.equal(new Set(haywire.map(e=>e.url)).size,2);
+ assert.deepEqual(haywire.map(e=>e.startsAt),["2027-03-16T17:30:00-07:00","2027-03-16T21:30:00-07:00"]);
+ assert(!reviewedListeningBill(haywire[1]).rosterComplete);
+ const chamber=batch.find(e=>e.title.startsWith("Chamber"));
+ assert.equal(chamber.startTimeKind,"date-only");
+ assert(!reviewedListeningBill(chamber).rosterComplete);
+ const road=snapshot.find(e=>e.id==="auto-sos-booking-2027-02-18-fefdd035f24f");
+ assert.equal(road.startsAt,"2027-02-18T19:00:00-08:00");
+ assert.equal(reviewedListeningBill(road).acts.length,4);
+ const fest=snapshot.find(e=>e.id==="high-limit-two-piece-fest-2027-02-06");
+ assert.equal(fest.startsAt,"2027-02-06T12:00:00-08:00");
+ assert.equal(reviewedListeningBill(fest).acts.length,15);
+}

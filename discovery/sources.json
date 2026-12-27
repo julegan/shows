@@ -157,7 +157,7 @@
       "name": "High Limit Room",
       "status": "adapter-needed",
       "priority": "highest",
-      "reason": "Official High Limit Room /shows/ renders a public Afton listing widget in a normal browser (28 upcoming cards observed December 27, 2026); its Buy Tickets buttons open individual official event pages. Static feed/authorized API still not established. Investigate bounded review-only rendered public page extraction or a venue-provided calendar/ICS export; no private API or reuse of widget keys as credentials. Retain holds for unseen pages, ambiguous multi-day clocks and unverified rosters.",
+      "reason": "Official High Limit Room /shows/ renders a public Afton listing widget in a normal browser (28 upcoming cards observed December 27, 2026; scrolling loads further cards until all 28 are visible); its Buy Tickets buttons open individual official event pages. Static feed/authorized API still not established. Investigate bounded review-only rendered public page extraction or a venue-provided calendar/ICS export; no private API or reuse of widget keys as credentials. Require full pagination/card-count reconciliation, distinct ticket identifiers for same-day sets, explicit Pacific date/time validation and holds for conflicting clocks, roster spellings or multi-day details. Retain review-only intake and do not infer cancellations from missing cards.",
       "venueRegistryId": "high-limit-room",
       "url": "https://highlimitroompdx.com/shows/",
       "baseUrl": "https://highlimitroompdx.com",
