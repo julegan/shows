@@ -4,6 +4,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 26 — Priority ingestion and listening recovery (proposed)
+
+#398 merged: exact 62-row audit found zero currently configured Bandcamp players or verified link-only references among those additions. Researched the eight P0 bills. Persisted six independently corroborated listening identities for three bills: Carny Cumm (original embed metadata resolves to the artist’s live release; audio playback not tested), Zap Pack, Assistant Manager, Freak Mountain Ramblers, Chance Hayden and Jackie Gage. Five exact release links lack independently verified numeric embed IDs and remain link-only; Fo/Po and the other P0 acts/repertoire or unnamed ensemble members remain unresolved. No name-only global bindings, source priority change or invented recording IDs. Broader 54 added P1+ bills still need artist-level research.
+
+Original Wilfs monthly calendar exposes a public iCalendar export. Added bounded, fixture-tested review-only reader to existing source scout and PR smoke checks; no new trigger, source trust, or importer activation. Exact exported clock is not proof of performance time, including December 31 dinner versus show; closures, recurrence, and conflicts remain held. Live runner proof pending. High Limit Room Afton original feed, Goodfoot access, and McMenamins room adapters remain priority ingestion work. See discovery/wilfs-jazz-coverage.md.
+
 ## December 26 — Deep live music coverage and first workflow verification (proposed)
 
 After #395 merged, [daily refresh](https://github.com/julegan/shows/actions/runs/52029008121), [source scout](https://github.com/julegan/shows/actions/runs/52029008191) and [publication](https://github.com/julegan/shows/actions/runs/52029008139) completed successfully; publication's byte/receipt verification step passed. Refresh proposed four records (none auto-published); three enabled sources were empty/failed/partial (Stumptown, A Beat Happening and Lonely God). The scout attempted 34 pages, three failed, and 28 new research links surfaced. Only seven came from music-focused sources, including artist reviews and a venue homepage; 20 came from Rae Loft. Success is not coverage. #392's proposals did not overlap the reviewed venue/date identities here.

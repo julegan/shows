@@ -698,3 +698,19 @@ for(const [id,name,url] of newLinks){
 const vf=make("verdant",{title:"Verdant Force",sourcePerformers:[{name:"Verdant Force",urls:["https://blackwaterrecords.bandcamp.com/"]}]});
 assert(!program.prepare([vf])[0].musicLineup?.length);
 console.log("PASS — exact Coffin Club NYE featuring, common doors time, status safeguards, and next listening batch");
+
+// Newly merged deep-coverage batch: original flyer-specific or exact dated
+// bill identities, not global artist-name heuristics.
+{
+  const fs=require("node:fs");
+  const {parseFile}=require("../scripts/discover-events");
+  const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+  const prepared=program.prepare(snapshot).filter(e=>e.addedIn==="2026-12-26-deep-live-music-coverage");
+  assert.equal(prepared.length,62);
+  const carny=prepared.find(e=>e.id==="high-limit-room-carny-cumm-zap-pack-assistant-manager-fo-po-2026-12-26");
+  assert.equal(carny.musicLineup.find(a=>a.artistId==="carny-cumm-pdx").albumId,"1005338709");
+  assert.deepEqual(carny.musicLineup.filter(program.playerType).map(a=>a.name),["Carny Cumm"]);
+  assert.deepEqual(carny.musicLineup.filter(a=>!program.playerType(a)).map(a=>a.name),["Zap Pack","Assistant Manager"]);
+  assert(!program.prepare([{...carny,id:"unreviewed-copy",musicLineup:undefined}])[0].musicLineup?.length,"Do not assign a reviewed bill to a name-only occurrence");
+  assert.equal(prepared.filter(e=>e.musicLineup?.length).length,3);
+}

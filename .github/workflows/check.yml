@@ -35,6 +35,13 @@ jobs:
           node --check scripts/backfill-artwork.js
           node tests/artwork.js
 
+      - name: Validate Wilfs original calendar export boundaries
+        run: node tests/wilfs-calendar-export.js
+
+      - name: Observe Wilfs original iCalendar export (review-only)
+        continue-on-error: true
+        run: node scripts/wilfs-calendar-export.js
+
       - name: Verify event deep links and sharing
         run: node tests/share-links.js
 

@@ -1,0 +1,26 @@
+"use strict";
+const assert=require("node:assert/strict"),{parse,eventUrl,fetchExport,EXPORT}=require("../scripts/wilfs-calendar-export");
+const calendar=(...events)=>["BEGIN:VCALENDAR","VERSION:2.0",...events.flatMap(e=>["BEGIN:VEVENT",...e,"END:VEVENT"]),"END:VCALENDAR",""].join("\r\n");
+const event=(id,title,start,extra=[])=>["UID:"+id,"SUMMARY:"+title,"URL:https://wilfsrestaurant.com/event/"+id+"/",start,...extra];
+const rows=parse(calendar(
+ event("tony","New Year’s Eve: Tony Pacini Trio","DTSTART;TZID=America/Los_Angeles:20261231T170000",["LOCATION:Wilfs Restaurant"]),
+ event("closed","Closed for private event","DTSTART;VALUE=DATE:20270101"),
+ event("jazz","Ron Steen Vocal Jazz Jam","DTSTART:20261231T030000Z"),
+ event("repeat","Jazz Trio","DTSTART;TZID=America/Los_Angeles:20270102T190000",["RRULE:FREQ=WEEKLY"]),
+ event("floating","Jazz Quartet","DTSTART:20270103T190000"),
+ event("conflict","Jazz Quartet","DTSTART;TZID=America/Los_Angeles:20270104T190000",["LOCATION:Other Hall"]),
+ event("same","First","DTSTART;TZID=America/Los_Angeles:20270105T190000"),
+ event("same","Second","DTSTART;TZID=America/Los_Angeles:20270105T190000")
+));
+assert.equal(rows[0].disposition,"lead");assert.equal(rows[0].exportedTime.clockUtc,"2027-01-01T01:00:00.000Z");assert.match(rows[0].reason,/performance clock/);
+assert.equal(rows[1].disposition,"hold");assert.equal(rows[2].date,"2026-12-30");assert(rows.slice(3).every(x=>x.disposition==="hold"));
+assert.equal(eventUrl("https://example.com/event/jazz/"),null);
+assert.throws(()=>parse("<html>Blocked</html>"));assert.throws(()=>parse(calendar()));
+(async()=>{
+ const input=calendar(event("trio","Jazz Trio","DTSTART;TZID=America/Los_Angeles:20270108T190000"));
+ const found=await fetchExport(async(url,options)=>{assert.equal(url,EXPORT);assert.equal(options.redirect,"error");return new Response(input,{headers:{"content-type":"text/calendar"}});});
+ assert.equal(found.length,1);
+ await assert.rejects(()=>fetchExport(async()=>new Response("blocked",{status:403})),/403/);
+ await assert.rejects(()=>fetchExport(async()=>new Response("<html>blocked</html>",{headers:{"content-type":"text/html"}})),/non-calendar/);
+ console.log("PASS — Wilfs original ICS bounded date/URL leads, closure/status/recurrence/location and conflict holds, no publication");
+})().catch(e=>{console.error(e);process.exitCode=1;});
