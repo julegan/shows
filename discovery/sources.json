@@ -855,6 +855,50 @@
       "baseUrl": "https://jigsaw-records.com",
       "reason": "Original all-ages record-shop show roster identifies January 15 Baby Grendel, January 16 Beepsters and January 23 indiepop leads; the roster omits year/clock. Hold until dated artist or original flyer evidence confirms current occurrences.",
       "scoutWatch": true
+    },
+    {
+      "id": "white-eagle-saloon",
+      "name": "White Eagle Saloon",
+      "venue": "White Eagle Saloon",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "url": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "baseUrl": "https://www.mcmenamins.com",
+      "reason": "Original venue calendar and individual event pages supplied eight absent dated live bills. Adapt existing McMenamins pattern only after distinct room/date and year checks.",
+      "scoutWatch": true
+    },
+    {
+      "id": "get-down-tixr",
+      "name": "The Get Down — official Tixr group",
+      "venue": "The Get Down",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "url": "https://www.tixr.com/groups/thegetdownpdx",
+      "baseUrl": "https://www.tixr.com",
+      "reason": "Original ticket group and event FAQs supplied eight absent concerts; validate provider event ID and Portland room, local date and time semantics before any adapter. Existing source diagnostic is not an enabled importer.",
+      "scoutWatch": true
+    },
+    {
+      "id": "als-den",
+      "name": "Al’s Den",
+      "venue": "Al’s Den",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "url": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "baseUrl": "https://www.mcmenamins.com",
+      "reason": "Original venue cards supplied two missing live concerts. Differentiate Al’s Den from Crystal Ballroom and adjacent rooms.",
+      "scoutWatch": true
+    },
+    {
+      "id": "oregon-symphony",
+      "name": "Oregon Symphony concert calendar",
+      "venue": "Multiple Portland halls",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "url": "https://orsymphony.org/calendar",
+      "baseUrl": "https://orsymphony.org",
+      "reason": "Original concert season roster identifies distinct dates and rooms, including the two New Year concerts. Calendar also lists non-Portland halls; verify exact Portland physical location and date before each event.",
+      "scoutWatch": true
     }
   ],
   "editorialPriority": [
