@@ -749,6 +749,30 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["beast-parade-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["its-you-its-me-and-theres-dancing-pdx","left-on-read-pdx","let-them-eat-horses-oakland","beast-parade-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
+}
+
+// Original Afton ticket roster captures complete billing without inventing recording IDs.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const batch=snapshot.filter(e=>e.addedIn==="2026-12-27-high-limit-original-ticket-recovery");
+ assert.equal(batch.length,7);
+ assert.equal(batch.filter(e=>e.eventFormat==="live").length,6);
+ const emo=batch.find(e=>e.id==="high-limit-room-qpxvngm19e-2026-12-28");
+ const prepared=program.prepare([emo])[0];
+ assert.equal(reviewedListeningBill(emo).acts.length,7);
+ assert.equal(prepared.musicLineup.length,3);
+ assert(prepared.musicLineup.every(a=>!program.playerType(a)),"Official catalog links are not verified embeds");
+ assert(!program.prepare([{...emo,id:"unverified-copy"}])[0].musicLineup?.length,"No name-only or copied bill match");
+ const pandemonium=batch.find(e=>e.id==="high-limit-room-3px8g540j1-2027-01-05");
+ const house=program.prepare([pandemonium])[0].musicLineup.find(a=>a.artistId==="house-of-warmth-pdx");
+ assert(house && !program.playerType(house));
+ const nye=snapshot.find(e=>e.id==="high-limit-room-bloody-new-year-s-eve-2026-12-31");
+ assert.equal(nye.url,"https://aftontickets.com/event/buyticket/el95045mj2");
+ assert.equal(reviewedListeningBill(nye).acts.length,4);
+ assert(auditRedRoom(snapshot));
+ function auditRedRoom(rows){return rows.filter(e=>e.url==="https://aftontickets.com/event/buyticket/1g9gl1zwx8").length===2;}
 }
