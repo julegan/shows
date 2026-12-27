@@ -827,11 +827,12 @@
       "id": "music-millennium",
       "name": "Music Millennium",
       "venue": "Music Millennium",
-      "status": "adapter-needed",
+      "status": "source-blocked",
       "priority": "editorial-active",
       "url": "https://musicmillennium.com/Events",
       "baseUrl": "https://musicmillennium.com",
-      "reason": "Original calendar confirms five dated live in-store performances; direct importer request returned HTTP 403. Retain specific event pages for manual review; seek authorized feed without bypassing access restrictions."
+      "reason": "Original calendar confirms five dated live in-store performances; direct importer request returned HTTP 403. Retain specific event pages for manual review; seek authorized feed without bypassing access restrictions.",
+      "scoutWatch": false
     },
     {
       "id": "laurelthirst",
@@ -841,7 +842,8 @@
       "priority": "editorial-active",
       "url": "https://laurelthirst.com/",
       "baseUrl": "https://laurelthirst.com",
-      "reason": "Original event detail and public calendar export confirm live independent bills. Export includes long historical archive and recurring entries; validate occurrence semantics before automated review. Select event-specific original listings in manual review."
+      "reason": "Original event detail and public calendar export confirm live independent bills. Export includes long historical archive and recurring entries; validate occurrence semantics before automated review. Select event-specific original listings in manual review.",
+      "scoutWatch": true
     },
     {
       "id": "my-vinyl-underground",
@@ -851,7 +853,8 @@
       "priority": "editorial-active",
       "url": "https://jigsaw-records.com/pages/shows-at-the-shop",
       "baseUrl": "https://jigsaw-records.com",
-      "reason": "Original all-ages record-shop show roster identifies January 15 Baby Grendel, January 16 Beepsters and January 23 indiepop leads; the roster omits year/clock. Hold until dated artist or original flyer evidence confirms current occurrences."
+      "reason": "Original all-ages record-shop show roster identifies January 15 Baby Grendel, January 16 Beepsters and January 23 indiepop leads; the roster omits year/clock. Hold until dated artist or original flyer evidence confirms current occurrences.",
+      "scoutWatch": true
     }
   ],
   "editorialPriority": [

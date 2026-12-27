@@ -3,8 +3,8 @@
   "purpose": "Portland city music venue source-of-truth for comprehensive event collection. Venue inclusion is not a genre filter.",
   "scope": "Portland, Oregon city limits",
   "policy": {
-    "priority": "Full active music/DIY coverage encompasses BOTH preferred and additional relevant scene venues (editorialActiveVenueIds = preferred + scene). These groups have equal editorial research priority; only secondary coverage is deprioritized. Source ingestion readiness and remaining setup work are independent. Do not invent shows or pad unrelated programming to meet event counts.",
-    "publication": "Importers propose source-linked events and artwork for review; only approved GitHub PRs reach main; portfolio sync is separately reviewed.",
+    "priority": "Complete verified live music coverage across all venue groups and genres. Programming evidence and unresolved coverage gaps determine research effort; venue preference never excludes or demotes a confirmed music lead below nonmusic. Source readiness is separate.",
+    "publication": "Importers propose source-linked events and artwork via review, except the existing narrowly authorized independently verified append-only bot lane. Portfolio sync retains separate review safeguards.",
     "uncertainty": "Do not invent missing showtimes, admission, genre, ages, images, or venue status. Hold conflicting facts. No anti-bot bypass.",
     "image": "Capture source-provided event flyers/photos and attribution when available; validate event specificity, legal embedding rights and failures before displaying; do not generate graphics."
   },
@@ -712,9 +712,9 @@
     ]
   },
   "editorialPreferencePolicy": {
-    "preferred": "Explicit user favorites and previously selected priority venues. Research and intake these at the same full-active priority as other relevant scene venues; do not treat this list as a strict rank.",
-    "scene": "Fully relevant additional venues: just as eligible for active coverage, source research, and adapter investment as preferred venues. This category distinguishes provenance of preference, NOT lower editorial priority.",
-    "secondary": "Keep approved events; No Fun and Starday are collected for review at secondary priority, after active-scene sources. Do not prioritize fresh broad discovery at the changed-purpose Fixin' To unless a bill merits special consideration or user requests it.",
+    "preferred": "Explicit owner favorites and previously selected priority venues. Active coverage and source research; this is not a strict rank or a genre inference.",
+    "scene": "Other fully relevant venues: active coverage, source research and adapter investment. Programming evidence and unresolved gaps guide effort; no automatic inferiority compared with preferred venues.",
+    "secondary": "Keep approved events; No Fun and Starday are collected for review after active-scene sources. Verified live music at these or the changed-purpose Fixin' To remains fully eligible, and missing music and source gaps remain in the coverage worklist.",
     "access": "An absent, blocked, unfinished, or unopenable feed is an engineering gap, never evidence of zero shows or a reason to lower editorial priority."
   },
   "editorialActiveVenueIds": [

@@ -13,10 +13,11 @@ const MAX_REGISTRY_PAGES=20;
 const EVENT_RX=/\b(?:event|market|bazaar|fair|festival|fest|show|showcase|concert|gig|tickets?|live[\s-]?music|open[\s-]?mic|cypher|beat[\s-]?battle|listening[\s-]?party|pop[\s-]?up|holiday|calendar|vendors?|exhibition|makers?)\b/i;
 const SCENE_RX=/\b(?:goth(?:ic)?|darkwave|punk|hardcore|metal|indie|independent|zines?|small.press|oddities|oddity|curiosities|peculiar|occult|witch(?:y)?|spooky|horror|weird|diy|queer|lgbtq|vintage|flea|record|vinyl|makers?|arts?|comics?|nerdy?|geeks?|book(?:s)?|media|hip[\s-]?hop|rap(?:pers?|ping)?|r\s*&\s*b|rnb|neo[\s-]?soul|soul)\b/i;
 const STRONG_RX=/\b(?:goth(?:ic)?|darkwave|punk|hardcore|metal|indie|independent|zines?|small.press|oddities|oddity|curiosities|peculiar|occult|witch(?:y)?|spooky|horror|weird|diy|queer|lgbtq|vintage|flea|record|vinyl|comics?|nerdy?|geeks?|book(?:s)?|media|hip[\s-]?hop|rap(?:pers?|ping)?|r\s*&\s*b|rnb|neo[\s-]?soul|soul)\b/i;
+const CONCERT_RX=/\b(?:concert|gig|live[\s-]?music|live[\s-]?band|live[\s-]?performance|music[\s-]?show|recital|symphony|orchestra|chamber[\s-]?music|opera|tour[\s-]?dates?)\b/i;
 const MUSIC_RX=/\b(?:jazz|blues|hip[\s-]?hop|rap(?:pers?|ping)?|emcees?|boom[\s-]?bap|r\s*&\s*b|rnb|soul|neo[\s-]?soul|funk|disco|afrobeat|folk|acoustic|bluegrass|americana|country|reggae|ska|world[\s-]?music|electronic|techno|ambient|house[\s-]?music|pop|rock|concert|gig|live[\s-]?music|band|artist|tickets?)\b/i;
 // Explicit music-style labels are sufficient scene evidence for secondary discovery.
 // Avoid generic words such as "house", "world", "roots", or "experimental" alone.
-const STYLE_RX=/\b(?:jazz|blues|funk|soul|neo[\s-]?soul|gospel|afrobeat|afro[\s-]?fusion|highlife|soukous|cumbia|salsa|bachata|reggae|dub|ska|bluegrass|americana|folk[\s-]?music|folk[\s-]?concert|traditional[\s-]?music|global[\s-]?music|world[\s-]?music|electronic[\s-]?music|experimental[\s-]?music|noise[\s-]?music|ambient[\s-]?music|techno|drum[\s-]?(?:and|&)\s*bass|dnb|jungle[\s-]?music|breakcore|footwork[\s-]?music)\b/i;
+const STYLE_RX=/\b(?:classical[\s-]?music|chamber[\s-]?music|orchestral[\s-]?music|rock[\s-]?music|pop[\s-]?music|indie[\s-]?pop|power[\s-]?pop|k-pop|j-pop|country[\s-]?music|jazz|blues|funk|soul|neo[\s-]?soul|gospel|afrobeat|afro[\s-]?fusion|highlife|soukous|cumbia|salsa|bachata|reggae|dub|ska|bluegrass|americana|folk[\s-]?music|folk[\s-]?concert|traditional[\s-]?music|global[\s-]?music|world[\s-]?music|electronic[\s-]?music|experimental[\s-]?music|noise[\s-]?music|ambient[\s-]?music|techno|drum[\s-]?(?:and|&)\s*bass|dnb|jungle[\s-]?music|breakcore|footwork[\s-]?music)\b/i;
 const RUNWAY_RX=/\b(?:fashion[\s-]+(?:show|week|presentation)|runway|catwalk|collection[\s-]+(?:showcase|presentation))\b/i;
 const NON_RUNWAY_RX=/\b(?:apply|application|audition|casting|call\s+for|designer\s+package|vendor|class(?:es)?|workshop|sale|market|shopping|boutique|after[\s-]*party|recap|profile|portfolio|sponsor|press|volunteering)\b/i;
 const FALSE_URL=/\.(?:jpg|jpeg|png|webp|gif|svg|pdf|woff|css|js|mp3|mp4|ics)(?:$|[?#])/i;
@@ -82,13 +83,13 @@ function inspect(seed,html,knownUrls=new Set()){
   const directory=seed.kind==="secondary-discovery";
   // Secondary indexes contain ordinary shopping/holiday advertisements:
   // restrict them to independently scene-signaling anchor/URL text.
-  if(directory&&!(e&&scene))continue;
+  if(directory&&!(CONCERT_RX.test(hint)||e&&scene))continue;
   if(vendor&&!(external&&near&&(scene||/\b(?:website|organizer|publisher|press|artist)\b/i.test(a.label))))continue;
-  if(curated&&!(e&&(scene||near||music||nearMusic)||external&&(scene||music)))continue;
-  if(venue&&!(e||music||(external&&nearMusic)))continue;
+  if(curated&&!(CONCERT_RX.test(hint)||e&&(scene||near||music||nearMusic)||external&&(scene||music)))continue;
+  if(venue&&!(CONCERT_RX.test(hint)||e||music||(external&&nearMusic)))continue;
   if(!(directory||vendor||curated||venue))continue;
   if(/^(?:home|about|shop|contact|privacy|terms|menu|instagram|facebook|tiktok|subscribe|sign up|learn more)$/i.test(a.label)&&!scene&&!vendor)continue;
-  const rank=(scene?3:0)+(e?2:0)+(near?1:0)+(curated?1:0)+(vendor&&external&&near?2:0)+(music?3:0)+(venue&&nearMusic?2:0);
+  const rank=(CONCERT_RX.test(hint)?4:0)+(scene?3:0)+(e?2:0)+(near?1:0)+(curated?1:0)+(vendor&&external&&near?2:0)+(music?3:0)+(venue&&nearMusic?2:0);
   if(rank<3)continue;
   const type=e?"possible-event-or-market-link":venue?"possible-music-ticket-or-organizer-source":"possible-organizer-source";
   const row={url,titleHint:short(title),source:seed.id,from:seed.url,
@@ -103,15 +104,16 @@ function inspect(seed,html,knownUrls=new Set()){
 function registryVenueSeeds(sources=sourceRegistry,venues=venueRegistry,curated=seeds.seeds){
  const statuses=new Set(["adapter-needed","source-blocked","source-empty","reopening-watch"]);
  const groups=venues.editorialPreferenceGroups||{};
- const ids=[...new Set([...(groups.preferred||[]),...(groups.scene||[])])];
+ const ids=[...new Set([...(groups.preferred||[]),...(groups.scene||[]),...(groups.secondary||[])])];
  const byVenue=new Map((venues.venues||[]).map(v=>[v.id,v]));
  const bySource=new Map((sources.sources||[]).filter(x=>x.venueRegistryId).map(x=>[x.venueRegistryId,x]));
  const existing=new Set(curated.map(x=>canon(x.url,x.url)).filter(Boolean));
- const visited=new Set(),next=[],withoutUrl=[];
+ const visited=new Set(),next=[],withoutUrl=[],blocked=[];
  for(const id of ids){
   const v=byVenue.get(id);if(!v)throw Error("Unknown editorial venue "+id);
   const src=bySource.get(id);
   if(src?.status==="pilot-enabled")continue;
+  if(src?.scoutWatch===false&&src.status==="source-blocked"){blocked.push({id:src.id,name:src.name,status:src.status});continue;}
   if(!statuses.has(src?.status||v.ingestionStatus))continue;
   const url=src?.url||v.calendarUrl,verified=canon(url,url);
   if(!verified||verified!==url){
@@ -124,9 +126,35 @@ function registryVenueSeeds(sources=sourceRegistry,venues=venueRegistry,curated=
    kind:"original-venue",focus:"Editorially registered original venue source. Date/year, show clock, venue, promoter and room require independent event-specific review. "+
    (src?.status==="reopening-watch"?"Reopening unconfirmed.":"No complete active original importer.")});
  }
+ // Explicitly reviewed standalone music sources (e.g. record shops or DIY
+ // producers) need not have a registered physical venue to enter research.
+ // A denied connection is not retried or worked around by the scout.
+ for(const src of sources.sources||[]){
+  if(src.venueRegistryId)continue;
+  if(src.scoutWatch===false&&src.status==="source-blocked"){blocked.push({id:src.id,name:src.name,status:src.status});continue;}
+  if(src.scoutWatch!==true||src.status!=="adapter-needed")continue;
+  const url=canon(src.url,src.url);
+  if(!url||url!==src.url){withoutUrl.push({id:src.id,name:src.name,status:src.status});continue;}
+  if(existing.has(url)||visited.has(url))continue;
+  visited.add(url);
+  next.push({id:"registry-source-"+src.id,label:src.name+" — original music source watch",url,
+   kind:"original-venue",focus:"Explicitly reviewed original music calendar; event year, time, venue and identity still require verification."});
+ }
  if(next.length>MAX_REGISTRY_PAGES)throw Error("Too many registered original venue watches; review source scope before increasing bound");
- return {seeds:next,withoutUrl};
+ return {seeds:next,withoutUrl,blocked};
 }
+function rosterHint(seed,html){
+ if(seed.id!=="registry-source-my-vinyl-underground")return null;
+ const text=plain(html),start=text.search(/\bUPCOMING SHOWS\b/i);
+ if(start<0)return null;
+ const after=text.slice(start).replace(/^UPCOMING SHOWS\s*/i,"");
+ const boundary=after.search(/\b(?:Here are our past shows|PAST SHOWS|Flyers coming soon)\b/i);
+ if(boundary<0||boundary>550)return null;
+ const hint=after.slice(0,boundary).trim();
+ return hint||null;
+}
+function seedFocus(s){return /^(?:music-|registry-)/.test(s.id)?"music":"selective-culture";}
+function orderedSeeds(curated,registry){return [...curated,...registry].sort((a,b)=>Number(seedFocus(b)==="music")-Number(seedFocus(a)==="music"));}
 function localDay(now=new Date()){
  const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now).map(x=>[x.type,x.value]));
  return p.year+"-"+p.month+"-"+p.day;
@@ -163,11 +191,15 @@ async function retrieve(seed,request=fetch){
 function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],withoutUrl:[]}}){
  const out=["# Portland music & independent culture source scout — "+day,"",
   "**Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.","",
-  "This scout reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.","",
+  "This scout checks music sources and unconnected active-scene venue watches first; selective culture sources follow. It reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.","",
   "**"+checked.length+" source pages attempted; "+failures.length+" inaccessible/changed; "+newLeads.length+" newly discovered links; "+allLeads.length+" total recorded research leads.**","",
   "## Source health","",
   "| Page | Result | Candidate links |","| --- | --- | ---: |"];
  for(const s of checked)out.push("| "+short(s.label)+" | "+(s.error?"Error — "+short(s.error):"Read-only check succeeded")+" | "+s.count+" |");
+ const musicPages=checked.filter(s=>s.focus==="music");
+ out.push("","Music sources: "+musicPages.length+" attempted, "+musicPages.filter(s=>s.error).length+" failed, "+musicPages.reduce((n,s)=>n+s.count,0)+" candidate links. Remaining pages are selective culture.");
+ const hints=checked.filter(s=>s.rosterHint);
+ if(hints.length){out.push("","### Text-only original music rosters (unverified; check year and clock)","");for(const s of hints)out.push("- ["+short(s.label)+"]("+s.url+") · "+short(s.rosterHint)+" — original event identity/date/time still need review.");}
  out.push("","## Newly surfaced unverified music and culture leads","",
   "| Found at | Page or possible organizer | Type | Context |","| --- | --- | --- | --- |");
  if(!newLeads.length)out.push("| — | No new unverified URLs beyond previously recorded sources | — | — |");
@@ -175,12 +207,13 @@ function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],witho
   out.push("| "+short(x.source)+" | ["+short(x.titleHint||"Open source")+"]("+x.url+") | "+short(x.type)+" | "+short(x.why)+" |");
  if(newLeads.length>65)out.push("","**"+(newLeads.length-65)+" additional links omitted from brief view; consult the JSON research queue.**");
  out.push("","## First-party venue connection watches","",
-  "**"+registry.seeds.length+"** additional official pages for unconnected preferred or scene venues were inspected; some are already included in the curated scout seeds. "+
-  "**"+registry.withoutUrl.length+"** active venues still lack an original URL in the registry. Neither count proves there are any or no future shows.","");
+  "**"+registry.seeds.length+"** additional official pages for unconnected venues or explicitly reviewed music sources were inspected; some are already included in the curated scout seeds. "+
+  "**"+registry.withoutUrl.length+"** venues still lack an original URL in the registry. Neither count proves there are any or no future shows.","");
  if(registry.withoutUrl.length){
   out.push("| Venue | Registry status | Next step |","| --- | --- | --- |");
   for(const v of registry.withoutUrl)out.push("| "+short(v.name)+" | "+short(v.status)+" | Find and independently verify a first-party source; do not infer dates |");
  }
+ if(registry.blocked?.length){out.push("","Blocked original music connections — not retried or bypassed:");for(const src of registry.blocked)out.push("- "+short(src.name)+" — seek permitted source feed or independently verified original announcement.");}
  out.push("","## Research requirements","",
  "- Determine if the linked page is the original organizer/venue announcement or a secondary directory/vendor mention.",
  "- Confirm Portland city/room, future local date with **explicit year**, actual event time semantics, event category and cancellation status. Inaccessible sources do not imply zero upcoming events.",
@@ -196,13 +229,13 @@ async function run({request=fetch,now=new Date(),write=true,pendingFile=process.
  const known=new Map([...existing.leads,...pending.leads].map(x=>[x.url,x]));
  const registry=registryVenueSeeds();
  const checked=[],found=new Map();
- for(const seed of [...seeds.seeds,...registry.seeds]){
+ for(const seed of orderedSeeds(seeds.seeds,registry.seeds)){
   try{
    const html=await retrieve(seed,request);
-   const leads=inspect(seed,html,approved);
-   checked.push({id:seed.id,label:seed.label,count:leads.length});
+   const leads=inspect(seed,html,new Set([...approved,...known.keys(),...found.keys()]));
+   checked.push({id:seed.id,label:seed.label,focus:seedFocus(seed),url:seed.url,count:leads.length,rosterHint:rosterHint(seed,html)});
    for(const x of leads)if(!known.has(x.url)&&!found.has(x.url))found.set(x.url,x);
-  }catch(e){checked.push({id:seed.id,label:seed.label,count:0,error:String(e.message||e)});}
+  }catch(e){checked.push({id:seed.id,label:seed.label,focus:seedFocus(seed),count:0,error:String(e.message||e)});}
  }
  const day=localDay(now),newLeads=[...found.values()].slice(0,MAX_NEW).map(x=>({...x,firstSeenOn:day}));
  if(found.size>MAX_NEW)throw Error("Unexpectedly many source-scout leads; review changing source HTML before storing");
@@ -216,4 +249,4 @@ async function run({request=fetch,now=new Date(),write=true,pendingFile=process.
  return {checked,newLeads,allLeads,report,registry};
 }
 if(require.main===module)run().catch(e=>{console.error("SCENE SOURCE SCOUT FAILED: "+e.message);process.exitCode=1});
-module.exports={canon,anchors,inspect,registryVenueSeeds,localDay,readState,baselineKnown,retrieve,render,run};
+module.exports={canon,anchors,inspect,registryVenueSeeds,rosterHint,seedFocus,orderedSeeds,localDay,readState,baselineKnown,retrieve,render,run};

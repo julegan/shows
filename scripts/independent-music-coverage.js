@@ -1,6 +1,6 @@
 "use strict";
 // Per-source evidence audit, not a genre quota or a complete upstream inventory.
-const TARGETS=["a-beat-happening","atlantis-lounge","alberta-street-pub","the-off-beat","jack-london-revue"];
+const TARGETS=["a-beat-happening","atlantis-lounge","alberta-street-pub","the-off-beat","jack-london-revue","lonely-god","extradition"];
 const dayOf=x=>String(x?.event?.startsAt||x?.date||"").slice(0,10);
 const safe=x=>String(x??"").replace(/[\r\n|<>\[\]*_]/g," ").replace(/\s+/g," ").trim().slice(0,220);
 function addDays(day,n){
@@ -15,22 +15,33 @@ function analyze({today,sources=[],approved=[],found=[],reconciled={},sourceRuns
  const active=new Map(sources.filter(s=>TARGETS.includes(s.id)).map(s=>[s.id,s.name]));
  const health=new Map(sourceRuns.map(s=>[s.id,s.status]));
  const published=new Map(),proposed=new Map(),holds=new Map();
- for(const e of approved){if(!e.url)continue;published.set(e.url,[...(published.get(e.url)||[]),e]);}
- for(const e of reconciled.accepted||[]){if(!e.url)continue;proposed.set(e.url,[...(proposed.get(e.url)||[]),e]);}
+ // Lonely God's exact original promoter permalink can identify a manually
+ // reviewed bill even when daily intake uses the independently linked ticket.
+ // Do not treat broad calendars or arbitrary secondary source links as IDs.
+ const originalPromoterUrl=u=>/^https:\/\/www\.lonelygodpdx\.com\/events\/[a-z0-9-]+\/?$/.test(u||"")?u.replace(/\/$/,""):null;
+ const links=e=>[...new Set([originalPromoterUrl(e?.url)||e?.url,
+  ...(e?.sources||[]).filter(s=>s.kind==="promoter").map(s=>originalPromoterUrl(s.url))].filter(Boolean))];
+ const add=(map,e)=>{for(const url of links(e))map.set(url,[...(map.get(url)||[]),e]);};
+ for(const e of approved)add(published,e);
+ for(const e of reconciled.accepted||[])add(proposed,e);
  for(const e of reconciled.held||[]){if(e.url)holds.set(e.url,e.hold);}
  const rows=[];
  for(const id of active.keys()){
   const seen=new Set();
   for(const r of found.filter(v=>(v.sourceId||v.event?.discovery?.sourceId)===id)){
    const url=r.event?.url||r.url||"",day=dayOf(r),title=r.event?.title||r.title||"Unverified title";
-   if(url&&seen.has(url))continue;
-   if(url)seen.add(url);
+   const occurrenceKey=url+"|"+day+"|"+(r.event?.venue||r.venue||"");
+   if(url&&seen.has(occurrenceKey))continue;
+   if(url)seen.add(occurrenceKey);
    if(/^\d{4}-\d\d-\d\d$/.test(day)&&(day<today||day>addDays(today,90)))continue;
-   const pub=published.get(url)||[],draft=proposed.get(url)||[];
+   const identities=links(r.event||{url});
+   const matched=map=>[...new Set(identities.flatMap(u=>map.get(u)||[]))].filter(e=>!r.event?.venue||e.venue===r.event.venue);
+   const pub=matched(published),draft=matched(proposed);
    let disposition,reason="";
    if(r.hold){disposition="source-hold";reason=r.hold;}
    else if(r.skip){disposition="source-exclusion";reason=r.skip;}
    else if(!r.event){disposition="unverified";reason="No verified original event record";}
+   else if(pub.filter(e=>e.startsAt?.slice(0,10)===day).length>1){disposition="reconciliation-hold";reason="Multiple approved records match original identity and date";}
    else if(pub.some(e=>e.startsAt?.slice(0,10)===day))disposition="published";
    else if(pub.length){disposition="date-conflict";reason="Original permalink changed date";}
    else if(draft.some(e=>e.startsAt?.slice(0,10)===day))disposition="proposed";

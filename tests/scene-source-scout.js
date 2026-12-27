@@ -34,7 +34,7 @@ assert(registryWatch.seeds.some(x=>x.id==="registry-high-limit-room"),"High Limi
 assert(registryWatch.seeds.some(x=>x.id==="registry-moda-center"),"Preferred arena is not excluded from venue watch");
 assert(!registryWatch.seeds.some(x=>x.id==="registry-doug-fir"),"Connected Doug Fir must not be duplicated by research-only watches");
 assert(!registryWatch.seeds.some(x=>x.id==="registry-the-goodfoot"),"Curated seed covers the Goodfoot; don't duplicate network requests");
-assert(!registryWatch.seeds.some(x=>x.id==="registry-the-fixin-to"),"Secondary venue is not automatically elevated");
+assert(registryWatch.seeds.some(x=>x.id==="registry-the-fixin-to"),"Unconnected secondary venue is a research watch, never automatic publishing or preferred status");
 assert(registryWatch.withoutUrl.some(x=>x.id==="b-side"),"Missing B-Side source URL becomes an actionable research gap");
 assert(registryWatch.withoutUrl.some(x=>x.id==="wyrd-hut"),"Missing Wyrd source is not silently counted as a working importer");
 assert(registryWatch.seeds.every(x=>x.url===scout.canon(x.url,x.url)&&x.kind==="original-venue"),
@@ -216,3 +216,9 @@ assert.equal(muse?.startTimeKind,"date-only");
 assert.equal(muse?.startsAt,"2027-03-13T00:00:00-08:00");
 assert.equal(muse?.free,null);
 assert.equal(muse?.venue,"Crystal Ballroom");
+
+const broadMusic=scout.inspect(musicIndex,'<a href="/events/symphony-concert">Symphony Concert</a><a href="/events/artist-recital">Artist Recital</a><a href="/events/local-gig">Local Gig</a><a href="/events/holiday-shopping">Holiday Shopping</a>');
+assert.equal(broadMusic.length,3,"Concerts and recitals do not require scene-specific genre keywords");
+const crowded=Array.from({length:25},(_,i)=>'<a href="/events/concert-'+i+'">Concert '+i+'</a>').join("");
+const initial=scout.inspect(musicIndex,crowded), next=scout.inspect(musicIndex,crowded,new Set(initial.map(x=>x.url)));
+assert.equal(initial.length,20);assert.equal(next.length,5,"Previously recorded leads cannot monopolize the bounded next run");

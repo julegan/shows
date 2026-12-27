@@ -21,7 +21,7 @@ function reportPriorityCoverage(snapshot=audit()){
  const out=[
   "# SHOWS editorial-first venue coverage — "+snapshot.date,
   "",
-  "Both **preferred** and **additional relevant scene** venues receive **equal active editorial research priority**. These groups distinguish expressed favorites from other fully relevant venues, NOT first- vs second-tier discovery. Importer availability is a separate engineering property. Counts are only future events approved in SHOWS—not all advertised shows.",
+  "Both **preferred** and **additional relevant scene** venues receive **active research and coverage**. Programming evidence and unmet source gaps guide effort; neither popularity, source availability nor venue group automatically establishes genre. Importer availability is a separate engineering property. Counts are only future events approved in SHOWS—not all advertised shows.",
   "",
   "| Editorial group | Venue | SHOWS events | Music | Automated discovery |",
   "| --- | --- | ---: | ---: | --- |"
@@ -35,10 +35,11 @@ function reportPriorityCoverage(snapshot=audit()){
   }
  }
  const secondary=sources.sources.find(s=>s.id==="no-fun");
- out.push("","**No Fun:** "+secondary.status+" — secondary review-only collection; existing approved events stay in the calendar.","",
-  "**Research backlog:** Find first-party dated event lists at ALL active venues (preferred and scene) marked *Adapter needed* or *No registered importer*, with equal priority. Keep Doug Fir on reopening watch instead of generating shows.",
+ const starday=sources.sources.find(s=>s.id==="starday-tavern");
+ out.push("","**No Fun:** "+secondary.status+" — secondary review-only collection; existing approved events stay in the calendar.","**Starday Tavern:** "+starday.status+" — secondary review-only; dated archive rows excluded from actionable counts.","",
+  "**Research backlog:** Find first-party dated event lists at ALL active venues (preferred and scene) marked *Adapter needed* or *No registered importer*, with music and uncovered-source relevance leading research. Keep Doug Fir on reopening watch instead of generating shows.",
   "**Source health:** A blocked or inaccessible venue site is not a claim that it has zero upcoming events.",
-  "**Approval:** Imported events and original artwork require review PRs. No automatic publishing.","");
+  "**Approval:** Review is the default; the narrowly authorized append-only trusted source bot lane is unchanged.","");
  return out.join("\n");
 }
 if(require.main===module)process.stdout.write(reportPriorityCoverage());

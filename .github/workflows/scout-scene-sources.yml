@@ -59,7 +59,7 @@ jobs:
             echo "branch=$branch" >> "$GITHUB_OUTPUT"
             echo "Unmerged source leads in PR #$number are preserved during today's scan." >> "$GITHUB_STEP_SUMMARY"
           fi
-      - name: Scout unconnected registered venues, music organizers and distinctive makers
+      - name: Scout music and missing original venue connections before selective culture
         env:
           SCOUT_PENDING_FILE: /tmp/shows-scene-source-pending.json
         run: node scripts/scene-source-scout.js
@@ -67,7 +67,7 @@ jobs:
         run: |
           node --check scripts/scene-source-scout.js
           node tests/scene-source-scout.js
-      - name: Summarize source health and newly discovered research leads
+      - name: Summarize music-first source health and newly discovered research leads
         if: always()
         run: |
           if [ -f discovery/scene-scout-review.md ]; then
