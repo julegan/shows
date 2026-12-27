@@ -3475,6 +3475,59 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "star-eyes-forest-grove": {
+    "name": "Star Eyes",
+    "url": "https://stareyestheband.bandcamp.com/album/you-know-thats-not-an-enterance-right",
+    "identityUrls": [
+      "https://stareyestheband.bandcamp.com/"
+    ],
+    "basis": "Forest Grove emo band’s own catalog and the same Small Town Sci-Fi collective’s November EP release bill distinguish this group from the Brooklyn DJ.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg"
+  },
+  "house-of-warmth-pdx": {
+    "name": "House of Warmth",
+    "url": "https://houseofwarmth.bandcamp.com/album/gabapentin-1",
+    "identityUrls": [
+      "https://houseofwarmth.bandcamp.com/",
+      "https://www.craftedsounds.net/artists/house_of_warmth"
+    ],
+    "basis": "Original flyer and Portland heavy shoegaze artist’s own catalog; Crafted Sounds artist roster corroborates.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg"
+  },
+  "solution-honey-eugene": {
+    "name": "Solution Honey",
+    "url": "https://solutionhoney.bandcamp.com/album/somehow-i-feel-worse",
+    "identityUrls": [
+      "https://solutionhoney.bandcamp.com/",
+      "https://www.treetix.com/event/204961/highwatermark"
+    ],
+    "basis": "Original flyer plus official December 3 High Water Mark TreeTix billing links the same Eugene Bandcamp artist.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg"
+  },
+  "sabunari": {
+    "name": "SabuNari",
+    "url": "https://sabudagoat.bandcamp.com/album/girl",
+    "identityUrls": [
+      "https://sabudagoat.bandcamp.com/",
+      "https://linktr.ee/sabunari"
+    ],
+    "basis": "Distinctive artist name on approved Lane Amore bill; artist’s official link hub links the catalog, whose release credits mention Lane.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027"
+  },
+  "frums-seattle": {
+    "name": "Frums",
+    "url": "https://frums.bandcamp.com/album/vignette",
+    "identityUrls": [
+      "https://frums.bandcamp.com/"
+    ],
+    "basis": "Original flyer names Frums; distinctive Seattle electronic artist’s own Bandcamp catalog corroborates.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg"
+  },
   "sweet-n-juicy-pdx": {
     "name": "Sweet N' Juicy",
     "url": "https://sweetnjuicy.bandcamp.com/album/sex-drugs-and-fruit",
@@ -8311,6 +8364,124 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "high-limit-room-portland-pandemonium-2027-01-05",
+        "title": "Portland Pandemonium — Star Eyes / House of Warmth / Uglyjug / Solution Honey",
+        "venue": "High Limit Room",
+        "url": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg",
+        "date": "2027-01-05"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Exact reviewed bill; no player unless independent artist identity and artist-published release metadata confirmed.",
+    "acts": [
+      {
+        "artistId": "star-eyes-forest-grove",
+        "name": "Star Eyes",
+        "status": "player-verified",
+        "researchUrl": "https://stareyestheband.bandcamp.com/album/you-know-thats-not-an-enterance-right",
+        "note": "Artist-owned release provides exact og:video metadata.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "artistId": "house-of-warmth-pdx",
+        "name": "House of Warmth",
+        "status": "player-verified",
+        "researchUrl": "https://houseofwarmth.bandcamp.com/album/gabapentin-1",
+        "note": "Artist-owned release provides exact og:video metadata.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "artistId": "solution-honey-eugene",
+        "name": "Solution Honey",
+        "status": "player-verified",
+        "researchUrl": "https://solutionhoney.bandcamp.com/album/somehow-i-feel-worse",
+        "note": "Artist-owned release provides exact og:video metadata.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Uglyjug",
+        "status": "searched-unverified",
+        "note": "Seattle artist searched; no independently matched artist release established.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "high-limit-lane-amore-2027-01-02",
+        "title": "Lane Amore — Sketch Death release / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari",
+        "venue": "High Limit Room",
+        "url": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Exact reviewed bill; no player unless independent artist identity and artist-published release metadata confirmed. Lucidity needs disambiguation; approved bill retained unchanged.",
+    "acts": [
+      {
+        "artistId": "sabunari",
+        "name": "SabuNari",
+        "status": "player-verified",
+        "researchUrl": "https://sabudagoat.bandcamp.com/album/girl",
+        "note": "Artist-owned release provides exact og:video metadata.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Lane Amore",
+        "status": "searched-unverified",
+        "note": "Artist search did not establish exact release metadata; not evidence of absence.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Action Roadster",
+        "status": "searched-unverified",
+        "note": "Artist search did not establish exact release metadata; not evidence of absence.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Christmas in Wisconsin",
+        "status": "searched-unverified",
+        "note": "Artist search did not establish exact release metadata; not evidence of absence.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "high-limit-room-underrunestuck-3-2027-01-13",
+        "title": "UnderRuneStuck #3",
+        "venue": "High Limit Room",
+        "url": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg",
+        "date": "2027-01-13"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Exact reviewed bill; no player unless independent artist identity and artist-published release metadata confirmed. Other four DJs require identity/catalog research; drag performers not counted as musicians without evidence.",
+    "acts": [
+      {
+        "artistId": "frums-seattle",
+        "name": "Frums",
+        "status": "player-verified",
+        "researchUrl": "https://frums.bandcamp.com/album/vignette",
+        "note": "Artist-owned release provides exact og:video metadata.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
   {
     "occurrences": [
       {

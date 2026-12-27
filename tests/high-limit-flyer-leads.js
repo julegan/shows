@@ -1,0 +1,25 @@
+"use strict";
+const assert=require("node:assert/strict");
+const {parse,report,collect}=require("../scripts/high-limit-flyer-leads");
+const id="evt_0123456789abcdefabcd", ticket="https://aftontickets.com/event/buyticket/qpxvngm19e", flyer="https://cdn2.aftontickets.com/event_images/29620_701x397.76761794712041.jpg";
+const card='<article id="event-'+id+'" class="bill-entry"><time class="bill-start" dateTime="2026-12-29T01:30:00.000Z">5:30 PM</time><a href="'+ticket+'">Tickets</a><a href="/portland/venue/high-limit-room-1hiab46">High Limit Room</a></article>';
+const payload={event_id:id,venue:{venue_id:"ven_high_limit_room_portland"},source_url:ticket,source_event_id:"qpxvngm19e",image_url:flyer};
+const html=(c=card,p=payload)=>c+"<script>"+JSON.stringify(p).replace(/"/g,'\\"')+"</script>";
+const result=parse(html());
+assert.equal(result.complete,false);
+assert.deepEqual(result.rows,[{date:"2026-12-28",ticket,flyer,publishable:false}]);
+assert.throws(()=>parse(html(card,{...payload,image_url:flyer+"?redirect=x"})));
+assert.throws(()=>parse(html(card,{...payload,source_event_id:"wrong"})));
+assert.throws(()=>parse(html(card,{...payload,venue:{venue_id:"other"}})));
+assert.throws(()=>parse(html(card.replace("High Limit Room</a>","Other Room</a>"))));
+assert.throws(()=>parse(html(card+card)));
+assert.throws(()=>parse("Access denied"));
+assert.throws(()=>parse("x".repeat(512001)));
+assert.match(report(null,new Error("challenge")),/Inventory unknown/);
+assert.match(report(result),/unverified secondary leads/);
+(async()=>{
+ const r=await collect(async(u,options)=>{assert.equal(u,"https://indiedatebook.com/portland/venue/high-limit-room-1hiab46");assert.equal(options.redirect,"error");return new Response(html(),{headers:{"content-type":"text/html"}});});
+ assert.equal(r.rows.length,1);
+ await assert.rejects(collect(async()=>new Response("challenge",{status:403})));
+ console.log("PASS — bounded visible-card/provider pairing, local date, mismatch, challenge and no-publication safeguards");
+})().catch(e=>{console.error(e);process.exitCode=1;});

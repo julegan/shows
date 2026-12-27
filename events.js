@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-27",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2609,
-  "addedOccurrences": 11,
-  "batchId": "2026-12-27-original-room-coverage",
+  "totalOccurrences": 2612,
+  "addedOccurrences": 3,
+  "batchId": "2026-12-27-high-limit-original-flyers",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -444,11 +444,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-27-176",
       "addedOccurrences": 7
+    },
+    {
+      "batchId": "2026-12-27-original-room-coverage",
+      "addedOccurrences": 11
     }
   ],
-  "newLiveBills": 8,
-  "newDjNights": 3,
-  "musicOccurrences": 1036
+  "newLiveBills": 2,
+  "newDjNights": 1,
+  "musicOccurrences": 1039
 };
 window.SHOWS_EVENTS = [
   {
@@ -69958,6 +69962,64 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/"
   },
   {
+    "id": "high-limit-room-no-leaders-please-the-mayafter-2026-12-28",
+    "title": "No Leaders, Please! / The MayAfter — album release tour",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2026-12-28T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "Not published in verified artwork",
+    "free": null,
+    "age": "Not published",
+    "description": "The artist’s tour poster lists Portland, High Limit Room, December 28 with The MayAfter. Secondary ticket indexes identify the fuller Big Fucking Emo Fest bill (Let Them Eat Horses, Absence Of, Left On Read, One Gladiator, Fifty Leopards, and It’s You! It’s Me! And There’s Dancing!), and report 5:30 PM music; those details are not confirmed by the dated artwork. Check the organizer before attending.",
+    "source": "No Leaders, Please! tour artwork + Afton ticket reference",
+    "url": "https://aftontickets.com/event/buyticket/qpxvngm19e",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Visual inspection of original artist-designed tour poster redistributed by hitPDX confirms December 28, Portland High Limit Room and The MayAfter. The index transcription wrongly says High Dive Room; the actual image says High Limit Room. Exact Afton original event image and ticket reference corroborate the listing identity; secondary dated listings agree on year. Checkout is inaccessible; clock, supports, price, admission and ticket availability not independently confirmed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton original event ticket reference (checkout inaccessible)",
+        "url": "https://aftontickets.com/event/buyticket/qpxvngm19e",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Original artist tour poster, redistributed image; visual inspection, not index transcription",
+        "url": "https://hitpdx.com/events/64012-no-leaders-please-album-tour",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Original provider-hosted event image (undated collage)",
+        "url": "https://cdn2.aftontickets.com/event_images/29620_701x397.76761794712041.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated ticket index (corroboration only)",
+        "url": "https://dopdx.com/events/2026/12/28/no-leaders-please-let-them-eat-horses-the-may-after-and-locals-tickets",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-high-limit-original-flyers"
+  },
+  {
     "id": "auto-alberta-street-pub-2026-12-28-fc98da0adad8",
     "title": "Monday Night Football Hosted by Hazel Dell Hottie",
     "subtitle": "Community event",
@@ -78026,6 +78088,65 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-portland-pandemonium-2027-01-05",
+    "title": "Portland Pandemonium — Star Eyes / House of Warmth / Uglyjug / Solution Honey",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-05T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$6 advance / $10 day of show (flyer)",
+    "free": false,
+    "age": "All ages",
+    "description": "Small Town Sci-Fi Artist Collective flyer confirms four bands, January 5, doors 6:30 PM and music 7 PM. The Seattle act is billed as Uglyjug.",
+    "source": "High Limit Room · original Afton-hosted event flyer",
+    "url": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Limit Room · original Afton-hosted event flyer",
+        "url": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated event index (corroboration only)",
+        "url": "https://indiedatebook.com/portland/venue/high-limit-room-1hiab46",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-high-limit-original-flyers",
+    "doorsAt": "2027-01-05T18:30:00-08:00",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg",
+      "sourceUrl": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    }
+  },
+  {
     "id": "auto-atlantis-lounge-2027-01-05-3ae8fa4e9603",
     "title": "Atlantis Open Mic",
     "subtitle": "Source-discovered venue event · details need review",
@@ -84442,6 +84563,64 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Miracle Max, Hallucinator",
     "classificationSourceUrl": "https://www.etix.com/ticket/p/79948629/local-love-letter-32unspeakable-carnage-portland-mississippi-studios",
     "doorsAt": "2027-01-13T19:00:00-08:00"
+  },
+  {
+    "id": "high-limit-room-underrunestuck-3-2027-01-13",
+    "title": "UnderRuneStuck #3",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ"
+    ],
+    "musicStyles": [],
+    "eventFormat": "dj",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-13T20:00:00-08:00",
+    "endsAt": "2027-01-14T02:00:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$10–$20 (flyer)",
+    "free": false,
+    "age": "18+",
+    "description": "Feral Kickz flyer confirms Wednesday January 13 at High Limit Room, DJ music and drag performances, 8 PM–2 AM. Billed DJs: SiIvaGunner, Frums, Dokkaebi, 3lixar and Happy Halcore; drag performers Kei Konnichiwa and Honey Lavender.",
+    "source": "High Limit Room · original Afton-hosted event flyer",
+    "url": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original Feral Kickz artwork hosted by ticket provider names the venue, Wednesday January 13, 2027, event window, price and age; secondary event detail identifies DJ versus drag roles. Checkout unavailable; ticket status not verified.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Limit Room · original Afton-hosted event flyer",
+        "url": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Secondary dated event index (corroboration only)",
+        "url": "https://dopdx.com/events/2027/1/13/underrunestuck-3-tickets",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · original venue location",
+        "url": "https://highlimitroompdx.com/info/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-high-limit-original-flyers",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg",
+      "sourceUrl": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-showdown-2027-01-13-ee4c3c0fd3a1",

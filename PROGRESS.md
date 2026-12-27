@@ -4,6 +4,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 27 — High Limit Room recovery (proposed)
+
+Production calendar, listing-tags and program bytes verified against merged #404 (2,609 events). Original public evidence recovers December 28 No Leaders, Please! / The MayAfter tour (date only; secondary listing clock and remaining acts not independently confirmed), January 5 Portland Pandemonium (four bands), and January 13 UnderRuneStuck (artist-led DJ/drag, not live bands). Proposed calendar 2,612 occurrences, 1,039 Music; no existing occurrence overwritten. Original Afton checkout/venue calendar still blocked; no full-feed claim. New one-request daily public secondary index watcher recovers exact original ticket and original event-art references, research only; eight visible cards/eight pairs in local live probe. December 29 and January 7/14/23 still need original date verification. No trust, featured or schedule changes.
+
+Five new verified album players across three exact bills: Star Eyes, House of Warmth, Solution Honey, SabuNari, Frums; unresolved acts remain visible for research. See discovery/provider-feed-readiness.md. A permitted direct venue/provider feed remains preferable; public original event/artist/promoter surfaces remain essential. Exact-head hosted checks and preview pending.
+
 ## December 27 — Original room intake and Bandcamp player recovery (proposed)
 
 Confirmed #401 merged; #402 scout-only changes preserved. Direct read-only original White Eagle and Al’s Den calendar probes corroborated 45 and 100 dated room-specific cards respectively, zero parser identity/time holds in the sampled pages. New review-only adapter reads one bounded public HTML response per room, requires visible card and year-bearing search index agreement, prevents room/ID conflicts and retains conservative listed-time semantics; no trust or scheduling changes. Live local reconciliation against the proposed snapshot returned 112 candidates (all formats, NOT 112 concerts), 18 manual holds and 15 skips; exact-head GitHub runner and preview still required. Existing approved title differences and same-room same-date second sets remain visible as manual reviews, never automatic replacements. Source scout does not duplicate the now-active room requests.
