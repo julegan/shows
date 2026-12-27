@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-26",
+  "sourceCheckedAt": "2026-12-27",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2591,
-  "addedOccurrences": 1,
-  "batchId": "2026-12-26-wilfs-source-recovery",
-  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
+  "totalOccurrences": 2598,
+  "addedOccurrences": 7,
+  "batchId": "auto-discovery-2026-12-27-176",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -436,11 +436,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-26-175",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "2026-12-26-wilfs-source-recovery",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 1,
+  "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 1024
+  "musicOccurrences": 1025
 };
 window.SHOWS_EVENTS = [
   {
@@ -76519,6 +76523,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-black-water-2027-01-03-dedf1f4b587e",
+    "title": "OBEDIENT // FO/PO // MIRACLE MAX",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-03T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "black-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "laurelthirst-public-house-ashley-seaton-tk-swing-all-stars-2027-01-03",
     "title": "Ashley Seaton & TK Swing All-Stars",
     "subtitle": "Original event listing · editorial review",
@@ -80598,6 +80646,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-17",
     "discovery": {
       "sourceId": "kenton-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-black-water-2027-01-09-395a687be0ab",
+    "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-09T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "black-water",
       "method": "primary-source-collection"
     }
   },
@@ -87323,6 +87415,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-black-water-2027-01-17-aaf414a64d88",
+    "title": "GIALLO (MN) / DRY SOCKET / WORLD I HATE (WI) / CULPRIT / CHOPPING BLOCK (WA)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-17T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "black-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-01-17-1b2d51442cdf",
     "title": "Mission Theater History & Art Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -89569,6 +89705,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-black-water-2027-01-22-2e16e3fbd037",
+    "title": "MDC / THE DISORDERLIES (WA) / GRRRIZZLY (WA) / BLÖDSINN",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-22T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published BLOD",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "black-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-realm-pdx-2027-01-22-98f75b448310",
     "title": "SNAKEHIPS",
     "subtitle": "Source-discovered venue event · details need review",
@@ -90600,6 +90780,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-20",
     "discovery": {
       "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-black-water-2027-01-23-47747b6d4664",
+    "title": "ALIENATOR / SOCIAL ILLS / DRY HEAVE / ZERO SANITY",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-23T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "black-water",
       "method": "primary-source-collection"
     }
   },
@@ -92206,6 +92430,50 @@ window.SHOWS_EVENTS = [
         "originalCategories": []
       }
     ]
+  },
+  {
+    "id": "auto-black-water-2027-01-24-15b9a6939b3a",
+    "title": "80'S BRUNCH W/ DJ ANNACONDA",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T12:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Venue calendar provided a time Official Black Water public calendar entry",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "black-water",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-mission-theater-2027-01-24-fbbf3440bd36",
@@ -94583,6 +94851,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
       "sourceId": "realm-pdx",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-black-water-2027-01-29-654fc1d0af6a",
+    "title": "FERN MAGE / COLD SANCTUM / IMP / MOONLIT CORRIDORS",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-29T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "black-water",
       "method": "primary-source-collection"
     }
   },
