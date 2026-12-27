@@ -539,6 +539,17 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1",
+      "titleHint": "ri 1.l L1",
+      "source": "registry-source-laurelthirst",
+      "from": "https://laurelthirst.com/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "ent evo_eventtop scheduled event clrW event_13462_1\" data-event_id=\"13462\" data-ri=\"1r\" data-time=\"1798509600-1798516800\" data-colr=\"#00ccff\" itemscope itemtype",
+      "rank": 15,
+      "firstSeenOn": "2026-12-27"
+    },
+    {
       "url": "https://laurelthirst.com/events/sleepy-lagoon-11/var/ri-1.l-L1",
       "titleHint": "ri 1.l L1",
       "source": "registry-source-laurelthirst",
