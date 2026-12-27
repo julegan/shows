@@ -188,6 +188,17 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-live-stream/alberta-rose-theatre/portland-oregon/",
+      "titleHint": "Queer Eye for the Magi &#8211; A Holigay Cabaret &#8211; LIVE STREAM",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "st-announced-indicator--list\">Just Announced Queer Eye for the Magi &#8211; A Holigay Cabaret &#8211; LIVE STREAM <h4 id=\"evSub",
+      "rank": 18,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://albertarosetheatre.com/event/red-light-romeos-yachtsgiving-a-yacht-rock-extravaganza/alberta-rose-theatre/portland-oregon/",
       "titleHint": "Red Light Romeos&#8217; Yachtsgiving &#8211; A Yacht Rock Extravaganza",
       "source": "music-alberta-rose",
@@ -747,6 +758,28 @@
       "firstSeenOn": "2026-11-06"
     },
     {
+      "url": "https://open.spotify.com/intl-fr/artist/1nRwfB25PsQC0TdQlKeaqE",
+      "titleHint": "spotify",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-music-ticket-or-organizer-source",
+      "confidence": "research-only",
+      "why": "spotify <a class=\"social-links__link\" t",
+      "rank": 3,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/calendar/",
+      "titleHint": "Concerts & Tickets",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Plan Your Visit Concerts & Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://orsymphony.org/productions/2627/a-musical-journey-across-the-galaxy/",
       "titleHint": "Tickets & Info",
       "source": "registry-source-oregon-symphony",
@@ -868,6 +901,28 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://orsymphony.org/productions/2627/emanuel-ax-plays-beethoven/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "er\"> Classical Series A Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/enigma-variations/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "er\"> Classical Series B Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://orsymphony.org/productions/2627/harry-potter-and-the-sorcerers-stone-in-concert/",
       "titleHint": "Tickets & Info",
       "source": "registry-source-oregon-symphony",
@@ -901,6 +956,17 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://orsymphony.org/productions/2627/legends-the-paul-simon-songbook/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "n__footer\"> Pops Series Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://orsymphony.org/productions/2627/mendelssohns-italian-symphony/",
       "titleHint": "Tickets & Info",
       "source": "registry-source-oregon-symphony",
@@ -920,6 +986,39 @@
       "confidence": "research-only",
       "why": "_footer\"> Film Concerts Tickets & Info <os-calend",
       "rank": 23,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/mozarts-mass-in-c-minor/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "er\"> Classical Series B Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/naked-classics-enigma-variations/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "oter\"> Special Concerts Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "oter\"> Special Concerts Tickets & Info <os-calend",
+      "rank": 19,
       "firstSeenOn": "2026-12-26"
     },
     {
@@ -956,6 +1055,17 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://orsymphony.org/productions/2627/shostakovich-and-rachmaninoff/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "er\"> Classical Series C Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://orsymphony.org/productions/2627/star-wars-a-new-hope-in-concert/",
       "titleHint": "Tickets & Info",
       "source": "registry-source-oregon-symphony",
@@ -964,6 +1074,94 @@
       "confidence": "research-only",
       "why": "_footer\"> Film Concerts Tickets & Info <os-calend",
       "rank": 23,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/stravinskys-petrushka/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "er\"> Classical Series B Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/tchaikovskys-violin-concerto/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "er\"> Classical Series C Tickets & Info <div class=\"os",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/the-music-of-queen/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "oter\"> Special Concerts Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/the-music-of-quincy-jones/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "oter\"> Special Concerts Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/productions/2627/the-music-of-studio-ghibli/",
+      "titleHint": "Tickets & Info",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "oter\"> Special Concerts Tickets & Info <os-calend",
+      "rank": 19,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/subscriptions-and-season-tickets/",
+      "titleHint": "Subscribe & Save",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Calendar Subscribe & Save <a class=\"nav__subnav__link\" href=\"/special-offers-and-deals/",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/ticket-office/",
+      "titleHint": "Ticket Office",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "nds Like Portland Gift Cards Ticket Office <a class=\"nav__subnav__link\" href=\"/plan-your-visit/\"",
+      "rank": 7,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://orsymphony.org/ticket-policy/",
+      "titleHint": "Ticket Policy",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "© Oregon Symphony Association 2026 Privacy Policy U.S. State Privacy Rights Ticket Policy Update Cookie Preferences </foot",
+      "rank": 7,
       "firstSeenOn": "2026-12-26"
     },
     {
@@ -2150,6 +2348,17 @@
       "firstSeenOn": "2026-11-07"
     },
     {
+      "url": "https://www.etix.com/ticket/p/65524143/queer-eye-for-the-magi-a-holigay-cabaret-live-stream-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 10,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/66761180/kumo-99-up-for-air-tour-portland-doug-fir?partner_id=100",
       "titleHint": "ON SALE 12/4",
       "source": "registry-doug-fir",
@@ -2796,6 +3005,17 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests",
+      "titleHint": "Portland based DJ Ambush x DJ Klyph bring No Requests!",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "anel-teaser image\" style=\"background-image:url('https://cdn.mcmenamins.com/system/uploads/MadborgAssets/no-requests-graphic.jpg');\"> Portland based DJ Ambush x",
+      "rank": 12,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.mcmenamins.com/events/278519-letters-to-lions",
       "titleHint": "Wednesday, March 31 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
       "source": "registry-source-white-eagle-saloon",
@@ -2815,6 +3035,17 @@
       "confidence": "research-only",
       "why": "scircle-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/46329619/coey-redd21-portland-mcmenamins-white-eagle-saloon')",
       "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/279237-joe-pug",
+      "titleHint": "Sunday, April 11 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "class=\"tm-card-ticketscircle tm-card-ticketscircle-image uk-visible-xlarge\" href=\"javascript: void window.open('http://cascadetickets.com/venue/?venue_id=7632')",
+      "rank": 14,
       "firstSeenOn": "2026-12-26"
     },
     {
@@ -2891,6 +3122,105 @@
       "type": "possible-original-music-event-link",
       "confidence": "research-only",
       "why": "large\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/55914909/heather-christie-and-the-starlettes21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280033-mars-fm",
+      "titleHint": "Friday, January 22 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/45651306/dead-at-the-eagle-mars-fm21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280210-hotel-fiction",
+      "titleHint": "Tuesday, March 30 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "cle-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/92156398/hotel-fiction21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280211-pump-up-the-jam",
+      "titleHint": "Saturday, December 26 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "e-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/73551039/pump-up-the-jam21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280291-chloe-kimes",
+      "titleHint": "Tuesday, February 23 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "ircle-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/43014539/chloe-kimes21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280304-emmy-and-everything",
+      "titleHint": "Saturday, January 23 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "le-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/45885184/the-throwbacks21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280306-the-loved-ones",
+      "titleHint": "Saturday, January 23 2:30pm doors, 3pm show All ages welcome at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "ge uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/46641550/the-loved-onesall-ages-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280771-the-pof-filthyfreaky-late-show",
+      "titleHint": "Saturday, January 16 8:30pm doors, 9pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/66392138/7dsthe-pof-filthyfreaky-late-show21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280772-the-pof-filthyfreaky-early-show",
+      "titleHint": "Saturday, January 16 5:30pm doors, 6pm show All ages welcome at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/93119004/7dsthe-pof-filthyfreaky-early-showall-ages-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280775-bill-wadhams-friends",
+      "titleHint": "Thursday, January 28 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "k-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/66178068/bill-wadhams-and-friends21-portland-mcmenamins-white-eagle-saloon')",
       "rank": 16,
       "firstSeenOn": "2026-12-26"
     },
@@ -3013,6 +3343,83 @@
       "confidence": "research-only",
       "why": "uk-panel-teaser image\" style=\"background-image:url('https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg');\"> The Sugar Roots Blues Jam <",
       "rank": 21,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/280987-chloe-gendrow-cool-girl-the-cry-baby-tour",
+      "titleHint": "Thursday, February 11 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/61800471/chloe-gendrowcool-girl-the-cry-baby-tour21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/281020-caught-dead-handed",
+      "titleHint": "Friday, February 5 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "arge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/89852165/dead-at-the-eagle-caught-dead-handed21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/281021-rosebolt",
+      "titleHint": "Friday, February 12 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/59529547/dead-at-the-eagle-rosebolt21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/281022-goatmouth",
+      "titleHint": "Friday, February 19 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "isible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/79090058/dead-at-the-eagle-goatmouth21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/281023-the-brothers-jam",
+      "titleHint": "Friday, February 26 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "ble-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/73127350/dead-at-the-eagle-brothers-jam21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/281024-death-boogie",
+      "titleHint": "Saturday, February 6 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "rcle-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/37237820/death-boogie21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/events/281055-james-bruner",
+      "titleHint": "Sunday, February 21 7:30pm doors, 8pm show 21 and over at White Eagle Saloon",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "rcle-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/55192023/james-bruner21-portland-mcmenamins-white-eagle-saloon')",
+      "rank": 16,
       "firstSeenOn": "2026-12-26"
     },
     {
@@ -3181,6 +3588,215 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279576&venueid=156",
+      "titleHint": "Friday, January 8 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/34698372/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279577&venueid=156",
+      "titleHint": "Friday, January 1 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/70204362/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279580&venueid=156",
+      "titleHint": "Saturday, March 27 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/48934761/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279581&venueid=156",
+      "titleHint": "Saturday, March 20 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/90509866/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279582&venueid=156",
+      "titleHint": "Saturday, March 13 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/33662337/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279583&venueid=156",
+      "titleHint": "Saturday, March 6 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/41936520/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279584&venueid=156",
+      "titleHint": "Saturday, February 27 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/44148559/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279585&venueid=156",
+      "titleHint": "Saturday, February 20 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/87971210/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279586&venueid=156",
+      "titleHint": "Saturday, February 13 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/32386441/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279587&venueid=156",
+      "titleHint": "Saturday, February 6 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/80627954/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279588&venueid=156",
+      "titleHint": "Saturday, January 30 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/54820530/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279589&venueid=156",
+      "titleHint": "Saturday, January 23 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/63428878/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279590&venueid=156",
+      "titleHint": "Saturday, January 16 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/75826248/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279591&venueid=156",
+      "titleHint": "Saturday, January 9 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/48663814/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279592&venueid=156",
+      "titleHint": "Saturday, January 2 9:30pm doors, 10pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "href=\"javascript: void window.open('https://www.etix.com/ticket/p/65486091/comedy-night-at-als-den-hosted-by-brandon-lyons21-over-portland-mcmenamins-als-den');",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279619&venueid=156",
+      "titleHint": "Saturday, January 9 6:30pm doors, 7pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "cle-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/35502944/dead-in-the-den-rosebolt21-portland-mcmenamins-als-den')",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279635&venueid=156",
+      "titleHint": "Sunday, January 10 6:30pm doors, 7pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "e uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/97318895/dead-in-the-den-organically-dead21-portland-mcmenamins-als-den')",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279654&venueid=156",
+      "titleHint": "Saturday, February 6 5:30pm doors, 6pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "age uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/73106994/dead-in-the-den-dead-sometimes21-portland-mcmenamins-als-den')",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279918&venueid=156",
+      "titleHint": "Saturday, January 16 6:30pm doors, 7pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "e uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/34319480/dead-in-the-den-ripple-and-roses21-portland-mcmenamins-als-den')",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.mcmenamins.com/venueevent.aspx?id=279919&venueid=156",
       "titleHint": "Latin Jazz Quartet",
       "source": "registry-source-als-den",
@@ -3189,6 +3805,17 @@
       "confidence": "research-only",
       "why": "panel-teaser image\" style=\"background-image:url('https://cdn.mcmenamins.com/system/uploads/MadborgAssets/LatinJazzQuartet26.jpg');\"> Latin Jazz Quartet <img cla",
       "rank": 9,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=279998&venueid=156",
+      "titleHint": "Friday, January 8 6:30pm doors, 7pm show 21 and over at Al's Den",
+      "source": "registry-source-als-den",
+      "from": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "card-ticketscircle-image uk-visible-xlarge\" href=\"javascript: void window.open('https://www.etix.com/ticket/p/81951458/not-lenny21-portland-mcmenamins-als-den')",
+      "rank": 4,
       "firstSeenOn": "2026-12-26"
     },
     {
@@ -3222,6 +3849,39 @@
       "confidence": "research-only",
       "why": "McMenamins Small Batch Tour: The Brothers Reed as 'The Pretty Good Band', A Tribute to John Prine McMenamins Small Batch Tour:&lt;br/>The Brothers Reed as 'The",
       "rank": 5,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/white-eagle-saloon-hotel/handcrafted.aspx?t=5",
+      "titleHint": "Meet the Makers",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "afted.aspx?t=1\">Wines Spirits Cider Coffee Meet the Makers Passport",
+      "rank": 3,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.mcmenamins.com/white-eagle-saloon-hotel/ToDo.aspx?t=1",
+      "titleHint": "Live Music",
+      "source": "registry-source-white-eagle-saloon",
+      "from": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "a href=\"/about-passport\">Passport To Do Live Music Movies Festivals & Events",
+      "rank": 11,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.orsymphony.org/",
+      "titleHint": "Oregon Symphony",
+      "source": "registry-source-oregon-symphony",
+      "from": "https://orsymphony.org/calendar",
+      "type": "possible-music-ticket-or-organizer-source",
+      "confidence": "research-only",
+      "why": "ia-controls=\"nav__menu\" aria-expanded=\"true\" class=\"nav-menu-checkbox is-visually-hidden\" id=\"nav-menu-checkbox\" type=\"checkbox\" > Oregon Symphony <nav id=\"nav_",
+      "rank": 4,
       "firstSeenOn": "2026-12-26"
     },
     {
