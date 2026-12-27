@@ -3475,6 +3475,46 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+"let-them-eat-horses-oakland": {
+  "name": "Let Them Eat Horses",
+  "url": "https://letthemeathorses.bandcamp.com/album/tres-tres-tres",
+  "identityUrls": [
+    "https://letthemeathorses.bandcamp.com/"
+  ],
+  "basis": "Artist Linktree links the exact December 28 Portland ticket page and its Oakland Bandcamp; artist album confirms the same name and location.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://linktr.ee/letthemeathorses"
+},
+"left-on-read-pdx": {
+  "name": "Left On Read",
+  "url": "https://leftonreadpdx.bandcamp.com/album/it-bleeds-from-you",
+  "identityUrls": [
+    "https://leftonreadpdx.bandcamp.com/"
+  ],
+  "basis": "Original ticket roster names the Portland band; artist-owned Portland profile describes heavy emo.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+},
+"its-you-its-me-and-theres-dancing-pdx": {
+  "name": "It's You! It's Me! And There's Dancing!",
+  "url": "https://itsyouitsmeandtheresdancing.bandcamp.com/album/if-you-love-your-friends-tell-them",
+  "identityUrls": [
+    "https://itsyouitsmeandtheresdancing.bandcamp.com/"
+  ],
+  "basis": "Exact distinctive name and Portland location match original bill and artist-owned post-hardcore album.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+},
+"house-of-warmth-pdx": {
+  "name": "House of Warmth",
+  "url": "https://houseofwarmth.bandcamp.com/album/gabapentin-1",
+  "identityUrls": [
+    "https://houseofwarmth.bandcamp.com/"
+  ],
+  "basis": "Original Jan 5 ticket bill confirms Portland act; matched artist-owned album and label profile confirm Portland heavy shoegaze band.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://www.craftedsounds.net/artists/house_of_warmth"
+},
   "sweet-n-juicy-pdx": {
     "name": "Sweet N' Juicy",
     "url": "https://sweetnjuicy.bandcamp.com/album/sex-drugs-and-fruit",
@@ -8335,11 +8375,12 @@
       "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
     },
     {
+      "artistId": "let-them-eat-horses-oakland",
       "name": "Let Them Eat Horses",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "embed-needed",
+      "note": "Artist Linktree links the exact December 28 Portland ticket page and its Oakland Bandcamp; artist album confirms the same name and location. Numeric player reference remains unverified.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+      "researchUrl": "https://letthemeathorses.bandcamp.com/album/tres-tres-tres"
     },
     {
       "name": "Absence Of",
@@ -8356,11 +8397,12 @@
       "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
     },
     {
+      "artistId": "left-on-read-pdx",
       "name": "Left On Read",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "embed-needed",
+      "note": "Original ticket roster names the Portland band; artist-owned Portland profile describes heavy emo. Numeric player reference remains unverified.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+      "researchUrl": "https://leftonreadpdx.bandcamp.com/album/it-bleeds-from-you"
     },
     {
       "name": "One Gladiator, Fifty Leopards",
@@ -8370,11 +8412,12 @@
       "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
     },
     {
+      "artistId": "its-you-its-me-and-theres-dancing-pdx",
       "name": "It's You! It's Me! And There's Dancing!",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "embed-needed",
+      "note": "Exact distinctive name and Portland location match original bill and artist-owned post-hardcore album. Numeric player reference remains unverified.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+      "researchUrl": "https://itsyouitsmeandtheresdancing.bandcamp.com/album/if-you-love-your-friends-tell-them"
     }
   ]
 },
@@ -8600,11 +8643,12 @@
       "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
     },
     {
+      "artistId": "house-of-warmth-pdx",
       "name": "House of Warmth",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "embed-needed",
+      "note": "Original Jan 5 ticket bill confirms Portland act; matched artist-owned album and label profile confirm Portland heavy shoegaze band. Numeric player reference remains unverified.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
+      "researchUrl": "https://houseofwarmth.bandcamp.com/album/gabapentin-1"
     },
     {
       "name": "Solution Honey",
