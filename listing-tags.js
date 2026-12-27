@@ -8311,6 +8311,510 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-qpxvngm19e-2026-12-28",
+      "title": "No Leaders, Please! • Let Them Eat Horses • The May After • AND LOCALS",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/qpxvngm19e",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "No Leaders, Please!",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+    },
+    {
+      "name": "Let Them Eat Horses",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+    },
+    {
+      "name": "Absence Of",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+    },
+    {
+      "name": "The May After",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+    },
+    {
+      "name": "Left On Read",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+    },
+    {
+      "name": "One Gladiator, Fifty Leopards",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+    },
+    {
+      "name": "It's You! It's Me! And There's Dancing!",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-1o91nry6je-2026-12-29",
+      "title": "Mile45 Mixed Bill Toy Drive",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/1o91nry6je",
+      "date": "2026-12-29"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/1o91nry6je",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "Mile45",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/1o91nry6je"
+    },
+    {
+      "name": "Steevee Von Schneedle",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/1o91nry6je"
+    },
+    {
+      "name": "Redfishbluefish",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/1o91nry6je"
+    },
+    {
+      "name": "Pepper Von Lette",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/1o91nry6je"
+    },
+    {
+      "name": "Dugcashire",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/1o91nry6je"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-bloody-new-year-s-eve-2026-12-31",
+      "title": "Bloody New Year’s Eve",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/el95045mj2",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/el95045mj2",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "Crucible of Absolution",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/el95045mj2"
+    },
+    {
+      "name": "Gravesite",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/el95045mj2"
+    },
+    {
+      "name": "At Peace",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/el95045mj2"
+    },
+    {
+      "name": "Four Dead Seasons",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/el95045mj2"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-one-gladiator-fifty-leopards-claire-talking-doll-dial-2027-01-01",
+      "title": "One Gladiator, Fifty Leopards / Claire / Talking Doll / Dial",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/gl9e7zm7x5",
+      "date": "2027-01-01"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/gl9e7zm7x5",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "One Gladiator, Fifty Leopards",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/gl9e7zm7x5"
+    },
+    {
+      "name": "Claire",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/gl9e7zm7x5"
+    },
+    {
+      "name": "Talking Doll",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/gl9e7zm7x5"
+    },
+    {
+      "name": "Dial",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/gl9e7zm7x5"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-lane-amore-2027-01-02",
+      "title": "Lane Amore — Sketch Death release / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/om9o17m8jg",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "Lane Amore",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
+    },
+    {
+      "name": "Action Roadster",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
+    },
+    {
+      "name": "Lucidity",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
+    },
+    {
+      "name": "Christmas in Wisconsin",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
+    },
+    {
+      "name": "SabuNari",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-3px8g540j1-2027-01-05",
+      "title": "Portland Pandemonium",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/3px8g540j1",
+      "date": "2027-01-05"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/3px8g540j1",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "Star Eyes",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
+    },
+    {
+      "name": "House of Warmth",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
+    },
+    {
+      "name": "Solution Honey",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
+    },
+    {
+      "name": "Ugly Jug",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-57jml15w9v-2027-01-07",
+      "title": "Sailor Set Sail • Floral Patterns • Dear Eleanor • Stresser • Dopamean",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/57jml15w9v",
+      "date": "2027-01-07"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/57jml15w9v",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "Sailor Set Sail",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+    },
+    {
+      "name": "Floral Patterns",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+    },
+    {
+      "name": "Dear Eleanor",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+    },
+    {
+      "name": "Stresser",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+    },
+    {
+      "name": "Dopamean",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-red-room-fest-new-year-s-bash-of-27-2027-01-09",
+      "title": "Red Room Fest — New Year’s Bash of ’27",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+      "date": "2027-01-09"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-1g9gl1zwx8-2027-01-10",
+      "title": "Red Room Fest — New Year’s Bash of ’27 (Day 2)",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+      "date": "2027-01-10"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-qpxvng829e-2027-01-13",
+      "title": "UnderRuneStuck #3",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/qpxvng829e",
+      "date": "2027-01-13"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/qpxvng829e",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "Siivagunner",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvng829e"
+    },
+    {
+      "name": "Frums",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvng829e"
+    },
+    {
+      "name": "Dokkaebi",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvng829e"
+    },
+    {
+      "name": "3lixar",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvng829e"
+    },
+    {
+      "name": "Happy Halcore",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvng829e"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "high-limit-room-lwxzg6qojp-2027-01-14",
+      "title": "DESTROY ALL! HUMANS W/ DONT FEAR THE END + MORE",
+      "venue": "High Limit Room",
+      "url": "https://aftontickets.com/event/buyticket/lwxzg6qojp",
+      "date": "2027-01-14"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://aftontickets.com/event/buyticket/lwxzg6qojp",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "acts": [
+    {
+      "name": "Destroy All! Humans",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/lwxzg6qojp"
+    },
+    {
+      "name": "Don't Fear The End",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/lwxzg6qojp"
+    },
+    {
+      "name": "Four Dead Seasons",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/lwxzg6qojp"
+    },
+    {
+      "name": "Notches On My Pistol",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/lwxzg6qojp"
+    },
+    {
+      "name": "My Unsaid Everything",
+      "status": "identity-hold",
+      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://aftontickets.com/event/buyticket/lwxzg6qojp"
+    }
+  ]
+},
   {
     "occurrences": [
       {

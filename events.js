@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-27",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2609,
-  "addedOccurrences": 11,
-  "batchId": "2026-12-27-original-room-coverage",
+  "totalOccurrences": 2616,
+  "addedOccurrences": 7,
+  "batchId": "2026-12-27-high-limit-original-ticket-recovery",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -444,6 +444,10 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-27-176",
       "addedOccurrences": 7
+    },
+    {
+      "batchId": "2026-12-27-original-room-coverage",
+      "addedOccurrences": 11
     }
   ],
   "newLiveBills": 8,
@@ -72526,30 +72530,47 @@ window.SHOWS_EVENTS = [
   {
     "id": "high-limit-room-bloody-new-year-s-eve-2026-12-31",
     "title": "Bloody New Year’s Eve",
-    "subtitle": "Original event evidence · editorial review",
+    "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Live music"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Metal",
+      "Hardcore"
+    ],
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2026-12-31T19:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2026-12-31T22:00:00-08:00",
     "venue": "High Limit Room",
     "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Central Eastside",
-    "price": "$10 advance / $13 day of show (flyer)",
-    "free": null,
-    "age": "Not published",
-    "description": "Original High Limit Room flyer advertises four bands, 6:30 PM doors and 7 PM show. Artist names and genres not independently transcribed from stylized logos.",
-    "source": "High Limit Room · original Afton-hosted event flyer",
-    "url": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
+    "price": "$13.17",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Crucible of Absolution / Gravesite / At Peace / Four Dead Seasons. Crucible of Absolution's official bio identifies deathcore/hardcore; Four Dead Seasons' official bio identifies metal.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/el95045mj2",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/el95045mj2",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
       {
         "name": "High Limit Room · original Afton-hosted event flyer",
         "url": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
@@ -72576,10 +72597,18 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2026-12-31T18:30:00-08:00",
     "artwork": {
       "url": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
-      "sourceUrl": "https://cdn2.aftontickets.com/event_images/30141_701x397.76711798059684.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/el95045mj2",
       "origin": "official-event-page",
       "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
       "usageApproved": null
+    },
+    "musicStyleEvidence": {
+      "basis": "Crucible of Absolution's official bio identifies deathcore/hardcore; Four Dead Seasons' official bio identifies metal.",
+      "urls": [
+        "https://aftontickets.com/event/buyticket/el95045mj2",
+        "https://crucibleofabsolutionofficial.com/",
+        "https://fourdeadseasons.com/bio"
+      ]
     }
   },
   {
@@ -74713,7 +74742,7 @@ window.SHOWS_EVENTS = [
   {
     "id": "high-limit-room-one-gladiator-fifty-leopards-claire-talking-doll-dial-2027-01-01",
     "title": "One Gladiator, Fifty Leopards / Claire / Talking Doll / Dial",
-    "subtitle": "Original event evidence · editorial review",
+    "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Live music"
@@ -74722,21 +74751,35 @@ window.SHOWS_EVENTS = [
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2027-01-01T19:30:00-08:00",
-    "endsAt": null,
+    "endsAt": "2027-01-01T22:30:00-08:00",
     "venue": "High Limit Room",
     "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Central Eastside",
-    "price": "$6 advance / $10 day of show (flyer)",
-    "free": null,
-    "age": "Not published",
-    "description": "Bottle Blonde Booking flyer explicitly confirms January 1, 2027, four acts, doors 7 PM and music 7:30 PM.",
-    "source": "High Limit Room · original Afton-hosted event flyer",
-    "url": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
+    "price": "$8.44",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: One Gladiator, Fifty Leopards / Claire / Talking Doll / Dial. Four Eugene acts confirmed by Bottle Blonde Booking.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/gl9e7zm7x5",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/gl9e7zm7x5",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
       {
         "name": "High Limit Room · original Afton-hosted event flyer",
         "url": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
@@ -74763,7 +74806,7 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-01T19:00:00-08:00",
     "artwork": {
       "url": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
-      "sourceUrl": "https://cdn2.aftontickets.com/event_images/29738_701x397.31321795474084.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/gl9e7zm7x5",
       "origin": "official-event-page",
       "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
       "usageApproved": null
@@ -75643,7 +75686,7 @@ window.SHOWS_EVENTS = [
   {
     "id": "high-limit-lane-amore-2027-01-02",
     "title": "Lane Amore — Sketch Death release / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari",
-    "subtitle": "Original source · editorial review",
+    "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Live music"
@@ -75657,21 +75700,35 @@ window.SHOWS_EVENTS = [
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2027-01-02T19:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2027-01-02T22:00:00-08:00",
     "venue": "High Limit Room",
     "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Not confirmed",
-    "price": "$10 advance / $12 at door",
-    "free": null,
+    "neighborhood": "Central Eastside",
+    "price": "$13.17",
+    "free": false,
     "age": "All ages",
-    "description": "Lane Amore release show with Action Roadster, Lucidity, Christmas in Wisconsin and SabuNari. Doors 6:30 PM, show 7 PM.",
-    "source": "Lane Amore · original artist-organized event",
-    "url": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027",
+    "description": "Lineup: Lane Amore / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari. Lane Amore debut album release with four supporting acts.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/om9o17m8jg",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Event-specific original source reviewed December 26; unknown show details left unconfirmed.",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/om9o17m8jg",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
       {
         "name": "Lane Amore · original artist-organized event",
         "url": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027",
@@ -75694,6 +75751,13 @@ window.SHOWS_EVENTS = [
       "urls": [
         "https://www.bandsintown.com/e/109240320-lane-amore-at-high-limit-room?came_from=259"
       ]
+    },
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29628_701x397.72321794733239.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
     }
   },
   {
@@ -80719,30 +80783,44 @@ window.SHOWS_EVENTS = [
   {
     "id": "high-limit-room-red-room-fest-new-year-s-bash-of-27-2027-01-09",
     "title": "Red Room Fest — New Year’s Bash of ’27",
-    "subtitle": "Original event evidence · editorial review",
+    "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Live music"
     ],
     "musicStyles": [],
     "eventFormat": "live",
-    "startTimeKind": "date-only",
-    "startsAt": "2027-01-09T00:00:00-08:00",
-    "endsAt": null,
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T14:00:00-08:00",
+    "endsAt": "2027-01-09T22:00:00-08:00",
     "venue": "High Limit Room",
     "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
     "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Original festival artwork confirms January 9, 2027 and High Limit Room. Secondary clocks differ; exact start time and admission not verified. Midnight is a date-only sorting anchor.",
-    "source": "High Limit Room · original Afton-hosted event flyer",
-    "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
+    "price": "$29.08 single day / $39.69 both days",
+    "free": false,
+    "age": "All ages",
+    "description": "Two-day music festival with individual day tickets; roster not verified.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Original organizer artwork hosted by the venue’s ticket provider independently confirms the event and date; dated secondary reference corroborates the year and any explicitly noted clock distinction. Afton checkout was inaccessible, so ticket availability is not verified. No artwork file copied.",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
     "sourceCategories": [],
     "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
       {
         "name": "High Limit Room · original Afton-hosted event flyer",
         "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
@@ -80767,12 +80845,13 @@ window.SHOWS_EVENTS = [
     ],
     "addedIn": "2026-12-26-deep-live-music-coverage",
     "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
-      "sourceUrl": "https://cdn2.aftontickets.com/event_images/29890_701x397.36771796440831.jpg",
+      "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.71721798342427.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
       "origin": "official-event-page",
       "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
       "usageApproved": null
-    }
+    },
+    "doorsAt": "2027-01-09T13:00:00-08:00"
   },
   {
     "id": "auto-45-east-2027-01-09-d702b3735fbf",
@@ -136676,6 +136755,404 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "high-limit-room-qpxvngm19e-2026-12-28",
+    "title": "No Leaders, Please! • Let Them Eat Horses • The May After • AND LOCALS",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Emo"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-28T17:30:00-08:00",
+    "endsAt": "2026-12-28T22:30:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$15.29",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: No Leaders, Please! / Let Them Eat Horses / Absence Of / The May After / Left On Read / One Gladiator, Fifty Leopards / It's You! It's Me! And There's Dancing!. The original organizer calls this an emo festival.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/qpxvngm19e",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/qpxvngm19e",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29620_701x397.76761794712041.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-original-ticket-recovery",
+    "doorsAt": "2026-12-28T17:00:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "The original organizer calls this an emo festival.",
+      "urls": [
+        "https://aftontickets.com/event/buyticket/qpxvngm19e"
+      ]
+    }
+  },
+  {
+    "id": "high-limit-room-1o91nry6je-2026-12-29",
+    "title": "Mile45 Mixed Bill Toy Drive",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Indie & alternative"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-29T19:00:00-08:00",
+    "endsAt": "2026-12-29T23:00:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$13.17",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Mile45 / Steevee Von Schneedle / Redfishbluefish / Pepper Von Lette / Dugcashire. The organizer describes an alternative music show and toy donation drive.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/1o91nry6je",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/1o91nry6je",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29793_701x397.40961796009002.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/1o91nry6je",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-original-ticket-recovery",
+    "doorsAt": "2026-12-29T18:30:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "The organizer describes an alternative music show and toy donation drive.",
+      "urls": [
+        "https://aftontickets.com/event/buyticket/1o91nry6je"
+      ]
+    }
+  },
+  {
+    "id": "high-limit-room-3px8g540j1-2027-01-05",
+    "title": "Portland Pandemonium",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Hardcore"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-05T19:00:00-08:00",
+    "endsAt": "2027-01-05T23:00:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$8.44",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Star Eyes / House of Warmth / Solution Honey / Ugly Jug. Crafted Sounds identifies Portland's House of Warmth as heavy shoegaze with hardcore influences.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/3px8g540j1",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/3px8g540j1",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/3px8g540j1",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-original-ticket-recovery",
+    "doorsAt": "2027-01-05T18:30:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "Crafted Sounds identifies Portland's House of Warmth as heavy shoegaze with hardcore influences.",
+      "urls": [
+        "https://aftontickets.com/event/buyticket/3px8g540j1",
+        "https://www.craftedsounds.net/artists/house_of_warmth"
+      ]
+    }
+  },
+  {
+    "id": "high-limit-room-57jml15w9v-2027-01-07",
+    "title": "Sailor Set Sail • Floral Patterns • Dear Eleanor • Stresser • Dopamean",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-07T19:00:00-08:00",
+    "endsAt": "2027-01-07T22:30:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$13.17",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Sailor Set Sail / Floral Patterns / Dear Eleanor / Stresser / Dopamean. Original organizer identifies all five performers.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/57jml15w9v",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/57jml15w9v",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29770_701x397.54821795722273.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/57jml15w9v",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-original-ticket-recovery",
+    "doorsAt": "2027-01-07T18:30:00-08:00"
+  },
+  {
+    "id": "high-limit-room-1g9gl1zwx8-2027-01-10",
+    "title": "Red Room Fest — New Year’s Bash of ’27 (Day 2)",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-10T14:00:00-08:00",
+    "endsAt": "2027-01-10T22:00:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$29.08 single day / $39.69 both days",
+    "free": false,
+    "age": "All ages",
+    "description": "Second separately ticketed day of the two-day music festival; organizer lists doors 1 PM and show 2 PM for the festival; daily lineup not verified.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29890_701x397.71721798342427.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/1g9gl1zwx8",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-original-ticket-recovery",
+    "doorsAt": "2027-01-10T13:00:00-08:00"
+  },
+  {
+    "id": "high-limit-room-qpxvng829e-2027-01-13",
+    "title": "UnderRuneStuck #3",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [],
+    "eventFormat": "dj",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-13T20:00:00-08:00",
+    "endsAt": "2027-01-14T02:00:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$23.68 (remaining online tier)",
+    "free": false,
+    "age": "18+",
+    "description": "Lineup: Siivagunner / Frums / Dokkaebi / 3lixar / Happy Halcore. DJs, drag performances and fan art activities; event starts 8 PM, music starts 8:30 PM. Drag: Kei Konnichiwa and Honey Lavender.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/qpxvng829e",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/qpxvng829e",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/qpxvng829e",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-original-ticket-recovery"
+  },
+  {
+    "id": "high-limit-room-lwxzg6qojp-2027-01-14",
+    "title": "DESTROY ALL! HUMANS W/ DONT FEAR THE END + MORE",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Metal"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-14T18:30:00-08:00",
+    "endsAt": "2027-01-14T22:00:00-08:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "$18.48",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Destroy All! Humans / Don't Fear The End / Four Dead Seasons / Notches On My Pistol / My Unsaid Everything. Four Dead Seasons' official artist bio identifies metal.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/lwxzg6qojp",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue's public Afton widget and matching original event detail confirm venue, date, published start and ticket details; no artwork copied and usage approval remains unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/lwxzg6qojp",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29840_701x397.70691796164200.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/lwxzg6qojp",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-original-ticket-recovery",
+    "doorsAt": "2027-01-14T18:00:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "Four Dead Seasons' official artist bio identifies metal.",
+      "urls": [
+        "https://aftontickets.com/event/buyticket/lwxzg6qojp",
+        "https://fourdeadseasons.com/bio"
+      ]
     }
   }
 ];
