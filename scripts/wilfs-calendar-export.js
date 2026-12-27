@@ -24,7 +24,12 @@ function dateValue(p){
   return {day:field("year")+"-"+field("month")+"-"+field("day"),clockUtc:new Date(ms).toISOString(),kind:"exported-time"};
  }
  const zone=p.params.find(x=>/^TZID=/i.test(x))?.slice(5).replace(/^"|"$/g,"");
- if(zone!=="America/Los_Angeles")return null; // no guessed floating/foreign zone.
+ // The live Wilfs feed labels Portland-local wall clocks America/Vancouver.
+ // Those IANA zones may diverge (the explicit Portland detail offsets already
+ // differ from the declared feed zone in some tzdata versions). Retain the raw
+ // wall date/clock as a research lead only, never compute an instant from it.
+ if(zone==="America/Vancouver")return {day,wallClock:hr+":"+min+":"+sec,declaredZone:zone,kind:"exported-local-clock"};
+ if(zone!=="America/Los_Angeles")return null;
  const stamp=wallToPacific(+yr,+mo,+dy,hr+":"+min);
  return stamp?{day,clockUtc:stamp,kind:"exported-time"}:null;
 }
@@ -55,7 +60,7 @@ function parse(raw){
   else if(status==="CANCELLED"||excluded.test(title))reason="Closure or changed status; not an eligible music event without review";
   else if(fields.has("LOCATION")&&!/Wilf|800\s+NW\s+6th/i.test(decode(fields.get("LOCATION").value)))reason="Location not independently identified as Wilfs";
   else if(start.kind==="date-only")reason="All-day listing; music format and show clock unknown";
-  records.push({...base,disposition:reason?"hold":"lead",reason:reason||"Verify original dated event detail and performance clock; export is not show evidence"});
+  records.push({...base,disposition:reason?"hold":"lead",reason:reason||(start.kind==="exported-local-clock"?"Original feed uses America/Vancouver for Portland; verify detail date, Portland offset and performance clock":"Verify original dated event detail and performance clock; export is not show evidence")});
  }
  const byKey=new Map();
  for(const r of records){const key=r.uid+"|"+r.date;if(!r.uid)continue;const old=byKey.get(key);if(old&&JSON.stringify(old)!==JSON.stringify(r)){old.disposition="hold";old.reason="Conflicting export occurrence";r.disposition="hold";r.reason=old.reason;}else byKey.set(key,r);}

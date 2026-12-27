@@ -14,6 +14,9 @@ const rows=parse(calendar(
 ));
 assert.equal(rows[0].disposition,"lead");assert.equal(rows[0].exportedTime.clockUtc,"2027-01-01T01:00:00.000Z");assert.match(rows[0].reason,/performance clock/);
 assert.equal(rows[1].disposition,"hold");assert.equal(rows[2].date,"2026-12-30");assert(rows.slice(3).every(x=>x.disposition==="hold"));
+const vancouver=parse(calendar(event("vancouver","Jazz Trio","DTSTART;TZID=America/Vancouver:20261226T190000")))[0];
+assert.deepEqual(vancouver.exportedTime,{day:"2026-12-26",wallClock:"19:00:00",declaredZone:"America/Vancouver",kind:"exported-local-clock"});
+assert.equal(vancouver.disposition,"lead");assert.match(vancouver.reason,/Portland offset/);
 assert.equal(rows[4].rawStart.value,"20270103T190000");
 assert.match(rows[4].reason,/DTSTART timezone/);
 assert.equal(eventUrl("https://example.com/event/jazz/"),null);
