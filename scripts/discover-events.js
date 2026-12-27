@@ -32,6 +32,7 @@ const atlantis=require("./atlantis-importer");
 const abh=require("./a-beat-happening-importer");
 const mission=require("./mission-importer");
 const lola=require("./lolas-importer");
+const mcRooms=require("./mcmenamins-room-importer");
 const showdown=require("./showdown-importer");
 const redcube=require("./45east-redcube-importer");
 const treetix=require("./treetix-importer");
@@ -115,6 +116,7 @@ function urlOf(item,src){
   if(src.adapter==="a-beat-happening-squarespace")return abh.eventUrl(u.href);
   if(src.adapter==="mission-official-html")return mission.eventUrl(u.href);
   if(src.adapter==="lolas-mcmenamins-html")return mission.eventUrl(u.href);
+  if(src.adapter==="mcmenamins-room-html")return mcRooms.identity(u.href,src.id)?.url||null;
   if(src.adapter==="showdown-original-html")return showdown.eventUrl(u.href);
   if(src.adapter==="45east-redcube-original")return redcube.ticketUrl(u.href);
   if(src.adapter==="mammoth-original-promoter")return mammoth.safeUrl(u.href);
@@ -304,6 +306,9 @@ function reconcile(existing,records){
   const id=revolutionIdentity(record.event);
   if(id)observedEtix.set(id,(observedEtix.get(id)||0)+1);
  }
+ const mcRoomId=(v)=>mcRooms.identity(v.url,"als-den")?.id||null;
+ const observedRooms=new Map();
+ for(const {event:e} of records){if(e&&mcRooms.ROOMS[e.discovery?.sourceId]){const id=mcRoomId(e);if(id)observedRooms.set(id,(observedRooms.get(id)||0)+1);}}
  const sameDay=(a,b)=>a.venue.toLowerCase()===b.venue.toLowerCase()&&a.startsAt.slice(0,10)===b.startsAt.slice(0,10);
  // Only a uniquely identifiable original event link counts as a bill ID.
  // Shared venue calendars, generic homepages and offsite links do not qualify.
@@ -390,6 +395,18 @@ function reconcile(existing,records){
   }
   const e=x.event,day=e.startsAt.slice(0,10),source=e.discovery?.sourceId;
   const identity=eventIdentity(e,source);
+  if(mcRooms.ROOMS[source]){
+   const id=mcRoomId(e),matches=id?[...existing,...accepted].filter(v=>mcRoomId(v)===id):[];
+   if(observedRooms.get(id)>1||matches.length){
+    const prior=matches.length===1?matches[0]:null;
+    const rec={sourceId:source,title:e.title,url:e.url,date:day,venue:e.venue,...(prior&&existing.includes(prior)?{approvedMatchId:prior.id}:{})};
+    if(observedRooms.get(id)===1&&prior&&sameDay(prior,e)&&Date.parse(prior.startsAt)===Date.parse(e.startsAt)&&
+     (norm(prior.title)===norm(e.title)||prior.sources?.some(s=>s.kind==="organizer"&&mcRooms.identity(s.url,"als-den")?.id===id&&norm(s.originalTitle)===norm(e.title))))
+     skipped.push({...rec,skip:"Already present (same original McMenamins ID, room, date, billing and clock)"});
+    else held.push({...rec,hold:"Original McMenamins event ID overlaps another occurrence; review room, dates, billing and clock before changing"});
+    continue;
+   }
+  }
   if(source==="lonely-god"){
    const matches=[...existing,...accepted].filter(v=>lonely.ticketUrl(v.url)===lonely.ticketUrl(e.url));
    if(matches.length){
@@ -567,6 +584,7 @@ async function fetchItems(source){
  if(source.adapter==="nova-official-schema")return nova.fetchNovaEvents();
  if(source.adapter==="mission-official-html")return mission.fetchEvents(source);
  if(source.adapter==="lolas-mcmenamins-html")return lola.fetchEvents(source);
+ if(source.adapter==="mcmenamins-room-html")return mcRooms.fetchEvents(source);
  if(source.adapter==="showdown-original-html")return showdown.fetchEvents(source);
  if(source.adapter==="45east-redcube-original")return redcube.fetchEvents(source);
  if(source.adapter==="aladdin-official-html")return aladdin.fetchEvents(source);

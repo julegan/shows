@@ -39,8 +39,12 @@ assert(registryWatch.withoutUrl.some(x=>x.id==="b-side"),"Missing B-Side source 
 assert(registryWatch.withoutUrl.some(x=>x.id==="wyrd-hut"),"Missing Wyrd source is not silently counted as a working importer");
 assert(registryWatch.seeds.every(x=>x.url===scout.canon(x.url,x.url)&&x.kind==="original-venue"),
  "Registry watches use exact canonical original HTTPS pages only");
-for(const id of ["white-eagle-saloon","get-down-tixr","als-den","oregon-symphony"]){
+for(const id of ["get-down-tixr","oregon-symphony"]){
  assert(registryWatch.seeds.some(x=>x.id==="registry-source-"+id),"New original music source needs a daily research watch: "+id);
+}
+for(const id of ["white-eagle-saloon","als-den"]){
+ assert.equal(sourceRegistry.sources.find(s=>s.id===id).status,"pilot-enabled");
+ assert(!registryWatch.seeds.some(x=>x.id==="registry-source-"+id),"Live room intake replaces duplicate source scout request");
 }
 const orchestra={id:"registry-source-oregon-symphony",label:"Oregon Symphony",url:"https://orsymphony.org/calendar",kind:"original-venue"};
 const orchestraLeads=scout.inspect(orchestra,'<a href="/productions/2627/rhapsody-in-blue">Details</a><a href="/calendar?category=Pops">Pops</a><a href="/events/party?format=ical">ICS</a>');

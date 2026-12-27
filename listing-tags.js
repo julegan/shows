@@ -3475,6 +3475,26 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "sweet-n-juicy-pdx": {
+    "name": "Sweet N' Juicy",
+    "url": "https://sweetnjuicy.bandcamp.com/album/sex-drugs-and-fruit",
+    "identityUrls": [
+      "https://sweetnjuicy.bandcamp.com/"
+    ],
+    "basis": "Original Al’s Den dated New Year’s Eve bill identifies the Portland funk trio. The artist-owned catalog identifies the same group.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy"
+  },
+  "not-lenny-pdx": {
+    "name": "Not Lenny",
+    "url": "https://not-lenny.bandcamp.com/album/desire",
+    "identityUrls": [
+      "https://not-lenny.bandcamp.com/"
+    ],
+    "basis": "Original Al’s Den dated bill identifies Ellie Baird’s Pacific Northwest Americana/rock project and Tarboo Tapes debut. Artist Bandcamp page credits the same project and release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.mcmenamins.com/events/279998-not-lenny"
+  },
   "jeremy-james-meyer": {
     "name": "Jeremy James Meyer",
     "url": "https://jeremyjamesmeyer.bandcamp.com/album/astoria-pt-2",
@@ -8291,6 +8311,249 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "white-eagle-saloon-portland-based-dj-ambush-x-dj-klyph-bring-no-requests-2026-12-27",
+        "title": "No Requests! DJ Ambush / DJ Klyph",
+        "venue": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "name": "DJ Ambush",
+        "status": "searched-unverified",
+        "note": "No confidently matched artist recording/player verified on this pass; not evidence of absence.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "DJ Klyph",
+        "status": "searched-unverified",
+        "note": "Fan collection is not an artist recording; no artist release verified.",
+        "researchUrl": "https://bandcamp.com/djklyph",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "als-den-new-years-eve-with-sweet-n-juicy-2026-12-31",
+        "title": "New Year’s Eve with Sweet N’ Juicy",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "artistId": "sweet-n-juicy-pdx",
+        "name": "Sweet N' Juicy",
+        "status": "player-verified",
+        "researchUrl": "https://sweetnjuicy.bandcamp.com/album/sex-drugs-and-fruit",
+        "note": "Original performer release publishes canonical official player metadata.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "white-eagle-saloon-flashback-new-years-eve-with-dj-non-2026-12-31",
+        "title": "Flashback New Year’s Eve with DJ NoN",
+        "venue": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "white-eagle-saloon-decadent-80s-day-club-with-dj-non-2027-01-09",
+        "title": "Decadent 80s Day Club with DJ NoN",
+        "venue": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "name": "DJ NoN",
+        "status": "searched-unverified",
+        "note": "No confidently matched artist recording/player verified on this pass; not evidence of absence.",
+        "researchUrl": "https://decadent80s.com/",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "kennedy-school-gymnasium-rosebolt-2027-01-01",
+        "title": "Rosebolt",
+        "venue": "Kennedy School Gymnasium",
+        "url": "https://www.mcmenamins.com/events/280416-rosebolt",
+        "date": "2027-01-01"
+      },
+      {
+        "id": "als-den-rosebolt-2027-01-09",
+        "title": "Rosebolt",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/279619-rosebolt",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/280416-rosebolt",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "name": "Rosebolt",
+        "status": "searched-unverified",
+        "note": "No confidently matched artist recording/player verified on this pass; not evidence of absence.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "als-den-dead-at-the-den-2027-01-02",
+        "title": "Dead at the Den: Goatmouth",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "name": "Goatmouth",
+        "status": "searched-unverified",
+        "note": "No confidently matched artist recording/player verified on this pass; not evidence of absence.",
+        "researchUrl": "https://goatmouthband.com/",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "als-den-not-lenny-2027-01-08",
+        "title": "Not Lenny",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/279998-not-lenny",
+        "date": "2027-01-08"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/279998-not-lenny",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "artistId": "not-lenny-pdx",
+        "name": "Not Lenny",
+        "status": "player-verified",
+        "researchUrl": "https://not-lenny.bandcamp.com/album/desire",
+        "note": "Original performer release publishes canonical official player metadata.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "als-den-organically-dead-2027-01-10",
+        "title": "ORGANically Dead",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/279635-organically-dead",
+        "date": "2027-01-10"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/279635-organically-dead",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "name": "ORGANically Dead",
+        "status": "searched-unverified",
+        "note": "No confidently matched artist recording/player verified on this pass; not evidence of absence.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "als-den-katie-darke-2027-01-15",
+        "title": "Katie Darke",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/280200-katie-darke",
+        "date": "2027-01-15"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/280200-katie-darke",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "name": "Katie Darke",
+        "status": "searched-unverified",
+        "note": "No confidently matched artist recording/player verified on this pass; not evidence of absence.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "als-den-ripple-roses-a-celebration-of-the-grateful-dead-2027-01-16",
+        "title": "Ripple & Roses: A Celebration of the Grateful Dead",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
+        "date": "2027-01-16"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Original dated room event confirms the billed music act(s); numeric players are added only for independently matched official release metadata.",
+    "acts": [
+      {
+        "name": "Members of Old Yellers, Dead Sometimes and Rhapsody in Red",
+        "status": "identity-hold",
+        "note": "Original bill identifies affiliations but not individual performers; no unrelated full-band release substituted.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
   {
     "occurrences": [
       {

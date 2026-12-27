@@ -149,6 +149,263 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  // December 27: exact, first-party release og:video player metadata; no guessed IDs.
+  "chance-hayden-pdx": {
+    "name": "Chance Hayden",
+    "release": "Solace",
+    "trackId": "507261008",
+    "checkedAt": "2026-12-27",
+    "url": "https://chancehayden.bandcamp.com/track/solace",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=507261008/size=large/tracklist=false/artwork=small/"
+  },
+  "freak-mountain-ramblers-pdx": {
+    "name": "Freak Mountain Ramblers",
+    "release": "Flxible",
+    "albumId": "1995773821",
+    "checkedAt": "2026-12-27",
+    "url": "https://freakmountainramblers.bandcamp.com/album/flxible",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1995773821/size=large/tracklist=false/artwork=small/"
+  },
+  "jackie-gage-bay-area": {
+    "name": "Jackie Gage",
+    "release": "Siren Songs",
+    "albumId": "1821103172",
+    "checkedAt": "2026-12-27",
+    "url": "https://jackiegage.bandcamp.com/album/siren-songs",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1821103172/size=large/tracklist=false/artwork=small/"
+  },
+  "jeremy-james-meyer": {
+    "name": "Jeremy James Meyer",
+    "release": "Astoria, Pt. 2",
+    "albumId": "1015336058",
+    "checkedAt": "2026-12-27",
+    "url": "https://jeremyjamesmeyer.bandcamp.com/album/astoria-pt-2",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1015336058/size=large/tracklist=false/artwork=small/"
+  },
+  "matt-mitchell-music-co": {
+    "name": "Matt Mitchell",
+    "release": "Captive Of The Mind",
+    "albumId": "3563388462",
+    "checkedAt": "2026-12-27",
+    "url": "https://mattmitchellmusicco.bandcamp.com/album/captive-of-the-mind",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3563388462/size=large/tracklist=false/artwork=small/"
+  },
+  "ofosho-pdx": {
+    "name": "OFOSHO",
+    "release": "Won't You Stay",
+    "albumId": "365134378",
+    "checkedAt": "2026-12-27",
+    "url": "https://ofosho.bandcamp.com/album/wont-you-stay",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=365134378/size=large/tracklist=false/artwork=small/"
+  },
+  "jerry-joseph-jackmormons": {
+    "name": "Jerry Joseph & The Jackmormons",
+    "release": "Mouthful of Copper",
+    "albumId": "3244072105",
+    "checkedAt": "2026-12-27",
+    "url": "https://jerryjosephthejackmormons.bandcamp.com/album/mouthful-of-copper",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3244072105/size=large/tracklist=false/artwork=small/"
+  },
+  "lana-shea-pdx": {
+    "name": "Lana Shea",
+    "release": "Aesthetic",
+    "albumId": "3287045560",
+    "checkedAt": "2026-12-27",
+    "url": "https://lanashea.bandcamp.com/album/aesthetic",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3287045560/size=large/tracklist=false/artwork=small/"
+  },
+  "luvjonez-pdx": {
+    "name": "Luvjonez",
+    "release": "SAME WAZE",
+    "trackId": "1016607950",
+    "checkedAt": "2026-12-27",
+    "url": "https://luvjonez.bandcamp.com/track/same-waze",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=1016607950/size=large/tracklist=false/artwork=small/"
+  },
+  "northerndraw-pdx": {
+    "name": "NorthernDraw",
+    "release": "One For One",
+    "albumId": "3714239532",
+    "checkedAt": "2026-12-27",
+    "url": "https://thirstycityrecords.bandcamp.com/album/one-for-one",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3714239532/size=large/tracklist=false/artwork=small/"
+  },
+  "skerik-seattle": {
+    "name": "Skerik",
+    "release": "LEFT FOR DEAD IN SEATTLE",
+    "albumId": "1020758618",
+    "checkedAt": "2026-12-27",
+    "url": "https://skerik.bandcamp.com/album/left-for-dead-in-seattle",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1020758618/size=large/tracklist=false/artwork=small/"
+  },
+  "the-motet-denver": {
+    "name": "The Motet",
+    "release": "Totem",
+    "albumId": "1439670220",
+    "checkedAt": "2026-12-27",
+    "url": "https://themotet.bandcamp.com/album/totem",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1439670220/size=large/tracklist=false/artwork=small/"
+  },
+  "bridge-city-sinners": {
+    "name": "Bridge City Sinners",
+    "release": "The Bridge City Sinners",
+    "albumId": "3689073568",
+    "checkedAt": "2026-12-27",
+    "url": "https://bridgecitysinners.bandcamp.com/album/the-bridge-city-sinners",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3689073568/size=large/tracklist=false/artwork=small/"
+  },
+  "glitterfox-pdx": {
+    "name": "Glitterfox",
+    "release": "decoder",
+    "albumId": "2425803778",
+    "checkedAt": "2026-12-27",
+    "url": "https://glitterfoxband.bandcamp.com/album/decoder",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2425803778/size=large/tracklist=false/artwork=small/"
+  },
+  "riley-downing": {
+    "name": "Riley Downing",
+    "release": "Start It Over",
+    "albumId": "3028087137",
+    "checkedAt": "2026-12-27",
+    "url": "https://rileydowning.bandcamp.com/album/start-it-over",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3028087137/size=large/tracklist=false/artwork=small/"
+  },
+  "rllrbll-pdx": {
+    "name": "RLLRBLL",
+    "release": "Lanegan 21",
+    "trackId": "3430979081",
+    "checkedAt": "2026-12-27",
+    "url": "https://rllrbll.bandcamp.com/track/lanegan-21",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3430979081/size=large/tracklist=false/artwork=small/"
+  },
+  "roselit-bone": {
+    "name": "Roselit Bone",
+    "release": "Ofrenda",
+    "albumId": "1374015117",
+    "checkedAt": "2026-12-27",
+    "url": "https://roselitbone.bandcamp.com/album/ofrenda-2",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1374015117/size=large/tracklist=false/artwork=small/"
+  },
+  "sad-horse-pdx": {
+    "name": "Sad Horse",
+    "release": "Greatest Hits",
+    "albumId": "1710777064",
+    "checkedAt": "2026-12-27",
+    "url": "https://sadhorse.bandcamp.com/album/greatest-hits",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1710777064/size=large/tracklist=false/artwork=small/"
+  },
+  "the-apricots-pdx": {
+    "name": "The Apricots",
+    "release": "The Apricots EP",
+    "albumId": "143693896",
+    "checkedAt": "2026-12-27",
+    "url": "https://apricotsband.bandcamp.com/album/the-apricots-ep",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=143693896/size=large/tracklist=false/artwork=small/"
+  },
+  "the-macks-pdx": {
+    "name": "The Macks",
+    "release": "Check (Please)",
+    "trackId": "4037779640",
+    "checkedAt": "2026-12-27",
+    "url": "https://themacks.bandcamp.com/track/check-please",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=4037779640/size=large/tracklist=false/artwork=small/"
+  },
+  "tezeta-band-pdx": {
+    "name": "Tezeta Band",
+    "release": "The Origin of Nightlife",
+    "albumId": "4211630640",
+    "checkedAt": "2026-12-27",
+    "url": "https://tezeta-band.bandcamp.com/album/the-origin-of-nightlife",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=4211630640/size=large/tracklist=false/artwork=small/"
+  },
+  "the-get-tight-pdx": {
+    "name": "The Get Tight!",
+    "release": "The Get Tight!",
+    "albumId": "2048390667",
+    "checkedAt": "2026-12-27",
+    "url": "https://thegettight.bandcamp.com/album/the-get-tight",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2048390667/size=large/tracklist=false/artwork=small/"
+  },
+  "first-class-martians": {
+    "name": "First-Class Martians",
+    "release": "TEAR IT UP(live-ish demo)",
+    "trackId": "809911091",
+    "checkedAt": "2026-12-27",
+    "url": "https://firstclassmartians.bandcamp.com/track/tear-it-up-live-ish-demo",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=809911091/size=large/tracklist=false/artwork=small/"
+  },
+  "object-unto-earth-pdx": {
+    "name": "Object Unto Earth",
+    "release": "The Grim Village",
+    "albumId": "3424092009",
+    "checkedAt": "2026-12-27",
+    "url": "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3424092009/size=large/tracklist=false/artwork=small/"
+  },
+  "tito-padrino": {
+    "name": "Tito Padrino",
+    "release": "December '22 Studio Ventura Sessions",
+    "albumId": "3269218648",
+    "checkedAt": "2026-12-27",
+    "url": "https://titopadrino.bandcamp.com/album/december-22-studio-ventura-sessions",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3269218648/size=large/tracklist=false/artwork=small/"
+  },
+  "verdant-force": {
+    "name": "Verdant Force",
+    "release": "Verdant Force - Black Sites",
+    "albumId": "1280811469",
+    "checkedAt": "2026-12-27",
+    "url": "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1280811469/size=large/tracklist=false/artwork=small/"
+  },
+  "when-empires-fall-pdx": {
+    "name": "When Empires Fall",
+    "release": "Purify",
+    "trackId": "3322936566",
+    "checkedAt": "2026-12-27",
+    "url": "https://whenempiresfall.bandcamp.com/track/purify",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3322936566/size=large/tracklist=false/artwork=small/"
+  },
+  "zero-sanity-pdx": {
+    "name": "Zero Sanity",
+    "release": "Demo 2026",
+    "albumId": "2661447603",
+    "checkedAt": "2026-12-27",
+    "url": "https://zerosanitypunk.bandcamp.com/album/demo-2026",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2661447603/size=large/tracklist=false/artwork=small/"
+  },
+  "not-lenny-pdx": {
+    "name": "Not Lenny",
+    "release": "Desire",
+    "albumId": "3290567323",
+    "checkedAt": "2026-12-27",
+    "url": "https://not-lenny.bandcamp.com/album/desire",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3290567323/size=large/tracklist=false/artwork=small/"
+  },
+  "sweet-n-juicy-pdx": {
+    "name": "Sweet N' Juicy",
+    "release": "Sex Drugs and Fruit",
+    "albumId": "890358258",
+    "checkedAt": "2026-12-27",
+    "url": "https://sweetnjuicy.bandcamp.com/album/sex-drugs-and-fruit",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=890358258/size=large/tracklist=false/artwork=small/"
+  },
+  "etta-dean-pdx": {
+    "name": "Etta Dean",
+    "release": "Confessions of a Witch",
+    "albumId": "2511894549",
+    "checkedAt": "2026-12-27",
+    "url": "https://ettadean.bandcamp.com/album/confessions-of-a-witch",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2511894549/size=large/tracklist=false/artwork=small/"
+  },
+  "tahirah-memory-pdx": {
+    "name": "Tahirah Memory",
+    "release": "Asha",
+    "albumId": "3162042825",
+    "checkedAt": "2026-12-27",
+    "url": "https://tahirahmemory.bandcamp.com/album/asha",
+    "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3162042825/size=large/tracklist=false/artwork=small/"
+  },
   "carny-cumm-pdx": {
   "name": "Carny Cumm",
   "release": "LIVE on Life During War Time 7/29/2026",
