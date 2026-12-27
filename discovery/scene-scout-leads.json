@@ -133,6 +133,17 @@
       "firstSeenOn": "2026-11-06"
     },
     {
+      "url": "https://americana-uk.com/Frank-Goodman-Ranchero-Radio",
+      "titleHint": "HTTPS://AMERICANA-UK.COM/Frank-Goodman-Ranchero-Radio",
+      "source": "registry-source-laurelthirst",
+      "from": "https://laurelthirst.com/",
+      "type": "possible-music-ticket-or-organizer-source",
+      "confidence": "research-only",
+      "why": "w.thecountryblues.com/artist-reviews/frank-goodman/\"> https://www.thecountryblues.com/artist-reviews/frank-goodman/ Secondly, a UK review of the most recent rec",
+      "rank": 8,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://bladeheavymetal.bandcamp.com/album/metal-warriors",
       "titleHint": "Blade",
       "source": "registry-the-six",
@@ -274,6 +285,17 @@
       "why": "s punk and alt-rock with metal and rap. At Peace - Multnomah County metal. They’ve shared bills with Gorestorm Massacre and Berator. Eric Fury - Brooklyn-raised",
       "rank": 3,
       "firstSeenOn": "2026-12-11"
+    },
+    {
+      "url": "https://events.humanitix.com/winter-solstice-bazaar-2026",
+      "titleHint": "https://events.humanitix.com/winter-solstice-bazaar-2026",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "y curated artisans and craft folk , the Bazaar brings together a beautiful collection of handmade goods, unique gifts, jewelry, ceramics, textiles, herbal creat",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://fashionxt.com/tickets/",
@@ -1765,6 +1787,17 @@
       "firstSeenOn": "2026-11-21"
     },
     {
+      "url": "https://www.etix.com/ticket/p/76798452/valentine-a-night-of-circusmusic-and-love-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/77699906/sundown-3-a-salute-to-gordon-lightfoot-a-benefit-for-the-jeremy-wilson-foundation-portland-alberta-rose-theatre?partner_id=100",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -1818,6 +1851,39 @@
       "why": "-sm-3--> Buy Tickets",
       "rank": 7,
       "firstSeenOn": "2026-11-11"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/82469454/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/82556963/new-wave-for-the-new-year-featuring-glass-of-hearts-blondiethis-years-model-elvis-costelloprecious-pretenders-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/84325889/celtic-light-orchestra-celebrates-robert-burns-a-celebration-of-scottish-musicdanceand-poetry-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 11,
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://www.etix.com/ticket/p/84355750/horse-feathers-portland-doug-fir?partner_id=100",
@@ -1895,6 +1961,17 @@
       "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> <section style=\"--EventCardDetailsPadding:8px 8px 16px 1",
       "rank": 5,
       "firstSeenOn": "2026-12-07"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/oregon-wedding-day-venue-tour-tickets-1996246650469",
+      "titleHint": "Register here!",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "nt: Venue Tour! Absolutely free to couples. Sunday, November 1st from 1:00 pm - 4:00 pm. Register here! <a href=\"/events/oregon-venue-tour-november-1st\" class=\"",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://www.eventbrite.com/e/oxbow-field-trip-2026-with-a-beat-happening-and-people-of-color-outdoors-tickets-1989113583273?aff=oddtdtcreator",
@@ -2245,6 +2322,17 @@
       "firstSeenOn": "2026-12-01"
     },
     {
+      "url": "https://www.pdx-events.com/live-music/",
+      "titleHint": "Live music",
+      "source": "pdx-events-holiday-index",
+      "from": "https://www.pdx-events.com/holiday-markets/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-astro-cid-575525mh> What Live music Comedy <li",
+      "rank": 9,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.pdxflea.com/",
       "titleHint": "Portland Flea",
       "source": "portland-flea",
@@ -2340,6 +2428,17 @@
       "firstSeenOn": "2026-11-03"
     },
     {
+      "url": "https://www.raeloftpdx.com/events?category=Art+Show",
+      "titleHint": "Art Show",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Art Show , Gallery , Showcase , Live Music , <a href",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.raeloftpdx.com/events?category=Bachata",
       "titleHint": "Bachata",
       "source": "rae-loft-public-events",
@@ -2362,6 +2461,17 @@
       "firstSeenOn": "2026-12-01"
     },
     {
+      "url": "https://www.raeloftpdx.com/events?category=Craft+Fair",
+      "titleHint": "Craft Fair",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Vendors , Crafts , Market , Craft Fair , Saturday , Witchy <h1 class=\"eventli",
+      "rank": 3,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.raeloftpdx.com/events?category=Cumbia",
       "titleHint": "Cumbia",
       "source": "rae-loft-public-events",
@@ -2371,6 +2481,17 @@
       "why": "tegory=Dancing\">Dancing , Lessons , Classes , Social Dance , Salsa , Bachata , Cumbia , PDX <a href=\"/events/539qgd8b3n5dlj0xhc3h2m",
       "rank": 9,
       "firstSeenOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events?category=event",
+      "titleHint": "event",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "mic , music , live music , Performers , Singer Songwriter , Poetry , event , Jam , musicians <h1 class=\"eventlist-t",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://www.raeloftpdx.com/events?category=live+music",
@@ -2395,6 +2516,28 @@
       "firstSeenOn": "2026-12-01"
     },
     {
+      "url": "https://www.raeloftpdx.com/events?category=open+mic",
+      "titleHint": "open mic",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "open mic , music , live music , Performers , <a href",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events?category=Open+Mic",
+      "titleHint": "Open Mic",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Live Music , Concert , Performance , Singer Songwriter , Open Mic , Soiree , Musicians , Music",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.raeloftpdx.com/events?category=Salsa",
       "titleHint": "Salsa",
       "source": "rae-loft-public-events",
@@ -2404,6 +2547,28 @@
       "why": "Dance , latin , Dance class , Salsa , Bachata , Class , Dancing , <a href=\"?category=",
       "rank": 9,
       "firstSeenOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events?category=Show",
+      "titleHint": "Show",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Music , Live Music , Entertainment , Night Out , Show , Concert , Performers , Performance , <",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events?category=Showcase",
+      "titleHint": "Showcase",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "Art Show , Gallery , Showcase , Live Music , Entertainment , Artists</a",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://www.raeloftpdx.com/events/539qgd8b3n5dlj0xhc3h2m2o3rgozw",
@@ -2417,6 +2582,28 @@
       "firstSeenOn": "2026-12-01"
     },
     {
+      "url": "https://www.raeloftpdx.com/events/7wgj0dugm8litjt673umvkuckf3xrl",
+      "titleHint": "View Event &#8594;",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Tickets: https://www.tickettailor.com/events/raeloft/2479525?date=2026-12-18 View Event &#8594; <article class=",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/artspeaksloudly",
+      "titleHint": "Art Speaks Loudly: A multi-sensory art show",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "=Live+Music\">Live Music , Entertainment , Artists , First Friday Art Speaks Loudly: A multi-sensory art show <li class=\"eventlist-meta-item",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.raeloftpdx.com/events/fantasy-holiday-book-faire",
       "titleHint": "Read, Sip, Repeat: A Grown Up Book Faire",
       "source": "rae-loft-public-events",
@@ -2428,6 +2615,17 @@
       "firstSeenOn": "2026-12-01"
     },
     {
+      "url": "https://www.raeloftpdx.com/events/fantasy-holiday-book-faire?format=ical",
+      "titleHint": "ICS",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "location=116%20Southeast%20Yamhill%20Street%2C%20Portland%2C%20Oregon%2C%2097217%2C%20United%20States\" class=\"eventlist-meta-export-google\">Google Calendar ICS",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.raeloftpdx.com/events/mingle-in-the-moonlight",
       "titleHint": "Mingle In The Moonlight: A Fundraiser for Baby Blues Connection",
       "source": "rae-loft-public-events",
@@ -2437,6 +2635,61 @@
       "why": "=Night+Out\">Night Out , Mental Health , Health Care , Local Org Mingle In The Moonlight: A Fundraiser for Baby Blues Connection <li class=\"eventlist-meta-item",
       "rank": 9,
       "firstSeenOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/pdxplantbingo-summer",
+      "titleHint": "View Event &#8594;",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "vents/raeloft/2255019\"> Tickets $10.50 - $22.00. Doors: 6:30 PM. Game: 7:30 PM – 9:30 PM. 21+ to play. View Event &#8594; <article class=\"eventlist-event eventl",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/potions-and-spell-bottles-crafty-lunch",
+      "titleHint": "View Event &#8594;",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "p;\" data-rte-preserve-empty=\"true\">Tickets: $22 - $25 (includes lunch and craft supplies: https://www.tickettailor.com/events/raeloft/2345585 View Event &#8594;",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/songwriter-soiree-150",
+      "titleHint": "View Event &#8594;",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "rap;\" data-rte-preserve-empty=\"true\"> Tix and event info: https://songwritersoiree.com/monthly-soiree/ View Event &#8594; <article class=\"eventlist-event eventl",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/spellbound-brunch-and-crafts-springtime-terrariums",
+      "titleHint": "View Event &#8594;",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "white-space:pre-wrap;\" data-rte-preserve-empty=\"true\">Sunday, May 31st at 11:00 am. Tickets available here. View Event &#8594;",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/spellbound-brunch-and-crafts-witches-bells",
+      "titleHint": "View Event &#8594;",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "data-rte-preserve-empty=\"true\"> Tickets: https://www.tickettailor.com/events/raeloft/2519211?date=2026-11-22 View Event &#8594; <article class=\"eventlist-event",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://www.raeloftpdx.com/events/spicy-holiday-night-market",
@@ -2516,6 +2769,28 @@
       "firstSeenOn": "2026-12-01"
     },
     {
+      "url": "https://www.raeloftpdx.com/events/thurs-salsa-bachata-november6?format=ical",
+      "titleHint": "ICS",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-music-ticket-or-organizer-source",
+      "confidence": "research-only",
+      "why": "00Z&location=2222%20Northeast%20Oregon%20Street%2C%20Portland%2C%20OR%2C%2097232%2C%20United%20States\" class=\"eventlist-meta-export-google\">Google Calendar ICS",
+      "rank": 6,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.raeloftpdx.com/events/weekly-lindy-hop-dance-rose-room-pdx",
+      "titleHint": "View Event &#8594;",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "0 pm - 10:00 DJ-led dance social. All ages! Tickets at the door & Roseroompdx.com View Event &#8594; <article class=\"eventlist-event eventlist-event--past eve",
+      "rank": 4,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
       "url": "https://www.storyboardbooksandart.com/",
       "titleHint": "Storyboard Books + Art Supplies",
       "source": "plus-plus-bizarre-bazaar",
@@ -2525,6 +2800,27 @@
       "why": "AGa6OQkZHsBQH1J3LJteA\"> Broccoli (publisher of unusual delights known for making captivating works in print, an array of collectible niche magazines, art books,",
       "rank": 5,
       "firstSeenOn": "2026-11-03"
+    },
+    {
+      "url": "https://www.thecountryblues.com/artist-reviews/frank-goodman/",
+      "titleHint": "https://www.thecountryblues.com/artist-reviews/frank-goodman/",
+      "source": "registry-source-laurelthirst",
+      "from": "https://laurelthirst.com/",
+      "type": "possible-music-ticket-or-organizer-source",
+      "confidence": "research-only",
+      "why": "holland.com/\">https://frankgoodman-buzzholland.com/ Thanks for stopping in. First, two small bits of news. Please check out a profile piece on myself relative t",
+      "rank": 3,
+      "firstSeenOn": "2026-12-26"
+    },
+    {
+      "url": "https://www.thefixinto.com/",
+      "titleHint": "The Fixin' To — official source watch",
+      "source": "registry-the-fixin-to",
+      "from": "https://www.thefixinto.com/",
+      "type": "original-venue-calendar",
+      "confidence": "research-only",
+      "why": "Editorially registered original venue source. Date/year, show clock, venue, promoter and room require independent event-specific review. No complete active orig",
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://www.threads.com/@latelyrics.hiphop",
@@ -2558,6 +2854,17 @@
       "why": "pt\"> Something Borrowed: Summer Wedding Swap at Rae Loft on May 30th from 11:00 am - 3:00 pm Tickets available now at Tickettailor.com <a href=\"/events/somethin",
       "rank": 7,
       "firstSeenOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.tickettailor.com/events/raeloft/2255019",
+      "titleHint": "Tickets $10.50 - $22.00.",
+      "source": "rae-loft-public-events",
+      "from": "https://www.raeloftpdx.com/events",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "oin us for a one-of-a-kind Botanical Bingo Night where luck meets leaves, and you could take home a brand-new plant friend! Date: Friday, July 17th, 2026. Ticke",
+      "rank": 5,
+      "firstSeenOn": "2026-12-26"
     },
     {
       "url": "https://www.tickettailor.com/events/raeloft/2272111",
