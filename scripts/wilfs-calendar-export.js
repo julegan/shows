@@ -32,6 +32,7 @@ function parse(raw){
  if(typeof raw!=="string"||raw.length>MAX_BYTES||!/^BEGIN:VCALENDAR\s/i.test(raw)||!/(?:^|\n)END:VCALENDAR\s*$/i.test(raw))throw Error("Unrecognized or oversized original iCalendar export");
  const text=raw.replace(/\r?\n[ \t]/g,""),blocks=[...text.matchAll(/(?:^|\r?\n)BEGIN:VEVENT\r?\n([\s\S]*?)\r?\nEND:VEVENT(?=\r?\n|$)/gi)];
  if(!blocks.length||blocks.length>MAX_EVENTS)throw Error("No bounded VEVENT records in export; unknown inventory");
+ const calendarZone=text.match(/(?:^|\r?\n)X-WR-TIMEZONE:([^\r\n]+)/i)?.[1]?.trim()||null;
  const records=[];
  for(const b of blocks){
   const fields=new Map();
@@ -46,9 +47,10 @@ function parse(raw){
    fields.set(k,v);
   }
   const title=decode(fields.get("SUMMARY")?.value),url=eventUrl(fields.get("URL")?.value),start=dateValue(fields.get("DTSTART")),status=String(fields.get("STATUS")?.value||"").toUpperCase();
-  const base={title,url,date:start?.day||null,uid:decode(fields.get("UID")?.value),exportedTime:start||null};
+  const base={title,url,date:start?.day||null,uid:decode(fields.get("UID")?.value),exportedTime:start||null,rawStart:fields.get("DTSTART")||null,calendarZone};
   let reason=null;
-  if(conflicting||!title||!url||!start||!base.uid)reason="Missing or conflicting event identity/date/URL";
+  if(conflicting||!title||!url||!base.uid)reason="Missing or conflicting event identity/URL";
+  else if(!start)reason="Unverified original DTSTART timezone or representation; inspect dated detail";
   else if(["RRULE","RDATE","EXDATE","RECURRENCE-ID"].some(k=>fields.has(k)))reason="Recurring series or exception; original dated detail required";
   else if(status==="CANCELLED"||excluded.test(title))reason="Closure or changed status; not an eligible music event without review";
   else if(fields.has("LOCATION")&&!/Wilf|800\s+NW\s+6th/i.test(decode(fields.get("LOCATION").value)))reason="Location not independently identified as Wilfs";
@@ -67,8 +69,43 @@ async function fetchExport(request=fetch){
  let size=0,parts=[];try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>MAX_BYTES)throw Error("Export exceeds bounded size");parts.push(Buffer.from(value));}}finally{await reader.cancel().catch(()=>{});}
  return parse(Buffer.concat(parts).toString("utf8"));
 }
-if(require.main===module)fetchExport().then(rows=>{
+// Inspect only three independently reviewed original dated event pages from
+// the returned feed to determine whether its calendar clock matches detail.
+const DETAIL_SAMPLES=new Set([
+ "https://wilfsrestaurant.com/event/billie-eidson-friends-2/",
+ "https://wilfsrestaurant.com/event/ron-steen-vocal-jazz-jam-every-wednesday-3/",
+ "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/"
+]);
+function detailMetadata(raw){
+ const data=[],visit=obj=>{
+  if(!obj||typeof obj!=="object")return;
+  if(Array.isArray(obj)){obj.forEach(visit);return;}
+  if([obj["@type"]].flat().includes("Event")||[obj["@type"]].flat().includes("MusicEvent"))
+    data.push({name:obj.name,startDate:obj.startDate,endDate:obj.endDate,eventStatus:obj.eventStatus,location:obj.location?.name});
+  if(obj["@graph"])visit(obj["@graph"]);
+ };
+ for(const m of raw.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+  try{visit(JSON.parse(m[1]));}catch{}
+ }
+ const marks=[...raw.matchAll(/<(?:abbr|time|span)\b[^>]*(?:tribe-events-start-date|tribe-events-start-time|tribe-events-end-date|tribe-events-end-time)[^>]*>[\s\S]*?<\/(?:abbr|time|span)>/gi)].slice(0,12).map(m=>m[0].slice(0,300));
+ return {schema:data.slice(0,5),dateMarkers:marks};
+}
+async function probeDetails(rows,request=fetch){
+ const results=[];
+ for(const url of [...new Set(rows.map(r=>r.url))].filter(u=>DETAIL_SAMPLES.has(u))){
+  try{
+   const r=await request(url,{redirect:"error",signal:AbortSignal.timeout(12000),headers:{Accept:"text/html","User-Agent":"SHOWS-event-review/0.1"}});
+   if(!r.ok||!/text\/html/i.test(r.headers.get("content-type")||""))throw Error("Detail unavailable HTTP "+r.status);
+   const reader=r.body?.getReader();if(!reader)throw Error("Missing response body");
+   let size=0,parts=[];try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;if(size>MAX_BYTES)throw Error("Detail exceeds bounded size");parts.push(Buffer.from(value));}}finally{await reader.cancel().catch(()=>{});}
+   results.push({url,...detailMetadata(Buffer.concat(parts).toString("utf8"))});
+  }catch(e){results.push({url,hold:String(e.message||e)});}
+ }
+ return results;
+}
+if(require.main===module)fetchExport().then(async rows=>{
  console.log("WILFS ORIGINAL EXPORT "+JSON.stringify({records:rows.length,leads:rows.filter(x=>x.disposition==="lead").length,holds:rows.filter(x=>x.disposition==="hold").length}));
  for(const r of rows)console.log("WILFS LEAD "+JSON.stringify(r));
+ for(const d of await probeDetails(rows))console.log("WILFS DETAIL "+JSON.stringify(d));
 }).catch(e=>{console.error(String(e));process.exitCode=1;});
-module.exports={EXPORT,eventUrl,dateValue,parse,fetchExport};
+module.exports={EXPORT,eventUrl,dateValue,parse,fetchExport,detailMetadata,probeDetails};

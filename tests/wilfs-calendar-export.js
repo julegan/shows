@@ -1,5 +1,5 @@
 "use strict";
-const assert=require("node:assert/strict"),{parse,eventUrl,fetchExport,EXPORT}=require("../scripts/wilfs-calendar-export");
+const assert=require("node:assert/strict"),{parse,eventUrl,fetchExport,EXPORT,detailMetadata,probeDetails}=require("../scripts/wilfs-calendar-export");
 const calendar=(...events)=>["BEGIN:VCALENDAR","VERSION:2.0",...events.flatMap(e=>["BEGIN:VEVENT",...e,"END:VEVENT"]),"END:VCALENDAR",""].join("\r\n");
 const event=(id,title,start,extra=[])=>["UID:"+id,"SUMMARY:"+title,"URL:https://wilfsrestaurant.com/event/"+id+"/",start,...extra];
 const rows=parse(calendar(
@@ -14,12 +14,17 @@ const rows=parse(calendar(
 ));
 assert.equal(rows[0].disposition,"lead");assert.equal(rows[0].exportedTime.clockUtc,"2027-01-01T01:00:00.000Z");assert.match(rows[0].reason,/performance clock/);
 assert.equal(rows[1].disposition,"hold");assert.equal(rows[2].date,"2026-12-30");assert(rows.slice(3).every(x=>x.disposition==="hold"));
+assert.equal(rows[4].rawStart.value,"20270103T190000");
+assert.match(rows[4].reason,/DTSTART timezone/);
 assert.equal(eventUrl("https://example.com/event/jazz/"),null);
 assert.throws(()=>parse("<html>Blocked</html>"));assert.throws(()=>parse(calendar()));
+assert.deepEqual(detailMetadata('<script type="application/ld+json">{"@type":"MusicEvent","name":"Trio","startDate":"2026-12-31T17:00:00-08:00","location":{"name":"Wilfs"}}</script>').schema[0].startDate,"2026-12-31T17:00:00-08:00");
 (async()=>{
  const input=calendar(event("trio","Jazz Trio","DTSTART;TZID=America/Los_Angeles:20270108T190000"));
  const found=await fetchExport(async(url,options)=>{assert.equal(url,EXPORT);assert.equal(options.redirect,"error");return new Response(input,{headers:{"content-type":"text/calendar"}});});
  assert.equal(found.length,1);
+ const checked=await probeDetails([{url:"https://wilfsrestaurant.com/event/billie-eidson-friends-2/"},{url:"https://wilfsrestaurant.com/event/unreviewed/"}],async(u,o)=>{assert.match(u,/billie-eidson/);assert.equal(o.redirect,"error");return new Response('<abbr class="tribe-events-start-date" title="2026-12-26">December 26</abbr>',{headers:{"content-type":"text/html"}});});
+ assert.equal(checked.length,1);assert.equal(checked[0].dateMarkers.length,1);
  await assert.rejects(()=>fetchExport(async()=>new Response("blocked",{status:403})),/403/);
  await assert.rejects(()=>fetchExport(async()=>new Response("<html>blocked</html>",{headers:{"content-type":"text/html"}})),/non-calendar/);
  console.log("PASS — Wilfs original ICS bounded date/URL leads, closure/status/recurrence/location and conflict holds, no publication");
