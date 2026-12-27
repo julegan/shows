@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-27",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2609,
-  "addedOccurrences": 11,
-  "batchId": "2026-12-27-original-room-coverage",
-  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
+  "totalOccurrences": 2722,
+  "addedOccurrences": 113,
+  "batchId": "auto-discovery-2026-12-27-177",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -444,11 +444,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-27-176",
       "addedOccurrences": 7
+    },
+    {
+      "batchId": "2026-12-27-original-room-coverage",
+      "addedOccurrences": 11
     }
   ],
-  "newLiveBills": 8,
-  "newDjNights": 3,
-  "musicOccurrences": 1036
+  "newLiveBills": 0,
+  "newDjNights": 0,
+  "musicOccurrences": 1050
 };
 window.SHOWS_EVENTS = [
   {
@@ -69118,46 +69122,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "review-goodfoot-2026-12-27-3a0c8460990b",
-    "title": "ShanRock’s Triviology",
-    "subtitle": "Community event",
-    "category": "Other",
-    "tags": [
-      "Other"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "show",
-    "startsAt": "2026-12-27T18:00:00-08:00",
-    "endsAt": "2026-12-27T20:30:00-08:00",
-    "venue": "The Goodfoot",
-    "address": "2845 SE Stark St, Portland, OR",
-    "neighborhood": "Southeast Portland",
-    "price": "$5 per team",
-    "free": false,
-    "age": "Not published",
-    "description": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
-    "source": "The Goodfoot · official event",
-    "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
-    "sources": [
-      {
-        "name": "The Goodfoot · official event",
-        "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-21",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-21-holiday-coverage",
-    "sourceCategories": [],
-    "classificationEvidence": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
-    "classificationSourceUrl": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
-    "doorsAt": "2026-12-27T17:00:00-08:00"
-  },
-  {
     "id": "white-eagle-saloon-portland-based-dj-ambush-x-dj-klyph-bring-no-requests-2026-12-27",
     "title": "No Requests! DJ Ambush / DJ Klyph",
     "subtitle": "Original event listing · editorial review",
@@ -69201,6 +69165,46 @@ window.SHOWS_EVENTS = [
         "https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests"
       ]
     }
+  },
+  {
+    "id": "review-goodfoot-2026-12-27-3a0c8460990b",
+    "title": "ShanRock’s Triviology",
+    "subtitle": "Community event",
+    "category": "Other",
+    "tags": [
+      "Other"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-27T18:00:00-08:00",
+    "endsAt": "2026-12-27T20:30:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Southeast Portland",
+    "price": "$5 per team",
+    "free": false,
+    "age": "Not published",
+    "description": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
+    "source": "The Goodfoot · official event",
+    "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-21",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-21-holiday-coverage",
+    "sourceCategories": [],
+    "classificationEvidence": "Pub trivia upstairs, doors 5 PM, trivia starts 6 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+    "doorsAt": "2026-12-27T17:00:00-08:00"
   },
   {
     "id": "auto-atlantis-lounge-2026-12-27-9866f3f6528f",
@@ -70456,6 +70460,61 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/"
   },
   {
+    "id": "auto-als-den-2026-12-28-e4c9e5ff4947",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-28T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=274737&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=274737&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=274737&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-turn-turn-turn-2026-12-28-b2c0d0cd4dc2",
     "title": "Kaleb's Karaoke",
     "subtitle": "Source-discovered venue event · details need review",
@@ -70860,6 +70919,57 @@ window.SHOWS_EVENTS = [
         "urls": []
       }
     ]
+  },
+  {
+    "id": "auto-als-den-2026-12-29-a2f8c7e1b296",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-29T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-showdown-2026-12-29-2fe4073010a9",
@@ -71388,6 +71498,57 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
+  },
+  {
+    "id": "auto-als-den-2026-12-30-ae9e08b3fd59",
+    "title": "BYO Story",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-30T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=277632&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277632&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277632&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -72831,6 +72992,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "white-eagle-saloon-flashback-new-years-eve-with-dj-non-2026-12-31",
+    "title": "Flashback New Year’s Eve with DJ NoN",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "DJ NoN hosts a New Year’s Eve retro dance party.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "DJ NoN hosts a New Year’s Eve retro dance party.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non"
+      ]
+    },
+    "doorsAt": "2026-12-31T19:30:00-08:00"
+  },
+  {
     "id": "auto-aladdin-theater-2026-12-31-dc59c8cb47c5",
     "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
     "subtitle": "Source-discovered venue event · details need review",
@@ -73174,52 +73381,6 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-11-midnight-dark-scene-review"
-  },
-  {
-    "id": "white-eagle-saloon-flashback-new-years-eve-with-dj-non-2026-12-31",
-    "title": "Flashback New Year’s Eve with DJ NoN",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "DJ sets"
-    ],
-    "musicStyles": [
-      "Electronic & dance"
-    ],
-    "eventFormat": "dj",
-    "startTimeKind": "show",
-    "startsAt": "2026-12-31T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "White Eagle Saloon",
-    "address": "836 N Russell St, Portland, OR 97227",
-    "neighborhood": "Eliot",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "21+",
-    "description": "DJ NoN hosts a New Year’s Eve retro dance party.",
-    "source": "White Eagle Saloon · original event listing",
-    "url": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "White Eagle Saloon · original event listing",
-        "url": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "DJ NoN hosts a New Year’s Eve retro dance party.",
-      "urls": [
-        "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non"
-      ]
-    },
-    "doorsAt": "2026-12-31T19:30:00-08:00"
   },
   {
     "id": "the-get-down-the-motet-new-year-s-eve-2026-12-31",
@@ -73751,6 +73912,52 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
+  },
+  {
+    "id": "als-den-new-years-eve-with-sweet-n-juicy-2026-12-31",
+    "title": "New Year’s Eve with Sweet N’ Juicy",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Portland songwriter funk trio Sweet N’ Juicy performs a New Year’s Eve show.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Portland songwriter funk trio Sweet N’ Juicy performs a New Year’s Eve show.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy"
+      ]
+    },
+    "doorsAt": "2026-12-31T20:30:00-08:00"
   },
   {
     "id": "review-goodfoot-2026-12-31-57f583d34a1b",
@@ -74349,52 +74556,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "twilight",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "als-den-new-years-eve-with-sweet-n-juicy-2026-12-31",
-    "title": "New Year’s Eve with Sweet N’ Juicy",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Funk & disco"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2026-12-31T21:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "21+",
-    "description": "Portland songwriter funk trio Sweet N’ Juicy performs a New Year’s Eve show.",
-    "source": "Al’s Den · original event listing",
-    "url": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den · original event listing",
-        "url": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "Portland songwriter funk trio Sweet N’ Juicy performs a New Year’s Eve show.",
-      "urls": [
-        "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy"
-      ]
-    },
-    "doorsAt": "2026-12-31T20:30:00-08:00"
   },
   {
     "id": "auto-star-theater-2026-12-31-8514db2e6d08",
@@ -75211,6 +75372,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-01-1510146d758c",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279577&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279577&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279577&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-realm-pdx-2027-01-02-39e18b51b983",
     "title": "NOIZU: NEW YEAR'S REDUX",
     "subtitle": "Source-discovered venue event · details need review",
@@ -75590,6 +75806,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "als-den-dead-at-the-den-2027-01-02",
+    "title": "Dead at the Den: Goatmouth",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Eugene four-piece Goatmouth plays blues, rock and jam music.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Eugene four-piece Goatmouth plays blues, rock and jam music.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279554-dead-at-the-den"
+      ]
+    },
+    "doorsAt": "2027-01-02T18:30:00-08:00"
+  },
+  {
     "id": "auto-mission-theater-2027-01-02-2e890cb12a2c",
     "title": "Karaoke Competition",
     "subtitle": "Source-discovered venue event · details need review",
@@ -75695,53 +75958,6 @@ window.SHOWS_EVENTS = [
         "https://www.bandsintown.com/e/109240320-lane-amore-at-high-limit-room?came_from=259"
       ]
     }
-  },
-  {
-    "id": "als-den-dead-at-the-den-2027-01-02",
-    "title": "Dead at the Den: Goatmouth",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Blues",
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-02T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "21+",
-    "description": "Eugene four-piece Goatmouth plays blues, rock and jam music.",
-    "source": "Al’s Den · original event listing",
-    "url": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den · original event listing",
-        "url": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "Eugene four-piece Goatmouth plays blues, rock and jam music.",
-      "urls": [
-        "https://www.mcmenamins.com/events/279554-dead-at-the-den"
-      ]
-    },
-    "doorsAt": "2027-01-02T18:30:00-08:00"
   },
   {
     "id": "auto-dantes-2027-01-02-e33bc93ed486",
@@ -76315,6 +76531,67 @@ window.SHOWS_EVENTS = [
       "origin": "official-event-page",
       "credit": "Official event page",
       "usageApproved": null
+    }
+  },
+  {
+    "id": "auto-the-1905-2027-01-02-31c74a49ead7",
+    "title": "Greg Goebel Trio — 8:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50653 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $25 | ALL AGES Greg Goebel - piano Garrett Baxter - bass Michael Raynor - drums From straight ahead jazz, funk and pop, to the avant garde, Greg Goebel is considered one of the Northwest's first call pianists. Praised by critics for \"manifes",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Jazz"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13895/08beb46a-595a-49c6-b58b-77676aae5fdd-1905_beard_2025.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50653",
+    "sourceShowId": "13895",
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -77818,6 +78095,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-04-d6f3fb206cb9",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-04T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279831&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279831&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279831&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-high-water-2027-01-04-153f0732e652",
     "title": "Lenny's 50TH Birthday!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -78022,6 +78354,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-05-8b56c9ccb766",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-05T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279888&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279888&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279888&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -78482,6 +78865,57 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc"
+  },
+  {
+    "id": "auto-als-den-2027-01-06-abd2cbedfbf6",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-06T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279939&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279939&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279939&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-showdown-2027-01-06-f3ba4a8da990",
@@ -78952,6 +79386,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-18",
     "discovery": {
       "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-07-3f014ed273af",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-07T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=274462&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=274462&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=274462&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -79970,6 +80459,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "als-den-not-lenny-2027-01-08",
+    "title": "Not Lenny",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Americana",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-08T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Pacific Northwest songwriter Ellie Baird’s Not Lenny project blends Americana and rock.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279998-not-lenny",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279998-not-lenny",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Pacific Northwest songwriter Ellie Baird’s Not Lenny project blends Americana and rock.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279998-not-lenny"
+      ]
+    },
+    "doorsAt": "2027-01-08T18:30:00-08:00"
+  },
+  {
     "id": "auto-mission-theater-2027-01-08-b6aa7a4acb44",
     "title": "Purple Rain",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80077,53 +80613,6 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-14-subvert-original-review"
-  },
-  {
-    "id": "als-den-not-lenny-2027-01-08",
-    "title": "Not Lenny",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Americana",
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-08T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "21+",
-    "description": "Pacific Northwest songwriter Ellie Baird’s Not Lenny project blends Americana and rock.",
-    "source": "Al’s Den · original event listing",
-    "url": "https://www.mcmenamins.com/events/279998-not-lenny",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den · original event listing",
-        "url": "https://www.mcmenamins.com/events/279998-not-lenny",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "Pacific Northwest songwriter Ellie Baird’s Not Lenny project blends Americana and rock.",
-      "urls": [
-        "https://www.mcmenamins.com/events/279998-not-lenny"
-      ]
-    },
-    "doorsAt": "2027-01-08T18:30:00-08:00"
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-08-462fb9b8807f",
@@ -80975,6 +81464,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "white-eagle-saloon-decadent-80s-day-club-with-dj-non-2027-01-09",
+    "title": "Decadent 80s Day Club with DJ NoN",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T13:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All ages",
+    "description": "DJ NoN hosts an all-ages 1980s dance event.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "DJ NoN hosts an all-ages 1980s dance event.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non"
+      ]
+    },
+    "doorsAt": "2027-01-09T12:30:00-08:00"
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-09-e99041ce864e",
     "title": "Lunch & Soul Featuring Mel Brown",
     "subtitle": "Source-discovered venue event · details need review",
@@ -81027,52 +81562,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "white-eagle-saloon-decadent-80s-day-club-with-dj-non-2027-01-09",
-    "title": "Decadent 80s Day Club with DJ NoN",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "DJ sets"
-    ],
-    "musicStyles": [
-      "Electronic & dance"
-    ],
-    "eventFormat": "dj",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-09T13:00:00-08:00",
-    "endsAt": null,
-    "venue": "White Eagle Saloon",
-    "address": "836 N Russell St, Portland, OR 97227",
-    "neighborhood": "Eliot",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "All ages",
-    "description": "DJ NoN hosts an all-ages 1980s dance event.",
-    "source": "White Eagle Saloon · original event listing",
-    "url": "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "White Eagle Saloon · original event listing",
-        "url": "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "DJ NoN hosts an all-ages 1980s dance event.",
-      "urls": [
-        "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non"
-      ]
-    },
-    "doorsAt": "2027-01-09T12:30:00-08:00"
   },
   {
     "id": "auto-atlantis-lounge-2027-01-09-16191e07d5bf",
@@ -81510,6 +81999,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "als-den-rosebolt-2027-01-09",
+    "title": "Rosebolt",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Live Grateful Dead interpretations by Rosebolt.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279619-rosebolt",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279619-rosebolt",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live Grateful Dead interpretations by Rosebolt.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279619-rosebolt"
+      ]
+    },
+    "doorsAt": "2027-01-09T18:30:00-08:00"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-09-58245790d1b0",
     "title": "Stomptown",
     "subtitle": "Source-discovered venue event · details need review",
@@ -81574,52 +82109,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "als-den-rosebolt-2027-01-09",
-    "title": "Rosebolt",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-09T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "21+",
-    "description": "Live Grateful Dead interpretations by Rosebolt.",
-    "source": "Al’s Den · original event listing",
-    "url": "https://www.mcmenamins.com/events/279619-rosebolt",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den · original event listing",
-        "url": "https://www.mcmenamins.com/events/279619-rosebolt",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "Live Grateful Dead interpretations by Rosebolt.",
-      "urls": [
-        "https://www.mcmenamins.com/events/279619-rosebolt"
-      ]
-    },
-    "doorsAt": "2027-01-09T18:30:00-08:00"
   },
   {
     "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
@@ -83622,6 +84111,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-11-c839dd988821",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-11T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279830&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279830&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279830&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-wonder-ballroom-2027-01-11-e385d278a61b",
     "title": "Anna Von Hausswolff",
     "subtitle": "Source-discovered venue event · details need review",
@@ -83858,6 +84402,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-12-e1df5a6126e6",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-12T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279887&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279887&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279887&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -84331,6 +84926,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-13-18ce918253f3",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-13T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279938&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279938&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279938&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -84935,6 +85581,61 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-14-8e60a1d0b76b",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-14T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=274439&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=274439&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=274439&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -86863,6 +87564,103 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-01-16-ccdcf014f9bc",
+    "title": "The POF Filthy/Freaky Early Show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280772-the-pof-filthyfreaky-early-show",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280772-the-pof-filthyfreaky-early-show",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/7DS_0127.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280772-the-pof-filthyfreaky-early-show",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "als-den-ripple-roses-a-celebration-of-the-grateful-dead-2027-01-16",
+    "title": "Ripple & Roses: A Celebration of the Grateful Dead",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-16T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Live celebration of Grateful Dead music with members of Old Yellers, Dead Sometimes and Rhapsody in Red. Individual performers are not identified.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live celebration of Grateful Dead music with members of Old Yellers, Dead Sometimes and Rhapsody in Red. Individual performers are not identified.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead"
+      ]
+    },
+    "doorsAt": "2027-01-16T18:30:00-08:00"
+  },
+  {
     "id": "auto-mission-theater-2027-01-16-c9d06752d85c",
     "title": "Stop Making Sense",
     "subtitle": "Source-discovered venue event · details need review",
@@ -86966,52 +87764,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "als-den-ripple-roses-a-celebration-of-the-grateful-dead-2027-01-16",
-    "title": "Ripple & Roses: A Celebration of the Grateful Dead",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-16T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "21+",
-    "description": "Live celebration of Grateful Dead music with members of Old Yellers, Dead Sometimes and Rhapsody in Red. Individual performers are not identified.",
-    "source": "Al’s Den · original event listing",
-    "url": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den · original event listing",
-        "url": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "Live celebration of Grateful Dead music with members of Old Yellers, Dead Sometimes and Rhapsody in Red. Individual performers are not identified.",
-      "urls": [
-        "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead"
-      ]
-    },
-    "doorsAt": "2027-01-16T18:30:00-08:00"
   },
   {
     "id": "auto-roseland-2027-01-16-cc924c660bea",
@@ -88126,6 +88878,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-17-27e43d3e4642",
+    "title": "Chapters / Hosted by Isaiah Steele",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-17T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=280290&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=280290&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Chapters25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=280290&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-showdown-2027-01-17-4f3730ec9592",
     "title": "Casual Eddie",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88436,6 +89239,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-01-18-c227d62b1e0c",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-18T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280887-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280887-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280887-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-18-5998deb42aa3",
     "title": "Ben Rice & The PDX Hustle",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88589,6 +89446,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-18-99a932eb1dce",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-18T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279829&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279829&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279829&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-01-18-2a7ba9074886",
     "title": "KIMAYA DIGGS",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88687,6 +89599,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-19-f724212f7873",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-19T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279886&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279886&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279886&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -89176,6 +90139,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-20-e4984197d524",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-20T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279937&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279937&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279937&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -89692,6 +90706,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-21-850571727f04",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-21T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279996&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279996&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279996&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-01-21-c82fe44212df",
     "title": "44phantom",
     "subtitle": "Source-discovered venue event · details need review",
@@ -89739,6 +90808,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-01-21-b91685c33c14",
+    "title": "Heather Christie & The Starlettes",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-21T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280027-heather-christie-the-starlettes",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280027-heather-christie-the-starlettes",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/HeatherChristie_26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280027-heather-christie-the-starlettes",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -90413,6 +91533,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-22-39e808559335",
+    "title": "Latin Jazz Quartet",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-22T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279919&venueid=156",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279919&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/LatinJazzQuartet26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279919&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-dantes-2027-01-22-deed056645eb",
     "title": "ALL OUT - ALBUM RELEASE with Not Here (Album Release),",
     "subtitle": "Source-discovered venue event · details need review",
@@ -90678,6 +91852,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-19",
     "discovery": {
       "sourceId": "showdown",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-01-22-6a4001ffd26b",
+    "title": "Mars FM",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-22T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280033-mars-fm",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280033-mars-fm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/MarsFM25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280033-mars-fm",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -91585,6 +92810,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-01-23-5c1ec5025663",
+    "title": "The Loved Ones",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T15:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280306-the-loved-ones",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280306-the-loved-ones",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Loved-Ones.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280306-the-loved-ones",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-atlantis-lounge-2027-01-23-c2b1b8426642",
     "title": "Goat Yogis + Wood Dusters",
     "subtitle": "Source-discovered venue event · details need review",
@@ -91823,6 +93099,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "crystal-ballroom",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-23-312b3f733425",
+    "title": "Josh Cole Band plays Old & In The Way / Dead in the Den",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=280409&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=280409&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/JoshCole26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=280409&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -93189,6 +94516,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-24-abb5d03d9753",
+    "title": "Tuesday String Band",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=280305&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=280305&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TuesdayStringBand26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=280305&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-01-24-37da9a31c73a",
     "title": "Lydia Lunch",
     "subtitle": "Source-discovered venue event · details need review",
@@ -93390,6 +94768,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-01-25-fd908ad82143",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-25T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280886-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280886-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280886-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2027-01-25-750b4db44c51",
     "title": "COLLEEN JOHNSON // MOONROW // NAOMI MARCH",
     "subtitle": "Source-discovered venue event · details need review",
@@ -93566,6 +94998,61 @@ window.SHOWS_EVENTS = [
         "doorsAt"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-25-436b3a28dddd",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-25T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279828&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279828&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279828&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -93753,6 +95240,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-26-f68c773a3d3d",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-26T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279885&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279885&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279885&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -94193,6 +95731,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-27-7bd842f350e8",
+    "title": "BYO Story",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-27T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279971&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279971&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279971&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -94841,6 +96430,112 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-28-62ca9345960f",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-28T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279995&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279995&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279995&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-01-28-7309d48ea01d",
+    "title": "Bill Wadhams & Friends",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-28T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280775-bill-wadhams-friends",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280775-bill-wadhams-friends",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/BillWadham26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280775-bill-wadhams-friends",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -95661,6 +97356,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-29-b694dc51f502",
+    "title": "Jonas Greene and the Dark Show New Jangles / Live at the Crystal Blocks",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-29T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=280768&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=280768&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/john-greene.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=280768&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "wilfs-tony-pacini-jazz-piano-with-ed-bennett-and-tim-rapp-2027-01-29",
     "title": "Tony Pacini Jazz Piano with Ed Bennett and Tim Rapp",
     "subtitle": "Original event evidence · editorial review",
@@ -96071,6 +97817,57 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-01-29-97b6a48eef76",
+    "title": "ORGANically Dead",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-29T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/279636-organically-dead",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279636-organically-dead",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OrganicallyDead26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/279636-organically-dead",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -96833,6 +98630,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-06",
     "discovery": {
       "sourceId": "jack-london-revue",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-01-30-02ba3acccc34",
+    "title": "Panama Red / Dead in the Den",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-30T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=280769&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=280769&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/PanamaRed26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=280769&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -97917,6 +99765,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-01-31-2cec610107d0",
+    "title": "Chance Hayden's Desert Room All Stars",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-31T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=280770&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=280770&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/DesertRoomAllstars23.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=280770&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-aladdin-theater-2027-01-31-20ac4edcae01",
     "title": "Bonnie “Prince” Billy (Night 2)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -98136,6 +100035,115 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-01-66dbba20c64a",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-01T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280885-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280885-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280885-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-01-4cddf5ad3466",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-01T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279827&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279827&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279827&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-lonely-god-2027-02-01-cbf8a667e5a9",
     "title": "Saltwater + Ogre + Joel Noct Brinson",
     "subtitle": "Source-discovered venue event · details need review",
@@ -98255,6 +100263,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-15",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-02-a2526969e28e",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-02T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279884&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279884&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279884&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -98554,6 +100613,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-05",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-03-b7a8266c2861",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-03T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279936&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279936&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279936&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -98957,6 +101067,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-04-733f76a9eaea",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-04T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279994&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279994&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279994&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-roseland-2027-02-04-5c0c8ea86560",
     "title": "Smith & Myers",
     "subtitle": "Source-discovered venue event · details need review",
@@ -99054,6 +101219,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-06",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-02-04-162faf43d0d4",
+    "title": "Coey Redd",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-04T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/279182-coey-redd",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279182-coey-redd",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Coeyredd26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/279182-coey-redd",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -99535,6 +101751,57 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-26-deep-live-music-coverage"
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-02-05-4ac37d156bce",
+    "title": "Caught Dead Handed Dead at the Eagle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-05T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/281020-caught-dead-handed",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/281020-caught-dead-handed",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/caughtdeadhanded_25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281020-caught-dead-handed",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-turn-turn-turn-2027-02-05-fc790c00d9ce",
@@ -100093,6 +102360,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-05-1b7fa5ffb625",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-05T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279572&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279572&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279572&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-45-east-2027-02-06-2eda1714e871",
     "title": "BRESH",
     "subtitle": "Source-discovered venue event · details need review",
@@ -100361,6 +102683,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-06-9c039ae3d343",
+    "title": "Dead Sometimes",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-06T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279654&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279654&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/DeadSometimes25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279654&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-02-06-6513528e84ea",
     "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.’s Document",
     "subtitle": "Source-discovered venue event · details need review",
@@ -100611,6 +102984,60 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-12",
     "discovery": {
       "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-02-06-f1be13b47c7a",
+    "title": "Death Boogie",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-06T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/281024-death-boogie",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/281024-death-boogie",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/death-boggie.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281024-death-boogie",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -101589,6 +104016,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-08-01e36c3cb684",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-08T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280884-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280884-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280884-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-02-08-0f8fc3685b75",
     "title": "Forest Pub",
     "subtitle": "Source-discovered venue event · details need review",
@@ -101636,6 +104117,112 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-26",
     "discovery": {
       "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-08-9786cbe0d444",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-08T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279826&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279826&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279826&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-09-ce9a5eb43aa7",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-09T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279883&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279883&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279883&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -101802,6 +104389,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-10-d4c71746f187",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-10T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279935&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279935&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279935&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -102019,6 +104657,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-09",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-02-10-92cb36411f2c",
+    "title": "Where's West?",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-10T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/279548-wheres-west",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279548-wheres-west",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/WheresWest26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/279548-wheres-west",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -102276,6 +104965,112 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-11-4ae1cf960834",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-11T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279993&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279993&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279993&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-02-11-ec5f91192172",
+    "title": "Chloe Gendrow, Cool Girl & the Cry Baby Tour",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-11T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280987-chloe-gendrow-cool-girl-the-cry-baby-tour",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280987-chloe-gendrow-cool-girl-the-cry-baby-tour",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/ChloeGendrow26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280987-chloe-gendrow-cool-girl-the-cry-baby-tour",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -103154,6 +105949,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-12-d9dfc3c1669b",
+    "title": "Rosebolt Dead at the Eagle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/281021-rosebolt",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/281021-rosebolt",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Rosebolt26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281021-rosebolt",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-showdown-2027-02-12-31448ce226f2",
     "title": "Shakedown at The Showdown: JT Wise Band Plays Dead with Rhapsody In Red",
     "subtitle": "Source-discovered venue event · details need review",
@@ -103423,6 +106269,61 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-12-748354eb40d6",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279571&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279571&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279571&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -104165,6 +107066,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-13-30ef1c4974b2",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-13T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279586&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279586&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279586&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-02-13-b85de56421f8",
     "title": "BURLY-Q REVUE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -104483,6 +107439,60 @@ window.SHOWS_EVENTS = [
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-15-2e35a49fdbfb",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-15T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280883-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280883-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280883-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-02-15-cabca8bc6bdb",
     "title": "Andrea Gibson’s Love Letter from the Afterlife",
     "subtitle": "Source-discovered venue event · details need review",
@@ -104530,6 +107540,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
       "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-15-c681efdb90be",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-15T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279825&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279825&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279825&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -104768,6 +107833,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-16-224f10ccb6ad",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-16T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279882&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279882&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279882&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-revolution-hall-2027-02-16-fa1b424af63b",
     "title": "Andrea Gibson’s Love Letter from the Afterlife",
     "subtitle": "Source-discovered venue event · details need review",
@@ -104964,6 +108080,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-24",
     "discovery": {
       "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-17-35273fefa3d7",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-17T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279934&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279934&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279934&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -105489,6 +108656,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-27",
     "discovery": {
       "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-18-b909b88d7fee",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-18T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279992&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279992&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279992&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -106178,6 +109400,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-19-fcbe29df81ef",
+    "title": "Goatmouth Dead at the Eagle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-19T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/281022-goatmouth",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/281022-goatmouth",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Goatmouth26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281022-goatmouth",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-doug-fir-2027-02-19-efba97e10acf",
     "title": "Horse Feathers",
     "subtitle": "Source-discovered venue event · details need review",
@@ -106536,6 +109809,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-19-83228a14ef46",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-19T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279570&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279570&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279570&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -107495,6 +110823,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-20-30369bbfe7a6",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-20T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279585&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279585&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279585&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-02-21-0358a070d244",
     "title": "@",
     "subtitle": "Source-discovered venue event · details need review",
@@ -107715,6 +111098,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-21-cbcc749c41e6",
+    "title": "James Bruner",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-21T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/281055-james-bruner",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/281055-james-bruner",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/JamesBruner26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281055-james-bruner",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-02-21-c6eb8561632e",
     "title": "Mike Gordon",
     "subtitle": "Source-discovered venue event · details need review",
@@ -107930,6 +111364,115 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-22-3ec6ad58bdb6",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-22T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280882-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280882-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280882-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-22-5abe68f32fe8",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-22T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279824&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279824&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279824&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-02-22-8d9575898f06",
     "title": "Sylvan Esso",
     "subtitle": "Source-discovered venue event · details need review",
@@ -108028,6 +111571,108 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-05",
     "discovery": {
       "sourceId": "doug-fir",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-23-1f00668b0bf9",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-23T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279881&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279881&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279881&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-02-23-369930a0b02d",
+    "title": "Chloe Kimes",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280291-chloe-kimes",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280291-chloe-kimes",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/ChloeKimes26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280291-chloe-kimes",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -108433,6 +112078,57 @@ window.SHOWS_EVENTS = [
       "origin": "official-event-page",
       "credit": "Official event page",
       "usageApproved": null
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-24-ddead812a8e0",
+    "title": "BYO Story",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-24T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -108854,6 +112550,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-23",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-25-88e86d221da9",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-25T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279991&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279991&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279991&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -109800,6 +113551,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-02-26-e02762f9c3e8",
+    "title": "The Brothers Jam Dead at the Eagle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-26T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/281023-the-brothers-jam",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/281023-the-brothers-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/BrothersJam26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281023-the-brothers-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-soundcontrol-pdx-2027-02-26-e47984094271",
     "title": "Acephalix, Sulfuric Cautery, Blood Monolith",
     "subtitle": "Source-discovered venue event · details need review",
@@ -110033,6 +113835,61 @@ window.SHOWS_EVENTS = [
         "subtitle"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-02-26-5fb9e7234ec2",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-26T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279569&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279569&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279569&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -110906,6 +114763,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-27-a85f1a3d9ffe",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-27T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279584&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279584&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279584&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-02-27-e9b04f5b403a",
     "title": "BURLY-Q REVUE",
     "subtitle": "Original venue listing · showtime verified",
@@ -111321,6 +115233,115 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-03-01-dbf5cb8b1e78",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-01T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280881-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280881-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280881-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-01-d63433f984dd",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-01T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279823&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279823&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279823&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-03-01-bf917e867215",
     "title": "Hot 8 Brass Band",
     "subtitle": "Source-discovered venue event · details need review",
@@ -111605,6 +115626,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-18",
     "discovery": {
       "sourceId": "mammoth-nw",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-02-40819052f729",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-02T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279880&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279880&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279880&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -112041,6 +116113,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-03-375c910d252c",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-03T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279933&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279933&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279933&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-03-b7cd460d662b",
     "title": "Bonny Doon",
     "subtitle": "Source-discovered venue event · details need review",
@@ -112224,6 +116347,61 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-04-0cf33d963427",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-04T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279990&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279990&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279990&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -113152,6 +117330,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-05-0baabda7391d",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-05T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279568&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279568&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279568&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-45-east-2027-03-06-703e4748b403",
     "title": "NALA",
     "subtitle": "Source-discovered venue event · details need review",
@@ -113463,6 +117696,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-18",
     "discovery": {
       "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-03-06-514928a27917",
+    "title": "DUUNES",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-06T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/279561-duunes",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279561-duunes",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Duunes26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/279561-duunes",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -113943,6 +118227,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-06-54e1a0476a86",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-06T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279583&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279583&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279583&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-03-07-26cc45aa4bae",
     "title": "HEADLESS HORSEMAN, CERVELLO ELETTRONICO",
     "subtitle": "Source-discovered venue event · details need review",
@@ -114126,6 +118465,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-03-08-c7d8bc843517",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-08T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280880-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280880-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280880-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-roseland-2027-03-08-ab9a28018a22",
     "title": "Frank Turner & The Sleeping Souls: Last Evenings World Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -114172,6 +118565,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-08-8c23d15e17fb",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-08T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279822&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279822&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279822&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -114318,6 +118766,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-10",
     "discovery": {
       "sourceId": "hawthorne-theatre",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-09-1c45ef9fb5c2",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-09T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279879&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279879&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279879&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -114638,6 +119137,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-05",
     "discovery": {
       "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-10-e3f6eda3cffd",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-10T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279932&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279932&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279932&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -115115,6 +119665,61 @@ window.SHOWS_EVENTS = [
       "sourceId": "jack-london-revue",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-11-7e65d1f7b7d7",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-11T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279989&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279989&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279989&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -115645,6 +120250,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-10",
     "discovery": {
       "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-12-d62ac9ea5070",
+    "title": "McMenamins Small Batch Tour: The Brothers Reed as 'The Pretty Good Band', A Tribute to John Prine",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-12T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=280686&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=280686&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/BrothersReed26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=280686&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -116827,6 +121483,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-13-752e2deda667",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-13T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279582&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279582&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279582&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-03-14-abc285d8be04",
     "title": "NERVOSA with Castrator & Anger Within",
     "subtitle": "Source-discovered venue event · details need review",
@@ -117046,6 +121757,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-03-15-322f0c37c652",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-15T18:00:00-07:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280879-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280879-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280879-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-03-15-ff94b8caaf97",
     "title": "Forest Pub",
     "subtitle": "Source-discovered venue event · details need review",
@@ -117093,6 +121858,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-26",
     "discovery": {
       "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-15-b19686404a9b",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-15T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279821&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279821&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279821&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -117194,6 +122014,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-16",
     "discovery": {
       "sourceId": "aladdin-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-16-dd4eb557d5e0",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-16T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279878&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279878&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279878&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -117354,6 +122225,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-17-0ab8fb840b8d",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-17T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279931&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279931&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279931&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -117588,6 +122510,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-18-859af37c55f8",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-18T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279988&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279988&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279988&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -118188,6 +123165,61 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-19-05dd9220cb9c",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-19T22:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279566&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279566&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279566&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -118803,6 +123835,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-20-0a6f6d67daea",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-20T22:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279581&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279581&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279581&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-03-21-35bf85704cb4",
     "title": "HANS WILLIAMS",
     "subtitle": "Source-discovered venue event · details need review",
@@ -119072,6 +124159,115 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-03-22-b164f88f46e9",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-22T18:00:00-07:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280878-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280878-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280878-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-22-067debe8e7a6",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-22T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279820&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279820&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279820&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-22-1a06de78efaa",
     "title": "Bay Ledges",
     "subtitle": "Source-discovered venue event · details need review",
@@ -119240,6 +124436,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-23-f007547815b8",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-23T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279877&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279877&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279877&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-03-23-e29075cb2233",
     "title": "Moon Walker & That Handsome Devil with Human Zoo",
     "subtitle": "Source-discovered venue event · details need review",
@@ -119395,6 +124642,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-24-b1c3574348ef",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-24T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279930&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279930&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279930&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -119706,6 +125004,61 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "alberta-rose-theatre"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-25-a56a38b132fc",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-25T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279987&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279987&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279987&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -120043,6 +125396,57 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-26-38ba8f4fbe89",
+    "title": "Cory Branan (solo)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-26T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279234&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279234&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Harmond26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279234&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -120612,7 +126016,7 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-dantes-2027-03-27-fe12e48fb0d8",
-    "title": "PRIMER 55 with guests",
+    "title": "Primer 55 with Dear Assassin",
     "subtitle": "Source-discovered venue event · details need review",
     "category": "Unclassified",
     "tags": [
@@ -120659,7 +126063,12 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "dantes",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceBilling": {
+      "headliner": "Primer 55",
+      "support": "with Dear Assassin"
+    },
+    "billingCheckedAt": "2026-12-27"
   },
   {
     "id": "auto-star-theater-2027-03-27-e7f7515a05be",
@@ -120991,6 +126400,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-27-ed74cd8010f3",
+    "title": "Late Night Comedy at Al's Den hosted by Brandon Lyons",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-27T22:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279580&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279580&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Late-Night-Comedy-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279580&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-28-adeae728c3a6",
     "title": "Games We Play – \"I Wish I Never Quit\" US Tour",
     "subtitle": "Bears in Trees",
@@ -121188,6 +126652,115 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-03-29-ad1db0108a75",
+    "title": "The Sugar Roots Blues Jam",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-29T18:00:00-07:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280877-the-sugar-roots-blues-jam",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280877-the-sugar-roots-blues-jam",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/the-sugar-roots.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280877-the-sugar-roots-blues-jam",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-29-03d130187d2d",
+    "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-29T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279819&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279819&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/TheNewStuff25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279819&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-doug-fir-2027-03-29-d13bf26e3656",
     "title": "Delivery",
     "subtitle": "Source-discovered venue event · details need review",
@@ -121352,6 +126925,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-24",
     "discovery": {
       "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-03-30-23c44c7bead2",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-30T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279876&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279876&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279876&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -121587,6 +127211,57 @@ window.SHOWS_EVENTS = [
       "urls": [
         "https://guitarwolf.bandcamp.com/album/more-jet"
       ]
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-03-30-ff2c810b4a9a",
+    "title": "Hotel Fiction",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-30T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280210-hotel-fiction",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280210-hotel-fiction",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/HotelFiction26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280210-hotel-fiction",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -121877,6 +127552,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-03-31-d9046e7f10bb",
+    "title": "BYO Story",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-31T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279969&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279969&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279969&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-doug-fir-2027-03-31-1a3e19c588c8",
     "title": "Flooding + Her New Knife",
     "subtitle": "Source-discovered venue event · details need review",
@@ -121924,6 +127650,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-05",
     "discovery": {
       "sourceId": "doug-fir",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-03-31-d10cafbfcf0c",
+    "title": "Letters to Lions",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-31T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/278519-letters-to-lions",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/278519-letters-to-lions",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/LetterstoLions26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/278519-letters-to-lions",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -124339,6 +130116,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-white-eagle-saloon-2027-04-07-026309e1959f",
+    "title": "almost a.m.",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-07T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/280026-moony",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/280026-moony",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/moony26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/280026-moony",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-04-07-d48db80cf0a6",
     "title": "Horse Lords, Mariam Rezaei",
     "subtitle": "Source-discovered venue event · details need review",
@@ -125479,6 +131307,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-24",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-white-eagle-saloon-2027-04-11-4f9573232669",
+    "title": "Joe Pug",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-11T20:00:00-07:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/279237-joe-pug",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279237-joe-pug",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/JoePug26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/279237-joe-pug",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
   },
@@ -134385,6 +140264,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-06-23-523bd3e97b0b",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-06-23T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279920&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279920&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279920&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-holocene-2027-06-23-936bd398bac8",
     "title": "Boogie Belgique: Arcade Tour 2027",
     "subtitle": "Source-discovered venue event · details need review",
@@ -136620,6 +142550,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-26",
     "discovery": {
       "sourceId": "mission-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-11-09-fea931db2807",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-11-09T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279897&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279897&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279897&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
