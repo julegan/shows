@@ -149,6 +149,14 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "carny-cumm-pdx": {
+  "name": "Carny Cumm",
+  "release": "LIVE on Life During War Time 7/29/2026",
+  "albumId": "1005338709",
+  "checkedAt": "2026-12-26",
+  "url": "https://carnycumm.bandcamp.com/album/live-on-life-during-war-time-7-29-2026",
+  "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1005338709/size=small/bgcol=000000/linkcol=E8792B/transparent=true/"
+},
   // Owner-supplied original Share/Embed codes for the Coffin Club NYE bill.
   "altar-de-fey": {
     "name": "Altar De Fey",

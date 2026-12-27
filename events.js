@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-26",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2590,
+  "totalOccurrences": 2591,
   "addedOccurrences": 1,
-  "batchId": "auto-discovery-2026-12-26-175",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "batchId": "2026-12-26-wilfs-source-recovery",
+  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -432,11 +432,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-26-deep-live-music-coverage",
       "addedOccurrences": 62
+    },
+    {
+      "batchId": "auto-discovery-2026-12-26-175",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 0,
+  "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1023
+  "musicOccurrences": 1024
 };
 window.SHOWS_EVENTS = [
   {
@@ -84224,6 +84228,51 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "wilfs-clay-giberson-solo-piano-2027-01-14",
+    "title": "Clay Giberson — Solo Piano",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-14T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$12 cover; $20 per person minimum purchase",
+    "free": false,
+    "age": "Not published",
+    "description": "Solo jazz piano. The dated event lists 6–8 PM; the venue’s general hours say live music from 7 PM. Confirm performance clock when reserving. Reservations required.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/clay-giberon-on-piano/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original January month link and event detail now agree on January 14, 2027 with explicit Portland offset; venue confirms jazz piano and listed price. Generic footer differs from the dated event clock, so start is listed rather than verified performance time.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/clay-giberon-on-piano/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-wilfs-source-recovery",
+    "musicStyleEvidence": {
+      "basis": "Original venue listing describes jazz piano.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/clay-giberon-on-piano/"
+      ]
     }
   },
   {

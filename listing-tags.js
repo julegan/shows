@@ -3475,6 +3475,106 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "jeremy-james-meyer": {
+    "name": "Jeremy James Meyer",
+    "url": "https://jeremyjamesmeyer.bandcamp.com/album/astoria-pt-2",
+    "identityUrls": [
+      "https://jeremyjamesmeyer.bandcamp.com/"
+    ],
+    "basis": "Original dated Laurelthirst bill links the songwriter website; artist-authored album credits identify the songwriter.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/"
+  },
+  "matt-mitchell-music-co": {
+    "name": "Matt Mitchell",
+    "url": "https://mattmitchellmusicco.bandcamp.com/album/captive-of-the-mind",
+    "identityUrls": [
+      "https://mattmitchellmusicco.bandcamp.com/"
+    ],
+    "basis": "Original Laurelthirst history names the same two collaborators, and Matt Mitchell’s dated artist listing confirms the Dec 28 appearance; artist site identifies his solo and band project.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://www.mattmitchellmusicco.com/"
+  },
+  "the-motet-denver": {
+    "name": "The Motet",
+    "url": "https://themotet.bandcamp.com/album/totem",
+    "identityUrls": [
+      "https://themotet.bandcamp.com/"
+    ],
+    "basis": "Artist’s own tour lists both dated Get Down appearances; artist Bandcamp profile links that website and lists both shows.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://www.themotet.com/"
+  },
+  "skerik-seattle": {
+    "name": "Skerik",
+    "url": "https://skerik.bandcamp.com/album/left-for-dead-in-seattle",
+    "identityUrls": [
+      "https://skerik.bandcamp.com/"
+    ],
+    "basis": "Original Motet tour explicitly lists Skerik Solo on both dates; artist-owned Seattle catalog names the saxophonist and links his website.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://www.themotet.com/"
+  },
+  "carny-cumm-pdx": {
+    "name": "Carny Cumm",
+    "url": "https://carnycumm.bandcamp.com/album/live-on-life-during-war-time-7-29-2026",
+    "identityUrls": [
+      "https://carnycumm.bandcamp.com/"
+    ],
+    "basis": "Portland artist profile and dated High Limit Room flyer identify the same act. Exact album ID linked by the calendar embed, whose own share link resolves to this artist release.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://carnycumm.bandcamp.com/album/live-on-life-during-war-time-7-29-2026"
+  },
+  "zap-pack-idaho": {
+    "name": "Zap Pack",
+    "url": "https://zappack.bandcamp.com/album/frenzied",
+    "identityUrls": [
+      "https://zappack.bandcamp.com/"
+    ],
+    "basis": "Idaho Falls artist profile and original bill corroborated by the dated ticket index identifying the Idaho band.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://zappack.bandcamp.com/album/frenzied"
+  },
+  "assistant-manager-pdx": {
+    "name": "Assistant Manager",
+    "url": "https://asstmngr.bandcamp.com/album/music",
+    "identityUrls": [
+      "https://asstmngr.bandcamp.com/"
+    ],
+    "basis": "Original flyer and dated ticket index identify the Portland act; original artist release identifies Portland.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://asstmngr.bandcamp.com/album/music"
+  },
+  "freak-mountain-ramblers-pdx": {
+    "name": "Freak Mountain Ramblers",
+    "url": "https://freakmountainramblers.bandcamp.com/album/flxible",
+    "identityUrls": [
+      "https://freakmountainramblers.bandcamp.com/"
+    ],
+    "basis": "Original Laurelthirst dated event and artist release identify Portland band.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://freakmountainramblers.bandcamp.com/album/flxible"
+  },
+  "chance-hayden-pdx": {
+    "name": "Chance Hayden",
+    "url": "https://chancehayden.bandcamp.com/track/solace",
+    "identityUrls": [
+      "https://chancehayden.bandcamp.com/"
+    ],
+    "basis": "Original Al’s Den event names Portland jazz guitarist and bandleader; artist release identifies same guitarist and region.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://chancehayden.bandcamp.com/track/solace"
+  },
+  "jackie-gage-bay-area": {
+    "name": "Jackie Gage",
+    "url": "https://jackiegage.bandcamp.com/album/siren-songs",
+    "identityUrls": [
+      "https://jackiegage.bandcamp.com/"
+    ],
+    "basis": "Original Al’s Den event names guest; artist bio and release identify the Bay Area vocalist.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://jackiegage.bandcamp.com/album/siren-songs"
+  },
   "when-empires-fall-pdx": {
     "name": "When Empires Fall",
     "styles": [],
@@ -8191,6 +8291,351 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "wilfs-clay-giberson-solo-piano-2027-01-14",
+        "title": "Clay Giberson — Solo Piano",
+        "venue": "Wilfs Restaurant & Jazz Bar",
+        "url": "https://wilfsrestaurant.com/event/clay-giberon-on-piano/",
+        "date": "2027-01-14"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://wilfsrestaurant.com/event/clay-giberon-on-piano/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": true,
+    "notes": "Original solo jazz piano show. Artist’s own recordings page and multiple Bandcamp searches did not establish a representative artist recording on Bandcamp; unrelated studio engineering credits do not establish a match.",
+    "acts": [
+      {
+        "name": "Clay Giberson",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "researchUrl": "https://www.claygiberson.com/projects-1",
+        "note": "No representative Bandcamp release or numerical player ID independently verified; not evidence of absence."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-jeremy-james-meyer-adria-sharkey-matt-mitchell-friends-2026-12-28",
+        "title": "Jeremy James Meyer / Adria Sharkey / Matt Mitchell & friends",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+        "date": "2026-12-28"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "Original venue lists three names and additional friends. Matt’s artist listing also names Bart Budwig, but the exact venue bill does not; retain as research lead, not a confirmed act. No numerical embed IDs verified.",
+    "acts": [
+      {
+        "artistId": "jeremy-james-meyer",
+        "name": "Jeremy James Meyer",
+        "status": "embed-needed",
+        "researchUrl": "https://jeremyjamesmeyer.bandcamp.com/album/astoria-pt-2",
+        "checkedAt": "2026-12-26",
+        "note": "Original dated Laurelthirst bill links the songwriter website; artist-authored album credits identify the songwriter."
+      },
+      {
+        "name": "Adria Sharkey",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "note": "No confidently matched artist-owned release found; not evidence of absence."
+      },
+      {
+        "artistId": "matt-mitchell-music-co",
+        "name": "Matt Mitchell",
+        "status": "embed-needed",
+        "researchUrl": "https://mattmitchellmusicco.bandcamp.com/album/captive-of-the-mind",
+        "checkedAt": "2026-12-26",
+        "note": "Original Laurelthirst history names the same two collaborators, and Matt Mitchell’s dated artist listing confirms the Dec 28 appearance; artist site identifies his solo and band project."
+      },
+      {
+        "name": "Additional friends",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-26",
+        "note": "Unnamed performers; original venue does not identify them."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "the-get-down-the-motet-funk-is-dead-skerik-solo-a-v-2026-12-30",
+        "title": "The Motet: Funk Is Dead / Skerik solo A/V",
+        "venue": "The Get Down",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-funk-is-dead-208943",
+        "date": "2026-12-30"
+      },
+      {
+        "id": "the-get-down-the-motet-new-year-s-eve-2026-12-31",
+        "title": "The Motet: New Year’s Eve",
+        "venue": "The Get Down",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-new-year-s-eve-208944",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.themotet.com/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": true,
+    "notes": "Artist tour names Motet and Skerik Solo on both dates with visuals by Blazinspace (visual artist, not billed music act). Both artist-owned catalogs verified; numerical embed IDs not verified. No change to canonical event titles or show clocks.",
+    "acts": [
+      {
+        "artistId": "the-motet-denver",
+        "name": "The Motet",
+        "status": "embed-needed",
+        "researchUrl": "https://themotet.bandcamp.com/album/totem",
+        "checkedAt": "2026-12-26",
+        "note": "Artist’s own tour lists both dated Get Down appearances; artist Bandcamp profile links that website and lists both shows."
+      },
+      {
+        "artistId": "skerik-seattle",
+        "name": "Skerik",
+        "status": "embed-needed",
+        "researchUrl": "https://skerik.bandcamp.com/album/left-for-dead-in-seattle",
+        "checkedAt": "2026-12-26",
+        "note": "Original Motet tour explicitly lists Skerik Solo on both dates; artist-owned Seattle catalog names the saxophonist and links his website."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "high-limit-room-carny-cumm-zap-pack-assistant-manager-fo-po-2026-12-26",
+        "title": "Carny Cumm / Zap Pack / Assistant Manager / Fo/Po",
+        "venue": "High Limit Room",
+        "url": "https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": true,
+    "notes": "Exact four-act original flyer. Carny Cumm numeric album ID corroborated by the Bandcamp embed’s own canonical release link; audio playback not tested.",
+    "acts": [
+      {
+        "artistId": "carny-cumm-pdx",
+        "name": "Carny Cumm",
+        "status": "player",
+        "researchUrl": "https://carnycumm.bandcamp.com/album/live-on-life-during-war-time-7-29-2026",
+        "checkedAt": "2026-12-26",
+        "note": "Portland artist profile and dated High Limit Room flyer identify the same act. Exact album ID linked by the calendar embed, whose own share link resolves to this artist release."
+      },
+      {
+        "artistId": "zap-pack-idaho",
+        "name": "Zap Pack",
+        "status": "embed-needed",
+        "researchUrl": "https://zappack.bandcamp.com/album/frenzied",
+        "checkedAt": "2026-12-26",
+        "note": "Idaho Falls artist profile and original bill corroborated by the dated ticket index identifying the Idaho band."
+      },
+      {
+        "artistId": "assistant-manager-pdx",
+        "name": "Assistant Manager",
+        "status": "embed-needed",
+        "researchUrl": "https://asstmngr.bandcamp.com/album/music",
+        "checkedAt": "2026-12-26",
+        "note": "Original flyer and dated ticket index identify the Portland act; original artist release identifies Portland."
+      },
+      {
+        "name": "Fo/Po",
+        "status": "identity-hold",
+        "note": "Named in original date-specific flyer; artist identity/release not independently corroborated.",
+        "checkedAt": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-freak-mountain-ramblers-2026-12-27",
+        "title": "Freak Mountain Ramblers",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-2.l-L1/",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-2.l-L1/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": true,
+    "notes": "Original venue identifies group; numeric album embed ID not independently verified.",
+    "acts": [
+      {
+        "artistId": "freak-mountain-ramblers-pdx",
+        "name": "Freak Mountain Ramblers",
+        "status": "embed-needed",
+        "researchUrl": "https://freakmountainramblers.bandcamp.com/album/flxible",
+        "checkedAt": "2026-12-26",
+        "note": "Original Laurelthirst dated event and artist release identify Portland band."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "al-s-den-chance-hayden-s-desert-room-all-stars-jackie-gage-2026-12-27",
+        "title": "Chance Hayden’s Desert Room All Stars / Jackie Gage",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/278166",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/278166",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "Bandleader and billed guest verified; unnamed ensemble members and numeric embed IDs remain unresolved.",
+    "acts": [
+      {
+        "artistId": "chance-hayden-pdx",
+        "name": "Chance Hayden",
+        "status": "embed-needed",
+        "researchUrl": "https://chancehayden.bandcamp.com/track/solace",
+        "checkedAt": "2026-12-26",
+        "note": "Original Al’s Den event names Portland jazz guitarist and bandleader; artist release identifies same guitarist and region."
+      },
+      {
+        "artistId": "jackie-gage-bay-area",
+        "name": "Jackie Gage",
+        "status": "embed-needed",
+        "researchUrl": "https://jackiegage.bandcamp.com/album/siren-songs",
+        "checkedAt": "2026-12-26",
+        "note": "Original Al’s Den event names guest; artist bio and release identify the Bay Area vocalist."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-the-electric-stomp-2026-12-26",
+        "title": "The Electric Stomp",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/the-electric-stomp-15/",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/the-electric-stomp-15/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "No independently verified release for this band incarnation; not substituting absent songwriter or solo work.",
+    "acts": [
+      {
+        "name": "The Electric Stomp",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "researchUrl": "https://laurelthirst.com/events/the-electric-stomp-15/",
+        "note": "No independently verified release for this band incarnation; not substituting absent songwriter or solo work."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "wilfs-billie-eidson-friends-2026-12-26",
+        "title": "Billie Eidson & Friends",
+        "venue": "Wilfs Restaurant & Jazz Bar",
+        "url": "https://wilfsrestaurant.com/event/billie-eidson-friends-2/",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://wilfsrestaurant.com/event/billie-eidson-friends-2/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "Original event identifies ensemble and standards; individual supporting musicians not named and no verified Bandcamp release.",
+    "acts": [
+      {
+        "name": "Billie Eidson & Friends",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "researchUrl": "https://wilfsrestaurant.com/event/billie-eidson-friends-2/",
+        "note": "Original event identifies ensemble and standards; individual supporting musicians not named and no verified Bandcamp release."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "al-s-den-russell-johnston-2026-12-26",
+        "title": "Russell Johnston",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/events/279506-russell-johnston",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.mcmenamins.com/events/279506-russell-johnston",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "Official event identifies Oregon Coast singer/songwriter; no corroborated Bandcamp release found.",
+    "acts": [
+      {
+        "name": "Russell Johnston",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "researchUrl": "https://www.mcmenamins.com/events/279506-russell-johnston",
+        "note": "Official event identifies Oregon Coast singer/songwriter; no corroborated Bandcamp release found."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-jerry-s-pickle-2026-12-26",
+        "title": "Jerry’s Pickle",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/jerrys-pickle-2/",
+        "date": "2026-12-26"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/jerrys-pickle-2/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "Original event identifies Grateful Dead tribute; no verified recording by this actual band, not substituting original artist.",
+    "acts": [
+      {
+        "name": "Jerry’s Pickle",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "researchUrl": "https://laurelthirst.com/events/jerrys-pickle-2/",
+        "note": "Original event identifies Grateful Dead tribute; no verified recording by this actual band, not substituting original artist."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-sleepy-lagoon-2026-12-27",
+        "title": "Sleepy Lagoon",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/sleepy-lagoon-11/",
+        "date": "2026-12-27"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/sleepy-lagoon-11/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "Original event identifies duo performing early jazz; no verified release under ensemble identity. Do not assign same-name artists.",
+    "acts": [
+      {
+        "name": "Sleepy Lagoon",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "researchUrl": "https://laurelthirst.com/events/sleepy-lagoon-11/",
+        "note": "Original event identifies duo performing early jazz; no verified release under ensemble identity. Do not assign same-name artists."
+      }
+    ]
+  },
   {
     "occurrences": [
       {

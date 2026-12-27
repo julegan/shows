@@ -67,6 +67,13 @@ jobs:
         run: |
           node --check scripts/scene-source-scout.js
           node tests/scene-source-scout.js
+      - name: Reconcile Wilfs venue-published calendar export (research only)
+        continue-on-error: true
+        run: |
+          node tests/wilfs-calendar-export.js
+          node scripts/wilfs-calendar-export.js | tee /tmp/shows-wilfs-calendar-export.txt
+          echo "### Wilfs original export — dated leads, not published shows" >> "$GITHUB_STEP_SUMMARY"
+          sed -n '1,30p' /tmp/shows-wilfs-calendar-export.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Summarize music-first source health and newly discovered research leads
         if: always()
         run: |
