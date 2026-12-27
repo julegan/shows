@@ -2,12 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**184 public table rows checked; 153 distinct relevant research leads (95 registered-venue, 58 new/unregistered venue), 3 date/weekday holds; 0 automatically approved.**
+**184 public table rows checked; 152 distinct relevant research leads (95 registered-venue, 57 new/unregistered venue), 5 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-26 | [Snap! '90s Dance Party!: Ugly Sweater Party - 21+](https://www.etix.com/ticket/p/74579624/snap90s-dance-partyugly-sweater-party-21-portland-holocene) | Holocene | Not categorized / Not listed | Registered venue; verify music format |
-| 2026-12-26 | [Portal](https://ra.co/events/2603181) | Process Pdx | Not categorized / Not listed | Electronic music lead; verify bill and format |
 | 2026-12-27 | [Fun(D)Raiser For Lapaushi](https://ra.co/events/2605621) | Process Pdx | Not categorized / Not listed | Electronic music lead; verify bill and format |
 | 2026-12-27 | [Church Of Hive / Goth-Industrial-Darkwave / DJs Skully : Aurora / Star Theater, 9Pm 12-27](https://www.ticketweb.com/event/church-of-hive-skully-star-theater-tickets/14972273) | Star Theater | Not categorized / Church Of Hive Pdx | Core-scene music cue + registered venue |
 | 2026-12-29 | [Soul'd Out Presents: The Sean Holmes Band](https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424) | Jack London Revue | Not categorized / Not listed | Registered venue; verify music format |
@@ -54,6 +52,7 @@
 | 2027-01-09 | [Ultra ' Hive Sat Night /Goth-Industrial-Darkwave /DJs Skully : Lord Noctis /Star Theater, 1-9 9pm](https://www.facebook.com/events/1609925444179977/) | Star Theater | Not categorized / Church Of Hive Pdx | Core-scene music cue + registered venue |
 | 2027-01-09 | [Innit Transmission 003](https://ra.co/events/2605736) | Process Pdx | Not categorized / Not listed | Electronic music lead; verify bill and format |
 | 2027-01-09 | [Tropitaal! Desi Latine Soundclash w/ DJ Anjali and The Incredible Kid](https://ra.co/events/2613339) | The Goodfoot | Not categorized / Not listed | Registered venue; verify music format |
+| 2027-01-09 | [Metamorphosis w/ 3Rdktlr Soundsystem](https://ra.co/events/2608260) | Ming Lounge | techno, flashcore, experimental, drum and bass, electro, freetek, industrial / Metamorphosis, 3rdkltr Soundsystem | Core-scene music cue + registered venue |
 | 2027-01-09 | [Austeria: The Fields Of Asphodel Tour](https://wl.eventim.us/event/austeria-the-fields-of-asphodel-tour/706238) | Realm | Not categorized / Realm Nightclub | Registered venue; verify music format |
 | 2027-01-09 | [Portland Loves Uk Garage](https://ra.co/events/2605719) | Holocene | Not categorized / Spend The Night | Registered venue; verify music format |
 | 2027-01-09 | [Reggaeton Rave](https://www.tixr.com/groups/45east/events/reggaeton-rave-217454) | 45 East | Not categorized / Not listed | Registered venue; verify music format |
