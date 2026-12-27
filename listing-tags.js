@@ -3475,6 +3475,48 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+"frums-seattle": {
+  "name": "Frums",
+  "url": "https://frums.bandcamp.com/album/vignette",
+  "identityUrls": [
+    "https://frums.bandcamp.com/"
+  ],
+  "basis": "Original flyer names Frums; distinctive Seattle electronic artist’s own Bandcamp catalog corroborates.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://cdn2.aftontickets.com/event_images/29892_701x397.79861796504755.jpg"
+},
+"sabunari": {
+  "name": "SabuNari",
+  "url": "https://sabudagoat.bandcamp.com/album/girl",
+  "identityUrls": [
+    "https://sabudagoat.bandcamp.com/",
+    "https://linktr.ee/sabunari"
+  ],
+  "basis": "Distinctive artist name on approved Lane Amore bill; artist’s official link hub links the catalog, whose release credits mention Lane.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://ma.to/event/lane-amore-sketch-death-release-02-jan-2027"
+},
+"solution-honey-eugene": {
+  "name": "Solution Honey",
+  "url": "https://solutionhoney.bandcamp.com/album/somehow-i-feel-worse",
+  "identityUrls": [
+    "https://solutionhoney.bandcamp.com/",
+    "https://www.treetix.com/event/204961/highwatermark"
+  ],
+  "basis": "Original flyer plus official December 3 High Water Mark TreeTix billing links the same Eugene Bandcamp artist.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg"
+},
+"star-eyes-forest-grove": {
+  "name": "Star Eyes",
+  "url": "https://stareyestheband.bandcamp.com/album/you-know-thats-not-an-enterance-right",
+  "identityUrls": [
+    "https://stareyestheband.bandcamp.com/"
+  ],
+  "basis": "Forest Grove emo band’s own catalog and the same Small Town Sci-Fi collective’s November EP release bill distinguish this group from the Brooklyn DJ.",
+  "checkedAt": "2026-12-27",
+  "evidenceUrl": "https://cdn2.aftontickets.com/event_images/29958_701x397.76621798160129.jpg"
+},
 "let-them-eat-horses-oakland": {
   "name": "Let Them Eat Horses",
   "url": "https://letthemeathorses.bandcamp.com/album/tres-tres-tres",
@@ -3509,9 +3551,10 @@
   "name": "House of Warmth",
   "url": "https://houseofwarmth.bandcamp.com/album/gabapentin-1",
   "identityUrls": [
-    "https://houseofwarmth.bandcamp.com/"
+    "https://houseofwarmth.bandcamp.com/",
+    "https://www.craftedsounds.net/artists/house_of_warmth"
   ],
-  "basis": "Original Jan 5 ticket bill confirms Portland act; matched artist-owned album and label profile confirm Portland heavy shoegaze band.",
+  "basis": "Original Jan 5 ticket bill confirms Portland act; matched artist-owned album and label profile confirm Portland heavy shoegaze band. The original flyer and Crafted Sounds artist roster also corroborate.",
   "checkedAt": "2026-12-27",
   "evidenceUrl": "https://www.craftedsounds.net/artists/house_of_warmth"
 },
@@ -9165,7 +9208,7 @@
   "sourceUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e",
   "checkedAt": "2026-12-27",
   "rosterComplete": true,
-  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "notes": "Original ticket page confirms billed musical acts. Verified artist-owned release metadata from #407 reconciled to this exact original bill; remaining identities/catalogs are open.",
   "acts": [
     {
       "name": "No Leaders, Please!",
@@ -9214,8 +9257,8 @@
     {
       "artistId": "its-you-its-me-and-theres-dancing-pdx",
       "name": "It's You! It's Me! And There's Dancing!",
-      "status": "embed-needed",
-      "note": "Exact distinctive name and Portland location match original bill and artist-owned post-hardcore album. Numeric player reference remains unverified.",
+      "status": "player-verified",
+      "note": "Artist-owned release provides verified exact numeric album metadata; original ticket roster confirms this specific artist appearance.",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://itsyouitsmeandtheresdancing.bandcamp.com/album/if-you-love-your-friends-tell-them"
     }
@@ -9380,19 +9423,19 @@
   "sourceUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg",
   "checkedAt": "2026-12-27",
   "rosterComplete": true,
-  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "notes": "Original ticket page confirms billed musical acts. Verified artist-owned release metadata from #407 reconciled to this exact original bill; remaining identities/catalogs are open.",
   "acts": [
     {
       "name": "Lane Amore",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "The artist was searched in the earlier pass; no independently matched exact release was established. This is not evidence of absence.",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
     },
     {
       "name": "Action Roadster",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "The artist was searched in the earlier pass; no independently matched exact release was established. This is not evidence of absence.",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
     },
@@ -9405,17 +9448,18 @@
     },
     {
       "name": "Christmas in Wisconsin",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "The artist was searched in the earlier pass; no independently matched exact release was established. This is not evidence of absence.",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
     },
     {
       "name": "SabuNari",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "player-verified",
+      "note": "Artist-owned release provides verified exact numeric album metadata; original ticket roster confirms this specific artist appearance.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/om9o17m8jg"
+      "researchUrl": "https://sabudagoat.bandcamp.com/album/girl",
+      "artistId": "sabunari"
     }
   ]
 },
@@ -9433,34 +9477,36 @@
   "sourceUrl": "https://aftontickets.com/event/buyticket/3px8g540j1",
   "checkedAt": "2026-12-27",
   "rosterComplete": true,
-  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "notes": "Original ticket page confirms billed musical acts. Verified artist-owned release metadata from #407 reconciled to this exact original bill; remaining identities/catalogs are open.",
   "acts": [
     {
       "name": "Star Eyes",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "player-verified",
+      "note": "Artist-owned release provides verified exact numeric album metadata; original ticket roster confirms this specific artist appearance.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
+      "researchUrl": "https://stareyestheband.bandcamp.com/album/you-know-thats-not-an-enterance-right",
+      "artistId": "star-eyes-forest-grove"
     },
     {
       "artistId": "house-of-warmth-pdx",
       "name": "House of Warmth",
-      "status": "embed-needed",
-      "note": "Original Jan 5 ticket bill confirms Portland act; matched artist-owned album and label profile confirm Portland heavy shoegaze band. Numeric player reference remains unverified.",
+      "status": "player-verified",
+      "note": "Artist-owned release provides verified exact numeric album metadata; original ticket roster confirms this specific artist appearance.",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://houseofwarmth.bandcamp.com/album/gabapentin-1"
     },
     {
       "name": "Solution Honey",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "player-verified",
+      "note": "Artist-owned release provides verified exact numeric album metadata; original ticket roster confirms this specific artist appearance.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
+      "researchUrl": "https://solutionhoney.bandcamp.com/album/somehow-i-feel-worse",
+      "artistId": "solution-honey-eugene"
     },
     {
       "name": "Ugly Jug",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "The artist was searched in the earlier pass; no independently matched exact release was established. This is not evidence of absence.",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://aftontickets.com/event/buyticket/3px8g540j1"
     }
@@ -9567,7 +9613,7 @@
   "sourceUrl": "https://aftontickets.com/event/buyticket/qpxvng829e",
   "checkedAt": "2026-12-27",
   "rosterComplete": true,
-  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "notes": "Original ticket page confirms billed musical acts. Verified artist-owned release metadata from #407 reconciled to this exact original bill; remaining identities/catalogs are open.",
   "acts": [
     {
       "name": "Siivagunner",
@@ -9578,10 +9624,11 @@
     },
     {
       "name": "Frums",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "player-verified",
+      "note": "Artist-owned release provides verified exact numeric album metadata; original ticket roster confirms this specific artist appearance.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvng829e"
+      "researchUrl": "https://frums.bandcamp.com/album/vignette",
+      "artistId": "frums-seattle"
     },
     {
       "name": "Dokkaebi",

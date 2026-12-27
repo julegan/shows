@@ -749,7 +749,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["its-you-its-me-and-theres-dancing-pdx","left-on-read-pdx","let-them-eat-horses-oakland","beast-parade-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["left-on-read-pdx","let-them-eat-horses-oakland","beast-parade-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -765,11 +765,25 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const prepared=program.prepare([emo])[0];
  assert.equal(reviewedListeningBill(emo).acts.length,7);
  assert.equal(prepared.musicLineup.length,3);
- assert(prepared.musicLineup.every(a=>!program.playerType(a)),"Official catalog links are not verified embeds");
+ assert.deepEqual(prepared.musicLineup.filter(program.playerType).map(a=>[a.artistId,program.playerType(a)]),[["its-you-its-me-and-theres-dancing-pdx",["album","145152687"]]]);
+ assert.equal(prepared.musicLineup.filter(a=>!program.playerType(a)).length,2,"Link-only identities remain unplayable until verified");
  assert(!program.prepare([{...emo,id:"unverified-copy"}])[0].musicLineup?.length,"No name-only or copied bill match");
  const pandemonium=batch.find(e=>e.id==="high-limit-room-3px8g540j1-2027-01-05");
  const house=program.prepare([pandemonium])[0].musicLineup.find(a=>a.artistId==="house-of-warmth-pdx");
- assert(house && !program.playerType(house));
+ assert.deepEqual(program.playerType(house),["album","1860694944"]);
+ const exactPlayers = [
+  [pandemonium,["star-eyes-forest-grove","house-of-warmth-pdx","solution-honey-eugene"]],
+  [snapshot.find(e=>e.id==="high-limit-lane-amore-2027-01-02"),["sabunari"]],
+  [batch.find(e=>e.id==="high-limit-room-qpxvng829e-2027-01-13"),["frums-seattle"]]
+ ];
+ const ids={"star-eyes-forest-grove":"1618877938","house-of-warmth-pdx":"1860694944","solution-honey-eugene":"3686229752","sabunari":"619440258","frums-seattle":"1503011198"};
+ for(const [e,artists] of exactPlayers){
+   const lineup=program.prepare([e])[0].musicLineup;
+   assert.deepEqual(lineup.filter(program.playerType).map(a=>a.artistId),artists);
+   for(const a of lineup.filter(program.playerType)) assert.deepEqual(program.playerType(a),["album",ids[a.artistId]]);
+   assert(!program.prepare([{...e,id:"unreviewed-"+e.id}])[0].musicLineup?.length);
+ }
+ for(const oldId of ["high-limit-room-no-leaders-please-the-mayafter-2026-12-28","high-limit-room-portland-pandemonium-2027-01-05","high-limit-room-underrunestuck-3-2027-01-13"]) assert(!snapshot.some(e=>e.id===oldId),"Superseded alternate occurrence must not be duplicated");
  const nye=snapshot.find(e=>e.id==="high-limit-room-bloody-new-year-s-eve-2026-12-31");
  assert.equal(nye.url,"https://aftontickets.com/event/buyticket/el95045mj2");
  assert.equal(reviewedListeningBill(nye).acts.length,4);

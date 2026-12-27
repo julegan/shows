@@ -149,6 +149,54 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+"star-eyes-forest-grove": {
+  "name": "Star Eyes",
+  "release": "You Know That's not an Enterance, Right?",
+  "albumId": "1618877938",
+  "checkedAt": "2026-12-27",
+  "url": "https://stareyestheband.bandcamp.com/album/you-know-thats-not-an-enterance-right",
+  "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1618877938/size=large/tracklist=false/artwork=small/"
+},
+"house-of-warmth-pdx": {
+  "name": "House of Warmth",
+  "release": "Gabapentin_1",
+  "albumId": "1860694944",
+  "checkedAt": "2026-12-27",
+  "url": "https://houseofwarmth.bandcamp.com/album/gabapentin-1",
+  "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1860694944/size=large/tracklist=false/artwork=small/"
+},
+"solution-honey-eugene": {
+  "name": "Solution Honey",
+  "release": "Somehow, I Feel Worse.",
+  "albumId": "3686229752",
+  "checkedAt": "2026-12-27",
+  "url": "https://solutionhoney.bandcamp.com/album/somehow-i-feel-worse",
+  "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3686229752/size=large/tracklist=false/artwork=small/"
+},
+"sabunari": {
+  "name": "SabuNari",
+  "release": "girl",
+  "albumId": "619440258",
+  "checkedAt": "2026-12-27",
+  "url": "https://sabudagoat.bandcamp.com/album/girl",
+  "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=619440258/size=large/tracklist=false/artwork=small/"
+},
+"frums-seattle": {
+  "name": "Frums",
+  "release": "vignette",
+  "albumId": "1503011198",
+  "checkedAt": "2026-12-27",
+  "url": "https://frums.bandcamp.com/album/vignette",
+  "evidenceUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1503011198/size=large/tracklist=false/artwork=small/"
+},
+"its-you-its-me-and-theres-dancing-pdx": {
+  "name": "It's You! It's Me! And There's Dancing!",
+  "release": "If You Love Your Friends, Tell Them",
+  "albumId": "145152687",
+  "checkedAt": "2026-12-27",
+  "url": "https://itsyouitsmeandtheresdancing.bandcamp.com/album/if-you-love-your-friends-tell-them",
+  "evidenceUrl": "https://itsyouitsmeandtheresdancing.bandcamp.com/album/if-you-love-your-friends-tell-them"
+},
   // December 27: exact, first-party release og:video player metadata; no guessed IDs.
   "chance-hayden-pdx": {
     "name": "Chance Hayden",
