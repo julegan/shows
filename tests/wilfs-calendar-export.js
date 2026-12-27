@@ -1,5 +1,5 @@
 "use strict";
-const assert=require("node:assert/strict"),{parse,eventUrl,fetchExport,EXPORT,detailMetadata,probeDetails}=require("../scripts/wilfs-calendar-export");
+const assert=require("node:assert/strict"),{parse,eventUrl,fetchExport,EXPORT,detailMetadata,probeDetails,parseMonth,datedDetail,probeNextMonth}=require("../scripts/wilfs-calendar-export");
 const calendar=(...events)=>["BEGIN:VCALENDAR","VERSION:2.0",...events.flatMap(e=>["BEGIN:VEVENT",...e,"END:VEVENT"]),"END:VCALENDAR",""].join("\r\n");
 const event=(id,title,start,extra=[])=>["UID:"+id,"SUMMARY:"+title,"URL:https://wilfsrestaurant.com/event/"+id+"/",start,...extra];
 const rows=parse(calendar(
@@ -30,5 +30,25 @@ assert.deepEqual(detailMetadata('<script type="application/ld+json">{"@type":"Mu
  assert.equal(checked.length,1);assert.equal(checked[0].dateMarkers.length,1);
  await assert.rejects(()=>fetchExport(async()=>new Response("blocked",{status:403})),/403/);
  await assert.rejects(()=>fetchExport(async()=>new Response("<html>blocked</html>",{headers:{"content-type":"text/html"}})),/non-calendar/);
+ const monthUrl="https://wilfsrestaurant.com/events/2027-01/";
+ const knownUrl="https://wilfsrestaurant.com/event/known/";
+ const nextUrl="https://wilfsrestaurant.com/event/next/";
+ const oldUrl="https://wilfsrestaurant.com/event/old/";
+ const html='<a href="'+knownUrl+'">Known</a><a href="/event/next/">Next</a><a href="/event/old/">Old</a><a href="https://evil.example/event/a/">External</a>';
+ assert.deepEqual(parseMonth(html,"2027-01"),[knownUrl,nextUrl,oldUrl]);
+ assert.throws(()=>parseMonth("<html>Empty</html>","2027-01"),/inventory unknown/);
+ const detail=(date,t="19:00:00",offset="-08:00")=>'<script type="application/ld+json">'+JSON.stringify({"@type":"Event",name:"Jazz Quartet",startDate:date+"T"+t+offset})+'</script><abbr class="tribe-events-start-date" title="'+date+'">Music</abbr>';
+ assert.equal(datedDetail(detailMetadata(detail("2027-01-14")),"2027-01").disposition,"lead");
+ assert.equal(datedDetail(detailMetadata(detail("2026-07-09")),"2027-01").disposition,"hold");
+ assert.equal(datedDetail(detailMetadata(detail("2027-01-14","19:00:00","-07:00")),"2027-01").disposition,"hold");
+ const calls=[];
+ const report=await probeNextMonth([], [{url:knownUrl,venue:"Wilfs Restaurant & Jazz Bar",startsAt:"2027-01-08T19:00:00-08:00"}],async(url,opts)=>{
+  calls.push(url);assert.equal(opts.redirect,"error");
+  const content=url==="https://wilfsrestaurant.com/events/"?'<a href="'+monthUrl+'">January</a>':url===monthUrl?html:url===nextUrl?detail("2027-01-14"):detail("2026-07-09");
+  return new Response(content,{headers:{"content-type":"text/html"}});
+ },new Date("2026-12-26T20:00:00-08:00"));
+ assert.deepEqual(calls,["https://wilfsrestaurant.com/events/",monthUrl,nextUrl,oldUrl]);
+ assert.equal(report.knownUrlMatches,1);assert.equal(report.details[0].disposition,"lead");assert.equal(report.details[1].disposition,"hold");assert.match(report.coverage,/unknown/);
+ await assert.rejects(()=>probeNextMonth([],[],async()=>new Response('<a href="https://example.com/events/2027-01/">January</a>',{headers:{"content-type":"text/html"}}),new Date("2026-12-26T20:00:00-08:00")),/not linked/);
  console.log("PASS — Wilfs original ICS bounded date/URL leads, closure/status/recurrence/location and conflict holds, no publication");
 })().catch(e=>{console.error(e);process.exitCode=1;});

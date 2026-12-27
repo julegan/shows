@@ -712,5 +712,16 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert.deepEqual(carny.musicLineup.filter(program.playerType).map(a=>a.name),["Carny Cumm"]);
   assert.deepEqual(carny.musicLineup.filter(a=>!program.playerType(a)).map(a=>a.name),["Zap Pack","Assistant Manager"]);
   assert(!program.prepare([{...carny,id:"unreviewed-copy",musicLineup:undefined}])[0].musicLineup?.length,"Do not assign a reviewed bill to a name-only occurrence");
-  assert.equal(prepared.filter(e=>e.musicLineup?.length).length,3);
+  assert.equal(prepared.filter(e=>e.musicLineup?.length).length,6);
+  const motet=prepared.filter(e=>e.title.startsWith("The Motet:"));
+  assert.equal(motet.length,2);
+  for(const e of motet){
+    assert.deepEqual(e.musicLineup.map(a=>a.name),["The Motet","Skerik"]);
+    assert(e.musicLineup.every(a=>!program.playerType(a)));
+  }
+  const folk=prepared.find(e=>e.title.startsWith("Jeremy James Meyer /"));
+  assert.deepEqual(folk.musicLineup.map(a=>a.name),["Jeremy James Meyer","Matt Mitchell"]);
+  const reviewed=coverage([folk], "2026-12-26").events[0];
+  assert(reviewed.rosterUnverified);
+  assert.equal(reviewed.acts.find(a=>a.name==="Adria Sharkey").status,"searched-unverified");
 }

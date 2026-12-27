@@ -3475,6 +3475,46 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "jeremy-james-meyer": {
+    "name": "Jeremy James Meyer",
+    "url": "https://jeremyjamesmeyer.bandcamp.com/album/astoria-pt-2",
+    "identityUrls": [
+      "https://jeremyjamesmeyer.bandcamp.com/"
+    ],
+    "basis": "Original dated Laurelthirst bill links the songwriter website; artist-authored album credits identify the songwriter.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/"
+  },
+  "matt-mitchell-music-co": {
+    "name": "Matt Mitchell",
+    "url": "https://mattmitchellmusicco.bandcamp.com/album/captive-of-the-mind",
+    "identityUrls": [
+      "https://mattmitchellmusicco.bandcamp.com/"
+    ],
+    "basis": "Original Laurelthirst history names the same two collaborators, and Matt Mitchell’s dated artist listing confirms the Dec 28 appearance; artist site identifies his solo and band project.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://www.mattmitchellmusicco.com/"
+  },
+  "the-motet-denver": {
+    "name": "The Motet",
+    "url": "https://themotet.bandcamp.com/album/totem",
+    "identityUrls": [
+      "https://themotet.bandcamp.com/"
+    ],
+    "basis": "Artist’s own tour lists both dated Get Down appearances; artist Bandcamp profile links that website and lists both shows.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://www.themotet.com/"
+  },
+  "skerik-seattle": {
+    "name": "Skerik",
+    "url": "https://skerik.bandcamp.com/album/left-for-dead-in-seattle",
+    "identityUrls": [
+      "https://skerik.bandcamp.com/"
+    ],
+    "basis": "Original Motet tour explicitly lists Skerik Solo on both dates; artist-owned Seattle catalog names the saxophonist and links his website.",
+    "checkedAt": "2026-12-26",
+    "evidenceUrl": "https://www.themotet.com/"
+  },
   "carny-cumm-pdx": {
     "name": "Carny Cumm",
     "url": "https://carnycumm.bandcamp.com/album/live-on-life-during-war-time-7-29-2026",
@@ -8251,6 +8291,93 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-jeremy-james-meyer-adria-sharkey-matt-mitchell-friends-2026-12-28",
+        "title": "Jeremy James Meyer / Adria Sharkey / Matt Mitchell & friends",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+        "date": "2026-12-28"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": false,
+    "notes": "Original venue lists three names and additional friends. Matt’s artist listing also names Bart Budwig, but the exact venue bill does not; retain as research lead, not a confirmed act. No numerical embed IDs verified.",
+    "acts": [
+      {
+        "artistId": "jeremy-james-meyer",
+        "name": "Jeremy James Meyer",
+        "status": "embed-needed",
+        "researchUrl": "https://jeremyjamesmeyer.bandcamp.com/album/astoria-pt-2",
+        "checkedAt": "2026-12-26",
+        "note": "Original dated Laurelthirst bill links the songwriter website; artist-authored album credits identify the songwriter."
+      },
+      {
+        "name": "Adria Sharkey",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "note": "No confidently matched artist-owned release found; not evidence of absence."
+      },
+      {
+        "artistId": "matt-mitchell-music-co",
+        "name": "Matt Mitchell",
+        "status": "embed-needed",
+        "researchUrl": "https://mattmitchellmusicco.bandcamp.com/album/captive-of-the-mind",
+        "checkedAt": "2026-12-26",
+        "note": "Original Laurelthirst history names the same two collaborators, and Matt Mitchell’s dated artist listing confirms the Dec 28 appearance; artist site identifies his solo and band project."
+      },
+      {
+        "name": "Additional friends",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-26",
+        "note": "Unnamed performers; original venue does not identify them."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "the-get-down-the-motet-funk-is-dead-skerik-solo-a-v-2026-12-30",
+        "title": "The Motet: Funk Is Dead / Skerik solo A/V",
+        "venue": "The Get Down",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-funk-is-dead-208943",
+        "date": "2026-12-30"
+      },
+      {
+        "id": "the-get-down-the-motet-new-year-s-eve-2026-12-31",
+        "title": "The Motet: New Year’s Eve",
+        "venue": "The Get Down",
+        "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-motet-new-year-s-eve-208944",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.themotet.com/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": true,
+    "notes": "Artist tour names Motet and Skerik Solo on both dates with visuals by Blazinspace (visual artist, not billed music act). Both artist-owned catalogs verified; numerical embed IDs not verified. No change to canonical event titles or show clocks.",
+    "acts": [
+      {
+        "artistId": "the-motet-denver",
+        "name": "The Motet",
+        "status": "embed-needed",
+        "researchUrl": "https://themotet.bandcamp.com/album/totem",
+        "checkedAt": "2026-12-26",
+        "note": "Artist’s own tour lists both dated Get Down appearances; artist Bandcamp profile links that website and lists both shows."
+      },
+      {
+        "artistId": "skerik-seattle",
+        "name": "Skerik",
+        "status": "embed-needed",
+        "researchUrl": "https://skerik.bandcamp.com/album/left-for-dead-in-seattle",
+        "checkedAt": "2026-12-26",
+        "note": "Original Motet tour explicitly lists Skerik Solo on both dates; artist-owned Seattle catalog names the saxophonist and links his website."
+      }
+    ]
+  },
   {
     "occurrences": [
       {
