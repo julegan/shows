@@ -6,9 +6,9 @@
 
 | Next days | Through | All approved | Music | Type unconfirmed | Music without style evidence |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 30 | 2027-01-25 | 448 | 244 | 166 | 87 |
-| 56 | 2027-02-20 | 705 | 346 | 313 | 146 |
-| 90 | 2027-03-26 | 946 | 423 | 469 | 198 |
+| 30 | 2027-01-25 | 465 | 256 | 171 | 88 |
+| 56 | 2027-02-20 | 723 | 358 | 319 | 147 |
+| 90 | 2027-03-26 | 964 | 435 | 475 | 199 |
 
 ## All registered venues — rolling 56 days
 
@@ -16,12 +16,12 @@ All venue groups remain in coverage; programming evidence and unresolved source 
 
 | Group | Venue | Import / this run | Approved | Music | Unclassified | Missing music styles | Parsed source | Matched | Proposed | Review |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| preferred | Black Water | checked (11 raw) | 5 | 4 | 1 | 0 | 11 | 3 | 7 | 1 |
+| preferred | Black Water | checked (11 raw) | 12 | 5 | 7 | 1 | 11 | 10 | 0 | 1 |
 | preferred | High Water Mark Lounge | checked (61 raw) | 26 | 4 | 14 | 1 | 26 | 26 | 0 | 0 |
 | preferred | Twilight Cafe and Bar | checked (28 raw) | 10 | 10 | 0 | 7 | 10 | 10 | 0 | 0 |
 | preferred | The Coffin Club | checked (20 raw) | 15 | 8 | 7 | 1 | 16 | 14 | 0 | 2 |
 | preferred | Star Theater | checked (47 raw) | 18 | 17 | 0 | 13 | 19 | 19 | 0 | 0 |
-| preferred | Dante's | checked (35 raw) | 28 | 11 | 16 | 3 | 28 | 26 | 0 | 2 |
+| preferred | Dante's | checked (35 raw) | 28 | 11 | 16 | 3 | 29 | 27 | 0 | 2 |
 | preferred | Roseland Theater | checked (37 raw) | 6 | 3 | 3 | 0 | 11 | 10 | 0 | 1 |
 | preferred | Wonder Ballroom | checked (28 raw) | 7 | 1 | 6 | 0 | 15 | 8 | 0 | 7 |
 | preferred | Hawthorne Theatre | checked (39 raw) | 13 | 6 | 7 | 2 | 26 | 24 | 0 | 2 |
@@ -38,7 +38,7 @@ All venue groups remain in coverage; programming evidence and unresolved source 
 | scene | Polaris Hall | checked (123 raw) | 15 | 2 | 13 | 0 | 15 | 15 | 0 | 0 |
 | preferred | Holocene | checked (56 raw) | 32 | 29 | 3 | 18 | 34 | 29 | 0 | 5 |
 | preferred | Revolution Hall | checked (30 raw) | 23 | 3 | 20 | 0 | 24 | 24 | 0 | 0 |
-| preferred | Crystal Ballroom | failed (0 raw) | 16 | 6 | 10 | 3 | unknown | — | — | — |
+| preferred | Crystal Ballroom | checked (50 raw) | 16 | 6 | 10 | 3 | 17 | 16 | 0 | 1 |
 | preferred | Moda Center | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | preferred | Doug Fir Lounge | checked (38 raw) | 5 | 1 | 4 | 0 | 5 | 5 | 0 | 0 |
 | scene | AZØTH | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
@@ -56,14 +56,14 @@ All venue groups remain in coverage; programming evidence and unresolved source 
 | preferred | The Showdown | checked (48 raw) | 38 | 7 | 28 | 2 | 39 | 38 | 0 | 1 |
 | preferred | 45 East | checked (21 raw) | 14 | 14 | 0 | 14 | 13 | 13 | 0 | 0 |
 | preferred | Republic Cafe / Ming Lounge | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
-| scene | The 1905 | checked (8 raw) | 3 | 3 | 0 | 2 | 3 | 3 | 0 | 0 |
+| scene | The 1905 | checked (8 raw) | 3 | 3 | 0 | 2 | 4 | 4 | 0 | 0 |
 | scene | Jack London Revue | checked (50 raw) | 36 | 10 | 26 | 2 | 40 | 34 | 0 | 6 |
 | scene | The Goodfoot | adapter-needed | 20 | 16 | 0 | 0 | unknown | — | — | — |
 | scene | Alberta Street Pub | checked (57 raw) | 55 | 15 | 33 | 8 | 53 | 53 | 0 | 0 |
 | scene | Alberta Rose Theatre | checked (60 raw) | 29 | 4 | 23 | 1 | 31 | 28 | 0 | 3 |
 | scene | Keys Lounge | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | scene | Mississippi Pizza / Atlantis Lounge | checked (34 raw) | 26 | 14 | 7 | 8 | 26 | 24 | 0 | 2 |
-| scene | REALM PDX | failed (0 raw) | 19 | 19 | 0 | 0 | unknown | — | — | — |
+| scene | REALM PDX | checked (30 raw) | 19 | 19 | 0 | 0 | 19 | 19 | 0 | 0 |
 | scene | Oregon Convention Center | checked (2 raw) | 2 | 0 | 0 | 0 | 2 | 2 | 0 | 0 |
 | scene | Stumptown Music Hall | failed (0 raw) | 0 | 0 | 0 | 0 | unknown | — | — | — |
 ## Automated next coverage actions
@@ -74,8 +74,6 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 
 | Venue | Source state | Specific next step |
 | --- | --- | --- |
-| Crystal Ballroom | failed | Restore or verify original-source response; source inventory is unknown |
-| REALM PDX | failed | Restore or verify original-source response; source inventory is unknown |
 | Stumptown Music Hall | failed | Restore or verify original-source response; source inventory is unknown |
 
 ### Build or verify missing original source integrations
@@ -103,8 +101,9 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 | --- | --- | --- |
 | Aladdin Theater | review needed | 0 source records not conservatively matched to approved events; 3 held original records (0 dated, 3 undated). Verif |
 | Alberta Rose Theatre | review needed | 3 source records not conservatively matched to approved events; 4 held original records (0 dated, 4 undated). Verif |
-| Black Water | review needed | 8 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
-| Dante's | review needed | 2 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
+| Black Water | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
+| Crystal Ballroom | review needed | 1 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
+| Dante's | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Doug Fir Lounge | review needed | 0 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
 | Hawthorne Theatre | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Holocene | review needed | 5 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
@@ -117,6 +116,7 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 | Revolution Hall | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
 | Roseland Theater | review needed | 1 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
 | Show Bar at Revolution Hall | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
+| The 1905 | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
 | The Coffin Club | review needed | 2 source records not conservatively matched to approved events; 1 held original records (1 dated, 0 undated). Verif |
 | The Showdown | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Turn! Turn! Turn! | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
@@ -129,6 +129,7 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 | 45 East | genre unverified | 14 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Alberta Rose Theatre | genre unverified | 1 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Alberta Street Pub | genre unverified | 8 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
+| Black Water | genre unverified | 1 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Crystal Ballroom | genre unverified | 3 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Dante's | genre unverified | 3 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Hawthorne Theatre | genre unverified | 2 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
@@ -192,6 +193,8 @@ These items were parsable from a connected first-party source and were **not** m
 - 2027-01-16 — [Elvin Bishop & His Raisin’ Hell Revue](https://mammothnw.com/event/elvin-bishop-his-raisin-hell-revue/roseland-theater/portland-oregon/) — held for reconciliation
 ### Mississippi Studios (1 review)
 - 2027-01-09 — [SOLD OUT: Lil' Lilith Fair](https://www.etix.com/ticket/p/69296420/sold-outlillilith-fair-portland-mississippi-studios) — held for reconciliation
+### Crystal Ballroom (1 review)
+- 2027-02-06 — [4th Annual Celebration of the 1968 Grateful Dead Concerts](https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/) — held for reconciliation
 ### Mission Theater (1 review)
 - 2027-01-12 — [OMSI Science Pub: Volcanos, Earthquakes, and Catastrophic Floods: The Geology of the Portland Under Our Feet OMSI S](https://www.mcmenamins.com/events/280310-omsi-science-pub-volcanos-earthquakes-and-catastrophic-floods-the-geology-of-the-portland-under-our-feet) — held for reconciliation
 ### The Showdown (1 review)
@@ -202,7 +205,6 @@ These items were parsable from a connected first-party source and were **not** m
 Connected parsers can miss listings, dates, and some rooms. Investigate these gaps and reconcile missing live music occurrences against original rosters.
 
 - **The Coffin Club**: checked; 1 held records with a date in this window.
-- **Dante's**: checked; 1 held records without a parseable date.
 - **Roseland Theater**: checked; 2 held records without a parseable date.
 - **Wonder Ballroom**: checked; 1 held records without a parseable date.
 - **High Limit Room**: adapter-needed; original published events remain unmeasured.
@@ -215,7 +217,7 @@ Connected parsers can miss listings, dates, and some rooms. Investigate these ga
 - **Polaris Hall**: checked; 2 held records without a parseable date.
 - **Holocene**: checked; 1 held records without a parseable date.
 - **Revolution Hall**: checked; 1 held records without a parseable date.
-- **Crystal Ballroom**: failed.
+- **Crystal Ballroom**: checked; 1 held records without a parseable date.
 - **Moda Center**: adapter-needed; original published events remain unmeasured.
 - **Doug Fir Lounge**: checked; 2 held records without a parseable date.
 - **AZØTH**: adapter-needed; original published events remain unmeasured.
@@ -227,11 +229,11 @@ Connected parsers can miss listings, dates, and some rooms. Investigate these ga
 - **Mission Theater**: checked; 1 held records without a parseable date.
 - **Lola's Room**: checked; 1 held records without a parseable date.
 - **Republic Cafe / Ming Lounge**: adapter-needed; original published events remain unmeasured.
+- **The 1905**: checked; 1 held records without a parseable date.
 - **The Goodfoot**: adapter-needed; original published events remain unmeasured.
 - **Alberta Rose Theatre**: checked; 4 held records without a parseable date.
 - **Keys Lounge**: adapter-needed; original published events remain unmeasured.
 - **Mississippi Pizza / Atlantis Lounge**: checked; 5 held records without a parseable date.
-- **REALM PDX**: failed.
 - **Stumptown Music Hall**: failed.
 
 ## Date-first integrated coverage and classification
@@ -240,10 +242,10 @@ P0–P2 are consecutive rolling Portland-local windows; within each date music f
 
 | Priority | Dates | Known listings | Meaningful | Genre tagged / known music | Distinct classification gaps | Parsed / matched | Unmatched parsed | Unknown source venues | Completeness |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| P0 | 2026-12-27 to 2026-12-28 | 31 | 20/31 | 10/18 | 13 | 23/22 | 1 | 17 | Unknown |
-| P1 | 2026-12-29 to 2027-01-02 | 107 | 75/107 | 59/79 | 37 | 89/84 | 5 | 17 | Unknown |
-| P2 | 2027-01-03 to 2027-01-14 | 154 | 103/154 | 74/95 | 57 | 131/120 | 11 | 17 | Unknown |
-| remaining | 2027-01-15 to horizon | 945 | 378/945 | 263/413 | 575 | 889/839 | 50 | 17 | Unknown |
+| P0 | 2026-12-27 to 2026-12-28 | 32 | 21/32 | 11/19 | 13 | 23/22 | 1 | 15 | Unknown |
+| P1 | 2026-12-29 to 2027-01-02 | 111 | 79/111 | 63/83 | 37 | 95/90 | 5 | 15 | Unknown |
+| P2 | 2027-01-03 to 2027-01-14 | 160 | 107/160 | 78/99 | 59 | 136/127 | 9 | 15 | Unknown |
+| remaining | 2027-01-15 to horizon | 952 | 380/952 | 265/416 | 580 | 970/920 | 50 | 15 | Unknown |
 
 ### P0 — venue reconciliation and classification worklist
 
@@ -254,7 +256,7 @@ P0–P2 are consecutive rolling Portland-local windows; within each date music f
 | Twilight Cafe and Bar | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | The Coffin Club | checked | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Star Theater | checked | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
-| Dante's | checked | 3 | 3 | 0 | 0 | 0 | 1 | 2 |
+| Dante's | checked | 3 | 3 | 0 | 0 | 0 | 0 | 2 |
 | Roseland Theater | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Wonder Ballroom | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Hawthorne Theatre | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -271,7 +273,7 @@ P0–P2 are consecutive rolling Portland-local windows; within each date music f
 | Polaris Hall | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Holocene | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Revolution Hall | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| Crystal Ballroom | failed | unknown | — | — | — | 0 | 0 | 0 |
+| Crystal Ballroom | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Moda Center | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Doug Fir Lounge | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | AZØTH | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
@@ -289,14 +291,14 @@ P0–P2 are consecutive rolling Portland-local windows; within each date music f
 | The Showdown | checked | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
 | 45 East | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Republic Cafe / Ming Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
-| The 1905 | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| The 1905 | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Jack London Revue | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | The Goodfoot | adapter-needed | unknown | — | — | — | 0 | 0 | 1 |
 | Alberta Street Pub | checked | 4 | 4 | 0 | 0 | 0 | 0 | 3 |
 | Alberta Rose Theatre | checked | 2 | 1 | 0 | 1 | 0 | 4 | 1 |
 | Keys Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 1 | 1 | 0 | 0 | 0 | 5 | 1 |
-| REALM PDX | failed | unknown | — | — | — | 0 | 0 | 0 |
+| REALM PDX | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Oregon Convention Center | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Stumptown Music Hall | failed | unknown | — | — | — | 0 | 0 | 0 |
 
@@ -304,9 +306,9 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 
 | Venue | Approved events | Observed source records | Proposed | Earliest date |
 |---|---:|---:|---:|---|
-| Al’s Den | 1 | 0 | 0 | 2026-12-27 |
+| Al’s Den | 1 | 2 | 1 | 2026-12-27 |
 | Laurelthirst Public House | 4 | 0 | 0 | 2026-12-27 |
-| White Eagle Saloon | 1 | 0 | 0 | 2026-12-28 |
+| White Eagle Saloon | 2 | 2 | 0 | 2026-12-27 |
 - 2026-12-28 · Alberta Rose Theatre · [Queer Eye for the Magi – A Holigay Cabaret – LIVE STREAM](https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-live-stream/alberta-rose-theatre/portland-oregon/) — held for reconciliation
 
 ### P1 — venue reconciliation and classification worklist
@@ -318,7 +320,6 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Twilight Cafe and Bar | checked | 2 | 2 | 0 | 0 | 0 | 0 | 1 |
 | The Coffin Club | checked | 3 | 2 | 0 | 1 | 1 | 0 | 1 |
 | Star Theater | checked | 2 | 2 | 0 | 0 | 0 | 0 | 1 |
-| Dante's | checked | 2 | 2 | 0 | 0 | 0 | 1 | 0 |
 | Roseland Theater | checked | 4 | 4 | 0 | 0 | 0 | 2 | 0 |
 | Wonder Ballroom | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 2 |
@@ -333,7 +334,7 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Polaris Hall | checked | 1 | 1 | 0 | 0 | 0 | 2 | 0 |
 | Holocene | checked | 3 | 3 | 0 | 0 | 0 | 1 | 0 |
 | Revolution Hall | checked | 3 | 3 | 0 | 0 | 0 | 1 | 0 |
-| Crystal Ballroom | failed | unknown | — | — | — | 0 | 0 | 1 |
+| Crystal Ballroom | checked | 2 | 2 | 0 | 0 | 0 | 1 | 1 |
 | Moda Center | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Doug Fir Lounge | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | AZØTH | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
@@ -350,14 +351,13 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | The Showdown | checked | 5 | 5 | 0 | 0 | 0 | 0 | 1 |
 | 45 East | checked | 1 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Republic Cafe / Ming Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
-| The 1905 | checked | 3 | 3 | 0 | 0 | 0 | 0 | 1 |
+| The 1905 | checked | 4 | 4 | 0 | 0 | 0 | 1 | 1 |
 | Jack London Revue | checked | 6 | 4 | 0 | 2 | 0 | 0 | 0 |
 | The Goodfoot | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Alberta Street Pub | checked | 7 | 7 | 0 | 0 | 0 | 0 | 5 |
 | Alberta Rose Theatre | checked | 2 | 2 | 0 | 0 | 0 | 4 | 0 |
 | Keys Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 5 | 5 | 0 | 0 | 0 | 5 | 2 |
-| REALM PDX | failed | unknown | — | — | — | 0 | 0 | 0 |
 | Stumptown Music Hall | failed | unknown | — | — | — | 0 | 0 | 0 |
 
 Classification gaps at venues not in the registry: 2.
@@ -366,24 +366,26 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 
 | Venue | Approved events | Observed source records | Proposed | Earliest date |
 |---|---:|---:|---:|---|
+| Al’s Den | 2 | 6 | 3 | 2026-12-29 |
 | Laurelthirst Public House | 3 | 0 | 0 | 2026-12-29 |
 | Arlene Schnitzer Concert Hall | 2 | 0 | 0 | 2026-12-30 |
 | The Get Down | 2 | 0 | 0 | 2026-12-30 |
 | Wilfs Restaurant & Jazz Bar | 2 | 0 | 0 | 2026-12-30 |
 | Swan Dive | 1 | 1 | 0 | 2026-12-31 |
 | The Midnight Society | 1 | 1 | 0 | 2026-12-31 |
-| White Eagle Saloon | 1 | 0 | 0 | 2027-01-02 |
+| White Eagle Saloon | 2 | 2 | 0 | 2026-12-31 |
+| Kennedy School Gymnasium | 1 | 0 | 0 | 2027-01-01 |
 
 ### P2 — venue reconciliation and classification worklist
 
 | Venue | Source state | Parsed | Matched | Proposed | Unmatched review | Dated holds | Undated holds | Classification gaps |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| Black Water | checked | 3 | 0 | 2 | 1 | 0 | 0 | 0 |
+| Black Water | checked | 3 | 2 | 0 | 1 | 0 | 0 | 2 |
 | High Water Mark Lounge | checked | 6 | 6 | 0 | 0 | 0 | 0 | 2 |
 | Twilight Cafe and Bar | checked | 4 | 4 | 0 | 0 | 0 | 0 | 2 |
 | The Coffin Club | checked | 6 | 6 | 0 | 0 | 0 | 0 | 3 |
 | Star Theater | checked | 3 | 3 | 0 | 0 | 0 | 0 | 1 |
-| Dante's | checked | 5 | 5 | 0 | 0 | 0 | 1 | 2 |
+| Dante's | checked | 5 | 5 | 0 | 0 | 0 | 0 | 2 |
 | Roseland Theater | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Wonder Ballroom | checked | 4 | 2 | 0 | 2 | 0 | 1 | 1 |
 | High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 1 |
@@ -398,7 +400,7 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Polaris Hall | checked | 2 | 2 | 0 | 0 | 0 | 2 | 2 |
 | Holocene | checked | 6 | 5 | 0 | 1 | 0 | 1 | 0 |
 | Revolution Hall | checked | 3 | 3 | 0 | 0 | 0 | 1 | 1 |
-| Crystal Ballroom | failed | unknown | — | — | — | 0 | 0 | 0 |
+| Crystal Ballroom | checked | 2 | 2 | 0 | 0 | 0 | 1 | 0 |
 | Moda Center | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Doug Fir Lounge | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | AZØTH | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
@@ -413,13 +415,13 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | The Showdown | checked | 12 | 11 | 0 | 1 | 0 | 0 | 1 |
 | 45 East | checked | 2 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Republic Cafe / Ming Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
+| The 1905 | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Jack London Revue | checked | 7 | 6 | 0 | 1 | 0 | 0 | 1 |
 | The Goodfoot | adapter-needed | unknown | — | — | — | 0 | 0 | 1 |
 | Alberta Street Pub | checked | 18 | 18 | 0 | 0 | 0 | 0 | 12 |
 | Alberta Rose Theatre | checked | 4 | 3 | 0 | 1 | 0 | 4 | 3 |
 | Keys Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 11 | 11 | 0 | 0 | 0 | 5 | 5 |
-| REALM PDX | failed | unknown | — | — | — | 0 | 0 | 0 |
 | Stumptown Music Hall | failed | unknown | — | — | — | 0 | 0 | 0 |
 
 Classification gaps at venues not in the registry: 3.
@@ -430,7 +432,8 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 |---|---:|---:|---:|---|
 | Laurelthirst Public House | 3 | 0 | 0 | 2027-01-03 |
 | Music Millennium | 2 | 0 | 0 | 2027-01-03 |
-| White Eagle Saloon | 5 | 0 | 0 | 2027-01-04 |
+| Al’s Den | 3 | 13 | 8 | 2027-01-04 |
+| White Eagle Saloon | 6 | 6 | 0 | 2027-01-04 |
 | Swan Dive | 2 | 2 | 0 | 2027-01-07 |
 | Wilfs Restaurant & Jazz Bar | 3 | 0 | 0 | 2027-01-08 |
 | The Get Down | 1 | 0 | 0 | 2027-01-09 |

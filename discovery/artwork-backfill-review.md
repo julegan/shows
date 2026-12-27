@@ -1,20 +1,20 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-27T20:50:09.544Z; Portland date: 2026-12-27. This workflow does not publish images.
+Generated 2026-12-27T21:28:42.502Z; Portland date: 2026-12-27. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **501**
-- Already have image references: **315**
-- Missing artwork: **186**
+- Upcoming music listings: **526**
+- Already have image references: **329**
+- Missing artwork: **197**
 - Missing listings with supported individual source pages: **30**
-- Missing listings needing another source or individual permalink: **156**
+- Missing listings needing another source or individual permalink: **167**
 - Highest priority: **2026-12-27 and 2026-12-28** (all event types, including unknown)
-- Near-term events: **33**; eligible source pages: **12**
+- Near-term events: **35**; eligible source pages: **12**
 - Near-term eligible source rechecks this run: **12** of **12** (never truncated by the backlog budget)
 - Missing music artwork beyond tomorrow: **3** in coming week, **26** beyond
-- Rotating older-art batch: **0** of **0** (requested 176; backlog budget 200; total requests include all eligible today/tomorrow)
+- Rotating older-art batch: **0** of **0** (requested 177; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
 - Total original event-page requests attempted: **41**; artwork proposed: **0**; other responses: **33**
 
@@ -38,6 +38,7 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Bridgetown Trivia (No Fun) | 2026-10-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.nofunportland.com/events/2l79fmjat2nenhj5ftleh7w9agw8r9 |
 | Sleepy Lagoon (Laurelthirst Public House) | 2026-12-26 | Source URL not eligible for original-page recheck | https://laurelthirst.com/events/sleepy-lagoon-11/ |
 | Freak Mountain Ramblers (Laurelthirst Public House) | 2026-12-26 | Source URL not eligible for original-page recheck | https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-2.l-L1/ |
+| No Requests! DJ Ambush / DJ Klyph (White Eagle Saloon) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests |
 | zephyr + friends (Mississippi Pizza / Atlantis Lounge) | 2026-12-18 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/zephyr-friends/ |
 | Chance Hayden’s Desert Room All Stars / Jackie Gage (Al’s Den) | 2026-12-26 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/278166 |
 | El Sobrante & The Remainders + Los Duendes Malos (Starday Tavern) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.google.com/calendar/event?eid=dWkyZ2J0Z3NubjZramxhNGs1Z2Z2Z3M1ajRfMjAyNjEyMjhUMDMwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn |
@@ -56,6 +57,7 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Monday Night Football Hosted by Hazel Dell Hottie (Alberta Street Pub) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph |
 | Laugh Basement Stand-up Comedy Showcase (The Goodfoot) | 2026-12-21 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-11/ |
 | Square Dancing with Caller Jane Palmieri and Alexander Muñoz with Forty Drop Few/Karaoke @ 9:30 (The Showdown) | 2026-12-09 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/ |
+| The New Stuff Comedy Showcase / Hosted by Chris Hudson (Al’s Den) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/venueevent.aspx?id=274737&venueid=156 |
 | Queer Eye for the Magi – A Holigay Cabaret (Alberta Rose Theatre) | 2026-12-21 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/ |
 
 ## Event-specific original-page check outcomes
@@ -76,9 +78,10 @@ A source title match confirms the linked page still mentions this bill; it does 
 | The Goodfoot | 16 | 0 |
 | Laurelthirst Public House | 12 | 0 |
 | Kenton Club | 11 | 0 |
+| White Eagle Saloon | 11 | 0 |
 | Wilfs Restaurant & Jazz Bar | 11 | 0 |
+| Al’s Den | 8 | 0 |
 | The Get Down | 8 | 0 |
-| White Eagle Saloon | 8 | 0 |
 | Jack London Revue | 7 | 0 |
 | Black Water | 5 | 0 |
 | Leaven Community | 5 | 0 |
@@ -88,10 +91,10 @@ A source title match confirms the linked page still mentions this bill; it does 
 | Swan Dive | 3 | 0 |
 | Starday Tavern | 2 | 0 |
 | The Old Church Concert Hall | 2 | 0 |
-| Al’s Den | 1 | 0 |
 | Alberta Rose Theatre | 1 | 0 |
 | Alberta Street Pub | 1 | 0 |
 | High Water Mark Lounge | 1 | 0 |
+| Kennedy School Gymnasium | 1 | 0 |
 | Shanghai Tunnel Bar | 1 | 0 |
 | The Midnight Society | 1 | 0 |
 | The Six (Midnight PDX Bar) | 1 | 0 |
