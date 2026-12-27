@@ -6,9 +6,9 @@
 
 | Next days | Through | All approved | Music | Type unconfirmed | Music without style evidence |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 30 | 2027-01-24 | 415 | 209 | 166 | 86 |
-| 56 | 2027-02-19 | 650 | 295 | 307 | 138 |
-| 90 | 2027-03-25 | 896 | 376 | 465 | 193 |
+| 30 | 2027-01-24 | 470 | 262 | 167 | 94 |
+| 56 | 2027-02-19 | 712 | 355 | 308 | 147 |
+| 90 | 2027-03-25 | 962 | 439 | 466 | 202 |
 
 ## All registered venues — rolling 56 days
 
@@ -25,10 +25,10 @@ All venue groups remain in coverage; programming evidence and unresolved source 
 | preferred | Roseland Theater | checked (37 raw) | 5 | 3 | 2 | 0 | 10 | 9 | 0 | 1 |
 | preferred | Wonder Ballroom | checked (28 raw) | 7 | 1 | 6 | 0 | 15 | 8 | 0 | 7 |
 | preferred | Hawthorne Theatre | checked (39 raw) | 12 | 5 | 7 | 2 | 24 | 24 | 0 | 0 |
-| preferred | High Limit Room | adapter-needed | 6 | 5 | 1 | 1 | unknown | — | — | — |
+| preferred | High Limit Room | adapter-needed | 12 | 11 | 1 | 5 | unknown | — | — | — |
 | preferred | Kenton Club | checked (12 raw) | 12 | 12 | 0 | 10 | 10 | 10 | 0 | 0 |
 | preferred | Shanghai Tunnel | adapter-needed | 1 | 1 | 0 | 0 | unknown | — | — | — |
-| preferred | Turn! Turn! Turn! | checked (17 raw) | 12 | 9 | 2 | 8 | 22 | 22 | 0 | 0 |
+| preferred | Turn! Turn! Turn! | checked (18 raw) | 12 | 9 | 2 | 8 | 24 | 22 | 1 | 1 |
 | secondary/other | The Fixin' To | No importer | 0 | 0 | 0 | 0 | unknown | — | — | — |
 | secondary/other | Starday Tavern | checked (7 raw) | 9 | 3 | 6 | 2 | 7 | 7 | 0 | 0 |
 | preferred | B-Side Tavern | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
@@ -56,9 +56,9 @@ All venue groups remain in coverage; programming evidence and unresolved source 
 | preferred | The Showdown | checked (49 raw) | 39 | 7 | 29 | 2 | 40 | 39 | 0 | 1 |
 | preferred | 45 East | checked (21 raw) | 13 | 13 | 0 | 13 | 12 | 12 | 0 | 0 |
 | preferred | Republic Cafe / Ming Lounge | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
-| scene | The 1905 | checked (8 raw) | 2 | 2 | 0 | 2 | 3 | 2 | 1 | 0 |
+| scene | The 1905 | checked (8 raw) | 3 | 3 | 0 | 2 | 3 | 3 | 0 | 0 |
 | scene | Jack London Revue | checked (50 raw) | 36 | 8 | 26 | 0 | 39 | 34 | 0 | 5 |
-| scene | The Goodfoot | adapter-needed | 11 | 7 | 0 | 0 | unknown | — | — | — |
+| scene | The Goodfoot | adapter-needed | 21 | 17 | 0 | 0 | unknown | — | — | — |
 | scene | Alberta Street Pub | checked (57 raw) | 57 | 17 | 33 | 9 | 55 | 55 | 0 | 0 |
 | scene | Alberta Rose Theatre | checked (59 raw) | 28 | 4 | 22 | 1 | 29 | 27 | 0 | 2 |
 | scene | Keys Lounge | adapter-needed | 0 | 0 | 0 | 0 | unknown | — | — | — |
@@ -115,9 +115,10 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 | Revolution Hall | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
 | Roseland Theater | review needed | 1 source records not conservatively matched to approved events; 2 held original records (0 dated, 2 undated). Verif |
 | Show Bar at Revolution Hall | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
-| The 1905 | review needed | 1 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
+| The 1905 | review needed | 0 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
 | The Coffin Club | review needed | 2 source records not conservatively matched to approved events; 1 held original records (1 dated, 0 undated). Verif |
 | The Showdown | review needed | 1 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
+| Turn! Turn! Turn! | review needed | 2 source records not conservatively matched to approved events; 0 held original records (0 dated, 0 undated). Verif |
 | Wonder Ballroom | review needed | 7 source records not conservatively matched to approved events; 1 held original records (0 dated, 1 undated). Verif |
 
 ### Research event-specific genre evidence (not automatic tagging)
@@ -131,7 +132,7 @@ Generated daily from the *approved inventory* and source checks. This is a resea
 | Crystal Ballroom | genre unverified | 3 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Dante's | genre unverified | 3 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Hawthorne Theatre | genre unverified | 2 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
-| High Limit Room | genre unverified | 1 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
+| High Limit Room | genre unverified | 5 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | High Water Mark Lounge | genre unverified | 2 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Holocene | genre unverified | 17 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
 | Kenton Club | genre unverified | 10 approved Music records lack event-specific genre evidence; leave unclassified until confirmed |
@@ -179,6 +180,8 @@ These items were parsable from a connected first-party source and were **not** m
 - 2027-01-16 — [The Mitch Whitaker Band](https://mississippipizza.com/event/the-mitch-whitaker-band/) — held for reconciliation
 ### Roseland Theater (1 review)
 - 2027-01-16 — [Elvin Bishop & His Raisin’ Hell Revue](https://mammothnw.com/event/elvin-bishop-his-raisin-hell-revue/roseland-theater/portland-oregon/) — held for reconciliation
+### Turn! Turn! Turn! (1 review)
+- 2027-02-01 — [Saltwater + Ogre + Joel Noct Brinson](https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805) — held for reconciliation
 ### Mississippi Studios (1 review)
 - 2027-01-09 — [SOLD OUT: Lil' Lilith Fair](https://www.etix.com/ticket/p/69296420/sold-outlillilith-fair-portland-mississippi-studios) — held for reconciliation
 ### Crystal Ballroom (1 review)
@@ -231,10 +234,10 @@ P0–P2 are consecutive rolling Portland-local windows; within each date music f
 
 | Priority | Dates | Known listings | Meaningful | Genre tagged / known music | Distinct classification gaps | Parsed / matched | Unmatched parsed | Unknown source venues | Completeness |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| P0 | 2026-12-26 to 2026-12-27 | 35 | 23/35 | 13/25 | 17 | 33/32 | 1 | 15 | Unknown |
-| P1 | 2026-12-28 to 2027-01-01 | 80 | 58/80 | 38/52 | 27 | 79/78 | 1 | 15 | Unknown |
-| P2 | 2027-01-02 to 2027-01-13 | 149 | 97/149 | 68/89 | 59 | 143/133 | 10 | 15 | Unknown |
-| remaining | 2027-01-14 to horizon | 931 | 363/931 | 246/394 | 576 | 973/923 | 50 | 15 | Unknown |
+| P0 | 2026-12-26 to 2026-12-27 | 44 | 31/44 | 21/33 | 18 | 33/32 | 1 | 15 | Unknown |
+| P1 | 2026-12-28 to 2027-01-01 | 93 | 67/93 | 47/65 | 31 | 79/78 | 1 | 15 | Unknown |
+| P2 | 2027-01-02 to 2027-01-13 | 166 | 112/166 | 82/105 | 61 | 143/134 | 9 | 15 | Unknown |
+| remaining | 2027-01-14 to horizon | 958 | 386/958 | 269/420 | 580 | 975/923 | 52 | 15 | Unknown |
 
 ### P0 — venue reconciliation and classification worklist
 
@@ -291,12 +294,17 @@ P0–P2 are consecutive rolling Portland-local windows; within each date music f
 | Oregon Convention Center | checked | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Stumptown Music Hall | failed | unknown | — | — | — | 0 | 0 | 0 |
 
+Classification gaps at venues not in the registry: 1.
+
 New/unindexed venue inventory (source-backed event candidates do not require prior registry membership):
 
 | Venue | Approved events | Observed source records | Proposed | Earliest date |
 |---|---:|---:|---:|---|
-| Swan Dive | 0 | 1 | 1 | 2026-12-26 |
+| Al’s Den | 2 | 0 | 0 | 2026-12-26 |
+| Laurelthirst Public House | 4 | 0 | 0 | 2026-12-26 |
+| Swan Dive | 1 | 1 | 0 | 2026-12-26 |
 | The Spare Room | 1 | 0 | 0 | 2026-12-26 |
+| Wilfs Restaurant & Jazz Bar | 1 | 0 | 0 | 2026-12-26 |
 - 2026-12-26 · The Coffin Club · [Club Fashion](https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559) — held for reconciliation
 
 ### P1 — venue reconciliation and classification worklist
@@ -309,7 +317,7 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Star Theater | checked | 1 | 1 | 0 | 0 | 0 | 0 | 1 |
 | Roseland Theater | checked | 4 | 4 | 0 | 0 | 0 | 2 | 0 |
 | Wonder Ballroom | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
+| High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 2 |
 | Kenton Club | checked | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Shanghai Tunnel | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | Turn! Turn! Turn! | checked | 5 | 5 | 0 | 0 | 0 | 0 | 1 |
@@ -347,10 +355,17 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Mississippi Pizza / Atlantis Lounge | checked | 3 | 3 | 0 | 0 | 0 | 5 | 1 |
 | Stumptown Music Hall | failed | unknown | — | — | — | 0 | 0 | 0 |
 
+Classification gaps at venues not in the registry: 2.
+
 New/unindexed venue inventory (source-backed event candidates do not require prior registry membership):
 
 | Venue | Approved events | Observed source records | Proposed | Earliest date |
 |---|---:|---:|---:|---|
+| Laurelthirst Public House | 4 | 0 | 0 | 2026-12-28 |
+| White Eagle Saloon | 1 | 0 | 0 | 2026-12-28 |
+| Arlene Schnitzer Concert Hall | 2 | 0 | 0 | 2026-12-30 |
+| The Get Down | 2 | 0 | 0 | 2026-12-30 |
+| Wilfs Restaurant & Jazz Bar | 2 | 0 | 0 | 2026-12-30 |
 | Swan Dive | 1 | 1 | 0 | 2026-12-31 |
 | The Midnight Society | 1 | 1 | 0 | 2026-12-31 |
 
@@ -365,7 +380,7 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Dante's | checked | 6 | 6 | 0 | 0 | 0 | 0 | 2 |
 | Roseland Theater | checked | 0 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Wonder Ballroom | checked | 4 | 2 | 0 | 2 | 0 | 1 | 1 |
-| High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
+| High Limit Room | adapter-needed | unknown | — | — | — | 0 | 0 | 1 |
 | Kenton Club | checked | 2 | 2 | 0 | 0 | 0 | 1 | 2 |
 | Shanghai Tunnel | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
 | The Fixin' To | No importer | unknown | — | — | — | 0 | 0 | 0 |
@@ -392,7 +407,7 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | The Showdown | checked | 13 | 12 | 0 | 1 | 0 | 0 | 2 |
 | 45 East | checked | 2 | 2 | 0 | 0 | 0 | 0 | 1 |
 | Republic Cafe / Ming Lounge | adapter-needed | unknown | — | — | — | 0 | 0 | 0 |
-| The 1905 | checked | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| The 1905 | checked | 1 | 1 | 0 | 0 | 0 | 1 | 0 |
 | Jack London Revue | checked | 8 | 6 | 0 | 2 | 0 | 0 | 1 |
 | The Goodfoot | adapter-needed | unknown | — | — | — | 0 | 0 | 1 |
 | Alberta Street Pub | checked | 19 | 19 | 0 | 0 | 0 | 0 | 13 |
@@ -401,15 +416,18 @@ New/unindexed venue inventory (source-backed event candidates do not require pri
 | Mississippi Pizza / Atlantis Lounge | checked | 11 | 11 | 0 | 0 | 0 | 5 | 6 |
 | Stumptown Music Hall | failed | unknown | — | — | — | 0 | 0 | 0 |
 
-Classification gaps at venues not in the registry: 1.
+Classification gaps at venues not in the registry: 2.
 
 New/unindexed venue inventory (source-backed event candidates do not require prior registry membership):
 
 | Venue | Approved events | Observed source records | Proposed | Earliest date |
 |---|---:|---:|---:|---|
+| Laurelthirst Public House | 4 | 0 | 0 | 2027-01-02 |
+| White Eagle Saloon | 5 | 0 | 0 | 2027-01-02 |
 | Music Millennium | 2 | 0 | 0 | 2027-01-03 |
-| Swan Dive | 1 | 2 | 1 | 2027-01-07 |
-| Laurelthirst Public House | 1 | 0 | 0 | 2027-01-08 |
+| Swan Dive | 2 | 2 | 0 | 2027-01-07 |
+| Wilfs Restaurant & Jazz Bar | 2 | 0 | 0 | 2027-01-08 |
+| The Get Down | 1 | 0 | 0 | 2027-01-09 |
 
 ### Editorial rules
 
