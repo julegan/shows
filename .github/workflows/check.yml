@@ -217,6 +217,12 @@ jobs:
 
       - name: Validate original venue research priorities
         run: node tests/source-priority.js
+      - name: Verify High Limit public reference recovery fixtures
+        run: node tests/high-limit-flyer-leads.js
+      - name: Probe High Limit public reference recovery (research only)
+        run: |
+          node scripts/high-limit-flyer-leads.js
+          cat discovery/high-limit-flyer-leads-review.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Validate proposed promoter and label sources stay research-only
         run: node tests/scene-source-backlog.js

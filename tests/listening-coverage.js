@@ -749,6 +749,68 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["beast-parade-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["left-on-read-pdx","let-them-eat-horses-oakland","beast-parade-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
+}
+
+// Original Afton ticket roster captures complete billing without inventing recording IDs.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const batch=snapshot.filter(e=>e.addedIn==="2026-12-27-high-limit-original-ticket-recovery");
+ assert.equal(batch.length,7);
+ assert.equal(batch.filter(e=>e.eventFormat==="live").length,6);
+ const emo=batch.find(e=>e.id==="high-limit-room-qpxvngm19e-2026-12-28");
+ const prepared=program.prepare([emo])[0];
+ assert.equal(reviewedListeningBill(emo).acts.length,7);
+ assert.equal(prepared.musicLineup.length,3);
+ assert.deepEqual(prepared.musicLineup.filter(program.playerType).map(a=>[a.artistId,program.playerType(a)]),[["its-you-its-me-and-theres-dancing-pdx",["album","145152687"]]]);
+ assert.equal(prepared.musicLineup.filter(a=>!program.playerType(a)).length,2,"Link-only identities remain unplayable until verified");
+ assert(!program.prepare([{...emo,id:"unverified-copy"}])[0].musicLineup?.length,"No name-only or copied bill match");
+ const pandemonium=batch.find(e=>e.id==="high-limit-room-3px8g540j1-2027-01-05");
+ const house=program.prepare([pandemonium])[0].musicLineup.find(a=>a.artistId==="house-of-warmth-pdx");
+ assert.deepEqual(program.playerType(house),["album","1860694944"]);
+ const exactPlayers = [
+  [pandemonium,["star-eyes-forest-grove","house-of-warmth-pdx","solution-honey-eugene"]],
+  [snapshot.find(e=>e.id==="high-limit-lane-amore-2027-01-02"),["sabunari"]],
+  [batch.find(e=>e.id==="high-limit-room-qpxvng829e-2027-01-13"),["frums-seattle"]]
+ ];
+ const ids={"star-eyes-forest-grove":"1618877938","house-of-warmth-pdx":"1860694944","solution-honey-eugene":"3686229752","sabunari":"619440258","frums-seattle":"1503011198"};
+ for(const [e,artists] of exactPlayers){
+   const lineup=program.prepare([e])[0].musicLineup;
+   assert.deepEqual(lineup.filter(program.playerType).map(a=>a.artistId),artists);
+   for(const a of lineup.filter(program.playerType)) assert.deepEqual(program.playerType(a),["album",ids[a.artistId]]);
+   assert(!program.prepare([{...e,id:"unreviewed-"+e.id}])[0].musicLineup?.length);
+ }
+ for(const oldId of ["high-limit-room-no-leaders-please-the-mayafter-2026-12-28","high-limit-room-portland-pandemonium-2027-01-05","high-limit-room-underrunestuck-3-2027-01-13"]) assert(!snapshot.some(e=>e.id===oldId),"Superseded alternate occurrence must not be duplicated");
+ const nye=snapshot.find(e=>e.id==="high-limit-room-bloody-new-year-s-eve-2026-12-31");
+ assert.equal(nye.url,"https://aftontickets.com/event/buyticket/el95045mj2");
+ assert.equal(reviewedListeningBill(nye).acts.length,4);
+ assert(auditRedRoom(snapshot));
+ function auditRedRoom(rows){return rows.filter(e=>e.url==="https://aftontickets.com/event/buyticket/1g9gl1zwx8").length===2;}
+}
+
+// Follow-up: separate same-day Haywire occurrences, original clocks, no invented artists.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const batch=snapshot.filter(e=>e.addedIn==="2026-12-27-high-limit-followup-roster");
+ assert.equal(batch.length,8);
+ assert(batch.every(e=>e.eventFormat==="live" && e.url.startsWith("https://aftontickets.com/event/buyticket/")));
+ const haywire=batch.filter(e=>e.title.startsWith("Haywire"));
+ assert.equal(haywire.length,2);
+ assert.equal(new Set(haywire.map(e=>e.url)).size,2);
+ assert.deepEqual(haywire.map(e=>e.startsAt),["2027-03-16T17:30:00-07:00","2027-03-16T21:30:00-07:00"]);
+ assert(!reviewedListeningBill(haywire[1]).rosterComplete);
+ const chamber=batch.find(e=>e.title.startsWith("Chamber"));
+ assert.equal(chamber.startTimeKind,"date-only");
+ assert(!reviewedListeningBill(chamber).rosterComplete);
+ const road=snapshot.find(e=>e.id==="auto-sos-booking-2027-02-18-fefdd035f24f");
+ assert.equal(road.startsAt,"2027-02-18T19:00:00-08:00");
+ assert.equal(reviewedListeningBill(road).acts.length,4);
+ const fest=snapshot.find(e=>e.id==="high-limit-two-piece-fest-2027-02-06");
+ assert.equal(fest.startsAt,"2027-02-06T12:00:00-08:00");
+ assert.equal(reviewedListeningBill(fest).acts.length,15);
 }
