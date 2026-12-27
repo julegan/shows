@@ -9,10 +9,10 @@ A hold connected to an approved listing needs detail/status review; a possible c
 
 | Window | Approved events | New candidates | Holds tied to approved events | Possible components of existing bills | Holds needing identity/date review | Approved source rechecks unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| P0 (2026-12-26 – 2026-12-27) | 38 | 1 | 0 | 0 | 1 | 8 |
-| P1 (2026-12-28 – 2027-01-01) | 81 | 0 | 2 | 0 | 2 | 7 |
-| P2 (2027-01-02 – 2027-01-13) | 149 | 2 | 0 | 0 | 7 | 20 |
-| remaining (2027-01-14 – horizon) | 931 | 1 | 42 | 0 | 45 | 85 |
+| P0 (2026-12-26 – 2026-12-27) | 47 | 0 | 0 | 0 | 1 | 16 |
+| P1 (2026-12-28 – 2027-01-01) | 94 | 0 | 2 | 0 | 2 | 20 |
+| P2 (2027-01-02 – 2027-01-13) | 166 | 0 | 0 | 0 | 7 | 35 |
+| remaining (2027-01-14 – horizon) | 958 | 1 | 42 | 0 | 46 | 111 |
 
 **29 holds lack a usable review date** (inspect separately; don't assume they are far away). 0 holds relate to an earlier date. 3 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
 
@@ -20,10 +20,10 @@ A hold connected to an approved listing needs detail/status review; a possible c
 
 | Window | Date only / time TBA | Doors or listed time, not confirmed showtime | Type unclassified | Music with no style evidence |
 | --- | ---: | ---: | ---: | ---: |
-| P0 | 2 | 29 | 9 | 13 |
-| P1 | 5 | 61 | 21 | 18 |
-| P2 | 8 | 116 | 53 | 25 |
-| remaining | 57 | 669 | 582 | 187 |
+| P0 | 2 | 29 | 10 | 13 |
+| P1 | 5 | 63 | 21 | 22 |
+| P2 | 9 | 121 | 53 | 27 |
+| remaining | 58 | 680 | 582 | 190 |
 
 These detail categories can overlap. Unknown optional fields such as price, end time or artwork do not themselves indicate a missing event. No coverage percentage is inferred from this run.
 
@@ -31,19 +31,18 @@ These detail categories can overlap. Unknown optional fields such as price, end 
 
 Review original links and resolve urgent records first. These examples are capped; see the full candidate, hold, and published-validation reports for all records.
 
-**New candidates awaiting approval (1)**
-- 2026-12-26 · Swan Dive · A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents — https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594
+**New candidates awaiting approval (0)**
 
 **Source holds to investigate (1)**
 - 2026-12-26 · Club Fashion — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review.
 
-**Previously approved listings needing source recheck (8)**
+**Previously approved listings needing source recheck (16)**
+- 2026-12-26 · Al’s Den · Russell Johnston — No active source observation for this occurrence https://www.mcmenamins.com/events/279506-russell-johnston
 - 2026-12-26 · Kenton Club · NO Show — Source returned listings but this occurrence was not matched https://www.kentonclub.com/
 - 2026-12-26 · The Showdown · The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy — Same-labeled clock differs from published occurrence https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/
-- 2026-12-26 · The Goodfoot · Get On Up with Takimba & Friends — No active source observation for this occurrence https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/
-- 2026-12-26 · The Spare Room · Post-Xmas Meltdown: Girl Drink Drunks / Muscle Cats / Attention Earth-Dwellers — No active source observation for this occurrence https://girldrinkdrunks.bandcamp.com/track/knuckle-dragger-2
-- 2026-12-27 · No Fun · Henry Ivie-Gardner • TBA • TBA — Source returned listings but this occurrence was not matched https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
-- 3 more in the full report.
+- 2026-12-26 · High Limit Room · Carny Cumm / Zap Pack / Assistant Manager / Fo/Po — No active source observation for this occurrence https://cdn2.aftontickets.com/event_images/29894_701x397.65001796533910.jpg
+- 2026-12-26 · Laurelthirst Public House · Jerry’s Pickle — No active source observation for this occurrence https://laurelthirst.com/events/jerrys-pickle-2/
+- 11 more in the full report.
 
 ## Source health (this run)
 
@@ -67,9 +66,9 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Doug Fir Lounge | Checked | 38 | 0 | 0 | 0 | 0 | 2 | 36 |
 | Stumptown Music Hall (official AXS) | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Monqui Presents | Checked | 112 | 0 | 0 | 0 | 0 | 45 | 67 |
-| Lonely God | PARTIAL (FAILED) | 29 | 3 | 0 | 1 | 3 | 2 | 24 |
+| Lonely God | PARTIAL (FAILED) | 30 | 1 | 1 | 0 | 1 | 2 | 27 |
 | Extradition | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
-| Turn! Turn! Turn! | Checked | 17 | 0 | 0 | 0 | 0 | 0 | 17 |
+| Turn! Turn! Turn! | Checked | 18 | 0 | 0 | 0 | 0 | 1 | 17 |
 | Kenton Club | Checked | 12 | 0 | 0 | 0 | 0 | 1 | 11 |
 | Holocene | Checked | 57 | 0 | 0 | 0 | 0 | 10 | 47 |
 | The Off Beat / Friends of Noise | Checked | 16 | 0 | 0 | 0 | 0 | 0 | 16 |
@@ -81,7 +80,7 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | 45 East | Checked | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
 | The Six (Midnight PDX Bar) | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Mammoth Northwest | Checked | 70 | 0 | 0 | 0 | 0 | 6 | 64 |
-| The 1905 | Checked | 8 | 1 | 1 | 0 | 1 | 1 | 6 |
+| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 1 | 7 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
 | Alberta Street Pub | Checked | 57 | 0 | 0 | 0 | 0 | 0 | 57 |
 | Alberta Rose Theatre | Checked | 59 | 0 | 0 | 0 | 0 | 10 | 49 |
@@ -97,10 +96,9 @@ Historical/outside-window rows separated from actionable review counts: starday-
 
 ### Classification review
 
-New candidate categories: **Music** 1 · **Performance** 1 · **Unclassified** 1 · **Workshops** 1.
-**1 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
+New candidate categories: **Music** 1.
+**0 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- Swan Dive: A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents — https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594
 
 ### Connections requiring work
 
@@ -121,6 +119,10 @@ New candidate categories: **Music** 1 · **Performance** 1 · **Unclassified** 1
 - Music Millennium: **source-blocked**.
 - Laurelthirst Public House: **adapter-needed**.
 - My Vinyl Underground / Jigsaw Records: **adapter-needed**.
+- White Eagle Saloon: **adapter-needed**.
+- The Get Down — official Tixr group: **adapter-needed**.
+- Al’s Den: **adapter-needed**.
+- Oregon Symphony concert calendar: **adapter-needed**.
 
 ### Failed source checks
 
@@ -211,19 +213,15 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 4
+## New candidates: 1
 
-- lonely-god: 3 proposals
-- the-1905: 1 proposals
+- lonely-god: 1 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2026-12-26 | A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents | Swan Dive | 21:00 (doors/show unverified) | https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594 |
-| 2027-01-09 | Beginner Two-Step Lesson w/ Robbie & James + William Surly and the Barroom Gospel Band (Presented by Boot Scoot PDX + Honkytonk Basement) | Swan Dive | 20:00 (doors/show unverified) | https://app.opendate.io/e/beginner-two-step-lesson-w-robbie-james-william-surly-and-the-barroom-gospel-band-presented-by-boot-scoot-pdx-honkytonk-basement-january-09-2027-820919 |
-| 2027-03-11 | The Big Burlesque Lebowski | Swan Dive | 20:00 (doors/show unverified) | https://app.opendate.io/e/the-big-burlesque-lebowski-march-11-2027-821857 |
-| 2027-01-02 | Greg Goebel Trio — 6:30 PM show | The 1905 | 18:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13895/2027-01-02 |
+| 2027-02-01 | Saltwater + Ogre + Joel Noct Brinson | Turn! Turn! Turn! | 20:00 (doors/show unverified) | https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805 |
 
-## Held for review: 128
+## Held for review: 129
 
 - [coffin-club] (2026-12-26) Club Fashion — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review.
 - [coffin-club] (2026-12-31) New Year's Eve Ball — Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing [Related approved listing: New Year's Eve Ball: Altar De Fey / Deathcharge, 2026-12-31; review details] https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a
@@ -252,6 +250,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [alberta-rose-theatre] (2027-01-29) New Wave for the New Year – featuring Glass of Hearts (Blondie), This Year’s Model (Elvis Costello) & Precious (Pretenders) — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/new-wave-for-the-new-year-featuring-glass-of-hearts-blondie-this-years-model-elvis-costello-precious-pretenders/alberta-rose-theatre/portland-oregon/
 - [revolution-hall] (2027-01-29) SOLD OUT: Locked On Blazers (Live Podcast) — Original Revolution Hall Etix ID, date and room match an existing listing; review title, link, time and availability; sold-out label observed; verify current availability [Related approved listing: Locked On Blazers (Live Podcast), 2027-01-29; review details] https://www.etix.com/ticket/p/86641653/sold-outlocked-on-blazers-live-podcast-portland-show-bar-at-revolution-hall
 - [jack-london-revue] (2027-01-30) BURLY-Q REVUE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/
+- [turn-turn-turn] (2027-02-01) Saltwater + Ogre + Joel Noct Brinson — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805
 - [holocene] (2027-02-04) Romare (live) — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.holocene.org/events/2027-02-04-romare-live-w-limanjaya-oscurita
 - [crystal-ballroom] (2027-02-06) 4th Annual Celebration of the 1968 Grateful Dead Concerts — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.crystalballroompdx.com/events/279578-4th-annual-celebration-of-the-1968-grateful-dead-concerts/
 - [soundcontrol-pdx] (2027-02-09) Wolves in the Throne Room, Stygian Bough, Spirit Possession — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.treetix.com/event/204942/soundcontrol

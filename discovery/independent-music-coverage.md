@@ -23,7 +23,7 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | 48 | 48 | 0 | 0 | 42 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 26 | 24 | 0 | 2 | 15 |
-| Lonely God | 13 | 11 | 2 | 0 | 12 |
+| Lonely God | 13 | 13 | 0 | 0 | 12 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## 60-day window through 2027-02-24
@@ -35,7 +35,7 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | 55 | 55 | 0 | 0 | 47 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 28 | 26 | 0 | 2 | 15 |
-| Lonely God | 18 | 16 | 2 | 0 | 17 |
+| Lonely God | 19 | 18 | 1 | 0 | 18 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## 90-day window through 2027-03-26
@@ -47,7 +47,7 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | 56 | 56 | 0 | 0 | 48 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 31 | 29 | 0 | 2 | 17 |
-| Lonely God | 22 | 19 | 3 | 0 | 20 |
+| Lonely God | 23 | 22 | 1 | 0 | 21 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## Original event exceptions (earliest first)

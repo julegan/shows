@@ -4,15 +4,11 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-26",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2590,
+  "totalOccurrences": 2591,
   "addedOccurrences": 1,
   "batchId": "2026-12-26-wilfs-source-recovery",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
-    {
-      "batchId": "2026-12-26-deep-live-music-coverage",
-      "addedOccurrences": 62
-    },
     {
       "batchId": "2026-10-17-expansion",
       "addedOccurrences": 69
@@ -432,11 +428,19 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-26-174",
       "addedOccurrences": 4
+    },
+    {
+      "batchId": "2026-12-26-deep-live-music-coverage",
+      "addedOccurrences": 62
+    },
+    {
+      "batchId": "auto-discovery-2026-12-26-175",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 62,
+  "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1023
+  "musicOccurrences": 1024
 };
 window.SHOWS_EVENTS = [
   {
@@ -97303,6 +97307,78 @@ window.SHOWS_EVENTS = [
         "doorsAt"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "auto-lonely-god-2027-02-01-cbf8a667e5a9",
+    "title": "Saltwater + Ogre + Joel Noct Brinson",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-01T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-02-01T19:30:00-08:00",
+    "venue": "Turn! Turn! Turn!",
+    "address": "8 NE Killingsworth St, Portland, OR 97211",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. Saltwater + Ogre + Joel Noct Brinson — Monday, February 1, 2027 at Turn! Turn! Turn!, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Turn! Turn! Turn!",
+      "registered": true
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/saltwater-ogre-joel-noct-brinson",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Music"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/822/805/compressed/9781786582980.jpg?1798332113",
+      "sourceUrl": "https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-26",
+    "discovery": {
+      "sourceId": "lonely-god",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
