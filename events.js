@@ -450,9 +450,9 @@ window.SHOWS_DATASET = {
       "addedOccurrences": 11
     }
   ],
-  "newLiveBills": 8,
-  "newDjNights": 3,
-  "musicOccurrences": 1036
+  "newLiveBills": 6,
+  "newDjNights": 1,
+  "musicOccurrences": 1043
 };
 window.SHOWS_EVENTS = [
   {
