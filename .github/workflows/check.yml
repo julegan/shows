@@ -42,6 +42,13 @@ jobs:
         continue-on-error: true
         run: node scripts/wilfs-calendar-export.js
 
+      - name: Validate McMenamins original room import and reconciliation
+        run: node tests/mcmenamins-room-importer.js
+
+      - name: Observe McMenamins original room calendars (review-only)
+        continue-on-error: true
+        run: node scripts/mcmenamins-room-importer.js
+
       - name: Verify event deep links and sharing
         run: node tests/share-links.js
 

@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-26",
+  "sourceCheckedAt": "2026-12-27",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2591,
-  "addedOccurrences": 1,
-  "batchId": "2026-12-26-wilfs-source-recovery",
+  "totalOccurrences": 2602,
+  "addedOccurrences": 11,
+  "batchId": "2026-12-27-original-room-coverage",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -436,11 +436,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-26-175",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "2026-12-26-wilfs-source-recovery",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 1,
-  "newDjNights": 0,
-  "musicOccurrences": 1024
+  "newLiveBills": 8,
+  "newDjNights": 3,
+  "musicOccurrences": 1035
 };
 window.SHOWS_EVENTS = [
   {
@@ -69150,6 +69154,51 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2026-12-27T17:00:00-08:00"
   },
   {
+    "id": "white-eagle-saloon-portland-based-dj-ambush-x-dj-klyph-bring-no-requests-2026-12-27",
+    "title": "No Requests! DJ Ambush / DJ Klyph",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [
+      "Hip-hop & rap"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-27T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Portland DJs Ambush and Klyph play a hip-hop set focused on 1990s boom bap.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Portland DJs Ambush and Klyph play a hip-hop set focused on 1990s boom bap.",
+      "urls": [
+        "https://www.mcmenamins.com/events/273288-portland-based-dj-ambush-x-dj-klyph-bring-no-requests"
+      ]
+    }
+  },
+  {
     "id": "auto-atlantis-lounge-2026-12-27-9866f3f6528f",
     "title": "zephyr + friends",
     "subtitle": "Source-discovered venue event · details need review",
@@ -73123,6 +73172,52 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-11-midnight-dark-scene-review"
   },
   {
+    "id": "white-eagle-saloon-flashback-new-years-eve-with-dj-non-2026-12-31",
+    "title": "Flashback New Year’s Eve with DJ NoN",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "DJ NoN hosts a New Year’s Eve retro dance party.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "DJ NoN hosts a New Year’s Eve retro dance party.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non"
+      ]
+    },
+    "doorsAt": "2026-12-31T19:30:00-08:00"
+  },
+  {
     "id": "the-get-down-the-motet-new-year-s-eve-2026-12-31",
     "title": "The Motet: New Year’s Eve",
     "subtitle": "Original event listing · editorial review",
@@ -74252,6 +74347,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "als-den-new-years-eve-with-sweet-n-juicy-2026-12-31",
+    "title": "New Year’s Eve with Sweet N’ Juicy",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Portland songwriter funk trio Sweet N’ Juicy performs a New Year’s Eve show.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Portland songwriter funk trio Sweet N’ Juicy performs a New Year’s Eve show.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy"
+      ]
+    },
+    "doorsAt": "2026-12-31T20:30:00-08:00"
+  },
+  {
     "id": "auto-star-theater-2026-12-31-8514db2e6d08",
     "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
     "subtitle": "Performance",
@@ -74453,6 +74594,52 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://mississippipizza.com/event/mr-hoo-3/"
+  },
+  {
+    "id": "kennedy-school-gymnasium-rosebolt-2027-01-01",
+    "title": "Rosebolt",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-01T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kennedy School Gymnasium",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Live Grateful Dead interpretations by Rosebolt.",
+    "source": "Kennedy School Gymnasium · original event listing",
+    "url": "https://www.mcmenamins.com/events/280416-rosebolt",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kennedy School Gymnasium · original event listing",
+        "url": "https://www.mcmenamins.com/events/280416-rosebolt",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live Grateful Dead interpretations by Rosebolt.",
+      "urls": [
+        "https://www.mcmenamins.com/events/280416-rosebolt"
+      ]
+    },
+    "doorsAt": "2027-01-01T17:00:00-08:00"
   },
   {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
@@ -75504,6 +75691,53 @@ window.SHOWS_EVENTS = [
         "https://www.bandsintown.com/e/109240320-lane-amore-at-high-limit-room?came_from=259"
       ]
     }
+  },
+  {
+    "id": "als-den-dead-at-the-den-2027-01-02",
+    "title": "Dead at the Den: Goatmouth",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Eugene four-piece Goatmouth plays blues, rock and jam music.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279554-dead-at-the-den",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Eugene four-piece Goatmouth plays blues, rock and jam music.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279554-dead-at-the-den"
+      ]
+    },
+    "doorsAt": "2027-01-02T18:30:00-08:00"
   },
   {
     "id": "auto-dantes-2027-01-02-e33bc93ed486",
@@ -79797,6 +80031,53 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-14-subvert-original-review"
   },
   {
+    "id": "als-den-not-lenny-2027-01-08",
+    "title": "Not Lenny",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Americana",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-08T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Pacific Northwest songwriter Ellie Baird’s Not Lenny project blends Americana and rock.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279998-not-lenny",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279998-not-lenny",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Pacific Northwest songwriter Ellie Baird’s Not Lenny project blends Americana and rock.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279998-not-lenny"
+      ]
+    },
+    "doorsAt": "2027-01-08T18:30:00-08:00"
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-01-08-462fb9b8807f",
     "title": "Asher Fulero & Friends featuring Curtis Salgado",
     "subtitle": "Music",
@@ -80656,6 +80937,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "white-eagle-saloon-decadent-80s-day-club-with-dj-non-2027-01-09",
+    "title": "Decadent 80s Day Club with DJ NoN",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T13:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "All ages",
+    "description": "DJ NoN hosts an all-ages 1980s dance event.",
+    "source": "White Eagle Saloon · original event listing",
+    "url": "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon · original event listing",
+        "url": "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "DJ NoN hosts an all-ages 1980s dance event.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279634-decadent-80s-day-club-with-dj-non"
+      ]
+    },
+    "doorsAt": "2027-01-09T12:30:00-08:00"
+  },
+  {
     "id": "auto-atlantis-lounge-2027-01-09-16191e07d5bf",
     "title": "Gleneden + Gillian Lockwood",
     "subtitle": "Source-discovered venue event · details need review",
@@ -81155,6 +81482,52 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
+  },
+  {
+    "id": "als-den-rosebolt-2027-01-09",
+    "title": "Rosebolt",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Live Grateful Dead interpretations by Rosebolt.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279619-rosebolt",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279619-rosebolt",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live Grateful Dead interpretations by Rosebolt.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279619-rosebolt"
+      ]
+    },
+    "doorsAt": "2027-01-09T18:30:00-08:00"
   },
   {
     "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
@@ -82535,6 +82908,53 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     }
+  },
+  {
+    "id": "als-den-organically-dead-2027-01-10",
+    "title": "ORGANically Dead",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz",
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-10T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Organ trio reinterprets the Grateful Dead through jazz and R&B.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279635-organically-dead",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279635-organically-dead",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Organ trio reinterprets the Grateful Dead through jazz and R&B.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279635-organically-dead"
+      ]
+    },
+    "doorsAt": "2027-01-10T18:30:00-08:00"
   },
   {
     "id": "auto-showdown-2027-01-10-ffd24747cbf3",
@@ -85121,6 +85541,54 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "als-den-katie-darke-2027-01-15",
+    "title": "Katie Darke",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass",
+      "Pop",
+      "Americana"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Portland singer-songwriter Katie Darke performs folk, pop and Americana.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/280200-katie-darke",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/280200-katie-darke",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Portland singer-songwriter Katie Darke performs folk, pop and Americana.",
+      "urls": [
+        "https://www.mcmenamins.com/events/280200-katie-darke"
+      ]
+    },
+    "doorsAt": "2027-01-15T18:30:00-08:00"
+  },
+  {
     "id": "auto-jack-london-revue-2027-01-15-4352f72b0bbf",
     "title": "BIG G and THE FUNKY FELLAS",
     "subtitle": "Original venue listing · showtime verified",
@@ -86406,6 +86874,52 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "als-den-ripple-roses-a-celebration-of-the-grateful-dead-2027-01-16",
+    "title": "Ripple & Roses: A Celebration of the Grateful Dead",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-16T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Live celebration of Grateful Dead music with members of Old Yellers, Dead Sometimes and Rhapsody in Red. Individual performers are not identified.",
+    "source": "Al’s Den · original event listing",
+    "url": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den · original event listing",
+        "url": "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live celebration of Grateful Dead music with members of Old Yellers, Dead Sometimes and Rhapsody in Red. Individual performers are not identified.",
+      "urls": [
+        "https://www.mcmenamins.com/events/279918-ripple-roses-a-celebration-of-the-grateful-dead"
+      ]
+    },
+    "doorsAt": "2027-01-16T18:30:00-08:00"
   },
   {
     "id": "auto-roseland-2027-01-16-cc924c660bea",

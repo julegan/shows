@@ -603,7 +603,7 @@ assert(!program.prepare([falseConspire])[0].musicLineup?.some(a=>a.artistId==="c
 const researchCases=[
  ["st-celfer","St Celfer","https://stcelfer.bandcamp.com/","https://stcelfer.bandcamp.com/album/i-thought-u-thought-i"],
  ["interro-pdx","Interro","https://interro.bandcamp.com/","https://interro.bandcamp.com/track/phantom-fears-demo"],
- ["etta-dean-pdx","Etta Dean","https://www.instagram.com/ettatheghost/","https://ettadean.bandcamp.com"],
+ ["etta-dean-pdx","Etta Dean","https://www.instagram.com/ettatheghost/","https://ettadean.bandcamp.com/album/confessions-of-a-witch"],
  ["sad-horse-pdx","Sad Horse","https://sadhorse.bandcamp.com/","https://sadhorse.bandcamp.com/album/greatest-hits"],
  ["bridge-city-sinners","Bridge City Sinners","https://bridgecitysinners.bandcamp.com/","https://bridgecitysinners.bandcamp.com/album/the-bridge-city-sinners"],
  ["the-apricots-pdx","The Apricots","https://apricotsband.bandcamp.com/","https://apricotsband.bandcamp.com/album/the-apricots-ep"],
@@ -612,7 +612,9 @@ const researchCases=[
 for(const [artistId,name,profile,url] of researchCases){
   const event=make("research-"+artistId,{title:name,sourcePerformers:[{name,urls:[profile]}]});
   const [act]=program.prepare([event])[0].musicLineup;
-  assert.equal(act.artistId,artistId); assert.equal(act.url,url); assert.equal(program.playerType(act),null);
+  assert.equal(act.artistId,artistId); assert.equal(act.url,url);
+  const verified={"etta-dean-pdx":"2511894549","sad-horse-pdx":"1710777064","bridge-city-sinners":"3689073568","the-apricots-pdx":"143693896","northerndraw-pdx":"3714239532"}[artistId];
+  assert.deepEqual(program.playerType(act),verified?["album",verified]:null);
   const nameOnly=make("name-only-"+artistId,{title:name,sourcePerformers:[{name,urls:[]}]});
   assert(!program.prepare([nameOnly])[0].musicLineup?.length);
   const wrongProfile=make("namesake-"+artistId,{title:name,sourcePerformers:[{name,urls:["https://unrelated-band.bandcamp.com/"]}]});
@@ -625,9 +627,12 @@ const sharedLabel=make("shared-label-northern",{title:"NorthernDraw",sourcePerfo
 assert(!program.prepare([sharedLabel])[0].musicLineup?.length,"Shared label root never binds NorthernDraw");
 const oldEtta=make("etta-profile",{title:"Etta Dean",sourcePerformers:[{name:"Etta Dean",urls:["https://ettadean.bandcamp.com/"]}]});
 const ettaAudit=coverage([oldEtta],"2026-12-20");
-assert.equal(ettaAudit.embedPunchList[0].profileOnly,true);
-assert.match(ettaAudit.embedPunchList[0].identityEvidence.evidenceUrl,/nofunportland/);
-assert.match(report(ettaAudit),/release selection also needed/);
+assert.equal(ettaAudit.embedPunchList.length,0);
+assert.deepEqual(program.playerType(program.prepare([oldEtta])[0].musicLineup[0]),["album","2511894549"]);
+const beastProfile=make("beast-profile",{title:"Beast Parade",sourcePerformers:[{name:"Beast Parade",urls:["https://beastparade.bandcamp.com/"]}]});
+const beastAudit=coverage([beastProfile],"2026-12-20");
+assert.equal(beastAudit.embedPunchList[0].profileOnly,true);
+assert.match(report(beastAudit),/release selection also needed/);
 const stBill=make("auto-turn-turn-turn-2026-12-26-f567046b4579",{
  title:"Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",venue:"Turn! Turn! Turn!",
  startsAt:"2026-12-26T20:00:00-08:00",
@@ -693,7 +698,8 @@ for(const [id,name,url] of newLinks){
  const e=make(id,{title:name,sourcePerformers:[{name,urls:[url]}]});
  const act=program.prepare([e])[0].musicLineup[0];
  assert.equal(act.artistId,id);
- assert.equal(program.playerType(act),null);
+ const verified={"when-empires-fall-pdx":["track","3322936566"],"object-unto-earth-pdx":["album","3424092009"],"zero-sanity-pdx":["album","2661447603"],"tito-padrino":["album","3269218648"],"first-class-martians":["track","809911091"]}[id];
+ assert.deepEqual(program.playerType(act),verified||null);
 }
 const vf=make("verdant",{title:"Verdant Force",sourcePerformers:[{name:"Verdant Force",urls:["https://blackwaterrecords.bandcamp.com/"]}]});
 assert(!program.prepare([vf])[0].musicLineup?.length);
@@ -717,11 +723,32 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert.equal(motet.length,2);
   for(const e of motet){
     assert.deepEqual(e.musicLineup.map(a=>a.name),["The Motet","Skerik"]);
-    assert(e.musicLineup.every(a=>!program.playerType(a)));
+    assert.deepEqual(e.musicLineup.map(program.playerType),[["album","1439670220"],["album","1020758618"]]);
   }
   const folk=prepared.find(e=>e.title.startsWith("Jeremy James Meyer /"));
   assert.deepEqual(folk.musicLineup.map(a=>a.name),["Jeremy James Meyer","Matt Mitchell"]);
   const reviewed=coverage([folk], "2026-12-26").events[0];
   assert(reviewed.rosterUnverified);
   assert.equal(reviewed.acts.find(a=>a.name==="Adria Sharkey").status,"searched-unverified");
+}
+
+// The December 27 new room bills are exact occurrence bindings; no namesake
+// fallback and no player for an unresolved lineup.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const batch=snapshot.filter(e=>e.addedIn==="2026-12-27-original-room-coverage");
+ assert.equal(batch.length,11);
+ assert.equal(batch.filter(e=>e.eventFormat==="live").length,8);
+ for(const [prefix,artistId,albumId] of [["als-den-new-years-eve-with-sweet-n-juicy","sweet-n-juicy-pdx","890358258"],["als-den-not-lenny","not-lenny-pdx","3290567323"]]){
+  const event=batch.find(e=>e.id.startsWith(prefix));
+  const act=program.prepare([event])[0].musicLineup.find(a=>a.artistId===artistId);
+  assert.deepEqual(program.playerType(act),["album",albumId]);
+  assert(act.evidenceUrl.includes("/album="+albumId+"/"));
+  assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
+ }
+ const audit=coverage(snapshot,"2026-12-27");
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["beast-parade-pdx"]);
+ assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }

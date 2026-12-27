@@ -860,12 +860,16 @@
       "id": "white-eagle-saloon",
       "name": "White Eagle Saloon",
       "venue": "White Eagle Saloon",
-      "status": "adapter-needed",
+      "status": "pilot-enabled",
       "priority": "editorial-active",
       "url": "https://www.mcmenamins.com/white-eagle-saloon-hotel/white-eagle",
       "baseUrl": "https://www.mcmenamins.com",
-      "reason": "Original venue calendar and individual event pages supplied eight absent dated live bills. Adapt existing McMenamins pattern only after distinct room/date and year checks.",
-      "scoutWatch": true
+      "reason": "Original venue cards corroborated by year-bearing index, exact event ID, Portland room and listed time. One public HTML request; reconcile numeric/slug/query aliases and hold conflicts. Original detail review remains required for music, lineups and showtime.",
+      "scoutWatch": true,
+      "adapter": "mcmenamins-room-html",
+      "address": "836 N Russell St, Portland, OR 97227",
+      "neighborhood": "Eliot",
+      "enabledReason": "December 27 read-only original calendar probe corroborated 45 dated room cards, zero identity or time holds; exact-head GitHub runner verification required before merge. Review-only discovery; no trusted publication."
     },
     {
       "id": "get-down-tixr",
@@ -882,12 +886,16 @@
       "id": "als-den",
       "name": "Al’s Den",
       "venue": "Al’s Den",
-      "status": "adapter-needed",
+      "status": "pilot-enabled",
       "priority": "editorial-active",
       "url": "https://www.mcmenamins.com/crystal-hotel/als-den/music-events/",
       "baseUrl": "https://www.mcmenamins.com",
-      "reason": "Original venue cards supplied two missing live concerts. Differentiate Al’s Den from Crystal Ballroom and adjacent rooms.",
-      "scoutWatch": true
+      "reason": "Original Al’s Den cards use a venue-specific ID 156 and year-bearing search index. Require exact room, date and billing agreement; a mixed comedy/music roster is not proof of a musical performance. One public HTML request; review-only, no fanout.",
+      "scoutWatch": true,
+      "adapter": "mcmenamins-room-html",
+      "address": "303 SW 12th Ave, Portland, OR 97204",
+      "neighborhood": "Downtown",
+      "enabledReason": "December 27 read-only original calendar probe corroborated 100 dated room cards, zero identity or time holds; exact-head GitHub runner verification required before merge. Review-only discovery; no trusted publication."
     },
     {
       "id": "oregon-symphony",
