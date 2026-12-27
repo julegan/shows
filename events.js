@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-26",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2523,
-  "addedOccurrences": 14,
-  "batchId": "2026-12-26-independent-live-coverage",
-  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
+  "totalOccurrences": 2527,
+  "addedOccurrences": 4,
+  "batchId": "auto-discovery-2026-12-26-174",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -420,11 +420,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-26-manual-scene-discovery",
       "addedOccurrences": 13
+    },
+    {
+      "batchId": "2026-12-26-independent-live-coverage",
+      "addedOccurrences": 14
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 959
+  "musicOccurrences": 960
 };
 window.SHOWS_EVENTS = [
   {
@@ -68178,6 +68182,72 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2026-12-26-16ec8ab226c8",
+    "title": "A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Source-confirmed show time",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-26T21:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2026-12-26T20:00:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. When the sun fades and the neon glows, everyone has something to gain, & more to lose! Join Jaden Maria Selena & Euphoria Presents as we take you to Vice City for a night of disorderly performances. Another day in paradise, right? DJs: Mawmie & Lyta Blunt Performances",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/807/594/compressed/IMG_6698.jpg?1796160471",
+      "sourceUrl": "https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-26",
+    "discovery": {
+      "sourceId": "lonely-god",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
     "id": "auto-dantes-2026-12-26-6c81c800ae05",
     "title": "CYPRESS JONES with The Westicana Collective",
     "subtitle": "Source-discovered venue event · details need review",
@@ -74110,6 +74180,66 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-1905-2027-01-02-97b10779c88c",
+    "title": "Greg Goebel Trio — 6:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T18:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50652 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $25 | ALL AGES Greg Goebel - piano Garrett Baxter - bass Michael Raynor - drums From straight ahead jazz, funk and pop, to the avant garde, Greg Goebel is considered one of the Northwest's first call pianists. Praised by critics for \"manifes",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": [
+          "Jazz"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13895/08beb46a-595a-49c6-b58b-77676aae5fdd-1905_beard_2025.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50652",
+    "sourceShowId": "13895",
+    "addedIn": "auto-discovery-2026-12-26",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-the-off-beat-2027-01-02-4b5311710b38",
     "title": "1/2 Icebreaker",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79514,6 +79644,72 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-lonely-god-2027-01-09-91303cdfd1db",
+    "title": "Beginner Two-Step Lesson w/ Robbie & James + William Surly and the Barroom Gospel Band (Presented by Boot Scoot PDX + Honkytonk Basement)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Workshops",
+    "tags": [
+      "Source-listed Workshops",
+      "Source-confirmed show time",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-09T19:30:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. Join us for a one-hour beginner two-step lesson with Robbie of Boot Scoot PDX and James of Honkytonk Basement. Never danced a step? Perfect, this one’s for you. Then stick around and put those new moves to work with live music from William Surly and the Barroom Gospel Band!",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/beginner-two-step-lesson-w-robbie-james-william-surly-and-the-barroom-gospel-band-presented-by-boot-scoot-pdx-honkytonk-basement-january-09-2027-820919",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/beginner-two-step-lesson-w-robbie-james-william-surly-and-the-barroom-gospel-band-presented-by-boot-scoot-pdx-honkytonk-basement-january-09-2027-820919",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/beginner-two-step-lesson-w-robbie-james-william-surly-and-the-barroom-gospel-band-presented-by-boot-scoot-pdx-honkytonk-basement",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/820/919/compressed/jamesrobbie_%281%29.jpg?1797547766",
+      "sourceUrl": "https://app.opendate.io/e/beginner-two-step-lesson-w-robbie-james-william-surly-and-the-barroom-gospel-band-presented-by-boot-scoot-pdx-honkytonk-basement-january-09-2027-820919",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-26",
+    "discovery": {
+      "sourceId": "lonely-god",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -111194,6 +111390,72 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-lonely-god-2027-03-11-262c612c4fab",
+    "title": "The Big Burlesque Lebowski",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Source-confirmed show time",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-11T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-03-11T19:00:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. Abide in style at this tongue-in-cheek burlesque parody of The Big Lebowski, celebrating the 29th anniversary of the film’s release at the The Black Swan Annex, Upstairs at the Swan Dive in Portland, Oregon. Cult-classic characters, bowling-alley swagger, and irreverent humor col",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/the-big-burlesque-lebowski-march-11-2027-821857",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/the-big-burlesque-lebowski-march-11-2027-821857",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/the-big-burlesque-lebowski",
+        "kind": "promoter",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/821/857/compressed/FB_Cover_Lebowski_2027_%281%29.jpg?1798192663",
+      "sourceUrl": "https://app.opendate.io/e/the-big-burlesque-lebowski-march-11-2027-821857",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-26",
+    "discovery": {
+      "sourceId": "lonely-god",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {

@@ -11,6 +11,8 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | checked | 0 |
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 5 |
+| Lonely God | failed | 2 |
+| Extradition | checked | 0 |
 
 ## 30-day window through 2027-01-25
 
@@ -21,6 +23,8 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | 48 | 48 | 0 | 0 | 42 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 26 | 24 | 0 | 2 | 15 |
+| Lonely God | 13 | 11 | 2 | 0 | 12 |
+| Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## 60-day window through 2027-02-24
 
@@ -31,6 +35,8 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | 55 | 55 | 0 | 0 | 47 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 28 | 26 | 0 | 2 | 15 |
+| Lonely God | 18 | 16 | 2 | 0 | 17 |
+| Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## 90-day window through 2027-03-26
 
@@ -41,6 +47,8 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | 56 | 56 | 0 | 0 | 48 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 31 | 29 | 0 | 2 | 17 |
+| Lonely God | 22 | 19 | 3 | 0 | 20 |
+| Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## Original event exceptions (earliest first)
 
@@ -58,6 +66,8 @@ This audit covers observed first-party dated events at selected independent musi
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Arthur Buezo + Stephanie Strange · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/arthur-buezo-stephanie-strange/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Mary Eliza and Chipped Nail Polish · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/mary-eliza-and-chipped-nail-polish/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Midnight Theory · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/midnight-theory/
+- Date unverified · Lonely God · The Grand Style Orchestra · **source-hold**: Original ticket identity, status or clock disagrees with promoter · https://www.lonelygodpdx.com/events/the-grand-style-orchestra
+- Date unverified · Lonely God · Kaleb's Karaoke · **source-hold**: Original ticket identity, status or clock disagrees with promoter · https://www.lonelygodpdx.com/events/kaleb-s-karaoke
 
 ## Verified original match samples
 
@@ -68,7 +78,7 @@ This audit covers observed first-party dated events at selected independent musi
 - 2026-12-26 · Alberta Street Pub · Ms Vee · published · Style not verified
 - 2026-12-26 · Mississippi Pizza / Atlantis Lounge · Isaac Briare Trio · published · Jazz, Blues, Funk & disco
 - 2026-12-26 · Mississippi Pizza / Atlantis Lounge · Interro · published · Punk, Jazz, Funk & disco
-- 2026-12-27 · The Off Beat / Friends of Noise · 12/27 Jack 10, Pomegranate · published · Style not verified
+- 2026-12-26 · Lonely God · Marcia Bassett & St Celfer + Nowhere Flower + The Tenses · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 

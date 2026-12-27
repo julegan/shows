@@ -9,21 +9,21 @@ A hold connected to an approved listing needs detail/status review; a possible c
 
 | Window | Approved events | New candidates | Holds tied to approved events | Possible components of existing bills | Holds needing identity/date review | Approved source rechecks unresolved |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| P0 (2026-12-26 – 2026-12-27) | 37 | 0 | 0 | 0 | 1 | 8 |
-| P1 (2026-12-28 – 2027-01-01) | 80 | 0 | 2 | 0 | 2 | 10 |
-| P2 (2027-01-02 – 2027-01-13) | 141 | 1 | 0 | 0 | 6 | 22 |
-| remaining (2027-01-14 – horizon) | 913 | 0 | 42 | 0 | 44 | 130 |
+| P0 (2026-12-26 – 2026-12-27) | 38 | 1 | 0 | 0 | 1 | 8 |
+| P1 (2026-12-28 – 2027-01-01) | 81 | 0 | 2 | 0 | 2 | 7 |
+| P2 (2027-01-02 – 2027-01-13) | 149 | 2 | 0 | 0 | 7 | 20 |
+| remaining (2027-01-14 – horizon) | 931 | 1 | 42 | 0 | 45 | 85 |
 
-**24 holds lack a usable review date** (inspect separately; don't assume they are far away). 40 holds relate to an earlier date. 4 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
+**29 holds lack a usable review date** (inspect separately; don't assume they are far away). 0 holds relate to an earlier date. 3 enabled sources returned empty, failed, or were not checked; their inventory is unknown.
 
 ### Known listing details (not missing events)
 
 | Window | Date only / time TBA | Doors or listed time, not confirmed showtime | Type unclassified | Music with no style evidence |
 | --- | ---: | ---: | ---: | ---: |
-| P0 | 2 | 28 | 9 | 13 |
+| P0 | 2 | 29 | 9 | 13 |
 | P1 | 5 | 61 | 21 | 18 |
-| P2 | 7 | 112 | 52 | 24 |
-| remaining | 56 | 660 | 582 | 182 |
+| P2 | 8 | 116 | 53 | 25 |
+| remaining | 57 | 669 | 582 | 187 |
 
 These detail categories can overlap. Unknown optional fields such as price, end time or artwork do not themselves indicate a missing event. No coverage percentage is inferred from this run.
 
@@ -31,7 +31,8 @@ These detail categories can overlap. Unknown optional fields such as price, end 
 
 Review original links and resolve urgent records first. These examples are capped; see the full candidate, hold, and published-validation reports for all records.
 
-**New candidates awaiting approval (0)**
+**New candidates awaiting approval (1)**
+- 2026-12-26 · Swan Dive · A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents — https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594
 
 **Source holds to investigate (1)**
 - 2026-12-26 · Club Fashion — Check identity / possible gap; Same venue/date; different existing bill; manual comparison https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review.
@@ -40,7 +41,7 @@ Review original links and resolve urgent records first. These examples are cappe
 - 2026-12-26 · Kenton Club · NO Show — Source returned listings but this occurrence was not matched https://www.kentonclub.com/
 - 2026-12-26 · The Showdown · The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy — Same-labeled clock differs from published occurrence https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/
 - 2026-12-26 · The Goodfoot · Get On Up with Takimba & Friends — No active source observation for this occurrence https://thegoodfoot.com/events/get-on-up-with-takimba-friends-9pm-doors-2/
-- 2026-12-27 · Mission Theater · Mission Theater History & Art Tour — Source returned failed; event status unknown https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour
+- 2026-12-26 · The Spare Room · Post-Xmas Meltdown: Girl Drink Drunks / Muscle Cats / Attention Earth-Dwellers — No active source observation for this occurrence https://girldrinkdrunks.bandcamp.com/track/knuckle-dragger-2
 - 2026-12-27 · No Fun · Henry Ivie-Gardner • TBA • TBA — Source returned listings but this occurrence was not matched https://www.nofunportland.com/events/henry-ivie-gardner-tba-tba
 - 3 more in the full report.
 
@@ -54,7 +55,7 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | High Water Mark | Checked | 62 | 0 | 0 | 0 | 0 | 0 | 62 |
 | Soundcontrol PDX | Checked | 6 | 0 | 0 | 0 | 0 | 3 | 3 |
 | Twilight Cafe and Bar | Checked | 28 | 0 | 0 | 0 | 0 | 0 | 28 |
-| The Coffin Club | Checked | 22 | 1 | 0 | 1 | 1 | 7 | 14 |
+| The Coffin Club | Checked | 22 | 0 | 0 | 0 | 0 | 7 | 15 |
 | Star Theater | Checked | 47 | 0 | 0 | 0 | 0 | 1 | 46 |
 | Dante's | Checked | 37 | 0 | 0 | 0 | 0 | 0 | 37 |
 | Roseland Theater | Checked | 37 | 0 | 0 | 0 | 0 | 2 | 35 |
@@ -62,23 +63,25 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | Hawthorne Theatre | Checked | 39 | 0 | 0 | 0 | 0 | 1 | 38 |
 | Crystal Ballroom | Checked | 50 | 0 | 0 | 0 | 0 | 3 | 47 |
 | Revolution Hall | Checked | 30 | 0 | 0 | 0 | 0 | 3 | 27 |
+| Mississippi Studios / Polaris Hall | Checked | 124 | 0 | 0 | 0 | 0 | 6 | 118 |
+| Doug Fir Lounge | Checked | 38 | 0 | 0 | 0 | 0 | 2 | 36 |
+| Stumptown Music Hall (official AXS) | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Monqui Presents | Checked | 112 | 0 | 0 | 0 | 0 | 45 | 67 |
+| Lonely God | PARTIAL (FAILED) | 29 | 3 | 0 | 1 | 3 | 2 | 24 |
+| Extradition | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Turn! Turn! Turn! | Checked | 17 | 0 | 0 | 0 | 0 | 0 | 17 |
 | Kenton Club | Checked | 12 | 0 | 0 | 0 | 0 | 1 | 11 |
-| Mississippi Studios / Polaris Hall | Checked | 124 | 0 | 0 | 0 | 0 | 6 | 118 |
 | Holocene | Checked | 57 | 0 | 0 | 0 | 0 | 10 | 47 |
-| Starday Tavern | Checked | 1595 | 0 | 0 | 0 | 0 | 40 | 1555 |
-| No Fun | Checked | 33 | 0 | 0 | 0 | 0 | 0 | 33 |
 | The Off Beat / Friends of Noise | Checked | 16 | 0 | 0 | 0 | 0 | 0 | 16 |
 | Aladdin Theater | Checked | 78 | 0 | 0 | 0 | 0 | 5 | 73 |
-| Mission Theater | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Mission Theater | Checked | 56 | 0 | 0 | 0 | 0 | 3 | 53 |
 | Nova PDX | Checked | 11 | 0 | 0 | 0 | 0 | 0 | 11 |
-| Lola's Room | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Lola's Room | Checked | 13 | 0 | 0 | 0 | 0 | 1 | 12 |
 | The Showdown | Checked | 49 | 0 | 0 | 0 | 0 | 1 | 48 |
 | 45 East | Checked | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
-| Doug Fir Lounge | Checked | 38 | 0 | 0 | 0 | 0 | 2 | 36 |
 | The Six (Midnight PDX Bar) | Checked | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | Mammoth Northwest | Checked | 70 | 0 | 0 | 0 | 0 | 6 | 64 |
-| The 1905 | Checked | 8 | 0 | 0 | 0 | 0 | 0 | 8 |
+| The 1905 | Checked | 8 | 1 | 1 | 0 | 1 | 1 | 6 |
 | Jack London Revue | Checked | 50 | 0 | 0 | 0 | 0 | 7 | 43 |
 | Alberta Street Pub | Checked | 57 | 0 | 0 | 0 | 0 | 0 | 57 |
 | Alberta Rose Theatre | Checked | 59 | 0 | 0 | 0 | 0 | 10 | 49 |
@@ -87,15 +90,17 @@ A successful fetch only confirms the configured endpoint responded; it does **no
 | REALM PDX | Checked | 30 | 0 | 0 | 0 | 0 | 0 | 30 |
 | Oregon Convention Center | Checked | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | SOS Booking & Production | Checked | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Stumptown Music Hall (official AXS) | FAILED | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Monqui Presents | Checked | 112 | 0 | 0 | 0 | 0 | 45 | 67 |
+| Starday Tavern | Checked | 7 | 0 | 0 | 0 | 0 | 0 | 7 |
+| No Fun | Checked | 33 | 0 | 0 | 0 | 0 | 0 | 33 |
+
+Historical/outside-window rows separated from actionable review counts: starday-tavern 1588.
 
 ### Classification review
 
-New candidate categories: **Unclassified** 1.
+New candidate categories: **Music** 1 · **Performance** 1 · **Unclassified** 1 · **Workshops** 1.
 **1 unclassified** candidates need evidence-based review; artist names and venue reputation alone are not genre evidence. Do not auto-label all venue events as Music.
 
-- The Coffin Club: ELECTRONOMICON — https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67
+- Swan Dive: A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents — https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594
 
 ### Connections requiring work
 
@@ -113,19 +118,21 @@ New candidate categories: **Unclassified** 1.
 - Word Virus Books: **adapter-needed**.
 - The Goodfoot: **adapter-needed**.
 - Keys Lounge: **adapter-needed**.
+- Music Millennium: **source-blocked**.
+- Laurelthirst Public House: **adapter-needed**.
+- My Vinyl Underground / Jigsaw Records: **adapter-needed**.
 
 ### Failed source checks
 
-- mission-theater: The operation was aborted due to timeout
-- lolas-room: The operation was aborted due to timeout
 - stumptown-music-hall: Original page HTTP 403
+- lonely-god: Lonely God original detail coverage incomplete; inspect held records
 
 
 ## Changes to previously published events (review only)
 
 Compared only **uniquely matched event-specific primary URLs** or the same verified Off Beat provider occurrence (ID, date, room) or original Coffin VenuePilot event suffix or Turn OpenDate event ID or Revolution Hall Etix ID (same room/date) found again in this run. An event absent from a source feed is not proof of cancellation. Different labels for doors and showtime are not treated as changes. **Nothing is edited or deleted automatically.**
 
-**Potential changes: 9** · Ambiguous matching source URLs: 6.
+**Potential changes: 9** · Ambiguous matching source URLs: 21.
 
 | Change | Venue and event | Approved → observed | Official event evidence |
 | --- | --- | --- | --- |
@@ -139,7 +146,7 @@ Compared only **uniquely matched event-specific primary URLs** or the same verif
 | Original Revolution Hall ticket title / link changed | Revolution Hall — The Disco Biscuits NYE | The Disco Biscuits NYE → SOLD OUT: The Disco Biscuits NYE (same Etix event ID, date and room; review details); sold-out label observed, verify current availability | https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall |
 | Original Revolution Hall ticket title / link changed | Show Bar at Revolution Hall — Locked On Blazers (Live Podcast) | Locked On Blazers (Live Podcast) → SOLD OUT: Locked On Blazers (Live Podcast) (same Etix event ID, date and room; review details); sold-out label observed, verify current availability | https://www.etix.com/ticket/p/86641653/sold-outlocked-on-blazers-live-podcast-portland-show-bar-at-revolution-hall |
 
-The 6 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
+The 21 ambiguous URLs were not classified as changes. Investigate duplicated or reused event links before updating any approved listing.
 
 ## Artist evidence ingestion pilot (this run)
 
@@ -204,56 +211,20 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 | Current event | Candidate | Prior artist profile | Prior original listing | Prior genre evidence |
 | --- | --- | --- | --- | --- |
 
-## New candidates: 1
+## New candidates: 4
 
-- coffin-club: 1 proposals
+- lonely-god: 3 proposals
+- the-1905: 1 proposals
 
 | Date | Event | Venue | Listed time | Primary listing |
 | --- | --- | --- | --- | --- |
-| 2027-01-02 | ELECTRONOMICON | The Coffin Club | 22:00 (doors/show unverified) | https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67 |
+| 2026-12-26 | A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents | Swan Dive | 21:00 (doors/show unverified) | https://app.opendate.io/e/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents-december-26-2026-807594 |
+| 2027-01-09 | Beginner Two-Step Lesson w/ Robbie & James + William Surly and the Barroom Gospel Band (Presented by Boot Scoot PDX + Honkytonk Basement) | Swan Dive | 20:00 (doors/show unverified) | https://app.opendate.io/e/beginner-two-step-lesson-w-robbie-james-william-surly-and-the-barroom-gospel-band-presented-by-boot-scoot-pdx-honkytonk-basement-january-09-2027-820919 |
+| 2027-03-11 | The Big Burlesque Lebowski | Swan Dive | 20:00 (doors/show unverified) | https://app.opendate.io/e/the-big-burlesque-lebowski-march-11-2027-821857 |
+| 2027-01-02 | Greg Goebel Trio — 6:30 PM show | The 1905 | 18:30 (doors/show unverified) | https://the1905.turntabletickets.com/shows/13895/2027-01-02 |
 
-## Held for review: 161
+## Held for review: 128
 
-- [starday-tavern] (2023-12-31) 22RE + Martian Church + Labrat + Bottom Blade + Odor Eater — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MXUzY3E1NmZqYWdrMmE0cGdsZWRianZncTAgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2024-02-10) Volume Bomb — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2RoNmFlMWk2MHBqOGI5aWNjcWphYjlrNzBwNmNiYjE2NG9qZWI5bjZwZ2pncDFtY2NzbWFwaGo2byBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-03-23) Long Kife + Vueltas + Andy Place and the Coolheads + Deathcharge — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NjFobWFjYjM3MHFqZWJiMjc1ajY0YjlrNzVnajRiOW82aGk2OGJiNDZrcjMwZGoxNmNvMzJkMWo2ZyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-06-22) DJ DOUBLE A — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2dzM2VjOWg2OHAzNmI5aTY1aTNpYjlrNjlnamFiYjFjOHJqaWI5bDY1aTM4ZHI2NnBpamljajI2NCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-06-22) Foster Neighborhood Summer Soiree — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NjRwamNvaGs3NHIzNmI5ZzZrcmplYjlrNzBxajJiOXA2NWkzYWI5bTZvc204cGhpY2dyamFvOWtjOCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-07-04) Renegade Leathers — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NzRzMzBkMWljNWdqMGJiNjc0cGo4YjlrYzhvamliYjE2MG9qMmI5aGM0bzNnZDM2NmdzajJwYjRjZyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-08-01) Bar Is Closed — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=djE3bmlnYTNoMmg1YjE1bmt1dmxnaWU2dGcgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2024-08-04) DJ DOUBLE A — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NzBzNjJwYjE3MHE2Y2I5aWNkajNpYjlrYzhybWNiYjI2OWgzY2I5bTcxZ2pncDltNjFoajRjcGc2MCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-08-17) All Out/Dead Friends (Jeff Walter 56th Bday Bash) — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=YzRvbTJjcjQ2a282YWI5a2Nnc202YjlrNnRnbTZiYjJjb3BtNGI5azY4cW1hY3I0NmRoMzZkcG5jYyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-10-11) Marks birthday bash — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NjZobGh1aDltNmhyMnFobGpmdnRtN3ZsMW8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2024-10-19) Sarah Parsons — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2dvamNwMzRjZGlqNmJiMjZzczYyYjlrNzBwamdiYjE2aGozZ2JiNmNjcDMwZTlpNzVqNmFvOWo2ayBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-10-27) Antwan's Magic Party — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Nm9zMzZkcjM3MHIzMmI5aTZwajNlYjlrNmdzNmFiYjE2b29tOGI5bDZvbzM4ZTlsNmNyamNjcjQ3NCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2024-11-30) Friendsgiving Fest — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NW9sZHQ0czVkcXZjdjV1OHI2NWJnNGxwZHMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-01-25) Creature Party video shoot! 🤘 — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NnNwajJvaHA2c3IzaWI5bzYwcmphYjlrNzByMzhiYjJjcGkzMmI5cDYwcm02ZTlsNzBybWNvcGw2cyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-01-30) Costas Big Ass Birthday Bash — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MDVtZG1icDlqY2pidmhubmxoZjhra21sazQgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-02-02) Far Out West (FOWbruary Series) — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NmtxbTRlYjJjNWhqNGI5bDZkaTNnYjlrY29vM2FiYjE3MHA2NGJiNjZrcmpnZTloYzhybWNjaG1jbyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-02-09) Far Out West (FOWbruary Series) — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2dzajZwaHA2Z3I2NmJiNTZvcDY0YjlrYzRvajBiYjE2NG9qNmI5bjY5ajNhYzFqNzFnamljcjU2MCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-02-15) Volume Bomb Valentine's Day Bangover! — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=YzlnbTZvaG03MHM2OGI5aTc0cmppYjlrNmxnajRiOXBja3BqYWI5aWM0cW0ycDFqNzBxbWFjaGtjbyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-02-16) Far Out West (FOWbruary Series) — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NnRoNjJvaG42NHA2YWI5bGNrcTNnYjlrY2tyNjRiOW9jb28zZ2I5a2NncTMycDM2YzVqM2VjOWo2ayBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-02-23) Far Out West (FOWbruary Series) — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NjhxNjRlYjVjZGk2MmI5a2NvcGphYjlrNmdxajJiOXA2Y28zNmI5Z2M4cG00YzFtY2tvbTZkMWc2NCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-03-16) Noah powell fundraiser — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NzQ5aGgyZGdsdnRzbjNtMmFrcnJtb28wZG8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-06-14) Costas Pride Party — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=dW9lM2VnbTlrMmp2aDhhamZ1bXZ2ZWd1YTggbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-07-07) Closed for Staff Party — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=bHM3aDRndW43ZXQ3dXNrY2o4dW4xbmpzazRfMjAyNTA3MDhUMDEzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-08-28) Comedy Roast of Justin — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NDZudDhoNmhvOXA0c20zbnZmMXNvOWtwbjIgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-08-30) Elvis + LaPRedature + Witness the End + Lab Rat + Latter Day Skanks — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MnY1MnYzYWx2M2g1NnBoZ2w3ZzFmZW5lOW0gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-08-30) Starday 10 year Anniversary Party! — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NmNzM2VjOW5jb3BqZWI5aTYxaG1jYjlrY2hpMzJiYjI3NWg2Y2JiNjY1ajM0ZGhvNjBzajBjOWhjNCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-08-31) Jenny Sizzler — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=N3U4M2ZlOWxhMG8wNmRoY3RmY2N2dmY4MnAgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-08-31) Starday 10 Year Anniversary Party! 💥 Simon Howlett/Jolby (B2B) Michael Manahan/Rob Noble (B2B) — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NzVobThwMXA2MWhqZWI5a2NnbzMyYjlrY29xbThiYjFjY3EzMmI5bjZwajYycGIxNjhyMzRkMWg2NCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-10-01) Portland Elvis' Birthday Bash! — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NjhvNjZvaG42b3MzNmI5a2Nnc200YjlrNzRxMzJiYjI2Y29tNGI5bGNncmo0ZGo1NmdybTRkYjI2NCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-10-04) Beelzebabes/Renegade Leathers/Ninjas with Syringes — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NzVoNjRwaGs2aGhtNmI5cGNvcDZhYjlrY2xpM2liYjE2b282Y2I5bzZkajY2cGhpY2RpamlkaGo2MCBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2025-10-22) Scary Movie Sip and Scream — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NjZnMTE4cW5vcWkzbXFxbjRxcjI2YWs5cDMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2025-11-06) Decliners 20th Anniversary! — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2tyM2VvaHA3NWlqNGJiNTZncmphYjlrNjhyM2ViYjI2Y3I2MmI5bjZoaTMyZDlrYzlqMzJvcHBjZyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2026-01-01) Closed for staff party — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=OGY1M2hudGl0ajQ5dWRlZTNvYW05OWNkZm8gbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2026-02-22) Alex bday party — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NzBwNjhjOXA3NHEzNmI5bGNjcG0yYjlrYzhwM2FiYjE3MWhqNGI5bWM5ajM0ZGI1NmNyMzRwMzQ2cyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2026-06-20) Punk Rock Pride — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=cmMxa2ljNWVydHJuY2FsbXFjaDRucjhnMjQgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2026-08-01) Beezlebabes/Baby Graves/Velvet Merkin — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=Y2NybThkMW9ja29qZ2JiNmNvcG1jYjlrNm9xMzRiYjI2OHJtOGJiMTZzcW1hY2o0NnBnamFkcjFjZyBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn
-- [starday-tavern] (2026-10-03) DYE DYE FUN RAISER — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=NXRlOXRiYnUwZG1pODJicWZnZHVqM3M2bGggbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2026-10-08) Fuck by fuck off 2026 — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=bmtwYm1uZTI5OW9vYThiZ2ZiaWk3c3VscXMgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2026-12-12) Happy HoliGays! 2 Day Fest — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=MzdyMHF0N3R0dXFjbzJhMGExMzhsdDhqZGcgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
-- [starday-tavern] (2026-12-17) CLOSED FOR REPAIR — Event lacks independently verified Portland source timezone (Reported date or Pacific-offset start; source timezone unconfirmed or conflicting) [No unique approved match established; check identity] https://www.google.com/calendar/event?eid=bHUyc2ltZTZiMDllcWk0b3Q3b3NzbzQ1MDAgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw
 - [coffin-club] (2026-12-26) Club Fashion — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://tickets.venuepilot.com/e/club-fashion-2026-12-26-the-coffin-portland-6e9559 — Source description (unverified room/admission): Official public event page verified; ticket and door admission details need review.
 - [coffin-club] (2026-12-31) New Year's Eve Ball — Coffin Club provider ID or ticket link matches an existing event; review the billing, link and time before changing that listing [Related approved listing: New Year's Eve Ball: Altar De Fey / Deathcharge, 2026-12-31; review details] https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a
 - [jack-london-revue] (2026-12-31) STORYVILLE CONFIDENTIAL "WEST COAST" NYE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
@@ -264,6 +235,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [alberta-rose-theatre] (2027-01-09) Fernando Viciconte – The Lucky House Album Release with special guest Luther Russell — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/fernando-viciconte-the-lucky-house-album-release-with-special-guest-luther-russell/alberta-rose-theatre/portland-oregon/
 - [jack-london-revue] (2027-01-09) BURLY-Q REVUE — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.jacklondonrevue.com/tm-event/burly-q-revue-2/
 - [mississippi-polaris] (2027-01-09) SOLD OUT: Lil' Lilith Fair — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.etix.com/ticket/p/69296420/sold-outlillilith-fair-portland-mississippi-studios
+- [mission-theater] (2027-01-12) OMSI Science Pub: Volcanos, Earthquakes, and Catastrophic Floods: The Geology of the Portland Under Our Feet OMSI Science Pub — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.mcmenamins.com/events/280310-omsi-science-pub-volcanos-earthquakes-and-catastrophic-floods-the-geology-of-the-portland-under-our-feet
 - [showdown] (2027-01-13) Whiskey Wednesday with Intermediate Two-Step Lessons and The Spare Parts and J. Killen — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-j-killen/
 - [atlantis-lounge] (2027-01-15) FREE! The Portland Old Time Music Gathering — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://mississippipizza.com/event/free-the-portland-old-time-music-gathering-2/
 - [soundcontrol-pdx] (2027-01-15) Mustard Plug, The Planet Smashers, The Venomous Pinks — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.treetix.com/event/204952/soundcontrol
@@ -308,6 +280,7 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [monqui-presents] (2027-02-28) Stephen Malkmus — Original Monqui address conflicts with the registered Portland room: 830 E Burnside, Portland, Oregon [Related approved listing: Stephen Malkmus, 2027-02-28; review details] https://monqui.com/event/stephen-malkmus-2/doug-fir-lounge/portland-oregon/
 - [monqui-presents] (2027-03-01) Stephen Malkmus — Original Monqui address conflicts with the registered Portland room: 830 E Burnside, Portland, Oregon [Related approved listing: Stephen Malkmus, 2027-03-01; review details] https://monqui.com/event/stephen-malkmus-3/doug-fir-lounge/portland-oregon/
 - [holocene] (2027-03-06) Sam Gendel + Sam Wilkes — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.holocene.org/events/2027-03-06-sam-gendel-sam-wilkes
+- [mission-theater] (2027-03-08) Biamp Portland Jazz Festival Presented by PDX Jazz Stumptown Sirens Jazz Orchestra — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.mcmenamins.com/events/279176-biamp-portland-jazz-festival-presented-by-pdx-jazz-stumptown-sirens-jazz-orchestra
 - [mississippi-polaris] (2027-03-09) SOLD OUT: Danielle Ponder - Everything Has Changed: The Tour — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://www.etix.com/ticket/p/52316729/sold-outdanielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios
 - [alberta-rose-theatre] (2027-03-10) Biamp Portland Jazz Festival: Particle Kid / Daniel Lanois with Cowboy Jazz — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/biamp-portland-jazz-festival-particle-kid-daniel-lanois-with-cowboy-jazz/alberta-rose-theatre/portland-oregon/
 - [alberta-rose-theatre] (2027-03-11) Biamp Portland Jazz Festival: Gretchen Parlato with M.A.I.N.S. — Same venue/date; different existing bill; manual comparison [No unique approved match established; check identity] https://albertarosetheatre.com/event/biamp-portland-jazz-festival-gretchen-parlato-with-m-a-i-n-s/alberta-rose-theatre/portland-oregon/
@@ -368,19 +341,23 @@ These records connect an extracted name to artist-specific Bandcamp evidence fro
 - [doug-fir] (date unknown) Stephen Malkmus 3-SHOW PACKAGE — Ticket package/add-on, not another performance [No unique approved match established; check identity] https://dougfirlounge.com/event/stephen-malkmus-3-show-package/doug-fir/portland-oregon/
 - [holocene] (date unknown) MOVED TO WONDER BALLROOM: sophia stel: the greatest tour of all time — Source marks changed schedule or cancellation [No unique approved match established; check identity] https://www.holocene.org/events/2027-03-18-moved-to-wonder-ballroom-sophia-stel-the-greatest-tour-of-all-time
 - [kenton-club] (date unknown) New Years Eve Celebration featuring Lab Rat-War Hero-Conspire American Spectrum — Standalone undated holiday bill; verify dated organizer evidence before intake [No unique approved match established; check identity] https://www.kentonclub.com/
+- [lolas-room] (date unknown) 2000s New Year's Eve Y2K Ball 2010s in Lola's Room — Shared Crystal Ballroom and Lola's Room event needs room-specific review [No unique approved match established; check identity] https://www.mcmenamins.com/events/278503-2000s-new-years-eve-y2k-ball
+- [lonely-god] (date unknown) Kaleb's Karaoke — Original ticket identity, status or clock disagrees with promoter [No unique approved match established; check identity] https://www.lonelygodpdx.com/events/kaleb-s-karaoke
+- [lonely-god] (date unknown) The Grand Style Orchestra — Original ticket identity, status or clock disagrees with promoter [No unique approved match established; check identity] https://www.lonelygodpdx.com/events/the-grand-style-orchestra
 - [mammoth-nw] (date unknown) Jack Kays – Jack Kays And His Band — Full-year event date and weekday disagree [No unique approved match established; check identity] https://mammothnw.com/event/jack-kays-jack-kays-and-his-band/wonder-ballroom/portland-oregon/
+- [mission-theater] (date unknown) Forests Forest Pub — Original Mission search billing and card disagree [No unique approved match established; check identity] https://www.mcmenamins.com/events/280397-forests-3-lichen
 - [mississippi-polaris] (date unknown) Charlotte Adigéry & Bolis Pupul - Mainland Madinina — Source venue ID and original ticket room disagree [No unique approved match established; check identity] 
 - [mississippi-polaris] (date unknown) MOVED TO REVOLUTION HALL: Ruby Waters - Suppre$$ions North America Tour — Original listing indicates change or cancellation [No unique approved match established; check identity] 
 - [revolution-hall] (date unknown) Frankie Quiñones - Good Vibes Only Tour — Missing original Etix ticket URL, exact room or title [No unique approved match established; check identity] 
 - [roseland] (date unknown) Power Trip — No explicit year + dated performance time in venue detail [No unique approved match established; check identity] https://roselandpdx.com/event/power-trip-2/roseland-theater/portland-oregon/
 - [roseland] (date unknown) Smith & Myers – Early Entry Package ADD-ON (ENTRY TICKET NOT INCLUDED) — Ticket add-on, not an independent event [No unique approved match established; check identity] https://roselandpdx.com/event/smith-myers-early-entry-package-add-on-entry-ticket-not-included/roseland-theater/portland-oregon/
+- [the-1905] (date unknown) CLOSED FOR THE HOLIDAYS — Original ticket performance lacks a linked event-specific page [No unique approved match established; check identity] https://the1905.turntabletickets.com/shows/13793/2026-12-26
 - [wonder-ballroom] (date unknown) *Rescheduled & Moved to Hawthorne Theatre* SiM – HOOMAN WORLD TOUR — Moved, postponed or canceled show; not at Wonder Ballroom [No unique approved match established; check identity] https://wonderballroom.com/event/rescheduled-moved-to-hawthorne-theatre-sim-hooman-world-tour/wonder-ballroom/portland-oregon/
 
-## Source errors: 3
+## Source errors: 2
 
-- mission-theater: The operation was aborted due to timeout
-- lolas-room: The operation was aborted due to timeout
 - stumptown-music-hall: Original page HTTP 403
+- lonely-god: Lonely God original detail coverage incomplete; inspect held records
 
 ## Required editorial checks
 
