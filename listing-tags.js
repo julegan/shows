@@ -8294,6 +8294,31 @@
   {
     "occurrences": [
       {
+        "id": "wilfs-clay-giberson-solo-piano-2027-01-14",
+        "title": "Clay Giberson — Solo Piano",
+        "venue": "Wilfs Restaurant & Jazz Bar",
+        "url": "https://wilfsrestaurant.com/event/clay-giberon-on-piano/",
+        "date": "2027-01-14"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://wilfsrestaurant.com/event/clay-giberon-on-piano/",
+    "checkedAt": "2026-12-26",
+    "rosterComplete": true,
+    "notes": "Original solo jazz piano show. Artist’s own recordings page and multiple Bandcamp searches did not establish a representative artist recording on Bandcamp; unrelated studio engineering credits do not establish a match.",
+    "acts": [
+      {
+        "name": "Clay Giberson",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-26",
+        "researchUrl": "https://www.claygiberson.com/projects-1",
+        "note": "No representative Bandcamp release or numerical player ID independently verified; not evidence of absence."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
         "id": "laurelthirst-public-house-jeremy-james-meyer-adria-sharkey-matt-mitchell-friends-2026-12-28",
         "title": "Jeremy James Meyer / Adria Sharkey / Matt Mitchell & friends",
         "venue": "Laurelthirst Public House",
