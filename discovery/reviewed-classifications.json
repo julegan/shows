@@ -4,6 +4,45 @@
   "reviewedAt": "2026-11-02",
   "entries": [
     {
+      "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
+      "venue": "Aladdin Theater",
+      "date": "2026-12-31",
+      "url": "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater",
+      "category": "Music",
+      "musicStyles": [
+        "Country",
+        "Rock"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.aladdin-theater.com/",
+      "note": "Official Aladdin and True West calendars confirm the three-act concert; country western headliner and Toody's garage-rock history establish country and rock."
+    },
+    {
+      "title": "Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms",
+      "venue": "High Water Mark Lounge",
+      "date": "2027-01-01",
+      "url": "https://www.treetix.com/event/204981/highwatermark",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.highwatermarklounge.com/",
+      "note": "Official High Water Mark calendar explicitly identifies the four music acts; headliner's Portland label confirms recorded music. Genres not independently established for the full bill."
+    },
+    {
+      "title": "Lenny's 50TH Birthday!",
+      "venue": "High Water Mark Lounge",
+      "date": "2027-01-04",
+      "url": "https://www.treetix.com/event/204972/highwatermark",
+      "category": "Music",
+      "musicStyles": [
+        "Metal",
+        "Goth & darkwave"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.highwatermarklounge.com/",
+      "note": "Original High Water Mark calendar identifies Hands of Thieves and CRYR; original past TreeTix bill and artist releases verify metal/death rock. No genre inferred for Hunting Wives."
+    },
+    {
       "title": "Uncanny Valley Girls",
       "venue": "Mississippi Pizza / Atlantis Lounge",
       "date": "2027-01-02",

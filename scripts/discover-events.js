@@ -267,7 +267,7 @@ function extract(item,src,now){
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
  const dj=sourceMatch?.eventFormat==="dj"||(!sourceMatch?.eventFormat&&["realm-calendar","six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="dj");
  const live=sourceMatch?.eventFormat==="live"||(!sourceMatch?.eventFormat&&["six-original-html","squarespace-json","lonely-god-original","extradition-original"].includes(src.adapter)&&item.sourceFormat==="live");
- const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json","offbeat-official-html","lonely-god-original"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
+ const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json","offbeat-official-html","lonely-god-original","aladdin-official-html"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
  return {event:{
   id,title,subtitle:["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,
   tags:[category==="Unclassified"?"Category needs review":"Source-listed "+category,...classification.musicStyles.map(style=>"Source-mentioned "+style),...artistStyles.filter(style=>!classification.musicStyles.includes(style)).map(style=>"Artist-evidenced "+style),exactShow?"Source-confirmed show time":"Time needs confirmation",dj?"Source-listed DJ set":live?"Source-listed live music":"Format needs confirmation"],
@@ -280,7 +280,7 @@ function extract(item,src,now){
   ...(exactShow&&item.doorsDate?{doorsAt:localTime(item.doorsDate)}:{}),venue:item.venue||src.venue,address:item.address===undefined?src.address:item.address,neighborhood:item.neighborhood||src.neighborhood||"Not confirmed",
   price:src.id==="no-fun"&&item.sourcePrice?item.sourcePrice:"See organizer for current admission",free:null,age:exactShow&&item.sourceAge?tidy(item.sourceAge,100):"Not published",
   ...(exactShow&&item.sourceTicket?{sourceTicketProvider:item.sourceTicket.provider,sourceTicketId:item.sourceTicket.id,sourceTicketUrl:item.sourceTicket.url}:{}),
-  ...(["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?{sourceBilling:tidy(item.sourceBilling,500)}:{}),
+  ...(["stumptown-axs-html","mississippi-polaris-html","squarespace-json","aladdin-official-html","treetix-public-json"].includes(src.adapter)&&item.sourceBilling?{sourceBilling:tidy(item.sourceBilling,500)}:{}),
   description:"Automatically discovered from a primary venue or promoter listing. "+tidy(item.timeEvidence||"The listed time may mean doors instead of performance; confirm with organizer.")+" "+tidy(item.description||item.excerpt||item.body||""),
   source:src.name,url,icon:category==="Music"?"♫":"◇",sourceCheckedAt:asof,verificationMethod:"Automated venue data; editorial date, time, event type and cancellation verification required",
   ...(item.venueLocationEvidence?{venueLocationEvidence:item.venueLocationEvidence}:{}),
@@ -292,7 +292,7 @@ function extract(item,src,now){
    ...(src.adapter==="turntable-1905-ssr"?{sourcePerformanceId:item.sourcePerformanceId,sourceShowId:item.sourceShowId}:{}),
    ...(src.adapter==="alberta-rose-original-html"&&item.sourceTicketId?{sourceTicketId:item.sourceTicketId}:{}) ,
   addedIn:"auto-discovery-"+asof,discovery:{sourceId:src.id,method:"primary-source-collection",
-    ...(["jack-london-original-html","alberta-rose-original-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html","six-original-html","squarespace-json","lonely-god-original"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
+    ...(["jack-london-original-html","alberta-rose-original-html","aladdin-official-html","mississippi-polaris-html","offbeat-official-html","turnturnturn-opendate","showdown-original-html","stumptown-axs-html","monqui-promoter-html","six-original-html","squarespace-json","lonely-god-original"].includes(src.adapter)&&item.verifiedOriginalShowTime===true?
        {verifiedOriginalShowTime:true}:{})}
  },...(item.sourceDates?{sourceDates:item.sourceDates}:{}),
  ...(src.id==="coffin-club"&&item.description?{sourceContext:tidy(item.description,400)}:{})};
@@ -381,6 +381,10 @@ function reconcile(existing,records){
   const is1905Session=b.discovery?.sourceId==="the-1905"&&a.venue==="The 1905"&&b.venue==="The 1905"&&
    /^\d+$/.test(String(a.sourcePerformanceId||""))&&/^\d+$/.test(String(b.sourcePerformanceId||""))&&
    String(a.sourcePerformanceId)!==String(b.sourcePerformanceId);
+  const confirmedAladdin=[a,b].every(e=>e.discovery?.sourceId==="aladdin-theater"&&e.venue==="Aladdin Theater"&&e.startTimeKind==="show"&&e.discovery?.verifiedOriginalShowTime===true&&!!aladdin.ticketUrl(e.url)&&e.sources?.some(s=>s.kind==="organizer"&&s.url===e.url));
+  // Separate original Etix IDs and independently verified performance clocks
+  // remain distinct even after the Aladdin adapter marks them as showtimes.
+  if(confirmedAladdin&&sameDay(a,b)&&a.url!==b.url&&a.startsAt!==b.startsAt)return true;
   const confirmedMississippi=[a,b].every(e=>e.discovery?.sourceId==="mississippi-polaris"&&e.startTimeKind==="show"&&e.discovery?.verifiedOriginalShowTime===true);
   if(a.venue!==b.venue||(!confirmedMississippi&&(a.startTimeKind!=="listed"||b.startTimeKind!=="listed"))||a.startsAt===b.startsAt||(a.url===b.url&&!is1905Session))return false;
   if(a.venue==="Holocene"&&b.discovery?.sourceId==="holocene"){

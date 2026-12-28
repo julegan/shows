@@ -149,6 +149,24 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "trans-panic-pdx": {
+    "name": "Trans Panic",
+    "release": "Songs for Tranarchists",
+    "albumId": "766546568",
+    "checkedAt": "2026-12-27",
+    "url": "https://transpanicpunk.bandcamp.com/album/songs-for-tranarchists",
+    "evidenceUrl": "https://www.pdxafterdark.com/bands/trans-panic",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=766546568/size=small/bgcol=000000/linkcol=E8792B/transparent=true/"
+  },
+  "hands-of-thieves-pdx": {
+    "name": "Hands of Thieves",
+    "release": "Wrath Weaver",
+    "trackId": "415345917",
+    "checkedAt": "2026-12-27",
+    "url": "https://handsofthieves.bandcamp.com/track/wrath-weaver",
+    "evidenceUrl": "https://www.pdxafterdark.com/bands/hands-of-thieves",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=415345917/size=small/bgcol=000000/linkcol=E8792B/transparent=true/"
+  },
   "clozee-fr": {
     "name": "CloZee",
     "release": "Harmony EP",

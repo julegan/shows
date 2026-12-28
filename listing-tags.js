@@ -2,6 +2,51 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-aladdin-theater-2026-12-31-dc59c8cb47c5": {
+    "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
+    "venue": "Aladdin Theater",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater",
+    "styles": [
+      "Country",
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.aladdin-theater.com/",
+    "basis": "Official Aladdin and True West calendars confirm the three-act concert; country western headliner and Toody's garage-rock history establish country and rock.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-high-water-2027-01-01-2ef2a0b0de42": {
+    "title": "Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms",
+    "venue": "High Water Mark Lounge",
+    "date": "2027-01-01",
+    "eventUrl": "https://www.treetix.com/event/204981/highwatermark",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.highwatermarklounge.com/",
+    "basis": "Official High Water Mark calendar explicitly identifies the four music acts; headliner's Portland label confirms recorded music. Genres not independently established for the full bill.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-high-water-2027-01-04-153f0732e652": {
+    "title": "Lenny's 50TH Birthday!",
+    "venue": "High Water Mark Lounge",
+    "date": "2027-01-04",
+    "eventUrl": "https://www.treetix.com/event/204972/highwatermark",
+    "styles": [
+      "Metal",
+      "Goth & darkwave"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.highwatermarklounge.com/",
+    "basis": "Original High Water Mark calendar identifies Hands of Thieves and CRYR; original past TreeTix bill and artist releases verify metal/death rock. No genre inferred for Hunting Wives.",
+    "checkedAt": "2026-12-27"
+  },
   "high-limit-room-57jml15w9v-2027-01-07": {
     "title": "Sailor Set Sail • Floral Patterns • Dear Eleanor • Stresser • Dopamean",
     "venue": "High Limit Room",
@@ -3746,6 +3791,77 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "xbulletnymphx-pdx": {
+    "name": "xBulletNymphx",
+    "url": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep",
+    "identityUrls": [
+      "https://254scienceandresearch.bandcamp.com/album/-",
+      "https://254scienceandresearch.bandcamp.com/track/xbulletnymphx-ride-it-tribute-2-dj-deeon"
+    ],
+    "basis": "Original reviewed Friends of Noise fundraiser names Portland jungle/footwork DJ; Portland label identifies performer on Nympho Sweat EP.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep"
+  },
+  "plms-pdx": {
+    "name": "PLMS",
+    "url": "https://plmsbeats.bandcamp.com/album/the-timeless-project-set-from-abh-oct-19",
+    "identityUrls": [
+      "https://plmsbeats.bandcamp.com/",
+      "https://linktr.ee/plmsmusic"
+    ],
+    "basis": "Original reviewed Friends of Noise fundraiser names PLMS; artist catalog identifies Portland producer and DJ. Bologna namesake excluded.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://plmsbeats.bandcamp.com/album/the-timeless-project-set-from-abh-oct-19"
+  },
+  "toody-cole-her-band-pdx": {
+    "name": "Toody Cole and Her Band",
+    "url": "https://jennydontandthespurs.bandcamp.com/album/dagger-moon-running-out-of-time",
+    "identityUrls": [
+      "https://jennydontandthespurs.bandcamp.com/album/toody-cole-live-at-kboo"
+    ],
+    "basis": "Official Aladdin and True West name Toody's current band; Dagger Moon / Running Out Of Time is credited to Toody Cole & Her Band. Shared catalog root is not an identity link.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.aladdin-theater.com/"
+  },
+  "johnny-franco-brother-dom-pdx": {
+    "name": "Johnny Franco and his real Brother Dom",
+    "url": "https://johnnyfranco.bandcamp.com/album/bens-garage-live",
+    "identityUrls": [
+      "https://johnnyfranco.bandcamp.com/"
+    ],
+    "basis": "Original Aladdin / True West listing names the duo; artist's Bandcamp bio identifies the Portland-based brothers and the live release is jointly credited.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.aladdin-theater.com/"
+  },
+  "noahtheghost-pdx": {
+    "name": "NOAHTHEGHOST",
+    "url": "https://vagueplacerecords.bandcamp.com/album/stay-alive",
+    "identityUrls": [],
+    "basis": "Official High Water Mark calendar confirms January 1 bill; Portland label lists exact NOAHTHEGHOST album and earlier dated No Fun listing corroborates.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.highwatermarklounge.com/"
+  },
+  "hands-of-thieves-pdx": {
+    "name": "Hands of Thieves",
+    "url": "https://handsofthieves.bandcamp.com/track/wrath-weaver",
+    "identityUrls": [
+      "https://handsofthieves.bandcamp.com/",
+      "https://hellthrasherproductions.bandcamp.com/album/feasting-on-dark-intentions"
+    ],
+    "basis": "Original High Water Mark dates Hands of Theives (source spelling), Cryr and Hunting Wives; same venue's earlier concert and artist/label catalog identify Portland metal band. Published player traces to band's own Wrath Weaver release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.highwatermarklounge.com/"
+  },
+  "cryr-pdx": {
+    "name": "CRYR",
+    "url": "https://cryr.bandcamp.com/album/empty-spaces",
+    "identityUrls": [
+      "https://cryr.bandcamp.com/"
+    ],
+    "basis": "Official High Water Mark calendar lists Cryr on January 4; earlier original TreeTix bill links Portland death rock/black metal band's catalog.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.treetix.com/204588"
+  },
   "clozee-fr": {
     "name": "CloZee",
     "url": "https://clozee.bandcamp.com/album/harmony-ep",
@@ -7731,9 +7847,7 @@
     "artists": [
       "jenny-dont-spurs"
     ],
-    "remaining": [
-      "Supporting lineup not independently confirmed"
-    ]
+    "remaining": []
   },
   "auto-mission-theater-2026-12-31-2d4f0ff350af": {
     "title": "New Year's Eve with Garcia Birthday Band",
@@ -9159,6 +9273,162 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-29-14a5e906769f",
+        "title": "12/29 Melt The Sound, Melt The System",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Previously reviewed original Friends of Noise listing confirms xBulletNymphx and PLMS; initial lineup, additional artists and headliner not confirmed. Existing time hold remains.",
+    "acts": [
+      {
+        "name": "xBulletNymphx",
+        "artistId": "xbulletnymphx-pdx",
+        "status": "link-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep"
+      },
+      {
+        "name": "PLMS",
+        "artistId": "plms-pdx",
+        "status": "link-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://plmsbeats.bandcamp.com/album/the-timeless-project-set-from-abh-oct-19"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-aladdin-theater-2026-12-31-dc59c8cb47c5",
+        "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
+        "venue": "Aladdin Theater",
+        "url": "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.aladdin-theater.com/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original Aladdin and True West calendars confirm all three acts, 7 pm doors and 8 pm show; Toody release is by the actual billed band, not a Dead Moon substitute.",
+    "acts": [
+      {
+        "name": "Jenny Don't and the Spurs",
+        "artistId": "jenny-dont-spurs",
+        "status": "player-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://jennydontandthespurs.bandcamp.com/album/live-at-the-jenny"
+      },
+      {
+        "name": "Toody Cole and Her Band",
+        "artistId": "toody-cole-her-band-pdx",
+        "status": "link-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://jennydontandthespurs.bandcamp.com/album/dagger-moon-running-out-of-time"
+      },
+      {
+        "name": "Johnny Franco and his real Brother Dom",
+        "artistId": "johnny-franco-brother-dom-pdx",
+        "status": "link-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://johnnyfranco.bandcamp.com/album/bens-garage-live"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-high-water-2027-01-01-2ef2a0b0de42",
+        "title": "Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms",
+        "venue": "High Water Mark Lounge",
+        "url": "https://www.treetix.com/event/204981/highwatermark",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.highwatermarklounge.com/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Official High Water Mark calendar names four acts on Jan 1, independently corroborating the saved TreeTix title. Retain original listed clock pending doors/show confirmation.",
+    "acts": [
+      {
+        "name": "NOAHTHEGHOST",
+        "artistId": "noahtheghost-pdx",
+        "status": "link-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://vagueplacerecords.bandcamp.com/album/stay-alive"
+      },
+      {
+        "name": "Jory Hill",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://www.highwatermarklounge.com/",
+        "note": "Guest credit on another artist's recording does not establish a release by this billed artist."
+      },
+      {
+        "name": "Rat Caviar",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://www.highwatermarklounge.com/",
+        "note": "Earlier Portland bills establish performer; no independently identified Bandcamp release."
+      },
+      {
+        "name": "Snails on Shrooms",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://www.highwatermarklounge.com/",
+        "note": "Earlier Portland bills establish performer; no independently identified Bandcamp release."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-high-water-2027-01-04-153f0732e652",
+        "title": "Lenny's 50TH Birthday!",
+        "venue": "High Water Mark Lounge",
+        "url": "https://www.treetix.com/event/204972/highwatermark",
+        "date": "2027-01-04"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.highwatermarklounge.com/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Official High Water Mark calendar names all three artists on Jan 4 (Hands of Theives source misspelling). Birthday-party heading is not an artist name; no change to source clock.",
+    "acts": [
+      {
+        "name": "Hands of Thieves",
+        "artistId": "hands-of-thieves-pdx",
+        "status": "player-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://handsofthieves.bandcamp.com/track/wrath-weaver"
+      },
+      {
+        "name": "CRYR",
+        "artistId": "cryr-pdx",
+        "status": "link-verified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://cryr.bandcamp.com/album/empty-spaces"
+      },
+      {
+        "name": "Hunting Wives",
+        "status": "searched-unverified",
+        "checkedAt": "2026-12-27",
+        "researchUrl": "https://www.highwatermarklounge.com/",
+        "note": "Portland show history corroborates name, not an independently verified Bandcamp release."
+      }
+    ]
+  },
 {
   "occurrences": [
     {
@@ -9263,7 +9533,7 @@
     {
       "name": "Trans Panic",
       "artistId": "trans-panic-pdx",
-      "status": "link-verified",
+      "status": "player-verified",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://transpanicpunk.bandcamp.com/album/songs-for-tranarchists"
     }
