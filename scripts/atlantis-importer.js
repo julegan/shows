@@ -87,13 +87,19 @@ function detail(html,url){
   clockContext:after.replace(/[\r\n\t|]/g," ").trim().slice(0,140)};
  const startDate=wallToPacific(year,month,day,t);
  if(!startDate)return fail("Invalid Pacific venue start clock");
- const description=body.slice(m.index+m[0].length+(clock?.[0].length||0))
-  .replace(/^\s*(?:\$[\d.,]+(?:\s+to\s+\$[\d.,]+)?|Free!)\s*/i,"")
-  .split(/\bBuy Tickets\b/i)[0].trim().slice(0,550);
+ const detailText=body.slice(m.index+m[0].length+(clock?.[0].length||0))
+  .replace(/^\s*(?:\$[\d.,]+(?:\s+to\s+\$[\d.,]+)?|Free!)\s*/i,"");
+ const ticketBoundary=detailText.search(/\bBuy Tickets\b/i);
+ const description=(ticketBoundary>=0?detailText.slice(0,ticketBoundary):detailText).trim().slice(0,550);
+ // Multi-act event descriptions often put support biographies after the first
+ // 550 characters. Use a bounded event-only section for classification when
+ // there is an explicit ticket boundary; without it, retain the old limit
+ // so unrelated layout/footer material cannot add genres.
+ const evidence=ticketBoundary>=0&&ticketBoundary<=4000?detailText.slice(0,ticketBoundary).trim():description;
  // Genre evidence comes exclusively from the detail page for THIS event.
  // Artist-name familiarity or venue associations alone do not supply a style.
- const styleHints=(description.match(/\b(?:hip[\s-]?hop|r\s*&\s*b|rnb|neo[\s-]?soul|rap(?:pers?|ping)?|funk|disco|jazz|blues|reggae|ska|metal|punk|electronic\s+music|folk\s+music)\b/gi)||[]).slice(0,8);
- const musicEvidence=/\b(?:hip[\s-]?hop|r\s*&\s*b|rnb|rap(?:pers?|ping)?|live music|live band|live performance|concert|singer|musician|music scene|musical act|original music|record release|album release|songwriters?|performer|performing|fiddle tunes)\b/i.test(description+" "+title);
+ const styleHints=(evidence.match(/\b(?:hip[\s-]?hop|r\s*&\s*b|rnb|neo[\s-]?soul|rap(?:pers?|ping)?|funk|disco|jazz|blues|reggae|ska|metal|punk|electronic\s+music|folk\s+music)\b/gi)||[]).slice(0,8);
+ const musicEvidence=/\b(?:hip[\s-]?hop|r\s*&\s*b|rnb|rap(?:pers?|ping)?|live music|live band|live performance|concert|singer|musician|music scene|musical act|original music|record release|album release|songwriters?|performer|performing|fiddle tunes)\b/i.test(evidence+" "+title);
  return {title,fullUrl:sourceUrl,venue:"Mississippi Pizza / Atlantis Lounge",startDate,
   sourceVerifiedMusic:musicEvidence,verifiedOriginalShowTime:false,
   tags:styleHints,
