@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 28 — owner-selected NYE featured bills (proposed)
+
+Owner selected the already-reviewed December 31 Bloody New Year’s Eve (High Limit Room, 7 PM) and Tropical Latin Goth Club NYE Pari (The Showdown, 9 PM). Preserve exact ID, title, room, ticket/event URL and show clock. The High Limit original Afton ticket and official venue calendar must both be fresh; the Showdown original dated dance-program review supports the owner-approved goth/Latin/electronic crossover without changing the unknown performance set format. No general source trust, classification, calendar data, or eligibility changes. Local real-selector replay of December 28–January 3 retains five picks: Coffin Club NYE, Bloody New Year’s Eve, Tropical Latin Goth Club, High On Fire and Church of Hive; the Twilight pop-punk dance party and Dante’s Chronic Illness bill remain in the calendar. Weekly selection tests and new exact-source/status/freshness/artwork/expiry assertions passed locally using the current dated snapshot. Full CI and hosted preview pending.
+
 ## December 27 — original support rosters and High Water Mark classification (proposed)
 
 #416 merged at `57d2a095`; [production run 52250013367](https://github.com/julegan/shows/actions/runs/52250013367) verified the published bytes and receipt. [Refresh run 52250013371](https://github.com/julegan/shows/actions/runs/52250013371) completed with zero canonical new records; 158 source holds are not necessarily missing shows. Stumptown HTTP 403 and Lonely God incomplete original details remain explicit source exceptions, not empty calendars. Afton original organizer/ticket evidence remains incomplete; existing [owner/vendor dependency #75](https://github.com/julegan/shows/issues/75) is unchanged. No automatic publication or provider access changes.

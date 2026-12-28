@@ -49,8 +49,24 @@
   const coffinNYEUrl = "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a";
   const coffinNYEIdentity = e => e.id===coffinNYE && e.title==="New Year's Eve Ball: Altar De Fey / Deathcharge" &&
     e.venue==="The Coffin Club" && e.url===coffinNYEUrl && String(e.startsAt||"").slice(0,10)==="2026-12-31";
+  // Exact owner-picked December 31 bills; both retain the normal status,
+  // freshness, artwork and expiry checks. Afton is the venue's original
+  // ticket listing, not a general source-trust exception.
+  const bloodyNYE = "high-limit-room-bloody-new-year-s-eve-2026-12-31";
+  const bloodyNYEUrl = "https://aftontickets.com/event/buyticket/el95045mj2";
+  const bloodyNYEIdentity = e => e.id===bloodyNYE && e.title==="Bloody New Year’s Eve" &&
+    e.venue==="High Limit Room" && e.url===bloodyNYEUrl && e.startsAt==="2026-12-31T19:00:00-08:00";
+  const bloodyNYEOriginal = (e,cutoff,today) => bloodyNYEIdentity(e) &&
+    (e.sources||[]).some(s=>s.kind==="official-ticketing"&&s.url===bloodyNYEUrl&&s.checkedAt>=cutoff&&s.checkedAt<=today) &&
+    (e.sources||[]).some(s=>s.kind==="organizer"&&s.url==="https://highlimitroompdx.com/shows/"&&s.checkedAt>=cutoff&&s.checkedAt<=today);
+  const showdownNYE = "auto-showdown-2026-12-31-bc329fec9475";
+  const showdownNYEUrl = "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/";
+  const showdownNYEIdentity = e => e.id===showdownNYE && e.title==="Tropical Latin Goth Club NYE Pari" &&
+    e.venue==="The Showdown" && e.url===showdownNYEUrl && e.startsAt==="2026-12-31T21:00:00-08:00";
   const featuredOverrides = [
     coffinNYE,
+    bloodyNYE,
+    showdownNYE,
     "auto-black-water-2026-12-18-b020152f227a",
     "auto-twilight-2026-12-17-0e8fa286da6f",
     yob,
@@ -87,9 +103,17 @@
     return !!(r?.title===e.title && r.venue===e.venue && r.date===String(e.startsAt||"").slice(0,10) &&
       r.eventUrl===e.url && r.url===e.url && r.basis &&
       types.some(t=>t==="DJ sets"||t==="Dance parties") && !types.includes("Karaoke") &&
-      styles.some(t=>core.test(t)) && styles.every(t=>core.test(t)||adjacent.test(t)));
+      styles.some(t=>core.test(t)) && (styles.every(t=>core.test(t)||adjacent.test(t)) ||
+        // Owner-approved exact original goth dance bill with documented
+        // Latin/electronic crossover. Keep its specific set format unknown.
+        (showdownNYEIdentity(e)&&types.includes("Dance parties")&&
+         styles.includes("Goth & darkwave")&&styles.includes("Electronic & dance")&&styles.includes("Global & traditional")&&
+         styles.every(t=>["Goth & darkwave","Electronic & dance","Global & traditional"].includes(t)))));
   }
-  const explicitEventOverride=e=>featuredRank.has(e.id) && (e.id!==coffinNYE || coffinNYEIdentity(e));
+  const explicitEventOverride=e=>featuredRank.has(e.id) &&
+    (e.id!==coffinNYE || coffinNYEIdentity(e)) &&
+    (e.id!==bloodyNYE || bloodyNYEIdentity(e)) &&
+    (e.id!==showdownNYE || showdownNYEIdentity(e));
   const priorityArtists=e=>listingTags.priorityArtistMatches(e);
   const featureOverride=e=>explicitEventOverride(e)||priorityArtists(e).length>0;
   const billKey=e=>String(e.title||"").toLowerCase().replace(/\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:am|pm)\s*show\s*$/i,"").trim();
@@ -106,7 +130,7 @@
        /(cancel|postpon|reschedul|unconfirmed|withdrawn)/i.test(String(e.status||e.eventStatus||""))||
        /\b(cancelled|canceled|postponed)\b/i.test(e.title||""))failed.push("status-review");
     if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today))failed.push("source-recheck");
-    if(!(/^https:\/\//i.test(e.url||"")&&(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)))failed.push("original-source");
+    if(!(/^https:\/\//i.test(e.url||"")&&((e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)||bloodyNYEOriginal(e,cutoff,today))))failed.push("original-source");
     const styles=e.musicStyles||[],types=e.eventTypes||[];
     if(!styles.length)failed.push("genre-review");
     else if(tier(e)===2&&!featureOverride(e))failed.push("editorial-review");
