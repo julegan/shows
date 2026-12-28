@@ -759,7 +759,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","plms-pdx","renato-caranto-pdx","xbulletnymphx-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dj-og-one-pdx","girlgoyle-pdx","johnny-franco-brother-dom-pdx","toody-cole-her-band-pdx","yak-attack-pdx","noahtheghost-pdx","beast-parade-pdx","blue-pine-pdx","my-life-in-black-and-white-pdx","talks-to-plants-pdx","dry-county-crooks-pdx","the-eye-see-yous-pdx","uncanny-valley-girls-pdx""]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","plms-pdx","renato-caranto-pdx","xbulletnymphx-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dj-og-one-pdx","girlgoyle-pdx","johnny-franco-brother-dom-pdx","toody-cole-her-band-pdx","yak-attack-pdx","noahtheghost-pdx","beast-parade-pdx","blue-pine-pdx","my-life-in-black-and-white-pdx","talks-to-plants-pdx","dry-county-crooks-pdx","the-eye-see-yous-pdx","uncanny-valley-girls-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
