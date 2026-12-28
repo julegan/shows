@@ -58,3 +58,32 @@ assert.equal(reconcile([proposed.event],[proposed]).skipped.length,1);
  await assert.rejects(()=>importer.fetchEvents({...src,url:"https://evil.test"},mock),/Unexpected/);
  console.log("PASS — JLR original URL, verified year/venue/showtime-vs-doors, genre, dedup and artwork review");
 })().catch(e=>{console.error(e);process.exitCode=1});
+// Separately announced early/late Storyville ticket pages: no lost second
+// show, and no general relaxation of overlap holds or trusted publishing.
+{
+ const {holdReason,validatePolicy}=require("../scripts/trusted-publication");
+ const session=(side,clock)=>({id:"auto-jack-london-revue-2026-12-31-"+(side==="east"?"111111111111":"222222222222"),
+  title:'STORYVILLE CONFIDENTIAL "'+side.toUpperCase()+' COAST" NYE',
+  venue:"Jack London Revue",address:src.address,source:src.name,
+  url:"https://www.jacklondonrevue.com/tm-event/storyville-confidential-"+side+"-coast-nye/",
+  startsAt:"2026-12-31T"+clock+":00-08:00",startTimeKind:side==="east"?"show":"listed",
+  eventFormat:"unverified",category:"Unclassified",musicStyles:[],tags:[],free:null,age:"Not published",endsAt:null,
+  description:"Original venue event: This is Storyville Confidential's "+side+" Coast NYE show (aka the "+(side==="east"?"Early":"Late")+" Show).",
+  discovery:{sourceId:"jack-london-revue",method:"primary-source-collection",verifiedOriginalShowTime:true},
+  sources:[{kind:"organizer",url:"https://www.jacklondonrevue.com/tm-event/storyville-confidential-"+side+"-coast-nye/"}]});
+ const east=session("east","19:30"),west=session("west","22:30");
+ const proposed=reconcile([east],[{event:west}]);
+ assert.equal(proposed.accepted.length,1);
+ assert(proposed.accepted[0].tags.some(x=>x.includes("Separate same-day source listing")));
+ assert.equal(reconcile([west],[{event:east}]).accepted.length,1);
+ assert.equal(reconcile([east,west],[{event:{...west}}]).skipped.length,1);
+ for (const changed of [{description:"No distinct session evidence"},{startsAt:"2026-12-31T20:00:00-08:00"},
+   {discovery:{...west.discovery,verifiedOriginalShowTime:false}},{sources:[]},{statusReview:"Unconfirmed"},{title:"Other NYE event"}]){
+   const candidate={...west,...changed};
+   assert.equal(reconcile([east],[{event:candidate}]).held.length,1,JSON.stringify(changed));
+ }
+ const p=require("../discovery/trusted-sources.json");
+ // The unchanged trusted lane refuses the same-day review tag.
+ const allowed=validatePolicy(p,require("../discovery/sources.json"));
+ assert.match(holdReason(proposed.accepted[0],[east],proposed.accepted,new Date("2026-12-27T10:00:00-08:00"),p,allowed),/conflict|status review|Multiple existing/);
+}
