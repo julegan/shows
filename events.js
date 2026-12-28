@@ -79850,7 +79850,9 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Live music"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Emo"
+    ],
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2027-01-07T19:00:00-08:00",
@@ -79892,7 +79894,9 @@ window.SHOWS_EVENTS = [
       "usageApproved": null
     },
     "addedIn": "2026-12-27-high-limit-original-ticket-recovery",
-    "doorsAt": "2027-01-07T18:30:00-08:00"
+    "doorsAt": "2027-01-07T18:30:00-08:00",
+    "classificationEvidence": "Original ticket bill names Floral Patterns, Stresser and Dopamean; artist-owned Portland and Eugene emo/screamo catalogs corroborate genre.",
+    "classificationSourceUrl": "https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change"
   },
   {
     "id": "auto-holocene-2027-01-07-0b2e90e25736",

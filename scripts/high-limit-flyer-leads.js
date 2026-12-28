@@ -46,12 +46,52 @@ async function collect(request=fetch) {
   for(;;){const {value,done}=await reader.read();if(done)break;bytes+=value.byteLength;if(bytes>MAX_BYTES){await reader.cancel();throw Error("Public index exceeds response bound");}chunks.push(Buffer.from(value));}
   return parse(Buffer.concat(chunks).toString("utf8"));
 }
+// Compare only the exact original Afton ticket and Portland-local date.
+// A secondary date disagreement, different room, multiple exact matches or
+// known status hold stays visible. A secondary index cannot confirm status,
+// complete inventory, or authorize event/artwork changes.
+function reconcile(result,events) {
+ if (!Array.isArray(events)) throw Error("Canonical event snapshot unavailable; no reconciliation asserted");
+ const rows=result.rows.map(lead=>{
+  const ticketMatches=events.filter(e=>e.url===lead.ticket||(e.sources||[]).some(s=>s.kind==="official-ticketing"&&s.url===lead.ticket));
+  const roomMatches=ticketMatches.filter(e=>e.venue==="High Limit Room");
+  const dateMatches=roomMatches.filter(e=>String(e.startsAt||"").slice(0,10)===lead.date);
+  const event=dateMatches.length===1?dateMatches[0]:null;
+  let review;
+  if(ticketMatches.length!==roomMatches.length)review="room-conflict";
+  else if(dateMatches.length>1)review="ambiguous-exact-match";
+  else if(!event)review=roomMatches.length?"date-conflict":"unmatched-ticket";
+  else if(event.statusReview||/cancel|postpon|reschedul|withdrawn|unconfirmed/i.test([event.status,event.eventStatus].join(" ")))review="status-hold";
+  else if(!event.artwork?.url)review="artwork-missing";
+  else if(event.artwork?.url!==lead.flyer)review="artwork-different";
+  else review="known-ticket-and-artwork";
+  return {...lead,review,eventId:event?.id||null,otherDates:[...new Set(roomMatches.map(e=>String(e.startsAt||"").slice(0,10)).filter(x=>x!==lead.date))].sort(),publishable:false};
+ });
+ const counts={};
+ for(const row of rows)counts[row.review]=(counts[row.review]||0)+1;
+ return {...result,rows,counts,complete:false};
+}
 function report(result,error) {
  const lines=["# High Limit Room — original provider reference recovery","","Secondary public index, first visible page only. Dates are unverified secondary leads. Open the original flyer/ticket and confirm event, venue, date, bill and status before proposing anything. No image retrieval, auto-publishing or inference of cancellation.",""];
- if(error)return [...lines,"Source hold: public index unavailable or unrecognized. Inventory unknown.",""].join("\n");
- lines.push(result.examined+" visible cards; "+result.rows.length+" exact original ticket/flyer pairs; full inventory unknown.","","| Lead date | Original ticket | Original artwork |","|---|---|---|");
- for(const x of result.rows)lines.push("| "+x.date+" | [Ticket]("+x.ticket+") | [Artwork]("+x.flyer+") |");
+ if(error)return [...lines,"Source hold: public index or canonical comparison unavailable. Inventory unknown.",""].join("\n");
+ lines.push(result.examined+" visible cards; "+result.rows.length+" exact original ticket/flyer pairs; full inventory unknown.","");
+ if(result.counts){
+  lines.push("Canonical comparison (exact ticket and local date; not confirmation of current status): "+Object.entries(result.counts).map(([k,n])=>n+" "+k).join("; ")+".","","| Lead date | Original ticket | Original artwork | Review | Canonical occurrence |","|---|---|---|---|---|");
+  for(const x of [...result.rows].sort((a,b)=>a.date.localeCompare(b.date)||a.ticket.localeCompare(b.ticket))){
+   lines.push("| "+x.date+" | [Ticket]("+x.ticket+") | [Artwork]("+x.flyer+") | "+x.review+" | "+(x.eventId||"—")+(x.otherDates.length?"; same ticket on "+x.otherDates.join(", "):"")+" |");
+  }
+ }else{
+  lines.push("| Lead date | Original ticket | Original artwork |","|---|---|---|");
+  for(const x of result.rows)lines.push("| "+x.date+" | [Ticket]("+x.ticket+") | [Artwork]("+x.flyer+") |");
+ }
  return lines.join("\n")+"\n";
 }
-if(require.main===module) (async()=>{let result,error;try{result=await collect();}catch(e){error=e;console.warn("High Limit flyer reference source hold:",e.message);}fs.writeFileSync("discovery/high-limit-flyer-leads-review.md",report(result,error));})();
-module.exports={parse,collect,report};
+if(require.main===module) (async()=>{let result,error;try{
+ const collected=await collect();
+ const {parseFile}=require("./discover-events");
+ const {events}=parseFile(fs.readFileSync("events.js","utf8"));
+ result=reconcile(collected,events);
+}catch(e){error=e;console.warn("High Limit flyer reference source hold:",e.message);}
+fs.writeFileSync("discovery/high-limit-flyer-leads-review.md",report(result,error));})();
+module.exports={parse,collect,report,reconcile};
+

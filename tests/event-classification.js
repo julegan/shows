@@ -127,7 +127,7 @@ assert.equal(current.meta.musicOccurrences,approvedMusic+newlyRecognized,
  "Dry-run proposed Music count equals approved Music plus only newly source-recognized listings; never silently publish");
 assert.equal(current.meta.totalOccurrences,objects.length,
  "Classification never adds or removes calendar events");
-assert.equal(registry.entries.length,25,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
+assert.equal(registry.entries.length,26,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
 assert.equal(new Set(registry.entries.map(e=>JSON.stringify([e.url,e.title,e.venue,e.date]))).size,registry.entries.length,"Every reviewed occurrence binding is unique");
 // Keep the unrelated activities in the original High Water Mark calendar out of music.
 for(const title of ["Karaoke Night - Free!","Shady Pines Open Mic!","Kink Nite! Market and party!"]){
