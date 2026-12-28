@@ -71,6 +71,19 @@ assert.equal(reconcile([],[{event:transformed.event},{event:renamed}]).accepted.
  try{
  global.fetch=async u=>({ok:true,status:200,headers,text:async()=>String(u)===a.CALENDAR_URL?roster:page()});
  assert.equal((await a.fetchEvents(src)).filter(x=>!x.hold).length,1);
+ const slugs=[slug,slug.replace('778012','778013'),slug.replace('778012','778014')];
+ const many=roster+card.replace(slug,slugs[1])+card.replace(slug,slugs[2]);
+ const requested=[];
+ global.fetch=async u=>{
+  const link=String(u);requested.push(link);
+  if(link===a.CALENDAR_URL)return {ok:true,status:200,headers,text:async()=>many};
+  if(link===url)return {ok:true,status:200,headers,text:async()=>page()};
+  return {ok:false,status:429,headers};
+ };
+ const limited=await a.fetchEvents(src);
+ assert.equal(requested.length,3,'Stop requests after a rate limit');
+ assert.equal(limited.length,3);assert(limited.partialError);
+ assert.match(limited[2].hold,/not requested after access restriction/);
  global.fetch=async()=>({ok:false,status:302,headers:{get:()=> 'https://evil.invalid/steal'}});
  await assert.rejects(a.fetchEvents(src),/redirect changed/);
  }finally{global.fetch=original;}
@@ -81,3 +94,10 @@ const explicitEvent=extract(explicitDetails,src,new Date('2026-10-29T12:00:00-07
 assert.equal(explicitEvent.startTimeKind,'show');assert.equal(explicitEvent.doorsAt,'2026-10-30T18:30:00-07:00');assert.equal(explicitEvent.age,'All ages');
 const contradictoryDoor=a.parseDetail(page({},'The Off Beat 8440 N Interstate Ave Doors 8:30 pm 7:00 Show'),item);
 assert.equal(contradictoryDoor.doorsDate,undefined);
+
+const advertised=a.parseDetail(page({},'The Off Beat 8440 N Interstate Ave Doors 6:30 pm 6:30 Doors 7:00 Show Ages All Ages Price $10.36 $8 ADV /$12 DOS'),item);
+assert.equal(advertised.sourcePrice,'$8 advance / $12 door');
+assert.equal(extract(advertised,src,new Date('2026-10-29T12:00:00-07:00')).event.price,'$8 advance / $12 door');
+for(const body of ['8440 N Interstate Ave 6:30 Doors 8:00 Show $8 ADV /$12 DOS','8440 N Interstate Ave 6:30 Doors 7:00 Show $8 ADV /$12 DOS $9 ADV /$13 DOS','8440 N Interstate Ave 6:30 Doors 7:00 Show Price $10.36','8440 N Interstate Ave 6:30 Doors 7:00 Show $12 ADV /$8 DOS']){
+ assert.equal(a.parseDetail(page({},body),item).sourcePrice,undefined);
+}

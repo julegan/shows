@@ -179,6 +179,15 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "cryr-pdx": {
+    "name": "CRYR",
+    "release": "Empty Spaces",
+    "albumId": "4148745551",
+    "checkedAt": "2026-12-28",
+    "url": "https://cryr.bandcamp.com/album/empty-spaces",
+    "evidenceUrl": "https://cvltnation.com/blackened-death-rock-cryr-dead-inside/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=4148745551/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
+  },
   "nonbinary-girlfriend-pdx": {
     "name": "NONBINARY GIRLFRIEND",
     "release": "BIG AND KIND",
@@ -1541,6 +1550,133 @@
       credit:"New Years Brawl organizer flyer via Travel Portland",usageApproved:null
     }};
   }
+  // Dated source rechecks: exact occurrence and original organizer only.
+  // Never replace newer source data, re-time a changed event, or clear a hold.
+  const reviewedPriorityDetails = {
+    "auto-alberta-street-pub-2026-12-28-554f35eaa422": {
+      "title": "OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANTÉ MANALO",
+      "venue": "Alberta Street Pub",
+      "url": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
+      "startsAt": "2026-12-28T19:00:00-08:00",
+      "evidenceUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
+      "fields": {
+        "category": "Music",
+        "eventFormat": "live",
+        "tags": ["Live music", "Time needs confirmation"],
+        "price": "$10 at the door",
+        "free": false,
+        "endsAt": "2026-12-28T22:00:00-08:00",
+        "description": "Old Friends Tour with Junkyard Amy Lee, Maray Fuego and Danté Manalo. The original venue lists 7–10 PM and a $10 cover at the door; performance start not separately confirmed."
+      },
+      "note": "Original dated venue lists admission and listed time."
+    },
+    "laurelthirst-public-house-the-walkaways-2026-12-29": {
+      "title": "The Walkaways",
+      "venue": "Laurelthirst Public House",
+      "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+      "startsAt": "2026-12-29T18:00:00-08:00",
+      "evidenceUrl": "https://laurelthirst.com/events/the-walkaways-extended/",
+      "fields": {
+        "description": "Portland Phish covers group The Walkaways plays an extended free set from 6–9 PM.",
+        "endsAt": "2026-12-29T21:00:00-08:00"
+      },
+      "note": "Original dated venue event describes the cover group, free admission and listed time."
+    },
+    "auto-the-off-beat-2026-12-28-31b67e5831df": {
+      "title": "The Saratoga St. Band, Dovetail, Ona",
+      "venue": "The Off Beat",
+      "url": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+      "startsAt": "2026-12-28T19:00:00-08:00",
+      "evidenceUrl": "https://app.opendate.io/e/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+      "fields": {
+        "eventFormat": "live",
+        "tags": ["Source-listed Music", "Source-listed live music", "Source-confirmed show time"],
+        "price": "$8 advance / $12 door",
+        "free": false,
+        "description": "The Saratoga St. Band, Dovetail and Ona at The Off Beat. Doors 6:30 PM, show 7 PM; all ages. Advertised admission $8 advance / $12 door, additional fees may apply."
+      },
+      "note": "Original matching dated public ticket confirms performers, advertised cover, age and separate show/doors times."
+    },
+    "auto-turn-turn-turn-2026-12-29-ff81229b5917": {
+      "title": "Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter",
+      "venue": "Turn! Turn! Turn!",
+      "url": "https://app.opendate.io/e/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter-december-29-2026-820190",
+      "startsAt": "2026-12-29T20:00:00-08:00",
+      "evidenceUrl": "https://www.lonelygodpdx.com/events/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter/",
+      "fields": {
+        "startTimeKind": "show",
+        "tags": ["Source-listed Music", "Format needs confirmation", "Source-confirmed show time"],
+        "doorsAt": "2026-12-29T19:30:00-08:00",
+        "age": "21+",
+        "sourcePerformers": [
+          {
+            "name": "Jerry Xmas",
+            "urls": []
+          },
+          {
+            "name": "Black Santa",
+            "urls": []
+          },
+          {
+            "name": "Holly Jolly",
+            "urls": []
+          },
+          {
+            "name": "The Little Drummer Boy",
+            "urls": []
+          },
+          {
+            "name": "Sibster Winter",
+            "urls": []
+          }
+        ],
+        "description": "Lonely God presents Xmas Recital, featuring Jerry Xmas, Black Santa, Holly Jolly, The Little Drummer Boy and Sibster Winter. Doors 7:30 PM, show 8 PM; 21+."
+      },
+      "note": "Original promoter event detail links the exact ticket and explicitly lists doors, show, age and billing."
+    },
+    "review-goodfoot-2026-12-31-57f583d34a1b": {
+      "title": "New Year’s Eve with the Soul Stew DJs (upstairs)",
+      "venue": "The Goodfoot",
+      "url": "https://thegoodfoot.com/events/new-yaers-eve-with-the-soul-stew-djs-upstairs-pub-9pm-doors/",
+      "startsAt": "2026-12-31T21:00:00-08:00",
+      "evidenceUrl": "https://thegoodfoot.com/events/",
+      "fields": {
+        "price": "Advance sold out · tickets available at the door per venue",
+        "free": false,
+        "description": "Separate upstairs NYE DJ party: Aquaman, Brad Vachal and guest Soul Mechanic; funk, soul, disco and breakbeats. Doors 9 PM. The venue reports advance tickets sold out; tickets will be available at the door."
+      },
+      "note": "Original venue calendar marks advance inventory sold out with door admission available; do not mark the event sold out."
+    },
+    "review-goodfoot-2026-12-31-773ccbf27291": {
+      "title": "New Year’s Eve with Yak Attack (downstairs)",
+      "venue": "The Goodfoot",
+      "url": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
+      "startsAt": "2026-12-31T21:00:00-08:00",
+      "evidenceUrl": "https://thegoodfoot.com/events/",
+      "fields": {
+        "price": "$30 · check advance availability; door tickets per venue",
+        "free": false,
+        "description": "Separate downstairs NYE live electronic bill: Yak Attack blends jungle, house, drum and bass and funk. Doors 9 PM. The venue calendar says advance tickets are sold out, while the event detail says limited advance tickets remain. Both say tickets are available at the downstairs door starting at 9 PM."
+      },
+      "note": "Original calendar and exact event detail disagree on advance availability; both explicitly confirm downstairs door admission. Preserve the advertised $30 and avoid asserting a sellout."
+    }
+  };
+  function reviewPriorityDetails(e) {
+    const r=reviewedPriorityDetails[e.id], checkedAt="2026-12-28";
+    if(!r||r.title!==e.title||r.venue!==e.venue||r.url!==e.url||r.startsAt!==e.startsAt||
+       !e.sourceCheckedAt||e.sourceCheckedAt>=checkedAt||e.statusReview||
+       /cancel|postpon|reschedul|withdrawn|unconfirmed/i.test([e.status,e.eventStatus].join(" "))||
+       !(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)||
+       (e.sources||[]).some(s=>s.kind==="organizer"&&s.checkedAt>=checkedAt)||
+       (r.fields.doorsAt&&e.doorsAt&&r.fields.doorsAt!==e.doorsAt)||
+       (r.fields.endsAt&&e.endsAt&&r.fields.endsAt!==e.endsAt)||
+       (r.fields.sourcePerformers&&e.sourcePerformers?.length&&
+        JSON.stringify(r.fields.sourcePerformers)!==JSON.stringify(e.sourcePerformers)))return e;
+    const sources=(e.sources||[]).map(s=>s.kind==="organizer"&&s.url===r.evidenceUrl?{...s,checkedAt}:s);
+    if(!sources.some(s=>s.kind==="organizer"&&s.url===r.evidenceUrl))
+      sources.push({name:e.venue+" — original event recheck",kind:"organizer",url:r.evidenceUrl,checkedAt});
+    return {...e,...r.fields,sourceCheckedAt:checkedAt,verificationMethod:r.note,sources};
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -1549,7 +1685,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(reviewedShowdownSquareDance).map(reviewedKentonNYE).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(reviewedShowdownSquareDance).map(reviewedKentonNYE).map(reviewPriorityDetails).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);

@@ -759,7 +759,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","plms-pdx","renato-caranto-pdx","xbulletnymphx-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dj-og-one-pdx","girlgoyle-pdx","johnny-franco-brother-dom-pdx","toody-cole-her-band-pdx","yak-attack-pdx","noahtheghost-pdx","beast-parade-pdx","blue-pine-pdx","my-life-in-black-and-white-pdx","talks-to-plants-pdx","dry-county-crooks-pdx","the-eye-see-yous-pdx","uncanny-valley-girls-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","junkyard-amy-lee","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","plms-pdx","renato-caranto-pdx","xbulletnymphx-pdx","brooklyn-del-revelators-pdx","mat-randol-cheyne-queezy-pdx","dirt-twins-pdx","dj-og-one-pdx","girlgoyle-pdx","johnny-franco-brother-dom-pdx","toody-cole-her-band-pdx","yak-attack-pdx","noahtheghost-pdx","beast-parade-pdx","blue-pine-pdx","my-life-in-black-and-white-pdx","talks-to-plants-pdx","dry-county-crooks-pdx","the-eye-see-yous-pdx","uncanny-valley-girls-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -983,7 +983,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(day1.sourcePerformers.length,6); assert.equal(day2.sourcePerformers.length,6);
  assert(!day1.sourcePerformers.some(a=>day2.sourcePerformers.some(b=>a.name===b.name)));
  const updated=coverage(snapshot,"2026-12-27");
- assert.equal(updated.windows.P2.withBandcamp,20);assert.equal(updated.windows.P2.withPlayer,10);
+ assert.equal(updated.windows.P2.withBandcamp,21);assert.equal(updated.windows.P2.withPlayer,10);
 }
 
 // Published player references are accepted only on exact reviewed bills or
@@ -1048,7 +1048,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,5);
+ assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,6);
  assert.equal(a.windows.P0.playableArtistOccurrences,8);
  assert.equal(a.windows.P2.withPlayer,10);
  const seven=a.events.find(e=>e.id==="high-limit-room-57jml15w9v-2027-01-07");
@@ -1101,7 +1101,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...raw,title:"Different bill",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,31);assert.equal(a.windows.P1.withBandcamp,42);assert.equal(a.windows.P1.unverifiedRosters,55);
+ assert.equal(a.windows.P1.withPlayer,31);assert.equal(a.windows.P1.withBandcamp,42);assert.equal(a.windows.P1.unverifiedRosters,54);
  const white=a.events.find(e=>e.id===specs[2][0]);assert.equal(white.acts.length,3);assert.equal(white.linkOnly.length,1);assert(!white.rosterUnverified);
  const atl=snapshot.find(e=>e.id==="auto-atlantis-lounge-2027-01-02-58997c2b61bd");
  assert.equal(atl.eventFormat,"live");assert.deepEqual(atl.musicStyles,["Rock","Punk"]);assert.equal(atl.doorsAt,"2027-01-02T19:30:00-08:00");
@@ -1187,11 +1187,72 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const audit=coverage(snapshot,"2026-12-27");
  assert.equal(audit.windows.P1.withPlayer,31);
  assert.equal(audit.windows.P1.playableArtistOccurrences,52);
- assert.equal(audit.windows.P1.actionableEmbedArtistOccurrences,21);
+ assert.equal(audit.windows.P1.actionableEmbedArtistOccurrences,22);
  for(const [id,artistId] of specs){
   const row=audit.events.find(e=>e.id===id);
   assert(row.playable.some(a=>a.artistId===artistId));assert(!row.linkOnly.some(a=>a.artistId===artistId));
   assert(!row.rosterUnverified);
  }
  assert(!audit.embedPunchList.some(a=>specs.some(([,artistId])=>artistId===a.artistId)));
+}
+
+// Dec 28: original dated calendar and promoter details improve the immediate
+// program without guessing performance identities, genre, or ticket stock.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const get=id=>snapshot.find(e=>e.id===id);
+ const prepared=program.prepare(snapshot),find=id=>prepared.find(e=>e.id===id);
+ const junk="auto-alberta-street-pub-2026-12-28-554f35eaa422",walk="laurelthirst-public-house-the-walkaways-2026-12-29",off="auto-the-off-beat-2026-12-28-31b67e5831df",recital="auto-turn-turn-turn-2026-12-29-ff81229b5917";
+ assert.equal(find(junk).category,"Music");assert.equal(find(junk).eventFormat,"live");
+ assert.equal(find(junk).startTimeKind,"listed");assert.equal(find(junk).price,"$10 at the door");
+ const act=find(junk).musicLineup.find(a=>a.artistId==="junkyard-amy-lee");
+ assert.equal(act.url,"https://junkyardamylee.bandcamp.com/album/demo");
+ assert(!program.playerType(act),"An artist catalog without a verified player ID stays link-only");
+ assert(find(junk).musicStyles.includes("Folk & bluegrass"));
+ assert(find(walk).musicStyles.includes("Rock"));
+ assert.equal(find(off).price,"$8 advance / $12 door");assert.equal(find(off).eventFormat,"live");
+ assert.equal(find(recital).doorsAt,"2026-12-29T19:30:00-08:00");assert.equal(find(recital).startTimeKind,"show");assert.equal(find(recital).age,"21+");
+ assert.deepEqual(find(recital).sourcePerformers.map(p=>p.name),["Jerry Xmas","Black Santa","Holly Jolly","The Little Drummer Boy","Sibster Winter"]);
+ assert.equal(reviewedListeningBill(find(recital)).rosterComplete,true);assert(!find(recital).musicLineup?.length);
+ for(const id of ["review-goodfoot-2026-12-31-57f583d34a1b","review-goodfoot-2026-12-31-773ccbf27291"]){
+  assert.match(find(id).price,id.endsWith("773ccbf27291")?/check advance availability.*door/:/Advance sold out.*door/);assert.equal(find(id).startTimeKind,"doors");
+  assert(find(id).sources.some(s=>s.url==="https://thegoodfoot.com/events/"&&s.kind==="organizer"));
+  assert(!find(id).statusReview);
+ }
+ const raw=get(recital);
+ for(const change of [{sourceCheckedAt:"2026-12-29"},{sourceCheckedAt:"2026-12-28"},{status:"cancelled"},{statusReview:"Source conflict"},{url:"https://example.org/other"},{title:"Changed billing"},{startsAt:"2026-12-29T21:00:00-08:00"},{sources:[]},{doorsAt:"2026-12-29T18:00:00-08:00"}]){
+  const guarded=program.prepare([{...raw,...change}])[0];
+  assert(!guarded||guarded.age!=="21+","Dated detail cannot override newer/conflicting or held records");
+ }
+ const audit=coverage(snapshot,"2026-12-28");
+ assert.equal(audit.events.find(e=>e.id===recital).rosterUnverified,false);
+ assert(audit.events.find(e=>e.id===junk).linkOnly.some(a=>a.artistId==="junkyard-amy-lee"));
+}
+
+// Dec 28: persist one new real player and precise joint/ensemble identities.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const ids=["auto-high-water-2027-01-04-153f0732e652","review-goodfoot-2026-12-30-51c4e2256ae1","review-goodfoot-2027-01-03-7939729a3c09"];
+ const raw=snapshot.filter(e=>ids.includes(e.id)),rows=program.prepare(raw);
+ const find=id=>rows.find(r=>r.id===id);
+ const cryr=find(ids[0]).musicLineup.find(a=>a.artistId==="cryr-pdx");
+ assert.deepEqual(program.playerType(cryr),["album","4148745551"]);
+ assert.equal(cryr.url,"https://cryr.bandcamp.com/album/empty-spaces");
+ assert(cryr.publishedEmbedUrl.includes("/album=4148745551/"));
+ assert(cryr.evidenceUrl.includes("cvltnation.com"));
+ const future=make("cryr-future",{title:"CRYR",sourcePerformers:[{name:"CRYR",urls:["https://cryr.bandcamp.com/"]}]});
+ assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),["album","4148745551"]);
+ assert(!program.prepare([{...future,sourcePerformers:[{name:"CRYR",urls:["https://unrelated.bandcamp.com/"]}]}])[0].musicLineup?.some(a=>program.playerType(a)));
+ assert(!program.prepare([{...raw.find(e=>e.id===ids[0]),id:"unreviewed-copy",url:"https://example.org/unknown",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId==="cryr-pdx"));
+ const joint=find(ids[1]).musicLineup.find(a=>a.artistId==="mat-randol-cheyne-queezy-pdx");
+ assert(joint);assert(!program.playerType(joint));
+ assert.equal(find(ids[1]).musicLineup.filter(a=>a.url===joint.url).length,1);
+ const audit=coverage(raw,"2026-12-28");
+ assert(!audit.events.find(e=>e.id===ids[1]).acts.some(a=>a.name==="Mat Randal"||a.name==="Cheyne Queezy"),"Exact co-credited album must not produce two duplicated missing-player records");
+ const deku=find(ids[2]).musicLineup.find(a=>a.artistId==="under-the-deku-tree-pdx");
+ assert(deku);assert(!program.playerType(deku));
+ assert(!audit.events.find(e=>e.id===ids[2]).rosterUnverified);
+ assert(!audit.embedPunchList.some(a=>a.artistId==="cryr-pdx"));
 }

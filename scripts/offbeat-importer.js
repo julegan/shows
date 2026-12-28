@@ -61,6 +61,14 @@ function parseDetail(html,card){
   if(h>=1&&h<=12&&m<60){const clock=String(h%12+(doorLabel[3].toLowerCase()==='pm'?12:0)).padStart(2,'0')+':'+String(m).padStart(2,'0');
    const door=wallToPacific(year,month,day,clock);if(door&&Date.parse(door)<=Date.parse(card.startDate))doorsDate=door;}
  }
+ // Capture only an explicit, unambiguous advertised advance/door pair from
+ // the verified Off Beat event detail. Do not treat the checkout total as the
+ // advertised cover or infer availability from a price.
+ const coverPairs=[...text.matchAll(/\$(\d{1,3}(?:\.\d{2})?)\s*(?:ADV|advance)\s*\/\s*\$(\d{1,3}(?:\.\d{2})?)\s*(?:DOS|door)\b/gi)];
+ const uniquePairs=[...new Set(coverPairs.map(m=>m[1]+"|"+m[2]))];
+ const sourcePrice=card.venue===VENUE&&clockAgrees&&uniquePairs.length===1&&
+  Number(coverPairs[0][1])>0&&Number(coverPairs[0][2])>=Number(coverPairs[0][1])?
+  "$"+coverPairs[0][1]+" advance / $"+coverPairs[0][2]+" door":undefined;
  const sourceAge=/\bAges\s+All Ages\s+Price\b/i.test(text)?'All ages':/\bAges\s+21\+\s+Price\b/i.test(text)?'21+':undefined;
  const slug=new URL(card.fullUrl).pathname.split('/').pop();
  const ticketLinks=[...String(html).matchAll(/href="(https:\/\/app\.opendate\.io\/e\/[^"<>]+)"/g)].map(m=>m[1]);
@@ -69,7 +77,7 @@ function parseDetail(html,card){
  try{const u=new URL(raw),id=slug.match(/-(\d+)$/)[1].padStart(9,'0').match(/.{3}/g).join('/');
  if(u.protocol==='https:'&&u.hostname==='s3.amazonaws.com'&&!u.username&&!u.password&&!u.port&&u.pathname.startsWith('/opendate-aws-assets/confirms/website_event_images/'+id+'/compressed/')&&/\.(?:jpg|jpeg|png|webp)$/i.test(u.pathname))artwork={url:u.href,sourceUrl:card.fullUrl,origin:'official-event-page',credit:'Friends of Noise / The Off Beat — source-provided event image',usageApproved:null};
  }catch{}
- return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',verifiedOriginalShowTime:clockAgrees,...(clockAgrees?{doorsDate,sourceAge}:{}),
+ return {...card,...location,sourceEventType:schema['@type'],sourceVerifiedMusic:schema['@type']==='MusicEvent',verifiedOriginalShowTime:clockAgrees,...(clockAgrees?{doorsDate,sourceAge,sourcePrice}:{}),
  // Roster, detail, status, location and ticket identity already agree. Stage a
  // review-only date without a clock; never expose a disputed show/doors time.
  ...(clockAgrees?{}:{startDate:undefined,sourceDateOnly:true,dateOnly:card.startDate.slice(0,10)}),
@@ -90,11 +98,16 @@ async function request(url,depth=0){
 }
 async function fetchEvents(source){
  if(source.url!==CALENDAR_URL||source.baseUrl!==CALENDAR_URL.slice(0,-1))throw Error('Unapproved Off Beat source configuration');
- const cards=parseRoster(await request(CALENDAR_URL)),out=[];
- for(let i=0;i<cards.length;i+=4)out.push(...await Promise.all(cards.slice(i,i+4).map(async card=>{
- if(card.hold)return card;
- try{return parseDetail(await request(card.fullUrl),card);}catch(e){return {hold:'Official Off Beat detail unavailable: '+e.message,title:card.title,url:card.fullUrl};}
- })));
- if(!out.some(x=>x.startDate||x.sourceDateOnly))throw Error('No verified Off Beat detail records');return out;
+ const cards=parseRoster(await request(CALENDAR_URL)),out=[];let restricted=false;
+ for(const card of cards){
+  if(card.hold){out.push(card);continue;}
+  if(restricted){out.push({hold:"Remaining detail pages not requested after access restriction",title:card.title,url:card.fullUrl});continue;}
+  try{out.push(parseDetail(await request(card.fullUrl),card));}
+  catch(e){if(/HTTP (?:401|403|429)\b/.test(e.message))restricted=true;
+   out.push({hold:"Official Off Beat detail unavailable: "+e.message,title:card.title,url:card.fullUrl});}
+ }
+ if(!out.some(x=>x.startDate||x.sourceDateOnly))throw Error("No verified Off Beat detail records");
+ if(out.some(x=>x.hold))out.partialError="Off Beat original detail coverage incomplete; inspect held records";
+ return out;
 }
 module.exports={CALENDAR_URL,VENUE,textOf,eventUrl,validStart,parseRoster,parseDetail,fetchEvents};

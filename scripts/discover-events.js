@@ -278,7 +278,7 @@ function extract(item,src,now){
   ...(classification.evidenceUrl?{classificationSourceUrl:classification.evidenceUrl}:{}),
   startTimeKind:dateOnly?"date-only":exactShow?"show":"listed",startsAt:start,endsAt:null,
   ...(exactShow&&item.doorsDate?{doorsAt:localTime(item.doorsDate)}:{}),venue:item.venue||src.venue,address:item.address===undefined?src.address:item.address,neighborhood:item.neighborhood||src.neighborhood||"Not confirmed",
-  price:src.id==="no-fun"&&item.sourcePrice?item.sourcePrice:"See organizer for current admission",free:null,age:exactShow&&item.sourceAge?tidy(item.sourceAge,100):"Not published",
+  price:(src.id==="no-fun"||(src.id==="the-off-beat"&&src.adapter==="offbeat-official-html"&&exactShow))&&item.sourcePrice?item.sourcePrice:"See organizer for current admission",free:null,age:exactShow&&item.sourceAge?tidy(item.sourceAge,100):"Not published",
   ...(exactShow&&item.sourceTicket?{sourceTicketProvider:item.sourceTicket.provider,sourceTicketId:item.sourceTicket.id,sourceTicketUrl:item.sourceTicket.url}:{}),
   ...(["stumptown-axs-html","mississippi-polaris-html","squarespace-json","aladdin-official-html","treetix-public-json"].includes(src.adapter)&&item.sourceBilling?{sourceBilling:tidy(item.sourceBilling,500)}:{}),
   description:"Automatically discovered from a primary venue or promoter listing. "+tidy(item.timeEvidence||"The listed time may mean doors instead of performance; confirm with organizer.")+" "+tidy(item.description||item.excerpt||item.body||""),
@@ -1043,7 +1043,7 @@ async function run(opts={}){
    if(!Array.isArray(items))throw Error("Source did not return an array");
    let archived=0;
    if(src.id==="starday-tavern"){const scoped=scopeStarday(items,now);items=scoped.active;archived=scoped.outside;}
-   const partial=["showdown","monqui-presents","stumptown-music-hall","the-six","lonely-god","extradition"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
+   const partial=["showdown","monqui-presents","stumptown-music-hall","the-six","lonely-god","extradition","the-off-beat"].includes(src.id)&&typeof items.partialError==="string"&&items.partialError;
    if(partial){
     errors.push({source:src.id,error:partial});
     sourceRuns.push({id:src.id,status:"failed",partial:true,examined:items.length,...(archived?{outsideReviewWindow:archived}:{}),errorCode:errorCode(partial)});
