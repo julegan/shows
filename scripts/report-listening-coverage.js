@@ -76,6 +76,20 @@ function coverage(records, from) {
       notes:review?.notes,acts,unreviewedNames,
       rosterUnverified:review?(!review.rosterComplete||!!unreviewedNames.length):(!exact || !!unresolved.length || !!unreviewedNames.length),unresolved};
   });
+  // Demand first: no preference for an existing link, an easy search, or an available player.
+  // Use the same editorial genre and venue preferences as featured selection, but
+  // never let those jump ahead of an earlier Portland-local date. Unclassified
+  // occurrences remain scope-review obligations rather than disappearing from the queue.
+  const byId = new Map(rows.map(e=>[e.id,e]));
+  const reviewedIds = new Set(events.map(e=>e.id));
+  const scopeHolds = rows.filter(e=>!reviewedIds.has(e.id) && e.category==="Unclassified" &&
+    !reviewedListeningBill(e)).map(e=>({id:e.id,date:e.startsAt.slice(0,10),title:e.title,venue:e.venue,url:e.url,
+      priority:priority(offset(from,e.startsAt.slice(0,10))),scope:"unreviewed",acts:[],actionableEmbeds:[],deferredEmbeds:[],unresolved:[],rosterUnverified:true}));
+  const reviewQueue = [...events.filter(e=>e.scope==="hold"||e.rosterUnverified||e.acts.some(a=>!["player","embed-deferred"].includes(a.status))),...scopeHolds]
+    .map(e=>({...e,startsAt:byId.get(e.id).startsAt,genreTier:program.featureTier(byId.get(e.id)),venuePreference:program.featureVenue(byId.get(e.id)).group}));
+  const venueRank=e=>({preferred:0,scene:1,unregistered:1,secondary:2})[e.venuePreference]??1;
+  reviewQueue.sort((a,b)=>a.date.localeCompare(b.date)||a.genreTier-b.genreTier||venueRank(a)-venueRank(b)||
+    a.startsAt.localeCompare(b.startsAt)||a.id.localeCompare(b.id));
   const quantify = group => ({occurrences:group.length,withPlayer:group.filter(e=>e.playable.length).length,
     withBandcamp:group.filter(e=>e.playable.length||e.linkOnly.length).length,
     playableArtistOccurrences:group.reduce((n,e)=>n+e.playable.length,0),
@@ -107,7 +121,7 @@ function coverage(records, from) {
     p0.every(e=>e.reviewed&&!e.unreviewedNames.length);
   const p0Resolved=p0ReviewComplete && p0.every(e=>e.scope==="music"&&!e.rosterUnverified&&
     e.acts.every(a=>["player","embed-deferred"].includes(a.status)));
-  return {from,p0Scope,p0ReviewComplete,p0Resolved,embedPunchList,totals:quantify(events),windows:Object.fromEntries(["P0","P1","P2","P3+"].map(w=>[w,quantify(events.filter(e=>e.priority===w))])),
+  return {from,p0Scope,p0ReviewComplete,p0Resolved,reviewQueue,embedPunchList,totals:quantify(events),windows:Object.fromEntries(["P0","P1","P2","P3+"].map(w=>[w,quantify(events.filter(e=>e.priority===w))])),
     distinctLinkedArtists:new Set(events.flatMap(e=>[...e.playable,...e.linkOnly].map(a=>a.artistId))).size,
     distinctPlayableArtists:new Set(events.flatMap(e=>e.playable.map(a=>a.artistId))).size,events};
 }
@@ -123,6 +137,16 @@ function report(c) {
     "| Date priority | Music/DJ occurrences | With player | With Bandcamp link or player | Actionable embeds | Deferred embeds | Unverified rosters |",
     "|---|---:|---:|---:|---:|---:|---:|"];
   for (const [w,v] of Object.entries(c.windows)) lines.push("| "+w+" | "+v.occurrences+" | "+v.withPlayer+" | "+v.withBandcamp+" | "+v.actionableEmbedArtistOccurrences+" | "+v.deferredEmbedArtistOccurrences+" | "+v.unverifiedRosters+" |");
+  lines.push("","## User-priority review queue — Portland-local date, then genre and venue","",
+    "Work the earliest dates first, including unclear scope, incomplete rosters and difficult identities. Within a date prioritize core and adjacent music genres, then preferred venues. Existing links or readily available IDs do not determine priority.");
+  for (const e of c.reviewQueue) {
+    lines.push("- "+e.date+" · "+safe(e.venue)+" · "+safe(e.title)+" · "+e.url+
+      (e.scope==="unreviewed"?" · scope unreviewed; establish whether music/DJ":"")+
+      (e.actionableEmbeds.length?" · embed needed: "+e.actionableEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
+      (e.deferredEmbeds.length?" · deferred individual recordings: "+e.deferredEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
+      (e.acts.some(a=>!["player","embed-needed","embed-deferred"].includes(a.status))?" · Bandcamp/identity unverified: "+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).map(a=>safe(a.name)+" ("+a.status+(a.checkedAt?", checked "+a.checkedAt:"")+(a.researchUrl?", evidence "+a.researchUrl:"")+(a.identityLeads?.length?", prior identity leads: "+a.identityLeads.map(x=>safe(x.artistId)+" "+x.url).join("; "):"")+")").join(", "):"")+
+      (e.rosterUnverified?" · roster incomplete/unverified"+(e.unresolved.length?": "+e.unresolved.map(safe).join(", "):""):""));
+  }
   lines.push("","## P0 acceptance — every eligible occurrence","");
   lines.push("Scope decisions: "+c.p0Scope.filter(e=>e.scope!=="unreviewed").length+" / "+c.p0Scope.length+
     "; every named research obligation reviewed: "+(c.p0ReviewComplete?"yes":"no")+
@@ -143,14 +167,6 @@ function report(c) {
   for (const item of c.embedPunchList) lines.push("- "+safe(item.name)+" · "+item.url+" · nearest "+item.nearestDate+(item.sourceOnly?" · source-linked research lead":"")+(item.profileOnly?" · release selection also needed":"")+(item.identityEvidence?.evidenceUrl?" · identity evidence: "+item.identityEvidence.evidenceUrl:"")+
     " · "+item.appearances+" affected appearance"+(item.appearances===1?"":"s")+" · "+
     item.events.map(e=>safe(e.venue)+" / "+safe(e.title)+" ("+e.id+")").join("; "));
-  lines.push("","## Review queue — earliest first","");
-  for (const e of c.events.filter(e=>e.rosterUnverified||e.acts.some(a=>!["player","embed-deferred"].includes(a.status)))) {
-    lines.push("- "+e.date+" · "+safe(e.venue)+" · "+safe(e.title)+" · "+e.url+
-      (e.actionableEmbeds.length?" · embed needed: "+e.actionableEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
-      (e.deferredEmbeds.length?" · deferred individual recordings: "+e.deferredEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
-      (e.acts.some(a=>!["player","embed-needed","embed-deferred"].includes(a.status))?" · Bandcamp/identity unverified: "+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).map(a=>safe(a.name)+" ("+a.status+(a.checkedAt?", checked "+a.checkedAt:"")+(a.researchUrl?", evidence "+a.researchUrl:"")+(a.identityLeads?.length?", prior identity leads: "+a.identityLeads.map(x=>safe(x.artistId)+" "+x.url).join("; "):"")+")").join(", "):"")+
-      (e.rosterUnverified?" · roster incomplete/unverified"+(e.unresolved.length?": "+e.unresolved.map(safe).join(", "):""):""));
-  }
   return lines.join("\n");
 }
 if (require.main === module) {

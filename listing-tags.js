@@ -2,6 +2,62 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-alberta-street-pub-2026-12-27-ea79d446e970": {
+    "title": "CONCRETE LEAF // EACH BOTH",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-27",
+    "eventUrl": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both",
+    "styles": [
+      "Indie & alternative",
+      "Pop",
+      "Rock"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both",
+    "basis": "Original dated venue music listing names live performers; Each Both's artist-owned Portland catalog corroborates indie, pop and rock; Concrete Leaf genre unverified.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-showdown-2026-12-27-39440a0612a6": {
+    "title": "Casual Eddie",
+    "venue": "The Showdown",
+    "date": "2026-12-27",
+    "eventUrl": "https://www.showdownpdx.com/tm-event/casual-eddie-10/",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/casual-eddie-10/",
+    "basis": "Original dated venue music listing identifies named live act(s); genre unverified.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-alberta-street-pub-2026-12-28-554f35eaa422": {
+    "title": "OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANTÉ MANALO",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-28",
+    "eventUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
+    "basis": "Original dated venue music listing identifies named live act(s); genre unverified.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-turn-turn-turn-2026-12-27-d15b3ef28124": {
+    "title": "The Grand Style Orchestra",
+    "venue": "Turn! Turn! Turn!",
+    "date": "2026-12-27",
+    "eventUrl": "https://app.opendate.io/e/the-grand-style-orchestra-december-27-2026-820278",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://app.opendate.io/e/the-grand-style-orchestra-december-27-2026-820278",
+    "basis": "Dated original promoter calendar and associated Portland musician’s profile confirm a musical ensemble; genre unverified.",
+    "checkedAt": "2026-12-27"
+  },
   "auto-atlantis-lounge-2026-12-27-9866f3f6528f": {
     "title": "zephyr + friends",
     "venue": "Mississippi Pizza / Atlantis Lounge",
@@ -3475,6 +3531,26 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "each-both-pdx": {
+    "name": "Each Both",
+    "url": "https://eachboth.bandcamp.com/album/oops-all-bangers-2",
+    "identityUrls": [
+      "https://eachboth.bandcamp.com/"
+    ],
+    "basis": "Original Alberta Street Pub bill names Each Both; distinctive artist-owned catalog identifies Portland band. No independently verified embed reference.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both"
+  },
+  "dirt-twins-pdx": {
+    "name": "Dirt Twins",
+    "url": "https://dirttwins.bandcamp.com/album/dirt-twins",
+    "identityUrls": [
+      "https://dirttwins.bandcamp.com/"
+    ],
+    "basis": "Original promoter’s NYE lineup and prior venue listing name the band; artist-owned release identifies Portland five-piece. No independently verified embed reference.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/"
+  },
 "frums-seattle": {
   "name": "Frums",
   "url": "https://frums.bandcamp.com/album/vignette",
@@ -8397,6 +8473,287 @@
 {
   "occurrences": [
     {
+      "id": "auto-alberta-street-pub-2026-12-27-ea79d446e970",
+      "title": "CONCRETE LEAF // EACH BOTH",
+      "venue": "Alberta Street Pub",
+      "url": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original dated venue music listing names two acts; only Each Both's catalog is verified.",
+  "acts": [
+    {
+      "name": "Concrete Leaf",
+      "status": "searched-unverified",
+      "note": "Original bill confirms artist; no independently verified recording identity or release surfaced.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both"
+    },
+    {
+      "name": "Each Both",
+      "artistId": "each-both-pdx",
+      "status": "embed-needed",
+      "note": "Artist-owned Portland catalog corroborates exact distinctive billed name. Official player ID not verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://eachboth.bandcamp.com/album/oops-all-bangers-2"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-showdown-2026-12-27-39440a0612a6",
+      "title": "Casual Eddie",
+      "venue": "The Showdown",
+      "url": "https://www.showdownpdx.com/tm-event/casual-eddie-10/",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.showdownpdx.com/tm-event/casual-eddie-10/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Venue’s original listing identifies the house band; no other named performers.",
+  "acts": [
+    {
+      "name": "Casual Eddie",
+      "status": "searched-unverified",
+      "note": "Original venue names house band; no verified catalog or player found.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.showdownpdx.com/tm-event/casual-eddie-10/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-star-theater-2026-12-27-1dde8794898c",
+      "title": "CHURCH OF HIVE : SKULLY : AURORA",
+      "venue": "Star Theater",
+      "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue confirms two named DJs; genre or performer name alone cannot identify a catalog.",
+  "acts": [
+    {
+      "name": "Skully",
+      "status": "identity-hold",
+      "note": "Original Star Theater listing names this DJ; recording identity remains unresolved.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/"
+    },
+    {
+      "name": "Aurora",
+      "status": "identity-hold",
+      "note": "Original Star Theater listing names this DJ; do not attach unrelated Aurora catalogs.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-alberta-street-pub-2026-12-27-9fbbbf497906",
+      "title": "SUNDAY SESSIONS PRESENTS DJ RENZ",
+      "venue": "Alberta Street Pub",
+      "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original dated Sunday Sessions listing names DJ Renz.",
+  "acts": [
+    {
+      "name": "DJ Renz",
+      "status": "identity-hold",
+      "note": "Original venue advertises all-vinyl DJ set and links the DJ’s social account; no independently verified recording catalog.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-alberta-street-pub-2026-12-28-554f35eaa422",
+      "title": "OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANTÉ MANALO",
+      "venue": "Alberta Street Pub",
+      "url": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue names three touring performers; recording identities remain open.",
+  "acts": [
+    {
+      "name": "Junkyard Amy Lee",
+      "status": "searched-unverified",
+      "note": "Original dated venue music listing names the act; no independent catalog verified in this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo"
+    },
+    {
+      "name": "Maray Fuego",
+      "status": "searched-unverified",
+      "note": "Original dated venue music listing names the act; no independent catalog verified in this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo"
+    },
+    {
+      "name": "Danté Manalo",
+      "status": "searched-unverified",
+      "note": "Original dated venue music listing names the act; no independent catalog verified in this pass.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-turn-turn-turn-2026-12-27-d15b3ef28124",
+      "title": "The Grand Style Orchestra",
+      "venue": "Turn! Turn! Turn!",
+      "url": "https://app.opendate.io/e/the-grand-style-orchestra-december-27-2026-820278",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.lonelygodpdx.com/events/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original promoter calendar confirms dated show; artist collaborator confirms it is a musical ensemble. No band-specific release verified.",
+  "acts": [
+    {
+      "name": "The Grand Style Orchestra",
+      "status": "identity-hold",
+      "note": "Portland musician Geoff Soule identifies Grand Style Orchestra among his associated acts; this does not establish a Grand Style Orchestra release or player.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://geoffsoule.bandcamp.com/music"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-jack-london-revue-2026-12-29-d3a54ad007e5",
+      "title": "The Sean Holmes Band",
+      "venue": "Jack London Revue",
+      "url": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
+      "date": "2026-12-29"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Venue names ensemble and six musicians; no ensemble recording identified.",
+  "acts": [
+    {
+      "name": "The Sean Holmes Band",
+      "status": "identity-hold",
+      "note": "Original venue confirms the ensemble; no exact ensemble release verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/"
+    },
+    {
+      "name": "Sean Holmes",
+      "status": "identity-hold",
+      "note": "Original venue explicitly names this musician; recording identity not independently established.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/"
+    },
+    {
+      "name": "Edwin Leon Coleman III",
+      "status": "identity-hold",
+      "note": "Original venue explicitly names this musician; recording identity not independently established.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/"
+    },
+    {
+      "name": "Brian Pelky",
+      "status": "identity-hold",
+      "note": "Original venue explicitly names this musician; recording identity not independently established.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/"
+    },
+    {
+      "name": "Carl Falls",
+      "status": "identity-hold",
+      "note": "Original venue explicitly names this musician; recording identity not independently established.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/"
+    },
+    {
+      "name": "Dave Aston",
+      "status": "identity-hold",
+      "note": "Original venue explicitly names this musician; recording identity not independently established.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/"
+    },
+    {
+      "name": "Renato Caranto",
+      "artistId": "renato-caranto-pdx",
+      "status": "embed-needed",
+      "note": "Venue credits Renato Caranto on saxophone; reuse the exact verified solo release link. No verified ensemble player or owner deferral on this bill.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.renatocaranto.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-crystal-ballroom-2027-01-02-c556e909959f",
+      "title": "2nd Annual Dry January Fest",
+      "venue": "Crystal Ballroom",
+      "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.mcmenamins.com/events/273672-2nd-annual-dry-january-fest",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue’s parent site explicitly lists both named musical acts and set times.",
+  "acts": [
+    {
+      "name": "Camp Crush",
+      "artistId": "camp-crush-pdx",
+      "status": "player-verified",
+      "note": "Original McMenamins event lists Camp Crush 2–4 pm; exact verified Portland artist and previously verified player.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://campcrushmusic.com/music"
+    },
+    {
+      "name": "Matt Mitchell Music Co.",
+      "artistId": "matt-mitchell-music-co",
+      "status": "player-verified",
+      "note": "Original McMenamins event lists Matt Mitchell Music Co. 4–6 pm; exact band project and existing verified player.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.mattmitchellmusicco.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
       "id": "high-limit-room-l3x30k30xd-2027-01-23",
       "title": "Death Parade / Muñeca / guest",
       "venue": "High Limit Room",
@@ -9212,10 +9569,10 @@
   "acts": [
     {
       "name": "No Leaders, Please!",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "Original Seattle venue bill corroborates the touring artists and links their social profiles; no independently verified Bandcamp release.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+      "researchUrl": "https://chopsuey.com/tm-event/dead-butterflies/"
     },
     {
       "artistId": "let-them-eat-horses-oakland",
@@ -9228,16 +9585,16 @@
     {
       "name": "Absence Of",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "note": "A purported artist-posted release is a research lead only; official Bandcamp page and identity could not be independently verified. No link or player attached.",
       "checkedAt": "2026-12-27",
       "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
     },
     {
       "name": "The May After",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "Original Seattle venue bill corroborates the touring artists and links their social profiles; no independently verified Bandcamp release.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/qpxvngm19e"
+      "researchUrl": "https://chopsuey.com/tm-event/dead-butterflies/"
     },
     {
       "artistId": "left-on-read-pdx",
@@ -10806,50 +11163,51 @@
     ]
   },
   {
-    "occurrences": [
-      {
-        "id": "auto-turn-turn-turn-2026-12-31-bd7f5be03643",
-        "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
-        "venue": "Turn! Turn! Turn!",
-        "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
-        "date": "2026-12-31"
-      }
-    ],
-    "scope": "music",
-    "sourceUrl": "https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/",
-    "checkedAt": "2026-12-22",
-    "rosterComplete": true,
-    "notes": "Original promoter confirms four named acts.",
-    "acts": [
-      {
-        "name": "Dirt Twins",
-        "status": "searched-unverified",
-        "researchUrl": "https://themidnightsocietypdx.net/the-sx/fluid-druid-with-heirloom-monsters-and-dirt-twins",
-        "note": "Earlier venue identifies five-piece; no artist catalog independently identified.",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "artistId": "the-fur-coats-pdx",
-        "name": "The Fur Coats",
-        "status": "link-verified",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "artistId": "sad-horse-pdx",
-        "name": "Sad Horse",
-        "status": "link-verified",
-        "researchUrl": "https://sadhorse.bandcamp.com/album/greatest-hits",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "artistId": "rllrbll-pdx",
-        "name": "RLLRBLL",
-        "status": "link-verified",
-        "researchUrl": "https://rllrbll.bandcamp.com/track/lanegan-21",
-        "checkedAt": "2026-12-22"
-      }
-    ]
-  },
+  "occurrences": [
+    {
+      "id": "auto-turn-turn-turn-2026-12-31-bd7f5be03643",
+      "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
+      "venue": "Turn! Turn! Turn!",
+      "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original promoter confirms four named acts.",
+  "acts": [
+    {
+      "name": "Dirt Twins",
+      "status": "embed-needed",
+      "researchUrl": "https://dirttwins.bandcamp.com/album/dirt-twins",
+      "note": "Exact artist-owned Portland band release; numeric player reference remains unverified.",
+      "checkedAt": "2026-12-27",
+      "artistId": "dirt-twins-pdx"
+    },
+    {
+      "artistId": "the-fur-coats-pdx",
+      "name": "The Fur Coats",
+      "status": "link-verified",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "artistId": "sad-horse-pdx",
+      "name": "Sad Horse",
+      "status": "link-verified",
+      "researchUrl": "https://sadhorse.bandcamp.com/album/greatest-hits",
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "artistId": "rllrbll-pdx",
+      "name": "RLLRBLL",
+      "status": "link-verified",
+      "researchUrl": "https://rllrbll.bandcamp.com/track/lanegan-21",
+      "checkedAt": "2026-12-22"
+    }
+  ]
+},
   {
     "occurrences": [
       {
@@ -11367,37 +11725,37 @@
     ]
   },
   {
-    "occurrences": [
-      {
-        "id": "auto-the-off-beat-2026-12-27-de4871b7f806",
-        "title": "12/27 Jack 10, Pomegranate",
-        "venue": "The Off Beat",
-        "url": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
-        "date": "2026-12-27"
-      }
-    ],
-    "scope": "music",
-    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
-    "checkedAt": "2026-12-22",
-    "rosterComplete": true,
-    "notes": "Original ticket titles two artists.",
-    "acts": [
-      {
-        "name": "Jack 10",
-        "status": "identity-hold",
-        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
-        "note": "Original bill confirms name; no reliable catalog found.",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "name": "Pomegranate",
-        "status": "identity-hold",
-        "researchUrl": "https://pomegranateband.bandcamp.com/music",
-        "note": "Search returned Oakland band; no independently confirmed connection to this Portland bill.",
-        "checkedAt": "2026-12-22"
-      }
-    ]
-  },
+  "occurrences": [
+    {
+      "id": "auto-the-off-beat-2026-12-27-de4871b7f806",
+      "title": "12/27 Jack 10, Pomegranate",
+      "venue": "The Off Beat",
+      "url": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-27-jack-10-pomegranate-december-27-2026-822359",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original ticket titles two artists.",
+  "acts": [
+    {
+      "name": "Jack 10",
+      "status": "searched-unverified",
+      "researchUrl": "https://linktr.ee/jack10band.official",
+      "note": "Portland funk/soul/jazz band's official link hub identifies its recording links but no verified Bandcamp release; not evidence of absence.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Pomegranate",
+      "status": "identity-hold",
+      "researchUrl": "https://pomegranateband.bandcamp.com/music",
+      "note": "Search returned Oakland band; no independently confirmed connection to this Portland bill.",
+      "checkedAt": "2026-12-22"
+    }
+  ]
+},
   {
     "occurrences": [
       {

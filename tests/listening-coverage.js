@@ -749,7 +749,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["left-on-read-pdx","let-them-eat-horses-oakland","beast-parade-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","left-on-read-pdx","let-them-eat-horses-oakland","renato-caranto-pdx","dirt-twins-pdx","beast-parade-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -813,4 +813,38 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const fest=snapshot.find(e=>e.id==="high-limit-two-piece-fest-2027-02-06");
  assert.equal(fest.startsAt,"2027-02-06T12:00:00-08:00");
  assert.equal(reviewedListeningBill(fest).acts.length,15);
+}
+
+
+// Date first, then editorial genre and venue; an easy embed must never jump
+// an earlier unknown roster or a same-date core-genre obligation.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const a=coverage(snapshot,"2026-12-27"), q=a.reviewQueue;
+ assert(q.length>0);
+ for(let i=1;i<q.length;i++){
+  assert(q[i-1].date<=q[i].date,"Local date outranks all ease, genre and venue considerations");
+  if(q[i-1].date===q[i].date){
+   assert(q[i-1].genreTier<=q[i].genreTier,"Apply editorial genre preference within each date");
+   const rank={preferred:0,scene:1,unregistered:1,secondary:2};
+   if(q[i-1].genreTier===q[i].genreTier) assert(rank[q[i-1].venuePreference]<=rank[q[i].venuePreference]);
+  }
+ }
+ const unknown=q.find(e=>e.scope==="unreviewed");
+ assert(unknown&&unknown.rosterUnverified&&!unknown.actionableEmbeds.length,"Unclassified scope gaps remain visible without asserting a performer");
+ assert(q.findIndex(e=>e.title==="Genesis")<q.findIndex(e=>e.title==="CONCRETE LEAF // EACH BOTH"),"Same-day core identity hold stays ahead of an easy link");
+ assert(q.findIndex(e=>e.title==="CONCRETE LEAF // EACH BOTH")<q.findIndex(e=>e.title.startsWith("No Leaders, Please!")),"Tonight's gap precedes tomorrow's core bill");
+ assert(report(a).indexOf("User-priority review queue")<report(a).indexOf("Verified links awaiting"));
+ const dry=snapshot.find(e=>e.id==="auto-crystal-ballroom-2027-01-02-c556e909959f");
+ assert.deepEqual(program.prepare([dry])[0].musicLineup.map(x=>[x.artistId,program.playerType(x)]),[["camp-crush-pdx",["album","1365526493"]],["matt-mitchell-music-co",["album","3563388462"]]]);
+ assert(!program.prepare([{...dry,id:"unverified-dry-copy"}])[0].musicLineup?.length,"Exact dated source binding, not a title or artist-name guess");
+ const each=a.events.find(e=>e.id==="auto-alberta-street-pub-2026-12-27-ea79d446e970");
+ assert(each.reviewed); assert.equal(each.acts.find(x=>x.name==="Each Both").status,"embed-needed");
+ assert.equal(each.playable.length,0,"A verified artist release URL does not establish a player ID");
+ const dirt=a.events.find(e=>e.id==="auto-turn-turn-turn-2026-12-31-bd7f5be03643");
+ assert.equal(dirt.playable.length,3); assert(dirt.linkOnly.some(x=>x.artistId==="dirt-twins-pdx"));
+ const sean=a.events.find(e=>e.id==="auto-jack-london-revue-2026-12-29-d3a54ad007e5");
+ assert(sean.actionableEmbeds.some(x=>x.artistId==="renato-caranto-pdx"),"Occurrence-specific ensemble deferral does not suppress other bills");
 }
