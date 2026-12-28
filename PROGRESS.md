@@ -4,6 +4,16 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 28 — Havalina original bills, NYE details and verified players (proposed)
+
+#417 and #418 merged; [publication run 52255202399](https://github.com/julegan/shows/actions/runs/52255202399) and [refresh run 52255202461](https://github.com/julegan/shows/actions/runs/52255202461) completed successfully. No schedule or trusted-source changes.
+
+Reviewed [Havalina's official event calendar](https://havalinapdx.com/events), eleven individually dated music bills December 29–January 12, including the two December 31 sets, with exact local listed clocks and original NYE flyer. Unknown prices/age policies stay unknown. Register the room as editorially active scene coverage and scout-watch; its public calendar adapter still requires validation. Ambiguous program titles remain held; no automatic importer enablement. Source confirms December 28 Off Beat Saratoga St. Band / Dovetail / Ona concert and Roseland December 31 Bridge City Sinners 8 PM doors / 9 PM show. Exact reviewed format evidence survives classification refresh.
+
+Three newly verified published Bandcamp reference IDs, four artist appearances: Werewolf Diet Landmine Territory (1328733735, Maximum Rocknroll); Ligature Marks original Set Oceans on Fire (3494987019, The Circle Pit; not deluxe edition); Pete Krebs All My Friends Are Ghosts (775260815, Oregon ArtsWatch; both reviewed Havalina dates). Each original published player links back to the exact artist-owned release; playback itself not tested. Renée Muzquiz and Jet Black Pearl retain independently verified release links, not invented player IDs.
+
+December 28 snapshot audit: P0 20→21 music/holds, 5 with player unchanged, 10 with link/player unchanged. P1 94→99 music/holds, 30 with player unchanged, 39→40 with link/player, playable artist occurrences 51→52. P2 111→116 music/holds, 8→11 with player, 19→22 with link/player, playable artist occurrences 12→15. New coverage legitimately introduces unresolved rosters/embeds; nine immediate link-only appearances remain. No user action required for this pass.
+
 ## December 27 — original support rosters and High Water Mark classification (proposed)
 
 #416 merged at `57d2a095`; [production run 52250013367](https://github.com/julegan/shows/actions/runs/52250013367) verified the published bytes and receipt. [Refresh run 52250013371](https://github.com/julegan/shows/actions/runs/52250013371) completed with zero canonical new records; 158 source holds are not necessarily missing shows. Stumptown HTTP 403 and Lonely God incomplete original details remain explicit source exceptions, not empty calendars. Afton original organizer/ticket evidence remains incomplete; existing [owner/vendor dependency #75](https://github.com/julegan/shows/issues/75) is unchanged. No automatic publication or provider access changes.

@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-27",
+  "sourceCheckedAt": "2026-12-28",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2738,
-  "addedOccurrences": 1,
-  "batchId": "2026-12-27-nye-original-reconciliation",
+  "totalOccurrences": 2749,
+  "addedOccurrences": 11,
+  "batchId": "2026-12-28-havalina-and-listening",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -460,11 +460,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-27-high-limit-followup-roster",
       "addedOccurrences": 8
+    },
+    {
+      "batchId": "2026-12-27-nye-original-reconciliation",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 1,
+  "newLiveBills": 11,
   "newDjNights": 0,
-  "musicOccurrences": 1079
+  "musicOccurrences": 1090
 };
 window.SHOWS_EVENTS = [
   {
@@ -70420,16 +70424,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-the-off-beat-2026-12-28-31b67e5831df",
     "title": "The Saratoga St. Band, Dovetail, Ona",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "The Saratoga St. Band · Dovetail · Ona",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Format needs confirmation",
+      "Live music",
       "Source-confirmed show time"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "eventFormat": "live",
+    "classificationEvidence": "Official dated Friends of Noise listing names three live acts and expressly separates 6:30 PM doors and 7 PM show.",
+    "classificationSourceUrl": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
     "startTimeKind": "show",
     "startsAt": "2026-12-28T19:00:00-08:00",
     "endsAt": null,
@@ -70443,15 +70447,15 @@ window.SHOWS_EVENTS = [
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked current date-specific original venue event detail and explicit source labels.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
         "kind": "organizer",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-28",
         "originalCategories": []
       }
     ],
@@ -70472,15 +70476,32 @@ window.SHOWS_EVENTS = [
       "status": "source-confirmed",
       "sourceId": "the-off-beat",
       "sourceUrl": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-28",
       "fields": [
         "startTimeKind",
         "tags",
         "doorsAt",
-        "age"
+        "age",
+        "eventFormat",
+        "classificationEvidence",
+        "sourcePerformers"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
-    }
+    },
+    "sourcePerformers": [
+      {
+        "name": "The Saratoga St. Band",
+        "urls": []
+      },
+      {
+        "name": "Dovetail",
+        "urls": []
+      },
+      {
+        "name": "Ona",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-alberta-rose-theatre-2026-12-28-8243908a1e2d",
@@ -70791,6 +70812,65 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283"
   },
   {
+    "id": "havalina-2026-12-29-free-range",
+    "title": "Free Range",
+    "subtitle": "Free Range",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Folk & bluegrass"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Artist's own Portland bluegrass group calendar confirms this specific Havalina date.",
+    "classificationSourceUrl": "https://freerangepickin.net/shows",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-29T18:00:00-08:00",
+    "endsAt": "2026-12-29T20:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists Free Range with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist evidence",
+        "url": "https://freerangepickin.net/shows",
+        "kind": "artist",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Free Range",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    }
+  },
+  {
     "id": "laurelthirst-public-house-the-walkaways-2026-12-29",
     "title": "The Walkaways",
     "subtitle": "Original event listing · editorial review",
@@ -71009,63 +71089,6 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
-    "id": "auto-als-den-2026-12-29-a2f8c7e1b296",
-    "title": "Off the Cuff",
-    "subtitle": "Improvised stand-up comedy",
-    "category": "Performance",
-    "tags": [
-      "Comedy"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Exact dated McMenamins detail identifies improvised stand-up comedy, not music.",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-29T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "Free",
-    "free": true,
-    "age": "21+",
-    "description": "Improvised stand-up comedy with audience-supplied prompts.",
-    "source": "Al’s Den",
-    "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den",
-        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "McMenamins dated event detail",
-        "url": "https://www.mcmenamins.com/events/277593",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
-      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
-      "origin": "official-venue-calendar",
-      "credit": "McMenamins original room event image",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-27",
-    "discovery": {
-      "sourceId": "als-den",
-      "method": "primary-source-collection"
-    },
-    "classificationSourceUrl": "https://www.mcmenamins.com/events/277593"
-  },
-  {
     "id": "high-limit-room-1o91nry6je-2026-12-29",
     "title": "Mile45 Mixed Bill Toy Drive",
     "subtitle": "Original event listing · editorial review",
@@ -71124,6 +71147,63 @@ window.SHOWS_EVENTS = [
         "https://aftontickets.com/event/buyticket/1o91nry6je"
       ]
     }
+  },
+  {
+    "id": "auto-als-den-2026-12-29-a2f8c7e1b296",
+    "title": "Off the Cuff",
+    "subtitle": "Improvised stand-up comedy",
+    "category": "Performance",
+    "tags": [
+      "Comedy"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Exact dated McMenamins detail identifies improvised stand-up comedy, not music.",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-29T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Improvised stand-up comedy with audience-supplied prompts.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "McMenamins dated event detail",
+        "url": "https://www.mcmenamins.com/events/277593",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/277593"
   },
   {
     "id": "auto-showdown-2026-12-29-2fe4073010a9",
@@ -72754,6 +72834,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "havalina-2026-12-31-the-great-north-string-band",
+    "title": "The Great North String Band",
+    "subtitle": "The Great North String Band",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue identifies the string band and an independently documented local band's performance.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T18:00:00-08:00",
+    "endsAt": "2026-12-31T20:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists The Great North String Band with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "The Great North String Band",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    }
+  },
+  {
     "id": "auto-atlantis-lounge-2026-12-31-b9202c592a02",
     "title": "The Mantis",
     "subtitle": "Source-discovered venue event · details need review",
@@ -73716,6 +73845,66 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/"
   },
   {
+    "id": "havalina-2026-12-31-a-rockin-new-year-s-eve-party-with-the-cosmonots-soundbucket",
+    "title": "A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket",
+    "subtitle": "The Cosmonots · Soundbucket",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Official NYE party lists both bands, an overnight interval and admission.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/nye2026",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2027-01-01T01:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": "$15 per person; 2 for $27",
+    "free": false,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket with an explicit date and local start and end time. Admission $15 per person or two for $27.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/nye2026",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/nye2026",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "The Cosmonots",
+        "urls": []
+      },
+      {
+        "name": "Soundbucket",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    },
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/64bad396e6ad2c1216a9ada5/fd61ecfc-bb1f-4731-98ce-323354b2712e/No%2BQR%2BCode%2BVersion%2BHavalina%2B12-31-2026%2BNYE%2Bw%2BQR%2BCode.png",
+      "sourceUrl": "https://havalinapdx.com/events/nye2026",
+      "origin": "official-event-page",
+      "credit": "Havalina — original event flyer",
+      "usageApproved": null
+    }
+  },
+  {
     "id": "review-no-fun-2026-12-31-d5542b779791",
     "title": "A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative",
     "subtitle": "Music",
@@ -74546,14 +74735,15 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Music",
-      "Time needs confirmation"
+      "Live music",
+      "Source-confirmed show time"
     ],
     "musicStyles": [
       "Jazz",
       "Folk & bluegrass"
     ],
     "eventFormat": "live",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
     "venue": "Roseland Theater",
@@ -74565,15 +74755,15 @@ window.SHOWS_EVENTS = [
     "source": "Roseland Theater",
     "url": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked current date-specific original venue event detail and explicit source labels.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Roseland Theater",
         "url": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-28",
         "originalCategories": []
       }
     ],
@@ -74604,7 +74794,20 @@ window.SHOWS_EVENTS = [
         "name": "Roselit Bone",
         "urls": []
       }
-    ]
+    ],
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "sourceDetailsReview": {
+      "status": "source-confirmed",
+      "sourceId": "roseland",
+      "sourceUrl": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+      "checkedAt": "2026-12-28",
+      "fields": [
+        "startTimeKind",
+        "doorsAt",
+        "tags"
+      ],
+      "evidence": "Original Roseland dated event: 8 PM doors; 9 PM show."
+    }
   },
   {
     "id": "auto-mississippi-polaris-2026-12-31-6c59fc829cb6",
@@ -75068,6 +75271,73 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://mississippipizza.com/event/mr-hoo-3/"
+  },
+  {
+    "id": "havalina-2027-01-01-renee-muzquiz-stephanie-strange",
+    "title": "Renée Muzquiz, Stephanie Strange",
+    "subtitle": "Renée Muzquiz · Stephanie Strange",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Rock",
+      "Pop",
+      "Singer-songwriter"
+    ],
+    "musicStyles": [
+      "Rock",
+      "Pop",
+      "Singer-songwriter"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue lists both performers; Muzquiz's Portland artist catalog explicitly describes indie rock, indie pop and singer-songwriter.",
+    "classificationSourceUrl": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T18:00:00-08:00",
+    "endsAt": "2027-01-01T20:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists Renée Muzquiz, Stephanie Strange with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist evidence",
+        "url": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+        "kind": "artist",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Renée Muzquiz",
+        "urls": []
+      },
+      {
+        "name": "Stephanie Strange",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    }
   },
   {
     "id": "kennedy-school-gymnasium-rosebolt-2027-01-01",
@@ -76020,6 +76290,55 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "havalina-2027-01-02-bat-water-trio",
+    "title": "Bat Water Trio",
+    "subtitle": "Bat Water Trio",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Exact official venue date identifies a live trio. Genre and catalog identity are unverified.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T18:00:00-08:00",
+    "endsAt": "2027-01-02T20:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists Bat Water Trio with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Bat Water Trio",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
     }
   },
   {
@@ -77738,6 +78057,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "havalina-2027-01-03-yascha-noonberg-mike-danner",
+    "title": "Yascha Noonberg & Mike Danner",
+    "subtitle": "Yascha Noonberg · Mike Danner",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue names both musicians. No specific genre or recording attributed to this collaboration.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T16:00:00-08:00",
+    "endsAt": "2027-01-03T18:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists Yascha Noonberg & Mike Danner with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Yascha Noonberg",
+        "urls": []
+      },
+      {
+        "name": "Mike Danner",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    }
+  },
+  {
     "id": "music-millennium-mitch-whitaker-band-2027-01-03",
     "title": "Mitch Whitaker Band — In-store performance & signing",
     "subtitle": "Original source · editorial review",
@@ -78976,6 +79348,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "havalina-2027-01-05-the-great-st-johns-train-wreck-featuring-pete-krebs",
+    "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+    "subtitle": "Pete Krebs",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue names the Great St. Johns Train Wreck featuring Pete Krebs; Krebs' artist site independently confirms his musical identity and multiple ensembles.",
+    "classificationSourceUrl": "https://www.heypetekrebs.com/contact",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-05T19:00:00-08:00",
+    "endsAt": "2027-01-05T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists The Great St. Johns Train Wreck, featuring Pete Krebs with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist evidence",
+        "url": "https://www.heypetekrebs.com/contact",
+        "kind": "artist",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Pete Krebs",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    }
+  },
+  {
     "id": "auto-atlantis-lounge-2027-01-05-3ae8fa4e9603",
     "title": "Atlantis Open Mic",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79432,6 +79860,58 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc"
+  },
+  {
+    "id": "havalina-2027-01-06-sunny-south-bluegrass-band",
+    "title": "Sunny South Bluegrass Band",
+    "subtitle": "Sunny South Bluegrass Band",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Folk & bluegrass"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly names a bluegrass band.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-06T18:00:00-08:00",
+    "endsAt": "2027-01-06T20:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists Sunny South Bluegrass Band with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Sunny South Bluegrass Band",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    }
   },
   {
     "id": "auto-als-den-2027-01-06-abd2cbedfbf6",
@@ -82293,6 +82773,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "havalina-2027-01-09-josh-makosky",
+    "title": "Josh Makosky",
+    "subtitle": "Josh Makosky",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Official venue names musician Josh Makosky, whose official artist site confirms Portland artist identity. No group lineup inferred.",
+    "classificationSourceUrl": "https://www.joshmakosky.com/",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T16:00:00-08:00",
+    "endsAt": "2027-01-09T18:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists Josh Makosky with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/josh-makosky",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/josh-makosky",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist evidence",
+        "url": "https://www.joshmakosky.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Josh Makosky",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
+    }
+  },
+  {
     "id": "auto-holocene-2027-01-09-738c8b5a1b02",
     "title": "RHYTHM IS A DANCER: An early evening 90s Dance Party hosted by SNAP!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -82671,6 +83207,65 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
+    }
+  },
+  {
+    "id": "havalina-2027-01-09-jet-black-pearl",
+    "title": "Jet Black Pearl",
+    "subtitle": "Jet Black Pearl",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Singer-songwriter"
+    ],
+    "musicStyles": [
+      "Singer-songwriter"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Venue names solo artist; artist biography confirms songwriter and performer Jetty Swart.",
+    "classificationSourceUrl": "https://www.jetblackpearl.com/about",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": "2027-01-09T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists Jet Black Pearl with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist evidence",
+        "url": "https://www.jetblackpearl.com/about",
+        "kind": "artist",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Jet Black Pearl",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
     }
   },
   {
@@ -85281,6 +85876,62 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "havalina-2027-01-12-the-great-st-johns-train-wreck-featuring-pete-krebs",
+    "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+    "subtitle": "Pete Krebs",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue names the Great St. Johns Train Wreck featuring Pete Krebs; artist site confirms Krebs' musical identity and multiple ensembles.",
+    "classificationSourceUrl": "https://www.heypetekrebs.com/contact",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-12T19:00:00-08:00",
+    "endsAt": "2027-01-12T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "Not published",
+    "description": "Original Havalina calendar lists The Great St. Johns Train Wreck, featuring Pete Krebs with an explicit date and local start and end time.",
+    "source": "Havalina",
+    "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Editorially checked original date-specific venue event detail; listed start/end times, not inferred doors/show labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist evidence",
+        "url": "https://www.heypetekrebs.com/contact",
+        "kind": "artist",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "sourcePerformers": [
+      {
+        "name": "Pete Krebs",
+        "urls": []
+      }
+    ],
+    "addedIn": "2026-12-28-havalina-and-listening",
+    "discovery": {
+      "sourceId": "havalina",
+      "method": "editorial-original-detail"
     }
   },
   {
@@ -94413,6 +95064,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-l3x30k30xd-2027-01-23",
+    "title": "Death Parade / Muñeca / guest",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Death Parade / Muñeca. The organizer's heading names Orc, while the event description says Ogre; third act identity needs confirmation.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29906_701x397.46391797392710.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/l3x30k30xd",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster",
+    "doorsAt": "2027-01-23T19:00:00-08:00"
+  },
+  {
     "id": "auto-mission-theater-2027-01-23-161a18209b05",
     "title": "Jakki and The Pink Smudge with Fatal Femmes",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94691,58 +95394,6 @@ window.SHOWS_EVENTS = [
     ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
-  },
-  {
-    "id": "high-limit-room-l3x30k30xd-2027-01-23",
-    "title": "Death Parade / Muñeca / guest",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-23T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: Death Parade / Muñeca. The organizer's heading names Orc, while the event description says Ogre; third act identity needs confirmation.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/29906_701x397.46391797392710.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/l3x30k30xd",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster",
-    "doorsAt": "2027-01-23T19:00:00-08:00"
   },
   {
     "id": "the-get-down-come-back-to-earth-mac-miller-live-band-tribute-2027-01-23",
@@ -96050,6 +96701,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-street-pub-2027-01-26-9921a8c3043b",
+    "title": "Bridgetown Trivia on the Heated Patio!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-26T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. FREE EVENT ON OUR HEATED PATIO HOSTED BY BRIDGETOWN TRIVIA",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-24",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
+        "kind": "organizer",
+        "checkedAt": "2026-12-24",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1677884390790-SZINMBG9BBM062BPTXE3/Bridgetown+Trivia.jpg",
+      "sourceUrl": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Street Pub official event calendar",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-24",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "high-limit-room-girl-of-glass-2027-01-26",
     "tags": [
       "Live music"
@@ -96136,57 +96838,6 @@ window.SHOWS_EVENTS = [
     },
     "doorsAt": "2027-01-26T18:00:00-08:00",
     "subtitle": "Original event listing · editorial review"
-  },
-  {
-    "id": "auto-alberta-street-pub-2027-01-26-9921a8c3043b",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Other",
-    "tags": [
-      "Source-listed Other",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-26T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Alberta Street Pub",
-    "address": "1036 NE Alberta Street, Portland, OR 97211",
-    "neighborhood": "Alberta Arts District",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. FREE EVENT ON OUR HEATED PATIO HOSTED BY BRIDGETOWN TRIVIA",
-    "source": "Alberta Street Pub",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Alberta Street Pub",
-        "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
-        "kind": "organizer",
-        "checkedAt": "2026-12-24",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1677884390790-SZINMBG9BBM062BPTXE3/Bridgetown+Trivia.jpg",
-      "sourceUrl": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
-      "origin": "official-venue-calendar",
-      "credit": "Alberta Street Pub official event calendar",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-24",
-    "discovery": {
-      "sourceId": "alberta-street-pub",
-      "method": "primary-source-collection"
-    }
   },
   {
     "id": "auto-als-den-2027-01-26-f68c773a3d3d",
@@ -97196,6 +97847,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-street-pub-2027-01-28-e46493e42711",
+    "title": "DJ ASPEN",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-28T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER - FREE!",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-24",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
+        "kind": "organizer",
+        "checkedAt": "2026-12-24",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1798101060304-CXRRW6CLYKD89UVGZQMH/unsplash-image-DGKJzOmjyS4.jpg",
+      "sourceUrl": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Street Pub official event calendar",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-24",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "high-limit-room-empty-shell-casing-2027-01-28",
     "tags": [
       "Live music"
@@ -97275,57 +97977,6 @@ window.SHOWS_EVENTS = [
     },
     "doorsAt": "2027-01-28T18:30:00-08:00",
     "subtitle": "Original event listing · editorial review"
-  },
-  {
-    "id": "auto-alberta-street-pub-2027-01-28-e46493e42711",
-    "title": "DJ ASPEN",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-28T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Alberta Street Pub",
-    "address": "1036 NE Alberta Street, Portland, OR 97211",
-    "neighborhood": "Alberta Arts District",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER - FREE!",
-    "source": "Alberta Street Pub",
-    "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Alberta Street Pub",
-        "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
-        "kind": "organizer",
-        "checkedAt": "2026-12-24",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1798101060304-CXRRW6CLYKD89UVGZQMH/unsplash-image-DGKJzOmjyS4.jpg",
-      "sourceUrl": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
-      "origin": "official-venue-calendar",
-      "credit": "Alberta Street Pub official event calendar",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-24",
-    "discovery": {
-      "sourceId": "alberta-street-pub",
-      "method": "primary-source-collection"
-    }
   },
   {
     "id": "auto-jack-london-revue-2027-01-28-c4bc4677f1b7",
@@ -99436,6 +100087,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-g3xlk7y7j6-2027-01-30",
+    "title": "asthelifeleavesyoureyes — record release",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-30T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: asthelifeleavesyoureyes / Saint. Saint (Los Angeles) supports the record release.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/30100_701x397.36481797571708.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster",
+    "doorsAt": "2027-01-30T18:30:00-08:00"
+  },
+  {
     "id": "wilfs-billie-eidson-friends-2027-01-30",
     "title": "Billie Eidson & Friends",
     "subtitle": "Original event evidence · editorial review",
@@ -99630,58 +100333,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "als-den",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "high-limit-room-g3xlk7y7j6-2027-01-30",
-    "title": "asthelifeleavesyoureyes — record release",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-30T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: asthelifeleavesyoureyes / Saint. Saint (Los Angeles) supports the record release.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/30100_701x397.36481797571708.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster",
-    "doorsAt": "2027-01-30T18:30:00-08:00"
   },
   {
     "id": "auto-hawthorne-theatre-2027-01-30-50b281e936af",
@@ -113021,6 +113672,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-24-ddead812a8e0",
+    "title": "BYO Story",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-24T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "high-limit-room-madball-2027-02-24",
     "tags": [
       "Live music"
@@ -113107,57 +113809,6 @@ window.SHOWS_EVENTS = [
     },
     "doorsAt": "2027-02-24T18:00:00-08:00",
     "subtitle": "Original event listing · editorial review"
-  },
-  {
-    "id": "auto-als-den-2027-02-24-ddead812a8e0",
-    "title": "BYO Story",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2027-02-24T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
-    "source": "Al’s Den",
-    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den",
-        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
-      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
-      "origin": "official-venue-calendar",
-      "credit": "McMenamins original room event image",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-27",
-    "discovery": {
-      "sourceId": "als-den",
-      "method": "primary-source-collection"
-    }
   },
   {
     "id": "auto-alberta-rose-theatre-2027-02-24-b8cb2f325655",
@@ -121989,6 +122640,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-p79pp3o59k-2027-03-13",
+    "title": "Chamber / Concealer / Dream Fatigue",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-03-13T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Chamber / Concealer / Dream Fatigue. Chamber (Nashville), Concealer (Florida), Dream Fatigue (Massachusetts); locals and time TBA.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29903_701x397.62451796660375.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/p79pp3o59k",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster"
+  },
+  {
     "id": "muse-behavior-runway-2027-03-13",
     "title": "Muse Behavior Runway",
     "subtitle": "Independent designer runway · start time TBA",
@@ -122126,57 +122828,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "high-limit-room-p79pp3o59k-2027-03-13",
-    "title": "Chamber / Concealer / Dream Fatigue",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "date-only",
-    "startsAt": "2027-03-13T00:00:00-08:00",
-    "endsAt": null,
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: Chamber / Concealer / Dream Fatigue. Chamber (Nashville), Concealer (Florida), Dream Fatigue (Massachusetts); locals and time TBA.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/29903_701x397.62451796660375.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/p79pp3o59k",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster"
   },
   {
     "id": "auto-roseland-2027-03-13-9a21b6f0c218",
@@ -128683,6 +129334,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-3px8go5zj1-2027-03-30",
+    "title": "Truck Violence / Concrete Vehicles",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-30T20:00:00-07:00",
+    "endsAt": "2027-03-30T22:30:00-07:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Truck Violence / Concrete Vehicles. Local support TBA.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29482_701x397.62391794382305.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/3px8go5zj1",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster",
+    "doorsAt": "2027-03-30T19:00:00-07:00"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-30-fe62e0452d26",
     "title": "Wild Pink",
     "subtitle": "Truth Club",
@@ -128750,58 +129453,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "high-limit-room-3px8go5zj1-2027-03-30",
-    "title": "Truck Violence / Concrete Vehicles",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-03-30T20:00:00-07:00",
-    "endsAt": "2027-03-30T22:30:00-07:00",
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: Truck Violence / Concrete Vehicles. Local support TBA.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/29482_701x397.62391794382305.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/3px8go5zj1",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster",
-    "doorsAt": "2027-03-30T19:00:00-07:00"
   },
   {
     "id": "auto-high-water-2027-03-30-967bb1f30fe0",

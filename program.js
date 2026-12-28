@@ -149,6 +149,33 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "werewolf-diet-pdx": {
+    "name": "Werewolf Diet",
+    "release": "Landmine Territory",
+    "albumId": "1328733735",
+    "checkedAt": "2026-12-28",
+    "url": "https://werewolfdiet.bandcamp.com/album/landmine-territory-2",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/werewolf-diet/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1328733735/size=small/bgcol=ffffff/linkcol=0687f5/"
+  },
+  "ligature-marks-pdx": {
+    "name": "Ligature Marks",
+    "release": "Set Oceans on Fire",
+    "albumId": "3494987019",
+    "checkedAt": "2026-12-28",
+    "url": "https://ligaturemarks.bandcamp.com/album/set-oceans-on-fire",
+    "evidenceUrl": "https://thecirclepit.com/2018/08/ligature-marks-set-oceans-on-fire-ep-review/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=3494987019/size=large/bgcol=333333/linkcol=e99708/tracklist=false/artwork=small/transparent=true/"
+  },
+  "pete-krebs-pdx": {
+    "name": "Pete Krebs",
+    "release": "All My Friends Are Ghosts",
+    "albumId": "775260815",
+    "checkedAt": "2026-12-28",
+    "url": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "evidenceUrl": "https://archive.orartswatch.org/now-hear-this-september-edition/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=775260815/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/"
+  },
   "trans-panic-pdx": {
     "name": "Trans Panic",
     "release": "Songs for Tranarchists",

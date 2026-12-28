@@ -586,6 +586,18 @@
       "aliases": [],
       "notes": "Announced opening April 27 2027. Authorized AXS public venue roster and dated event detail pages supply performance and doors times; Monqui is a separate original promoter crosscheck. New venue is scene-priority, not automatically preferred for featuring.",
       "editorialPreference": "scene"
+    },
+    {
+      "id": "havalina",
+      "name": "Havalina",
+      "tier": "core",
+      "ingestionStatus": "adapter-needed",
+      "calendarUrl": "https://havalinapdx.com/events",
+      "aliases": [
+        "Havalina Cocktail Lounge"
+      ],
+      "notes": "Original St. Johns calendar confirms multiple dated live-music bills; exact individual event links and local listed clocks. Calendar also lists open mics and ambiguous activity titles. Scout review only until a validated adapter exists.",
+      "editorialPreference": "scene"
     }
   ],
   "supplementaryDiscovery": [
@@ -651,7 +663,8 @@
     "atlantis-lounge",
     "realm-pdx",
     "oregon-convention-center",
-    "stumptown-music-hall"
+    "stumptown-music-hall",
+    "havalina"
   ],
   "editorialPreferenceGroups": {
     "preferred": [
@@ -703,7 +716,8 @@
       "atlantis-lounge",
       "realm-pdx",
       "oregon-convention-center",
-      "stumptown-music-hall"
+      "stumptown-music-hall",
+      "havalina"
     ],
     "secondary": [
       "the-fixin-to",
@@ -764,6 +778,7 @@
     "atlantis-lounge",
     "realm-pdx",
     "oregon-convention-center",
-    "stumptown-music-hall"
+    "stumptown-music-hall",
+    "havalina"
   ]
 }

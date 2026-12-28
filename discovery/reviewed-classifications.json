@@ -387,6 +387,148 @@
       ],
       "evidenceUrl": "https://theslightestbits.bandcamp.com/",
       "note": "The organizer lists four billed acts; The Slightest Bits' own Portland artist page identifies its alternative rock."
+    },
+    {
+      "title": "The Saratoga St. Band, Dovetail, Ona",
+      "venue": "The Off Beat",
+      "date": "2026-12-28",
+      "url": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+      "note": "Official dated Friends of Noise listing names three live acts and expressly separates 6:30 PM doors and 7 PM show."
+    },
+    {
+      "title": "Free Range",
+      "venue": "Havalina",
+      "date": "2026-12-29",
+      "url": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+      "category": "Music",
+      "musicStyles": [
+        "Folk & bluegrass"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://freerangepickin.net/shows",
+      "note": "Artist's own Portland bluegrass group calendar confirms this specific Havalina date."
+    },
+    {
+      "title": "The Great North String Band",
+      "venue": "Havalina",
+      "date": "2026-12-31",
+      "url": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+      "note": "Original venue identifies the string band and an independently documented local band's performance."
+    },
+    {
+      "title": "A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket",
+      "venue": "Havalina",
+      "date": "2026-12-31",
+      "url": "https://havalinapdx.com/events/nye2026",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://havalinapdx.com/events/nye2026",
+      "note": "Official NYE party lists both bands, an overnight interval and admission."
+    },
+    {
+      "title": "Renée Muzquiz, Stephanie Strange",
+      "venue": "Havalina",
+      "date": "2027-01-01",
+      "url": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+      "category": "Music",
+      "musicStyles": [
+        "Rock",
+        "Pop",
+        "Singer-songwriter"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+      "note": "Original venue lists both performers; Muzquiz's Portland artist catalog explicitly describes indie rock, indie pop and singer-songwriter."
+    },
+    {
+      "title": "Bat Water Trio",
+      "venue": "Havalina",
+      "date": "2027-01-02",
+      "url": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+      "note": "Exact official venue date identifies a live trio. Genre and catalog identity are unverified."
+    },
+    {
+      "title": "Yascha Noonberg & Mike Danner",
+      "venue": "Havalina",
+      "date": "2027-01-03",
+      "url": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+      "note": "Original venue names both musicians. No specific genre or recording attributed to this collaboration."
+    },
+    {
+      "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+      "venue": "Havalina",
+      "date": "2027-01-05",
+      "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.heypetekrebs.com/contact",
+      "note": "Original venue names the Great St. Johns Train Wreck featuring Pete Krebs; Krebs' artist site independently confirms his musical identity and multiple ensembles."
+    },
+    {
+      "title": "Sunny South Bluegrass Band",
+      "venue": "Havalina",
+      "date": "2027-01-06",
+      "url": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+      "category": "Music",
+      "musicStyles": [
+        "Folk & bluegrass"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+      "note": "Original source explicitly names a bluegrass band."
+    },
+    {
+      "title": "Josh Makosky",
+      "venue": "Havalina",
+      "date": "2027-01-09",
+      "url": "https://havalinapdx.com/events/josh-makosky",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.joshmakosky.com/",
+      "note": "Official venue names musician Josh Makosky, whose official artist site confirms Portland artist identity. No group lineup inferred."
+    },
+    {
+      "title": "Jet Black Pearl",
+      "venue": "Havalina",
+      "date": "2027-01-09",
+      "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+      "category": "Music",
+      "musicStyles": [
+        "Singer-songwriter"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.jetblackpearl.com/about",
+      "note": "Venue names solo artist; artist biography confirms songwriter and performer Jetty Swart."
+    },
+    {
+      "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+      "venue": "Havalina",
+      "date": "2027-01-12",
+      "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+      "category": "Music",
+      "musicStyles": [],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.heypetekrebs.com/contact",
+      "note": "Original venue names the Great St. Johns Train Wreck featuring Pete Krebs; artist site confirms Krebs' musical identity and multiple ensembles."
     }
   ]
 }

@@ -3791,6 +3791,38 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "renee-muzquiz-pdx": {
+    "name": "Renée Muzquiz",
+    "url": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "identityUrls": [
+      "https://reneemuzquiz.bandcamp.com/"
+    ],
+    "basis": "Exact dated Havalina solo credit matches distinctive artist-owned Portland singer-songwriter catalog.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange"
+  },
+  "pete-krebs-pdx": {
+    "name": "Pete Krebs",
+    "url": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "identityUrls": [
+      "https://petekrebs.bandcamp.com/",
+      "https://www.heypetekrebs.com/"
+    ],
+    "basis": "Original dated Havalina lineup explicitly names Pete Krebs; artist website and Oregon ArtsWatch’s album review corroborate identity and published embed.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://archive.orartswatch.org/now-hear-this-september-edition/"
+  },
+  "jet-black-pearl-pdx": {
+    "name": "Jet Black Pearl",
+    "url": "https://jetblackpearl.bandcamp.com/album/flop",
+    "identityUrls": [
+      "https://jetblackpearl.bandcamp.com/",
+      "https://www.jetblackpearl.com/"
+    ],
+    "basis": "Original dated venue names Jet Black Pearl; artist website links own Bandcamp and documents artist identity.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.jetblackpearl.com/"
+  },
   "xbulletnymphx-pdx": {
     "name": "xBulletNymphx",
     "url": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep",
@@ -3898,9 +3930,9 @@
     "identityUrls": [
       "https://werewolfdiet.bandcamp.com/"
     ],
-    "basis": "Venue identifies act on same original bill; Portland punk/new-wave act and catalog corroborated by Maximum Rocknroll artist page.",
-    "checkedAt": "2026-12-27",
-    "evidenceUrl": "https://www.mcmenamins.com/events/279799-talks-to-plants"
+    "basis": "Venue identifies act on same original bill; Portland punk/new-wave act and catalog corroborated by Maximum Rocknroll artist page. Published editorial embed and its exact Bandcamp release target were corroborated.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/werewolf-diet/"
   },
   "uncanny-valley-girls-pdx": {
     "name": "Uncanny Valley Girls",
@@ -4191,14 +4223,14 @@
   },
   "ligature-marks-pdx": {
     "name": "Ligature Marks",
-    "url": "https://ligaturemarks.bandcamp.com/album/set-oceans-on-fire-deluxe-edition",
+    "url": "https://ligaturemarks.bandcamp.com/album/set-oceans-on-fire",
     "identityUrls": [
       "https://ligaturemarks.bandcamp.com/",
       "https://www.ligaturemarks.com/"
     ],
-    "basis": "Exact venue bill and distinctive artist-owned Portland catalog.",
-    "checkedAt": "2026-12-27",
-    "evidenceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/"
+    "basis": "Exact venue bill and distinctive artist-owned Portland catalog. Published editorial embed and its exact Bandcamp release target were corroborated.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://thecirclepit.com/2018/08/ligature-marks-set-oceans-on-fire-ep-review/"
   },
   "pitch-black-mass-or": {
     "name": "Pitch Black Mass",
@@ -9271,6 +9303,302 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "havalina-2026-12-29-free-range",
+      "title": "Free Range",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+      "date": "2026-12-29"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Free Range",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2026-12-31-the-great-north-string-band",
+      "title": "The Great North String Band",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "The Great North String Band",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2026-12-31-a-rockin-new-year-s-eve-party-with-the-cosmonots-soundbucket",
+      "title": "A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/nye2026",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/nye2026",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "The Cosmonots",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/nye2026",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    },
+    {
+      "name": "Soundbucket",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/nye2026",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-01-renee-muzquiz-stephanie-strange",
+      "title": "Renée Muzquiz, Stephanie Strange",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+      "date": "2027-01-01"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Renée Muzquiz",
+      "artistId": "renee-muzquiz-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://reneemuzquiz.bandcamp.com/album/the-clearing"
+    },
+    {
+      "name": "Stephanie Strange",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-02-bat-water-trio",
+      "title": "Bat Water Trio",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Bat Water Trio",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-03-yascha-noonberg-mike-danner",
+      "title": "Yascha Noonberg & Mike Danner",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+      "date": "2027-01-03"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Yascha Noonberg",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    },
+    {
+      "name": "Mike Danner",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-05-the-great-st-johns-train-wreck-featuring-pete-krebs",
+      "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+      "date": "2027-01-05"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": false,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Pete Krebs",
+      "artistId": "pete-krebs-pdx",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-06-sunny-south-bluegrass-band",
+      "title": "Sunny South Bluegrass Band",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+      "date": "2027-01-06"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Sunny South Bluegrass Band",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-09-josh-makosky",
+      "title": "Josh Makosky",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/josh-makosky",
+      "date": "2027-01-09"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/josh-makosky",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Josh Makosky",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://havalinapdx.com/events/josh-makosky",
+      "note": "Original named billing verified; no matching independently verified Bandcamp recording. Do not attach similarly named artists."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-09-jet-black-pearl",
+      "title": "Jet Black Pearl",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+      "date": "2027-01-09"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Jet Black Pearl",
+      "artistId": "jet-black-pearl-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://jetblackpearl.bandcamp.com/album/flop"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "havalina-2027-01-12-the-great-st-johns-train-wreck-featuring-pete-krebs",
+      "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+      "venue": "Havalina",
+      "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+      "date": "2027-01-12"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": false,
+  "notes": "Original date-specific venue billing; only named and independently identified artists bound to a catalog. Unknown support or ensemble membership is not inferred.",
+  "acts": [
+    {
+      "name": "Pete Krebs",
+      "artistId": "pete-krebs-pdx",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts"
+    }
+  ]
+},
   {
     "occurrences": [
       {
@@ -9485,8 +9813,8 @@
     {
       "name": "Werewolf Diet",
       "artistId": "werewolf-diet-pdx",
-      "status": "link-verified",
-      "checkedAt": "2026-12-27",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
       "researchUrl": "https://werewolfdiet.bandcamp.com/album/landmine-territory-2"
     },
     {
@@ -10067,9 +10395,9 @@
     {
       "artistId": "ligature-marks-pdx",
       "name": "Ligature Marks",
-      "status": "link-verified",
-      "researchUrl": "https://ligaturemarks.bandcamp.com/album/set-oceans-on-fire-deluxe-edition",
-      "checkedAt": "2026-12-27"
+      "status": "player-verified",
+      "researchUrl": "https://ligaturemarks.bandcamp.com/album/set-oceans-on-fire",
+      "checkedAt": "2026-12-28"
     },
     {
       "name": "Foghorn",
