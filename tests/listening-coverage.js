@@ -757,7 +757,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx","dry-county-crooks-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx","dry-county-crooks-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -773,8 +773,8 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const prepared=program.prepare([emo])[0];
  assert.equal(reviewedListeningBill(emo).acts.length,7);
  assert.equal(prepared.musicLineup.length,3);
- assert.deepEqual(prepared.musicLineup.filter(program.playerType).map(a=>[a.artistId,program.playerType(a)]),[["its-you-its-me-and-theres-dancing-pdx",["album","145152687"]]]);
- assert.equal(prepared.musicLineup.filter(a=>!program.playerType(a)).length,2,"Link-only identities remain unplayable until verified");
+ assert.deepEqual(prepared.musicLineup.filter(program.playerType).map(a=>[a.artistId,program.playerType(a)]),[["left-on-read-pdx",["album","2505027842"]],["its-you-its-me-and-theres-dancing-pdx",["album","145152687"]]]);
+ assert.equal(prepared.musicLineup.filter(a=>!program.playerType(a)).length,1,"The remaining link-only identity stays unplayable until verified");
  assert(!program.prepare([{...emo,id:"unverified-copy"}])[0].musicLineup?.length,"No name-only or copied bill match");
  const pandemonium=batch.find(e=>e.id==="high-limit-room-3px8g540j1-2027-01-05");
  const house=program.prepare([pandemonium])[0].musicLineup.find(a=>a.artistId==="house-of-warmth-pdx");
@@ -963,7 +963,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   for(const artistId of artistIds){
    const match=lineup.find(a=>a.artistId===artistId);
    assert(match&&match.url,artistId+" exact dated identity");
-   assert.deepEqual(program.playerType(match),({"sweat-la":["album","401041978"],"neighborhood-brats-ca":["album","3139163203"]})[artistId]||null,artistId+" only independently published player IDs");
+   assert.deepEqual(program.playerType(match),({"sweat-la":["album","401041978"],"neighborhood-brats-ca":["album","3139163203"],"the-hugs-pdx":["album","1606784017"]})[artistId]||null,artistId+" only independently published player IDs");
    assert(!program.prepare([{...event,id:"copy-unknown",url:"https://example.org/changed",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
   }
   assert(reviewedListeningBill(event).rosterComplete,id+" published bill reviewed");
@@ -981,7 +981,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(day1.sourcePerformers.length,6); assert.equal(day2.sourcePerformers.length,6);
  assert(!day1.sourcePerformers.some(a=>day2.sourcePerformers.some(b=>a.name===b.name)));
  const updated=coverage(snapshot,"2026-12-27");
- assert.equal(updated.windows.P2.withBandcamp,18);assert.equal(updated.windows.P2.withPlayer,7);
+ assert.equal(updated.windows.P2.withBandcamp,19);assert.equal(updated.windows.P2.withPlayer,9);
 }
 
 // Published player references are accepted only on exact reviewed bills or
@@ -1008,10 +1008,10 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,26);assert.equal(a.windows.P2.withPlayer,7);
+ assert.equal(a.windows.P1.withPlayer,26);assert.equal(a.windows.P2.withPlayer,9);
  const dark=a.events.find(e=>e.id==="auto-black-water-2027-01-09-395a687be0ab");
- assert.deepEqual(dark.playable.map(x=>x.artistId),["unsheathed-glory-boston"]);
- assert.equal(dark.linkOnly.length,4);assert(!dark.rosterUnverified);
+ assert.deepEqual(dark.playable.map(x=>x.artistId),["unsheathed-glory-boston","malfet-seattle"]);
+ assert.equal(dark.linkOnly.length,3);assert(!dark.rosterUnverified);
  const obedient=a.events.find(e=>e.id==="auto-black-water-2027-01-03-dedf1f4b587e");
  assert.equal(obedient.linkOnly.length,1);
  assert.deepEqual(obedient.acts.filter(x=>x.status==="identity-hold").map(x=>x.name),["FO/PO","Miracle Max"]);
@@ -1021,4 +1021,37 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  }
  const six=a.events.find(e=>e.id==="midnight-mirroreye-rayon-2027-01-09");
  assert.deepEqual(six.playable.map(x=>x.artistId),["rayon-pdx"]);assert.equal(six.linkOnly.length,2);
+}
+
+// Independently published album IDs and new exact-bill identities, Dec 27 pass.
+{
+ const fs=require("node:fs"),path=require("node:path");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(path.join(__dirname,"../events.js"),"utf8")).events;
+ const specs=[
+  ["high-limit-room-qpxvngm19e-2026-12-28","left-on-read-pdx","2505027842","https://leftonreadpdx.bandcamp.com/album/it-bleeds-from-you","squarespace.com"],
+  ["auto-holocene-2027-01-03-7a64550f36b5","the-hugs-pdx","1606784017","https://thehugs.bandcamp.com/album/waking-up-in-the-future","thehugsportland.com"],
+  ["high-limit-room-57jml15w9v-2027-01-07","floral-patterns-pdx","1367994254","https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change","sophiesfloorboard.blogspot.com"],
+  ["auto-black-water-2027-01-09-395a687be0ab","malfet-seattle","961670542","https://malfet.bandcamp.com/album/the-way-to-avalon","thesoundnottheword.wordpress.com"]
+ ];
+ for(const [id,artistId,albumId,url,host] of specs){
+  const event=snapshot.find(e=>e.id===id),act=program.prepare([event])[0].musicLineup.find(a=>a.artistId===artistId);
+  assert.deepEqual(program.playerType(act),["album",albumId]);assert.equal(act.url,url);
+  assert(act.evidenceUrl.includes(host));assert(act.publishedEmbedUrl.includes("/album="+albumId+"/"));
+  assert(!program.prepare([{...event,id:"unreviewed-copy",url:"https://example.org/unrelated",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
+  const future=make("future-"+artistId,{title:act.name,sourcePerformers:[{name:act.name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),["album",albumId]);
+  const wrong=make("wrong-"+artistId,{title:act.name,sourcePerformers:[{name:act.name,urls:["https://unrelated.bandcamp.com/"]}]});
+  assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
+ }
+ const a=coverage(snapshot,"2026-12-27");
+ assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,6);
+ assert.equal(a.windows.P0.playableArtistOccurrences,7);
+ assert.equal(a.windows.P2.withPlayer,9);
+ const seven=a.events.find(e=>e.id==="high-limit-room-57jml15w9v-2027-01-07");
+ assert.deepEqual(seven.playable.map(x=>x.artistId),["floral-patterns-pdx"]);
+ assert.deepEqual(seven.linkOnly.map(x=>x.artistId),["sailor-set-sail-ca","stresser-eugene","dopamean-pdx"]);
+ assert.equal(seven.acts.find(x=>x.name==="Dear Eleanor").status,"identity-hold");
+ assert.equal(a.events.find(e=>e.id==="high-limit-room-bloody-new-year-s-eve-2026-12-31").acts.find(x=>x.name==="Crucible of Absolution").status,"searched-unverified");
+ const raw=snapshot.find(e=>e.id===seven.id);assert(raw.musicStyles.includes("Emo"));assert(raw.classificationSourceUrl.includes("floralpatterns.bandcamp.com"));
 }

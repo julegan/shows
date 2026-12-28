@@ -149,6 +149,42 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "left-on-read-pdx": {
+    "name": "Left On Read",
+    "release": "it bleeds from you",
+    "albumId": "2505027842",
+    "checkedAt": "2026-12-27",
+    "url": "https://leftonreadpdx.bandcamp.com/album/it-bleeds-from-you",
+    "evidenceUrl": "https://saxophone-chrysalis-wrcx.squarespace.com/blog/post-hardcore-sunday-001",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=2505027842/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/track=2753107027/transparent=true/"
+  },
+  "the-hugs-pdx": {
+    "name": "The Hugs",
+    "release": "Waking Up In The Future",
+    "albumId": "1606784017",
+    "checkedAt": "2026-12-27",
+    "url": "https://thehugs.bandcamp.com/album/waking-up-in-the-future",
+    "evidenceUrl": "https://thehugsportland.com/new-album",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=1606784017/size=large/bgcol=333333/linkcol=ffffff/package=3875061169/transparent=true/"
+  },
+  "floral-patterns-pdx": {
+    "name": "Floral Patterns",
+    "release": "The Time It Takes to Get From Place to Place and How People Change",
+    "albumId": "1367994254",
+    "checkedAt": "2026-12-27",
+    "url": "https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change",
+    "evidenceUrl": "https://sophiesfloorboard.blogspot.com/2019/05/?m=1",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=1367994254/size=large/bgcol=ffffff/linkcol=0687f5/package=1833432054/transparent=true/"
+  },
+  "malfet-seattle": {
+    "name": "Malfet",
+    "release": "The Way to Avalon",
+    "albumId": "961670542",
+    "checkedAt": "2026-12-27",
+    "url": "https://malfet.bandcamp.com/album/the-way-to-avalon",
+    "evidenceUrl": "https://thesoundnottheword.wordpress.com/2019/07/04/review-malfet-the-way-to-avalon/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=961670542/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/"
+  },
   "dreckig-pdx": {
     "name": "Dreckig",
     "release": "Digital Exposure",

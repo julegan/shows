@@ -3,6 +3,19 @@
   "policy": "Exact original event URL, event title, venue, and local date are required; external links are human-reviewed format/genre evidence, never blind genre inference. No arbitrary other events are labeled from venue or artist reputation. Added eight exact 2026 High Water Mark original event IDs after independent concert-format verification; generic recurring activities are not reclassified.",
   "reviewedAt": "2026-11-02",
   "entries": [
+    {
+      "title": "Sailor Set Sail • Floral Patterns • Dear Eleanor • Stresser • Dopamean",
+      "venue": "High Limit Room",
+      "date": "2027-01-07",
+      "url": "https://aftontickets.com/event/buyticket/57jml15w9v",
+      "category": "Music",
+      "musicStyles": [
+        "Emo"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change",
+      "note": "Original dated ticket names Floral Patterns, Stresser and Dopamean; artist-owned Portland and Eugene emo/screamo catalogs corroborate genre. Exact source and local date required; no genre inferred for unresolved artists."
+    },
   {
     "title": "OBEDIENT // FO/PO // MIRACLE MAX",
     "venue": "Black Water",

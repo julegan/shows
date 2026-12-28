@@ -2,6 +2,21 @@
 (() => {
   "use strict";
   const bills = {
+  "high-limit-room-57jml15w9v-2027-01-07": {
+    "title": "Sailor Set Sail • Floral Patterns • Dear Eleanor • Stresser • Dopamean",
+    "venue": "High Limit Room",
+    "date": "2027-01-07",
+    "eventUrl": "https://aftontickets.com/event/buyticket/57jml15w9v",
+    "styles": [
+      "Emo"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change",
+    "basis": "Original dated ticket bill names Floral Patterns, Stresser and Dopamean; Portland screamo/emo and Eugene emo artist-owned releases substantiate emo, independently corroborated by Floral Patterns release coverage. Other artist styles not inferred.",
+    "checkedAt": "2026-12-27"
+  },
   "auto-showdown-2026-12-29-2fe4073010a9": {
     "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
     "venue": "The Showdown",
@@ -3729,6 +3744,46 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "sailor-set-sail-ca": {
+    "name": "Sailor Set Sail",
+    "url": "https://sailorsetsail.bandcamp.com/album/sailor-set-sail-2",
+    "identityUrls": [
+      "https://sailorsetsail.bandcamp.com/"
+    ],
+    "basis": "Original dated High Limit bill contains the distinctive band name; Heartfelt Records publishes this artist-specific album link, artist catalog names San Gregorio, California, and the Jan 9 Seattle bill corroborates the same touring act and Dear Eleanor.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://heartfeltrecords.bigcartel.com/product/sailor-set-sail-st"
+  },
+  "floral-patterns-pdx": {
+    "name": "Floral Patterns",
+    "url": "https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change",
+    "identityUrls": [
+      "https://floralpatterns.bandcamp.com/"
+    ],
+    "basis": "Original dated High Limit bill and artist-owned Portland screamo catalog match; independent review explicitly names the Portland act and release and publishes the album player.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://sophiesfloorboard.blogspot.com/2019/05/?m=1"
+  },
+  "stresser-eugene": {
+    "name": "Stresser",
+    "url": "https://stresserband.bandcamp.com/album/stresser",
+    "identityUrls": [
+      "https://stresserband.bandcamp.com/"
+    ],
+    "basis": "Original dated High Limit bill names the band; artist-owned Rat House Records release identifies Eugene group, emo and Portland-area tags; prior Polaris Hall show corroborates region.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://stresserband.bandcamp.com/album/stresser"
+  },
+  "dopamean-pdx": {
+    "name": "Dopamean",
+    "url": "https://dopamean.bandcamp.com/track/dynasty-demo",
+    "identityUrls": [
+      "https://dopamean.bandcamp.com/"
+    ],
+    "basis": "Original dated High Limit bill names the band; artist-owned release identifies four Portland emo musicians and tags emo, post-hardcore and screamo; distinct from unrelated similarly named solo hip-hop artist.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://dopamean.bandcamp.com/track/dynasty-demo"
+  },
   "unsheathed-glory-boston": {
     "name": "Unsheathed Glory",
     "url": "https://unsheathedglory.bandcamp.com/album/featherfey",
@@ -9030,9 +9085,10 @@
       {
         "name": "Malfet",
         "artistId": "malfet-seattle",
-        "status": "link-verified",
-        "researchUrl": "https://malfet.bandcamp.com/album/the-way-to-avalon",
-        "checkedAt": "2026-12-27"
+        "status": "player-verified",
+        "researchUrl": "https://thesoundnottheword.wordpress.com/2019/07/04/review-malfet-the-way-to-avalon/",
+        "checkedAt": "2026-12-27",
+        "note": "Published player resolves to matching artist-owned release; exact original dated lineup already reviewed. No playback assertion."
       }
     ]
   },
@@ -9172,9 +9228,10 @@
     {
       "artistId": "the-hugs-pdx",
       "name": "The Hugs",
-      "status": "link-verified",
-      "researchUrl": "https://thehugs.bandcamp.com/album/waking-up-in-the-future",
-      "checkedAt": "2026-12-27"
+      "status": "player-verified",
+      "researchUrl": "https://thehugsportland.com/new-album",
+      "checkedAt": "2026-12-27",
+      "note": "Published player resolves to matching artist-owned release; exact original dated lineup already reviewed. No playback assertion."
     },
     {
       "artistId": "brites-pdx",
@@ -11455,10 +11512,10 @@
     {
       "artistId": "left-on-read-pdx",
       "name": "Left On Read",
-      "status": "embed-needed",
-      "note": "Original ticket roster names the Portland band; artist-owned Portland profile describes heavy emo. Numeric player reference remains unverified.",
+      "status": "player-verified",
+      "note": "Published player resolves to matching artist-owned release; exact original dated lineup already reviewed. No playback assertion.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://leftonreadpdx.bandcamp.com/album/it-bleeds-from-you"
+      "researchUrl": "https://saxophone-chrysalis-wrcx.squarespace.com/blog/post-hardcore-sunday-001"
     },
     {
       "name": "One Gladiator, Fifty Leopards",
@@ -11548,10 +11605,10 @@
   "acts": [
     {
       "name": "Crucible of Absolution",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "Artist-owned site and previous original Blairally co-billing corroborate this Eugene deathcore/hardcore act; no independently verified Bandcamp catalog.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/el95045mj2"
+      "researchUrl": "https://crucibleofabsolutionofficial.com/"
     },
     {
       "name": "Gravesite",
@@ -11569,10 +11626,10 @@
     },
     {
       "name": "Four Dead Seasons",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "searched-unverified",
+      "note": "Artist-owned site and previous original Blairally co-billing corroborate Pacific Northwest metal band; no independently verified Bandcamp catalog.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/el95045mj2"
+      "researchUrl": "https://fourdeadseasons.com/bio"
     }
   ]
 },
@@ -11739,21 +11796,23 @@
   "sourceUrl": "https://aftontickets.com/event/buyticket/57jml15w9v",
   "checkedAt": "2026-12-27",
   "rosterComplete": true,
-  "notes": "Original ticket page confirms billed musical acts. Artist-level catalog research remains pending; no guessed recording IDs.",
+  "notes": "Original ticket page confirms all five billed acts. Four independently corroborated artist catalogs; Floral Patterns has a published player reference. Dear Eleanor remains unverified; no guessed recording IDs.",
   "acts": [
     {
+      "artistId": "sailor-set-sail-ca",
       "name": "Sailor Set Sail",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "link-verified",
+      "note": "Original dated High Limit bill contains the distinctive band name; Heartfelt Records publishes this artist-specific album link, artist catalog names San Gregorio, California, and the Jan 9 Seattle bill corroborates the same touring act and Dear Eleanor.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+      "researchUrl": "https://heartfeltrecords.bigcartel.com/product/sailor-set-sail-st"
     },
     {
+      "artistId": "floral-patterns-pdx",
       "name": "Floral Patterns",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "player-verified",
+      "note": "Original dated High Limit bill and artist-owned Portland screamo catalog match; independent review explicitly names the Portland act and release and publishes the album player.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+      "researchUrl": "https://sophiesfloorboard.blogspot.com/2019/05/?m=1"
     },
     {
       "name": "Dear Eleanor",
@@ -11763,18 +11822,20 @@
       "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
     },
     {
+      "artistId": "stresser-eugene",
       "name": "Stresser",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "link-verified",
+      "note": "Original dated High Limit bill names the band; artist-owned Rat House Records release identifies Eugene group, emo and Portland-area tags; prior Polaris Hall show corroborates region.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+      "researchUrl": "https://stresserband.bandcamp.com/album/stresser"
     },
     {
+      "artistId": "dopamean-pdx",
       "name": "Dopamean",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
+      "status": "link-verified",
+      "note": "Original dated High Limit bill names the band; artist-owned release identifies four Portland emo musicians and tags emo, post-hardcore and screamo; distinct from unrelated similarly named solo hip-hop artist.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/57jml15w9v"
+      "researchUrl": "https://dopamean.bandcamp.com/track/dynasty-demo"
     }
   ]
 },
