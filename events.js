@@ -464,7 +464,7 @@ window.SHOWS_DATASET = {
   ],
   "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1075
+  "musicOccurrences": 1076
 };
 window.SHOWS_EVENTS = [
   {
