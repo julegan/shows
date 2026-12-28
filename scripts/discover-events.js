@@ -384,7 +384,7 @@ function reconcile(existing,records){
   const confirmedAladdin=[a,b].every(e=>e.discovery?.sourceId==="aladdin-theater"&&e.venue==="Aladdin Theater"&&e.startTimeKind==="show"&&e.discovery?.verifiedOriginalShowTime===true&&!!aladdin.ticketUrl(e.url)&&e.sources?.some(s=>s.kind==="organizer"&&s.url===e.url));
   // Separate original Etix IDs and independently verified performance clocks
   // remain distinct even after the Aladdin adapter marks them as showtimes.
-  if(confirmedAladdin&&sameDay(a,b)&&a.url!==b.url&&a.startsAt!==b.startsAt)return true;
+  if(confirmedAladdin&&sameDay(a,b)&&new URL(a.url).pathname.split('/')[3]!==new URL(b.url).pathname.split('/')[3]&&a.startsAt!==b.startsAt)return true;
   const confirmedMississippi=[a,b].every(e=>e.discovery?.sourceId==="mississippi-polaris"&&e.startTimeKind==="show"&&e.discovery?.verifiedOriginalShowTime===true);
   if(a.venue!==b.venue||(!confirmedMississippi&&(a.startTimeKind!=="listed"||b.startTimeKind!=="listed"))||a.startsAt===b.startsAt||(a.url===b.url&&!is1905Session))return false;
   if(a.venue==="Holocene"&&b.discovery?.sourceId==="holocene"){

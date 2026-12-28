@@ -3816,9 +3816,7 @@
   "toody-cole-her-band-pdx": {
     "name": "Toody Cole and Her Band",
     "url": "https://jennydontandthespurs.bandcamp.com/album/dagger-moon-running-out-of-time",
-    "identityUrls": [
-      "https://jennydontandthespurs.bandcamp.com/album/toody-cole-live-at-kboo"
-    ],
+    "identityUrls": [],
     "basis": "Official Aladdin and True West name Toody's current band; Dagger Moon / Running Out Of Time is credited to Toody Cole & Her Band. Shared catalog root is not an identity link.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.aladdin-theater.com/"

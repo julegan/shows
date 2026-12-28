@@ -34,4 +34,7 @@ const event=extract(row,src,new Date('2026-10-29T12:00:00-07:00')).event;assert(
 const lateUrl=event.url.replace('/84319558/','/84319559/');
 const second=extract(a.parseCard(card({ticket:lateUrl,id:'84319559',doors:'9PM',show:'10PM',stamp:'2026-11-03T05:00:00Z',meta:'2026-11-02T22:00:00+00:00'}),src),src,new Date('2026-10-29T12:00:00-07:00')).event;
 assert.equal(reconcile([],[{event},{event:second}]).accepted.length,2,'Distinct official ticket IDs and times preserve early and late shows');
+const sameTicketNewSlug=event.url.replace('king-buffalo','changed-billing');
+const sameTicket=extract(a.parseCard(card({ticket:sameTicketNewSlug,doors:'9PM',show:'10PM',stamp:'2026-11-03T05:00:00Z',meta:'2026-11-02T22:00:00+00:00'}),src),src,new Date('2026-10-29T12:00:00-07:00')).event;
+assert.equal(reconcile([],[{event},{event:sameTicket}]).accepted.length,1,'Same numeric Etix ID cannot be treated as a second performance merely because slug and clock changed');
 (async()=>{const output=await run({now:new Date('2026-10-29T12:00:00-07:00'),write:false,load:async s=>s.id==='aladdin-theater'?[{skip:'Offsite event on Aladdin calendar',title:'Other Room'}]:[]});assert(output.skipped.some(x=>x.sourceId==='aladdin-theater'&&x.skip.includes('Offsite')));assert(!output.held.some(x=>x.title==='Other Room'));console.log('PASS — Aladdin exact ticket room/id, Pacific/DST metadata trap, whole-feed completeness, statuses, deduplication and offsite reporting');})().catch(e=>{console.error(e);process.exitCode=1});
