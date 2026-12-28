@@ -3729,6 +3729,128 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "dry-county-crooks-pdx": {
+    "name": "The Dry County Crooks",
+    "url": "https://thedrycountycrooks.bandcamp.com/album/life-love-and-death",
+    "identityUrls": [
+      "https://thedrycountycrooks.bandcamp.com/"
+    ],
+    "basis": "Exact venue bill and artist-owned Portland catalog identify the same distinctive band.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/"
+  },
+  "the-hugs-pdx": {
+    "name": "The Hugs",
+    "url": "https://thehugs.bandcamp.com/album/waking-up-in-the-future",
+    "identityUrls": [
+      "https://thehugs.bandcamp.com/"
+    ],
+    "basis": "Venue names the Portland band's Waking Up In The Future, matching artist-owned release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie"
+  },
+  "brites-pdx": {
+    "name": "Brites",
+    "url": "https://brites.bandcamp.com/album/oversaturated",
+    "identityUrls": [
+      "https://brites.bandcamp.com/"
+    ],
+    "basis": "Venue names Portland band's Oversaturated, matching artist release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie"
+  },
+  "tradie-pdx": {
+    "name": "Tradie",
+    "url": "https://tradie.bandcamp.com/album/but-if-i-try",
+    "identityUrls": [
+      "https://tradie.bandcamp.com/"
+    ],
+    "basis": "Venue bio's maintenance/trades theme matches artist-owned Portland Tradie catalog.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie"
+  },
+  "new-body-electric-pdx": {
+    "name": "New Body Electric",
+    "url": "https://newbodyelectric.bandcamp.com/album/new-body-electric-2",
+    "identityUrls": [
+      "https://newbodyelectric.bandcamp.com/",
+      "https://www.newbodyelectric.com/"
+    ],
+    "basis": "Artist site explicitly links its release and lists Jan 7 at Holocene.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.newbodyelectric.com/"
+  },
+  "stunt-drummer-pdx": {
+    "name": "Stunt Drummer",
+    "url": "https://stuntdrummer.bandcamp.com/album/warm-up-tiger",
+    "identityUrls": [
+      "https://stuntdrummer.bandcamp.com/"
+    ],
+    "basis": "Current dated venue names distinctive artist; artist-owned Portland catalog matches.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/"
+  },
+  "drawn-by-knives-pdx": {
+    "name": "Drawn By Knives",
+    "url": "https://drawnbyknives.bandcamp.com/track/hate-machine",
+    "identityUrls": [
+      "https://drawnbyknives.bandcamp.com/"
+    ],
+    "basis": "Original event names the distinctively named band; artist catalog identifies Portland hard rock/metal.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/"
+  },
+  "dead-nexus-pdx": {
+    "name": "Dead Nexus",
+    "url": "https://deadnexus.bandcamp.com/album/call-of-the-void-2024-ep",
+    "identityUrls": [
+      "https://deadnexus.bandcamp.com/"
+    ],
+    "basis": "Venue describes technical death/thrash metal, matching artist catalog and Portland identity.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/"
+  },
+  "ligature-marks-pdx": {
+    "name": "Ligature Marks",
+    "url": "https://ligaturemarks.bandcamp.com/album/set-oceans-on-fire-deluxe-edition",
+    "identityUrls": [
+      "https://ligaturemarks.bandcamp.com/",
+      "https://www.ligaturemarks.com/"
+    ],
+    "basis": "Exact venue bill and distinctive artist-owned Portland catalog.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/"
+  },
+  "pitch-black-mass-or": {
+    "name": "Pitch Black Mass",
+    "url": "https://pitchblackmass.bandcamp.com/track/the-storm",
+    "identityUrls": [
+      "https://pitchblackmass.bandcamp.com/"
+    ],
+    "basis": "Dated bill and distinctive Oregon metal band's own catalog match.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/"
+  },
+  "sweat-la": {
+    "name": "SWEAT",
+    "url": "https://sweatrockers666.bandcamp.com/album/tear-it-on-down",
+    "identityUrls": [
+      "https://sweatrockers666.bandcamp.com/"
+    ],
+    "basis": "Existing original flyer identifies LA tour band, matching artist-owned Los Angeles hardcore/punk catalog.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg"
+  },
+  "neighborhood-brats-ca": {
+    "name": "Neighborhood Brats",
+    "url": "https://neighborhoodbrats.bandcamp.com/album/confines-of-life",
+    "identityUrls": [
+      "https://neighborhoodbrats.bandcamp.com/"
+    ],
+    "basis": "Existing original flyer and canonical artist evidence identify California punk band.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg"
+  },
   "eric-ziegenhagen-pdx": {
     "name": "Eric Ziegenhagen",
     "url": "https://ericziegenhagen.bandcamp.com/track/pine",
@@ -8770,6 +8892,328 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "auto-showdown-2027-01-02-70ca6e4f7676",
+      "title": "MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory",
+      "venue": "The Showdown",
+      "url": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original title confirms three acts, not merely the venue's artist tiles (which miss Advisory and misspell Dry County Crooks).",
+  "acts": [
+    {
+      "name": "My Life in Black & White",
+      "status": "identity-hold",
+      "researchUrl": "https://gunnerrecords.com/product-category/bands/my-life-in-black-and-white/",
+      "note": "Label confirms Portland punk rock band; artist-specific Bandcamp not verified.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "dry-county-crooks-pdx",
+      "name": "The Dry County Crooks",
+      "status": "link-verified",
+      "researchUrl": "https://thedrycountycrooks.bandcamp.com/album/life-love-and-death",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Advisory",
+      "status": "identity-hold",
+      "researchUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
+      "note": "Venue title explicitly names Advisory; catalog identity unresolved.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-holocene-2027-01-03-7a64550f36b5",
+      "title": "The Hugs // Brites // Tradie",
+      "venue": "Holocene",
+      "url": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+      "date": "2027-01-03"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Current dated page confirms all three bands and doors, not showtime; old URL redirects to current page.",
+  "acts": [
+    {
+      "artistId": "the-hugs-pdx",
+      "name": "The Hugs",
+      "status": "link-verified",
+      "researchUrl": "https://thehugs.bandcamp.com/album/waking-up-in-the-future",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "brites-pdx",
+      "name": "Brites",
+      "status": "link-verified",
+      "researchUrl": "https://brites.bandcamp.com/album/oversaturated",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "tradie-pdx",
+      "name": "Tradie",
+      "status": "link-verified",
+      "researchUrl": "https://tradie.bandcamp.com/album/but-if-i-try",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-holocene-2027-01-07-0b2e90e25736",
+      "title": "Tenants // New Body Electric // Good Time Cowboy",
+      "venue": "Holocene",
+      "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+      "date": "2027-01-07"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Three billed ensembles; venue names members of Tenants, not separately billed solo artists.",
+  "acts": [
+    {
+      "name": "Tenants",
+      "status": "identity-hold",
+      "researchUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+      "note": "Original venue identifies alt-disco ensemble, not a namesake catalog.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "new-body-electric-pdx",
+      "name": "New Body Electric",
+      "status": "link-verified",
+      "researchUrl": "https://newbodyelectric.bandcamp.com/album/new-body-electric-2",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Good Time Cowboy",
+      "status": "identity-hold",
+      "researchUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+      "note": "New trio; no matched artist catalog verified.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-dantes-2027-01-07-3a1dae316bd6",
+      "title": "DALARAN with Stunt Drummer & The Misery Science",
+      "venue": "Dante's",
+      "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+      "date": "2027-01-07"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Current venue and calendar agree on three acts and new clock; historical slug and older indexed page included The Grenades.",
+  "acts": [
+    {
+      "name": "Dalaran",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+      "note": "Venue confirms act; recording identity unresolved.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "stunt-drummer-pdx",
+      "name": "Stunt Drummer",
+      "status": "link-verified",
+      "researchUrl": "https://stuntdrummer.bandcamp.com/album/warm-up-tiger",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "The Misery Science",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+      "note": "Original billing confirmed; matching catalog not confirmed.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-dantes-2027-01-08-f7fca6845ce9",
+      "title": "WINTERFEST 2027 - DAY 1",
+      "venue": "Dante's",
+      "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
+      "date": "2027-01-08"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Current original event-specific page identifies all six acts; earlier indexed detail incorrectly included two day-two bands.",
+  "acts": [
+    {
+      "name": "Before The Fallen",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
+      "note": "Catalog not verified.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "drawn-by-knives-pdx",
+      "name": "Drawn By Knives",
+      "status": "link-verified",
+      "researchUrl": "https://drawnbyknives.bandcamp.com/track/hate-machine",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Pretty Suspect",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
+      "note": "Catalog not verified.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Set in Stone",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
+      "note": "Multiple potential identities; no confirmed match.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "dead-nexus-pdx",
+      "name": "Dead Nexus",
+      "status": "link-verified",
+      "researchUrl": "https://deadnexus.bandcamp.com/album/call-of-the-void-2024-ep",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Nerve Damage",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
+      "note": "No verified recording identity.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-dantes-2027-01-09-e379eec660b0",
+      "title": "WINTERFEST 2027 - DAY 2",
+      "venue": "Dante's",
+      "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+      "date": "2027-01-09"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Current original venue confirms six separately billed day-two acts.",
+  "acts": [
+    {
+      "artistId": "ligature-marks-pdx",
+      "name": "Ligature Marks",
+      "status": "link-verified",
+      "researchUrl": "https://ligaturemarks.bandcamp.com/album/set-oceans-on-fire-deluxe-edition",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Foghorn",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+      "note": "Do not attach the unrelated Portland stringband.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "pitch-black-mass-or",
+      "name": "Pitch Black Mass",
+      "status": "link-verified",
+      "researchUrl": "https://pitchblackmass.bandcamp.com/track/the-storm",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Deathdrop",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+      "note": "Catalog not verified.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Divide In Silence",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+      "note": "Catalog not verified.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Maggot Sorcerer",
+      "status": "identity-hold",
+      "researchUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+      "note": "Catalog not verified.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "pdx-subvert-6b1dd30f95e25a5af83b2c2a",
+      "title": "Sweat / Neighborhood Brats / Sneer Brute / Pauses",
+      "venue": "Black Water",
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg",
+      "date": "2027-01-08"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Previously reviewed original flyer names all four acts; do not refresh event source-check date based on additional artist catalog research.",
+  "acts": [
+    {
+      "artistId": "sweat-la",
+      "name": "SWEAT",
+      "status": "link-verified",
+      "researchUrl": "https://sweatrockers666.bandcamp.com/album/tear-it-on-down",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "artistId": "neighborhood-brats-ca",
+      "name": "Neighborhood Brats",
+      "status": "link-verified",
+      "researchUrl": "https://neighborhoodbrats.bandcamp.com/album/confines-of-life",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Sneer Brute",
+      "status": "identity-hold",
+      "researchUrl": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg",
+      "note": "Artist index alone does not establish a release.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Pauses",
+      "status": "identity-hold",
+      "researchUrl": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg",
+      "note": "Do not conflate with unrelated Orlando indie band.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
 {
   "occurrences": [
     {
