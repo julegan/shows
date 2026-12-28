@@ -2,6 +2,187 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-showdown-2026-12-29-2fe4073010a9": {
+    "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+    "venue": "The Showdown",
+    "date": "2026-12-29",
+    "eventUrl": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
+    "styles": [
+      "Country",
+      "Americana"
+    ],
+    "types": [
+      "Live music",
+      "Dance parties",
+      "Classes & workshops"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. The exact current listing confirms Best Intentions band and a dance-instructor slot for Robbie, not a billed musician. Artist bio names core members, not date-specific personnel.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-als-den-2026-12-29-a2f8c7e1b296": {
+    "title": "Off the Cuff",
+    "venue": "Al’s Den",
+    "date": "2026-12-29",
+    "eventUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://www.mcmenamins.com/events/277593",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original dated venue detail describes improvised stand-up. No musical artist billed.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-als-den-2026-12-30-ae9e08b3fd59": {
+    "title": "BYO Story",
+    "venue": "Al’s Den",
+    "date": "2026-12-30",
+    "eventUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277632&venueid=156",
+    "styles": [],
+    "types": [
+      "Comedy"
+    ],
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=277632&venueid=156",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original room calendar names the Dec 30 occurrence and recurring show detail establishes comedic storytelling; no music is billed.",
+    "checkedAt": "2026-12-27"
+  },
+  "laurelthirst-public-house-the-walkaways-2026-12-29": {
+    "title": "The Walkaways",
+    "venue": "Laurelthirst Public House",
+    "date": "2026-12-29",
+    "eventUrl": "https://laurelthirst.com/events/the-walkaways-extended/",
+    "styles": [],
+    "types": [
+      "Live music",
+      "Tributes"
+    ],
+    "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original venue verifies Portland Phish covers group; individual players not named.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-lonely-god-2026-12-31-0fa80f30f1aa": {
+    "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
+    "venue": "Swan Dive",
+    "date": "2026-12-31",
+    "eventUrl": "https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285",
+    "styles": [
+      "Indie & alternative",
+      "Rock"
+    ],
+    "types": [
+      "Live music",
+      "Dance parties",
+      "Tributes"
+    ],
+    "url": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original venue identifies three upstairs performers and downstairs indie video dance party; no DJ named.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-revolution-hall-2026-12-31-cd9019be38c4": {
+    "title": "NONBINARY GIRLFRIEND",
+    "venue": "Show Bar at Revolution Hall",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall",
+    "styles": [
+      "Indie & alternative",
+      "Punk"
+    ],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original Show Bar listing identifies three acts and 8 PM doors / 9 PM show. No ambiguous old solo catalog assigned to One Hundred Billionths Of A Second.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-showdown-2026-12-31-bc329fec9475": {
+    "title": "Tropical Latin Goth Club NYE Pari",
+    "venue": "The Showdown",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+    "styles": [
+      "Goth & darkwave",
+      "Electronic & dance",
+      "Global & traditional"
+    ],
+    "types": [
+      "Dance parties"
+    ],
+    "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original venue artist listing identifies Dreckig. Other artists and exact set format not independently established.",
+    "checkedAt": "2026-12-27"
+  },
+  "midnight-nye-2026-12-31": {
+    "title": "The Midnight’s NYE Celebration",
+    "venue": "The Midnight Society",
+    "date": "2026-12-31",
+    "eventUrl": "https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration",
+    "styles": [
+      "Goth & darkwave",
+      "Post-punk",
+      "Punk",
+      "Pop",
+      "Rock",
+      "R&B & soul"
+    ],
+    "types": [
+      "DJ sets",
+      "Dance parties"
+    ],
+    "url": "https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original venue identifies DJ LU and DJ LISSEX upstairs and Well & Good DJ Crew downstairs; individual crew roster not published.",
+    "checkedAt": "2026-12-27"
+  },
+  "review-no-fun-2026-12-31-d5542b779791": {
+    "title": "A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative",
+    "venue": "No Fun",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+    "styles": [
+      "Rock",
+      "Indie & alternative"
+    ],
+    "types": [
+      "Live music",
+      "Tributes",
+      "Acoustic sets"
+    ],
+    "url": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original venue names full-band Nirvana tribute Sludge Formation and solo-acoustic Nirvana tribute Creep O-Negative, 9 PM–midnight.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-twilight-2026-12-31-1cf0ae228586": {
+    "title": "Understatement of the Year (Pop-Punk Covers)-A NYE Pop-Punk Dance Party!",
+    "venue": "Twilight Cafe and Bar",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party",
+    "styles": [
+      "Punk"
+    ],
+    "types": [
+      "Dance parties",
+      "Tributes"
+    ],
+    "url": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Venue identifies pop-punk covers event; full roster and specific performance format remain unverified.",
+    "checkedAt": "2026-12-27"
+  },
+  "auto-jack-london-revue-2026-12-31-334977bac2c2": {
+    "title": "STORYVILLE CONFIDENTIAL \"WEST COAST\" NYE",
+    "venue": "Jack London Revue",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
+    "styles": [
+      "Jazz"
+    ],
+    "types": [
+      "Live music",
+      "Cabaret",
+      "Drag & burlesque"
+    ],
+    "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
+    "basis": "Reviewed source-backed event format for the exact dated occurrence. Both original performances advertise the same live jazz orchestra and cabaret artists; individual instrumentalists are not named, nor are the cabaret performers identified as musicians.",
+    "checkedAt": "2026-12-27"
+  },
   "auto-dantes-2026-12-28-53a5b8881201": {
     "title": "KARAOKE FROM HELL",
     "venue": "Dante's",
@@ -3105,8 +3286,11 @@
   },
   "auto-jack-london-revue-2026-12-31-67dbcddee006": {
     "title": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
+    "venue": "Jack London Revue",
+    "date": "2026-12-31",
+    "eventUrl": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
     "styles": ["Jazz"],
-    "types": [],
+    "types": ["Live music","Cabaret","Drag & burlesque"],
     "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
     "basis": "The venue describes the orchestra’s early jazz program."
   },
@@ -3545,6 +3729,66 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "eric-ziegenhagen-pdx": {
+    "name": "Eric Ziegenhagen",
+    "url": "https://ericziegenhagen.bandcamp.com/track/pine",
+    "identityUrls": [
+      "https://ericziegenhagen.bandcamp.com/"
+    ],
+    "basis": "Headliner's exact dated show calendar names Ziegenhagen; his artist-owned Portland release credits the same distinctive musician.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://songsbyjason.com/shows"
+  },
+  "kat-edmonson": {
+    "name": "Kat Edmonson",
+    "url": "https://katedmonson.bandcamp.com/album/dreamers-do",
+    "identityUrls": [
+      "https://katedmonson.bandcamp.com/"
+    ],
+    "basis": "Canonical dated venue bill and verified artist-owned release corroborated by the artist's official discography.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/"
+  },
+  "brooklyn-del-revelators-pdx": {
+    "name": "Brooklyn Del & The Revelators",
+    "url": "https://brooklyndelandtherevelators.bandcamp.com/album/lights-and-last-resorts",
+    "identityUrls": [
+      "https://brooklyndelandtherevelators.bandcamp.com/"
+    ],
+    "basis": "Original Showdown listing and artist-owned Portland catalog match name, musicians from Power of County and Forest Grove Outlaws, and dark country/desert rock biography.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/"
+  },
+  "nonbinary-girlfriend-pdx": {
+    "name": "NONBINARY GIRLFRIEND",
+    "url": "https://nonbinarygirlfriend.bandcamp.com/album/im-not-pretty-2",
+    "identityUrls": [
+      "https://nonbinarygirlfriend.bandcamp.com/"
+    ],
+    "basis": "Original Show Bar calendar confirms distinctively named Portland band; artist-owned Portland release identifies angry indie.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar"
+  },
+  "girlgoyle-pdx": {
+    "name": "girlgoyle",
+    "url": "https://ktneely.bandcamp.com/album/midwest",
+    "identityUrls": [
+      "https://ktneely.bandcamp.com/"
+    ],
+    "basis": "Original Show Bar listing names girlgoyle; artist-owned Portland catalog is titled Girlgoyle, including the artist-specific Midwest release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar"
+  },
+  "dreckig-pdx": {
+    "name": "Dreckig",
+    "url": "https://dreckig.bandcamp.com/album/digital-exposure",
+    "identityUrls": [
+      "https://dreckig.bandcamp.com/"
+    ],
+    "basis": "Original date-specific venue and artist catalog match the duo Papi Fimbres and Shana Lindbeck, Latin rhythms and electronic club music.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/"
+  },
   "lewi-longmire-pdx": {
     "name": "Lewi Longmire",
     "url": "https://lewilongmire.bandcamp.com/album/tales-of-the-left-coast-roasters",
@@ -8529,6 +8773,455 @@
 {
   "occurrences": [
     {
+      "id": "review-no-fun-2026-12-31-d5542b779791",
+      "title": "A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue names full-band Nirvana tribute Sludge Formation and solo-acoustic Nirvana tribute Creep O-Negative, 9 PM–midnight.",
+  "acts": [
+    {
+      "name": "Sludge Formation",
+      "status": "searched-unverified",
+      "researchUrl": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+      "note": "Exact tribute act identified; no artist-specific Bandcamp verified.",
+      "checkedAt": "2026-12-27"
+    },
+    {
+      "name": "Creep O-Negative",
+      "status": "searched-unverified",
+      "researchUrl": "https://www.nofunportland.com/events/a-very-nirvana-new-year",
+      "note": "Exact tribute act identified; no artist-specific Bandcamp verified.",
+      "checkedAt": "2026-12-27"
+    }
+  ]
+},
+  {
+    "occurrences": [
+      {
+        "id": "auto-showdown-2026-12-29-2fe4073010a9",
+        "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+        "venue": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "The exact current listing confirms Best Intentions band and a dance-instructor slot for Robbie, not a billed musician. Artist bio names core members, not date-specific personnel.",
+    "acts": [
+      {
+        "name": "Best Intentions",
+        "status": "searched-unverified",
+        "researchUrl": "https://bestintentionsband.com/bio",
+        "note": "Portland country/honky-tonk band verified; no distinct artist catalog verified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Bret Ervin",
+        "status": "identity-hold",
+        "researchUrl": "https://bestintentionsband.com/bio",
+        "note": "Artist bio names this member, but date-specific personnel and artist-specific catalog remain unverified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Jesse Cunningham",
+        "status": "identity-hold",
+        "researchUrl": "https://bestintentionsband.com/bio",
+        "note": "Artist bio names this member, but date-specific personnel and artist-specific catalog remain unverified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Christine McAllister",
+        "status": "identity-hold",
+        "researchUrl": "https://bestintentionsband.com/bio",
+        "note": "Artist bio names this member, but date-specific personnel and artist-specific catalog remain unverified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Kevin Major",
+        "status": "identity-hold",
+        "researchUrl": "https://bestintentionsband.com/bio",
+        "note": "Artist bio names this member, but date-specific personnel and artist-specific catalog remain unverified.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-street-pub-2026-12-29-8204974bf20a",
+        "title": "JASON TATE & THE SURLY UNCLES",
+        "venue": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://songsbyjason.com/shows",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Official artist calendar adds supporting act Eric Ziegenhagen; venue confirms dated show.",
+    "acts": [
+      {
+        "name": "Jason Tate & The Surly Uncles",
+        "status": "searched-unverified",
+        "researchUrl": "https://songsbyjason.com/home",
+        "note": "Artist sells own releases directly; no exact Bandcamp catalog verified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "artistId": "eric-ziegenhagen-pdx",
+        "name": "Eric Ziegenhagen",
+        "status": "link-verified",
+        "researchUrl": "https://ericziegenhagen.bandcamp.com/track/pine",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-als-den-2026-12-29-a2f8c7e1b296",
+        "title": "Off the Cuff",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.mcmenamins.com/events/277593",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original dated venue detail describes improvised stand-up. No musical artist billed.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-the-walkaways-2026-12-29",
+        "title": "The Walkaways",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/the-walkaways-extended/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Original venue verifies Portland Phish covers group; individual players not named.",
+    "acts": [
+      {
+        "name": "The Walkaways",
+        "status": "identity-hold",
+        "researchUrl": "https://www.andylohrmusic.com/thewalkawayspdx",
+        "note": "Exact Portland tribute act; catalog not verified.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-alberta-rose-theatre-2026-12-29-50d4b9489412",
+        "title": "Kat Edmonson",
+        "venue": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Headliner established by canonical dated venue evidence and exact artist-owned catalog; current full source lineup unavailable.",
+    "acts": [
+      {
+        "artistId": "kat-edmonson",
+        "name": "Kat Edmonson",
+        "status": "link-verified",
+        "researchUrl": "https://katedmonson.bandcamp.com/album/dreamers-do",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-showdown-2026-12-30-fa5ea73db433",
+        "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests",
+        "venue": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Original venue names Brooklyn Del & The Revelators; special guests remain unnamed.",
+    "acts": [
+      {
+        "artistId": "brooklyn-del-revelators-pdx",
+        "name": "Brooklyn Del & The Revelators",
+        "status": "link-verified",
+        "researchUrl": "https://brooklyndelandtherevelators.bandcamp.com/album/lights-and-last-resorts",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-als-den-2026-12-30-ae9e08b3fd59",
+        "title": "BYO Story",
+        "venue": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277632&venueid=156",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "nonmusic",
+    "sourceUrl": "https://www.mcmenamins.com/events/279971",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original room calendar names the Dec 30 occurrence and recurring show detail establishes comedic storytelling; no music is billed.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-lonely-god-2026-12-31-0fa80f30f1aa",
+        "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
+        "venue": "Swan Dive",
+        "url": "https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original venue identifies three upstairs performers and downstairs indie video dance party; no DJ named.",
+    "acts": [
+      {
+        "name": "The Stronks",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+        "note": "Original live bill confirmed; exact artist-specific Bandcamp not independently found; no tribute target recordings attached.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Pacific Monkeys",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+        "note": "Original live bill confirmed; exact artist-specific Bandcamp not independently found; no tribute target recordings attached.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "LSD Soundsystem",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+        "note": "Original live bill confirmed; exact artist-specific Bandcamp not independently found; no tribute target recordings attached.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-revolution-hall-2026-12-31-cd9019be38c4",
+        "title": "NONBINARY GIRLFRIEND",
+        "venue": "Show Bar at Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original Show Bar listing identifies three acts and 8 PM doors / 9 PM show. No ambiguous old solo catalog assigned to One Hundred Billionths Of A Second.",
+    "acts": [
+      {
+        "artistId": "nonbinary-girlfriend-pdx",
+        "name": "NONBINARY GIRLFRIEND",
+        "status": "link-verified",
+        "researchUrl": "https://nonbinarygirlfriend.bandcamp.com/album/im-not-pretty-2",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "One Hundred Billionths Of A Second",
+        "status": "identity-hold",
+        "researchUrl": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar",
+        "note": "Confirmed support act; artist-specific release not independently verified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "artistId": "girlgoyle-pdx",
+        "name": "girlgoyle",
+        "status": "link-verified",
+        "researchUrl": "https://ktneely.bandcamp.com/album/midwest",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-showdown-2026-12-31-bc329fec9475",
+        "title": "Tropical Latin Goth Club NYE Pari",
+        "venue": "The Showdown",
+        "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Original venue artist listing identifies Dreckig. Other artists and exact set format not independently established.",
+    "acts": [
+      {
+        "artistId": "dreckig-pdx",
+        "name": "Dreckig",
+        "status": "link-verified",
+        "researchUrl": "https://dreckig.bandcamp.com/album/digital-exposure",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-hawthorne-theatre-2026-12-31-18ac2809ab91",
+        "title": "Blade Rave",
+        "venue": "Hawthorne Theatre",
+        "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Venue explicitly identifies DJ format, but does not name the DJs.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "midnight-nye-2026-12-31",
+        "title": "The Midnight’s NYE Celebration",
+        "venue": "The Midnight Society",
+        "url": "https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Original venue identifies DJ LU and DJ LISSEX upstairs and Well & Good DJ Crew downstairs; individual crew roster not published.",
+    "acts": [
+      {
+        "name": "DJ LU",
+        "status": "identity-hold",
+        "researchUrl": "https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration",
+        "note": "Original DJ billing confirmed; exact recording identity unverified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "DJ LISSEX",
+        "status": "identity-hold",
+        "researchUrl": "https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration",
+        "note": "Original DJ billing confirmed; exact recording identity unverified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Well & Good DJ Crew",
+        "status": "identity-hold",
+        "researchUrl": "https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration",
+        "note": "Original DJ billing confirmed; exact recording identity unverified.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-twilight-2026-12-31-1cf0ae228586",
+        "title": "Understatement of the Year (Pop-Punk Covers)-A NYE Pop-Punk Dance Party!",
+        "venue": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Venue identifies pop-punk covers event; full roster and specific performance format remain unverified.",
+    "acts": [
+      {
+        "name": "Understatement of the Year",
+        "status": "identity-hold",
+        "researchUrl": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party",
+        "note": "Original title identifies pop-punk covers; no distinct local catalog verified.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-jack-london-revue-2026-12-31-67dbcddee006",
+        "title": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
+        "venue": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "auto-jack-london-revue-2026-12-31-334977bac2c2",
+        "title": "STORYVILLE CONFIDENTIAL \"WEST COAST\" NYE",
+        "venue": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": false,
+    "notes": "Both original performances advertise the same live jazz orchestra and cabaret artists; individual instrumentalists are not named, nor are the cabaret performers identified as musicians.",
+    "acts": [
+      {
+        "name": "Ne Plus Ultra Jass Orchestra",
+        "status": "searched-unverified",
+        "researchUrl": "https://www.historicmusic.org/about",
+        "note": "12-piece performing orchestra confirmed; artist-specific Bandcamp not verified.",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Sammuel Hawkins",
+        "status": "identity-hold",
+        "researchUrl": "https://www.historicmusic.org/about",
+        "note": "Bandleader verified; personal date-specific musical role and artist-specific recording not independently established.",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+{
+  "occurrences": [
+    {
       "id": "auto-starday-tavern-2026-12-28-1e6488c48248",
       "title": "Open Mic with Lucas Benoit",
       "venue": "Starday Tavern",
@@ -11997,11 +12690,11 @@
         "checkedAt": "2026-12-22"
       },
       {
-        "name": "Brooklyn Del & The Revelators",
-        "status": "identity-hold",
-        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
-        "note": "Artist’s own announcement confirms support; representative Bandcamp release not independently verified.",
-        "checkedAt": "2026-12-22"
+          "artistId": "brooklyn-del-revelators-pdx",
+  "name": "Brooklyn Del & The Revelators",
+  "status": "link-verified",
+  "researchUrl": "https://brooklyndelandtherevelators.bandcamp.com/album/lights-and-last-resorts",
+  "checkedAt": "2026-12-27"
       }
     ]
   },

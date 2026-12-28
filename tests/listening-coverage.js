@@ -757,7 +757,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","renato-caranto-pdx","dirt-twins-pdx","beast-parade-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dreckig-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -894,4 +894,58 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert(open.scope==="hold"&&open.rosterUnverified);
  assert.equal(a.p0Scope.find(e=>e.id==="auto-high-water-2026-12-27-d706d74caf6a").scope,"nonmusic");
  assert.equal(a.p0Scope.find(e=>e.id==="auto-mission-theater-2026-12-27-f36e2079d8b7").scope,"nonmusic");
+}
+
+// Near-term exact artist evidence: link-only is not an embedded player.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const prepared=program.prepare(snapshot);
+ const expected={
+  "auto-alberta-street-pub-2026-12-29-8204974bf20a": [
+    "eric-ziegenhagen-pdx"
+  ],
+  "auto-alberta-rose-theatre-2026-12-29-50d4b9489412": [
+    "kat-edmonson"
+  ],
+  "auto-showdown-2026-12-30-fa5ea73db433": [
+    "brooklyn-del-revelators-pdx"
+  ],
+  "auto-dantes-2026-12-31-acc28d246b17": [
+    "brooklyn-del-revelators-pdx"
+  ],
+  "auto-revolution-hall-2026-12-31-cd9019be38c4": [
+    "nonbinary-girlfriend-pdx",
+    "girlgoyle-pdx"
+  ],
+  "auto-showdown-2026-12-31-bc329fec9475": [
+    "dreckig-pdx"
+  ]
+};
+ for (const [id,artistIds] of Object.entries(expected)) {
+   const original=snapshot.find(e=>e.id===id);
+   const target=prepared.find(e=>e.id===id);
+   for (const artistId of artistIds) {
+     const artist=target.musicLineup.find(a=>a.artistId===artistId);
+     assert(artist,artistId+" missing from "+id);
+     assert.equal(program.playerType(artist),null,"Link-only must not be represented as player");
+     assert(!program.prepare([{...original,id:"unrelated-identity-test"}])[0].musicLineup?.some(a=>a.artistId===artistId));
+     assert(!program.prepare([{...original,url:"https://example.org/changed"}])[0].musicLineup?.some(a=>a.artistId===artistId));
+   }
+ }
+ const east=prepared.find(e=>e.id==="auto-jack-london-revue-2026-12-31-67dbcddee006"), west=prepared.find(e=>e.id==="auto-jack-london-revue-2026-12-31-334977bac2c2");
+ assert.equal(east.startsAt,"2026-12-31T19:30:00-08:00");
+ assert.equal(west.startsAt,"2026-12-31T22:30:00-08:00");
+ assert.equal(west.doorsAt,"2026-12-31T22:00:00-08:00");
+ assert.notEqual(east.url,west.url);
+ assert.equal(west.category,"Music");
+ assert(west.eventTypes.includes("Cabaret") && west.eventTypes.includes("Live music"));
+ assert.equal(prepared.find(e=>e.id==="auto-revolution-hall-2026-12-31-cd9019be38c4").subtitle,"With One Hundred Billionths Of A Second, girlgoyle");
+ const blade=prepared.find(e=>e.id==="auto-hawthorne-theatre-2026-12-31-18ac2809ab91");
+ assert(blade.eventTypes.includes("DJ sets") && !blade.eventTypes.includes("Live music"));
+ assert.equal(reviewedListeningBill(snapshot.find(e=>e.id==="auto-als-den-2026-12-29-a2f8c7e1b296")).scope,"nonmusic");
+ const a=coverage(snapshot,"2026-12-27");
+ for (const id of [east.id,west.id]) assert(a.events.find(e=>e.id===id).rosterUnverified,"Unverified jazz orchestra personnel remain a roster hold");
+ for (const id of Object.keys(expected)) assert(a.events.find(e=>e.id===id).linkOnly.length>0,"Link-only acts remain in the embed queue");
 }

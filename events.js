@@ -4,9 +4,9 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-27",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2737,
-  "addedOccurrences": 8,
-  "batchId": "2026-12-27-high-limit-followup-roster",
+  "totalOccurrences": 2738,
+  "addedOccurrences": 1,
+  "batchId": "2026-12-27-nye-original-reconciliation",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
@@ -456,13 +456,16 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-27-high-limit-original-ticket-recovery",
       "addedOccurrences": 7
+    },
+    {
+      "batchId": "2026-12-27-high-limit-followup-roster",
+      "addedOccurrences": 8
     }
   ],
-  "newLiveBills": 8,
+  "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1065
+  "musicOccurrences": 1071
 };
-
 window.SHOWS_EVENTS = [
   {
     "id": "pzs-sat",
@@ -70881,16 +70884,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-alberta-street-pub-2026-12-29-8204974bf20a",
     "title": "JASON TATE & THE SURLY UNCLES",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With Eric Ziegenhagen",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Americana",
+      "Country"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original pub listing names the band; its official artist calendar identifies the supporting musician and band bio describes alt-Americana.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-29T19:00:00-08:00",
     "endsAt": null,
@@ -70900,19 +70904,33 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER - TBA",
+    "description": "Jason Tate & the Surly Uncles with Eric Ziegenhagen, as confirmed in Jason Tate’s dated show schedule. Venue lists 7–9 PM, cover TBA.",
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles",
         "kind": "organizer",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Jason Tate official show schedule",
+        "url": "https://songsbyjason.com/shows",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Jason Tate artist bio",
+        "url": "https://songsbyjason.com/bio",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -70927,7 +70945,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles"
   },
   {
     "id": "auto-alberta-rose-theatre-2026-12-29-50d4b9489412",
@@ -70992,36 +71011,41 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-als-den-2026-12-29-a2f8c7e1b296",
     "title": "Off the Cuff",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Improvised stand-up comedy",
+    "category": "Performance",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Comedy"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "classificationEvidence": "Exact dated McMenamins detail identifies improvised stand-up comedy, not music.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-29T19:00:00-08:00",
     "endsAt": null,
     "venue": "Al’s Den",
     "address": "303 SW 12th Ave, Portland, OR 97204",
     "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Improvised stand-up comedy with audience-supplied prompts.",
     "source": "Al’s Den",
     "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
     "icon": "◇",
     "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Al’s Den",
         "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "McMenamins dated event detail",
+        "url": "https://www.mcmenamins.com/events/277593",
         "kind": "organizer",
         "checkedAt": "2026-12-27",
         "originalCategories": []
@@ -71038,7 +71062,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "als-den",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/277593"
   },
   {
     "id": "high-limit-room-1o91nry6je-2026-12-29",
@@ -71103,38 +71128,48 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-showdown-2026-12-29-2fe4073010a9",
     "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "7:30 PM dance lesson · 8:30 PM band",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Dance parties",
+      "Classes & workshops"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Country",
+      "Americana"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original event detail gives separate lesson and band times; artist bio confirms Portland honky-tonk, western swing and roots.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-29T19:30:00-08:00",
     "endsAt": null,
     "venue": "The Showdown",
     "address": "1195 SE Powell Blvd, Portland, OR 97202",
     "neighborhood": "Brooklyn",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 19:30 (Doors 19:00); original event-specific Google Calendar confirms 2026 date and time. Official The Showdown event listing; editorially verify category and genre.",
+    "price": "$13.86",
+    "free": false,
+    "age": "21+",
+    "description": "Robbie leads dance lessons at 7:30 PM; Best Intentions performs at 8:30 PM. Doors 7 PM.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Showdown",
         "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
         "kind": "organizer",
-        "checkedAt": "2026-11-06",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Best Intentions artist bio",
+        "url": "https://bestintentionsband.com/bio",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -71149,7 +71184,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2026-12-29T19:00:00-08:00",
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/"
   },
   {
     "id": "auto-no-fun-2026-12-29-32edecf7f70d",
@@ -72262,38 +72299,42 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-showdown-2026-12-30-fa5ea73db433",
     "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Brooklyn Del & The Revelators · special guests TBA",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Dance parties",
+      "Classes & workshops"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Country",
+      "Americana",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Dated Showdown artist listing and performance clock.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-30T20:30:00-08:00",
     "endsAt": null,
     "venue": "The Showdown",
     "address": "1195 SE Powell Blvd, Portland, OR 97202",
     "neighborhood": "Brooklyn",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 20:30 (Doors 20:00); original event-specific Google Calendar confirms 2026 date and time. Official The Showdown event listing; editorially verify category and genre.",
+    "price": "$20.01",
+    "free": false,
+    "age": "21+",
+    "description": "Live dark country and desert rock from Brooklyn Del & The Revelators, with intermediate two-step lessons and special guests not named in the venue listing. Doors 8 PM; show 8:30 PM.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-14",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Showdown",
         "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/",
         "kind": "organizer",
-        "checkedAt": "2026-11-14",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -72308,7 +72349,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2026-12-30T20:00:00-08:00",
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/"
   },
   {
     "id": "auto-nova-pdx-2026-12-30-fd018d3947ec",
@@ -72998,37 +73041,40 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-jack-london-revue-2026-12-31-67dbcddee006",
     "title": "STORYVILLE CONFIDENTIAL \"EAST COAST\" NYE",
-    "subtitle": "Original venue listing · showtime verified",
-    "category": "Unclassified",
+    "subtitle": "Early show · Ne Plus Ultra Jass Orchestra",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Format needs confirmation"
+      "Live music",
+      "Cabaret",
+      "Drag & burlesque"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Exact dated event page names live jazz and burlesque, artist roster, 6 PM doors and 7:30 PM show; explicitly distinguished from late session.",
     "startTimeKind": "show",
     "startsAt": "2026-12-31T19:30:00-08:00",
     "endsAt": null,
     "venue": "Jack London Revue",
     "address": "529 SW 4th Ave, Portland, OR 97204",
     "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: This is Storyville Confidential's East Coast NYE show (aka the Early Show). For the West Coast NYE show (aka the Late Show), you can find tickets here: West Coast NYE Don't miss the Rose City's hottest NYE ticket as we take you back to the golden age of hot ",
+    "price": "$41.69–$422.79",
+    "free": false,
+    "age": "21+",
+    "description": "This is Storyville Confidential's East Coast NYE show (aka the Early Show). Separately ticketed late show at 10:30 PM. Live early jazz from the 12-piece Ne Plus Ultra Jass Orchestra, plus cabaret artists Sandria Doré, Natasha Riot and Penny Dreadful; host The Mad Marquis.",
     "source": "Jack London Revue",
     "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-16",
-    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Jack London Revue",
         "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/",
         "kind": "organizer",
-        "checkedAt": "2026-11-16",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -73042,42 +73088,46 @@ window.SHOWS_EVENTS = [
       "policyVersion": 1,
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
-    }
+    },
+    "doorsAt": "2026-12-31T18:00:00-08:00",
+    "classificationSourceUrl": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/"
   },
   {
     "id": "auto-hawthorne-theatre-2026-12-31-18ac2809ab91",
     "title": "Blade Rave",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Goth, techno, house & EDM · early bird tickets sold out",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "DJ sets",
+      "Dance parties"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Goth & darkwave",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Hawthorne Theatre description specifically names the DJ format and music styles.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T20:00:00-08:00",
     "endsAt": null,
     "venue": "Hawthorne Theatre",
     "neighborhood": "Not confirmed",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Hawthorne Theatre dated event page; verify the time, format and status before approval",
+    "age": "21+",
+    "description": "The venue describes DJ sets focused on goth, techno, house and related EDM, with themed dancers and visuals. Early-bird tickets sold out; other availability subject to ticket page.",
     "source": "Hawthorne Theatre",
     "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-10",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Hawthorne Theatre",
         "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-11-10",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -73092,7 +73142,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/"
   },
   {
     "id": "auto-turn-turn-turn-2026-12-31-bd7f5be03643",
@@ -74221,17 +74272,19 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-lonely-god-2026-12-31-0fa80f30f1aa",
     "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
-    "subtitle": "Original promoter and ticket listing",
+    "subtitle": "Live bands upstairs · indie video dance party downstairs",
     "category": "Music",
     "tags": [
-      "Live music"
+      "Live music",
+      "Dance parties",
+      "Tributes"
     ],
     "musicStyles": [
       "Indie & alternative",
       "Rock"
     ],
     "eventFormat": "live",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "classificationEvidence": "Original promoter confirms separate live and video dance floors; venue identifies The Stronks as a tribute to The Strokes.",
     "startTimeKind": "show",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -74246,8 +74299,8 @@ window.SHOWS_EVENTS = [
     "source": "Lonely God",
     "url": "https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Original promoter and public ticket pages reviewed December 26; confirm current availability with organizer.",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "venueLocationEvidence": {
       "city": "Portland",
       "region": "OR",
@@ -74262,7 +74315,7 @@ window.SHOWS_EVENTS = [
         "name": "Lonely God",
         "url": "https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285",
         "kind": "organizer",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-27",
         "originalCategories": [
           "Music"
         ]
@@ -74297,22 +74350,24 @@ window.SHOWS_EVENTS = [
       "urls": [
         "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system"
       ]
-    }
+    },
+    "classificationSourceUrl": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system"
   },
   {
     "id": "auto-revolution-hall-2026-12-31-cd9019be38c4",
     "title": "NONBINARY GIRLFRIEND",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "With One Hundred Billionths Of A Second, girlgoyle",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Indie & alternative",
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Show Bar’s original date-specific calendar names the two support acts and show/doors; headliner’s Portland artist-owned catalog corroborates indie/punk.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
     "venue": "Show Bar at Revolution Hall",
@@ -74320,20 +74375,27 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Buckman",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review. Supporting artists: One Hundred Billionths Of A Second, girlgoyle",
+    "age": "21+",
+    "description": "Portland indie-punk band NONBINARY GIRLFRIEND with One Hundred Billionths Of A Second and girlgoyle. Doors at 8 PM, show 9 PM.",
     "source": "Revolution Hall",
     "url": "https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-11-20",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Revolution Hall",
         "url": "https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall",
         "kind": "organizer",
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Show Bar original calendar",
+        "url": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -74348,7 +74410,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "classificationSourceUrl": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar"
   },
   {
     "id": "laurelthirst-public-house-stragglers-jam-new-year-s-eve-party-2026-12-31",
@@ -74599,40 +74663,40 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-showdown-2026-12-31-bc329fec9475",
     "title": "Tropical Latin Goth Club NYE Pari",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Featuring Dreckig",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Source-mentioned Goth & darkwave",
-      "Format needs confirmation"
+      "Dance parties"
     ],
     "musicStyles": [
-      "Goth & darkwave"
+      "Goth & darkwave",
+      "Electronic & dance",
+      "Global & traditional"
     ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
+    "classificationEvidence": "Venue names Dreckig and describes its music; set format not explicit.",
     "startTimeKind": "show",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
     "venue": "The Showdown",
     "address": "1195 SE Powell Blvd, Portland, OR 97202",
     "neighborhood": "Brooklyn",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "The Showdown and its linked TicketWeb listing confirm the December 31, 2026 event starts at 9 p.m., with doors at 8 p.m. Pacific.",
+    "price": "$35.46",
+    "free": false,
+    "age": "21+",
+    "description": "Tropical Latin Goth Club NYE with Dreckig, the Portland duo blending Latin rhythms, krautrock and electronic music. Doors 8 PM; show 9 PM. Specific set format and other performers not published.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-16",
-    "verificationMethod": "December 31 date, showtime and doors verified against The Showdown and its linked TicketWeb listing; event format not reviewed.",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Showdown",
         "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
         "kind": "organizer",
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       },
       {
@@ -74655,46 +74719,45 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     },
-    "doorsAt": "2026-12-31T20:00:00-08:00"
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/"
   },
   {
     "id": "auto-twilight-2026-12-31-1cf0ae228586",
     "title": "Understatement of the Year (Pop-Punk Covers)-A NYE Pop-Punk Dance Party!",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Pop-punk covers · 9 PM",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Source-mentioned Punk",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Dance parties",
+      "Tributes"
     ],
     "musicStyles": [
       "Punk"
     ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
-    "startTimeKind": "listed",
+    "classificationEvidence": "Original venue bills pop-punk covers and dance party; exact performance format beyond covers is not explicit.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T21:00:00-08:00",
-    "endsAt": null,
+    "endsAt": "2027-01-01T02:00:00-08:00",
     "venue": "Twilight Cafe and Bar",
     "address": "832 SE Grand Ave, Portland, OR 97214",
     "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
+    "price": "$12",
+    "free": false,
+    "age": "21+",
     "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
     "source": "Twilight Cafe and Bar",
     "url": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-01",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Twilight Cafe and Bar",
         "url": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party",
         "kind": "organizer",
-        "checkedAt": "2026-12-01",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -74709,7 +74772,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "twilight",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "classificationSourceUrl": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party"
   },
   {
     "id": "auto-star-theater-2026-12-31-8514db2e6d08",
@@ -74769,6 +74834,62 @@ window.SHOWS_EVENTS = [
         "urls": []
       }
     ]
+  },
+  {
+    "id": "auto-jack-london-revue-2026-12-31-334977bac2c2",
+    "title": "STORYVILLE CONFIDENTIAL \"WEST COAST\" NYE",
+    "subtitle": "Late show · Ne Plus Ultra Jass Orchestra",
+    "category": "Music",
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "tags": [
+      "Live music",
+      "Cabaret",
+      "Drag & burlesque"
+    ],
+    "icon": "♫",
+    "classificationEvidence": "Original event page and venue calendar explicitly distinguish this separate late session, confirming live jazz and burlesque.",
+    "classificationSourceUrl": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T22:30:00-08:00",
+    "doorsAt": "2026-12-31T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "$41.69–$355.84",
+    "free": false,
+    "age": "21+",
+    "description": "This is Storyville Confidential's West Coast NYE show (aka the Late Show). Separately ticketed early show at 7:30 PM. Live early jazz from the 12-piece Ne Plus Ultra Jass Orchestra, plus cabaret artists Sandria Doré, Natasha Riot and Penny Dreadful; host The Mad Marquis.",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated detail and original venue calendar corroborate separate ticketed late session.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Jack London Revue calendar",
+        "url": "https://www.jacklondonrevue.com/calendar/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-nye-original-reconciliation",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
   },
   {
     "id": "auto-realm-pdx-2027-01-01-8c1aeaae7990",

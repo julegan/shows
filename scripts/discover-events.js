@@ -358,6 +358,26 @@ function reconcile(existing,records){
  };
  const separateShowSession=(a,b)=>/\b(?:early|late|matinee|second)\s+(?:show|set|performance)\b/i.test(a+" "+b);
  const distinctTimedVenueShows=(a,b)=>{
+  // JLR's two Storyville NYE sessions are separately listed and cross-described
+  // as early/late shows in the original detail pages. Allow them into manual
+  // review, never into the trusted append lane merely because clocks differ.
+  const storyvilleSession=v=>{
+    if(v.venue!=="Jack London Revue"||v.discovery?.sourceId!=="jack-london-revue"||
+       v.discovery?.verifiedOriginalShowTime!==true||!["show","listed"].includes(v.startTimeKind)||
+       !v.sources?.some(s=>s.kind==="organizer"&&s.url===v.url)||
+       v.statusReview||/cancel|postpon|reschedul|withdrawn/i.test([v.status,v.eventStatus].join(" ")))return null;
+    const match=v.title.match(/^STORYVILLE CONFIDENTIAL "(EAST|WEST) COAST" NYE$/i);
+    if(!match)return null;
+    const side=match[1].toLowerCase(),session=side==="east"?"Early":"Late";
+    const expected="storyville-confidential-"+side+"-coast-nye";
+    if(jlr.eventUrl(v.url)!=="https://www.jacklondonrevue.com/tm-event/"+expected+"/"||
+       !new RegExp(side+" Coast NYE show \\(aka the "+session+" Show\\)","i").test(v.description||""))return null;
+    return side;
+  };
+  const sessionA=storyvilleSession(a),sessionB=storyvilleSession(b);
+  if(sessionA&&sessionB&&sessionA!==sessionB&&sameDay(a,b)&&
+     Math.abs(Date.parse(a.startsAt)-Date.parse(b.startsAt))>=120*60000&&
+     (sessionA==="east"?Date.parse(a.startsAt)<Date.parse(b.startsAt):Date.parse(b.startsAt)<Date.parse(a.startsAt)))return true;
   const is1905Session=b.discovery?.sourceId==="the-1905"&&a.venue==="The 1905"&&b.venue==="The 1905"&&
    /^\d+$/.test(String(a.sourcePerformanceId||""))&&/^\d+$/.test(String(b.sourcePerformanceId||""))&&
    String(a.sourcePerformanceId)!==String(b.sourcePerformanceId);
