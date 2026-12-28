@@ -149,6 +149,51 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "dreckig-pdx": {
+    "name": "Dreckig",
+    "release": "Digital Exposure",
+    "albumId": "3212231600",
+    "checkedAt": "2026-12-27",
+    "url": "https://dreckig.bandcamp.com/album/digital-exposure",
+    "evidenceUrl": "https://joyofviolentmovement.com/new-audio-portlands-dreckig-shares-a-slow-burning-and-trippy-bop/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=3113918274/album=3212231600/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/"
+  },
+  "neighborhood-brats-ca": {
+    "name": "Neighborhood Brats",
+    "release": "Confines of Life",
+    "albumId": "3139163203",
+    "checkedAt": "2026-12-27",
+    "url": "https://neighborhoodbrats.bandcamp.com/album/confines-of-life",
+    "evidenceUrl": "https://www.bottomofthehill.com/20241214.html",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=3139163203/size=large/bgcol=333333/linkcol=0f91ff/transparent=true/"
+  },
+  "sweat-la": {
+    "name": "SWEAT",
+    "release": "Love Child",
+    "albumId": "401041978",
+    "checkedAt": "2026-12-27",
+    "url": "https://sweatrockers666.bandcamp.com/album/love-child",
+    "evidenceUrl": "https://www.thepunksite.com/news/sweat-unleash-sophomore-album-love-child/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=401041978/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/"
+  },
+  "unsheathed-glory-boston": {
+    "name": "Unsheathed Glory",
+    "release": "Featherfey",
+    "albumId": "3094163176",
+    "checkedAt": "2026-12-27",
+    "url": "https://unsheathedglory.bandcamp.com/album/featherfey",
+    "evidenceUrl": "https://www.onthefringesofsound.com/2026/10/unsheathed-glory-featherfey.html",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=3094163176/size=small/bgcol=333333/linkcol=2ebd35/transparent=true/"
+  },
+  "rayon-pdx": {
+    "name": "Rayon",
+    "release": "Shopping B/W Running",
+    "albumId": "2868014876",
+    "checkedAt": "2026-12-27",
+    "url": "https://missrayon.bandcamp.com/album/shopping-b-w-running",
+    "evidenceUrl": "https://littlecloudrecords.com/products/rayon-shopping-b-w-running",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=2868014876/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/"
+  },
 "star-eyes-forest-grove": {
   "name": "Star Eyes",
   "release": "You Know That's not an Enterance, Right?",

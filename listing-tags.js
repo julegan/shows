@@ -3729,6 +3729,96 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "unsheathed-glory-boston": {
+    "name": "Unsheathed Glory",
+    "url": "https://unsheathedglory.bandcamp.com/album/featherfey",
+    "identityUrls": [
+      "https://unsheathedglory.bandcamp.com/"
+    ],
+    "basis": "Original Black Water calendar names the Massachusetts act; dated Oregon Music News preview directly links the Boston artist and names Featherfey.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027"
+  },
+  "mossy-oubliette-seattle": {
+    "name": "Mossy Oubliette",
+    "url": "https://mossyoubliette.bandcamp.com/album/eaten-by-rats-2",
+    "identityUrls": [
+      "https://mossyoubliette.bandcamp.com/"
+    ],
+    "basis": "Dated Oregon Music News preview directly links the Seattle act collaborating with Tales From the Old Grove.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027"
+  },
+  "moss-helm-seattle": {
+    "name": "Moss Helm",
+    "url": "https://mosshelm.bandcamp.com/album/demo-i",
+    "identityUrls": [
+      "https://mosshelm.bandcamp.com/"
+    ],
+    "basis": "Dated preview directly links the Seattle act; the artist catalog identifies Seattle.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027"
+  },
+  "curse-jar-seattle": {
+    "name": "Curse Jar",
+    "url": "https://cursejards.bandcamp.com/album/the-land-of-permanent-frost",
+    "identityUrls": [
+      "https://cursejards.bandcamp.com/"
+    ],
+    "basis": "Dated preview directly links Curse Jar; artist label Ampwall confirms matching Bandcamp release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027"
+  },
+  "malfet-seattle": {
+    "name": "Malfet",
+    "url": "https://malfet.bandcamp.com/album/the-way-to-avalon",
+    "identityUrls": [
+      "https://malfet.bandcamp.com/"
+    ],
+    "basis": "Dated preview directly links the Seattle soundscapes artist.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027"
+  },
+  "obedient-pdx": {
+    "name": "OBEDIENT",
+    "url": "https://obedient1.bandcamp.com/album/live-2026",
+    "identityUrls": [
+      "https://obedient1.bandcamp.com/"
+    ],
+    "basis": "Original Black Water calendar names OBEDIENT with two supports; Portland band documented by local venue and artist-owned Portland catalog.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient"
+  },
+  "nick-normal-pdx": {
+    "name": "Nick Normal",
+    "url": "https://nicknormal.bandcamp.com/track/mixed-lettuces-1-2",
+    "identityUrls": [
+      "https://nicknormal.bandcamp.com/"
+    ],
+    "basis": "Original dated venue directly links the local DIY artist; Rhizome DC original prior bill links this exact track.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/share-like-mirroreye-presents-nick-normal-w-rayon-7-release-and-public-pleasure"
+  },
+  "rayon-pdx": {
+    "name": "Rayon",
+    "url": "https://missrayon.bandcamp.com/album/shopping-b-w-running",
+    "identityUrls": [
+      "https://missrayon.bandcamp.com/"
+    ],
+    "basis": "Original dated venue names Eric Sabatino and Little Cloud Records; label product identifies the same artist and release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/share-like-mirroreye-presents-nick-normal-w-rayon-7-release-and-public-pleasure"
+  },
+  "public-pleasure-pdx": {
+    "name": "Public Pleasure",
+    "url": "https://publicpleasure.bandcamp.com/album/digital-phlegm",
+    "identityUrls": [
+      "https://publicpleasure.bandcamp.com/"
+    ],
+    "basis": "Original venue names Kelly Dawson, Katelynn Erb and Christopher Klarer; matching artist release credits identify the same Portland band.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/share-like-mirroreye-presents-nick-normal-w-rayon-7-release-and-public-pleasure"
+  },
   "dry-county-crooks-pdx": {
     "name": "The Dry County Crooks",
     "url": "https://thedrycountycrooks.bandcamp.com/album/life-love-and-death",
@@ -3835,7 +3925,8 @@
     "name": "SWEAT",
     "url": "https://sweatrockers666.bandcamp.com/album/tear-it-on-down",
     "identityUrls": [
-      "https://sweatrockers666.bandcamp.com/"
+      "https://sweatrockers666.bandcamp.com/",
+      "https://sweatrockers666.bandcamp.com/album/love-child"
     ],
     "basis": "Existing original flyer identifies LA tour band, matching artist-owned Los Angeles hardcore/punk catalog.",
     "checkedAt": "2026-12-27",
@@ -8892,6 +8983,137 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "auto-black-water-2027-01-09-395a687be0ab",
+        "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
+        "venue": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original venue calendar confirms the date and billing. Independently reported detailed event preview distinguishes musical acts and Tales From the Old Grove performance collective. Exact start time remains unpublished in the original calendar.",
+    "acts": [
+      {
+        "name": "Unsheathed Glory",
+        "artistId": "unsheathed-glory-boston",
+        "status": "player",
+        "researchUrl": "https://unsheathedglory.bandcamp.com/album/featherfey",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Mossy Oubliette",
+        "artistId": "mossy-oubliette-seattle",
+        "status": "link-verified",
+        "researchUrl": "https://mossyoubliette.bandcamp.com/album/eaten-by-rats-2",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Moss Helm",
+        "artistId": "moss-helm-seattle",
+        "status": "link-verified",
+        "researchUrl": "https://mosshelm.bandcamp.com/album/demo-i",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Curse Jar",
+        "artistId": "curse-jar-seattle",
+        "status": "link-verified",
+        "researchUrl": "https://cursejards.bandcamp.com/album/the-land-of-permanent-frost",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Malfet",
+        "artistId": "malfet-seattle",
+        "status": "link-verified",
+        "researchUrl": "https://malfet.bandcamp.com/album/the-way-to-avalon",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-black-water-2027-01-03-dedf1f4b587e",
+        "title": "OBEDIENT // FO/PO // MIRACLE MAX",
+        "venue": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "date": "2027-01-03"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bar.blackwaterpdx.com/",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original venue calendar confirms all three billed names and date; prior original venue bio and Portland artist catalog confirm OBEDIENT. FO/PO and Miracle Max identities remain unresolved. No original time published.",
+    "acts": [
+      {
+        "name": "OBEDIENT",
+        "artistId": "obedient-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://obedient1.bandcamp.com/album/live-2026",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "FO/PO",
+        "status": "identity-hold",
+        "researchUrl": "https://bar.blackwaterpdx.com/",
+        "checkedAt": "2026-12-27",
+        "note": "Distinct identity and release not corroborated."
+      },
+      {
+        "name": "Miracle Max",
+        "status": "identity-hold",
+        "researchUrl": "https://bar.blackwaterpdx.com/",
+        "checkedAt": "2026-12-27",
+        "note": "Distinct identity and release not corroborated."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "midnight-mirroreye-rayon-2027-01-09",
+        "title": "MirrorEye: Nick Normal / Rayon / Public Pleasure",
+        "venue": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/share-like-mirroreye-presents-nick-normal-w-rayon-7-release-and-public-pleasure",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://themidnightsocietypdx.net/the-sx/share-like-mirroreye-presents-nick-normal-w-rayon-7-release-and-public-pleasure",
+    "checkedAt": "2026-12-27",
+    "rosterComplete": true,
+    "notes": "Original event detail explicitly confirms all three artists, doors 8:30 PM, music 9 PM. Rayon identity corroborated by label; the other verified links remain awaiting numeric embeds.",
+    "acts": [
+      {
+        "name": "Nick Normal",
+        "artistId": "nick-normal-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://nicknormal.bandcamp.com/track/mixed-lettuces-1-2",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Rayon",
+        "artistId": "rayon-pdx",
+        "status": "player",
+        "researchUrl": "https://missrayon.bandcamp.com/album/shopping-b-w-running",
+        "checkedAt": "2026-12-27"
+      },
+      {
+        "name": "Public Pleasure",
+        "artistId": "public-pleasure-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://publicpleasure.bandcamp.com/album/digital-phlegm",
+        "checkedAt": "2026-12-27"
+      }
+    ]
+  },
 {
   "occurrences": [
     {
@@ -9187,14 +9409,14 @@
     {
       "artistId": "sweat-la",
       "name": "SWEAT",
-      "status": "link-verified",
+      "status": "player",
       "researchUrl": "https://sweatrockers666.bandcamp.com/album/tear-it-on-down",
       "checkedAt": "2026-12-27"
     },
     {
       "artistId": "neighborhood-brats-ca",
       "name": "Neighborhood Brats",
-      "status": "link-verified",
+      "status": "player",
       "researchUrl": "https://neighborhoodbrats.bandcamp.com/album/confines-of-life",
       "checkedAt": "2026-12-27"
     },
@@ -9537,7 +9759,7 @@
       {
         "artistId": "dreckig-pdx",
         "name": "Dreckig",
-        "status": "link-verified",
+        "status": "player",
         "researchUrl": "https://dreckig.bandcamp.com/album/digital-exposure",
         "checkedAt": "2026-12-27"
       }

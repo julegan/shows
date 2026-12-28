@@ -226,3 +226,35 @@ assert.equal(moved.held.length,1);
  assert(!karaoke.musicStyles.includes("Metal"),"Explicit nonmusic format takes precedence");
  assert(!sourceArtistReview([{name:"High on Fire",urls:["https://highonfireofficial.com/?other=1"]}]).evidence.length);
 }
+
+// Preserve explicit event-page artist links rather than discard them after
+// reading the original bio. A linked performer can reuse a vetted recording;
+// generic/unrelated links and conflicting links cannot establish identity.
+{
+ const six=require("../scripts/six-importer"),program=require("../program");
+ const src=JSON.parse(fs.readFileSync(path.join(root,"discovery/sources.json"),"utf8")).sources.find(x=>x.id==="the-six");
+ const title="MirrorEye Presents: Nick Normal w/ Rayon (7-inch Release) and Public Pleasure";
+ const row={title,date:"2027-01-09",localClock:"20:30",url:"https://themidnightsocietypdx.net/the-sx/fixture-rayon"};
+ const schema={ "@type":"Event",name:title,startDate:"2027-01-09T20:30:00-08:00",location:{name:"The Midnight Society",address:"3341 Southeast Belmont Street Portland, OR, 97214 United States"}};
+ const page=b=>'<script type="application/ld+json">'+JSON.stringify(schema)+'</script><article><h1 class="eventitem-title">'+title+'</h1><div class="eventitem-column-content">'+b+'</div></article>';
+ const body='<p><a href="https://nicknormal.bandcamp.com/">Nick Normal</a> - local art rock.</p><p><strong><a href="https://missrayon.bandcamp.com/album/shopping-b-w-running">Rayon</a></strong> - post-punk.</p><p><a href="https://publicpleasure.bandcamp.com.evil.test/">Public Pleasure</a> - punk.</p><p>Related label <a href="https://other.bandcamp.com/">Other</a></p><p><a href="https://unrelated.bandcamp.com/">Unbilled artist</a></p><p>DOORS 8:30 MUSIC 9</p>';
+ const parsed=six.parseDetail(page(body),row);
+ assert.deepEqual(parsed.sourcePerformers,[{name:"Nick Normal",urls:["https://nicknormal.bandcamp.com/"]},{name:"Rayon",urls:["https://missrayon.bandcamp.com/album/shopping-b-w-running"]}]);
+ const event=extract(parsed,src,new Date("2026-12-27T12:00:00-08:00")).event;
+ assert.deepEqual(event.sourcePerformers,parsed.sourcePerformers);
+ assert.deepEqual(program.playerType(program.prepare([event])[0].musicLineup.find(a=>a.artistId==="rayon-pdx")),["album","2868014876"]);
+ const conflict=six.parseDetail(page(body+'<p><a href="https://different.bandcamp.com/">Rayon</a></p>'),row);
+ assert(!conflict.sourcePerformers.some(a=>a.name==="Rayon"));
+ assert(six.parseDetail(page(body),{...row,date:"2027-01-10"}).hold);
+ assert(!six.parseDetail(page(body.replace("DOORS 8:30 MUSIC 9","DJ Night")),row).sourcePerformers);
+}
+// Reviewed format is retained by the original Black Water calendar importer,
+// but a bare title/date-only calendar entry never acquires inferred time.
+{
+ const src=JSON.parse(fs.readFileSync(path.join(root,"discovery/sources.json"),"utf8")).sources.find(x=>x.id==="black-water");
+ const row={title:"OBEDIENT // FO/PO // MIRACLE MAX",uid:"fixture",fullUrl:"https://bar.blackwaterpdx.com/",dateOnly:"2027-01-03",sourceDateOnly:true,sourceVerifiedEvent:true,sourceVerifiedMusic:false};
+ const now=new Date("2026-12-27T12:00:00-08:00");
+ const e=extract(row,src,now).event;assert.equal(e.category,"Music");assert.equal(e.eventFormat,"live");assert.equal(e.startTimeKind,"date-only");
+ const other=extract({...row,title:"OBEDIENT // DIFFERENT BILL"},src,now).event;
+ assert.equal(other.category,"Unclassified");assert.equal(other.eventFormat,"unverified");assert.equal(other.startTimeKind,"date-only");
+}

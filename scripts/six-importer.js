@@ -43,6 +43,26 @@ function parseRoster(html){
  }
  return [...rows.values()];
 }
+// A performer link must label a named act in the original bill AND begin
+// its own artist bio paragraph. Generic ticket, label, compilation, and
+// unrelated support links are not artist identity evidence. Never fetch media.
+function linkedPerformers(detail,title){
+ const words=s=>" "+norm(s).replace(/[^\p{L}\p{N}]+/gu," ").trim()+" ";
+ const billing=words(title),byName=new Map();
+ for(const p of detail.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)){
+  const a=p[1].match(/^\s*(?:<(?:strong|b|span)\b[^>]*>\s*)*<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+  if(!a)continue;
+  const name=clean(a[2],100),key=words(name);
+  if(name.length<2||!billing.includes(key)||/^(?:bandcamp|music|tickets?|listen|website|official site)$/i.test(name))continue;
+  try{
+   const u=new URL(a[1].replace(/&amp;/gi,"&"));
+   if(u.protocol!=="https:"||u.username||u.password||u.port||u.search||u.hash||
+      !/^[a-z0-9-]+\.bandcamp\.com$/.test(u.hostname)||!/^\/(?:music\/?|album\/[a-z0-9-]+\/?|track\/[a-z0-9-]+\/?)?$/.test(u.pathname))continue;
+   const old=byName.get(key)||{name,urls:new Set()};old.urls.add(u.origin+u.pathname);byName.set(key,old);
+  }catch{}
+ }
+ return [...byName.values()].filter(a=>a.urls.size===1).map(a=>({name:a.name,urls:[...a.urls]}));
+}
 function parseDetail(html,row){
  const hold=reason=>({hold:reason,title:row.title,url:row.url,date:row.date,venue:ROOM});
  if(typeof html!=="string"||html.length>3000000)return hold("Six original detail unavailable or oversized");
@@ -51,7 +71,8 @@ function parseDetail(html,row){
  }
  const e=events.length===1?events[0]:null;
  const shown=clean(html.match(/<h1\b[^>]*class="[^"]*eventitem-title[^"]*"[^>]*>([\s\S]*?)<\/h1>/i)?.[1],220);
- const body=clean(html.match(/class="eventitem-column-content"[^>]*>([\s\S]*?)<\/article>/i)?.[1],6000);
+ const detail=html.match(/class="eventitem-column-content"[^>]*>([\s\S]*?)<\/article>/i)?.[1]||"";
+ const body=clean(detail,6000);
  if(!e||norm(e.name?.replace(/\s+-\s+The Midnight Society\s*$/i,""))!==norm(row.title)||norm(shown)!==norm(row.title)||
     norm(e.location?.name)!==norm(COMPLEX)||!/^3341 Southeast Belmont Street Portland, OR, 97214 United States$/i.test(clean(e.location?.address))||
     !validStamp(e.startDate)||dateAt(e.startDate)!==row.date||timeAt(e.startDate)!==row.localClock||!body||
@@ -73,10 +94,11 @@ function parseDetail(html,row){
  }
  const dj=/\b(?:DJ\s+[A-Z][A-Za-z]|DJs\b|DJ, all Dance)\b/i.test(body)&&!show;
  const karaoke=/\bkaraoke\b/i.test(row.title);
+ const sourcePerformers=show&&!karaoke?linkedPerformers(detail,row.title):[];
  const categories=karaoke?["Karaoke"]:show||dj?["Music",...musicStylesFromSource({title:row.title,tags:[body.slice(0,1200)]})]:[];
  return {title:row.title,fullUrl:row.url,venue,address:ADDRESS,neighborhood:"Sunnyside",startDate:show||e.startDate,
   ...(show?{doorsDate:e.startDate,verifiedOriginalShowTime:true}:{}),sourceFormat:show?"live":dj&&!karaoke?"dj":null,categories,sourceMusicStyles:categories.filter(s=>s!=="Music"&&s!=="Karaoke"),
-  ...(row.artwork?{artwork:row.artwork}:{}),description:body.slice(0,1200),timeEvidence:show?"The original dated event explicitly distinguishes doors and music start.":"The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed."};
+  ...(sourcePerformers.length?{sourcePerformers}:{}),...(row.artwork?{artwork:row.artwork}:{}),description:body.slice(0,1200),timeEvidence:show?"The original dated event explicitly distinguishes doors and music start.":"The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed."};
 }
 async function fetchEvents(src,request=fetch){
  if(src.id!=="the-six"||src.adapter!=="six-original-html"||src.url!==CALENDAR||src.baseUrl!==BASE)throw Error("Unapproved Six source");
