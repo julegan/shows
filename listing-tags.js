@@ -2,6 +2,20 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-dantes-2026-12-28-53a5b8881201": {
+    "title": "KARAOKE FROM HELL",
+    "venue": "Dante's",
+    "date": "2026-12-28",
+    "eventUrl": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+    "styles": [],
+    "types": [
+      "Live music",
+      "Karaoke"
+    ],
+    "url": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+    "basis": "Dated original Dante's listing explicitly identifies the original Portland live karaoke band. Preserve karaoke activity and add live music; no repertoire genres inferred.",
+    "checkedAt": "2026-12-27"
+  },
   "auto-alberta-street-pub-2026-12-27-ea79d446e970": {
     "title": "CONCRETE LEAF // EACH BOTH",
     "venue": "Alberta Street Pub",
@@ -3531,6 +3545,48 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "lewi-longmire-pdx": {
+    "name": "Lewi Longmire",
+    "url": "https://lewilongmire.bandcamp.com/album/tales-of-the-left-coast-roasters",
+    "identityUrls": [
+      "https://lewilongmire.bandcamp.com/"
+    ],
+    "basis": "Venue names Longmire in Portland Country Underground; his artist-owned Portland roots-rock recording names him as lead vocalist and guitarist. Ben Nugent's solo release confirms the same collaborator.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://laurelthirst.com/events/portland-country-underground-60/"
+  },
+  "ben-nugent-pdx": {
+    "name": "Ben Nugent",
+    "url": "https://bennugent.bandcamp.com/album/moving-targets",
+    "identityUrls": [
+      "https://bennugent.bandcamp.com/",
+      "https://bennugent.com/"
+    ],
+    "basis": "Original dated venue names Nugent as core band member; self-credited Portland solo release credits fellow billed musician Lewi Longmire.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://laurelthirst.com/events/portland-country-underground-60/"
+  },
+  "david-lipkind-pdx": {
+    "name": "David Lipkind",
+    "url": "https://thejeremywilsonfoundation.bandcamp.com/track/little-bit-of-blood",
+    "identityUrls": [
+      "https://www.davidlipkind.com/"
+    ],
+    "basis": "Original venue names Lipkind; Artichoke specifically identifies him as harmonica player in Portland Country Underground. Jeremy Wilson Foundation's artist-specific track credits Lipkind on vocals, guitar and harmonica. Use this exact track, not the shared compilation catalog root.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://laurelthirst.com/events/portland-country-underground-60/"
+  },
+  "matt-katz-pdx": {
+    "name": "Matt Katz",
+    "url": "https://mattkatz.bandcamp.com/album/all-them-princes-vol-ii",
+    "identityUrls": [
+      "https://mattkatz.bandcamp.com/",
+      "https://www.solomonguitarstudio.com/mattkatz"
+    ],
+    "basis": "Original cabaret names Katz on piano; artist-owned catalog and local music school independently identify the same Brooklyn-origin keyboardist/producer who relocated to Portland in 2014.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/"
+  },
   "each-both-pdx": {
     "name": "Each Both",
     "url": "https://eachboth.bandcamp.com/album/oops-all-bangers-2",
@@ -8470,6 +8526,447 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "auto-starday-tavern-2026-12-28-1e6488c48248",
+      "title": "Open Mic with Lucas Benoit",
+      "venue": "Starday Tavern",
+      "url": "https://www.google.com/calendar/event?eid=ZXR1aHNtZnVrZ2IxZWk4dDY3bzBoY2hkdHZfMjAyNjEyMjlUMDIzMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "hold",
+  "sourceUrl": "https://stardaytavern.com/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Original calendar lists open mic and named host but does not establish that host performs or identify participant format/roster. Retain scope hold.",
+  "acts": [
+    {
+      "name": "Lucas Benoit",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-27",
+      "note": "Host named; performance role and associated recording identity not independently established.",
+      "researchUrl": "https://stardaytavern.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-als-den-2026-12-28-e4c9e5ff4947",
+      "title": "The New Stuff Comedy Showcase / Hosted by Chris Hudson",
+      "venue": "Al’s Den",
+      "url": "https://www.mcmenamins.com/venueevent.aspx?id=274737&venueid=156",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://www.mcmenamins.com/events/274737-the-new-stuff-comedy-showcase",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original dated venue event confirms stand-up comedy hosted by Hudson, not a billed music roster.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-turn-turn-turn-2026-12-28-b2c0d0cd4dc2",
+      "title": "Kaleb's Karaoke",
+      "venue": "Turn! Turn! Turn!",
+      "url": "https://app.opendate.io/e/kaleb-s-karaoke-december-28-2026-820195",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://www.lonelygodpdx.com/events/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original promoter lists dated karaoke; no live backing band or performing recording artist stated. Exclude from artist listening obligations, not from calendar.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-coffin-club-2026-12-27-164d098fcf1e",
+      "title": "Genesis",
+      "venue": "The Coffin Club",
+      "url": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Existing reviewed VenuePilot occurrence names DJ Dark Duchess and a guest. Current secondary matching listing names Final Girl, but original dated ticket could not be reopened; that is a lead, not a verified guest identity.",
+  "acts": [
+    {
+      "name": "DJ Dark Duchess",
+      "status": "identity-hold",
+      "note": "Original dated ticket identified this DJ; no independently verified catalog.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://tickets.venuepilot.com/e/genesis-2026-12-27-the-coffin-portland-57389e"
+    },
+    {
+      "name": "DJ Final Girl",
+      "status": "identity-hold",
+      "note": "Matching secondary listing names this guest; original roster corroboration and distinct recording identity are pending.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.pdxafterdark.com/event/coffin-club/2026/12/27/coffin-club-genesis-2026-12-28-1798434000000"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-starday-tavern-2026-12-27-a1c64a5d7675",
+      "title": "El Sobrante & The Remainders + Los Duendes Malos",
+      "venue": "Starday Tavern",
+      "url": "https://www.google.com/calendar/event?eid=dWkyZ2J0Z3NubjZramxhNGs1Z2Z2Z3M1ajRfMjAyNjEyMjhUMDMwMDAwWiBtNTl2amh2Y3YwaWZscHYyaWtub3FsbXVxb0Bn",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://stardaytavern.com/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue calendar and its approved dated occurrence name two acts. No distinct artist-owned/artist-credited catalog verified.",
+  "acts": [
+    {
+      "name": "El Sobrante & The Remainders",
+      "status": "searched-unverified",
+      "note": "Exact Portland bill confirmed; no independent catalog verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://stardaytavern.com/"
+    },
+    {
+      "name": "Los Duendes Malos",
+      "status": "identity-hold",
+      "note": "Same-name results not linked to this Portland act.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://stardaytavern.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-dantes-2026-12-27-0db7e10bdf41",
+      "title": "SINFERNO CABARET",
+      "venue": "Dante's",
+      "url": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.danteslive.com/tm-event/sinferno-cabaret-17/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Original dated Dante's event confirms DJs alongside burlesque and fire performance, but does not name the DJs. Retain unresolved roster; do not invent DJ names.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "laurelthirst-public-house-portland-country-underground-2026-12-28",
+      "title": "Portland Country Underground",
+      "venue": "Laurelthirst Public House",
+      "url": "https://laurelthirst.com/events/portland-country-underground-60/",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://laurelthirst.com/events/portland-country-underground-60/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Venue lists the five-person core band for the repeating dated series; guest roster is not stated. Darrin Craig is explicitly on break; no recording by this exact ensemble established.",
+  "acts": [
+    {
+      "name": "Portland Country Underground",
+      "status": "identity-hold",
+      "note": "Original dated series listing confirms ensemble, not a verified ensemble catalog.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://laurelthirst.com/events/portland-country-underground-60/"
+    },
+    {
+      "name": "David Lipkind",
+      "artistId": "david-lipkind-pdx",
+      "status": "embed-needed",
+      "note": "Artist-specific Foundation compilation track corroborated by Artichoke's exact band affiliation; no numeric player verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://thejeremywilsonfoundation.bandcamp.com/track/little-bit-of-blood"
+    },
+    {
+      "name": "Lewi Longmire",
+      "artistId": "lewi-longmire-pdx",
+      "status": "embed-needed",
+      "note": "Artist-owned Portland album and collaborator credits corroborate identity; no numeric player verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://lewilongmire.bandcamp.com/album/tales-of-the-left-coast-roasters"
+    },
+    {
+      "name": "Ben Nugent",
+      "artistId": "ben-nugent-pdx",
+      "status": "embed-needed",
+      "note": "Artist-owned Portland solo album credits fellow billed musician Lewi Longmire; no numeric player verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://bennugent.bandcamp.com/album/moving-targets"
+    },
+    {
+      "name": "Dave Reisch",
+      "status": "identity-hold",
+      "note": "Venue names member; independent artist-specific release not verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://laurelthirst.com/events/portland-country-underground-60/"
+    },
+    {
+      "name": "Jason Montgomery",
+      "status": "identity-hold",
+      "note": "Venue names member; no independently verified artist-specific recording.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://laurelthirst.com/events/portland-country-underground-60/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "white-eagle-saloon-the-sugar-roots-blues-jam-2026-12-28",
+      "title": "The Sugar Roots Blues Jam",
+      "venue": "White Eagle Saloon",
+      "url": "https://www.mcmenamins.com/events/274692-the-sugar-roots-blues-jam",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.mcmenamins.com/events/274692-the-sugar-roots-blues-jam",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "White Eagle names Chad Rupp and the Sugar Roots as hosts of the live blues jam; guest roster unspecified.",
+  "acts": [
+    {
+      "name": "Chad Rupp and the Sugar Roots",
+      "status": "identity-hold",
+      "note": "Artist-specific ensemble release not verified; guest credits on other artists' releases and unrelated same-name CHAD catalog are not substitutes.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.mcmenamins.com/events/274692-the-sugar-roots-blues-jam"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-showdown-2026-12-28-49fc93edf7ad",
+      "title": "Square Dancing with Caller Jane Palmieri and the Multnomah Log Rollers",
+      "venue": "The Showdown",
+      "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original dated venue listing now names Jane Palmieri and the Multnomah Log Rollers, with live band and caller. Alexander Muñoz/Forty Drop Few and the prior karaoke suffix are no longer on the listing.",
+  "acts": [
+    {
+      "name": "Multnomah Log Rollers",
+      "status": "searched-unverified",
+      "note": "No independently verified artist catalog found.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/"
+    },
+    {
+      "name": "Jane Palmieri",
+      "status": "identity-hold",
+      "note": "Original source identifies the caller; no independently verified artist-specific recording.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-alberta-rose-theatre-2026-12-28-8243908a1e2d",
+      "title": "Queer Eye for the Magi – A Holigay Cabaret",
+      "venue": "Alberta Rose Theatre",
+      "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue confirms mixed live musical cabaret and a changed cast; Jimmy is unable to perform. The current named cast is Dru, Nana Tuckit, Matt Katz, Jillian Snow and Luigi Boccia.",
+  "acts": [
+    {
+      "name": "Dru",
+      "status": "identity-hold",
+      "note": "Venue names singer; distinct artist catalog not verified.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/"
+    },
+    {
+      "name": "Nana Tuckit",
+      "status": "identity-hold",
+      "note": "Venue names drag performer; recording identity not established.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/"
+    },
+    {
+      "name": "Matt Katz",
+      "artistId": "matt-katz-pdx",
+      "status": "embed-needed",
+      "note": "Artist catalog and local music school agree on Brooklyn origin, Portland move in 2014 and keyboard/production work. No verified numeric player.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://mattkatz.bandcamp.com/album/all-them-princes-vol-ii"
+    },
+    {
+      "name": "Jillian Snow",
+      "status": "identity-hold",
+      "note": "Venue names performer; no independently verified recording catalog.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/"
+    },
+    {
+      "name": "Luigi Boccia",
+      "status": "identity-hold",
+      "note": "Venue names tenor and storyteller; no independently verified recording catalog.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-dantes-2026-12-28-53a5b8881201",
+      "title": "KARAOKE FROM HELL",
+      "venue": "Dante's",
+      "url": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Original venue and band site confirm a performing live karaoke band; audience singers and date-specific band personnel unspecified.",
+  "acts": [
+    {
+      "name": "Karaoke From Hell",
+      "status": "searched-unverified",
+      "note": "Original band site confirms identity and live format; no verified artist catalog.",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://karaokefromhell.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-high-water-2026-12-27-d706d74caf6a",
+      "title": "Paint Fight! - Wrastle in the Castle",
+      "venue": "High Water Mark Lounge",
+      "url": "https://www.treetix.com/event/204956/highwatermark",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://www.eventbrite.com/e/paint-fight-pdx-wrasle-in-the-castle-championship-tickets-1995331512266",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Visual-art painting competition; organizer listing confirms the format and no billed music roster.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-mission-theater-2026-12-27-f36e2079d8b7",
+      "title": "Mission Theater History & Art Tour",
+      "venue": "Mission Theater",
+      "url": "https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://www.mcmenamins.com/events/279693-mission-theater-history-art-tour",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original dated venue page describes a guided history and art tour, not billed music.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "review-goodfoot-2026-12-27-3a0c8460990b",
+      "title": "ShanRock’s Triviology",
+      "venue": "The Goodfoot",
+      "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+      "date": "2026-12-27"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-6/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue page describes hosted trivia rather than a music bill.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-alberta-street-pub-2026-12-28-fc98da0adad8",
+      "title": "Monday Night Football Hosted by Hazel Dell Hottie",
+      "venue": "Alberta Street Pub",
+      "url": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original dated venue listing describes football viewing with a host, not billed music.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-no-fun-2026-12-28-f17d1b940a8e",
+      "title": "Bridgetown Trivia",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/2l79fmjat2nenhj5ftleh7w9agw8r9",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://www.nofunportland.com/events/2l79fmjat2nenhj5ftleh7w9agw8r9",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Dated original venue listing identifies a quiz event.",
+  "acts": []
+},
+{
+  "occurrences": [
+    {
+      "id": "review-goodfoot-2026-12-28-38a7443773d6",
+      "title": "Laugh Basement Stand-up Comedy Showcase",
+      "venue": "The Goodfoot",
+      "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-11/",
+      "date": "2026-12-28"
+    }
+  ],
+  "scope": "nonmusic",
+  "sourceUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-11/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue page identifies stand-up comics, not music.",
+  "acts": []
+},
 {
   "occurrences": [
     {

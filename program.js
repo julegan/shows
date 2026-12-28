@@ -1336,6 +1336,24 @@
       e.sourceCheckedAt==="2026-10-24" &&
       e.statusReview==="Status unconfirmed — this earlier listing is absent from Starday’s current published calendar checked December 21. Check with the venue before making plans.";
   }
+  // Recheck only the exact stale, dated Showdown ticket occurrence; never override newer or held source evidence.
+  function reviewedShowdownSquareDance(e) {
+    const checkedAt="2026-12-27";
+    const url="https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/";
+    if(e.id!=="auto-showdown-2026-12-28-49fc93edf7ad"||
+       e.title!=="Square Dancing with Caller Jane Palmieri and Alexander Muñoz with Forty Drop Few/Karaoke @ 9:30"||
+       e.venue!=="The Showdown"||e.url!==url||e.startsAt!=="2026-12-28T19:00:00-08:00"||
+       e.sourceCheckedAt>checkedAt||e.statusReview||
+       /cancel|postpon|reschedul|withdrawn|unconfirmed/i.test([e.status,e.eventStatus].join(" ")))return e;
+    return {...e,title:"Square Dancing with Caller Jane Palmieri and the Multnomah Log Rollers",category:"Music",
+      subtitle:"Live band and square dancing",tags:["Live music","Square dancing"],eventFormat:"live",
+      startTimeKind:"show",doorsAt:"2026-12-28T18:00:00-08:00",age:"21+",price:"$15.92",free:false,
+      description:"Pickathon presents live square dancing with caller Jane Palmieri and the Multnomah Log Rollers. Lessons are taught; all skill levels welcome. Doors 6 PM, show 7 PM.",
+      classificationEvidence:"The dated original venue ticket page lists a live band, caller and updated lineup.",
+      classificationSourceUrl:url,sourceCheckedAt:checkedAt,
+      verificationMethod:"Original Showdown listing and authorized ticket-event reference confirm revised title, same date, room, show clock, doors, age and displayed ticket price.",
+      sources:(e.sources||[]).map(s=>s.url===url?{...s,checkedAt}:s)};
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -1344,7 +1362,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(reviewedShowdownSquareDance).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);

@@ -848,3 +848,42 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const sean=a.events.find(e=>e.id==="auto-jack-london-revue-2026-12-29-d3a54ad007e5");
  assert(sean.actionableEmbeds.some(x=>x.artistId==="renato-caranto-pdx"),"Occurrence-specific ensemble deferral does not suppress other bills");
 }
+
+// Dec 27/28: exact occurrence corrections and conservative roster/catalog binding.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const raw=snapshot.find(e=>e.id==="auto-showdown-2026-12-28-49fc93edf7ad");
+ const corrected=program.prepare([raw])[0];
+ assert.equal(corrected.id,raw.id); assert.equal(corrected.url,raw.url);
+ assert.equal(corrected.title,"Square Dancing with Caller Jane Palmieri and the Multnomah Log Rollers");
+ assert(corrected.eventTypes.includes("Live music")); assert(!corrected.eventTypes.includes("Karaoke"));
+ assert.equal(corrected.startsAt,"2026-12-28T19:00:00-08:00"); assert.equal(corrected.startTimeKind,"show");
+ assert.equal(corrected.doorsAt,"2026-12-28T18:00:00-08:00");
+ assert.deepEqual(reviewedListeningBill(corrected).acts.map(a=>a.name),["Multnomah Log Rollers","Jane Palmieri"]);
+ if(raw.title.includes("Forty Drop Few")){
+   for(const other of [{...raw,id:"different-occurrence"},{...raw,url:"https://example.org/other"},{...raw,startsAt:"2027-01-04T19:00:00-08:00"},{...raw,sourceCheckedAt:"2026-12-29"},{...raw,statusReview:"Unconfirmed status"}]){
+     assert.equal(program.prepare([other])[0].title,raw.title,"Guard against applying historical correction to unrelated, newer or held records");
+   }
+ }
+ const prepared=program.prepare(snapshot);
+ for(const [id,artists] of [
+  ["laurelthirst-public-house-portland-country-underground-2026-12-28",["david-lipkind-pdx","lewi-longmire-pdx","ben-nugent-pdx"]],
+  ["auto-alberta-rose-theatre-2026-12-28-8243908a1e2d",["matt-katz-pdx"]]
+ ]){
+   const e=prepared.find(e=>e.id===id);
+   assert.deepEqual(e.musicLineup.map(a=>a.artistId),artists);
+   assert(!e.musicLineup.some(program.playerType),"Verified release only is not an embed");
+   assert(!program.prepare([{...snapshot.find(e=>e.id===id),id:"unreviewed-"+id}])[0].musicLineup?.length);
+ }
+ const a=coverage(snapshot,"2026-12-27");
+ const genesis=a.events.find(e=>e.id==="auto-coffin-club-2026-12-27-164d098fcf1e");
+ assert(genesis.rosterUnverified&&genesis.acts.some(x=>x.name==="DJ Final Girl"&&x.status==="identity-hold"));
+ const karaoke=prepared.find(e=>e.id==="auto-dantes-2026-12-28-53a5b8881201");
+ assert(karaoke.eventTypes.includes("Live music")&&karaoke.eventTypes.includes("Karaoke"));
+ const open=a.events.find(e=>e.id==="auto-starday-tavern-2026-12-28-1e6488c48248");
+ assert(open.scope==="hold"&&open.rosterUnverified);
+ assert.equal(a.p0Scope.find(e=>e.id==="auto-high-water-2026-12-27-d706d74caf6a").scope,"nonmusic");
+ assert.equal(a.p0Scope.find(e=>e.id==="auto-mission-theater-2026-12-27-f36e2079d8b7").scope,"nonmusic");
+}
