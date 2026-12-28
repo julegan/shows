@@ -149,6 +149,15 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "lewi-longmire-pdx": {
+    "name": "Lewi Longmire",
+    "release": "Live with Love / Remedy [single]",
+    "albumId": "2854059835",
+    "checkedAt": "2026-12-27",
+    "url": "https://lewilongmire.bandcamp.com/album/live-with-love-remedy-single",
+    "evidenceUrl": "https://www.vrtxmag.com/artists/lewi-longmire/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=2854059835/size=large/bgcol=333333/linkcol=ffffff/tracklist=false/artwork=small/track=3539103454/transparent=true/"
+  },
   "left-on-read-pdx": {
     "name": "Left On Read",
     "release": "it bleeds from you",
