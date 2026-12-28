@@ -1,7 +1,7 @@
 "use strict";
 const assert=require("node:assert/strict");
 const {safeDantesUrl,parseDantesLinks,parseDantesDetail,proposeBilling}=require("../scripts/dantes-importer");
-const {extract}=require("../scripts/discover-events");
+const {extract,reconcile}=require("../scripts/discover-events");
 const src=require("../discovery/sources.json").sources.find(x=>x.id==="dantes");
 assert(src);
 const url="https://www.danteslive.com/tm-event/metal-church-armored-saint-with-livekill/";
@@ -48,3 +48,26 @@ assert.equal(proposeBilling([{...existing,startsAt:"2026-11-15T19:30:00-08:00"}]
 assert.equal(proposeBilling([{...existing,title:"THE DROWNS with Curated Support"}],[record],today).edits.length,0);
 assert.equal(parseDantesDetail(billPage.replace("MY LIFE IN BLACK &amp; WHITE","Special Guests"),billUrl,src).sourceBilling,undefined);
 console.log("PASS — Dante's official primary event links, year and Pacific showtime safeguards, source verification and changes");
+
+ // Same official permalink is not proof the bill or time is unchanged.
+ const dalaranUrl="https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/";
+ const pg=billPage.replace("Fri November 13, 2026","Thu January 07, 2027")
+  .replace("Doors: 06:30 pm / Show: 07:30 pm","Doors: 08:00 pm / Show: 08:30 pm")
+  .replace("THE DROWNS","DALARAN").replace("THE DROWNS","DALARAN")
+  .replace("with MY LIFE IN BLACK &amp; WHITE","with Stunt Drummer, The Misery Science");
+ const observed=extract(parseDantesDetail(pg,dalaranUrl,src),src,new Date("2026-12-27T20:00:00Z"));
+ assert(observed.event?.sourceBilling);
+ const current=observed.event;
+ const stale={...current,id:"stable-dalaran",title:"DALARAN with Stunt Drummer, The Misery Science, & The Grenades",startsAt:"2027-01-07T20:00:00-08:00",sourceBilling:undefined};
+ for(const prior of [stale,{...current,id:stale.id,startsAt:stale.startsAt},{...current,id:stale.id,sourceBilling:{...current.sourceBilling,support:current.sourceBilling.support+", The Grenades"}}]){
+  const result=reconcile([prior],[observed]);
+  assert.equal(result.accepted.length,0);
+  assert.equal(result.skipped.length,0);
+  assert.equal(result.held.length,1);
+  assert.equal(result.held[0].approvedMatchId,stale.id);
+  assert.match(result.held[0].hold,/review changed billing or showtime/);
+ }
+ const unchanged=reconcile([{...current,id:"stable-dalaran",title:"Owner-reviewed display title"}],[observed]);
+ assert.equal(unchanged.held.length,0);
+ assert.equal(unchanged.skipped.length,1);
+ assert.equal(reconcile([],[observed]).accepted.length,1);

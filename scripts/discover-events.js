@@ -534,6 +534,26 @@ function reconcile(existing,records){
     continue;
    }
   }
+  // A Dante's ticket permalink identifies the occurrence, not an immutable
+  // lineup or time. Do not silently skip a changed original dated bill.
+  // Only report review proposals; existing canonical data is never replaced here.
+  if(source==="dantes"&&identity&&e.venue==="Dante's"){
+   const prior=[...existing,...accepted].filter(v=>sameDay(v,e)&&eventIdentity(v,source)===identity);
+   if(prior.length){
+    const a=prior[0], originalBilling=v=>v.sourceBilling&&typeof v.sourceBilling==="object"&&
+     v.sourceBilling.headliner&&v.sourceBilling.support ? [norm(v.sourceBilling.headliner),norm(v.sourceBilling.support)].join("|"):null;
+    const oldBill=originalBilling(a),newBill=originalBilling(e);
+    const sameBill=oldBill&&newBill?oldBill===newBill:!oldBill&&norm(a.title)===norm(e.title);
+    const sameClock=Date.parse(a.startsAt)===Date.parse(e.startsAt);
+    if(prior.length===1&&sameClock&&sameBill){
+     skipped.push({sourceId:source,skip:"Already present (same Dante's original dated bill and clock)",title:e.title,url:e.url,date:day,venue:e.venue});
+    }else{
+     held.push({sourceId:source,hold:"Original Dante's permalink matches an existing occurrence; review changed billing or showtime",title:e.title,url:e.url,date:day,venue:e.venue,
+      ...(prior.length===1&&existing.includes(a)?{approvedMatchId:a.id}:{})});
+    }
+    continue;
+   }
+  }
   if(identity&&[...existing,...accepted].some(v=>sameDay(v,e)&&eventIdentity(v,source)===identity)){
    skipped.push({sourceId:source,skip:"Already present (same original event permalink)",title:e.title,url:e.url,date:day,venue:e.venue});continue;
   }

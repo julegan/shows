@@ -464,7 +464,7 @@ window.SHOWS_DATASET = {
   ],
   "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1071
+  "musicOccurrences": 1073
 };
 window.SHOWS_EVENTS = [
   {
@@ -76272,39 +76272,39 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-dantes-2027-01-02-e33bc93ed486",
     "title": "CHRONIC ILLNESS with When Empires Fall, Conjuring Up Monsterz, & Object Unto Earth",
-    "subtitle": "Music",
+    "subtitle": "Chronic Illness · When Empires Fall · Conjuring Up Monsterz · Object Unto Earth",
     "category": "Music",
     "tags": [
-      "Music",
-      "Time needs confirmation"
+      "Live music",
+      "Metal"
     ],
     "musicStyles": [
       "Metal"
     ],
     "eventFormat": "live",
-    "classificationEvidence": "Original Dante’s page identifies full metal band lineup and Chronic Illness’s instruments/official metal handle.",
-    "startTimeKind": "listed",
+    "classificationEvidence": "Exact original venue lists four acts and Chronic Illness's metal handle.",
+    "startTimeKind": "show",
     "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
     "venue": "Dante's",
     "address": "350 W Burnside St, Portland, OR 97209",
     "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
+    "price": "$17.00",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "age": "21+",
+    "description": "Chronic Illness with When Empires Fall, Conjuring Up Monsterz and Object Unto Earth. Doors 7:30 PM, show 8 PM.",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Dante's",
         "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -76338,7 +76338,13 @@ window.SHOWS_EVENTS = [
         "name": "Object Unto Earth",
         "urls": []
       }
-    ]
+    ],
+    "sourceBilling": {
+      "headliner": "Chronic Illness",
+      "support": "with When Empires Fall, Conjuring Up Monsterz, Object Unto Earth"
+    },
+    "billingCheckedAt": "2026-12-27",
+    "doorsAt": "2027-01-02T19:30:00-08:00"
   },
   {
     "id": "pdx-subvert-6b1f75a21a000ff53db909bd",
@@ -77190,43 +77196,60 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-showdown-2027-01-02-70ca6e4f7676",
     "title": "MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "My Life in Black & White · The Dry County Crooks · Advisory",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Punk",
+      "Rock"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Punk",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue title names three acts; Gunner Records identifies My Life in Black and White as Portland acoustic-punk/rock.",
+    "startTimeKind": "show",
     "startsAt": "2027-01-02T21:00:00-08:00",
     "endsAt": null,
     "venue": "The Showdown",
     "address": "1195 SE Powell Blvd, Portland, OR 97202",
     "neighborhood": "Brooklyn",
-    "price": "See organizer for current admission",
+    "price": "$15.92",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Showdown listing explicitly says Show 21:00 (Doors 20:00); original event-specific Google Calendar confirms 2027 date and time. Official The Showdown event listing; editorially verify category and genre.",
+    "age": "21+",
+    "description": "My Life in Black & White, The Dry County Crooks CD release and Advisory. Original listing specifies 8 PM doors and 9 PM show.",
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-19",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Showdown",
         "url": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
         "kind": "organizer",
-        "checkedAt": "2026-12-19",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label evidence",
+        "url": "https://gunnerrecords.com/product-category/bands/my-life-in-black-and-white/",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label evidence",
+        "url": "https://thedrycountycrooks.bandcamp.com/album/life-love-and-death",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
     "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/65/63/53_Original.jpg",
+      "url": "https://i.ticketweb.com/i/00/13/65/63/53_Original.jpg?v=5",
       "sourceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
       "origin": "official-venue-calendar",
       "credit": "Original Showdown event artwork, distributed by TicketWeb",
@@ -77236,7 +77259,23 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "showdown",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/",
+    "sourcePerformers": [
+      {
+        "name": "My Life in Black & White",
+        "urls": []
+      },
+      {
+        "name": "The Dry County Crooks",
+        "urls": []
+      },
+      {
+        "name": "Advisory",
+        "urls": []
+      }
+    ],
+    "doorsAt": "2027-01-02T20:00:00-08:00"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-02-f43b9c9bd067",
@@ -77773,6 +77812,87 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2027-01-03-7a64550f36b5",
+    "title": "The Hugs // Brites // Tradie",
+    "subtitle": "The Hugs · Brites · Tradie",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Indie & alternative",
+      "Pop",
+      "Rock",
+      "Post-punk",
+      "Doors time"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Pop",
+      "Rock",
+      "Post-punk"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-03T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$15.43",
+    "free": null,
+    "age": "21+",
+    "description": "Portland alternative-pop band The Hugs with Brites (art rock/post-punk) and Tradie. Doors at 7 PM; performance start not published.",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
+        "kind": "organizer",
+        "checkedAt": "2026-10-22",
+        "originalCategories": []
+      },
+      {
+        "name": "Holocene current dated event",
+        "url": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://www.holocene.org/img/800/aHR0cHM6Ly9jZG4uZXRpeC5jb20vZXRpeC9wZXJmb3JtYW5jZS1pbWFnZS9wZXJmb3JtYW5jZV9pbWFnZV8xMjAwdy9kNTJiZDk4MTA4OWUxNDUxNjk0YjAzMDJiMTVlMDBkMC5qcGc",
+      "sourceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-10-22",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    },
+    "classificationEvidence": "Current original page describes alternative pop/Britpop and art rock with post-punk influences.",
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+    "sourcePerformers": [
+      {
+        "name": "The Hugs",
+        "urls": []
+      },
+      {
+        "name": "Brites",
+        "urls": []
+      },
+      {
+        "name": "Tradie",
+        "urls": []
+      }
+    ]
+  },
+  {
     "id": "auto-twilight-2027-01-03-fb229dc23d12",
     "title": "Conjurer w/ Armed for Apocalypse & Guest",
     "subtitle": "Source-discovered venue event · details need review",
@@ -77873,62 +77993,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "auto-holocene-2027-01-03-7a64550f36b5",
-    "title": "The Hugs // Brites // Tradie – 21+",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Time needs confirmation",
-      "Live music",
-      "Indie & alternative",
-      "Pop"
-    ],
-    "musicStyles": [
-      "Indie & alternative",
-      "Pop"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-03T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "Holocene",
-    "address": "1001 SE Morrison St, Portland, OR 97214",
-    "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
-    "source": "Holocene",
-    "url": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-10-22",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Holocene",
-        "url": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
-        "kind": "organizer",
-        "checkedAt": "2026-10-22",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://www.holocene.org/wp-content/uploads/2026/10/the-hugs-brites-tradie-21.jpeg",
-      "sourceUrl": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-10-22",
-    "discovery": {
-      "sourceId": "holocene",
-      "method": "primary-source-collection"
-    },
-    "classificationEvidence": "Official Holocene dated bill explicitly describes the Hugs alternative pop and Britpop influences.",
-    "classificationSourceUrl": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/"
   },
   {
     "id": "review-goodfoot-2027-01-03-7939729a3c09",
@@ -79814,6 +79878,93 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-07T18:30:00-08:00"
   },
   {
+    "id": "auto-holocene-2027-01-07-0b2e90e25736",
+    "title": "Tenants // New Body Electric // Good Time Cowboy",
+    "subtitle": "Tenants · New Body Electric · Good Time Cowboy",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Funk & disco",
+      "Rock",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance",
+      "Punk",
+      "Post-punk",
+      "Doors time"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "Rock",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance",
+      "Punk",
+      "Post-punk"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated venue biographies identify bands and their sounds.",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-07T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$15.43",
+    "free": null,
+    "age": "21+",
+    "description": "Tenants (alt-disco), New Body Electric (electro-pop/psych) and Good Time Cowboy (punk, psych and post-punk influences). 7 PM doors; performance start not published.",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label evidence",
+        "url": "https://www.newbodyelectric.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/eeb1eed8a073c68e817079b265a210d9.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-04",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "sourcePerformers": [
+      {
+        "name": "Tenants",
+        "urls": []
+      },
+      {
+        "name": "New Body Electric",
+        "urls": []
+      },
+      {
+        "name": "Good Time Cowboy",
+        "urls": []
+      }
+    ]
+  },
+  {
     "id": "auto-als-den-2027-01-07-3f014ed273af",
     "title": "Open Mic Comedy Night",
     "subtitle": "Source-discovered venue event · details need review",
@@ -79990,57 +80141,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-dantes-2027-01-07-3a1dae316bd6",
-    "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-07T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "Dante's",
-    "address": "350 W Burnside St, Portland, OR 97209",
-    "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
-    "source": "Dante's",
-    "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-14",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Dante's",
-        "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-14",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/70/35/43_Original.jpg?v=2",
-      "sourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-14",
-    "discovery": {
-      "sourceId": "dantes",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "the-goodfoot-darn-rad-jack-mcgrane-band-2027-01-07",
     "title": "Darn Rad / Jack McGrane Band",
     "subtitle": "Original event listing · editorial review",
@@ -80158,87 +80258,74 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-holocene-2027-01-07-0b2e90e25736",
-    "title": "Tenants // New Body Electric // Good Time Cowboy",
-    "subtitle": "Music",
+    "id": "auto-dantes-2027-01-07-3a1dae316bd6",
+    "title": "DALARAN with Stunt Drummer & The Misery Science",
+    "subtitle": "Dalaran · Stunt Drummer · The Misery Science",
     "category": "Music",
     "tags": [
-      "Music",
-      "Time needs confirmation"
+      "Live music"
     ],
-    "musicStyles": [
-      "Funk & disco",
-      "Rock",
-      "Pop",
-      "Indie & alternative",
-      "Electronic & dance"
-    ],
+    "musicStyles": [],
     "eventFormat": "live",
-    "classificationEvidence": "Official event bio names Tenants alt-disco, art rock, electro-funk and New Body Electric electro-pop, indie pop, funk and psych rock.",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-07T20:00:00-08:00",
+    "classificationEvidence": "Current original detail and calendar agree on the revised three-act music bill and showtime; specific genre not independently established.",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-07T20:30:00-08:00",
     "endsAt": null,
-    "venue": "Holocene",
-    "address": "1001 SE Morrison St, Portland, OR 97214",
-    "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "$17.00",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
-    "source": "Holocene",
-    "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "age": "21+",
+    "description": "Dalaran with Stunt Drummer and The Misery Science. Current venue lists 8 PM doors and 8:30 PM show; The Grenades are no longer on the published bill.",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
     "sourceCategories": [],
     "sources": [
       {
-        "name": "Holocene",
-        "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
     "artwork": {
-      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/eeb1eed8a073c68e817079b265a210d9.jpg",
-      "sourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+      "url": "https://i.ticketweb.com/i/00/13/70/35/43_Original.jpg?v=3",
+      "sourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
       "origin": "official-event-page",
       "credit": "Official event page",
       "usageApproved": null
     },
-    "addedIn": "auto-discovery-2026-12-04",
+    "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
-      "sourceId": "holocene",
+      "sourceId": "dantes",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
     "sourcePerformers": [
       {
-        "name": "Tenants",
+        "name": "Dalaran",
         "urls": []
       },
       {
-        "name": "New Body Electric",
+        "name": "Stunt Drummer",
         "urls": []
       },
       {
-        "name": "Good Time Cowboy",
-        "urls": []
-      },
-      {
-        "name": "Ryan Logan",
-        "urls": []
-      },
-      {
-        "name": "Michi Maestre",
-        "urls": []
-      },
-      {
-        "name": "Nate Martin",
+        "name": "The Misery Science",
         "urls": []
       }
-    ]
+    ],
+    "sourceBilling": {
+      "headliner": "Dalaran",
+      "support": "with Stunt Drummer, The Misery Science"
+    },
+    "billingCheckedAt": "2026-12-27",
+    "doorsAt": "2027-01-07T20:00:00-08:00"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-07-0f35270bf773",
@@ -80597,44 +80684,44 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-dantes-2027-01-08-f7fca6845ce9",
     "title": "WINTERFEST 2027 - DAY 1",
-    "subtitle": "Music",
+    "subtitle": "Before The Fallen · Drawn By Knives · Pretty Suspect · Set in Stone · Dead Nexus · Nerve Damage",
     "category": "Music",
     "tags": [
-      "Music",
-      "Time needs confirmation"
+      "Live music",
+      "Metal"
     ],
     "musicStyles": [
       "Metal"
     ],
     "eventFormat": "live",
-    "classificationEvidence": "Original venue identifies six-band lineup and explicitly describes Dead Nexus technical death/thrash metal.",
-    "startTimeKind": "listed",
+    "classificationEvidence": "Current original date-specific page confirms six acts and describes Dead Nexus technical death/thrash metal.",
+    "startTimeKind": "show",
     "startsAt": "2027-01-08T18:30:00-08:00",
     "endsAt": null,
     "venue": "Dante's",
     "address": "350 W Burnside St, Portland, OR 97209",
     "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
+    "price": "$26.24",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "age": "21+",
+    "description": "Winterfest day one: Before The Fallen, Drawn By Knives, Pretty Suspect, Set in Stone, Dead Nexus and Nerve Damage. 6 PM doors, 6:30 PM show.",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Dante's",
         "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
     "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/66/50/63_Original.jpg?v=2",
+      "url": "https://i.ticketweb.com/i/00/13/66/50/63_Original.jpg?v=3",
       "sourceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-1/",
       "origin": "official-event-page",
       "credit": "Official event page",
@@ -80671,7 +80758,13 @@ window.SHOWS_EVENTS = [
         "name": "Nerve Damage",
         "urls": []
       }
-    ]
+    ],
+    "sourceBilling": {
+      "headliner": "Before The Fallen",
+      "support": "with Drawn By Knives, Pretty Suspect, Set in Stone, Dead Nexus, Nerve Damage"
+    },
+    "billingCheckedAt": "2026-12-27",
+    "doorsAt": "2027-01-08T18:00:00-08:00"
   },
   {
     "id": "auto-the-off-beat-2027-01-08-01d30431bb05",
@@ -82276,10 +82369,9 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-dantes-2027-01-09-e379eec660b0",
     "title": "WINTERFEST 2027 - DAY 2",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Ligature Marks · Foghorn · Pitch Black Mass · Deathdrop · Divide In Silence · Maggot Sorcerer",
     "category": "Music",
     "tags": [
-      "Time needs confirmation",
       "Live music",
       "Metal"
     ],
@@ -82287,34 +82379,41 @@ window.SHOWS_EVENTS = [
       "Metal"
     ],
     "eventFormat": "live",
-    "classificationEvidence": "Original dated Dante’s bill names Ligature Marks; artist’s own biography identifies Portland metalcore. Other lineup genre evidence remains unreviewed.",
-    "startTimeKind": "listed",
+    "classificationEvidence": "Current dated venue bill names Ligature Marks, whose official biography identifies Portland metalcore; Pitch Black Mass artist catalog identifies Oregon metal.",
+    "startTimeKind": "show",
     "startsAt": "2027-01-09T18:30:00-08:00",
     "endsAt": null,
     "venue": "Dante's",
     "address": "350 W Burnside St, Portland, OR 97209",
     "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
+    "price": "$26.24",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "age": "21+",
+    "description": "Winterfest day two: Ligature Marks, Foghorn, Pitch Black Mass, Deathdrop, Divide In Silence and Maggot Sorcerer. 6 PM doors, 6:30 PM show.",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Dante's",
         "url": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
         "kind": "organizer",
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label evidence",
+        "url": "https://www.ligaturemarks.com/bio",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
     "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/66/50/83_Original.jpg?v=2",
+      "url": "https://i.ticketweb.com/i/00/13/66/50/83_Original.jpg?v=4",
       "sourceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
       "origin": "official-event-page",
       "credit": "Official event page",
@@ -82325,7 +82424,39 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.ligaturemarks.com/bio"
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/winterfest-2027-day-2/",
+    "sourcePerformers": [
+      {
+        "name": "Ligature Marks",
+        "urls": []
+      },
+      {
+        "name": "Foghorn",
+        "urls": []
+      },
+      {
+        "name": "Pitch Black Mass",
+        "urls": []
+      },
+      {
+        "name": "Deathdrop",
+        "urls": []
+      },
+      {
+        "name": "Divide In Silence",
+        "urls": []
+      },
+      {
+        "name": "Maggot Sorcerer",
+        "urls": []
+      }
+    ],
+    "sourceBilling": {
+      "headliner": "Ligature Marks",
+      "support": "with Foghorn, Pitch Black Mass, Deathdrop, Divide In Silence, Maggot Sorcerer"
+    },
+    "billingCheckedAt": "2026-12-27",
+    "doorsAt": "2027-01-09T18:00:00-08:00"
   },
   {
     "id": "auto-the-off-beat-2027-01-09-afde6dbfec7c",

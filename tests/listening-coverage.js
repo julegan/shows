@@ -757,7 +757,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dreckig-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dreckig-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx","dry-county-crooks-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -948,4 +948,38 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const a=coverage(snapshot,"2026-12-27");
  for (const id of [east.id,west.id]) assert(a.events.find(e=>e.id===id).rosterUnverified,"Unverified jazz orchestra personnel remain a roster hold");
  for (const id of Object.keys(expected)) assert(a.events.find(e=>e.id===id).linkOnly.length>0,"Link-only acts remain in the embed queue");
+}
+
+// January source reconciliation: every new link belongs to the exact dated bill,
+// and a verified link must not be represented as a numeric player.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ for(const [id,artistIds] of [["auto-showdown-2027-01-02-70ca6e4f7676",["dry-county-crooks-pdx"]],["auto-holocene-2027-01-03-7a64550f36b5",["the-hugs-pdx","brites-pdx","tradie-pdx"]],["auto-holocene-2027-01-07-0b2e90e25736",["new-body-electric-pdx"]],["auto-dantes-2027-01-07-3a1dae316bd6",["stunt-drummer-pdx"]],["auto-dantes-2027-01-08-f7fca6845ce9",["drawn-by-knives-pdx","dead-nexus-pdx"]],["auto-dantes-2027-01-09-e379eec660b0",["ligature-marks-pdx","pitch-black-mass-or"]],["pdx-subvert-6b1dd30f95e25a5af83b2c2a",["sweat-la","neighborhood-brats-ca"]]]){
+  const event=snapshot.find(e=>e.id===id);
+  assert(event,id);
+  const lineup=program.prepare([event])[0].musicLineup;
+  for(const artistId of artistIds){
+   const match=lineup.find(a=>a.artistId===artistId);
+   assert(match&&match.url,artistId+" exact dated identity");
+   assert.equal(program.playerType(match),null,artistId+" no guessed numeric player ID");
+   assert(!program.prepare([{...event,id:"copy-unknown",url:"https://example.org/changed",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
+  }
+  assert(reviewedListeningBill(event).rosterComplete,id+" published bill reviewed");
+ }
+ const get=id=>snapshot.find(e=>e.id===id);
+ const dalaran=get("auto-dantes-2027-01-07-3a1dae316bd6");
+ assert.equal(dalaran.startsAt,"2027-01-07T20:30:00-08:00");
+ assert.equal(dalaran.doorsAt,"2027-01-07T20:00:00-08:00");
+ assert(!dalaran.title.includes("Grenades"));
+ assert(!dalaran.sourcePerformers.some(a=>a.name==="The Grenades"));
+ for(const id of ["auto-holocene-2027-01-03-7a64550f36b5","auto-holocene-2027-01-07-0b2e90e25736"]){
+  const e=get(id);assert.equal(e.startTimeKind,"doors");assert.equal(e.startsAt.slice(11,16),"19:00");assert(!e.doorsAt);
+ }
+ const day1=get("auto-dantes-2027-01-08-f7fca6845ce9"),day2=get("auto-dantes-2027-01-09-e379eec660b0");
+ assert.equal(day1.sourcePerformers.length,6); assert.equal(day2.sourcePerformers.length,6);
+ assert(!day1.sourcePerformers.some(a=>day2.sourcePerformers.some(b=>a.name===b.name)));
+ const updated=coverage(snapshot,"2026-12-27");
+ assert.equal(updated.windows.P2.withBandcamp,15);assert.equal(updated.windows.P2.withPlayer,4);
 }
