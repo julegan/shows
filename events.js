@@ -77812,6 +77812,87 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2027-01-03-7a64550f36b5",
+    "title": "The Hugs // Brites // Tradie",
+    "subtitle": "The Hugs · Brites · Tradie",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Indie & alternative",
+      "Pop",
+      "Rock",
+      "Post-punk",
+      "Doors time"
+    ],
+    "musicStyles": [
+      "Indie & alternative",
+      "Pop",
+      "Rock",
+      "Post-punk"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-03T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$15.43",
+    "free": null,
+    "age": "21+",
+    "description": "Portland alternative-pop band The Hugs with Brites (art rock/post-punk) and Tradie. Doors at 7 PM; performance start not published.",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
+        "kind": "organizer",
+        "checkedAt": "2026-10-22",
+        "originalCategories": []
+      },
+      {
+        "name": "Holocene current dated event",
+        "url": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://www.holocene.org/img/800/aHR0cHM6Ly9jZG4uZXRpeC5jb20vZXRpeC9wZXJmb3JtYW5jZS1pbWFnZS9wZXJmb3JtYW5jZV9pbWFnZV8xMjAwdy9kNTJiZDk4MTA4OWUxNDUxNjk0YjAzMDJiMTVlMDBkMC5qcGc",
+      "sourceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-10-22",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    },
+    "classificationEvidence": "Current original page describes alternative pop/Britpop and art rock with post-punk influences.",
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
+    "sourcePerformers": [
+      {
+        "name": "The Hugs",
+        "urls": []
+      },
+      {
+        "name": "Brites",
+        "urls": []
+      },
+      {
+        "name": "Tradie",
+        "urls": []
+      }
+    ]
+  },
+  {
     "id": "auto-twilight-2027-01-03-fb229dc23d12",
     "title": "Conjurer w/ Armed for Apocalypse & Guest",
     "subtitle": "Source-discovered venue event · details need review",
@@ -77912,87 +77993,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "auto-holocene-2027-01-03-7a64550f36b5",
-    "title": "The Hugs // Brites // Tradie",
-    "subtitle": "The Hugs · Brites · Tradie",
-    "category": "Music",
-    "tags": [
-      "Live music",
-      "Indie & alternative",
-      "Pop",
-      "Rock",
-      "Post-punk",
-      "Doors time"
-    ],
-    "musicStyles": [
-      "Indie & alternative",
-      "Pop",
-      "Rock",
-      "Post-punk"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "doors",
-    "startsAt": "2027-01-03T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Holocene",
-    "address": "1001 SE Morrison St, Portland, OR 97214",
-    "neighborhood": "Buckman",
-    "price": "$15.43",
-    "free": null,
-    "age": "21+",
-    "description": "Portland alternative-pop band The Hugs with Brites (art rock/post-punk) and Tradie. Doors at 7 PM; performance start not published.",
-    "source": "Holocene",
-    "url": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Holocene",
-        "url": "https://www.holocene.org/event/the-hugs-brites-tradie-21/holocene/portland/",
-        "kind": "organizer",
-        "checkedAt": "2026-10-22",
-        "originalCategories": []
-      },
-      {
-        "name": "Holocene current dated event",
-        "url": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://www.holocene.org/img/800/aHR0cHM6Ly9jZG4uZXRpeC5jb20vZXRpeC9wZXJmb3JtYW5jZS1pbWFnZS9wZXJmb3JtYW5jZV9pbWFnZV8xMjAwdy9kNTJiZDk4MTA4OWUxNDUxNjk0YjAzMDJiMTVlMDBkMC5qcGc",
-      "sourceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-10-22",
-    "discovery": {
-      "sourceId": "holocene",
-      "method": "primary-source-collection"
-    },
-    "classificationEvidence": "Current original page describes alternative pop/Britpop and art rock with post-punk influences.",
-    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie",
-    "sourcePerformers": [
-      {
-        "name": "The Hugs",
-        "urls": []
-      },
-      {
-        "name": "Brites",
-        "urls": []
-      },
-      {
-        "name": "Tradie",
-        "urls": []
-      }
-    ]
   },
   {
     "id": "review-goodfoot-2027-01-03-7939729a3c09",
@@ -79878,6 +79878,93 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-07T18:30:00-08:00"
   },
   {
+    "id": "auto-holocene-2027-01-07-0b2e90e25736",
+    "title": "Tenants // New Body Electric // Good Time Cowboy",
+    "subtitle": "Tenants · New Body Electric · Good Time Cowboy",
+    "category": "Music",
+    "tags": [
+      "Live music",
+      "Funk & disco",
+      "Rock",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance",
+      "Punk",
+      "Post-punk",
+      "Doors time"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "Rock",
+      "Pop",
+      "Indie & alternative",
+      "Electronic & dance",
+      "Punk",
+      "Post-punk"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original dated venue biographies identify bands and their sounds.",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-07T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "$15.43",
+    "free": null,
+    "age": "21+",
+    "description": "Tenants (alt-disco), New Body Electric (electro-pop/psych) and Good Time Cowboy (punk, psych and post-punk influences). 7 PM doors; performance start not published.",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Artist or label evidence",
+        "url": "https://www.newbodyelectric.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/eeb1eed8a073c68e817079b265a210d9.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-04",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "sourcePerformers": [
+      {
+        "name": "Tenants",
+        "urls": []
+      },
+      {
+        "name": "New Body Electric",
+        "urls": []
+      },
+      {
+        "name": "Good Time Cowboy",
+        "urls": []
+      }
+    ]
+  },
+  {
     "id": "auto-als-den-2027-01-07-3f014ed273af",
     "title": "Open Mic Comedy Night",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80054,76 +80141,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-dantes-2027-01-07-3a1dae316bd6",
-    "title": "DALARAN with Stunt Drummer & The Misery Science",
-    "subtitle": "Dalaran · Stunt Drummer · The Misery Science",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "classificationEvidence": "Current original detail and calendar agree on the revised three-act music bill and showtime; specific genre not independently established.",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-07T20:30:00-08:00",
-    "endsAt": null,
-    "venue": "Dante's",
-    "address": "350 W Burnside St, Portland, OR 97209",
-    "neighborhood": "Old Town",
-    "price": "$17.00",
-    "free": null,
-    "age": "21+",
-    "description": "Dalaran with Stunt Drummer and The Misery Science. Current venue lists 8 PM doors and 8:30 PM show; The Grenades are no longer on the published bill.",
-    "source": "Dante's",
-    "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Dante's",
-        "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/70/35/43_Original.jpg?v=3",
-      "sourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-14",
-    "discovery": {
-      "sourceId": "dantes",
-      "method": "primary-source-collection"
-    },
-    "classificationSourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
-    "sourcePerformers": [
-      {
-        "name": "Dalaran",
-        "urls": []
-      },
-      {
-        "name": "Stunt Drummer",
-        "urls": []
-      },
-      {
-        "name": "The Misery Science",
-        "urls": []
-      }
-    ],
-    "sourceBilling": {
-      "headliner": "Dalaran",
-      "support": "with Stunt Drummer, The Misery Science"
-    },
-    "billingCheckedAt": "2026-12-27",
-    "doorsAt": "2027-01-07T20:00:00-08:00"
-  },
-  {
     "id": "the-goodfoot-darn-rad-jack-mcgrane-band-2027-01-07",
     "title": "Darn Rad / Jack McGrane Band",
     "subtitle": "Original event listing · editorial review",
@@ -80241,91 +80258,74 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-holocene-2027-01-07-0b2e90e25736",
-    "title": "Tenants // New Body Electric // Good Time Cowboy",
-    "subtitle": "Tenants · New Body Electric · Good Time Cowboy",
+    "id": "auto-dantes-2027-01-07-3a1dae316bd6",
+    "title": "DALARAN with Stunt Drummer & The Misery Science",
+    "subtitle": "Dalaran · Stunt Drummer · The Misery Science",
     "category": "Music",
     "tags": [
-      "Live music",
-      "Funk & disco",
-      "Rock",
-      "Pop",
-      "Indie & alternative",
-      "Electronic & dance",
-      "Punk",
-      "Post-punk",
-      "Doors time"
+      "Live music"
     ],
-    "musicStyles": [
-      "Funk & disco",
-      "Rock",
-      "Pop",
-      "Indie & alternative",
-      "Electronic & dance",
-      "Punk",
-      "Post-punk"
-    ],
+    "musicStyles": [],
     "eventFormat": "live",
-    "classificationEvidence": "Original dated venue biographies identify bands and their sounds.",
-    "startTimeKind": "doors",
-    "startsAt": "2027-01-07T19:00:00-08:00",
+    "classificationEvidence": "Current original detail and calendar agree on the revised three-act music bill and showtime; specific genre not independently established.",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-07T20:30:00-08:00",
     "endsAt": null,
-    "venue": "Holocene",
-    "address": "1001 SE Morrison St, Portland, OR 97214",
-    "neighborhood": "Buckman",
-    "price": "$15.43",
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "$17.00",
     "free": null,
     "age": "21+",
-    "description": "Tenants (alt-disco), New Body Electric (electro-pop/psych) and Good Time Cowboy (punk, psych and post-punk influences). 7 PM doors; performance start not published.",
-    "source": "Holocene",
-    "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "description": "Dalaran with Stunt Drummer and The Misery Science. Current venue lists 8 PM doors and 8:30 PM show; The Grenades are no longer on the published bill.",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
     "icon": "♫",
     "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Editorially checked current date-specific original venue detail and published time labels.",
     "sourceCategories": [],
     "sources": [
       {
-        "name": "Holocene",
-        "url": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
         "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "Artist or label evidence",
-        "url": "https://www.newbodyelectric.com/",
-        "kind": "artist",
         "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
     "artwork": {
-      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/eeb1eed8a073c68e817079b265a210d9.jpg",
-      "sourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+      "url": "https://i.ticketweb.com/i/00/13/70/35/43_Original.jpg?v=3",
+      "sourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
       "origin": "official-event-page",
       "credit": "Official event page",
       "usageApproved": null
     },
-    "addedIn": "auto-discovery-2026-12-04",
+    "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
-      "sourceId": "holocene",
+      "sourceId": "dantes",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.holocene.org/events/2027-01-07-tenants-new-body-electric-good-time-cowboy",
+    "classificationSourceUrl": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
     "sourcePerformers": [
       {
-        "name": "Tenants",
+        "name": "Dalaran",
         "urls": []
       },
       {
-        "name": "New Body Electric",
+        "name": "Stunt Drummer",
         "urls": []
       },
       {
-        "name": "Good Time Cowboy",
+        "name": "The Misery Science",
         "urls": []
       }
-    ]
+    ],
+    "sourceBilling": {
+      "headliner": "Dalaran",
+      "support": "with Stunt Drummer, The Misery Science"
+    },
+    "billingCheckedAt": "2026-12-27",
+    "doorsAt": "2027-01-07T20:00:00-08:00"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-07-0f35270bf773",
