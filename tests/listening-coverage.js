@@ -725,8 +725,10 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
      "laurelthirst-public-house-portland-country-underground-2026-12-28",
      "laurelthirst-public-house-jeremy-james-meyer-adria-sharkey-matt-mitchell-friends-2026-12-28",
      "the-get-down-the-motet-funk-is-dead-skerik-solo-a-v-2026-12-30",
-     "the-get-down-the-motet-new-year-s-eve-2026-12-31"
-   ].sort(),"Only the seven independently reviewed occurrences may have a lineup");
+     "the-get-down-the-motet-new-year-s-eve-2026-12-31",
+     "laurelthirst-public-house-blue-pine-2027-01-02",
+     "white-eagle-saloon-talks-to-plants-werewolf-diet-scratching-tongues-2027-01-02"
+   ].sort(),"Only the nine independently reviewed occurrences may have a lineup");
   const motet=prepared.filter(e=>e.title.startsWith("The Motet:"));
   assert.equal(motet.length,2);
   for(const e of motet){
@@ -757,7 +759,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","yak-attack-pdx","beast-parade-pdx","my-life-in-black-and-white-pdx","dry-county-crooks-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dj-og-one-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","yak-attack-pdx","beast-parade-pdx","blue-pine-pdx","my-life-in-black-and-white-pdx","talks-to-plants-pdx","dry-county-crooks-pdx","the-eye-see-yous-pdx","trans-panic-pdx","uncanny-valley-girls-pdx","werewolf-diet-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -1008,7 +1010,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,26);assert.equal(a.windows.P2.withPlayer,9);
+ assert.equal(a.windows.P1.withPlayer,29);assert.equal(a.windows.P2.withPlayer,9);
  const dark=a.events.find(e=>e.id==="auto-black-water-2027-01-09-395a687be0ab");
  assert.deepEqual(dark.playable.map(x=>x.artistId),["unsheathed-glory-boston","malfet-seattle"]);
  assert.equal(dark.linkOnly.length,3);assert(!dark.rosterUnverified);
@@ -1078,4 +1080,45 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(yak.musicLineup[0].artistId,"yak-attack-pdx");assert(!program.playerType(yak.musicLineup[0]));
  assert(reviewedListeningBill(yak).rosterComplete);
  assert(!program.prepare([{...snapshot.find(e=>e.id===yak.id),id:"different-occurrence",url:"https://example.org/changed",sourcePerformers:[]}])[0].musicLineup?.length);
+}
+
+// Verified original published player IDs and exact Jan 2 roster corrections.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const specs=[
+  ["auto-realm-pdx-2026-12-31-8c1aeaae7990","clozee-fr","1844798687","https://clozee.bandcamp.com/album/harmony-ep"],
+  ["auto-realm-pdx-2027-01-01-8c1aeaae7990","clozee-fr","1844798687","https://clozee.bandcamp.com/album/harmony-ep"],
+  ["white-eagle-saloon-talks-to-plants-werewolf-diet-scratching-tongues-2027-01-02","scratching-tongues-pdx","1267425874","https://scratchingtongues.bandcamp.com/album/keep-away-from-me-lost-in-ecstasy"]
+ ];
+ for(const [id,artistId,albumId,url] of specs){
+  const raw=snapshot.find(e=>e.id===id),act=program.prepare([raw])[0].musicLineup.find(a=>a.artistId===artistId);
+  assert.deepEqual(program.playerType(act),["album",albumId]);assert.equal(act.url,url);
+  assert(act.publishedEmbedUrl.includes("/album="+albumId+"/"));
+  const future=make("future-"+artistId,{title:act.name,sourcePerformers:[{name:act.name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),["album",albumId]);
+  assert(!program.prepare([{...future,sourcePerformers:[{name:act.name,urls:["https://unrelated.bandcamp.com/"]}]}])[0].musicLineup?.some(a=>program.playerType(a)));
+  assert(!program.prepare([{...raw,title:"Different bill",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
+ }
+ const a=coverage(snapshot,"2026-12-27");
+ assert.equal(a.windows.P1.withPlayer,29);assert.equal(a.windows.P1.withBandcamp,40);assert.equal(a.windows.P1.unverifiedRosters,56);
+ const white=a.events.find(e=>e.id===specs[2][0]);assert.equal(white.acts.length,3);assert.equal(white.linkOnly.length,2);assert(!white.rosterUnverified);
+ const atl=snapshot.find(e=>e.id==="auto-atlantis-lounge-2027-01-02-58997c2b61bd");
+ assert.equal(atl.eventFormat,"live");assert.deepEqual(atl.musicStyles,["Rock","Punk"]);assert.equal(atl.doorsAt,"2027-01-02T19:30:00-08:00");
+ assert.deepEqual(reviewedListeningBill(atl).acts.map(a=>a.name),["Uncanny Valley Girls","The Eye See You's","Trans Panic"]);
+ assert.equal(program.prepare([atl])[0].musicLineup.length,3);
+ const off=a.events.find(e=>e.id==="auto-the-off-beat-2027-01-01-6c4a11cf3d06");
+ assert(off.rosterUnverified);assert.deepEqual(off.acts.map(x=>x.name),["Verde Babii","MGM Flash"]);
+ for(const [id] of specs.slice(0,2))assert(a.events.find(e=>e.id===id).rosterUnverified);
+}
+// Atlantis support acts can provide genre evidence after a long headliner bio;
+// the explicit ticket boundary keeps the unrelated site footer out of evidence.
+{
+ const {detail}=require("../scripts/atlantis-importer");
+ const start="<h2>The Atlantis Lounge</h2><h1>Example concert</h1><p>Saturday, January 2, 2027 8 pm $13</p><p>"+("Headliner biography. ".repeat(40))+"</p>";
+ const url="https://mississippipizza.com/event/example-concert/";
+ const dated=detail(start+"<p>Portland punk live band.</p><a>Buy Tickets</a><footer>Jazz</footer>",url);
+ assert(!dated.hold);assert(dated.sourceVerifiedMusic);assert(dated.tags.includes("punk"));assert(!dated.tags.includes("Jazz"));assert(dated.description.length<600);
+ const noBoundary=detail(start+"<footer>Punk jazz</footer>",url);
+ assert(!noBoundary.hold);assert(!noBoundary.tags.length);
 }

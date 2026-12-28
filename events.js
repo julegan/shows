@@ -72486,7 +72486,7 @@ window.SHOWS_EVENTS = [
     "source": "REALM PDX",
     "url": "https://realmpdx.com/clozee/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-14",
+    "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -72494,7 +72494,7 @@ window.SHOWS_EVENTS = [
         "name": "REALM PDX",
         "url": "https://realmpdx.com/clozee/",
         "kind": "organizer",
-        "checkedAt": "2026-12-14",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -72502,7 +72502,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
-    }
+    },
+    "sourcePerformers": [
+      {
+        "name": "CloZee",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-45-east-2026-12-31-412f7faff1a4",
@@ -74493,7 +74499,7 @@ window.SHOWS_EVENTS = [
     "source": "Alberta Street Pub",
     "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
@@ -74501,7 +74507,7 @@ window.SHOWS_EVENTS = [
         "name": "Alberta Street Pub",
         "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -74934,7 +74940,7 @@ window.SHOWS_EVENTS = [
     "source": "REALM PDX",
     "url": "https://realmpdx.com/clozee/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-14",
+    "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -74942,7 +74948,7 @@ window.SHOWS_EVENTS = [
         "name": "REALM PDX",
         "url": "https://realmpdx.com/clozee/",
         "kind": "organizer",
-        "checkedAt": "2026-12-14",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -74950,7 +74956,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
-    }
+    },
+    "sourcePerformers": [
+      {
+        "name": "CloZee",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-the-1905-2027-01-01-f3ec5221b985",
@@ -75098,7 +75110,7 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
     "title": "1/1 Verde Babii & MGM Flash + Friends",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Verde Babii • MGM Flash • additional friends TBA",
     "category": "Music",
     "tags": [
       "Source-listed Music",
@@ -75121,7 +75133,7 @@ window.SHOWS_EVENTS = [
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-03",
+    "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -75129,7 +75141,7 @@ window.SHOWS_EVENTS = [
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
         "kind": "organizer",
-        "checkedAt": "2026-11-03",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -75158,7 +75170,17 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
-    }
+    },
+    "sourcePerformers": [
+      {
+        "name": "Verde Babii",
+        "urls": []
+      },
+      {
+        "name": "MGM Flash",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "high-limit-room-one-gladiator-fifty-leopards-claire-talking-doll-dial-2027-01-01",
@@ -75804,7 +75826,7 @@ window.SHOWS_EVENTS = [
     "source": "Laurelthirst Public House · original event listing",
     "url": "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
     "sourceCategories": [],
     "sources": [
@@ -75812,7 +75834,7 @@ window.SHOWS_EVENTS = [
         "name": "Laurelthirst Public House · original event listing",
         "url": "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/",
         "kind": "organizer",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -75822,7 +75844,15 @@ window.SHOWS_EVENTS = [
       "urls": [
         "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/"
       ]
-    }
+    },
+    "sourcePerformers": [
+      {
+        "name": "Blue Pine",
+        "urls": [
+          "https://bluepine.bandcamp.com/"
+        ]
+      }
+    ]
   },
   {
     "id": "auto-crystal-ballroom-2027-01-02-c556e909959f",
@@ -76552,7 +76582,7 @@ window.SHOWS_EVENTS = [
     "source": "White Eagle Saloon · original event listing",
     "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
     "sourceCategories": [],
     "sources": [
@@ -76560,7 +76590,7 @@ window.SHOWS_EVENTS = [
         "name": "White Eagle Saloon · original event listing",
         "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
         "kind": "organizer",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -76571,7 +76601,21 @@ window.SHOWS_EVENTS = [
         "https://www.mcmenamins.com/events/279799-talks-to-plants"
       ]
     },
-    "doorsAt": "2027-01-02T19:30:00-08:00"
+    "doorsAt": "2027-01-02T19:30:00-08:00",
+    "sourcePerformers": [
+      {
+        "name": "Talks to Plants",
+        "urls": []
+      },
+      {
+        "name": "Werewolf Diet",
+        "urls": []
+      },
+      {
+        "name": "Scratching Tongues",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-revolution-hall-2027-01-02-9ff60ca0fca0",
@@ -76700,39 +76744,48 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-atlantis-lounge-2027-01-02-58997c2b61bd",
     "title": "Uncanny Valley Girls",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "With The Eye See You's and Trans Panic",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation",
-      "Separate same-day source listing; review bill and room"
+      "Live music",
+      "Rock",
+      "Punk"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "musicStyles": [
+      "Rock",
+      "Punk"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original venue bill names all three performing acts and describes rock and punk; artist’s dated show calendar corroborates the lineup and doors.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
     "venue": "Mississippi Pizza / Atlantis Lounge",
     "address": "3552 N Mississippi Ave, Portland, OR 97227",
     "neighborhood": "Mississippi",
-    "price": "See organizer for current admission",
+    "price": "$13.50",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Uncanny Valley Girls is a Portland, OR sukeban rocking roll band from Capitol Hill, Sea Apple! Formed in 2023, Cadence (guitar/keys/vocals), Coree (guitar/vocals), Ryan (drums/vocals) and Samantha May (bass) are thrilled to be releasing our next album the ",
+    "age": "21+",
+    "description": "Album release show with Uncanny Valley Girls, The Eye See You’s and Trans Panic. Venue lists 8 pm; Trans Panic’s dated show page confirms 7:30 pm doors.",
     "source": "Mississippi Pizza / Atlantis Lounge",
     "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated venue bill and artist show calendar confirm lineup and doors.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Mississippi Pizza / Atlantis Lounge",
         "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
         "kind": "organizer",
-        "checkedAt": "2026-12-18",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Trans Panic official shows",
+        "url": "https://transpanic.com/shows",
+        "kind": "artist",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -76740,7 +76793,23 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
-    }
+    },
+    "sourcePerformers": [
+      {
+        "name": "Uncanny Valley Girls",
+        "urls": []
+      },
+      {
+        "name": "The Eye See You's",
+        "urls": []
+      },
+      {
+        "name": "Trans Panic",
+        "urls": []
+      }
+    ],
+    "classificationSourceUrl": "https://mississippipizza.com/event/uncanny-valley-girls/",
+    "doorsAt": "2027-01-02T19:30:00-08:00"
   },
   {
     "id": "auto-twilight-2027-01-02-fac9ffa62428",

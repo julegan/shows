@@ -149,6 +149,24 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "clozee-fr": {
+    "name": "CloZee",
+    "release": "Harmony EP",
+    "albumId": "1844798687",
+    "checkedAt": "2026-12-27",
+    "url": "https://clozee.bandcamp.com/album/harmony-ep",
+    "evidenceUrl": "https://bandcampblog.wordpress.com/2018/08/20/bandcamp-glitch-hop-list/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1844798687/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/"
+  },
+  "scratching-tongues-pdx": {
+    "name": "Scratching Tongues",
+    "release": "Keep Away From Me / Lost in Ecstasy",
+    "albumId": "1267425874",
+    "checkedAt": "2026-12-27",
+    "url": "https://scratchingtongues.bandcamp.com/album/keep-away-from-me-lost-in-ecstasy",
+    "evidenceUrl": "https://scratchingtongues.com/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=1267425874/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
+  },
   "lewi-longmire-pdx": {
     "name": "Lewi Longmire",
     "release": "Live with Love / Remedy [single]",

@@ -4,6 +4,20 @@
   "reviewedAt": "2026-11-02",
   "entries": [
     {
+      "title": "Uncanny Valley Girls",
+      "venue": "Mississippi Pizza / Atlantis Lounge",
+      "date": "2027-01-02",
+      "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
+      "category": "Music",
+      "musicStyles": [
+        "Rock",
+        "Punk"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://mississippipizza.com/event/uncanny-valley-girls/",
+      "note": "Full original venue roster and original Trans Panic event and artist bio confirm rock/punk concert."
+    },
+    {
       "title": "Re: Solution",
       "venue": "The Coffin Club",
       "date": "2027-01-02",
@@ -45,34 +59,34 @@
       "evidenceUrl": "https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change",
       "note": "Original dated ticket names Floral Patterns, Stresser and Dopamean; artist-owned Portland and Eugene emo/screamo catalogs corroborate genre. Exact source and local date required; no genre inferred for unresolved artists."
     },
-  {
-    "title": "OBEDIENT // FO/PO // MIRACLE MAX",
-    "venue": "Black Water",
-    "date": "2027-01-03",
-    "url": "https://bar.blackwaterpdx.com/",
-    "category": "Music",
-    "musicStyles": [
-      "Punk",
-      "Hardcore",
-      "Noise & experimental"
-    ],
-    "eventFormat": "live",
-    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient",
-    "note": "Original Black Water calendar names the three billed acts; prior venue description identifies Portland OBEDIENT as noise rock and hardcore-leaning punk. Remaining support identities unknown."
-  },
-  {
-    "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
-    "venue": "Black Water",
-    "date": "2027-01-09",
-    "url": "https://bar.blackwaterpdx.com/",
-    "category": "Music",
-    "musicStyles": [
-      "Electronic & dance"
-    ],
-    "eventFormat": "live",
-    "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027",
-    "note": "Original Black Water date and billing plus independent dated performance preview confirms dungeon synth and fantasy ambient live performances. No original show time published."
-  },
+    {
+      "title": "OBEDIENT // FO/PO // MIRACLE MAX",
+      "venue": "Black Water",
+      "date": "2027-01-03",
+      "url": "https://bar.blackwaterpdx.com/",
+      "category": "Music",
+      "musicStyles": [
+        "Punk",
+        "Hardcore",
+        "Noise & experimental"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient",
+      "note": "Original Black Water calendar names the three billed acts; prior venue description identifies Portland OBEDIENT as noise rock and hardcore-leaning punk. Remaining support identities unknown."
+    },
+    {
+      "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
+      "venue": "Black Water",
+      "date": "2027-01-09",
+      "url": "https://bar.blackwaterpdx.com/",
+      "category": "Music",
+      "musicStyles": [
+        "Electronic & dance"
+      ],
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027",
+      "note": "Original Black Water date and billing plus independent dated performance preview confirms dungeon synth and fantasy ambient live performances. No original show time published."
+    },
     {
       "title": "SOLD OUT: Lime Garden",
       "venue": "Mississippi Studios",

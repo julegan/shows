@@ -1571,19 +1571,21 @@
     "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
     "basis": "Original venue event-specific description specifies a soundtrack by DJ O.G.ONE; exact music genres are not independently verified."
   },
-  "auto-atlantis-lounge-2027-01-02-58997c2b61bd": {
+    "auto-atlantis-lounge-2027-01-02-58997c2b61bd": {
     "title": "Uncanny Valley Girls",
     "venue": "Mississippi Pizza / Atlantis Lounge",
     "date": "2027-01-02",
     "eventUrl": "https://mississippipizza.com/event/uncanny-valley-girls/",
     "styles": [
-      "Rock"
+      "Rock",
+      "Punk"
     ],
     "types": [
       "Live music"
     ],
     "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
-    "basis": "Original venue description introduces the Portland rock and roll band Uncanny Valley Girls and its members."
+    "basis": "Original venue bill describes rock and punk, listing Uncanny Valley Girls, The Eye See Yous and Trans Panic; artist date confirms same bill.",
+    "checkedAt": "2026-12-27"
   },
   "auto-atlantis-lounge-2027-01-03-05f827ccf03c": {
     "title": "FREE! Acoustic Song Sharing Circle",
@@ -3744,6 +3746,102 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "clozee-fr": {
+    "name": "CloZee",
+    "url": "https://clozee.bandcamp.com/album/harmony-ep",
+    "identityUrls": [
+      "https://clozee.bandcamp.com/",
+      "https://clozee.net/"
+    ],
+    "basis": "Artist-owned catalog explicitly lists both Realm Portland dates and identifies the electronic producer.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://clozee.bandcamp.com/"
+  },
+  "scratching-tongues-pdx": {
+    "name": "Scratching Tongues",
+    "url": "https://scratchingtongues.bandcamp.com/album/keep-away-from-me-lost-in-ecstasy",
+    "identityUrls": [
+      "https://scratchingtongues.bandcamp.com/",
+      "https://scratchingtongues.com/"
+    ],
+    "basis": "Official artist website publishes the White Eagle January 2 date and release embed.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://scratchingtongues.com/"
+  },
+  "talks-to-plants-pdx": {
+    "name": "Talks to Plants",
+    "url": "https://talkstoplants.bandcamp.com/album/weird-symmetry",
+    "identityUrls": [
+      "https://talkstoplants.bandcamp.com/"
+    ],
+    "basis": "Venue names Portland group and Weird Symmetry; artist catalog confirms release.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.mcmenamins.com/events/279799-talks-to-plants"
+  },
+  "werewolf-diet-pdx": {
+    "name": "Werewolf Diet",
+    "url": "https://werewolfdiet.bandcamp.com/album/landmine-territory-2",
+    "identityUrls": [
+      "https://werewolfdiet.bandcamp.com/"
+    ],
+    "basis": "Venue identifies act on same original bill; Portland punk/new-wave act and catalog corroborated by Maximum Rocknroll artist page.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.mcmenamins.com/events/279799-talks-to-plants"
+  },
+  "uncanny-valley-girls-pdx": {
+    "name": "Uncanny Valley Girls",
+    "url": "https://uncannyvalleygirlspdx.bandcamp.com/album/hear-me-earth-astronaut",
+    "identityUrls": [
+      "https://uncannyvalleygirlspdx.bandcamp.com/"
+    ],
+    "basis": "Original venue names members of Portland band; artist catalog credits match, not the unrelated namesake.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://mississippipizza.com/event/uncanny-valley-girls/"
+  },
+  "the-eye-see-yous-pdx": {
+    "name": "The Eye See You's",
+    "url": "https://theeyeseeyous.bandcamp.com/album/time-for-turbulence",
+    "identityUrls": [
+      "https://theeyeseeyous.bandcamp.com/"
+    ],
+    "basis": "Original No Fun venue page explicitly links the band catalog; Atlantis identifies the Portland trio and Trans Panic confirms same bill.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz"
+  },
+  "blue-pine-pdx": {
+    "name": "Blue Pine",
+    "url": "https://bluepine.bandcamp.com/",
+    "identityUrls": [
+      "https://bluepine.bandcamp.com/"
+    ],
+    "basis": "Original Laurelthirst dated listing directly links Portland Americana/alt-country artist catalog.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/"
+  },
+  "dj-og-one-pdx": {
+    "name": "DJ O.G.ONE",
+    "url": "https://djogone.bandcamp.com/track/do-your-dance-be-f-l-u-i-d",
+    "identityUrls": [
+      "https://djogone.bandcamp.com/"
+    ],
+    "basis": "Original event names DJ O.G.ONE; artist catalog and official biography connect the Portland Trail Blazers DJ identity.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one"
+  },
+  "trans-panic-pdx": {
+    "name": "Trans Panic",
+    "styles": [
+      "Punk"
+    ],
+    "url": "https://transpanicpunk.bandcamp.com/album/songs-for-tranarchists",
+    "identityUrls": [
+      "https://transpanicpunk.bandcamp.com/",
+      "https://transpanic.com/"
+    ],
+    "basis": "Band website links Songs for Tranarchists and confirms the January 2 Atlantis Lounge bill.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://transpanic.com/"
+  },
   "yak-attack-pdx": {
     "name": "Yak Attack",
     "url": "https://yakattackpdx.bandcamp.com/album/the-radiant-kind",
@@ -9061,6 +9159,196 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "auto-realm-pdx-2026-12-31-8c1aeaae7990",
+      "title": "CLOZEE: NEW YEAR'S AT REΛLM (SOLD OUT)",
+      "venue": "REALM PDX",
+      "url": "https://realmpdx.com/clozee/",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "auto-realm-pdx-2027-01-01-8c1aeaae7990",
+      "title": "CLOZEE: NEW YEAR'S AT REΛLM (SOLD OUT)",
+      "venue": "REALM PDX",
+      "url": "https://realmpdx.com/clozee/",
+      "date": "2027-01-01"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://realmpdx.com/clozee/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "REALM confirms two nights with CloZee, and her Bandcamp shows both dates. Support lineup and performance clock not established.",
+  "acts": [
+    {
+      "name": "CloZee",
+      "artistId": "clozee-fr",
+      "status": "player-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://clozee.bandcamp.com/album/harmony-ep"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "white-eagle-saloon-talks-to-plants-werewolf-diet-scratching-tongues-2027-01-02",
+      "title": "Talks to Plants / Werewolf Diet / Scratching Tongues",
+      "venue": "White Eagle Saloon",
+      "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.mcmenamins.com/events/279799-talks-to-plants",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original White Eagle listing confirms all three acts, 7:30 doors and 8 show; artist site independently confirms Scratching Tongues and its published embed.",
+  "acts": [
+    {
+      "name": "Talks to Plants",
+      "artistId": "talks-to-plants-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://talkstoplants.bandcamp.com/album/weird-symmetry"
+    },
+    {
+      "name": "Werewolf Diet",
+      "artistId": "werewolf-diet-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://werewolfdiet.bandcamp.com/album/landmine-territory-2"
+    },
+    {
+      "name": "Scratching Tongues",
+      "artistId": "scratching-tongues-pdx",
+      "status": "player-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://scratchingtongues.bandcamp.com/album/keep-away-from-me-lost-in-ecstasy"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-atlantis-lounge-2027-01-02-58997c2b61bd",
+      "title": "Uncanny Valley Girls",
+      "venue": "Mississippi Pizza / Atlantis Lounge",
+      "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://mississippipizza.com/event/uncanny-valley-girls/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original Atlantis Lounge date and all three performer descriptions corroborated by Trans Panic’s January 2 artist calendar; doors 7:30, listed event 8.",
+  "acts": [
+    {
+      "name": "Uncanny Valley Girls",
+      "artistId": "uncanny-valley-girls-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://uncannyvalleygirlspdx.bandcamp.com/album/hear-me-earth-astronaut"
+    },
+    {
+      "name": "The Eye See You's",
+      "artistId": "the-eye-see-yous-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://theeyeseeyous.bandcamp.com/album/time-for-turbulence"
+    },
+    {
+      "name": "Trans Panic",
+      "artistId": "trans-panic-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://transpanicpunk.bandcamp.com/album/songs-for-tranarchists"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "laurelthirst-public-house-blue-pine-2027-01-02",
+      "title": "Blue Pine",
+      "venue": "Laurelthirst Public House",
+      "url": "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original dated Laurelthirst listing names only Blue Pine and links its Bandcamp profile.",
+  "acts": [
+    {
+      "name": "Blue Pine",
+      "artistId": "blue-pine-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://bluepine.bandcamp.com/"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-alberta-street-pub-2026-12-31-0a89152e8ada",
+      "title": "SUITS, SIPS & SLOW JAMS",
+      "venue": "Alberta Street Pub",
+      "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Venue describes DJ O.G.ONE as the musical performer and Swin as the host, not a second artist. Existing venue-listed time retained.",
+  "acts": [
+    {
+      "name": "DJ O.G.ONE",
+      "artistId": "dj-og-one-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://djogone.bandcamp.com/track/do-your-dance-be-f-l-u-i-d"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
+      "title": "1/1 Verde Babii & MGM Flash + Friends",
+      "venue": "The Off Beat",
+      "url": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
+      "date": "2027-01-01"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://app.opendate.io/e/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": false,
+  "notes": "Original organizer ticket page confirms Verde Babii and MGM Flash, but other friends are not named and recording identities are unverified.",
+  "acts": [
+    {
+      "name": "Verde Babii",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://app.opendate.io/e/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891"
+    },
+    {
+      "name": "MGM Flash",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://app.opendate.io/e/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891"
+    }
+  ]
+},
 {
   "occurrences": [
     {
