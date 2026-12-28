@@ -77471,7 +77471,14 @@ window.SHOWS_EVENTS = [
         "name": "DJ Straylight",
         "urls": []
       }
-    ]
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_88238-bff081229e4e1cc6a74798d1be0ad6663f302e3b6ad71693a04af917f4a89506.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-black-water-2027-01-03-dedf1f4b587e",
