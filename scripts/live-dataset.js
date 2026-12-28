@@ -1,4 +1,10 @@
 const {createHash}=require('node:crypto');
+// The standalone public beta is now canonical; an empty Actions variable is normal.
+function resolveMonitorTarget(value){
+ const target=new URL((value||'').trim()||'https://shows.city/');
+ if(target.protocol!=='https:'||target.username||target.password)throw new Error('SHOWS live monitor requires a public HTTPS target without credentials');
+ return target.href;
+}
 const sha256=b=>createHash('sha256').update(b).digest('hex');
 function compare(live,approved,assetUrl){
  const assetVersion=new URL(assetUrl).searchParams.get('v');
@@ -17,4 +23,4 @@ async function observe(response){
   return compare(live,Buffer.from(await approved.arrayBuffer()),response.url());
  }catch{return {status:'unknown',reason:'Event asset or approved reference could not be read'};}
 }
-module.exports={compare,observe};
+module.exports={compare,observe,resolveMonitorTarget};

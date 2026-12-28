@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 28 — monitor points at standalone beta (proposed)
+
+Issue #331: [Dec 25](https://github.com/julegan/shows/actions/runs/51851546534), [Dec 26](https://github.com/julegan/shows/actions/runs/52004153815) and [Dec 27](https://github.com/julegan/shows/actions/runs/52170712322) failed before the first visible event assertion in both attempts. The runner's SHOWS_LIVE_URL override was blank; the fallback still targeted the portfolio alpha, now redirecting to shows.city. A real browser confirmed both the redirect and the live standalone calendar with 1,367 matching dated listings. Default the monitor directly to shows.city, retain explicit public HTTPS overrides, same-origin isolation, the existing UI assertions and loaded-asset comparison. Add deterministic blank/override/invalid-target fixture coverage and a target/origin diagnostic. No account setting, deployment, workflow trigger, timeout or trust-policy change. Keep #331 open until the post-merge live monitor succeeds; browser observation and fixture pass are not a passed scheduled smoke run.
+
 ## December 28 — verified Bandcamp player follow-up (proposed)
 
 #420 merged at `683a999b`; [production run 52274867075](https://github.com/julegan/shows/actions/runs/52274867075) verified published bytes and receipt. The actual December 28–January 3 featured selection has eight configured players across four bills (High On Fire/ZEKE, Altar De Fey/Deathcharge, Dreckig, Lab Rat/Conspire/War Hero). Bloody New Year's Eve has a verified four-band roster but no verified artist-specific Bandcamp release IDs; preserve its existing explicit holds, including the unresolved DJ identities on Coffin Club's bill.
