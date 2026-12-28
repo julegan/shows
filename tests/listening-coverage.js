@@ -757,7 +757,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dreckig-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx","dry-county-crooks-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx","dry-county-crooks-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -929,7 +929,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
    for (const artistId of artistIds) {
      const artist=target.musicLineup.find(a=>a.artistId===artistId);
      assert(artist,artistId+" missing from "+id);
-     assert.equal(program.playerType(artist),null,"Link-only must not be represented as player");
+     assert.deepEqual(program.playerType(artist),artistId==="dreckig-pdx"?["album","3212231600"]:null,"Only published player or direct link, never guessed ID");
      assert(!program.prepare([{...original,id:"unrelated-identity-test"}])[0].musicLineup?.some(a=>a.artistId===artistId));
      assert(!program.prepare([{...original,url:"https://example.org/changed"}])[0].musicLineup?.some(a=>a.artistId===artistId));
    }
@@ -947,7 +947,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(reviewedListeningBill(snapshot.find(e=>e.id==="auto-als-den-2026-12-29-a2f8c7e1b296")).scope,"nonmusic");
  const a=coverage(snapshot,"2026-12-27");
  for (const id of [east.id,west.id]) assert(a.events.find(e=>e.id===id).rosterUnverified,"Unverified jazz orchestra personnel remain a roster hold");
- for (const id of Object.keys(expected)) assert(a.events.find(e=>e.id===id).linkOnly.length>0,"Link-only acts remain in the embed queue");
+ for (const id of Object.keys(expected).filter(x=>x!=="auto-showdown-2026-12-31-bc329fec9475")) assert(a.events.find(e=>e.id===id).linkOnly.length>0,"Link-only acts remain in the embed queue");
 }
 
 // January source reconciliation: every new link belongs to the exact dated bill,
@@ -963,7 +963,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   for(const artistId of artistIds){
    const match=lineup.find(a=>a.artistId===artistId);
    assert(match&&match.url,artistId+" exact dated identity");
-   assert.equal(program.playerType(match),null,artistId+" no guessed numeric player ID");
+   assert.deepEqual(program.playerType(match),({"sweat-la":["album","401041978"],"neighborhood-brats-ca":["album","3139163203"]})[artistId]||null,artistId+" only independently published player IDs");
    assert(!program.prepare([{...event,id:"copy-unknown",url:"https://example.org/changed",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
   }
   assert(reviewedListeningBill(event).rosterComplete,id+" published bill reviewed");
@@ -981,5 +981,44 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(day1.sourcePerformers.length,6); assert.equal(day2.sourcePerformers.length,6);
  assert(!day1.sourcePerformers.some(a=>day2.sourcePerformers.some(b=>a.name===b.name)));
  const updated=coverage(snapshot,"2026-12-27");
- assert.equal(updated.windows.P2.withBandcamp,15);assert.equal(updated.windows.P2.withPlayer,4);
+ assert.equal(updated.windows.P2.withBandcamp,18);assert.equal(updated.windows.P2.withPlayer,7);
+}
+
+// Published player references are accepted only on exact reviewed bills or
+// original artist-specific URLs. A player is not proof of a complete roster.
+{
+ const fs=require("node:fs"),path=require("node:path");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(path.join(__dirname,"../events.js"),"utf8")).events;
+ const specs=[
+  ["auto-showdown-2026-12-31-bc329fec9475","dreckig-pdx","3212231600","https://dreckig.bandcamp.com/album/digital-exposure","joyofviolentmovement.com"],
+  ["pdx-subvert-6b1dd30f95e25a5af83b2c2a","neighborhood-brats-ca","3139163203","https://neighborhoodbrats.bandcamp.com/album/confines-of-life","bottomofthehill.com"],
+  ["pdx-subvert-6b1dd30f95e25a5af83b2c2a","sweat-la","401041978","https://sweatrockers666.bandcamp.com/album/love-child","thepunksite.com"],
+  ["auto-black-water-2027-01-09-395a687be0ab","unsheathed-glory-boston","3094163176","https://unsheathedglory.bandcamp.com/album/featherfey","onthefringesofsound.com"],
+  ["midnight-mirroreye-rayon-2027-01-09","rayon-pdx","2868014876","https://missrayon.bandcamp.com/album/shopping-b-w-running","littlecloudrecords.com"]
+ ];
+ for(const [eventId,artistId,albumId,url,host] of specs){
+  const event=snapshot.find(e=>e.id===eventId),act=program.prepare([event])[0].musicLineup.find(a=>a.artistId===artistId);
+  assert.deepEqual(program.playerType(act),["album",albumId]);assert.equal(act.url,url);
+  assert(act.evidenceUrl.includes(host));assert(act.publishedEmbedUrl.includes("/album="+albumId+"/"));
+  assert(!program.prepare([{...event,id:"unreviewed-copy",url:"https://example.org/unrelated",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
+  const future=make("future-"+artistId,{title:act.name,sourcePerformers:[{name:act.name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),["album",albumId]);
+  const wrong=make("wrong-"+artistId,{title:act.name,sourcePerformers:[{name:act.name,urls:["https://unrelated.bandcamp.com/"]}]});
+  assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
+ }
+ const a=coverage(snapshot,"2026-12-27");
+ assert.equal(a.windows.P1.withPlayer,26);assert.equal(a.windows.P2.withPlayer,7);
+ const dark=a.events.find(e=>e.id==="auto-black-water-2027-01-09-395a687be0ab");
+ assert.deepEqual(dark.playable.map(x=>x.artistId),["unsheathed-glory-boston"]);
+ assert.equal(dark.linkOnly.length,4);assert(!dark.rosterUnverified);
+ const obedient=a.events.find(e=>e.id==="auto-black-water-2027-01-03-dedf1f4b587e");
+ assert.equal(obedient.linkOnly.length,1);
+ assert.deepEqual(obedient.acts.filter(x=>x.status==="identity-hold").map(x=>x.name),["FO/PO","Miracle Max"]);
+ for(const item of [dark,obedient]){
+  const raw=snapshot.find(e=>e.id===item.id);assert.equal(raw.category,"Music");assert.equal(raw.eventFormat,"live");
+  assert.equal(raw.startTimeKind,"date-only");assert(raw.startsAt.includes("T00:00:00"));
+ }
+ const six=a.events.find(e=>e.id==="midnight-mirroreye-rayon-2027-01-09");
+ assert.deepEqual(six.playable.map(x=>x.artistId),["rayon-pdx"]);assert.equal(six.linkOnly.length,2);
 }

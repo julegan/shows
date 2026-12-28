@@ -255,9 +255,9 @@ function extract(item,src,now){
   classification.musicStyles=[...new Set([...classification.musicStyles,...(item.sourceMusicStyles||[]).filter(s=>STYLE_LABELS.includes(s))])];
   classification.evidence="Original dated event-specific genre wording";classification.evidenceUrl=url;
  }
- // Pilot only on the official Twilight adapter, which extracts typed musical
- // performers from its event schema. This never changes the source trust lane.
- const sourcePerformers=["twilight-html","stumptown-axs-html","squarespace-json"].includes(src.adapter)&&category==="Music"&&Array.isArray(item.sourcePerformers)?item.sourcePerformers:null;
+ // Preserve direct event-specific performer links from supported original
+ // source parsers. These links never by themselves establish a player ID.
+ const sourcePerformers=["twilight-html","stumptown-axs-html","squarespace-json","six-original-html"].includes(src.adapter)&&category==="Music"&&Array.isArray(item.sourcePerformers)?item.sourcePerformers:null;
  const artistReview=sourceArtistReview(sourcePerformers);
  const artistStyles=artistReview?.evidence.flatMap(a=>a.styles)||[];
  const musicStyles=[...new Set([...classification.musicStyles,...artistStyles])];
@@ -265,8 +265,8 @@ function extract(item,src,now){
  const identity=src.adapter==="stumptown-axs-html"?"axs:"+promoter.axsEvent(url).id:src.adapter==="turntable-1905-ssr"?url+"|performance:"+String(item.sourcePerformanceId||""):src.adapter==="black-water-ics"?String(item.uid||url)+"|"+date:src.adapter==="kenton-official-html"?url+"|"+norm(title):url;
  const id="auto-"+src.id+"-"+date+"-"+crypto.createHash("sha256").update(identity).digest("hex").slice(0,12);
  const cat=Array.isArray(item.categories)?item.categories.filter(x=>typeof x==="string").slice(0,8):[];
- const dj=["realm-calendar","six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="dj";
- const live=["six-original-html","squarespace-json","lonely-god-original","extradition-original"].includes(src.adapter)&&item.sourceFormat==="live";
+ const dj=sourceMatch?.eventFormat==="dj"||(!sourceMatch?.eventFormat&&["realm-calendar","six-original-html","squarespace-json"].includes(src.adapter)&&item.sourceFormat==="dj");
+ const live=sourceMatch?.eventFormat==="live"||(!sourceMatch?.eventFormat&&["six-original-html","squarespace-json","lonely-god-original","extradition-original"].includes(src.adapter)&&item.sourceFormat==="live");
  const exactShow=(verifiedTicket||["six-original-html","mississippi-polaris-html","squarespace-json","offbeat-official-html","lonely-god-original"].includes(src.adapter))&&item.verifiedOriginalShowTime===true;
  return {event:{
   id,title,subtitle:["stumptown-axs-html","mississippi-polaris-html","squarespace-json"].includes(src.adapter)&&item.sourceBilling?tidy(item.sourceBilling,500):"Source-discovered venue event · details need review",category,

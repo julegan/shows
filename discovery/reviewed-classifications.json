@@ -3,6 +3,34 @@
   "policy": "Exact original event URL, event title, venue, and local date are required; external links are human-reviewed format/genre evidence, never blind genre inference. No arbitrary other events are labeled from venue or artist reputation. Added eight exact 2026 High Water Mark original event IDs after independent concert-format verification; generic recurring activities are not reclassified.",
   "reviewedAt": "2026-11-02",
   "entries": [
+  {
+    "title": "OBEDIENT // FO/PO // MIRACLE MAX",
+    "venue": "Black Water",
+    "date": "2027-01-03",
+    "url": "https://bar.blackwaterpdx.com/",
+    "category": "Music",
+    "musicStyles": [
+      "Punk",
+      "Hardcore",
+      "Noise & experimental"
+    ],
+    "eventFormat": "live",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient",
+    "note": "Original Black Water calendar names the three billed acts; prior venue description identifies Portland OBEDIENT as noise rock and hardcore-leaning punk. Remaining support identities unknown."
+  },
+  {
+    "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
+    "venue": "Black Water",
+    "date": "2027-01-09",
+    "url": "https://bar.blackwaterpdx.com/",
+    "category": "Music",
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "live",
+    "evidenceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027",
+    "note": "Original Black Water date and billing plus independent dated performance preview confirms dungeon synth and fantasy ambient live performances. No original show time published."
+  },
     {
       "title": "SOLD OUT: Lime Garden",
       "venue": "Mississippi Studios",

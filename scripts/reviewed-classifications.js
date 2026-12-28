@@ -13,6 +13,7 @@ function validateReviewedClassification(match){
   throw Error("Reviewed classification registry is invalid");
  if(!match.musicStyles.every(x=>ALLOWED_STYLES.has(x))||new Set(match.musicStyles).size!==match.musicStyles.length)
   throw Error("Nonstandard or duplicate reviewed music genre");
- return {category:match.category,musicStyles:[...match.musicStyles],evidence:"Manually reviewed event-specific performance evidence",evidenceUrl:match.evidenceUrl};
+ if(match.eventFormat!==undefined&&!["live","dj"].includes(match.eventFormat))throw Error("Invalid reviewed performance format");
+ return {category:match.category,musicStyles:[...match.musicStyles],...(match.eventFormat?{eventFormat:match.eventFormat}:{}),evidence:"Manually reviewed event-specific performance evidence",evidenceUrl:match.evidenceUrl};
 }
 module.exports={forEvent,validateReviewedClassification};

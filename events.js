@@ -464,7 +464,7 @@ window.SHOWS_DATASET = {
   ],
   "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1073
+  "musicOccurrences": 1075
 };
 window.SHOWS_EVENTS = [
   {
@@ -77385,16 +77385,19 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-black-water-2027-01-03-dedf1f4b587e",
     "title": "OBEDIENT // FO/PO // MIRACLE MAX",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "OBEDIENT · FO/PO · Miracle Max",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Punk",
+      "Hardcore",
+      "Noise & experimental"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original Black Water calendar names the three billed acts; prior venue description identifies Portland OBEDIENT as noise rock and hardcore-leaning punk. Remaining support identities unknown.",
     "startTimeKind": "date-only",
     "startsAt": "2027-01-03T00:00:00-08:00",
     "endsAt": null,
@@ -77404,10 +77407,10 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "description": "Original venue calendar lists the three acts; no start time published.",
     "source": "Black Water",
     "url": "https://bar.blackwaterpdx.com/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -77418,12 +77421,26 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-12-27",
         "originalCategories": []
+      },
+      {
+        "name": "Prior venue artist performance biography",
+        "url": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-12-27",
     "discovery": {
       "sourceId": "black-water",
       "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient",
+    "musicStyleEvidence": {
+      "basis": "Original Black Water calendar names the three billed acts; prior venue description identifies Portland OBEDIENT as noise rock and hardcore-leaning punk. Remaining support identities unknown.",
+      "urls": [
+        "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient"
+      ]
     }
   },
   {
@@ -81881,16 +81898,17 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-black-water-2027-01-09-395a687be0ab",
     "title": "UNSHEATHED GLORY (MA) / TALES FROM THE OLD GROVE W/ MOSSY OUBILETTE / MOSS HELM / CURSE JAR + SOUNDSCAPES BY MALFET",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "A Night of Dark Fables · dungeon synth",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original Black Water date and billing plus independent dated performance preview confirms dungeon synth and fantasy ambient live performances. No original show time published.",
     "startTimeKind": "date-only",
     "startsAt": "2027-01-09T00:00:00-08:00",
     "endsAt": null,
@@ -81900,10 +81918,10 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "description": "Unsheathed Glory performs Featherfey, joined by Mossy Oubliette with Tales From the Old Grove, Moss Helm, Curse Jar and soundscapes by Malfet. Start time unconfirmed.",
     "source": "Black Water",
     "url": "https://bar.blackwaterpdx.com/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -81914,12 +81932,26 @@ window.SHOWS_EVENTS = [
         "kind": "organizer",
         "checkedAt": "2026-12-27",
         "originalCategories": []
+      },
+      {
+        "name": "Event-specific genre and performance corroboration",
+        "url": "https://www.oregonmusicnews.com/night-of-dark-fables2027",
+        "kind": "supporting-reference",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       }
     ],
     "addedIn": "auto-discovery-2026-12-27",
     "discovery": {
       "sourceId": "black-water",
       "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.oregonmusicnews.com/night-of-dark-fables2027",
+    "musicStyleEvidence": {
+      "basis": "Original Black Water date and billing plus independent dated performance preview confirms dungeon synth and fantasy ambient live performances. No original show time published.",
+      "urls": [
+        "https://www.oregonmusicnews.com/night-of-dark-fables2027"
+      ]
     }
   },
   {
