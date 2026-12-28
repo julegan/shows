@@ -179,6 +179,24 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "nonbinary-girlfriend-pdx": {
+    "name": "NONBINARY GIRLFRIEND",
+    "release": "BIG AND KIND",
+    "albumId": "2479472108",
+    "checkedAt": "2026-12-28",
+    "url": "https://nonbinarygirlfriend.bandcamp.com/album/big-and-kind",
+    "evidenceUrl": "https://fortherabbits.net/2023/10/04/get-to-know-nonbinary-girlfriend/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2479472108/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/"
+  },
+  "werewolf-diet-pdx": {
+    "name": "Werewolf Diet",
+    "release": "Landmine Territory",
+    "albumId": "1328733735",
+    "checkedAt": "2026-12-28",
+    "url": "https://werewolfdiet.bandcamp.com/album/landmine-territory-2",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/werewolf-diet/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1328733735/size=small/bgcol=ffffff/linkcol=0687f5/"
+  },
   "trans-panic-pdx": {
     "name": "Trans Panic",
     "release": "Songs for Tranarchists",

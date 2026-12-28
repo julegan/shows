@@ -9485,8 +9485,8 @@
     {
       "name": "Werewolf Diet",
       "artistId": "werewolf-diet-pdx",
-      "status": "link-verified",
-      "checkedAt": "2026-12-27",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
       "researchUrl": "https://werewolfdiet.bandcamp.com/album/landmine-territory-2"
     },
     {
@@ -10438,9 +10438,9 @@
       {
         "artistId": "nonbinary-girlfriend-pdx",
         "name": "NONBINARY GIRLFRIEND",
-        "status": "link-verified",
-        "researchUrl": "https://nonbinarygirlfriend.bandcamp.com/album/im-not-pretty-2",
-        "checkedAt": "2026-12-27"
+        "status": "player-verified",
+        "researchUrl": "https://nonbinarygirlfriend.bandcamp.com/album/big-and-kind",
+        "checkedAt": "2026-12-28"
       },
       {
         "name": "One Hundred Billionths Of A Second",
