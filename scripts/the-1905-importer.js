@@ -52,7 +52,8 @@ function pacificDay(now){
 function closureNotice(title,description){
  const label=clean(title,190).replace(/[.!]+$/g,"").trim();
  if(/^(?:(?:the )?1905 (?:is |will be )?|we (?:are |will be ))closed(?:$|\s+(?:today|tonight|for\b.+)$)/i.test(label))return true;
- if(/^closed (?:for )?(?:the )?(?:holidays?|christmas(?: eve| day)?|xmas(?: eve| day)?|thanksgiving(?: day)?|new year(?:['’]s)?(?: eve| day)?|maintenance|repairs?|staff party|private event)$/i.test(label))return true;
+ if(/^closed (?:(?:for|on) )?(?:the )?(?:holidays?|christmas(?: eve| day)?|xmas(?: eve| day)?|thanksgiving(?: day)?|new year(?:['’]s)?(?: eve| day)?|maintenance|repairs?|staff party|private event)$/i.test(label))return true;
+ if(/^happy new year from the 1905$/i.test(label)&&/\bthe 1905 (?:is|will be) closed\b/i.test(clean(description,2200))&&/\bback for shows on\b/i.test(clean(description,2200)))return true;
  return /^closed$/i.test(label)&&/\b(?:the 1905|we)\s+(?:is|are|will be)\s+closed\b/i.test(clean(description,2200));
 }
 function row(p,permittedLinks,today){

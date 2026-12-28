@@ -179,6 +179,15 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "steve-drizos-pdx": {
+    "name": "Steve Drizos",
+    "release": "katie",
+    "trackId": "1398046188",
+    "checkedAt": "2026-12-28",
+    "url": "https://stevedrizos.bandcamp.com/track/katie",
+    "evidenceUrl": "https://stevedrizos.com/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/track=1398046188/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
+  },
   "cryr-pdx": {
     "name": "CRYR",
     "release": "Empty Spaces",
@@ -1553,6 +1562,82 @@
   // Dated source rechecks: exact occurrence and original organizer only.
   // Never replace newer source data, re-time a changed event, or clear a hold.
   const reviewedPriorityDetails = {
+  "auto-the-1905-2027-01-02-31c74a49ead7": {
+    "title": "Greg Goebel Trio — 8:30 PM show",
+    "venue": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+    "startsAt": "2027-01-02T20:30:00-08:00",
+    "evidenceUrl": "https://the1905.turntabletickets.com/",
+    "fields": {
+      "category": "Music",
+      "eventFormat": "live",
+      "startTimeKind": "show",
+      "tags": [
+        "Source-listed Music",
+        "Source-mentioned Jazz",
+        "Source-confirmed show time",
+        "Live music"
+      ],
+      "price": "$25 · listed sold out as of Dec 28",
+      "free": false,
+      "age": "All ages",
+      "sourcePerformers": [
+        {
+          "name": "Greg Goebel",
+          "urls": []
+        },
+        {
+          "name": "Garrett Baxter",
+          "urls": []
+        },
+        {
+          "name": "Michael Raynor",
+          "urls": []
+        }
+      ],
+      "description": "Live jazz trio with Greg Goebel (piano), Garrett Baxter (bass), and Michael Raynor (drums).",
+      "classificationEvidence": "Original venue calendar confirms exact live jazz roster and show clock."
+    },
+    "note": "Official dated venue calendar confirms two distinct show times, $25 all ages, and sold-out listing as of Dec 28."
+  },
+  "auto-the-1905-2027-01-02-97b10779c88c": {
+    "title": "Greg Goebel Trio — 6:30 PM show",
+    "venue": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02",
+    "startsAt": "2027-01-02T18:30:00-08:00",
+    "evidenceUrl": "https://the1905.turntabletickets.com/",
+    "fields": {
+      "category": "Music",
+      "eventFormat": "live",
+      "startTimeKind": "show",
+      "tags": [
+        "Source-listed Music",
+        "Source-mentioned Jazz",
+        "Source-confirmed show time",
+        "Live music"
+      ],
+      "price": "$25 · listed sold out as of Dec 28",
+      "free": false,
+      "age": "All ages",
+      "sourcePerformers": [
+        {
+          "name": "Greg Goebel",
+          "urls": []
+        },
+        {
+          "name": "Garrett Baxter",
+          "urls": []
+        },
+        {
+          "name": "Michael Raynor",
+          "urls": []
+        }
+      ],
+      "description": "Live jazz trio with Greg Goebel (piano), Garrett Baxter (bass), and Michael Raynor (drums).",
+      "classificationEvidence": "Original venue calendar confirms exact live jazz roster and show clock."
+    },
+    "note": "Official dated venue calendar confirms two distinct show times, $25 all ages, and sold-out listing as of Dec 28."
+  },
     "auto-alberta-street-pub-2026-12-28-554f35eaa422": {
       "title": "OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANTÉ MANALO",
       "venue": "Alberta Street Pub",
