@@ -70923,13 +70923,15 @@ window.SHOWS_EVENTS = [
         "name": "Jason Tate official show schedule",
         "url": "https://songsbyjason.com/shows",
         "kind": "artist",
-        "checkedAt": "2026-12-27"
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       },
       {
         "name": "Jason Tate artist bio",
         "url": "https://songsbyjason.com/bio",
         "kind": "artist",
-        "checkedAt": "2026-12-27"
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       }
     ],
     "artwork": {
@@ -71045,7 +71047,8 @@ window.SHOWS_EVENTS = [
         "name": "McMenamins dated event detail",
         "url": "https://www.mcmenamins.com/events/277593",
         "kind": "organizer",
-        "checkedAt": "2026-12-27"
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       }
     ],
     "artwork": {
@@ -71166,7 +71169,8 @@ window.SHOWS_EVENTS = [
         "name": "Best Intentions artist bio",
         "url": "https://bestintentionsband.com/bio",
         "kind": "artist",
-        "checkedAt": "2026-12-27"
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       }
     ],
     "artwork": {
@@ -74391,7 +74395,8 @@ window.SHOWS_EVENTS = [
         "name": "Show Bar original calendar",
         "url": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar",
         "kind": "organizer",
-        "checkedAt": "2026-12-27"
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       }
     ],
     "artwork": {
@@ -74868,13 +74873,15 @@ window.SHOWS_EVENTS = [
         "name": "Jack London Revue",
         "url": "https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/",
         "kind": "organizer",
-        "checkedAt": "2026-12-27"
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       },
       {
         "name": "Jack London Revue calendar",
         "url": "https://www.jacklondonrevue.com/calendar/",
         "kind": "organizer",
-        "checkedAt": "2026-12-27"
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
       }
     ],
     "addedIn": "2026-12-27-nye-original-reconciliation",
