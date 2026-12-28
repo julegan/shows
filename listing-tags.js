@@ -2,6 +2,19 @@
 (() => {
   "use strict";
   const bills = {
+  "auto-the-off-beat-2026-12-28-31b67e5831df": {
+    "title": "The Saratoga St. Band, Dovetail, Ona",
+    "venue": "The Off Beat",
+    "date": "2026-12-28",
+    "eventUrl": "https://calendar.friendsofnoise.org/shows/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+    "styles": [],
+    "types": [
+      "Live music"
+    ],
+    "url": "https://app.opendate.io/e/the-saratoga-st-band-dovetail-ona-december-28-2026-805751",
+    "basis": "Original dated OpenDate ticket identifies three billed performers, separate doors and showtime and all-ages live band bill. Genres unverified.",
+    "checkedAt": "2026-12-28"
+  },
   "auto-aladdin-theater-2026-12-31-dc59c8cb47c5": {
     "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
     "venue": "Aladdin Theater",
@@ -111,14 +124,16 @@
     "venue": "Laurelthirst Public House",
     "date": "2026-12-29",
     "eventUrl": "https://laurelthirst.com/events/the-walkaways-extended/",
-    "styles": [],
+    "styles": [
+      "Rock"
+    ],
     "types": [
       "Live music",
       "Tributes"
     ],
-    "url": "https://laurelthirst.com/events/the-walkaways-extended/",
-    "basis": "Reviewed source-backed event format for the exact dated occurrence. Original venue verifies Portland Phish covers group; individual players not named.",
-    "checkedAt": "2026-12-27"
+    "url": "https://www.andylohrmusic.com/thewalkawayspdx",
+    "basis": "Original venue identifies Portland Phish cover band; artist’s own Portland band profile independently verifies performance of Phish covers and progressive rock. Individual players’ genres not inferred.",
+    "checkedAt": "2026-12-28"
   },
   "auto-lonely-god-2026-12-31-0fa80f30f1aa": {
     "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
@@ -292,13 +307,16 @@
     "venue": "Alberta Street Pub",
     "date": "2026-12-28",
     "eventUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
-    "styles": [],
+    "styles": [
+      "Folk & bluegrass",
+      "Singer-songwriter"
+    ],
     "types": [
       "Live music"
     ],
-    "url": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
-    "basis": "Original dated venue music listing identifies named live act(s); genre unverified.",
-    "checkedAt": "2026-12-27"
+    "url": "https://junkyardamylee.bandcamp.com/album/demo",
+    "basis": "Original dated venue listing names three live acts. Junkyard Amy Lee’s artist-owned Demo identifies a Seattle folk singer-songwriter; other artists’ genres not assigned from the bill.",
+    "checkedAt": "2026-12-28"
   },
   "auto-turn-turn-turn-2026-12-27-d15b3ef28124": {
     "title": "The Grand Style Orchestra",
@@ -3791,6 +3809,35 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "under-the-deku-tree-pdx": {
+    "name": "Under the Deku Tree",
+    "url": "https://underthedt.bandcamp.com/album/under-the-deku-tree",
+    "identityUrls": [
+      "https://underthedt.bandcamp.com/",
+      "https://udtmusic.com/"
+    ],
+    "basis": "Original Goodfoot bill describes Portland jazz/funk video game group. The band’s official Media page directly links its self-titled artist-owned Bandcamp album.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://udtmusic.com/media"
+  },
+  "mat-randol-cheyne-queezy-pdx": {
+    "name": "Mat Randol & Cheyne Queezy",
+    "url": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational",
+    "identityUrls": [],
+    "basis": "Original Goodfoot names the pair celebrating their recent release (Mat Randal spelling); the artist-owned December release is explicitly co-credited to Mat Randol and Cheyne Queezy. Shared release only, not a shared artist profile.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational"
+  },
+  "junkyard-amy-lee": {
+    "name": "Junkyard Amy Lee",
+    "url": "https://junkyardamylee.bandcamp.com/album/demo",
+    "identityUrls": [
+      "https://junkyardamylee.bandcamp.com/"
+    ],
+    "basis": "Exact touring bill at Alberta Street Pub and artist-owned Seattle folk singer-songwriter Demo identify the same artist. Numeric player ID not verified.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://junkyardamylee.bandcamp.com/album/demo"
+  },
   "xbulletnymphx-pdx": {
     "name": "xBulletNymphx",
     "url": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep",
@@ -9274,6 +9321,91 @@
   {
     "occurrences": [
       {
+        "id": "review-goodfoot-2027-01-03-7939729a3c09",
+        "title": "Under the Deku Tree + Bass Pancake",
+        "venue": "The Goodfoot",
+        "url": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
+        "date": "2027-01-03"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
+    "checkedAt": "2026-12-28",
+    "rosterComplete": true,
+    "notes": "Original dated Goodfoot detail names both groups and describes their jazz/funk video-game arrangements.",
+    "acts": [
+      {
+        "name": "Under the Deku Tree",
+        "artistId": "under-the-deku-tree-pdx",
+        "status": "link-verified",
+        "checkedAt": "2026-12-28",
+        "researchUrl": "https://underthedt.bandcamp.com/album/under-the-deku-tree"
+      },
+      {
+        "name": "Bass Pancake",
+        "status": "identity-hold",
+        "researchUrl": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
+        "note": "Original venue identifies Portland ensemble; no verified Bandcamp catalog.",
+        "checkedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-turn-turn-turn-2026-12-29-ff81229b5917",
+        "title": "Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter",
+        "venue": "Turn! Turn! Turn!",
+        "url": "https://app.opendate.io/e/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter-december-29-2026-820190",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.lonelygodpdx.com/events/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter/",
+    "checkedAt": "2026-12-28",
+    "rosterComplete": true,
+    "notes": "Original promoter detail lists all five billed names and links the matching dated public ticket; identities and music styles remain unverified.",
+    "acts": [
+      {
+        "name": "Jerry Xmas",
+        "status": "identity-hold",
+        "researchUrl": "https://www.lonelygodpdx.com/events/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter/",
+        "note": "Original promoter billing; distinct performer/catalog identity not established.",
+        "checkedAt": "2026-12-28"
+      },
+      {
+        "name": "Black Santa",
+        "status": "identity-hold",
+        "researchUrl": "https://www.lonelygodpdx.com/events/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter/",
+        "note": "Original promoter billing; distinct performer/catalog identity not established.",
+        "checkedAt": "2026-12-28"
+      },
+      {
+        "name": "Holly Jolly",
+        "status": "identity-hold",
+        "researchUrl": "https://www.lonelygodpdx.com/events/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter/",
+        "note": "Original promoter billing; distinct performer/catalog identity not established.",
+        "checkedAt": "2026-12-28"
+      },
+      {
+        "name": "The Little Drummer Boy",
+        "status": "identity-hold",
+        "researchUrl": "https://www.lonelygodpdx.com/events/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter/",
+        "note": "Original promoter billing; distinct performer/catalog identity not established.",
+        "checkedAt": "2026-12-28"
+      },
+      {
+        "name": "Sibster Winter",
+        "status": "identity-hold",
+        "researchUrl": "https://www.lonelygodpdx.com/events/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter/",
+        "note": "Original promoter billing; distinct performer/catalog identity not established.",
+        "checkedAt": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
         "id": "auto-the-off-beat-2026-12-29-14a5e906769f",
         "title": "12/29 Melt The Sound, Melt The System",
         "venue": "The Off Beat",
@@ -9414,8 +9546,8 @@
       {
         "name": "CRYR",
         "artistId": "cryr-pdx",
-        "status": "link-verified",
-        "checkedAt": "2026-12-27",
+        "status": "player-verified",
+        "checkedAt": "2026-12-28",
         "researchUrl": "https://cryr.bandcamp.com/album/empty-spaces"
       },
       {
@@ -11173,14 +11305,15 @@
   "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo",
   "checkedAt": "2026-12-27",
   "rosterComplete": true,
-  "notes": "Original venue names three touring performers; recording identities remain open.",
+  "notes": "Original venue names three touring performers; Junkyard Amy Lee catalog independently verified, player ID remains open.",
   "acts": [
     {
       "name": "Junkyard Amy Lee",
-      "status": "searched-unverified",
-      "note": "Original dated venue music listing names the act; no independent catalog verified in this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo"
+      "artistId": "junkyard-amy-lee",
+      "status": "link-verified",
+      "note": "Artist-owned Seattle folk catalog verified; no numeric player ID verified.",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://junkyardamylee.bandcamp.com/album/demo"
     },
     {
       "name": "Maray Fuego",
@@ -13704,18 +13837,13 @@
         "checkedAt": "2026-12-22"
       },
       {
-        "name": "Mat Randal",
-        "status": "identity-hold",
-        "researchUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
-        "note": "Original venue names this performer; targeted release search did not confirm catalog/identity.",
-        "checkedAt": "2026-12-22"
-      },
-      {
-        "name": "Cheyne Queezy",
-        "status": "identity-hold",
-        "researchUrl": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
-        "note": "Original venue names this performer; targeted release search did not confirm catalog/identity.",
-        "checkedAt": "2026-12-22"
+        "name": "Mat Randol & Cheyne Queezy",
+        "aliases": ["Mat Randal", "Mat Randol", "Cheyne Queezy"],
+        "artistId": "mat-randol-cheyne-queezy-pdx",
+        "status": "link-verified",
+        "researchUrl": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational",
+        "note": "Original Goodfoot names the pair performing material from their recent release; artist-owned GENERATIONAL is explicitly co-credited to both. Retain one joint release; no numeric player ID verified.",
+        "checkedAt": "2026-12-28"
       },
       {
         "name": "Tux",
