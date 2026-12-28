@@ -245,6 +245,9 @@ assert.equal(moved.held.length,1);
  assert.deepEqual(program.playerType(program.prepare([event])[0].musicLineup.find(a=>a.artistId==="rayon-pdx")),["album","2868014876"]);
  const conflict=six.parseDetail(page(body+'<p><a href="https://different.bandcamp.com/">Rayon</a></p>'),row);
  assert(!conflict.sourcePerformers.some(a=>a.name==="Rayon"));
+ const duplicate=six.parseDetail(page(body+'<p><a href="https://nicknormal.bandcamp.com">Public Pleasure</a></p>'),row);
+ assert(!duplicate.sourcePerformers.some(a=>a.name==="Nick Normal"||a.name==="Public Pleasure"),"Shared URL across distinct billed names is an identity hold");
+ assert(duplicate.sourcePerformers.some(a=>a.name==="Rayon"));
  assert(six.parseDetail(page(body),{...row,date:"2027-01-10"}).hold);
  assert(!six.parseDetail(page(body.replace("DOORS 8:30 MUSIC 9","DJ Night")),row).sourcePerformers);
 }

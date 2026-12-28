@@ -127,7 +127,7 @@ assert.equal(current.meta.musicOccurrences,approvedMusic+newlyRecognized,
  "Dry-run proposed Music count equals approved Music plus only newly source-recognized listings; never silently publish");
 assert.equal(current.meta.totalOccurrences,objects.length,
  "Classification never adds or removes calendar events");
-assert.equal(registry.entries.length,23,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
+assert.equal(registry.entries.length,25,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
 assert.equal(new Set(registry.entries.map(e=>JSON.stringify([e.url,e.title,e.venue,e.date]))).size,registry.entries.length,"Every reviewed occurrence binding is unique");
 // Keep the unrelated activities in the original High Water Mark calendar out of music.
 for(const title of ["Karaoke Night - Free!","Shady Pines Open Mic!","Kink Nite! Market and party!"]){
@@ -140,6 +140,7 @@ for(const item of registry.entries){
  const got=reviewed.forEvent(item);
  assert(got&&got.category==="Music",item.title+" exact original evidence");
  assert.equal(got.evidenceUrl,item.evidenceUrl);
+ if(item.eventFormat)assert.equal(got.eventFormat,item.eventFormat,"Exact reviewed live/DJ format persists");
  assert.equal(reviewed.forEvent({...item,url:"https://example.com/unverified"}),null,"Different original event URL cannot inherit classification");
  assert.equal(reviewed.forEvent({...item,venue:"Other Stage"}),null,"Wrong venue cannot inherit classification");
  assert.equal(reviewed.forEvent({...item,title:item.title+" (unverified replacement)"}),null,"Changed bill cannot inherit exact reviewed classification");
@@ -151,6 +152,7 @@ for(const item of registry.entries){
  assert(e,"Original identified event remains in snapshot");
  assert.equal(e.category,"Music","Original event format classification is applied");
  assert.equal(e.classificationSourceUrl,item.evidenceUrl,"Evidence URL retained in approved event data");
+ if(item.eventFormat)assert.equal(e.eventFormat,item.eventFormat,"Reviewed live/DJ format retained in approved event data");
  for(const style of item.musicStyles)assert(e.musicStyles.includes(style),"Source-verified style retained: "+style);
 }
 for(const x of ["SOLD OUT: Wednesday Night Special: Kyle Kinane (Early)","SOLD OUT: Wednesday Night Special: Kyle Kinane (Late)"]){

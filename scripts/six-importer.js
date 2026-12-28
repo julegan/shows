@@ -61,7 +61,15 @@ function linkedPerformers(detail,title){
    const old=byName.get(key)||{name,urls:new Set()};old.urls.add(u.origin+u.pathname);byName.set(key,old);
   }catch{}
  }
- return [...byName.values()].filter(a=>a.urls.size===1).map(a=>({name:a.name,urls:[...a.urls]}));
+ // A source typo can point two billed artists to the same release/profile
+ // (observed on a historical Six bill). Neither link is safe to attach.
+ const owners=new Map();
+ for(const [key,a] of byName) for(const url of a.urls){
+  const canonical=url.replace(/\/$/,""),names=owners.get(canonical)||new Set();
+  names.add(key);owners.set(canonical,names);
+ }
+ return [...byName.values()].filter(a=>a.urls.size===1&&owners.get([...a.urls][0].replace(/\/$/,"")).size===1)
+  .map(a=>({name:a.name,urls:[...a.urls]}));
 }
 function parseDetail(html,row){
  const hold=reason=>({hold:reason,title:row.title,url:row.url,date:row.date,venue:ROOM});
