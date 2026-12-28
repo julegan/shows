@@ -73484,42 +73484,48 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-revolution-hall-2026-12-31-6ec0d6aad149",
-    "title": "The Disco Biscuits NYE",
-    "subtitle": "Source-discovered venue event · details need review",
+    "title": "SOLD OUT: The Disco Biscuits NYE",
+    "subtitle": "Sold out · live music",
     "category": "Music",
     "tags": [
-      "Source-listed Music",
-      "Source-mentioned Funk & disco",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "All ages"
     ],
     "musicStyles": [
-      "Funk & disco"
+      "Electronic & dance",
+      "Rock"
     ],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
-    "startTimeKind": "listed",
+    "eventFormat": "live",
+    "classificationEvidence": "Official venue card confirms sold-out live band bill; organizer artist bio identifies trance-fusion, electronic dance music and jam rock.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T20:00:00-08:00",
     "endsAt": null,
     "venue": "Revolution Hall",
     "address": "1300 SE Stark St, Portland, OR 97214",
     "neighborhood": "Buckman",
-    "price": "See organizer for current admission",
+    "price": "Sold out",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "age": "All ages",
+    "description": "Original venue lists December 31 as sold out. Doors 7 PM, show 8 PM, all ages. January 1 and 2 are separate dates; check organizer for availability.",
     "source": "Revolution Hall",
-    "url": "https://www.etix.com/ticket/p/95972752/the-disco-biscuits-nye-portland-revolution-hall",
+    "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-19",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Official venue calendar verifies exact date, ticket availability, venue and separately labeled show/doors; artist's own festival bio corroborates styles.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Revolution Hall",
-        "url": "https://www.etix.com/ticket/p/95972752/the-disco-biscuits-nye-portland-revolution-hall",
+        "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
         "kind": "organizer",
-        "checkedAt": "2026-11-19",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "Revolution Hall official calendar",
+        "url": "https://www.revolutionhall.com/?calendar_date=1803859200&style=grid",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
@@ -73534,7 +73540,15 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.bisco.land/the-disco-biscuits",
+    "doorsAt": "2026-12-31T19:00:00-08:00",
+    "sourcePerformers": [
+      {
+        "name": "The Disco Biscuits",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "midnight-nye-2026-12-31",
@@ -77331,18 +77345,21 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-coffin-club-2027-01-02-59f44a953c51",
-    "title": "ELECTRONOMICON",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "title": "Re: Solution",
+    "subtitle": "DJs Exuvia + Straylight",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "DJ sets",
+      "21+"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Goth & darkwave",
+      "Industrial & EBM",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original VenuePilot page names both DJs and goth, industrial, EBM, darkwave and electro. Both floors open.",
+    "startTimeKind": "show",
     "startsAt": "2027-01-02T22:00:00-08:00",
     "endsAt": null,
     "venue": "The Coffin Club",
@@ -77350,37 +77367,42 @@ window.SHOWS_EVENTS = [
     "neighborhood": "Central Eastside",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review.",
+    "age": "21+",
+    "description": "DJ Exuvia on the main level; DJ Straylight in the Crypt. Doors 8 PM, show 10 PM. Original ticket page has no configured tickets; admission availability and price not stated.",
     "source": "The Coffin Club",
-    "url": "https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "url": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original VenuePilot ticket page directly checked; same event suffix/date/room, renamed bill and confirmed show/doors. No cancellation or sellout inferred.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Coffin Club",
-        "url": "https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67",
+        "url": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
         "kind": "organizer",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-27",
         "originalCategories": []
       }
     ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_88218-be8d84a287384a79dfefc3735f941fdd62f8b252155621914ba23ff1779cb884.jpg",
-      "sourceUrl": "https://tickets.venuepilot.com/e/electronomicon-2027-01-02-the-coffin-portland-153e67",
-      "origin": "official-event-page",
-      "credit": "straylight_IN.jpg",
-      "usageApproved": null
-    },
     "sourceEventId": "210986",
     "sourceCalendar": "venuepilot-3434",
     "addedIn": "auto-discovery-2026-12-26",
     "discovery": {
       "sourceId": "coffin-club",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
+    "doorsAt": "2027-01-02T20:00:00-08:00",
+    "sourcePerformers": [
+      {
+        "name": "DJ Exuvia",
+        "urls": []
+      },
+      {
+        "name": "DJ Straylight",
+        "urls": []
+      }
+    ]
   },
   {
     "id": "auto-black-water-2027-01-03-dedf1f4b587e",

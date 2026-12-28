@@ -3744,6 +3744,28 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "yak-attack-pdx": {
+    "name": "Yak Attack",
+    "url": "https://yakattackpdx.bandcamp.com/album/the-radiant-kind",
+    "identityUrls": [
+      "https://yakattackpdx.bandcamp.com/",
+      "https://yakattackmusic.com/"
+    ],
+    "basis": "Original Goodfoot event describes Portland live electronica trio; artist-owned Bandcamp biography and official site match the act. No verified numeric player.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/"
+  },
+  "my-life-in-black-and-white-pdx": {
+    "name": "My Life in Black & White",
+    "url": "https://mylifeinblackandwhite.bandcamp.com/album/built-for-this",
+    "identityUrls": [
+      "https://mylifeinblackandwhite.bandcamp.com/",
+      "https://gunnerrecords.com/product-category/bands/my-life-in-black-and-white/"
+    ],
+    "basis": "Original Showdown bill and label identify Portland punk rock act; artist-owned catalog confirms Portland punk rockers and the album. No verified numeric player.",
+    "checkedAt": "2026-12-27",
+    "evidenceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/"
+  },
   "sailor-set-sail-ca": {
     "name": "Sailor Set Sail",
     "url": "https://sailorsetsail.bandcamp.com/album/sailor-set-sail-2",
@@ -4059,9 +4081,10 @@
   },
   "lewi-longmire-pdx": {
     "name": "Lewi Longmire",
-    "url": "https://lewilongmire.bandcamp.com/album/tales-of-the-left-coast-roasters",
+    "url": "https://lewilongmire.bandcamp.com/album/live-with-love-remedy-single",
     "identityUrls": [
-      "https://lewilongmire.bandcamp.com/"
+      "https://lewilongmire.bandcamp.com/",
+      "https://lewilongmire.bandcamp.com/album/tales-of-the-left-coast-roasters"
     ],
     "basis": "Venue names Longmire in Portland Country Underground; his artist-owned Portland roots-rock recording names him as lead vocalist and guitarist. Ben Nugent's solo release confirms the same collaborator.",
     "checkedAt": "2026-12-27",
@@ -9038,6 +9061,87 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "review-goodfoot-2026-12-31-773ccbf27291",
+      "title": "New Year’s Eve with Yak Attack (downstairs)",
+      "venue": "The Goodfoot",
+      "url": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original separately ticketed downstairs bill names the live electronic trio, no other billed act.",
+  "acts": [
+    {
+      "name": "Yak Attack",
+      "artistId": "yak-attack-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://yakattackpdx.bandcamp.com/album/the-radiant-kind"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-coffin-club-2027-01-02-59f44a953c51",
+      "title": "Re: Solution",
+      "venue": "The Coffin Club",
+      "url": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
+      "date": "2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original VenuePilot page confirms renamed event, two DJ floors, exact billed DJs and doors/show times; no recording identity asserted.",
+  "acts": [
+    {
+      "name": "DJ Exuvia",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
+      "note": "Billed on main level; recording identity unverified."
+    },
+    {
+      "name": "DJ Straylight",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67",
+      "note": "Billed in Crypt; recording identity unverified."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-revolution-hall-2026-12-31-6ec0d6aad149",
+      "title": "SOLD OUT: The Disco Biscuits NYE",
+      "venue": "Revolution Hall",
+      "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
+      "date": "2026-12-31"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.revolutionhall.com/?calendar_date=1803859200&style=grid",
+  "checkedAt": "2026-12-27",
+  "rosterComplete": true,
+  "notes": "Original venue card confirms sold-out single named live act; no support listed. Search returned unrelated Bandcamp releases and covers, not verified artist-owned catalog.",
+  "acts": [
+    {
+      "name": "The Disco Biscuits",
+      "status": "searched-unverified",
+      "checkedAt": "2026-12-27",
+      "researchUrl": "https://www.bisco.land/the-disco-biscuits"
+    }
+  ]
+},
   {
     "occurrences": [
       {
@@ -9188,9 +9292,10 @@
   "acts": [
     {
       "name": "My Life in Black & White",
-      "status": "identity-hold",
-      "researchUrl": "https://gunnerrecords.com/product-category/bands/my-life-in-black-and-white/",
-      "note": "Label confirms Portland punk rock band; artist-specific Bandcamp not verified.",
+      "artistId": "my-life-in-black-and-white-pdx",
+      "status": "link-verified",
+      "researchUrl": "https://mylifeinblackandwhite.bandcamp.com/album/built-for-this",
+      "note": "Artist-owned release and Gunner Records independently confirm the Portland punk band; no verified numeric player.",
       "checkedAt": "2026-12-27"
     },
     {
@@ -10116,10 +10221,10 @@
     {
       "name": "Lewi Longmire",
       "artistId": "lewi-longmire-pdx",
-      "status": "embed-needed",
-      "note": "Artist-owned Portland album and collaborator credits corroborate identity; no numeric player verified.",
+      "status": "player-verified",
+      "note": "Vortex artist profile publishes a Bandcamp album embed; its fallback link identifies the same artist-owned release. Original dated ensemble lineup corroborates the musician.",
       "checkedAt": "2026-12-27",
-      "researchUrl": "https://lewilongmire.bandcamp.com/album/tales-of-the-left-coast-roasters"
+      "researchUrl": "https://www.vrtxmag.com/artists/lewi-longmire/"
     },
     {
       "name": "Ben Nugent",

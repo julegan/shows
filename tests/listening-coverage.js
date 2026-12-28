@@ -757,7 +757,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","beast-parade-pdx","dry-county-crooks-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","yak-attack-pdx","beast-parade-pdx","my-life-in-black-and-white-pdx","dry-county-crooks-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -882,7 +882,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  ]){
    const e=prepared.find(e=>e.id===id);
    assert.deepEqual(e.musicLineup.map(a=>a.artistId),artists);
-   assert(!e.musicLineup.some(program.playerType),"Verified release only is not an embed");
+   assert.deepEqual(e.musicLineup.filter(program.playerType).map(a=>a.artistId),id.startsWith("laurelthirst")?["lewi-longmire-pdx"]:[],"Only independently published player IDs qualify");
    assert(!program.prepare([{...snapshot.find(e=>e.id===id),id:"unreviewed-"+id}])[0].musicLineup?.length);
  }
  const a=coverage(snapshot,"2026-12-27");
@@ -956,7 +956,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const fs=require("node:fs");
  const {parseFile}=require("../scripts/discover-events");
  const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
- for(const [id,artistIds] of [["auto-showdown-2027-01-02-70ca6e4f7676",["dry-county-crooks-pdx"]],["auto-holocene-2027-01-03-7a64550f36b5",["the-hugs-pdx","brites-pdx","tradie-pdx"]],["auto-holocene-2027-01-07-0b2e90e25736",["new-body-electric-pdx"]],["auto-dantes-2027-01-07-3a1dae316bd6",["stunt-drummer-pdx"]],["auto-dantes-2027-01-08-f7fca6845ce9",["drawn-by-knives-pdx","dead-nexus-pdx"]],["auto-dantes-2027-01-09-e379eec660b0",["ligature-marks-pdx","pitch-black-mass-or"]],["pdx-subvert-6b1dd30f95e25a5af83b2c2a",["sweat-la","neighborhood-brats-ca"]]]){
+ for(const [id,artistIds] of [["auto-showdown-2027-01-02-70ca6e4f7676",["my-life-in-black-and-white-pdx","dry-county-crooks-pdx"]],["auto-holocene-2027-01-03-7a64550f36b5",["the-hugs-pdx","brites-pdx","tradie-pdx"]],["auto-holocene-2027-01-07-0b2e90e25736",["new-body-electric-pdx"]],["auto-dantes-2027-01-07-3a1dae316bd6",["stunt-drummer-pdx"]],["auto-dantes-2027-01-08-f7fca6845ce9",["drawn-by-knives-pdx","dead-nexus-pdx"]],["auto-dantes-2027-01-09-e379eec660b0",["ligature-marks-pdx","pitch-black-mass-or"]],["pdx-subvert-6b1dd30f95e25a5af83b2c2a",["sweat-la","neighborhood-brats-ca"]]]){
   const event=snapshot.find(e=>e.id===id);
   assert(event,id);
   const lineup=program.prepare([event])[0].musicLineup;
@@ -1029,6 +1029,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const {parseFile}=require("../scripts/discover-events");
  const snapshot=parseFile(fs.readFileSync(path.join(__dirname,"../events.js"),"utf8")).events;
  const specs=[
+  ["laurelthirst-public-house-portland-country-underground-2026-12-28","lewi-longmire-pdx","2854059835","https://lewilongmire.bandcamp.com/album/live-with-love-remedy-single","vrtxmag.com"],
   ["high-limit-room-qpxvngm19e-2026-12-28","left-on-read-pdx","2505027842","https://leftonreadpdx.bandcamp.com/album/it-bleeds-from-you","squarespace.com"],
   ["auto-holocene-2027-01-03-7a64550f36b5","the-hugs-pdx","1606784017","https://thehugs.bandcamp.com/album/waking-up-in-the-future","thehugsportland.com"],
   ["high-limit-room-57jml15w9v-2027-01-07","floral-patterns-pdx","1367994254","https://floralpatterns.bandcamp.com/album/the-time-it-takes-to-get-from-place-to-place-and-how-people-change","sophiesfloorboard.blogspot.com"],
@@ -1045,8 +1046,8 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,6);
- assert.equal(a.windows.P0.playableArtistOccurrences,7);
+ assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,5);
+ assert.equal(a.windows.P0.playableArtistOccurrences,8);
  assert.equal(a.windows.P2.withPlayer,9);
  const seven=a.events.find(e=>e.id==="high-limit-room-57jml15w9v-2027-01-07");
  assert.deepEqual(seven.playable.map(x=>x.artistId),["floral-patterns-pdx"]);
@@ -1054,4 +1055,27 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(seven.acts.find(x=>x.name==="Dear Eleanor").status,"identity-hold");
  assert.equal(a.events.find(e=>e.id==="high-limit-room-bloody-new-year-s-eve-2026-12-31").acts.find(x=>x.name==="Crucible of Absolution").status,"searched-unverified");
  const raw=snapshot.find(e=>e.id===seven.id);assert(raw.musicStyles.includes("Emo"));assert(raw.classificationSourceUrl.includes("floralpatterns.bandcamp.com"));
+}
+
+// Current original provider evidence reconciles exact occurrence IDs, never
+// duplicates a renamed ticket or treats no configured tickets as a cancellation.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const prepared=program.prepare(snapshot);
+ const coffin=prepared.find(e=>e.id==="auto-coffin-club-2027-01-02-59f44a953c51");
+ assert.equal(coffin.title,"Re: Solution");assert(coffin.url.endsWith("re-solution-2027-01-02-the-coffin-portland-153e67"));
+ assert.equal(coffin.doorsAt,"2027-01-02T20:00:00-08:00");assert.equal(coffin.startsAt,"2027-01-02T22:00:00-08:00");assert.equal(coffin.startTimeKind,"show");
+ assert(coffin.eventTypes.includes("DJ sets")&&!coffin.eventTypes.includes("Live music"));assert(!coffin.musicLineup?.length);
+ assert.deepEqual(reviewedListeningBill(coffin).acts.map(a=>a.name),["DJ Exuvia","DJ Straylight"]);
+ assert.equal(snapshot.filter(e=>e.url?.endsWith("-153e67")).length,1);
+ assert.equal(reviewedListeningBill({...coffin,url:"https://example.org/different"}),null);
+ const disco=prepared.find(e=>e.id==="auto-revolution-hall-2026-12-31-6ec0d6aad149");
+ assert.equal(disco.title,"SOLD OUT: The Disco Biscuits NYE");assert.equal(disco.price,"Sold out");assert.equal(disco.doorsAt,"2026-12-31T19:00:00-08:00");assert.equal(disco.startsAt,"2026-12-31T20:00:00-08:00");assert(disco.eventTypes.includes("Live music"));
+ assert.equal(snapshot.filter(e=>e.url?.includes("/95972752/")).length,1);
+ assert(snapshot.filter(e=>e.title==="The Disco Biscuits"&&e.startsAt.slice(0,10)>="2027-01-01").every(e=>!e.title.includes("SOLD OUT")));
+ const yak=prepared.find(e=>e.id==="review-goodfoot-2026-12-31-773ccbf27291");
+ assert.equal(yak.musicLineup[0].artistId,"yak-attack-pdx");assert(!program.playerType(yak.musicLineup[0]));
+ assert(reviewedListeningBill(yak).rosterComplete);
+ assert(!program.prepare([{...snapshot.find(e=>e.id===yak.id),id:"different-occurrence",url:"https://example.org/changed",sourcePerformers:[]}])[0].musicLineup?.length);
 }
