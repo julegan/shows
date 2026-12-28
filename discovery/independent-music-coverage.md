@@ -11,18 +11,18 @@ This audit covers observed first-party dated events at selected independent musi
 | Alberta Street Pub | checked | 2 |
 | A Beat Happening | empty | 0 |
 | Mississippi Pizza / Atlantis Lounge | checked | 5 |
-| Lonely God | failed | 2 |
+| Lonely God | failed | 1 |
 | Extradition | checked | 0 |
 
 ## 30-day window through 2027-01-26
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 12 | 12 | 0 | 0 | 9 |
-| Jack London Revue | 19 | 15 | 0 | 4 | 16 |
+| The Off Beat / Friends of Noise | 11 | 11 | 0 | 0 | 8 |
+| Jack London Revue | 19 | 16 | 0 | 3 | 16 |
 | Alberta Street Pub | 47 | 47 | 0 | 0 | 40 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 24 | 22 | 0 | 2 | 15 |
+| Mississippi Pizza / Atlantis Lounge | 24 | 22 | 0 | 2 | 13 |
 | Lonely God | 11 | 10 | 0 | 1 | 10 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
@@ -30,11 +30,11 @@ This audit covers observed first-party dated events at selected independent musi
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 13 | 13 | 0 | 0 | 10 |
-| Jack London Revue | 43 | 36 | 0 | 7 | 36 |
+| The Off Beat / Friends of Noise | 12 | 12 | 0 | 0 | 9 |
+| Jack London Revue | 43 | 37 | 0 | 6 | 36 |
 | Alberta Street Pub | 53 | 53 | 0 | 0 | 45 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 26 | 24 | 0 | 2 | 15 |
+| Mississippi Pizza / Atlantis Lounge | 26 | 24 | 0 | 2 | 13 |
 | Lonely God | 17 | 16 | 0 | 1 | 16 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
@@ -42,17 +42,16 @@ This audit covers observed first-party dated events at selected independent musi
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 15 | 15 | 0 | 0 | 12 |
-| Jack London Revue | 50 | 43 | 0 | 7 | 42 |
+| The Off Beat / Friends of Noise | 14 | 14 | 0 | 0 | 11 |
+| Jack London Revue | 50 | 44 | 0 | 6 | 42 |
 | Alberta Street Pub | 54 | 54 | 0 | 0 | 46 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 29 | 27 | 0 | 2 | 17 |
+| Mississippi Pizza / Atlantis Lounge | 29 | 27 | 0 | 2 | 15 |
 | Lonely God | 21 | 20 | 0 | 1 | 19 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## Original event exceptions (earliest first)
 
-- 2026-12-31 · Jack London Revue · STORYVILLE CONFIDENTIAL "WEST COAST" NYE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/
 - 2026-12-31 · Lonely God · Dirt Twins + Sad Horse + The Fur Coats + RLLRBLL · **reconciliation-hold**: Original Turn OpenDate event ID matches an existing listing; review billing, link, date and time · https://app.opendate.io/e/dirt-twins-sad-horse-the-fur-coats-rllrbll-december-31-2026-817030
 - 2027-01-02 · Jack London Revue · BURLY-Q REVUE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/burly-q-revue/
 - 2027-01-09 · Jack London Revue · BURLY-Q REVUE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/burly-q-revue-2/
@@ -69,12 +68,10 @@ This audit covers observed first-party dated events at selected independent musi
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Arthur Buezo + Stephanie Strange · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/arthur-buezo-stephanie-strange/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Mary Eliza and Chipped Nail Polish · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/mary-eliza-and-chipped-nail-polish/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Midnight Theory · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/midnight-theory/
-- Date unverified · Lonely God · The Grand Style Orchestra · **source-hold**: Original ticket identity, status or clock disagrees with promoter · https://www.lonelygodpdx.com/events/the-grand-style-orchestra
 - Date unverified · Lonely God · Kaleb's Karaoke · **source-hold**: Original ticket identity, status or clock disagrees with promoter · https://www.lonelygodpdx.com/events/kaleb-s-karaoke
 
 ## Verified original match samples
 
-- 2026-12-27 · The Off Beat / Friends of Noise · 12/27 Jack 10, Pomegranate · published · Style not verified
 - 2026-12-27 · Alberta Street Pub · CONCRETE LEAF // EACH BOTH · published · Style not verified
 - 2026-12-27 · Alberta Street Pub · SUNDAY SESSIONS PRESENTS-DJ RENZ ALL VINYL · published · Style not verified
 - 2026-12-27 · Mississippi Pizza / Atlantis Lounge · zephyr + friends · published · Style not verified
@@ -82,6 +79,7 @@ This audit covers observed first-party dated events at selected independent musi
 - 2026-12-28 · Alberta Street Pub · Monday Night Football Hosted by Hazel Dell Hottie · published · Style not verified
 - 2026-12-28 · Alberta Street Pub · OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANTÉ MANALO · published · Style not verified
 - 2026-12-29 · The Off Beat / Friends of Noise · 12/29 Melt The Sound, Melt The System · published · Style not verified
+- 2026-12-29 · Jack London Revue · The Sean Holmes Band · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 
