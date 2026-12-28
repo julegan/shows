@@ -97,9 +97,36 @@ assert.equal(program.priorityArtists(preparedHigh)[0].artistId,"high-on-fire");
 assert.equal(program.priorityArtists(preparedHigh)[0].sceneProfile.formedIn,"Oakland, California");
 assert.equal(program.priorityArtists(preparedHigh)[0].sceneProfile.portlandRelationship,"documented-member-connection");
 const nyeId="the-coffin-club-new-years-eve-ball-2026-12-31";
-const chosen=program.selectFeatured(program.prepare(records),week);
-assert.deepEqual(chosen.slice(0,2).map(e=>e.id),[nyeId,high.id],"Exact owner-picked NYE occurrence and standing High on Fire both lead the week");
-assert.equal(program.selectFeatured(program.prepare(records.filter(e=>e.id!==nyeId)),week)[0].id,high.id,"Standing artist outranks ordinary genre/venue ranking without the explicit occurrence override");
+const bloodyId="high-limit-room-bloody-new-year-s-eve-2026-12-31",showdownId="auto-showdown-2026-12-31-bc329fec9475",kentonId="review-kenton-club-2026-12-31-new-years-brawl";
+const prepared=program.prepare(records);
+const chosen=program.selectFeatured(prepared,week);
+assert.equal(chosen.length,5);
+assert.deepEqual(chosen.map(e=>e.id),[nyeId,bloodyId,showdownId,kentonId,high.id],"Four exact owner-picked NYE occurrences and standing High on Fire fill the week");
+assert.equal(program.selectFeatured(prepared.filter(e=>![nyeId,bloodyId,showdownId,kentonId].includes(e.id)),week)[0].id,high.id,"Standing artist outranks ordinary genre/venue ranking without the explicit occurrence overrides");
+const bloody=prepared.find(e=>e.id===bloodyId),showdown=prepared.find(e=>e.id===showdownId),kenton=prepared.find(e=>e.id===kentonId);
+assert.deepEqual(program.featuredFailures(kenton,week),[]);
+assert.equal(kenton.startTimeKind,"listed");
+assert.equal(kenton.artwork.sourceUrl,kenton.url);
+assert.equal(kenton.artwork.usageApproved,null);
+const rawKenton=records.find(e=>e.id===kentonId);
+for(const changed of [{title:"Different bill"},{url:"https://example.invalid/changed"},{sources:[]},{statusReview:"Unconfirmed"},{sourceCheckedAt:"2026-12-29"}])
+ assert(!program.prepare([{...rawKenton,...changed}])[0].artwork);
+assert.deepEqual(program.prepare([{...rawKenton,artwork:{usageApproved:false}}])[0].artwork,{usageApproved:false});
+assert.deepEqual(program.featuredFailures(bloody,week),[]);
+assert.deepEqual(program.featuredFailures(showdown,week),[]);
+assert.equal(showdown.eventFormat,"unverified","No claim about Dreckig's exact set format");
+for(const exact of [bloody,showdown,kenton]){
+ assert(program.featureOverride(exact));
+ for(const changed of [{id:"copy"},{title:"Changed bill"},{venue:"Different room"},{url:"https://example.invalid/changed"},{startsAt:"2027-01-01T21:00:00-08:00"}])
+  assert(!program.featureOverride({...exact,...changed}));
+ for(const changed of [{sourceCheckedAt:"2026-11-01"},{statusReview:"Unconfirmed"},{status:"canceled"},{artwork:null},{sources:[]},{musicStyles:[]}])
+  assert(program.featuredFailures({...exact,...changed},week).length);
+ assert(!program.selectFeatured([exact],new Date("2027-01-01T07:00:00Z")).length);
+}
+assert(program.featuredFailures({...bloody,sources:bloody.sources.filter(s=>s.url!=="https://highlimitroompdx.com/shows/")},week).includes("original-source"));
+assert(program.featuredFailures({...bloody,sources:bloody.sources.map(s=>({...s,checkedAt:"2026-11-01"}))},week).includes("original-source"));
+assert(program.featuredFailures({...showdown,id:"different-goth-crossover"},week).includes("dj-format-review"));
+assert(program.featuredFailures({...showdown,tagReview:{...showdown.tagReview,styles:[...showdown.tagReview.styles,"Pop"]}},week).includes("dj-format-review"));
 assert(program.selectFeatured(program.prepare(records),new Date("2026-12-30T19:00:00Z")).some(e=>e.id===high.id));
 const future=make("jack-london-revue","verified-future-hof","https://www.jacklondonrevue.com/tm-event/future-high-on-fire/",{
  title:"Future performance",startsAt:"2026-12-31T20:00:00-08:00",sourceCheckedAt:today,category:"Music",

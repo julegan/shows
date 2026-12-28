@@ -49,8 +49,29 @@
   const coffinNYEUrl = "https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a";
   const coffinNYEIdentity = e => e.id===coffinNYE && e.title==="New Year's Eve Ball: Altar De Fey / Deathcharge" &&
     e.venue==="The Coffin Club" && e.url===coffinNYEUrl && String(e.startsAt||"").slice(0,10)==="2026-12-31";
+  // Exact owner-picked December 31 bills; both retain the normal status,
+  // freshness, artwork and expiry checks. Afton is the venue's original
+  // ticket listing, not a general source-trust exception.
+  const bloodyNYE = "high-limit-room-bloody-new-year-s-eve-2026-12-31";
+  const bloodyNYEUrl = "https://aftontickets.com/event/buyticket/el95045mj2";
+  const bloodyNYEIdentity = e => e.id===bloodyNYE && e.title==="Bloody New Year’s Eve" &&
+    e.venue==="High Limit Room" && e.url===bloodyNYEUrl && e.startsAt==="2026-12-31T19:00:00-08:00";
+  const bloodyNYEOriginal = (e,cutoff,today) => bloodyNYEIdentity(e) &&
+    (e.sources||[]).some(s=>s.kind==="official-ticketing"&&s.url===bloodyNYEUrl&&s.checkedAt>=cutoff&&s.checkedAt<=today) &&
+    (e.sources||[]).some(s=>s.kind==="organizer"&&s.url==="https://highlimitroompdx.com/shows/"&&s.checkedAt>=cutoff&&s.checkedAt<=today);
+  const showdownNYE = "auto-showdown-2026-12-31-bc329fec9475";
+  const showdownNYEUrl = "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/";
+  const showdownNYEIdentity = e => e.id===showdownNYE && e.title==="Tropical Latin Goth Club NYE Pari" &&
+    e.venue==="The Showdown" && e.url===showdownNYEUrl && e.startsAt==="2026-12-31T21:00:00-08:00";
+  const kentonNYE = "review-kenton-club-2026-12-31-new-years-brawl";
+  const kentonNYEUrl = "https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/";
+  const kentonNYEIdentity = e => e.id===kentonNYE && e.title==="New Years Brawl: Lab Rat / Conspire / War Hero" &&
+    e.venue==="Kenton Club" && e.url===kentonNYEUrl && e.startsAt==="2026-12-31T20:00:00-08:00";
   const featuredOverrides = [
     coffinNYE,
+    bloodyNYE,
+    showdownNYE,
+    kentonNYE,
     "auto-black-water-2026-12-18-b020152f227a",
     "auto-twilight-2026-12-17-0e8fa286da6f",
     yob,
@@ -87,9 +108,18 @@
     return !!(r?.title===e.title && r.venue===e.venue && r.date===String(e.startsAt||"").slice(0,10) &&
       r.eventUrl===e.url && r.url===e.url && r.basis &&
       types.some(t=>t==="DJ sets"||t==="Dance parties") && !types.includes("Karaoke") &&
-      styles.some(t=>core.test(t)) && styles.every(t=>core.test(t)||adjacent.test(t)));
+      styles.some(t=>core.test(t)) && (styles.every(t=>core.test(t)||adjacent.test(t)) ||
+        // Owner-approved exact original goth dance bill with documented
+        // Latin/electronic crossover. Keep its specific set format unknown.
+        (showdownNYEIdentity(e)&&types.includes("Dance parties")&&
+         styles.includes("Goth & darkwave")&&styles.includes("Electronic & dance")&&styles.includes("Global & traditional")&&
+         styles.every(t=>["Goth & darkwave","Electronic & dance","Global & traditional"].includes(t)))));
   }
-  const explicitEventOverride=e=>featuredRank.has(e.id) && (e.id!==coffinNYE || coffinNYEIdentity(e));
+  const explicitEventOverride=e=>featuredRank.has(e.id) &&
+    (e.id!==coffinNYE || coffinNYEIdentity(e)) &&
+    (e.id!==bloodyNYE || bloodyNYEIdentity(e)) &&
+    (e.id!==showdownNYE || showdownNYEIdentity(e)) &&
+    (e.id!==kentonNYE || kentonNYEIdentity(e));
   const priorityArtists=e=>listingTags.priorityArtistMatches(e);
   const featureOverride=e=>explicitEventOverride(e)||priorityArtists(e).length>0;
   const billKey=e=>String(e.title||"").toLowerCase().replace(/\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:am|pm)\s*show\s*$/i,"").trim();
@@ -106,7 +136,7 @@
        /(cancel|postpon|reschedul|unconfirmed|withdrawn)/i.test(String(e.status||e.eventStatus||""))||
        /\b(cancelled|canceled|postponed)\b/i.test(e.title||""))failed.push("status-review");
     if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today))failed.push("source-recheck");
-    if(!(/^https:\/\//i.test(e.url||"")&&(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)))failed.push("original-source");
+    if(!(/^https:\/\//i.test(e.url||"")&&((e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)||bloodyNYEOriginal(e,cutoff,today))))failed.push("original-source");
     const styles=e.musicStyles||[],types=e.eventTypes||[];
     if(!styles.length)failed.push("genre-review");
     else if(tier(e)===2&&!featureOverride(e))failed.push("editorial-review");
@@ -1480,6 +1510,19 @@
       verificationMethod:"Original Showdown listing and authorized ticket-event reference confirm revised title, same date, room, show clock, doors, age and displayed ticket price.",
       sources:(e.sources||[]).map(s=>s.url===url?{...s,checkedAt}:s)};
   }
+  // The organizer-submitted event page now publishes the exact original
+  // New Years Brawl flyer. Reference its published responsive image only;
+  // preserve unknown usage rights and do not replace or revive held art.
+  function reviewedKentonNYE(e) {
+    if(!kentonNYEIdentity(e)||e.artwork||e.sourceCheckedAt>"2026-12-28"||e.statusReview||
+       /cancel|postpon|reschedul|withdrawn|unconfirmed/i.test([e.status,e.eventStatus].join(" "))||
+       !(e.sources||[]).some(s=>s.kind==="organizer"&&s.url===kentonNYEUrl))return e;
+    return {...e,artwork:{
+      url:"https://res.cloudinary.com/dragonspell/w_680,h_680,c_fill,g_auto,dpr_auto,fl_progressive:steep/event-images/s3.cruncho.co/eventmanager-assets/public/eu-west-1:ced5e211-a7fb-c86e-1409-a7242c830868/w-1170h-1170-73f134-img2441.jpeg",
+      sourceUrl:kentonNYEUrl,origin:"official-event-page",
+      credit:"New Years Brawl organizer flyer via Travel Portland",usageApproved:null
+    }};
+  }
   function prepare(records) {
     const hasDestination = records.some(e => e.id === frost);
     const sagalNew = sagalDestination(records);
@@ -1488,7 +1531,7 @@
       const sources = (e.sources || []).map(s => s.url === e.url ? {...s, checkedAt: notes[e.id].sourceCheckedAt} : s);
       if (e.id === frost) sources.push({name: "Wonder Ballroom move notice", url: wonderNotice, kind: "organizer", checkedAt: "2026-12-06"});
       return {...e, ...notes[e.id], sources};
-    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(reviewedShowdownSquareDance).map(listingTags.apply).map(currentLineup).map(statusNote);
+    }).map(reviewedBlackWater).map(reviewedNasalrod).map(reviewedYob).map(reviewedHighWaterArtwork).map(reviewedPaintFight).map(reviewedFeaturedOccurrence).map(reviewedCoffinNYE).map(reviewedAlbertaStreet).map(reviewedShowdownSquareDance).map(reviewedKentonNYE).map(listingTags.apply).map(currentLineup).map(statusNote);
     const index = recordingIndex(prepared);
     return prepared.map(e => {
       const {lineup} = listeningEvidence(e,index);
