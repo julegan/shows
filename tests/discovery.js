@@ -73,9 +73,17 @@ assert(separateDantes.accepted[0].tags.includes("Separate same-day source listin
 const renamed={...officialLate,id:"dantes-renamed",title:"Iron Forest, special guests",
  url:officialEarly.url};
 const originalIdentity=reconcile([officialEarly],[{event:renamed}]);
-assert.equal(originalIdentity.skipped.length,1,"Reworded original event URL is already represented");
-assert.match(originalIdentity.skipped[0].skip,/same original event permalink/);
-assert.equal(originalIdentity.held.length,0);
+// A reused Dante's original permalink still deduplicates, but a changed
+// dated clock or bill must reach review, not be silently skipped.
+assert.equal(originalIdentity.accepted.length,0,"Changed original event must never duplicate calendar occurrence");
+assert.equal(originalIdentity.skipped.length,0);
+assert.equal(originalIdentity.held.length,1);
+assert.match(originalIdentity.held[0].hold,/review changed billing or showtime/);
+assert.equal(originalIdentity.held[0].approvedMatchId,officialEarly.id);
+const sameDantes=reconcile([officialEarly],[{event:{...officialEarly,id:"same-event-new-candidate"}}]);
+assert.equal(sameDantes.accepted.length,0);
+assert.equal(sameDantes.held.length,0);
+assert.equal(sameDantes.skipped.length,1);
 const similarHeadliner={...officialLate,id:"dantes-similar-headliner",title:"Iron Forest w Special Guest"};
 assert.equal(reconcile([officialEarly],[{event:similarHeadliner}]).held.length,1,
  "Different original URL but substantially same bill without a separate session stays in review");
