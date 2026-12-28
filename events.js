@@ -464,7 +464,7 @@ window.SHOWS_DATASET = {
   ],
   "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1076
+  "musicOccurrences": 1079
 };
 window.SHOWS_EVENTS = [
   {
@@ -70760,7 +70760,7 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original roster, detail and ticket identity confirm the date; printed performance clock is missing or contradictory. Start time unconfirmed. Check original organizer listing for confirmed doors and performance time.",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original roster, detail and ticket identity confirm the date; printed performance clock is missing or contradictory. Start time unconfirmed. Check original organizer listing for confirmed doors and performance time. Original reviewed fundraiser announcement names initial lineup xBulletNymphx and PLMS; additional acts TBA.",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283",
     "icon": "♫",
@@ -73251,17 +73251,22 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-aladdin-theater-2026-12-31-dc59c8cb47c5",
     "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Original venue billing · editorial review",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Live music",
+      "Country",
+      "Rock"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Country",
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Official Aladdin and True West calendars confirm the three-act concert; country western headliner and Toody's garage-rock history establish country and rock.",
+    "startTimeKind": "show",
     "startsAt": "2026-12-31T20:00:00-08:00",
     "endsAt": null,
     "venue": "Aladdin Theater",
@@ -73270,10 +73275,10 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official Aladdin card independently matches its UTC doors date, printed Pacific doors/show clocks, full weekday/date (or source-backed relative label), and exact ticket event ID. Original Aladdin venue listing. Event type and genres require review. Supporting artists: Toody Cole and Her Band",
+    "description": "Original Aladdin and True West calendars confirm Jenny Don't and the Spurs with Toody Cole and Her Band and Johnny Franco and his real Brother Dom. Doors 7 pm; show 8 pm.",
     "source": "Aladdin Theater",
     "url": "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-10-29",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -73297,7 +73302,10 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "aladdin-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.aladdin-theater.com/",
+    "doorsAt": "2026-12-31T19:00:00-08:00",
+    "sourceBilling": "Toody Cole and Her Band, Johnny Franco and his real Brother Dom"
   },
   {
     "id": "auto-holocene-2026-12-31-e11c2a0e523b",
@@ -75417,16 +75425,16 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-high-water-2027-01-01-2ef2a0b0de42",
     "title": "Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Original venue billing · editorial review",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "eventFormat": "live",
+    "classificationEvidence": "Official High Water Mark calendar explicitly identifies the four music acts; headliner's Portland label confirms recorded music. Genres not independently established for the full bill.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-01T20:30:00-08:00",
     "endsAt": null,
@@ -75436,10 +75444,10 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "description": "Original High Water Mark calendar names NOAHTHEGHOST, Jory Hill, Rat Caviar and Snails on Shrooms. Listed time from TreeTix; doors versus performance time still needs confirmation.",
     "source": "High Water Mark",
     "url": "https://www.treetix.com/event/204981/highwatermark",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-25",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -75459,7 +75467,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.highwatermarklounge.com/"
   },
   {
     "id": "auto-holocene-2027-01-01-b9d458d054ee",
@@ -78641,16 +78650,21 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-high-water-2027-01-04-153f0732e652",
     "title": "Lenny's 50TH Birthday!",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Original venue billing · editorial review",
+    "category": "Music",
     "tags": [
-      "Category needs review",
+      "Source-listed Music",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Metal",
+      "Goth & darkwave"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
+    "musicStyles": [
+      "Metal",
+      "Goth & darkwave"
+    ],
+    "eventFormat": "live",
+    "classificationEvidence": "Original High Water Mark calendar identifies Hands of Thieves and CRYR; original past TreeTix bill and artist releases verify metal/death rock. No genre inferred for Hunting Wives.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-04T20:30:00-08:00",
     "endsAt": null,
@@ -78660,10 +78674,10 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "description": "Original High Water Mark calendar lists Hands of Theives (source spelling), Cryr and Hunting Wives. Listed time from TreeTix; doors versus performance time still needs confirmation.",
     "source": "High Water Mark",
     "url": "https://www.treetix.com/event/204972/highwatermark",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-12",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -78683,7 +78697,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.highwatermarklounge.com/",
+    "sourceBilling": "Hands of Theives, Cryr, Hunting Wives"
   },
   {
     "id": "auto-twilight-2027-01-05-b5b313f22610",

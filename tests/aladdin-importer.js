@@ -9,6 +9,10 @@ function card({title='King Buffalo',venue='Aladdin Theater',ticket=url,id='84319
 }
 const page=(cards,count=cards.length)=>'<div id="feed-primary" data-events-count="'+count+'">'+cards.join('')+'</div>';
 const row=a.parseAladdin(page([card()]),src)[0];assert.equal(row.startDate,'2026-11-03T04:00:00.000Z','Source metadata +00:00 must not shift the printed Pacific showtime');assert(row.artwork);assert.equal(row.artwork.usageApproved,null);
+const nested=a.parseCard(card().replace('L.A. Witch</div>','<div>L.A. Witch</div>, <div>Other Artist</div></div>'),src);
+assert.equal(nested.sourceBilling,'L.A. Witch , Other Artist');
+assert.equal(nested.verifiedOriginalShowTime,true);
+assert.equal(nested.doorsDate,'2026-11-03T03:00:00Z');
 assert(a.parseCard(card({date:'Tonight'}),src).startDate,'Relative date uses independent source UTC date, not machine today');
 assert(a.parseCard(card({date:'Today',stamp:''}),src).hold);
 assert(a.parseCard(card({date:'Tue, November 2nd, 2026'}),src).hold);
@@ -26,7 +30,11 @@ assert.throws(()=>a.parseAladdin(page([card()],2),src),/pagination incomplete/);
 assert.throws(()=>a.parseAladdin('No calendar',src),/feed missing/);
 assert.equal(a.parseAladdin(page([card(),card()]),src).length,1);
 const daylight=a.parseCard(card({date:'Fri, March 26th, 2027',stamp:'2027-03-27T02:00:00Z',meta:'2027-03-26T20:00:00+00:00'}),src);assert.equal(daylight.startDate,'2027-03-27T03:00:00.000Z');
-const event=extract(row,src,new Date('2026-10-29T12:00:00-07:00')).event;assert(event);assert.equal(event.category,'Unclassified','No music or genre inference from band familiarity');assert.deepEqual(event.musicStyles,[]);assert.equal(event.endsAt,null);assert.equal(reconcile([event],[{event}]).accepted.length,0);const manual={...event,id:'manual-king-buffalo',title:'King Buffalo with L.A. Witch'};assert.equal(reconcile([manual],[{event}]).skipped.length,1,'Same original ticket, venue and time dedupes expanded manual billing');assert.equal(reconcile([{...manual,startsAt:'2026-11-02T21:00:00-08:00'}],[{event}]).held.length,1,'Changed time still held');
-const second={...event,id:'independent-late-performance',url:event.url.replace('/84319558/','/84319559/'),startsAt:'2026-11-02T22:00:00-08:00'};
+const event=extract(row,src,new Date('2026-10-29T12:00:00-07:00')).event;assert(event);assert.equal(event.sourceBilling,'L.A. Witch');assert.equal(event.startTimeKind,'show');assert.equal(event.doorsAt,'2026-11-02T19:00:00-08:00');assert.equal(event.category,'Unclassified','No music or genre inference from band familiarity');assert.deepEqual(event.musicStyles,[]);assert.equal(event.endsAt,null);assert.equal(reconcile([event],[{event}]).accepted.length,0);const manual={...event,id:'manual-king-buffalo',title:'King Buffalo with L.A. Witch'};assert.equal(reconcile([manual],[{event}]).skipped.length,1,'Same original ticket, venue and time dedupes expanded manual billing');assert.equal(reconcile([{...manual,startsAt:'2026-11-02T21:00:00-08:00'}],[{event}]).held.length,1,'Changed time still held');
+const lateUrl=event.url.replace('/84319558/','/84319559/');
+const second=extract(a.parseCard(card({ticket:lateUrl,id:'84319559',doors:'9PM',show:'10PM',stamp:'2026-11-03T05:00:00Z',meta:'2026-11-02T22:00:00+00:00'}),src),src,new Date('2026-10-29T12:00:00-07:00')).event;
 assert.equal(reconcile([],[{event},{event:second}]).accepted.length,2,'Distinct official ticket IDs and times preserve early and late shows');
+const sameTicketNewSlug=event.url.replace('king-buffalo','changed-billing');
+const sameTicket=extract(a.parseCard(card({ticket:sameTicketNewSlug,doors:'9PM',show:'10PM',stamp:'2026-11-03T05:00:00Z',meta:'2026-11-02T22:00:00+00:00'}),src),src,new Date('2026-10-29T12:00:00-07:00')).event;
+assert.equal(reconcile([],[{event},{event:sameTicket}]).accepted.length,1,'Same numeric Etix ID cannot be treated as a second performance merely because slug and clock changed');
 (async()=>{const output=await run({now:new Date('2026-10-29T12:00:00-07:00'),write:false,load:async s=>s.id==='aladdin-theater'?[{skip:'Offsite event on Aladdin calendar',title:'Other Room'}]:[]});assert(output.skipped.some(x=>x.sourceId==='aladdin-theater'&&x.skip.includes('Offsite')));assert(!output.held.some(x=>x.title==='Other Room'));console.log('PASS — Aladdin exact ticket room/id, Pacific/DST metadata trap, whole-feed completeness, statuses, deduplication and offsite reporting');})().catch(e=>{console.error(e);process.exitCode=1});

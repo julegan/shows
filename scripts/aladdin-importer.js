@@ -8,6 +8,20 @@ const months=['january','february','march','april','may','june','july','august',
 function plain(raw){return String(raw||'').replace(/<[^>]*>/g,' ').replace(/&#(?:x([0-9a-f]+)|(\d+));/gi,(_,h,d)=>{const n=parseInt(h||d,h?16:10);return n>0&&n<=0x10ffff?String.fromCodePoint(n):' ';}).replace(/&(?:amp|quot|apos|nbsp|lt|gt);/gi,x=>({'&amp;':'&','&quot;':'"','&apos;':"'",'&nbsp;':' ','&lt;':'<','&gt;':'>'}[x.toLowerCase()])).replace(/\s+/g,' ').trim();}
 function ticketUrl(raw){try{const u=new URL(raw);return u.protocol==='https:'&&u.hostname==='www.etix.com'&&!u.port&&!u.username&&!u.password&&!u.search&&!u.hash&&/^\/ticket\/p\/\d{5,12}\/[a-z0-9-]+-portland-aladdin-theater$/.test(u.pathname)?u.href:null;}catch{return null;}}
 function pacificParts(iso){return Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date(iso)).map(x=>[x.type,x.value]));}
+// Stop at the matching closing div, not the first nested artist element.
+// The entire card has already been bounded by the feed parser.
+function supportingText(block){
+ const start=/<div\b[^>]*class="event-summary event-supporting"[^>]*>/i.exec(block);
+ if(!start)return "";
+ const begin=start.index+start[0].length;
+ const rest=block.slice(begin);
+ let depth=1;
+ for(const tag of rest.matchAll(/<\/?div\b[^>]*>/gi)){
+  if(tag[0].startsWith("</"))depth--;else depth++;
+  if(depth===0)return plain(rest.slice(0,tag.index));
+ }
+ return "";
+}
 function parseCard(block,source){
  const title=plain(block.match(/<h3\b[^>]*itemprop="name"[^>]*>([\s\S]*?)<\/h3>/i)?.[1]);
  const venue=plain(block.match(/<div\b[^>]*class="event-venue"[^>]*>([\s\S]*?)<\/div>/i)?.[1]);
@@ -35,11 +49,12 @@ function parseCard(block,source){
  if(!startDate||Date.parse(startDate)<Date.parse(utc))return fail('Invalid Pacific showtime or show before doors');
  const meta=block.match(/<meta\b[^>]*itemprop="startDate"[^>]*content="([^"]+)"/)?.[1];
  if(!meta||meta.slice(0,10)!==date||meta.slice(11,16)!==time24(show[1]))return fail('Source local-clock metadata disagrees with dated performance time');
- const supporting=plain(block.match(/<div\b[^>]*class="event-summary event-supporting"[^>]*>([\s\S]*?)<\/div>/)?.[1]);
+ const supporting=supportingText(block);
  const image=block.match(/<img\b[^>]*src="([^"]+)"/)?.[1];
  const art=image&&artworkCandidate(image,url);
  return {title,fullUrl:url,venue:VENUE,startDate,address:source.address,neighborhood:source.neighborhood,
- sourceVerifiedMusic:false,timeEvidence:'Official Aladdin card independently matches its UTC doors date, printed Pacific doors/show clocks, full weekday/date (or source-backed relative label), and exact ticket event ID.',
+ sourceVerifiedMusic:false,verifiedOriginalShowTime:true,doorsDate:utc,
+ ...(supporting&&supporting.length<=500?{sourceBilling:supporting}:{}),timeEvidence:'Official Aladdin card independently matches its UTC doors date, printed Pacific doors/show clocks, full weekday/date (or source-backed relative label), and exact ticket event ID.',
  description:'Original Aladdin venue listing. Event type and genres require review.'+(supporting?' Supporting artists: '+supporting.slice(0,240):''),
  ...(art?{artwork:{url:art,sourceUrl:url,origin:'official-venue-calendar',credit:'Aladdin Theater event image via venue-linked Etix',usageApproved:null}}:{})};
 }

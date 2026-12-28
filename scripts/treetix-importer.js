@@ -63,6 +63,10 @@ function parse(payload,source){
     // A multi-producer feed must not silently ingest Peacock or unrelated promoters.
     if(!identity||identity.calendar!==calendar)continue;
     const title=tidy(entry.event_title)||tidy(entry.talent);
+    // The provider's talent field can differ from an event heading (birthday,
+    // fundraiser, release party). Retain the original bounded text as a lead,
+    // never as an inferred artist identity, genre or evidence of live music.
+    const talent=typeof entry.talent==="string"&&entry.talent.length<=500?tidy(entry.talent):"";
     const venue=tidy(entry.venue_name);
     const base={title:title||"Untitled TreeTix event",url:identity.url,venue};
     if(!Number.isSafeInteger(entry.event_id)||entry.event_id<=0||identity.id!==entry.event_id){
@@ -98,6 +102,7 @@ function parse(payload,source){
       ...(verified.venueLocationEvidence?{venueLocationEvidence:verified.venueLocationEvidence}:{}),
       timeEvidence:"TreeTix published an event start clock; doors versus performance time still requires confirmation.",
       ...(sourceArtworkUrl?{sourceArtworkUrl}:{}),
+      ...(talent&&talent!==title&&entry.talent.length<=200?{sourceBilling:talent}:{}),
       originalEventId:identity.id,originalCalendar:calendar,
       sourceMinimumAge:Number.isInteger(entry.minimum_age)?entry.minimum_age:null,
       sourceSoldOut:entry.sold_out===true

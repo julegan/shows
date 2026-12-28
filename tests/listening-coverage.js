@@ -759,7 +759,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","renato-caranto-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dj-og-one-pdx","girlgoyle-pdx","nonbinary-girlfriend-pdx","yak-attack-pdx","beast-parade-pdx","blue-pine-pdx","my-life-in-black-and-white-pdx","talks-to-plants-pdx","dry-county-crooks-pdx","the-eye-see-yous-pdx","trans-panic-pdx","uncanny-valley-girls-pdx","werewolf-diet-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","let-them-eat-horses-oakland","matt-katz-pdx","eric-ziegenhagen-pdx","kat-edmonson","plms-pdx","renato-caranto-pdx","xbulletnymphx-pdx","brooklyn-del-revelators-pdx","dirt-twins-pdx","dj-og-one-pdx","girlgoyle-pdx","johnny-franco-brother-dom-pdx","nonbinary-girlfriend-pdx","toody-cole-her-band-pdx","yak-attack-pdx","noahtheghost-pdx","beast-parade-pdx","blue-pine-pdx","my-life-in-black-and-white-pdx","talks-to-plants-pdx","dry-county-crooks-pdx","the-eye-see-yous-pdx","uncanny-valley-girls-pdx","werewolf-diet-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
@@ -983,7 +983,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(day1.sourcePerformers.length,6); assert.equal(day2.sourcePerformers.length,6);
  assert(!day1.sourcePerformers.some(a=>day2.sourcePerformers.some(b=>a.name===b.name)));
  const updated=coverage(snapshot,"2026-12-27");
- assert.equal(updated.windows.P2.withBandcamp,19);assert.equal(updated.windows.P2.withPlayer,9);
+ assert.equal(updated.windows.P2.withBandcamp,20);assert.equal(updated.windows.P2.withPlayer,10);
 }
 
 // Published player references are accepted only on exact reviewed bills or
@@ -1010,7 +1010,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,29);assert.equal(a.windows.P2.withPlayer,9);
+ assert.equal(a.windows.P1.withPlayer,30);assert.equal(a.windows.P2.withPlayer,10);
  const dark=a.events.find(e=>e.id==="auto-black-water-2027-01-09-395a687be0ab");
  assert.deepEqual(dark.playable.map(x=>x.artistId),["unsheathed-glory-boston","malfet-seattle"]);
  assert.equal(dark.linkOnly.length,3);assert(!dark.rosterUnverified);
@@ -1050,7 +1050,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const a=coverage(snapshot,"2026-12-27");
  assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,5);
  assert.equal(a.windows.P0.playableArtistOccurrences,8);
- assert.equal(a.windows.P2.withPlayer,9);
+ assert.equal(a.windows.P2.withPlayer,10);
  const seven=a.events.find(e=>e.id==="high-limit-room-57jml15w9v-2027-01-07");
  assert.deepEqual(seven.playable.map(x=>x.artistId),["floral-patterns-pdx"]);
  assert.deepEqual(seven.linkOnly.map(x=>x.artistId),["sailor-set-sail-ca","stresser-eugene","dopamean-pdx"]);
@@ -1101,7 +1101,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...raw,title:"Different bill",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,29);assert.equal(a.windows.P1.withBandcamp,40);assert.equal(a.windows.P1.unverifiedRosters,56);
+ assert.equal(a.windows.P1.withPlayer,30);assert.equal(a.windows.P1.withBandcamp,42);assert.equal(a.windows.P1.unverifiedRosters,55);
  const white=a.events.find(e=>e.id===specs[2][0]);assert.equal(white.acts.length,3);assert.equal(white.linkOnly.length,2);assert(!white.rosterUnverified);
  const atl=snapshot.find(e=>e.id==="auto-atlantis-lounge-2027-01-02-58997c2b61bd");
  assert.equal(atl.eventFormat,"live");assert.deepEqual(atl.musicStyles,["Rock","Punk"]);assert.equal(atl.doorsAt,"2027-01-02T19:30:00-08:00");
@@ -1121,4 +1121,43 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert(!dated.hold);assert(dated.sourceVerifiedMusic);assert(dated.tags.includes("punk"));assert(!dated.tags.includes("Jazz"));assert(dated.description.length<600);
  const noBoundary=detail(start+"<footer>Punk jazz</footer>",url);
  assert(!noBoundary.hold);assert(!noBoundary.tags.length);
+}
+
+// Original source billing and independently traced player IDs, Dec 27.
+{
+ const fs=require("node:fs"),path=require("node:path");
+ const {parseFile}=require("../scripts/discover-events");
+ const snapshot=parseFile(fs.readFileSync(path.join(__dirname,"../events.js"),"utf8")).events;
+ const prepared=program.prepare(snapshot);
+ const get=id=>prepared.find(e=>e.id===id);
+ const audit=coverage(snapshot,"2026-12-27");
+ const specs=[
+  ["auto-atlantis-lounge-2027-01-02-58997c2b61bd","trans-panic-pdx","album","766546568","https://transpanicpunk.bandcamp.com/album/songs-for-tranarchists"],
+  ["auto-high-water-2027-01-04-153f0732e652","hands-of-thieves-pdx","track","415345917","https://handsofthieves.bandcamp.com/track/wrath-weaver"]
+ ];
+ for(const [id,artistId,type,numeric,url] of specs){
+  const raw=snapshot.find(e=>e.id===id),act=get(id).musicLineup.find(a=>a.artistId===artistId);
+  assert.deepEqual(program.playerType(act),[type,numeric]);assert.equal(act.url,url);
+  assert(act.publishedEmbedUrl.includes("/"+type+"="+numeric+"/"));
+  assert(!program.prepare([{...raw,id:"copy-unknown",url:"https://example.org/unrelated",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
+  const future=make("future-"+artistId,{title:act.name,sourcePerformers:[{name:act.name,urls:[url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),[type,numeric]);
+  assert(!program.prepare([{...future,sourcePerformers:[{name:act.name,urls:["https://unrelated.bandcamp.com/"]}]}])[0].musicLineup?.some(a=>program.playerType(a)));
+ }
+ const jenny=get("auto-aladdin-theater-2026-12-31-dc59c8cb47c5");
+ assert.equal(jenny.category,"Music");assert.equal(jenny.eventFormat,"live");assert.equal(jenny.startTimeKind,"show");
+ assert.equal(jenny.doorsAt,"2026-12-31T19:00:00-08:00");assert.equal(jenny.musicLineup.length,3);
+ assert(!audit.events.find(e=>e.id===jenny.id).rosterUnverified);
+ const wrongToody=make("toody-unverified",{title:"Toody Cole and Her Band",sourcePerformers:[{name:"Toody Cole and Her Band",urls:["https://jennydontandthespurs.bandcamp.com/"]}]});
+ assert(!program.prepare([wrongToody])[0].musicLineup?.length,"Shared catalog root cannot identify a different artist");
+ const off=audit.events.find(e=>e.id==="auto-the-off-beat-2026-12-29-14a5e906769f");
+ assert.deepEqual(off.acts.map(a=>a.name),["xBulletNymphx","PLMS"]);assert(off.rosterUnverified);assert.equal(off.linkOnly.length,2);
+ const noah=get("auto-high-water-2027-01-01-2ef2a0b0de42");
+ assert.equal(noah.category,"Music");assert.equal(noah.eventFormat,"live");assert.equal(noah.startTimeKind,"listed");
+ assert.equal(noah.musicLineup[0].artistId,"noahtheghost-pdx");
+ const lenny=get("auto-high-water-2027-01-04-153f0732e652");
+ assert.equal(lenny.category,"Music");assert(lenny.musicStyles.includes("Metal"));assert(lenny.musicStyles.includes("Goth & darkwave"));
+ const lead=coverage([make("source-roster",{title:"Birthday benefit",sourceBilling:"First Act, Second Act",discovery:{sourceId:"high-water"}})],"2026-12-20");
+ assert.deepEqual(lead.events[0].acts.map(a=>a.name),["First Act","Second Act"]);
+ assert.equal(lead.events[0].linkOnly.length,0);assert(lead.events[0].rosterUnverified);
 }

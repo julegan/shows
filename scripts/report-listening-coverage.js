@@ -50,6 +50,13 @@ function coverage(records, from) {
         const bill=extractLineupCandidates(e.title+" with "+e.sourceBilling);
         for(const name of bill.candidates)add({name},"research-needed");
       }
+      // Original provider billing is useful for finding support artists even
+      // when a program title (birthday, promoter series) is not a performer.
+      // This only creates research leads; exact identity remains mandatory.
+      if(["aladdin-theater","high-water","soundcontrol-pdx"].includes(e.discovery?.sourceId)&&typeof e.sourceBilling==="string"&&e.sourceBilling){
+        const bill=extractLineupCandidates("A benefit with "+e.sourceBilling);
+        for(const name of bill.candidates)add({name},"research-needed");
+      }
       for(const name of unresolved) add({name},"research-needed");
       if(e.title.includes(" + ")) for(const name of e.title.split(" + ")) add({name:name.trim()},"research-needed");
       else if(e.title.includes(",")) {
