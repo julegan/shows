@@ -718,7 +718,15 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert.deepEqual(carny.musicLineup.filter(program.playerType).map(a=>a.name),["Carny Cumm"]);
   assert.deepEqual(carny.musicLineup.filter(a=>!program.playerType(a)).map(a=>a.name),["Zap Pack","Assistant Manager"]);
   assert(!program.prepare([{...carny,id:"unreviewed-copy",musicLineup:undefined}])[0].musicLineup?.length,"Do not assign a reviewed bill to a name-only occurrence");
-  assert.equal(prepared.filter(e=>e.musicLineup?.length).length,6);
+  assert.deepEqual(prepared.filter(e=>e.musicLineup?.length).map(e=>e.id).sort(),[
+     "high-limit-room-carny-cumm-zap-pack-assistant-manager-fo-po-2026-12-26",
+     "laurelthirst-public-house-freak-mountain-ramblers-2026-12-27",
+     "al-s-den-chance-hayden-s-desert-room-all-stars-jackie-gage-2026-12-27",
+     "laurelthirst-public-house-portland-country-underground-2026-12-28",
+     "laurelthirst-public-house-jeremy-james-meyer-adria-sharkey-matt-mitchell-friends-2026-12-28",
+     "the-get-down-the-motet-funk-is-dead-skerik-solo-a-v-2026-12-30",
+     "the-get-down-the-motet-new-year-s-eve-2026-12-31"
+   ].sort(),"Only the seven independently reviewed occurrences may have a lineup");
   const motet=prepared.filter(e=>e.title.startsWith("The Motet:"));
   assert.equal(motet.length,2);
   for(const e of motet){
@@ -749,7 +757,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...event,id:"copy-unknown"}])[0].musicLineup?.length);
  }
  const audit=coverage(snapshot,"2026-12-27");
- assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","left-on-read-pdx","let-them-eat-horses-oakland","renato-caranto-pdx","dirt-twins-pdx","beast-parade-pdx"]);
+ assert.deepEqual(audit.embedPunchList.filter(x=>x.nearestDate<="2027-01-02").map(x=>x.artistId),["each-both-pdx","ben-nugent-pdx","david-lipkind-pdx","left-on-read-pdx","let-them-eat-horses-oakland","lewi-longmire-pdx","matt-katz-pdx","renato-caranto-pdx","dirt-twins-pdx","beast-parade-pdx"]);
  assert(audit.events.some(e=>e.rosterUnverified),"Do not imply verified players complete unresolved rosters");
 }
 
