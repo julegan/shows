@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-27",
+  "sourceCheckedAt": "2026-12-28",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2738,
-  "addedOccurrences": 1,
-  "batchId": "2026-12-27-nye-original-reconciliation",
-  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
+  "totalOccurrences": 2740,
+  "addedOccurrences": 2,
+  "batchId": "auto-discovery-2026-12-28-184",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -460,11 +460,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-27-high-limit-followup-roster",
       "addedOccurrences": 8
+    },
+    {
+      "batchId": "2026-12-27-nye-original-reconciliation",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 1,
+  "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 1079
+  "musicOccurrences": 1080
 };
 window.SHOWS_EVENTS = [
   {
@@ -71009,63 +71013,6 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
-    "id": "auto-als-den-2026-12-29-a2f8c7e1b296",
-    "title": "Off the Cuff",
-    "subtitle": "Improvised stand-up comedy",
-    "category": "Performance",
-    "tags": [
-      "Comedy"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Exact dated McMenamins detail identifies improvised stand-up comedy, not music.",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-29T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "Free",
-    "free": true,
-    "age": "21+",
-    "description": "Improvised stand-up comedy with audience-supplied prompts.",
-    "source": "Al’s Den",
-    "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den",
-        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "McMenamins dated event detail",
-        "url": "https://www.mcmenamins.com/events/277593",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
-      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
-      "origin": "official-venue-calendar",
-      "credit": "McMenamins original room event image",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-27",
-    "discovery": {
-      "sourceId": "als-den",
-      "method": "primary-source-collection"
-    },
-    "classificationSourceUrl": "https://www.mcmenamins.com/events/277593"
-  },
-  {
     "id": "high-limit-room-1o91nry6je-2026-12-29",
     "title": "Mile45 Mixed Bill Toy Drive",
     "subtitle": "Original event listing · editorial review",
@@ -71124,6 +71071,63 @@ window.SHOWS_EVENTS = [
         "https://aftontickets.com/event/buyticket/1o91nry6je"
       ]
     }
+  },
+  {
+    "id": "auto-als-den-2026-12-29-a2f8c7e1b296",
+    "title": "Off the Cuff",
+    "subtitle": "Improvised stand-up comedy",
+    "category": "Performance",
+    "tags": [
+      "Comedy"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Exact dated McMenamins detail identifies improvised stand-up comedy, not music.",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-29T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Improvised stand-up comedy with audience-supplied prompts.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Reviewed exact dated original organizer listing and corroborating primary evidence.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "McMenamins dated event detail",
+        "url": "https://www.mcmenamins.com/events/277593",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=277593&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/277593"
   },
   {
     "id": "auto-showdown-2026-12-29-2fe4073010a9",
@@ -75468,7 +75472,14 @@ window.SHOWS_EVENTS = [
       "sourceId": "high-water",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.highwatermarklounge.com/"
+    "classificationSourceUrl": "https://www.highwatermarklounge.com/",
+    "artwork": {
+      "url": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-01-204981-noah.jpg",
+      "sourceUrl": "https://www.treetix.com/event/204981/highwatermark",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-holocene-2027-01-01-b9d458d054ee",
@@ -78648,6 +78659,78 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2027-01-04-ac3494d53d4d",
+    "title": "Tony Horses + Brand New Companion + Big Top",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-04T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-04T19:30:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. Tony Horses + Brand New Companion + Big Top — Monday, January 4, 2027 at Swan Dive, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/tony-horses-brand-new-companion-big-top-january-04-2027-822911",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/tony-horses-brand-new-companion-big-top-january-04-2027-822911",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/tony-horses-brand-new-companion-big-top",
+        "kind": "promoter",
+        "checkedAt": "2026-12-28",
+        "originalCategories": [
+          "Music"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/822/911/compressed/Screenshot_2026-12-27_at_11.51.01%E2%80%AFPM.jpg?1798444393",
+      "sourceUrl": "https://app.opendate.io/e/tony-horses-brand-new-companion-big-top-january-04-2027-822911",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-28",
+    "discovery": {
+      "sourceId": "lonely-god",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
     "id": "auto-high-water-2027-01-04-153f0732e652",
     "title": "Lenny's 50TH Birthday!",
     "subtitle": "Original venue billing · editorial review",
@@ -78699,7 +78782,14 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://www.highwatermarklounge.com/",
-    "sourceBilling": "Hands of Theives, Cryr, Hunting Wives"
+    "sourceBilling": "Hands of Theives, Cryr, Hunting Wives",
+    "artwork": {
+      "url": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-04-204972-1000019826.jpg",
+      "sourceUrl": "https://www.treetix.com/event/204972/highwatermark",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-twilight-2027-01-05-b5b313f22610",
@@ -81488,7 +81578,7 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "live",
     "classificationEvidence": "Original dated Showdown artist profiles describe Rose Gerber’s country, folk, rock and alt-country and Lowtimers Americana.",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-08T20:00:00-08:00",
     "endsAt": null,
     "venue": "The Showdown",
@@ -81501,15 +81591,15 @@ window.SHOWS_EVENTS = [
     "source": "The Showdown",
     "url": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Proposed fresh original-source recheck: unique event ID, venue, date, bill and unchanged verified SHOW clock",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Showdown",
         "url": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
         "kind": "organizer",
-        "checkedAt": "2026-11-24",
+        "checkedAt": "2026-12-28",
         "originalCategories": []
       }
     ],
@@ -81525,7 +81615,13 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/"
+    "classificationSourceUrl": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
+    "featureSourceRecheck": {
+      "sourceId": "showdown",
+      "url": "https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/",
+      "previousCheckedAt": "2026-11-24",
+      "checkedAt": "2026-12-28"
+    }
   },
   {
     "id": "auto-high-water-2027-01-08-c34c0e4c1865",
@@ -94413,6 +94509,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-l3x30k30xd-2027-01-23",
+    "title": "Death Parade / Muñeca / guest",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Death Parade / Muñeca. The organizer's heading names Orc, while the event description says Ogre; third act identity needs confirmation.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29906_701x397.46391797392710.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/l3x30k30xd",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster",
+    "doorsAt": "2027-01-23T19:00:00-08:00"
+  },
+  {
     "id": "auto-mission-theater-2027-01-23-161a18209b05",
     "title": "Jakki and The Pink Smudge with Fatal Femmes",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94691,58 +94839,6 @@ window.SHOWS_EVENTS = [
     ],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
-  },
-  {
-    "id": "high-limit-room-l3x30k30xd-2027-01-23",
-    "title": "Death Parade / Muñeca / guest",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-23T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: Death Parade / Muñeca. The organizer's heading names Orc, while the event description says Ogre; third act identity needs confirmation.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/l3x30k30xd",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/29906_701x397.46391797392710.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/l3x30k30xd",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster",
-    "doorsAt": "2027-01-23T19:00:00-08:00"
   },
   {
     "id": "the-get-down-come-back-to-earth-mac-miller-live-band-tribute-2027-01-23",
@@ -96050,6 +96146,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-street-pub-2027-01-26-9921a8c3043b",
+    "title": "Bridgetown Trivia on the Heated Patio!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-26T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. FREE EVENT ON OUR HEATED PATIO HOSTED BY BRIDGETOWN TRIVIA",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-24",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
+        "kind": "organizer",
+        "checkedAt": "2026-12-24",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1677884390790-SZINMBG9BBM062BPTXE3/Bridgetown+Trivia.jpg",
+      "sourceUrl": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Street Pub official event calendar",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-24",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "high-limit-room-girl-of-glass-2027-01-26",
     "tags": [
       "Live music"
@@ -96136,57 +96283,6 @@ window.SHOWS_EVENTS = [
     },
     "doorsAt": "2027-01-26T18:00:00-08:00",
     "subtitle": "Original event listing · editorial review"
-  },
-  {
-    "id": "auto-alberta-street-pub-2027-01-26-9921a8c3043b",
-    "title": "Bridgetown Trivia on the Heated Patio!",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Other",
-    "tags": [
-      "Source-listed Other",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-26T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Alberta Street Pub",
-    "address": "1036 NE Alberta Street, Portland, OR 97211",
-    "neighborhood": "Alberta Arts District",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. FREE EVENT ON OUR HEATED PATIO HOSTED BY BRIDGETOWN TRIVIA",
-    "source": "Alberta Street Pub",
-    "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Alberta Street Pub",
-        "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
-        "kind": "organizer",
-        "checkedAt": "2026-12-24",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1677884390790-SZINMBG9BBM062BPTXE3/Bridgetown+Trivia.jpg",
-      "sourceUrl": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
-      "origin": "official-venue-calendar",
-      "credit": "Alberta Street Pub official event calendar",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-24",
-    "discovery": {
-      "sourceId": "alberta-street-pub",
-      "method": "primary-source-collection"
-    }
   },
   {
     "id": "auto-als-den-2027-01-26-f68c773a3d3d",
@@ -97196,6 +97292,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-alberta-street-pub-2027-01-28-e46493e42711",
+    "title": "DJ ASPEN",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-28T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER - FREE!",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-24",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
+        "kind": "organizer",
+        "checkedAt": "2026-12-24",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1798101060304-CXRRW6CLYKD89UVGZQMH/unsplash-image-DGKJzOmjyS4.jpg",
+      "sourceUrl": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Street Pub official event calendar",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-24",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "high-limit-room-empty-shell-casing-2027-01-28",
     "tags": [
       "Live music"
@@ -97275,57 +97422,6 @@ window.SHOWS_EVENTS = [
     },
     "doorsAt": "2027-01-28T18:30:00-08:00",
     "subtitle": "Original event listing · editorial review"
-  },
-  {
-    "id": "auto-alberta-street-pub-2027-01-28-e46493e42711",
-    "title": "DJ ASPEN",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-28T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Alberta Street Pub",
-    "address": "1036 NE Alberta Street, Portland, OR 97211",
-    "neighborhood": "Alberta Arts District",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER - FREE!",
-    "source": "Alberta Street Pub",
-    "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-24",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Alberta Street Pub",
-        "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
-        "kind": "organizer",
-        "checkedAt": "2026-12-24",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1798101060304-CXRRW6CLYKD89UVGZQMH/unsplash-image-DGKJzOmjyS4.jpg",
-      "sourceUrl": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
-      "origin": "official-venue-calendar",
-      "credit": "Alberta Street Pub official event calendar",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-24",
-    "discovery": {
-      "sourceId": "alberta-street-pub",
-      "method": "primary-source-collection"
-    }
   },
   {
     "id": "auto-jack-london-revue-2027-01-28-c4bc4677f1b7",
@@ -99141,6 +99237,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-black-water-2027-01-30-66ee6d9d8481",
+    "title": "BERZERK / THE RAGING NATHANS (OH) / TRIPLE LUTZ / THE DUMPIES",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-01-30T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Black Water",
+    "address": "5115 NE Sandy Blvd, Portland, OR 97213",
+    "neighborhood": "Rose City Park",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "source": "Black Water",
+    "url": "https://bar.blackwaterpdx.com/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Black Water",
+        "url": "https://bar.blackwaterpdx.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-28",
+    "discovery": {
+      "sourceId": "black-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-kenton-club-2027-01-30-0e597c1ed562",
     "title": "Bull Thistle-Prince Rupert’s Glass Kiss of a Vampire",
     "subtitle": "Source-discovered venue event · details need review",
@@ -99436,6 +99576,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-g3xlk7y7j6-2027-01-30",
+    "title": "asthelifeleavesyoureyes — record release",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-30T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: asthelifeleavesyoureyes / Saint. Saint (Los Angeles) supports the record release.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/30100_701x397.36481797571708.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster",
+    "doorsAt": "2027-01-30T18:30:00-08:00"
+  },
+  {
     "id": "wilfs-billie-eidson-friends-2027-01-30",
     "title": "Billie Eidson & Friends",
     "subtitle": "Original event evidence · editorial review",
@@ -99630,58 +99822,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "als-den",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "high-limit-room-g3xlk7y7j6-2027-01-30",
-    "title": "asthelifeleavesyoureyes — record release",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-30T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: asthelifeleavesyoureyes / Saint. Saint (Los Angeles) supports the record release.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/30100_701x397.36481797571708.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster",
-    "doorsAt": "2027-01-30T18:30:00-08:00"
   },
   {
     "id": "auto-hawthorne-theatre-2027-01-30-50b281e936af",
@@ -113021,6 +113161,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-02-24-ddead812a8e0",
+    "title": "BYO Story",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-24T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-27",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "high-limit-room-madball-2027-02-24",
     "tags": [
       "Live music"
@@ -113107,57 +113298,6 @@ window.SHOWS_EVENTS = [
     },
     "doorsAt": "2027-02-24T18:00:00-08:00",
     "subtitle": "Original event listing · editorial review"
-  },
-  {
-    "id": "auto-als-den-2027-02-24-ddead812a8e0",
-    "title": "BYO Story",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2027-02-24T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Al’s Den",
-    "address": "303 SW 12th Ave, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
-    "source": "Al’s Den",
-    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Al’s Den",
-        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
-      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279970&venueid=156",
-      "origin": "official-venue-calendar",
-      "credit": "McMenamins original room event image",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-27",
-    "discovery": {
-      "sourceId": "als-den",
-      "method": "primary-source-collection"
-    }
   },
   {
     "id": "auto-alberta-rose-theatre-2027-02-24-b8cb2f325655",
@@ -121989,6 +122129,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-p79pp3o59k-2027-03-13",
+    "title": "Chamber / Concealer / Dream Fatigue",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-03-13T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Chamber / Concealer / Dream Fatigue. Chamber (Nashville), Concealer (Florida), Dream Fatigue (Massachusetts); locals and time TBA.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29903_701x397.62451796660375.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/p79pp3o59k",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster"
+  },
+  {
     "id": "muse-behavior-runway-2027-03-13",
     "title": "Muse Behavior Runway",
     "subtitle": "Independent designer runway · start time TBA",
@@ -122126,57 +122317,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "realm-pdx",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "high-limit-room-p79pp3o59k-2027-03-13",
-    "title": "Chamber / Concealer / Dream Fatigue",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "date-only",
-    "startsAt": "2027-03-13T00:00:00-08:00",
-    "endsAt": null,
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: Chamber / Concealer / Dream Fatigue. Chamber (Nashville), Concealer (Florida), Dream Fatigue (Massachusetts); locals and time TBA.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/p79pp3o59k",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/29903_701x397.62451796660375.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/p79pp3o59k",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster"
   },
   {
     "id": "auto-roseland-2027-03-13-9a21b6f0c218",
@@ -128683,6 +128823,58 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "high-limit-room-3px8go5zj1-2027-03-30",
+    "title": "Truck Violence / Concrete Vehicles",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-30T20:00:00-07:00",
+    "endsAt": "2027-03-30T22:30:00-07:00",
+    "venue": "High Limit Room",
+    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": false,
+    "age": "All ages",
+    "description": "Lineup: Truck Violence / Concrete Vehicles. Local support TBA.",
+    "source": "High Limit Room · Afton Tickets official listing",
+    "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Afton Tickets · original event listing",
+        "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
+        "kind": "official-ticketing",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      },
+      {
+        "name": "High Limit Room · official venue calendar",
+        "url": "https://highlimitroompdx.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/29482_701x397.62391794382305.jpg",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/3px8go5zj1",
+      "origin": "official-event-page",
+      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-27-high-limit-followup-roster",
+    "doorsAt": "2027-03-30T19:00:00-07:00"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-03-30-fe62e0452d26",
     "title": "Wild Pink",
     "subtitle": "Truth Club",
@@ -128750,58 +128942,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "high-limit-room-3px8go5zj1-2027-03-30",
-    "title": "Truck Violence / Concrete Vehicles",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-03-30T20:00:00-07:00",
-    "endsAt": "2027-03-30T22:30:00-07:00",
-    "venue": "High Limit Room",
-    "address": "720 SE Hawthorne Blvd, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": false,
-    "age": "All ages",
-    "description": "Lineup: Truck Violence / Concrete Vehicles. Local support TBA.",
-    "source": "High Limit Room · Afton Tickets official listing",
-    "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Venue public calendar and matching original ticket detail confirm location, date, published clock and all-ages status.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Afton Tickets · original event listing",
-        "url": "https://aftontickets.com/event/buyticket/3px8go5zj1",
-        "kind": "official-ticketing",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      },
-      {
-        "name": "High Limit Room · official venue calendar",
-        "url": "https://highlimitroompdx.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://cdn2.aftontickets.com/event_images/29482_701x397.62391794382305.jpg",
-      "sourceUrl": "https://aftontickets.com/event/buyticket/3px8go5zj1",
-      "origin": "official-event-page",
-      "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
-      "usageApproved": null
-    },
-    "addedIn": "2026-12-27-high-limit-followup-roster",
-    "doorsAt": "2027-03-30T19:00:00-07:00"
   },
   {
     "id": "auto-high-water-2027-03-30-967bb1f30fe0",

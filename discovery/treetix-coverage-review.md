@@ -1,18 +1,19 @@
-# TreeTix provider-wide source reconciliation — 2026-12-27
+# TreeTix provider-wide source reconciliation — 2026-12-28
 
 **Evidence:** one observed public TreeTix feed response at https://api.treetix.com/events.json. Provider updated: 2026-12-27T23:21:48Z. No verified pagination or upstream total; coverage is limited to this response.
-**Scope:** publicly listed events with source dates from 2026-12-27 through 2028-01-31 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
+**Scope:** publicly listed events with source dates from 2026-12-28 through 2028-02-01 and provider-labeled Portland, OR locations; unverified/new producer venues require investigation before publication.
 **Safety:** this report does not import new producers, approve events, infer genres, or delete missing/rescheduled listings. Every source format is considered; unknown type is not an exclusion.
 
 ## Snapshot dispositions
 
-- Raw provider records: **83**; records not excluded for time/geography: **68**.
+- Raw provider records: **83**; records not excluded for time/geography: **67**.
 - Disposition is source-specific; a possible duplicate is **not** proof of an approved matching event.
 
 | Disposition | Records |
 | --- | ---: |
-| approved | 64 |
+| approved | 63 |
 | outside-geography | 15 |
+| outside-horizon | 1 |
 | possible-cross-source-match | 3 |
 | unconnected-producer | 1 |
 
@@ -20,7 +21,7 @@
 
 | Producer calendar | Source records in reporting scope | Approved by ID | Proposed by ID | Needs review |
 | --- | ---: | ---: | ---: | ---: |
-| highwatermark | 61 | 61 | 0 | 0 |
+| highwatermark | 60 | 60 | 0 | 0 |
 | soundcontrol | 6 | 3 | 0 | 3 |
 | wyrdwar | 1 | 0 | 0 | 1 |
 
@@ -30,9 +31,9 @@ Counts describe the observed feed, not an expected quota. Missing upstream pages
 
 | Horizon | Through | Provider records in scope | Approved by ID | Proposed by ID | Exception / investigation |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 30 days | 2027-01-26 | 19 | 17 | 0 | 2 |
-| 60 days | 2027-02-25 | 31 | 27 | 0 | 4 |
-| 90 days | 2027-03-27 | 37 | 33 | 0 | 4 |
+| 30 days | 2027-01-27 | 19 | 17 | 0 | 2 |
+| 60 days | 2027-02-26 | 31 | 27 | 0 | 4 |
+| 90 days | 2027-03-28 | 36 | 32 | 0 | 4 |
 
 ## Event-by-event exceptions
 
@@ -49,7 +50,7 @@ Each feed row appears once below. Matching SHOWS IDs are references for investig
 
 | Feed row | Producer | TreeTix ID | Source date | Event | Location | Disposition | SHOWS ID(s) | Reason |
 | ---: | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | highwatermark | 204956 | 2026-12-27 | [Paint Fight! - Wrastle in the Castle](https://www.treetix.com/event/204956/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-27-d706d74caf6a | Exact original TreeTix event identity in approved SHOWS data |
+| 1 | highwatermark | 204956 | 2026-12-27 | [Paint Fight! - Wrastle in the Castle](https://www.treetix.com/event/204956/highwatermark) | High Water Mark Lounge · Portland, OR | outside-horizon |  | Past listing |
 | 2 | highwatermark | 204728 | 2026-12-29 | [Karaoke Night - Free!](https://www.treetix.com/event/204728/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-29-7c563399179a | Exact original TreeTix event identity in approved SHOWS data |
 | 3 | highwatermark | 204968 | 2026-12-30 | [Free Show! Nate's birthday party!](https://www.treetix.com/event/204968/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-30-7d5660040c62 | Exact original TreeTix event identity in approved SHOWS data |
 | 4 | highwatermark | 204980 | 2026-12-31 | [New Year New Boo!](https://www.treetix.com/event/204980/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2026-12-31-7f8c68fff131 | Exact original TreeTix event identity in approved SHOWS data |
