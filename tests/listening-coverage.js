@@ -1256,3 +1256,55 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert(!audit.events.find(e=>e.id===ids[2]).rosterUnverified);
  assert(!audit.embedPunchList.some(a=>a.artistId==="cryr-pdx"));
 }
+
+// Dec 28 lookahead: exact occurrence bindings, published numeric players,
+// no-catalog research expiry, and no false inheritance from a name alone.
+{
+ const fs=require("node:fs");
+ const {parseFile}=require("../scripts/discover-events");
+ const records=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const wanted={
+  "review-azoth-thief-snakes-of-russia-2027-01-16":{Thief:"3233655984"},
+  "auto-black-water-2027-01-17-aaf414a64d88":{Giallo:"1986779723","Dry Socket":"2444329471","World I Hate":"1881944461","Chopping Block":"909762285"},
+  "auto-dantes-2027-01-22-deed056645eb":{Scontro:"1730941871"},
+  "pdx-subvert-6b1cc1a3bb17933880ecb462":{"The Crawlers":"2995865225"},
+  "high-limit-two-piece-fest-2027-02-06":{Impermanence:"221912921"}
+ };
+ const black=records.find(e=>e.id==="auto-hawthorne-theatre-2027-01-20-5a511860449a");
+ const selected=records.filter(e=>Object.hasOwn(wanted,e.id)||e.id===black.id);
+ assert.equal(selected.length,6);
+ const prepared=program.prepare(selected);
+ for(const [id,players] of Object.entries(wanted)){
+  const e=prepared.find(e=>e.id===id);
+  assert(e && reviewedListeningBill(e));
+  for(const [name,numeric] of Object.entries(players)){
+   const a=e.musicLineup.find(x=>x.name===name);
+   assert.deepEqual(program.playerType(a),["album",numeric],id+" "+name);
+   assert(a.publishedEmbedUrl.includes("/album="+numeric+"/"));
+   assert(a.evidenceUrl);
+  }
+ }
+ const az=prepared.find(e=>e.id.startsWith("review-azoth-thief"));
+ assert.equal(az.startTimeKind,"listed");
+ assert.equal(az.age,"Not published");
+ assert.equal(az.artwork.usageApproved,null);
+ assert.equal(reviewedListeningBill(az).acts.length,5);
+ assert(!program.prepare([{...az,id:"unreviewed-thief",musicLineup:undefined}])[0].musicLineup?.length);
+ const b=coverage([black],"2026-12-28");
+ assert.equal(b.events[0].acts.find(a=>a.name==="Black Flag").status,"catalog-not-found");
+ assert.equal(b.totals.catalogResearchHoldArtistOccurrences,1);
+ assert.equal(b.totals.playableArtistOccurrences,0);
+ assert(b.reviewQueue.length===1 && b.events[0].rosterUnverified,"Unknown support remains actionable");
+ assert(report(b).includes("recheck 2027-03-28"));
+ const repeat=make("black-flag-verified-repeat",{title:"Black Flag",startsAt:"2027-04-02T20:00:00-07:00",sourcePerformers:[{name:"Black Flag",urls:["https://www.blackflagband.com/"]}]});
+ const nameOnly=make("black-flag-unverified-repeat",{title:"Black Flag",startsAt:repeat.startsAt,sourcePerformers:[{name:"Black Flag",urls:[]}]});
+ const fresh=coverage([repeat,nameOnly],"2027-03-27");
+ assert.equal(fresh.events.find(e=>e.id===repeat.id).acts[0].status,"catalog-not-found");
+ assert.notEqual(fresh.events.find(e=>e.id===nameOnly.id).acts[0].status,"catalog-not-found");
+ const expired=coverage([repeat],"2027-03-28");
+ assert.equal(expired.events[0].acts[0].status,"catalog-recheck-needed");
+ assert.equal(expired.totals.unresolvedArtistOccurrences,1);
+ assert.equal(expired.reviewQueue.length,1);
+ assert.equal(expired.totals.catalogResearchHoldArtistOccurrences,0);
+ console.log("PASS — Dec 28 lookahead exact artist players, Azoth original source and date-limited negative research");
+}

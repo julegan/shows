@@ -306,3 +306,32 @@ Sixteen existing records receive evidence-backed style metadata and clearer subt
 - Verified Halloween tribute bills and a few lower-priority indie leads remain outside this batch. The new listings emphasize original bills.
 
 [EVENT-SOURCES.md](EVENT-SOURCES.md) preserves the earlier 69-occurrence expansion and its unresolved leads. This is a manually maintained snapshot, not a completeness claim or cancellation-monitoring service.
+
+### December 28, 2026 — lookahead reconciliation and negative catalog research
+
+A registry identity may carry `bandcampResearch` with `status: not-found`,
+`checkedAt`, `recheckAfter`, evidence URLs and a short note documenting the
+search. This means **no authoritative catalog located on that date**, not a
+claim that an artist lacks Bandcamp. Only an established artist identity
+(verified profile or exact original occurrence) inherits the research outcome.
+The listening coverage report parks repeated catalog research until the
+explicit recheck date; it still counts incomplete rosters and other artists'
+gaps, and never counts this as a player. A new verified link/player supersedes
+the hold. On or after the recheck date the item returns to the research queue
+without changing any scheduled workflow.
+
+Black Flag: [official artist website](https://www.blackflagband.com/) and
+[SST catalog](https://www.sstsuperstore.com/) reviewed; no authoritative
+Bandcamp release identified. Recheck March 28, 2027 (90-day review window).
+Do not link unofficial uploads, covers or same-name artists. The January 20
+Hawthorne Theatre event still needs support-roster confirmation.
+
+The December 28 reconciliation adds eight artist-level player references:
+Thief (artist's official site), The Crawlers, Dry Socket, World I Hate and
+Scontro (Maximum Rocknroll published embeds), Giallo and Chopping Block
+(No Echo published embeds), and Impermanence (No Echo artist interview).
+Each published iframe's numeric identifier was checked against the credited
+Bandcamp release, not inferred from a title or ID sequence. Published reference
+verification is not proof that playback is currently available in every
+browser. The remaining independently confirmed catalog links are still
+explicitly actionable in the embed punch list, not counted as players.
