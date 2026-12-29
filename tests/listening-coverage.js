@@ -1303,7 +1303,8 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.notEqual(fresh.events.find(e=>e.id===nameOnly.id).acts[0].status,"catalog-not-found");
  const expired=coverage([repeat],"2027-03-28");
  assert.equal(expired.events[0].acts[0].status,"catalog-recheck-needed");
- assert.equal(expired.totals.unresolvedArtistOccurrences,1);
+ assert.equal(expired.totals.unresolvedArtistOccurrences,2,"Expired catalog research plus the independently unverified full roster");
+ assert(expired.events[0].acts.some(a=>a.name==="Full source lineup not independently verified" && a.status==="research-needed"));
  assert.equal(expired.reviewQueue.length,1);
  assert.equal(expired.totals.catalogResearchHoldArtistOccurrences,0);
  console.log("PASS — Dec 28 lookahead exact artist players, Azoth original source and date-limited negative research");
