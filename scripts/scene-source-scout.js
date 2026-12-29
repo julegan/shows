@@ -12,7 +12,7 @@ const venueRegistry=require("../discovery/venues.json");
 const laurelthirst=require("./laurelthirst-calendar-review");
 const datedVenues=require("./dated-venue-calendar-review");
 const datedParser=url=>url===laurelthirst.HOME?laurelthirst:datedVenues.parser(url);
-const datedUrl=url=>laurelthirst.occurrenceUrl(url)||datedVenues.parser(datedVenues.BLUE).occurrenceUrl(url)||datedVenues.parser(datedVenues.HAVALINA).occurrenceUrl(url);
+const datedUrl=url=>laurelthirst.occurrenceUrl(url)||datedVenues.parser(datedVenues.BLUE).occurrenceUrl(url)||datedVenues.parser(datedVenues.HAVALINA).occurrenceUrl(url)||datedVenues.parser(datedVenues.HOSTEL).occurrenceUrl(url);
 const MAX_REGISTRY_PAGES=20;
 const EVENT_RX=/\b(?:event|market|bazaar|fair|festival|fest|show|showcase|concert|gig|tickets?|live[\s-]?music|open[\s-]?mic|cypher|beat[\s-]?battle|listening[\s-]?party|pop[\s-]?up|holiday|calendar|vendors?|exhibition|makers?)\b/i;
 const SCENE_RX=/\b(?:goth(?:ic)?|darkwave|punk|hardcore|metal|indie|independent|zines?|small.press|oddities|oddity|curiosities|peculiar|occult|witch(?:y)?|spooky|horror|weird|diy|queer|lgbtq|vintage|flea|record|vinyl|makers?|arts?|comics?|nerdy?|geeks?|book(?:s)?|media|hip[\s-]?hop|rap(?:pers?|ping)?|r\s*&\s*b|rnb|neo[\s-]?soul|soul)\b/i;
@@ -80,7 +80,9 @@ function inspect(seed,html,knownUrls=new Set(),datedRecords){
   }
  }
  for(const a of anchors(html)){
-  const url=canon(a.rawUrl,seed.url);
+  let url=canon(a.rawUrl,seed.url);
+  const artCollection=seed.url==="https://www.eventbrite.com/cc/live-music-artichoke-4657563/";
+  if(artCollection&&url){const u=new URL(url);if(u.origin==="https://www.eventbrite.com"&&/^\/e\/[^/]+-tickets-\d+\/?$/.test(u.pathname)){u.searchParams.delete("aff");url=u.href;}}
   if(!url||url===seedUrl||knownUrls.has(url)||cardUrls.has(datedUrl(url)))continue;
   // Marketing, rental and application forms are not event announcements.
   if(/\b(?:apply to|vendor application|vendor sign.?up|host your event|rent (?:our|a) space|venue rental|photo (?:credit|courtesy)|courtesy |recap)\b/i.test(a.label))continue;
@@ -95,6 +97,11 @@ function inspect(seed,html,knownUrls=new Set(),datedRecords){
     type:"possible-public-runway",confidence:"research-only",why:short(a.context),rank:5});
    continue;
   }
+  const spareMonth=seed.url==="https://spareroomrestaurantandlounge.com/events.htm"&&!external&&/^\/(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)20\d{2}\.htm$/i.test(parsed.pathname)&&!parsed.search;
+  if(spareMonth){
+   results.set(url,{url,titleHint:short(title),source:seed.id,from:seed.url,type:"original-month-calendar",confidence:"research-only",why:"Original venue monthly calendar; inspect its explicit month/year and event rows; not an individual event",rank:15});
+   continue;
+  }
   const e=EVENT_RX.test(hint),scene=STRONG_RX.test(hint)||STYLE_RX.test(hint);
   const near=SCENE_RX.test(a.context)||STYLE_RX.test(a.context);
   const music=MUSIC_RX.test(hint)||STYLE_RX.test(hint),nearMusic=MUSIC_RX.test(a.context)||STYLE_RX.test(a.context);
@@ -105,7 +112,7 @@ function inspect(seed,html,knownUrls=new Set(),datedRecords){
   // On specifically watched original music calendars, event-specific provider
   // paths are useful leads even if an artist name has no genre keywords.
   const eventPath=seedFocus(seed)==="music"&&venue&&!external&&
-   /^(?:\/events?\/[^/]+(?:\/.*)?|\/groups\/[^/]+\/events\/[^/]+|\/productions\/\d+\/[^/]+)\/?$/i.test(parsed.pathname);
+   (/^(?:\/events?\/[^/]+(?:\/.*)?|\/groups\/[^/]+\/events\/[^/]+|\/productions\/\d+\/[^/]+)\/?$/i.test(parsed.pathname)||artCollection&&/^\/e\/[^/]+-tickets-\d+\/?$/.test(parsed.pathname));
   // Secondary indexes contain ordinary shopping/holiday advertisements:
   // restrict them to independently scene-signaling anchor/URL text.
   if(directory&&!(CONCERT_RX.test(hint)||e&&scene))continue;

@@ -4,8 +4,8 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-29",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2792,
-  "addedOccurrences": 25,
+  "totalOccurrences": 2805,
+  "addedOccurrences": 38,
   "batchId": "review-2026-12-29-p0-p1-reconciliation",
   "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
@@ -478,9 +478,9 @@ window.SHOWS_DATASET = {
       "addedOccurrences": 25
     }
   ],
-  "newLiveBills": 23,
-  "newDjNights": 2,
-  "musicOccurrences": 1120
+  "newLiveBills": 35,
+  "newDjNights": 3,
+  "musicOccurrences": 1133
 };
 window.SHOWS_EVENTS = [
   {
@@ -70807,6 +70807,59 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://calendar.friendsofnoise.org/shows/12-29-melt-the-sound-melt-the-system-december-29-2026-812283"
   },
   {
+    "id": "review-hostel-cafe-2026-12-29-mr-ben",
+    "title": "Live Music for Families with Mr. Ben",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-29T17:00:00-08:00",
+    "endsAt": "2026-12-29T18:00:00-08:00",
+    "venue": "Hostel Cafe",
+    "address": "1810 NW Glisan St, Portland, OR 97209",
+    "neighborhood": "Northwest District",
+    "price": "Free",
+    "free": true,
+    "age": null,
+    "description": "Original visibly dated family music card confirms a free children’s performance, 5–6 PM. The older URL slug is not the occurrence date.",
+    "source": "Hostel Cafe · original calendar",
+    "url": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Hostel Cafe · original listing",
+        "url": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.hostelcafepdx.com/event-schedule",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original visibly dated family music card confirms a free children’s performance, 5–6 PM. The older URL slug is not the occurrence date.",
+    "classificationSourceUrl": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+    "sourcePerformers": [
+      {
+        "name": "Mr. Ben",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Mr. Ben"
+  },
+  {
     "id": "laurelthirst-public-house-the-walkaways-2026-12-29",
     "title": "The Walkaways",
     "subtitle": "Original event listing · editorial review",
@@ -73320,6 +73373,110 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-artichoke-music-2026-12-31-kc-craine-tin-compass",
+    "title": "East Coast New Year’s Eve with KC Craine and Tin Compass",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T19:00:00-08:00",
+    "endsAt": "2026-12-31T21:00:00-08:00",
+    "venue": "Artichoke Community Music",
+    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": "Sold out",
+    "free": false,
+    "age": "All ages",
+    "description": "Original organizer ticket marks this concert sold out; the performance remains listed, not canceled.",
+    "source": "Artichoke Community Music · original calendar",
+    "url": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Artichoke Community Music · original listing",
+        "url": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original organizer ticket marks this concert sold out; the performance remains listed, not canceled.",
+    "classificationSourceUrl": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+    "sourcePerformers": [
+      {
+        "name": "KC Craine and Tin Compass",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "KC Craine and Tin Compass",
+    "doorsAt": "2026-12-31T18:30:00-08:00"
+  },
+  {
+    "id": "review-hostel-cafe-2026-12-31-old-time-jam",
+    "title": "Old Time Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T19:00:00-08:00",
+    "endsAt": "2026-12-31T22:00:00-08:00",
+    "venue": "Hostel Cafe",
+    "address": "1810 NW Glisan St, Portland, OR 97209",
+    "neighborhood": "Northwest District",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Original dated venue card confirms participatory traditional Appalachian old-time music, 7–10 PM. No named lineup.",
+    "source": "Hostel Cafe · original calendar",
+    "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Hostel Cafe · original listing",
+        "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.hostelcafepdx.com/event-schedule",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original dated venue card confirms participatory traditional Appalachian old-time music, 7–10 PM. No named lineup.",
+    "classificationSourceUrl": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
+    "sourcePerformers": [],
+    "sourceBilling": "Old Time Jam"
+  },
+  {
     "id": "arlene-schnitzer-concert-hall-oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-2026-12-31",
     "title": "Oregon Symphony: New Year’s Eve with Beethoven’s Ninth",
     "subtitle": "Original event listing · editorial review",
@@ -75317,6 +75474,59 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "The Cosmonots / Soundbucket"
   },
   {
+    "id": "review-spare-room-2026-12-31-dj-wicked-new-years-eve",
+    "title": "New Year’s Eve Party with DJ Wicked",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [],
+    "eventFormat": "dj",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "$20",
+    "free": false,
+    "age": null,
+    "description": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "sourcePerformers": [
+      {
+        "name": "DJ Wicked",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "DJ Wicked"
+  },
+  {
     "id": "auto-45-east-2026-12-31-412f7faff1a4",
     "title": "NYE 2027: DJ MANDY",
     "subtitle": "Music",
@@ -76365,6 +76575,59 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "Rome Wood / DB Kind"
+  },
+  {
+    "id": "review-spare-room-2027-01-01-mystic-mama-band",
+    "title": "Mystic Mama Band — New Year’s Day Celebration",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "Free",
+    "free": true,
+    "age": null,
+    "description": "Original January calendar confirms the named band, 9 PM and no cover.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original January calendar confirms the named band, 9 PM and no cover.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "sourcePerformers": [
+      {
+        "name": "Mystic Mama Band",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Mystic Mama Band"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-01-4af0d836c981",
@@ -78329,6 +78592,66 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-spare-room-2027-01-02-joseph-konty",
+    "title": "Joseph Konty",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.josephkonty.com/services",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "sourcePerformers": [
+      {
+        "name": "Joseph Konty",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Joseph Konty"
   },
   {
     "id": "auto-coffin-club-2027-01-02-59f44a953c51",
@@ -81499,6 +81822,76 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "review-artichoke-music-2027-01-07-the-bridge",
+    "title": "The Bridge with Western Union Hall, Allison Graves and Kanou",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Country",
+      "Rock",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-07T19:00:00-08:00",
+    "endsAt": "2027-01-07T21:00:00-08:00",
+    "venue": "Artichoke Community Music",
+    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": null,
+    "free": null,
+    "age": "All ages",
+    "description": "Original organizer identifies a live concert with Western Union Hall’s classic country/rock and Kanou’s blues influences. The exact genre of each remaining artist is not asserted.",
+    "source": "Artichoke Community Music · original calendar",
+    "url": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Artichoke Community Music · original listing",
+        "url": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original organizer identifies a live concert with Western Union Hall’s classic country/rock and Kanou’s blues influences. The exact genre of each remaining artist is not asserted.",
+    "classificationSourceUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+    "sourcePerformers": [
+      {
+        "name": "Western Union Hall",
+        "urls": [
+          "https://westernunionhall.bandcamp.com/track/no-more-feelings"
+        ]
+      },
+      {
+        "name": "Allison Graves",
+        "urls": [
+          "https://allisongraves.bandcamp.com/album/parhelion"
+        ]
+      },
+      {
+        "name": "Kanou",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Western Union Hall, Allison Graves, Kanou",
+    "doorsAt": "2027-01-07T18:30:00-08:00"
+  },
+  {
     "id": "auto-als-den-2027-01-07-3f014ed273af",
     "title": "Open Mic Comedy Night",
     "subtitle": "Source-discovered venue event · details need review",
@@ -83428,6 +83821,69 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems"
   },
   {
+    "id": "review-spare-room-2027-01-08-andy-moore-blues-band",
+    "title": "Andy Moore Blues Band with Kivett Bednar and Mitch Kashmar",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "Free",
+    "free": true,
+    "age": null,
+    "description": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "sourcePerformers": [
+      {
+        "name": "Andy Moore Blues Band",
+        "urls": []
+      },
+      {
+        "name": "Kivett Bednar",
+        "urls": []
+      },
+      {
+        "name": "Mitch Kashmar",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Andy Moore Blues Band, Kivett Bednar, Mitch Kashmar"
+  },
+  {
     "id": "auto-coffin-club-2027-01-08-76487e5b3848",
     "title": "DARK DANSE NITE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -83914,6 +84370,66 @@ window.SHOWS_EVENTS = [
       "usageApproved": null
     },
     "doorsAt": "2027-01-09T13:00:00-08:00"
+  },
+  {
+    "id": "review-artichoke-music-2027-01-09-tom-may-doug-smith",
+    "title": "Tom May and Doug Smith",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T14:00:00-08:00",
+    "endsAt": "2027-01-09T16:00:00-08:00",
+    "venue": "Artichoke Community Music",
+    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": null,
+    "free": null,
+    "age": "All ages",
+    "description": "Original organizer’s afternoon concert features acoustic folk guitar and songwriting.",
+    "source": "Artichoke Community Music · original calendar",
+    "url": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Artichoke Community Music · original listing",
+        "url": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original organizer’s afternoon concert features acoustic folk guitar and songwriting.",
+    "classificationSourceUrl": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+    "sourcePerformers": [
+      {
+        "name": "Tom May",
+        "urls": []
+      },
+      {
+        "name": "Doug Smith",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Tom May, Doug Smith",
+    "doorsAt": "2027-01-09T13:30:00-08:00"
   },
   {
     "id": "auto-atlantis-lounge-2027-01-09-16191e07d5bf",
@@ -84552,6 +85068,76 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "Jet Black Pearl"
+  },
+  {
+    "id": "review-artichoke-music-2027-01-09-flyover-states-anne-weiss",
+    "title": "Flyover States and Anne Weiss",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass",
+      "Blues",
+      "Rock",
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": "2027-01-09T21:00:00-08:00",
+    "venue": "Artichoke Community Music",
+    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": null,
+    "free": null,
+    "age": "All ages",
+    "description": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill.",
+    "source": "Artichoke Community Music · original calendar",
+    "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Artichoke Community Music · original listing",
+        "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://anneweiss.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill.",
+    "classificationSourceUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+    "sourcePerformers": [
+      {
+        "name": "Flyover States",
+        "urls": []
+      },
+      {
+        "name": "Anne Weiss",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Flyover States, Anne Weiss",
+    "doorsAt": "2027-01-09T18:30:00-08:00"
   },
   {
     "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
@@ -88471,6 +89057,68 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-artichoke-music-2027-01-14-three-ds-jill-townley",
+    "title": "The Three Ds and Jill Townley",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-14T19:00:00-08:00",
+    "endsAt": "2027-01-14T21:00:00-08:00",
+    "venue": "Artichoke Community Music",
+    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": null,
+    "free": null,
+    "age": "All ages",
+    "description": "Original organizer names the trio and Jill Townley; Jessica Dover, John Dover and Mike Doolin are named members, joined on Jill’s set by Aaron Pruitt and Nate Macy. Ensemble recording belongs to the trio only.",
+    "source": "Artichoke Community Music · original calendar",
+    "url": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Artichoke Community Music · original listing",
+        "url": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original organizer names the trio and Jill Townley; Jessica Dover, John Dover and Mike Doolin are named members, joined on Jill’s set by Aaron Pruitt and Nate Macy. Ensemble recording belongs to the trio only.",
+    "classificationSourceUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+    "sourcePerformers": [
+      {
+        "name": "The Three Ds",
+        "urls": [
+          "https://johndover.bandcamp.com/album/a-night-like-this"
+        ]
+      },
+      {
+        "name": "Jill Townley",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Three Ds, Jill Townley",
+    "doorsAt": "2027-01-14T18:30:00-08:00"
+  },
+  {
     "id": "auto-als-den-2027-01-14-8e60a1d0b76b",
     "title": "Open Mic Comedy Night",
     "subtitle": "Source-discovered venue event · details need review",
@@ -89271,6 +89919,75 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-15T18:30:00-08:00"
   },
   {
+    "id": "review-artichoke-music-2027-01-15-madeline-hawthorne-blair-borax",
+    "title": "Madeline Hawthorne with Blair Borax",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T19:00:00-08:00",
+    "endsAt": "2027-01-15T21:00:00-08:00",
+    "venue": "Artichoke Community Music",
+    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": null,
+    "free": null,
+    "age": "All ages",
+    "description": "Original organizer and Blair Borax’s own tour calendar confirm the two singer-songwriters and Portland date.",
+    "source": "Artichoke Community Music · original calendar",
+    "url": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Artichoke Community Music · original listing",
+        "url": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.blairborax.com/tour",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original organizer and Blair Borax’s own tour calendar confirm the two singer-songwriters and Portland date.",
+    "classificationSourceUrl": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874",
+    "sourcePerformers": [
+      {
+        "name": "Madeline Hawthorne",
+        "urls": [
+          "https://madelinehawthorne.bandcamp.com/album/boots-2"
+        ]
+      },
+      {
+        "name": "Blair Borax",
+        "urls": [
+          "https://blairborax.bandcamp.com/album/cognitive-dissonance"
+        ]
+      }
+    ],
+    "sourceBilling": "Madeline Hawthorne, Blair Borax",
+    "doorsAt": "2027-01-15T18:30:00-08:00"
+  },
+  {
     "id": "auto-jack-london-revue-2027-01-15-4352f72b0bbf",
     "title": "BIG G and THE FUNKY FELLAS",
     "subtitle": "Original venue listing · showtime verified",
@@ -89802,6 +90519,80 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Times Infinity, Sang Bleu",
     "classificationSourceUrl": "https://timesinfinitymusic.bandcamp.com/album/party-to-extinction",
     "doorsAt": "2027-01-15T19:00:00-08:00"
+  },
+  {
+    "id": "review-spare-room-2027-01-15-deepest-darkest-someday-diamonds-ravines",
+    "title": "Deepest Darkest, Someday Diamonds (album release), Ravines",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T20:00:00-08:00",
+    "endsAt": "2027-01-15T23:55:00-08:00",
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "$10",
+    "free": false,
+    "age": null,
+    "description": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover.",
+    "classificationSourceUrl": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+    "sourcePerformers": [
+      {
+        "name": "Deepest Darkest",
+        "urls": []
+      },
+      {
+        "name": "Someday Diamonds",
+        "urls": [
+          "https://somedaydiamonds.bandcamp.com/album/lonely-mansion"
+        ]
+      },
+      {
+        "name": "Ravines",
+        "urls": [
+          "https://ravines.bandcamp.com/album/fog-of-war-the-underground"
+        ]
+      }
+    ],
+    "sourceBilling": "Deepest Darkest, Someday Diamonds, Ravines"
   },
   {
     "id": "auto-high-water-2027-01-15-1427970d04aa",

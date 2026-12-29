@@ -315,3 +315,28 @@ assert.equal(initial.length,20);assert.equal(next.length,5,"Previously recorded 
  }
  console.log("PASS — Blue Diamond/Havalina dated cards, Pacific rollover, conflict holds, registry watches and review-only deduplication");
 }
+
+// Three original venue watches, still research-only. Older recurring URL slugs
+// are deliberately not used as dates; a monthly page is never one event.
+{
+ const d=require("../scripts/dated-venue-calendar-review");
+ const seed={id:"registry-hostel-cafe",url:d.HOSTEL,kind:"original-venue",label:"Hostel Cafe",focus:"Original music calendar"};
+ const url=d.HOSTEL+"/2025/12/18/old-time-jam-repeat";
+ const card='<article class="eventlist-event eventlist-event--upcoming"><a class="eventlist-title-link" href="'+url+'">Old Time Jam</a><time class="event-date" datetime="2026-12-31">Thursday December 31 2026</time><time class="event-time-12hr-start" datetime="2026-12-31">7:00 PM</time><time class="event-time-12hr-end" datetime="2026-12-31">10:00 PM</time><a class="eventlist-meta-export-google" href="https://www.google.com/calendar/event?dates=20270101T030000Z/20270101T060000Z">Google</a></article>';
+ const records=d.parser(d.HOSTEL).parse(card);
+ assert.equal(records[0].disposition,"lead");assert.equal(records[0].dateHint,"2026-12-31");
+ assert.equal(d.parser(d.HOSTEL).parse(card.replace("7:00 PM","8:00 PM"))[0].disposition,"hold");
+ assert(!scout.inspect(seed,card,new Set([url])).some(x=>x.url===url));
+ assert(scout.inspect(seed,card).some(x=>x.url===url&&x.confidence==="research-only"));
+ const spare={id:"registry-spare-room",url:"https://spareroomrestaurantandlounge.com/events.htm",kind:"original-venue",label:"Spare Room",focus:"Original music calendar"};
+ const month=scout.inspect(spare,'<a href="/jan2027.htm">January 2027</a><a href="https://example.org/jan2027.htm">January 2027</a>');
+ assert(month.some(x=>x.type==="original-month-calendar"&&x.url.endsWith("/jan2027.htm")&&!x.dateHint));
+ assert(!month.some(x=>x.type==="original-month-calendar"&&x.url.includes("example.org")));
+ const art={id:"registry-artichoke-music",url:"https://www.eventbrite.com/cc/live-music-artichoke-4657563/",kind:"original-venue",label:"Artichoke",focus:"Original music collection"};
+ const event="https://www.eventbrite.com/e/artists-tickets-123";
+ const ticket='<a href="'+event+'?aff=odcleoeventsincollection">An artist</a>';
+ assert(scout.inspect(art,ticket).some(x=>x.url===event&&x.confidence==="research-only"));
+ assert(!scout.inspect(art,ticket,new Set([event])).some(x=>x.url===event));
+ for(const id of ["spare-room","artichoke-music","hostel-cafe"])assert(registryWatch.seeds.some(x=>x.id==="registry-"+id));
+ console.log("PASS — official concert collection canonical URLs, monthly research leads and dated Hostel Cafe cards");
+}

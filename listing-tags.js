@@ -3809,6 +3809,66 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "western-union-hall-pdx": {
+    "name": "Western Union Hall",
+    "url": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+    "identityUrls": [
+      "https://westernunionhall.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359"
+  },
+  "allison-graves-pdx": {
+    "name": "Allison Graves",
+    "url": "https://allisongraves.bandcamp.com/album/parhelion",
+    "identityUrls": [
+      "https://allisongraves.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359"
+  },
+  "someday-diamonds-pdx": {
+    "name": "Someday Diamonds",
+    "url": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+    "identityUrls": [
+      "https://somedaydiamonds.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm"
+  },
+  "ravines-pdx": {
+    "name": "Ravines",
+    "url": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+    "identityUrls": [
+      "https://ravines.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm"
+  },
+  "madeline-hawthorne-mt": {
+    "name": "Madeline Hawthorne",
+    "url": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+    "identityUrls": [
+      "https://madelinehawthorne.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874"
+  },
+  "blair-borax-pdx": {
+    "name": "Blair Borax",
+    "url": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+    "identityUrls": [
+      "https://blairborax.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874"
+  },
   "renee-muzquiz-pdx": {
     "name": "Renée Muzquiz",
     "url": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
@@ -5394,10 +5454,10 @@
   "three-ds-pdx": {
     "name": "The Three Ds",
     "styles": [],
-    "url": "https://johndover.bandcamp.com/album/a-little-christmas-nog-ii-nog-harder",
-    "checkedAt": "2026-12-22",
+    "url": "https://johndover.bandcamp.com/album/a-night-like-this",
+    "checkedAt": "2026-12-29",
     "evidenceUrl": "https://www.jacklondonrevue.com/tm-event/the-three-ds/",
-    "basis": "Exact dated venue bill identifies the named trio and holiday album; artist-owned release credits all three front members. Shared John Dover catalog is not an ensemble identity by root alone; exact release only. No independently published player ID.",
+    "basis": "Exact dated venue bills identify the named trio; artist-owned A Night Like This credits the trio and publishes an album player. Shared John Dover catalog is not an ensemble identity by root alone; exact release only.",
     "identityUrls": [
       "https://johndover.bandcamp.com/album/a-little-christmas-nog-ii-nog-harder",
       "https://johndover.bandcamp.com/album/a-night-like-this"
@@ -9745,6 +9805,435 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2026-12-31-dj-wicked-new-years-eve",
+        "title": "New Year’s Eve Party with DJ Wicked",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "DJ Wicked",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-01-mystic-mama-band",
+        "title": "Mystic Mama Band — New Year’s Day Celebration",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original January calendar confirms the named band, 9 PM and no cover. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Mystic Mama Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-02-joseph-konty",
+        "title": "Joseph Konty",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Joseph Konty",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-08-andy-moore-blues-band",
+        "title": "Andy Moore Blues Band with Kivett Bednar and Mitch Kashmar",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "date": "2027-01-08"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Andy Moore Blues Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Kivett Bednar",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Mitch Kashmar",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-15-deepest-darkest-someday-diamonds-ravines",
+        "title": "Deepest Darkest, Someday Diamonds (album release), Ravines",
+        "venue": "The Spare Room",
+        "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+        "date": "2027-01-15"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Deepest Darkest",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Someday Diamonds",
+        "status": "player-verified",
+        "artistId": "someday-diamonds-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Ravines",
+        "status": "player-verified",
+        "artistId": "ravines-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2026-12-31-kc-craine-tin-compass",
+        "title": "East Coast New Year’s Eve with KC Craine and Tin Compass",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer ticket marks this concert sold out; the performance remains listed, not canceled. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "KC Craine and Tin Compass",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-07-the-bridge",
+        "title": "The Bridge with Western Union Hall, Allison Graves and Kanou",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+        "date": "2027-01-07"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer identifies a live concert with Western Union Hall’s classic country/rock and Kanou’s blues influences. The exact genre of each remaining artist is not asserted. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Western Union Hall",
+        "status": "player-verified",
+        "artistId": "western-union-hall-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Allison Graves",
+        "status": "player-verified",
+        "artistId": "allison-graves-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://allisongraves.bandcamp.com/album/parhelion",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Kanou",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-09-tom-may-doug-smith",
+        "title": "Tom May and Doug Smith",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer’s afternoon concert features acoustic folk guitar and songwriting. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Tom May",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Doug Smith",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-09-flyover-states-anne-weiss",
+        "title": "Flyover States and Anne Weiss",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Flyover States",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Anne Weiss",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-14-three-ds-jill-townley",
+        "title": "The Three Ds and Jill Townley",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "date": "2027-01-14"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original organizer names the trio and Jill Townley; Jessica Dover, John Dover and Mike Doolin are named members, joined on Jill’s set by Aaron Pruitt and Nate Macy. Ensemble recording belongs to the trio only. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "The Three Ds",
+        "status": "player-verified",
+        "artistId": "three-ds-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://johndover.bandcamp.com/album/a-night-like-this",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Jill Townley",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Jessica Dover",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "John Dover",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "Mike Doolin",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "Aaron Pruitt",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "Nate Macy",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-15-madeline-hawthorne-blair-borax",
+        "title": "Madeline Hawthorne with Blair Borax",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874",
+        "date": "2027-01-15"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer and Blair Borax’s own tour calendar confirm the two singer-songwriters and Portland date. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Madeline Hawthorne",
+        "status": "player-verified",
+        "artistId": "madeline-hawthorne-mt",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Blair Borax",
+        "status": "player-verified",
+        "artistId": "blair-borax-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-hostel-cafe-2026-12-29-mr-ben",
+        "title": "Live Music for Families with Mr. Ben",
+        "venue": "Hostel Cafe",
+        "url": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original visibly dated family music card confirms a free children’s performance, 5–6 PM. The older URL slug is not the occurrence date. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Mr. Ben",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-hostel-cafe-2026-12-31-old-time-jam",
+        "title": "Old Time Jam",
+        "venue": "Hostel Cafe",
+        "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original dated venue card confirms participatory traditional Appalachian old-time music, 7–10 PM. No named lineup. Participatory music; no individual lineup published.",
+    "acts": []
+  },
   {
     "occurrences": [
       {
@@ -16549,11 +17038,11 @@
   "acts": [
     {
       "name": "The Three Ds",
-      "status": "link-verified",
-      "researchUrl": "https://johndover.bandcamp.com/album/a-little-christmas-nog-ii-nog-harder",
-      "note": "Exact holiday release by trio verified; artist-owned release and venue agree. No independently published numeric ID.",
+      "status": "player-verified",
+      "researchUrl": "https://johndover.bandcamp.com/album/a-night-like-this",
+      "note": "Exact trio release and venue agree; original album publishes the player ID, verified December 29.",
       "artistId": "three-ds-pdx",
-      "checkedAt": "2026-12-22"
+      "checkedAt": "2026-12-29"
     },
     {
       "name": "Jessica Dover",

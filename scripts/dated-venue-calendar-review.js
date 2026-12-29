@@ -4,6 +4,7 @@
 const {localStamp}=require("./laurelthirst-calendar-review");
 const BLUE="https://bluediamondpdx.net/venue/blue-diamond/";
 const HAVALINA="https://havalinapdx.com/events";
+const HOSTEL="https://www.hostelcafepdx.com/event-schedule";
 const LIMIT=2_600_000,MAX=50;
 const plain=s=>String(s||"").replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/&#(?:39|8217);|&apos;|’/g,"'").replace(/&quot;|&#34;/g,'"').replace(/\s+/g," ").trim();
 const attr=(s,name)=>s.match(new RegExp("\\b"+name+"=[\"']([^\"']*)[\"']","i"))?.[1];
@@ -13,7 +14,7 @@ function occurrenceUrl(raw,home){
  try{
   const u=new URL(raw,home);
   if(u.origin!==new URL(home).origin||u.username||u.password||u.search||u.hash||u.port)return null;
-  const re=home===BLUE?/^\/event\/[a-z0-9-]+(?:\/20\d{2}-\d{2}-\d{2})?\/?$/:/^\/events\/[a-z0-9-]+\/?$/;
+  const re=home===BLUE?/^\/event\/[a-z0-9-]+(?:\/20\d{2}-\d{2}-\d{2})?\/?$/:home===HOSTEL?/^\/event-schedule\/20\d{2}\/\d{1,2}\/\d{1,2}\/[a-z0-9-]+\/?$/:/^\/events\/[a-z0-9-]+\/?$/;
   if(!re.test(u.pathname))return null;
   return u.origin+u.pathname.replace(/\/$/,"")+(home===BLUE?"/":"");
  }catch{return null;}
@@ -70,10 +71,13 @@ function utcLocal(raw){
  const p=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(ms).map(p=>[p.type,p.value]));
  return {day:p.year+"-"+p.month+"-"+p.day,clock:p.hour+":"+p.minute,ms};
 }
-function parseHavalina(html){
+function parseSquarespace(html,home){
  return finish(cards(html,"eventlist-event--upcoming").map(([,attrs,card])=>{
-  const {url,title}=getTitle(card,"eventlist-title-link",HAVALINA),d=getTime(card,"event-date");
+  const {url,title}=getTitle(card,"eventlist-title-link",home),d=getTime(card,"event-date");
   let s=getTime(card,"event-time-localized-start"),e=getTime(card,"event-time-localized-end");
+  if(home===HOSTEL){
+   s=getTime(card,"event-time-12hr-start");e=getTime(card,"event-time-12hr-end");
+  }
   if(!s.date&&!e.date){
    const cross=[...card.matchAll(/<time\b([^>]*)>([\s\S]*?)<\/time>/gi)].filter(m=>String(attr(m[1],"class")||"").split(/\s+/).includes("event-time-localized"));
    if(cross.length===2)[s,e]=cross.map(m=>({date:attr(m[1],"datetime"),body:m[2]}));
@@ -92,7 +96,7 @@ function parseHavalina(html){
 }
 function parser(home){
  if(home===BLUE)return {parse:parseBlue,occurrenceUrl:u=>occurrenceUrl(u,BLUE)};
- if(home===HAVALINA)return {parse:parseHavalina,occurrenceUrl:u=>occurrenceUrl(u,HAVALINA)};
+ if(home===HAVALINA||home===HOSTEL)return {parse:html=>parseSquarespace(html,home),occurrenceUrl:u=>occurrenceUrl(u,home)};
  return null;
 }
-module.exports={BLUE,HAVALINA,parser};
+module.exports={BLUE,HAVALINA,HOSTEL,parser};

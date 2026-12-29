@@ -946,6 +946,45 @@
       "address": "8927 N Lombard St, Portland, OR 97203",
       "neighborhood": "St. Johns",
       "venueRegistryId": "havalina"
+    },
+    {
+      "id": "spare-room",
+      "name": "The Spare Room",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original monthly calendar links explicitly dated pages; review-only calendar leads, not recurring or automatic publication.",
+      "url": "https://spareroomrestaurantandlounge.com/events.htm",
+      "baseUrl": "https://spareroomrestaurantandlounge.com",
+      "venue": "The Spare Room",
+      "address": "4830 NE 42nd Ave., Portland, OR 97218",
+      "neighborhood": "Cully",
+      "venueRegistryId": "spare-room"
+    },
+    {
+      "id": "artichoke-music",
+      "name": "Artichoke Community Music",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Official Artichoke venue links its organizer-owned Eventbrite concert collection. Read event-specific tickets and reconcile conflicting date/inventory fields; review only.",
+      "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "baseUrl": "https://www.eventbrite.com",
+      "venue": "Artichoke Community Music",
+      "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+      "neighborhood": "Brooklyn",
+      "venueRegistryId": "artichoke-music"
+    },
+    {
+      "id": "hostel-cafe",
+      "name": "Hostel Cafe",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original event schedule has visibly dated music cards; recurring article slugs are not event dates. Review exact dates only, no automatic recurrence.",
+      "url": "https://www.hostelcafepdx.com/event-schedule",
+      "baseUrl": "https://www.hostelcafepdx.com",
+      "venue": "Hostel Cafe",
+      "address": "1810 NW Glisan St, Portland, OR 97209",
+      "neighborhood": "Northwest District",
+      "venueRegistryId": "hostel-cafe"
     }
   ],
   "editorialPriority": [
@@ -998,7 +1037,10 @@
     "Stumptown Music Hall",
     "The Blue Diamond",
     "Kelly’s Olympian",
-    "Havalina"
+    "Havalina",
+    "The Spare Room",
+    "Artichoke Community Music",
+    "Hostel Cafe"
   ],
   "discoveryPriority": "Full source-research priority includes BOTH canonical preferred venues and additional relevant scene venues, equally. These are editorially active even if their importer is blocked, not yet built, or a provider feed is missing. `sources` order and legacy twelve adapter baseline are only technical. New event publication requires human review.",
   "primaryVenuePriority": [
@@ -1066,7 +1108,10 @@
     "stumptown-music-hall",
     "blue-diamond",
     "kellys-olympian",
-    "havalina"
+    "havalina",
+    "spare-room",
+    "artichoke-music",
+    "hostel-cafe"
   ],
   "sharedSourceCoverage": {
     "mississippi": "mississippi-polaris",

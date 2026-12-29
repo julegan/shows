@@ -179,6 +179,69 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "western-union-hall-pdx": {
+    "name": "Western Union Hall",
+    "release": "No More Feelings",
+    "trackId": "2572225554",
+    "checkedAt": "2026-12-29",
+    "url": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+    "evidenceUrl": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2572225554/size=large/tracklist=false/artwork=small/"
+  },
+  "allison-graves-pdx": {
+    "name": "Allison Graves",
+    "release": "parhelion",
+    "albumId": "3180066578",
+    "checkedAt": "2026-12-29",
+    "url": "https://allisongraves.bandcamp.com/album/parhelion",
+    "evidenceUrl": "https://allisongraves.bandcamp.com/album/parhelion",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3180066578/size=large/tracklist=false/artwork=small/"
+  },
+  "someday-diamonds-pdx": {
+    "name": "Someday Diamonds",
+    "release": "Lonely Mansion",
+    "albumId": "2810550108",
+    "checkedAt": "2026-12-29",
+    "url": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+    "evidenceUrl": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2810550108/size=large/tracklist=false/artwork=small/"
+  },
+  "ravines-pdx": {
+    "name": "Ravines",
+    "release": "Fog of War/The Underground",
+    "albumId": "1717129790",
+    "checkedAt": "2026-12-29",
+    "url": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+    "evidenceUrl": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1717129790/size=large/tracklist=false/artwork=small/"
+  },
+  "three-ds-pdx": {
+    "name": "The Three Ds",
+    "release": "A Night Like This",
+    "albumId": "2223443415",
+    "checkedAt": "2026-12-29",
+    "url": "https://johndover.bandcamp.com/album/a-night-like-this",
+    "evidenceUrl": "https://johndover.bandcamp.com/album/a-night-like-this",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2223443415/size=large/tracklist=false/artwork=small/"
+  },
+  "madeline-hawthorne-mt": {
+    "name": "Madeline Hawthorne",
+    "release": "Boots",
+    "albumId": "573139580",
+    "checkedAt": "2026-12-29",
+    "url": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+    "evidenceUrl": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=573139580/size=large/tracklist=false/artwork=small/"
+  },
+  "blair-borax-pdx": {
+    "name": "Blair Borax",
+    "release": "Cognitive Dissonance",
+    "albumId": "271325643",
+    "checkedAt": "2026-12-29",
+    "url": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+    "evidenceUrl": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=271325643/size=large/tracklist=false/artwork=small/"
+  },
   "renee-muzquiz-pdx": {
     "name": "Renée Muzquiz",
     "release": "The Clearing",

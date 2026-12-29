@@ -452,5 +452,34 @@ window.SHOWS_PLACES = [
     ],
     "editorialPreference": "scene",
     "calendarUrl": "https://havalinapdx.com/events"
+  },
+  {
+    "id": "spare-room",
+    "name": "The Spare Room",
+    "aliases": [
+      "Spare Room Restaurant & Lounge",
+      "Spare Room"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://spareroomrestaurantandlounge.com/events.htm"
+  },
+  {
+    "id": "artichoke-music",
+    "name": "Artichoke Community Music",
+    "aliases": [
+      "Artichoke Music",
+      "Artichoke Community Music Center"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://www.artichokemusic.org/events"
+  },
+  {
+    "id": "hostel-cafe",
+    "name": "Hostel Cafe",
+    "aliases": [
+      "The Hostel Cafe"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://www.hostelcafepdx.com/event-schedule"
   }
 ];

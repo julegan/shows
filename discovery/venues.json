@@ -626,6 +626,44 @@
       ],
       "notes": "Original Squarespace Live Music & Events calendar has individual dated cards and event-specific permalinks, including distinct same-day performances. Review-only discovery; no automatic recurrence or publication.",
       "editorialPreference": "scene"
+    },
+    {
+      "id": "spare-room",
+      "name": "The Spare Room",
+      "tier": "core",
+      "ingestionStatus": "adapter-needed",
+      "calendarUrl": "https://spareroomrestaurantandlounge.com/events.htm",
+      "aliases": [
+        "Spare Room Restaurant & Lounge",
+        "Spare Room"
+      ],
+      "notes": "Original monthly calendar links explicitly dated pages; review-only calendar leads, not recurring or automatic publication.",
+      "editorialPreference": "scene"
+    },
+    {
+      "id": "artichoke-music",
+      "name": "Artichoke Community Music",
+      "tier": "core",
+      "ingestionStatus": "adapter-needed",
+      "calendarUrl": "https://www.artichokemusic.org/events",
+      "aliases": [
+        "Artichoke Music",
+        "Artichoke Community Music Center"
+      ],
+      "notes": "Official Artichoke venue links its organizer-owned Eventbrite concert collection. Read event-specific tickets and reconcile conflicting date/inventory fields; review only.",
+      "editorialPreference": "scene"
+    },
+    {
+      "id": "hostel-cafe",
+      "name": "Hostel Cafe",
+      "tier": "core",
+      "ingestionStatus": "adapter-needed",
+      "calendarUrl": "https://www.hostelcafepdx.com/event-schedule",
+      "aliases": [
+        "The Hostel Cafe"
+      ],
+      "notes": "Original event schedule has visibly dated music cards; recurring article slugs are not event dates. Review exact dates only, no automatic recurrence.",
+      "editorialPreference": "scene"
     }
   ],
   "supplementaryDiscovery": [
@@ -694,7 +732,10 @@
     "stumptown-music-hall",
     "blue-diamond",
     "kellys-olympian",
-    "havalina"
+    "havalina",
+    "spare-room",
+    "artichoke-music",
+    "hostel-cafe"
   ],
   "editorialPreferenceGroups": {
     "preferred": [
@@ -749,7 +790,10 @@
       "stumptown-music-hall",
       "blue-diamond",
       "kellys-olympian",
-      "havalina"
+      "havalina",
+      "spare-room",
+      "artichoke-music",
+      "hostel-cafe"
     ],
     "secondary": [
       "the-fixin-to",
@@ -813,6 +857,9 @@
     "stumptown-music-hall",
     "blue-diamond",
     "kellys-olympian",
-    "havalina"
+    "havalina",
+    "spare-room",
+    "artichoke-music",
+    "hostel-cafe"
   ]
 }

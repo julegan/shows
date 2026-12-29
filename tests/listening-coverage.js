@@ -552,7 +552,7 @@ assert(dec23Review.p0ReviewComplete);
 assert(!dec23Review.p0Resolved);
 const expectedLinkNames = [
   ["Ben Rice’s Christmas Guitar Summit",["Ben Rice","PDX Hustle"]],
-  ["THE THREE DS",["The Three Ds","Jessica Dover","John Dover","Mike Doolin"]],
+  ["THE THREE DS",["Jessica Dover","John Dover","Mike Doolin"]],
   ["Whiskey Wednesday with Intermediate Two-Step Lessons and The James Sasser Quintet",["James Sasser"]]
 ];
 const dec23Prepared=program.prepare(dec23ReviewRecords);
@@ -560,17 +560,17 @@ for(const [title,names] of expectedLinkNames) {
   const e=dec23Prepared.find(e=>e.title===title);
   const row=dec23Review.events.find(r=>r.id===e.id);
   assert.deepEqual(row.linkOnly.map(a=>a.name),names);
-  assert.deepEqual(row.playable,[]);
+  assert.deepEqual(row.playable.map(a=>a.name),title==="THE THREE DS"?["The Three Ds"]:[]);
   assert.deepEqual(row.unreviewedNames,[]);
-  for(const act of e.musicLineup) assert.equal(program.playerType(act),null);
+  for(const act of e.musicLineup) assert.deepEqual(program.playerType(act),act.artistId==="three-ds-pdx"?["album","2223443415"]:null);
   assert(!program.prepare([{...e,url:"https://invalid.example/changed",musicLineup:undefined}])[0].musicLineup?.length);
 }
 const showdownDec23=dec23Review.events.find(e=>e.title.startsWith("Whiskey Wednesday"));
 assert(showdownDec23.acts.some(a=>a.name==="TK's Four Dollars Short"&&a.status==="identity-hold"),"Support added in original dated heading must appear in acceptance audit");
 const jlrDec23=dec23Review.events.find(e=>e.title==="THE THREE DS");
 assert(jlrDec23.rosterUnverified,"Additional unnamed full-band personnel remain held");
-assert.equal(dec23Review.windows.P0.linkOnlyArtistOccurrences,7);
-for(const name of ["Ben Rice","PDX Hustle","The Three Ds","Jessica Dover","John Dover","Mike Doolin","James Sasser"]) {
+assert.equal(dec23Review.windows.P0.linkOnlyArtistOccurrences,6);
+for(const name of ["Ben Rice","PDX Hustle","Jessica Dover","John Dover","Mike Doolin","James Sasser"]) {
   const row=dec23Review.embedPunchList.find(a=>a.name===name);
   assert(row && row.artistId && row.appearances===1 && row.url.includes("/album/"));
 }
@@ -994,7 +994,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(day1.sourcePerformers.length,6); assert.equal(day2.sourcePerformers.length,6);
  assert(!day1.sourcePerformers.some(a=>day2.sourcePerformers.some(b=>a.name===b.name)));
  const updated=replay(snapshot,"2026-12-27");
- assert.equal(updated.windows.P2.withBandcamp,25);assert.equal(updated.windows.P2.withPlayer,16);
+ assert.equal(updated.windows.P2.withBandcamp,27);assert.equal(updated.windows.P2.withPlayer,18);
 }
 
 // Published player references are accepted only on exact reviewed bills or
@@ -1021,7 +1021,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
  }
  const a=replay(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,44);assert.equal(a.windows.P2.withPlayer,16);
+ assert.equal(a.windows.P1.withPlayer,44);assert.equal(a.windows.P2.withPlayer,18);
  const dark=a.events.find(e=>e.id==="auto-black-water-2027-01-09-395a687be0ab");
  assert.deepEqual(dark.playable.map(x=>x.artistId),["unsheathed-glory-boston","malfet-seattle"]);
  assert.equal(dark.linkOnly.length,3);assert(!dark.rosterUnverified);
@@ -1061,7 +1061,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const a=replay(snapshot,"2026-12-27");
  assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,6);
  assert.equal(a.windows.P0.playableArtistOccurrences,8);
- assert.equal(a.windows.P2.withPlayer,16);
+ assert.equal(a.windows.P2.withPlayer,18);
  const seven=a.events.find(e=>e.id==="high-limit-room-57jml15w9v-2027-01-07");
  assert.deepEqual(seven.playable.map(x=>x.artistId),["floral-patterns-pdx"]);
  assert.deepEqual(seven.linkOnly.map(x=>x.artistId),["sailor-set-sail-ca","stresser-eugene","dopamean-pdx"]);
@@ -1462,4 +1462,34 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const a=coverage(additions,"2026-12-29");assert.equal(a.windows.P0.occurrences,2);assert.equal(a.windows.P1.occurrences,10);assert.equal(a.windows.P2.occurrences,11);
  assert.equal(a.windows.P1.playableArtistOccurrences,1);assert.equal(a.windows.P2.playableArtistOccurrences,4);
  console.log("PASS — 23 new source-confirmed music occurrences, four exact album IDs, five artist appearances and distinct NYE bills");
+}
+
+// Extended Dec 29 coverage: same PR, original event sources and explicitly
+// credited artist recordings. A shared catalog doesn't prove member identity.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const rows=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const added=rows.filter(e=>e.addedIn==="review-2026-12-29-p0-p1-reconciliation"&&/^review-(spare-room|artichoke-music|hostel-cafe)-/.test(e.id));
+ assert.equal(added.length,13);
+ assert(added.every(e=>e.category==="Music"&&e.sources.some(s=>s.kind==="organizer"&&s.url===e.url)));
+ const prepared=program.prepare(added),expected={"someday-diamonds-pdx":["album","2810550108"],"ravines-pdx":["album","1717129790"],"western-union-hall-pdx":["track","2572225554"],"allison-graves-pdx":["album","3180066578"],"three-ds-pdx":["album","2223443415"],"madeline-hawthorne-mt":["album","573139580"],"blair-borax-pdx":["album","271325643"]};
+ const actual=prepared.flatMap(e=>(e.musicLineup||[]).filter(a=>program.playerType(a)));
+ assert.equal(actual.length,7);assert.deepEqual(actual.map(a=>a.artistId).sort(),Object.keys(expected).sort());
+ for(const a of actual){
+  assert.deepEqual(program.playerType(a),expected[a.artistId]);
+  assert(a.publishedEmbedUrl.includes("/"+expected[a.artistId].join("=")+"/"));
+  const future=make("future-"+a.artistId,{title:a.name,sourcePerformers:[{name:a.name,urls:[a.url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup.find(x=>x.artistId===a.artistId)),expected[a.artistId]);
+  assert(!program.prepare([{...future,sourcePerformers:[{name:a.name,urls:["https://wrong.bandcamp.com/"]}]}])[0].musicLineup?.some(x=>x.artistId===a.artistId&&program.playerType(x)));
+ }
+ const nye=added.filter(e=>e.startsAt.startsWith("2026-12-31"));assert.equal(nye.length,3);
+ assert(nye.some(e=>e.price==="Sold out"&&e.venue==="Artichoke Community Music"));
+ assert(!reviewedListeningBill(nye.find(e=>e.venue==="The Spare Room")).rosterComplete);
+ assert(!reviewedListeningBill(nye.find(e=>e.venue==="Hostel Cafe")).rosterComplete);
+ const three=prepared.find(e=>e.title==="The Three Ds and Jill Townley");
+ assert.equal(three.musicLineup.filter(x=>program.playerType(x)).length,1);
+ const a=coverage(added,"2026-12-29");
+ assert.equal(a.windows.P0.occurrences,1);assert.equal(a.windows.P1.occurrences,5);assert.equal(a.windows.P2.occurrences,7);
+ assert.equal(a.windows.P2.playableArtistOccurrences,7);assert.equal(a.windows.P2.withPlayer,4);
+ console.log("PASS — 13 original dated performances, seven credited player IDs, no speculative roster or cancellation");
 }
