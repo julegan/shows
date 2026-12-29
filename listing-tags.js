@@ -3809,6 +3809,340 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "void-dancer-seattle": {
+    "name": "Void Dancer",
+    "url": "https://voiddancer.bandcamp.com/album/sorrow-from-self-undoing",
+    "identityUrls": [
+      "https://voiddancer.bandcamp.com/",
+      "https://voiddancer.bandcamp.com/album/prone-burial"
+    ],
+    "basis": "The Six describes melodic death metal from north of Seattle; artist catalog explicitly identifies Seattle, Washington, melodic death metal.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://voiddancer.bandcamp.com/album/prone-burial"
+  },
+  "chopping-block-wa": {
+    "name": "Chopping Block",
+    "url": "https://choppingxblock.bandcamp.com/album/nowhere-to-run",
+    "identityUrls": [
+      "https://choppingxblock.bandcamp.com/"
+    ],
+    "basis": "Black Water calendar identifies WA; official Indecision label confirms Seattle hardcore band and links exact Bandcamp profile.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.indecisionrecords.com/bands/chopping-block"
+  },
+  "culprit-eugene": {
+    "name": "Cülprit",
+    "url": "https://culpritnwhc.bandcamp.com/",
+    "identityUrls": [
+      "https://culpritnwhc.bandcamp.com/community"
+    ],
+    "basis": "Black Water bill names Culprit; KPCR date-specific lineup uses CÜLPRIT and artist profile identifies Eugene Northwest hardcore.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://culpritnwhc.bandcamp.com/"
+  },
+  "remo-drive": {
+    "name": "Remo Drive",
+    "url": "https://remodrive.bandcamp.com/album/greatest-hits",
+    "identityUrls": [
+      "https://remodrive.bandcamp.com/"
+    ],
+    "basis": "Original Zum festival billing names Remo Drive; artist label Epitaph identifies the Minnesota brothers and album. Official ticketing elsewhere explicitly advertises their February two-piece tour.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.epitaph.com/collections/remo-drive"
+  },
+  "somna-pdx": {
+    "name": "Somna",
+    "url": "https://somnapdx.bandcamp.com/album/somna",
+    "identityUrls": [
+      "https://somnapdx.bandcamp.com/"
+    ],
+    "basis": "Exact No Fun bill links the Portland Somna profile; not the trance namesake.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke"
+  },
+  "the-slow-blade-pdx": {
+    "name": "The Slow Blade",
+    "url": "https://theslowbladepdx.bandcamp.com/album/there-is-no-other-shore",
+    "identityUrls": [
+      "https://theslowbladepdx.bandcamp.com/"
+    ],
+    "basis": "Exact No Fun bill links Portland stoner-metal group.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke"
+  },
+  "death-smoke-pdx": {
+    "name": "Death Smoke",
+    "url": "https://deathsmoke.bandcamp.com/album/basement-demos",
+    "identityUrls": [
+      "https://deathsmoke.bandcamp.com/"
+    ],
+    "basis": "Exact No Fun bill links Death Smoke profile.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke"
+  },
+  "thee-cormans": {
+    "name": "The Cormans",
+    "url": "https://totalpunkrecords.bandcamp.com/album/mingo-7",
+    "identityUrls": [],
+    "basis": "Total Punk presents the exact Kenton bill; the same label credits THEE CORMANS on Mingo 7-inch.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://totalpunkrecords.bandcamp.com/album/mingo-7"
+  },
+  "gunk-pdx-sludge": {
+    "name": "Gunk",
+    "url": "https://gunk.bandcamp.com/",
+    "identityUrls": [],
+    "basis": "The Six identifies Portland sludge group; catalog identifies GUNK.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by"
+  },
+  "robots-of-the-ancient-world": {
+    "name": "Robots of the Ancient World",
+    "url": "https://robotsoftheancientworld.bandcamp.com/",
+    "identityUrls": [
+      "https://smallstone.bandcamp.com/album/3737"
+    ],
+    "basis": "Venue describes Portland heavy psych/doom and the published label premiere confirms same group.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://theobelisk.net/obelisk/2023/10/24/robots-of-the-ancient-world-3737-holy-ghost-premiere/"
+  },
+  "viral-tyrant-pdx": {
+    "name": "Viral Tyrant",
+    "url": "https://viraltyrant.bandcamp.com/album/vultures-like-you",
+    "identityUrls": [
+      "https://viraltyrant.bandcamp.com/"
+    ],
+    "basis": "The Six and Portland sludge artist's credited Ripple release match.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://viraltyrant.bandcamp.com/album/vultures-like-you"
+  },
+  "smoker-pnw-sludge": {
+    "name": "Smoker",
+    "url": "https://smokersludge.bandcamp.com/album/the-final-crime",
+    "identityUrls": [
+      "https://smokersludge.bandcamp.com/"
+    ],
+    "basis": "The Six prose names Smoker on heavy Northwest bill; artist's credited sludge release matches.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://smokersludge.bandcamp.com/album/the-final-crime"
+  },
+  "lesser-demons-pdx": {
+    "name": "Lesser Demons",
+    "url": "https://lesserdemonspdx.bandcamp.com/music",
+    "identityUrls": [
+      "https://lesserdemonspdx.bandcamp.com/"
+    ],
+    "basis": "The Six identifies Portland alternative-rock band; catalog matches.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w"
+  },
+  "wet-temple": {
+    "name": "Wet Temple",
+    "url": "https://wettemple.bandcamp.com/album/wet-temple",
+    "identityUrls": [
+      "https://wettemple.bandcamp.com/"
+    ],
+    "basis": "Original Six Northwest metal bill and credited artist release corroborate identity.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://wettemple.bandcamp.com/album/wet-temple"
+  },
+  "slither-pdx": {
+    "name": "Slither",
+    "url": "https://slitherpdx.bandcamp.com/",
+    "identityUrls": [],
+    "basis": "Original Six Northwest heavy bill identifies Slither; local artist catalog matches.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w"
+  },
+  "thief-dark-electronic": {
+    "name": "Thief",
+    "url": "https://thief-official.bandcamp.com/album/sermons-from-the-pit",
+    "identityUrls": [
+      "https://thief-official.bandcamp.com/",
+      "https://thief-official.bandcamp.com/album/sermons-from-the-pit"
+    ],
+    "basis": "Artist official site lists Portland date and explicitly links its Bandcamp catalog.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.thiefsounds.com/"
+  },
+  "snakes-of-russia": {
+    "name": "Snakes of Russia",
+    "url": "https://snakesofrussia.bandcamp.com/track/permanent",
+    "identityUrls": [
+      "https://snakesofrussia.bandcamp.com/"
+    ],
+    "basis": "Thief official tour with Snakes of Russia and the artist's own dark electronic catalog identify same act.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://snakesofrussia.com/"
+  },
+  "carrion-empire": {
+    "name": "Carrion Empire",
+    "url": "https://carrionempire.bandcamp.com/",
+    "identityUrls": [],
+    "basis": "Artist-linked Verboden event names Carrion Empire; exact distinctive credited catalog matches.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://verbodentickets.com/events/evt-c38c5815"
+  },
+  "folian-pdx": {
+    "name": "Folian",
+    "url": "https://folian.bandcamp.com/",
+    "identityUrls": [],
+    "basis": "Artist-linked Portland bill and Portland Folian credit match.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.decibelmagazine.com/2020/01/06/track-premiere-folian-go-alone/"
+  },
+  "giallo-mn": {
+    "name": "Giallo",
+    "url": "https://giallovictim.bandcamp.com/album/giallo",
+    "identityUrls": [
+      "https://giallovictim.bandcamp.com/",
+      "https://damienrecords666.bandcamp.com/album/8-song-e-p"
+    ],
+    "basis": "Black Water calendar specifies MN; artist interview confirms Minneapolis hardcore.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.noecho.net/band-spotlights/giallo-hardcore-band"
+  },
+  "dry-socket-pdx": {
+    "name": "Dry Socket",
+    "url": "https://drysocketpdx.bandcamp.com/album/sorry-for-your-loss",
+    "identityUrls": [
+      "https://drysocketpdx.bandcamp.com/",
+      "https://drysocketpdx.bandcamp.com/album/sorry-for-your-loss"
+    ],
+    "basis": "Black Water Portland bill and Portland hardcore record reviewed by MRR match.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/dry-socket/"
+  },
+  "world-i-hate-wi": {
+    "name": "World I Hate",
+    "url": "https://worldihate.bandcamp.com/album/years-of-lead",
+    "identityUrls": [
+      "https://worldihate.bandcamp.com/",
+      "https://worldihate.bandcamp.com/album/years-of-lead"
+    ],
+    "basis": "Black Water specifies Wisconsin; Milwaukee artist catalog and MRR release corroborate identity.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/world-i-hate/"
+  },
+  "all-out-pdx": {
+    "name": "All Out",
+    "url": "https://alloutpdx.bandcamp.com/album/loud-fast-rude",
+    "identityUrls": [
+      "https://alloutpdx.bandcamp.com/"
+    ],
+    "basis": "Original Dante's bill names All Out; Portland artist catalog and album-release context match.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://alloutpdx.bandcamp.com/album/loud-fast-rude"
+  },
+  "not-here-pdx": {
+    "name": "Not Here",
+    "url": "https://notherepdx.bandcamp.com/album/self-entitled",
+    "identityUrls": [
+      "https://notherepdx.bandcamp.com/"
+    ],
+    "basis": "Dante's title uses Not Here and detailed artist listing Not Here Anymore; Portland artist catalog matches.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://notherepdx.bandcamp.com/album/self-entitled"
+  },
+  "proleterror-pdx": {
+    "name": "Proleterror",
+    "url": "https://proleterror.bandcamp.com/",
+    "identityUrls": [],
+    "basis": "Original Dante's bill names distinct Portland punk act; credited artist catalog matches.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://proleterror.bandcamp.com/"
+  },
+  "scontro-pdx": {
+    "name": "Scontro",
+    "url": "https://scontro.bandcamp.com/album/what-else-can-i-do",
+    "identityUrls": [
+      "https://scontro.bandcamp.com/",
+      "https://razorrecords.bandcamp.com/album/scontro-what-else-can-i-do"
+    ],
+    "basis": "Dante's bill names Scontro; MRR corroborates Portland punk group and RazorRecords release.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/scontro/"
+  },
+  "the-crawlers-pdx": {
+    "name": "The Crawlers",
+    "url": "https://amokrecords1.bandcamp.com/album/the-crawlers-planned-obsolescence-e-p",
+    "identityUrls": [
+      "https://amokrecords1.bandcamp.com/album/the-crawlers-planned-obsolescence-e-p"
+    ],
+    "basis": "Exact No Fun event directly links Amok release; MRR verifies Portland band and release.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/the-crawlers/"
+  },
+  "no-red-flags-pdx": {
+    "name": "No Red Flags",
+    "url": "https://noredflags.bandcamp.com/album/cascadia",
+    "identityUrls": [
+      "https://noredflags.bandcamp.com/"
+    ],
+    "basis": "Original No Fun bill links exact artist profile.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin"
+  },
+  "velvet-merkin-pdx": {
+    "name": "Velvet Merkin",
+    "url": "https://volumebomb.bandcamp.com/track/gentrification",
+    "identityUrls": [],
+    "basis": "Original No Fun bill links this exact label track; do not substitute a label compilation for artist-level player.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin"
+  },
+  "sea-moss-pdx": {
+    "name": "Sea Moss",
+    "url": "https://seeseamoss.bandcamp.com/",
+    "identityUrls": [],
+    "basis": "Zum label both identifies Portland noise duo and publishes exact festival date.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.zumonline.com/collections/sea-moss"
+  },
+  "god-boat-pdx": {
+    "name": "God Boat",
+    "url": "https://godboat.bandcamp.com/",
+    "identityUrls": [],
+    "basis": "Exact Zum festival roster and credited Portland project catalog corroborate distinctive act.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://godboat.bandcamp.com/"
+  },
+  "impermanence-pdx": {
+    "name": "Impermanence",
+    "url": "https://impermanencepdx.bandcamp.com/album/8-song-eulogy",
+    "identityUrls": [
+      "https://impermanencepdx.bandcamp.com/"
+    ],
+    "basis": "Zum names duo; artist profile explicitly identifies Portland two-piece hardcore.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://impermanencepdx.bandcamp.com/album/8-song-eulogy"
+  },
+  "peter-and-craig": {
+    "name": "Peter & Craig",
+    "url": "https://peterandcraig.bandcamp.com/album/were-gonna-kill-you",
+    "identityUrls": [
+      "https://peterandcraig.bandcamp.com/"
+    ],
+    "basis": "Zum exact roster and credited two-piece band release matching distinctive name.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://peterandcraig.bandcamp.com/album/were-gonna-kill-you"
+  },
+  "2uo-mike-gamble": {
+    "name": "2UO",
+    "url": "https://mikegamble.bandcamp.com/album/2uo",
+    "identityUrls": [],
+    "basis": "Zum festival roster and credited duo release with same distinctive name.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://mikegamble.bandcamp.com/album/2uo"
+  },
+  "rheumatoid-trapezoid": {
+    "name": "Rheumatoid Trapezoid",
+    "url": "https://rheumatoidtrapezoid.bandcamp.com/album/mercy-your-rancid-soul",
+    "identityUrls": [],
+    "basis": "Exact distinctive Zum festival billing and credited catalog match.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://rheumatoidtrapezoid.bandcamp.com/album/mercy-your-rancid-soul"
+  },
   "under-the-deku-tree-pdx": {
     "name": "Under the Deku Tree",
     "url": "https://underthedt.bandcamp.com/album/under-the-deku-tree",
@@ -6987,7 +7321,17 @@
       "Hardcore"
     ],
     "url": "https://www.blackflagband.com/",
-    "basis": "The official band biography describes its American hardcore origins."
+    "basis": "The official band biography describes its American hardcore origins.",
+    "bandcampResearch": {
+      "status": "not-found",
+      "checkedAt": "2026-12-28",
+      "recheckAfter": "2027-03-28",
+      "evidenceUrls": [
+        "https://www.blackflagband.com/",
+        "https://www.sstsuperstore.com/"
+      ],
+      "note": "No authoritative artist- or label-managed Bandcamp release located. Official band and SST catalog checked; unrelated namesakes, covers and unofficial uploads excluded. This records a research outcome, not absence."
+    }
   },
   "saidan": {
     "name": "Saidan",
@@ -9318,6 +9662,434 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+{
+  "occurrences": [
+    {
+      "id": "pdx-subvert-6b1cc1a3bb17933880ecb462",
+      "title": "The Crawlers / No Red Flags / Velvet Merkin",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
+      "date": "2027-01-22"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original venue links all three acts, including exact Velvet Merkin track.",
+  "acts": [
+    {
+      "name": "The Crawlers",
+      "artistId": "the-crawlers-pdx",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.maximumrocknroll.com/band/the-crawlers/",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
+    },
+    {
+      "name": "No Red Flags",
+      "artistId": "no-red-flags-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Velvet Merkin",
+      "artistId": "velvet-merkin-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.nofunportland.com/events/the-crawlers-no-red-flags-velvet-merkin",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-dantes-2027-01-22-deed056645eb",
+      "title": "All Out (album release) / Not Here (album release) / Proleterror / Scontro",
+      "venue": "Dante's",
+      "url": "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/",
+      "date": "2027-01-22"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "All four artists on original venue page; support not omitted.",
+  "acts": [
+    {
+      "name": "All Out",
+      "artistId": "all-out-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://alloutpdx.bandcamp.com/album/loud-fast-rude",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Not Here",
+      "aliases": [
+        "Not Here Anymore"
+      ],
+      "artistId": "not-here-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://notherepdx.bandcamp.com/album/self-entitled",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Proleterror",
+      "artistId": "proleterror-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://proleterror.bandcamp.com/",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Scontro",
+      "artistId": "scontro-pdx",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.maximumrocknroll.com/band/scontro/",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-hawthorne-theatre-2027-01-20-5a511860449a",
+      "title": "Black Flag",
+      "venue": "Hawthorne Theatre",
+      "url": "https://hawthornetheatre.com/event/black-flag-3/hawthorne-theatre/portland-oregon/",
+      "date": "2027-01-20"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://hawthornetheatre.com/event/black-flag-3/hawthorne-theatre/portland-oregon/",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": false,
+  "notes": "Hawthorne Theatre confirms headliner only; support roster unverified.",
+  "acts": [
+    {
+      "name": "Black Flag",
+      "artistId": "black-flag",
+      "status": "searched-unverified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.blackflagband.com/",
+      "note": "Official/label catalog search found no authoritative Bandcamp release. Recheck on registry date; never infer absence."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-black-water-2027-01-17-aaf414a64d88",
+      "title": "GIALLO (MN) / DRY SOCKET / WORLD I HATE (WI) / CULPRIT / CHOPPING BLOCK (WA)",
+      "venue": "Black Water",
+      "url": "https://bar.blackwaterpdx.com/",
+      "date": "2027-01-17"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://bar.blackwaterpdx.com/",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": false,
+  "notes": "Original Dec 27 calendar capture establishes five names; current venue detail not independently reopenable. Nothing asserted about additions or current time.",
+  "acts": [
+    {
+      "name": "Giallo",
+      "artistId": "giallo-mn",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.noecho.net/band-spotlights/giallo-hardcore-band",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
+    },
+    {
+      "name": "Dry Socket",
+      "artistId": "dry-socket-pdx",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.maximumrocknroll.com/band/dry-socket/",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
+    },
+    {
+      "name": "World I Hate",
+      "artistId": "world-i-hate-wi",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.maximumrocknroll.com/band/world-i-hate/",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
+    },
+    {
+      "name": "Cülprit",
+      "artistId": "culprit-eugene",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://culpritnwhc.bandcamp.com/",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified.",
+      "aliases": [
+        "Culprit"
+      ]
+    },
+    {
+      "name": "Chopping Block",
+      "artistId": "chopping-block-wa",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.noecho.net/features/chopping-block-nowhere-to-run",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "review-azoth-thief-snakes-of-russia-2027-01-16",
+      "title": "Thief / Snakes of Russia / Carrion Empire / Folian / DJ Proxis",
+      "venue": "AZØTH",
+      "url": "https://verbodentickets.com/events/evt-c38c5815",
+      "date": "2027-01-16"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://verbodentickets.com/events/evt-c38c5815",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Artist tour and promoter ticket page agree; every billed performer tracked.",
+  "acts": [
+    {
+      "name": "Thief",
+      "artistId": "thief-dark-electronic",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.thiefsounds.com/",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
+    },
+    {
+      "name": "Snakes of Russia",
+      "artistId": "snakes-of-russia",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://snakesofrussia.com/",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Carrion Empire",
+      "artistId": "carrion-empire",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://verbodentickets.com/events/evt-c38c5815",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Folian",
+      "artistId": "folian-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.decibelmagazine.com/2020/01/06/track-premiere-folian-go-alone/",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "DJ Proxis",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "note": "Original promoter spells Proxis; alternate Proqxis spelling and candidate release not established as same performer.",
+      "researchUrl": "https://verbodentickets.com/events/evt-c38c5815"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-the-six-2027-01-16-3f8b6c5a1328",
+      "title": "Lesser Demons w/ Void Dancer and Wet Temple + Slither",
+      "venue": "The Six (Midnight PDX Bar)",
+      "url": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+      "date": "2027-01-16"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original show roster complete; all four recording identities corroborated, numeric player IDs remain open.",
+  "acts": [
+    {
+      "name": "Lesser Demons",
+      "artistId": "lesser-demons-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Void Dancer",
+      "artistId": "void-dancer-seattle",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://voiddancer.bandcamp.com/album/prone-burial",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Wet Temple",
+      "artistId": "wet-temple",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://wettemple.bandcamp.com/album/wet-temple",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Slither",
+      "artistId": "slither-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-the-six-2027-01-15-658a17f320c9",
+      "title": "Gunk / Robots of the Ancient World / Viral Tyrant / Smoker",
+      "venue": "The Six (Midnight PDX Bar)",
+      "url": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
+      "date": "2027-01-15"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Full venue roster; signed premiere player not reused as unrestricted embed.",
+  "acts": [
+    {
+      "name": "Gunk",
+      "artistId": "gunk-pdx-sludge",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Robots of the Ancient World",
+      "artistId": "robots-of-the-ancient-world",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://theobelisk.net/obelisk/2023/10/24/robots-of-the-ancient-world-3737-holy-ghost-premiere/",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Viral Tyrant",
+      "artistId": "viral-tyrant-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://viraltyrant.bandcamp.com/album/vultures-like-you",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Smoker",
+      "artistId": "smoker-pnw-sludge",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://smokersludge.bandcamp.com/album/the-final-crime",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
+      "title": "ASILO: Portland Goth Club",
+      "venue": "The Six (Midnight PDX Bar)",
+      "url": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+      "date": "2027-01-08"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original dated club bill lists all three DJs; no guessed recordings.",
+  "acts": [
+    {
+      "name": "Final Girl",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "note": "Original venue names DJ; no unambiguous recording identity verified.",
+      "researchUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9"
+    },
+    {
+      "name": "LISSEX",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "note": "Original venue names DJ; no unambiguous recording identity verified.",
+      "researchUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9"
+    },
+    {
+      "name": "Dead Steady",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "note": "Original venue names DJ; no unambiguous recording identity verified.",
+      "researchUrl": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
+      "id": "auto-kenton-club-2027-01-15-5b6b1e1be958",
+      "title": "Total Punk Presents The Cormans-Rainbow Bridge Dj Sets from Filth Queen-Noise Annoys Total Junk Souvenir Shop",
+      "venue": "Kenton Club",
+      "url": "https://www.kentonclub.com/",
+      "date": "2027-01-15"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://www.kentonclub.com/",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Bands and DJ sets included; no time published.",
+  "acts": [
+    {
+      "name": "The Cormans",
+      "aliases": [
+        "Thee Cormans"
+      ],
+      "artistId": "thee-cormans",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://totalpunkrecords.bandcamp.com/album/mingo-7",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
+    },
+    {
+      "name": "Rainbow Bridge",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "note": "Original venue names performer; no unambiguous recording identity verified.",
+      "researchUrl": "https://www.kentonclub.com/"
+    },
+    {
+      "name": "Filth Queen",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "note": "Original venue names performer; no unambiguous recording identity verified.",
+      "researchUrl": "https://www.kentonclub.com/"
+    },
+    {
+      "name": "Noise Annoys",
+      "status": "identity-hold",
+      "checkedAt": "2026-12-28",
+      "note": "Original venue names performer; no unambiguous recording identity verified.",
+      "researchUrl": "https://www.kentonclub.com/"
+    }
+  ]
+},
   {
     "occurrences": [
       {
@@ -11502,22 +12274,23 @@
   ],
   "scope": "music",
   "sourceUrl": "https://aftontickets.com/event/buyticket/g3xlk7y7j6",
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "rosterComplete": true,
-  "notes": "Saint (Los Angeles) supports the record release. Recording identities and player IDs not established in this roster pass.",
+  "notes": "Prior original Afton roster retained; no new direct Afton confirmation.",
   "acts": [
     {
       "name": "asthelifeleavesyoureyes",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/g3xlk7y7j6"
+      "artistId": "as-the-life-leaves-your-eyes",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://asthelifeleavesyoureyes.bandcamp.com/album/you-left-a-sinner-covered-in-the-blood",
+      "note": "Existing artist identity matched to original record-release roster; numeric ID not verified."
     },
     {
       "name": "Saint",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
+      "note": "Los Angeles qualifier retained; ambiguous name, no confirmed recording.",
       "researchUrl": "https://aftontickets.com/event/buyticket/g3xlk7y7j6"
     }
   ]
@@ -11937,115 +12710,122 @@
     }
   ],
   "scope": "music",
-  "sourceUrl": "https://aftontickets.com/event/buyticket/27x0377dxd",
-  "checkedAt": "2026-12-27",
+  "sourceUrl": "https://www.zumonline.com/pages/shows",
+  "checkedAt": "2026-12-28",
   "rosterComplete": false,
-  "notes": "More acts TBA. Recording identities and player IDs not established in this roster pass.",
+  "notes": "Zum dated original label roster corroborates 14 prior names; Fry'd retained from prior organizer capture, not newly confirmed. More acts TBA.",
   "acts": [
     {
       "name": "Remo Drive",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "artistId": "remo-drive",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.epitaph.com/collections/remo-drive",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "Sea Moss",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "artistId": "sea-moss-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.zumonline.com/collections/sea-moss",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "God Boat",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "artistId": "god-boat-pdx",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://godboat.bandcamp.com/",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "Sleevies",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Recording identity unresolved.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     },
     {
       "name": "Impermanence",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "artistId": "impermanence-pdx",
+      "status": "player-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://noecho.net/band-spotlights/impermanence-hardcore-band-interview",
+      "note": "Published player ID and credited release cross-checked; playback availability not verified."
     },
     {
       "name": "Peter & Craig",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "artistId": "peter-and-craig",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://peterandcraig.bandcamp.com/album/were-gonna-kill-you",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "Lena Luca",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Recording identity unresolved.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     },
     {
       "name": "2UO",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "artistId": "2uo-mike-gamble",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://mikegamble.bandcamp.com/album/2uo",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "Franklin Gothic",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Recording identity unresolved.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     },
     {
       "name": "Lucidity",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Recording identity unresolved.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     },
     {
       "name": "Soft Rumble",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Recording identity unresolved.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     },
     {
       "name": "Fry'd",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Prior Afton roster retains name; not on current Zum roster and direct recheck failed.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     },
     {
       "name": "Rheumatoid Trapezoid",
-      "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "artistId": "rheumatoid-trapezoid",
+      "status": "link-verified",
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://rheumatoidtrapezoid.bandcamp.com/album/mercy-your-rancid-soul",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "Free the Internet",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Recording identity unresolved.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     },
     {
       "name": "Bear Spray",
       "status": "identity-hold",
-      "note": "Exact billed name confirmed; recording identity and player ID not established by this pass.",
-      "checkedAt": "2026-12-27",
-      "researchUrl": "https://aftontickets.com/event/buyticket/27x0377dxd"
+      "checkedAt": "2026-12-28",
+      "note": "Recording identity unresolved.",
+      "researchUrl": "https://www.zumonline.com/pages/shows"
     }
   ]
 },
@@ -15346,24 +16126,33 @@
   ],
   "scope": "music",
   "sourceUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-28",
   "rosterComplete": true,
-  "notes": "Original dated venue page identifies roster; source-provided artist links preserved. Unannounced artists and unverified player IDs remain open.",
+  "notes": "All three artist links directly corroborated by the original venue. Player IDs remain open.",
   "acts": [
     {
       "name": "Somna",
+      "artistId": "somna-pdx",
       "status": "link-verified",
-      "researchUrl": "https://somnapdx.bandcamp.com/"
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "The Slow Blade",
+      "artistId": "the-slow-blade-pdx",
       "status": "link-verified",
-      "researchUrl": "https://theslowbladepdx.bandcamp.com/"
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     },
     {
       "name": "Death Smoke",
+      "artistId": "death-smoke-pdx",
       "status": "link-verified",
-      "researchUrl": "https://deathsmoke.bandcamp.com/"
+      "checkedAt": "2026-12-28",
+      "researchUrl": "https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke",
+      "note": "Artist identity and credited catalog verified; numeric player ID not verified."
     }
   ]
 },
