@@ -188,6 +188,78 @@
     "evidenceUrl": "https://stevedrizos.com/",
     "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/track=1398046188/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
   },
+  "chopping-block-wa": {
+    "name": "Chopping Block",
+    "release": "Nowhere To Run",
+    "albumId": "909762285",
+    "checkedAt": "2026-12-28",
+    "url": "https://choppingxblock.bandcamp.com/album/nowhere-to-run",
+    "evidenceUrl": "https://www.noecho.net/features/chopping-block-nowhere-to-run",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=909762285/size=large/bgcol=ffffff/linkcol=f171a2/tracklist=false/transparent=true/"
+  },
+  "impermanence-pdx": {
+    "name": "Impermanence",
+    "release": "8-SONG EULOGY",
+    "albumId": "221912921",
+    "checkedAt": "2026-12-28",
+    "url": "https://impermanencepdx.bandcamp.com/album/8-song-eulogy",
+    "evidenceUrl": "https://noecho.net/band-spotlights/impermanence-hardcore-band-interview",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=221912921/size=large/bgcol=ffffff/linkcol=f171a2/tracklist=false/transparent=true/"
+  },
+  "thief-dark-electronic": {
+    "name": "Thief",
+    "release": "Sermons from the Pit",
+    "albumId": "3233655984",
+    "checkedAt": "2026-12-28",
+    "url": "https://thief-official.bandcamp.com/album/sermons-from-the-pit",
+    "evidenceUrl": "https://www.thiefsounds.com/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=3233655984/size=large/bgcol=333333/linkcol=e32c14/tracklist=false/transparent=true/"
+  },
+  "giallo-mn": {
+    "name": "Giallo",
+    "release": "8 Song E.P.",
+    "albumId": "1986779723",
+    "checkedAt": "2026-12-28",
+    "url": "https://damienrecords666.bandcamp.com/album/8-song-e-p",
+    "evidenceUrl": "https://www.noecho.net/band-spotlights/giallo-hardcore-band",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/album=1986779723/size=large/bgcol=ffffff/linkcol=f171a2/tracklist=false/track=1580741545/transparent=true/"
+  },
+  "dry-socket-pdx": {
+    "name": "Dry Socket",
+    "release": "Sorry For Your Loss",
+    "albumId": "2444329471",
+    "checkedAt": "2026-12-28",
+    "url": "https://drysocketpdx.bandcamp.com/album/sorry-for-your-loss",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/dry-socket/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2444329471/size=small/bgcol=ffffff/linkcol=0687f5/"
+  },
+  "world-i-hate-wi": {
+    "name": "World I Hate",
+    "release": "Years Of Lead",
+    "albumId": "1881944461",
+    "checkedAt": "2026-12-28",
+    "url": "https://worldihate.bandcamp.com/album/years-of-lead",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/world-i-hate/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1881944461/size=small/bgcol=ffffff/linkcol=0687f5/"
+  },
+  "scontro-pdx": {
+    "name": "Scontro",
+    "release": "What Else Can I Do?",
+    "albumId": "1730941871",
+    "checkedAt": "2026-12-28",
+    "url": "https://razorrecords.bandcamp.com/album/scontro-what-else-can-i-do",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/scontro/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1730941871/size=small/bgcol=ffffff/linkcol=0687f5/"
+  },
+  "the-crawlers-pdx": {
+    "name": "The Crawlers",
+    "release": "Planned Obsolescence E.P.",
+    "albumId": "2995865225",
+    "checkedAt": "2026-12-28",
+    "url": "https://amokrecords1.bandcamp.com/album/the-crawlers-planned-obsolescence-e-p",
+    "evidenceUrl": "https://www.maximumrocknroll.com/band/the-crawlers/",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2995865225/size=small/bgcol=ffffff/linkcol=0687f5/"
+  },
   "cryr-pdx": {
     "name": "CRYR",
     "release": "Empty Spaces",

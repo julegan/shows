@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-28",
   "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2740,
-  "addedOccurrences": 2,
-  "batchId": "auto-discovery-2026-12-28-184",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2742,
+  "addedOccurrences": 1,
+  "batchId": "2026-12-28-lookahead-reconciliation",
+  "editorialReview": "December 28 lookahead reconciliation; original-source evidence, stable occurrence IDs, explicitly retained holds.",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -464,11 +464,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-27-nye-original-reconciliation",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "trusted-original-2026-12-28",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 0,
+  "newLiveBills": 1,
   "newDjNights": 0,
-  "musicOccurrences": 1080
+  "musicOccurrences": 1083
 };
 window.SHOWS_EVENTS = [
   {
@@ -81720,7 +81724,7 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
     "title": "ASILO: Portland Goth Club",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Arkham ASILO · Final Girl, LISSEX, Dead Steady",
     "category": "Music",
     "tags": [
       "Source-listed Music",
@@ -81744,15 +81748,15 @@ window.SHOWS_EVENTS = [
     "venue": "The Six (Midnight PDX Bar)",
     "address": "3341 SE Belmont Street, Portland, OR 97214",
     "neighborhood": "Sunnyside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed. Darkwave, Goth, Industrial, EBM, Post-punk, Deathrock & everything in between ASILO: Portland Goth Club transforms into Gotham's notorious facility for the criminally insane!ARKHAM ASILO for one night only: Dress as your favorite villain and escape into the city's underground for",
+    "price": "$10",
+    "free": false,
+    "age": "21+",
+    "description": "Arkham-themed goth club with Final Girl and resident DJs LISSEX and Dead Steady. The original event lists 9 PM start; its prose and calendar end times differ, so no end time is asserted.",
     "source": "The Six (Midnight PDX Bar)",
     "url": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Original dated event or venue calendar reviewed; only explicitly confirmed fields updated",
     "sourceCategories": [
       "Music",
       "Post-punk",
@@ -81764,7 +81768,7 @@ window.SHOWS_EVENTS = [
         "name": "The Six (Midnight PDX Bar)",
         "url": "https://themidnightsocietypdx.net/the-sx/eetkpys52twwzy6x3rd93drrsh7hl9",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-28",
         "originalCategories": [
           "Music",
           "Post-punk",
@@ -81784,7 +81788,8 @@ window.SHOWS_EVENTS = [
       "origin": "official-venue-calendar",
       "credit": "The Midnight Society official dated event card",
       "usageApproved": null
-    }
+    },
+    "sourceBilling": "Final Girl • LISSEX • Dead Steady"
   },
   {
     "id": "auto-mississippi-polaris-2027-01-08-17afd51e0a1e",
@@ -87118,18 +87123,19 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-kenton-club-2027-01-15-5b6b1e1be958",
     "title": "Total Punk Presents The Cormans-Rainbow Bridge Dj Sets from Filth Queen-Noise Annoys Total Junk Souvenir Shop",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Total Punk presents The Cormans and Rainbow Bridge · DJ sets",
     "category": "Music",
     "tags": [
       "Source-listed Music",
       "Source-mentioned Punk",
       "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "DJ sets"
     ],
     "musicStyles": [
       "Punk"
     ],
-    "eventFormat": "unverified",
+    "eventFormat": "live",
     "classificationEvidence": "Event-specific source genre wording",
     "startTimeKind": "date-only",
     "startsAt": "2027-01-15T00:00:00-08:00",
@@ -87137,22 +87143,22 @@ window.SHOWS_EVENTS = [
     "venue": "Kenton Club",
     "address": "2025 N Kilpatrick St, Portland, OR 97217",
     "neighborhood": "Kenton",
-    "price": "See organizer for current admission",
+    "price": "$10 cover (venue default; confirm event admission)",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official Kenton Club roster lists the date, but no verified showtime. Midnight is a sorting anchor only. Official Kenton Club published upcoming show roster; schedule year verified by weekday and a 120-day rolling boundary. Check lineup and showtime with the venue. Individual event permalink is not available.",
+    "description": "Original Kenton Club January 15 calendar names The Cormans, Rainbow Bridge, DJs Filth Queen and Noise Annoys, and the Total Junk Souvenir Shop. No event-specific time or price published; the venue lists a default $10 cover.",
     "source": "Kenton Club",
     "url": "https://www.kentonclub.com/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-17",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Original dated event or venue calendar reviewed; only explicitly confirmed fields updated",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Kenton Club",
         "url": "https://www.kentonclub.com/",
         "kind": "organizer",
-        "checkedAt": "2026-12-17",
+        "checkedAt": "2026-12-28",
         "originalCategories": []
       }
     ],
@@ -87160,7 +87166,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "kenton-club",
       "method": "primary-source-collection"
-    }
+    },
+    "sourceBilling": "The Cormans • Rainbow Bridge • Filth Queen • Noise Annoys"
   },
   {
     "id": "auto-realm-pdx-2027-01-15-06c76ae65e17",
@@ -87987,14 +87994,14 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-the-six-2027-01-15-658a17f320c9",
-    "title": "Gunk w/ Robots of The Ancient world and Viral Tyrant + Smoker By",
-    "subtitle": "Source-discovered venue event · details need review",
+    "title": "Gunk / Robots of the Ancient World / Viral Tyrant / Smoker",
+    "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Source-mentioned Metal",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Metal"
     ],
     "musicStyles": [
       "Metal"
@@ -88012,12 +88019,12 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The original dated event explicitly distinguishes doors and music start. A night of Pacific Northwest heavy music spanning sludge, heavy psych, stoner rock and blackened doom. Gunk - PDX SLUDGE Robots of The Ancient World - Heavy Psych Stoner Rock Doom Metal Desert Rock Viral Tyrant - a powerful and compelling new voice not often seen in today's doom ",
+    "description": "The Six confirms four Pacific Northwest heavy acts: Gunk, Robots of the Ancient World, Viral Tyrant and Smoker. Doors 8:30 PM, music 9 PM. Admission and age not verified.",
     "source": "The Six (Midnight PDX Bar)",
     "url": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Original dated event or venue calendar reviewed; only explicitly confirmed fields updated",
     "sourceCategories": [
       "Music",
       "Metal"
@@ -88027,7 +88034,7 @@ window.SHOWS_EVENTS = [
         "name": "The Six (Midnight PDX Bar)",
         "url": "https://themidnightsocietypdx.net/the-sx/gunk-w-robots-of-the-ancient-world-and-viral-tyrant-smoker-by",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-28",
         "originalCategories": [
           "Music",
           "Metal"
@@ -88046,7 +88053,8 @@ window.SHOWS_EVENTS = [
       "origin": "official-venue-calendar",
       "credit": "The Midnight Society official dated event card",
       "usageApproved": null
-    }
+    },
+    "sourceBilling": "Gunk • Robots of the Ancient World • Viral Tyrant • Smoker"
   },
   {
     "id": "auto-holocene-2027-01-15-f5a4c47ef6fb",
@@ -88744,6 +88752,69 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-azoth-thief-snakes-of-russia-2027-01-16",
+    "title": "Thief / Snakes of Russia / Carrion Empire / Folian / DJ Proxis",
+    "category": "Music",
+    "eventFormat": "live",
+    "icon": "♫",
+    "subtitle": "Original event listing · editorial review",
+    "tags": [
+      "Source-listed Music",
+      "Live music",
+      "DJ sets",
+      "Industrial & EBM",
+      "Time needs confirmation"
+    ],
+    "musicStyles": [
+      "Industrial & EBM"
+    ],
+    "musicStyleEvidence": {
+      "basis": "Thief's official biography describes dark electronic music and industrial rhythms.",
+      "urls": [
+        "https://www.thiefsounds.com/"
+      ]
+    },
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "AZØTH",
+    "address": "NE Sandy Blvd & NE 87th Ave, Portland, OR",
+    "neighborhood": "Northeast Portland",
+    "price": "$15 advance advertised; ticket checkout currency and fees vary",
+    "free": false,
+    "age": "Not published",
+    "description": "Artist tour schedule and linked original Verboden ticket page confirm January 16 in Portland, listing 7 PM without separate doors/show semantics. Support: Carrion Empire, Folian and DJ Proxis. Organizer gives the NE Sandy/87th intersection, not a street number. Check organizer for exact entrance, admission and age.",
+    "source": "Verboden Tickets · artist-linked original listing",
+    "url": "https://verbodentickets.com/events/evt-c38c5815",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Artist tour schedule and artist-linked original event ticket page agree on date, venue and bill",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Verboden Tickets",
+        "url": "https://verbodentickets.com/events/evt-c38c5815",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      },
+      {
+        "name": "Thief official tour calendar",
+        "url": "https://www.thiefsounds.com/",
+        "kind": "artist",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://res.cloudinary.com/pkeolaxn/image/upload/v1793226301/verboden/e94a8d7d-fe8c-4593-8021-765b27d1d0f2.png",
+      "sourceUrl": "https://verbodentickets.com/events/evt-c38c5815",
+      "origin": "official-event-page",
+      "credit": "Original Verboden ticket listing",
+      "usageApproved": null
+    },
+    "addedIn": "2026-12-28-lookahead-reconciliation"
   },
   {
     "id": "auto-roseland-2027-01-16-cc924c660bea",
@@ -89592,15 +89663,15 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-the-six-2027-01-16-3f8b6c5a1328",
     "title": "Lesser Demons w/ Void Dancer and Wet Temple + Slither",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Source-mentioned Hardcore",
-      "Source-mentioned Metal",
-      "Source-mentioned Indie & alternative",
       "Source-confirmed show time",
-      "Source-listed live music"
+      "Source-listed live music",
+      "Hardcore",
+      "Metal",
+      "Indie & alternative"
     ],
     "musicStyles": [
       "Hardcore",
@@ -89620,12 +89691,12 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. The original dated event explicitly distinguishes doors and music start. A night of alternative rock, blackened metal, stoner doom, sludge and metallic post-hardcore from across the Pacific Northwest. Lesser Demons - Alternative rock from Portland, Oregon Void Dancer - From the dreary cascades just north of Seattle, WA - Drawing influence from melodea",
+    "description": "The Six confirms Lesser Demons, Void Dancer, Wet Temple and Slither. Doors 8:30 PM, music 9 PM. Admission and age not verified.",
     "source": "The Six (Midnight PDX Bar)",
     "url": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Original dated event or venue calendar reviewed; only explicitly confirmed fields updated",
     "sourceCategories": [
       "Music",
       "Hardcore",
@@ -89637,7 +89708,7 @@ window.SHOWS_EVENTS = [
         "name": "The Six (Midnight PDX Bar)",
         "url": "https://themidnightsocietypdx.net/the-sx/a2jcnnvzx51i36ytstlqngvb58at2w",
         "kind": "organizer",
-        "checkedAt": "2026-12-21",
+        "checkedAt": "2026-12-28",
         "originalCategories": [
           "Music",
           "Hardcore",
@@ -89658,20 +89729,23 @@ window.SHOWS_EVENTS = [
       "origin": "official-venue-calendar",
       "credit": "The Midnight Society official dated event card",
       "usageApproved": null
-    }
+    },
+    "sourceBilling": "Lesser Demons • Void Dancer • Wet Temple • Slither"
   },
   {
     "id": "auto-black-water-2027-01-17-aaf414a64d88",
     "title": "GIALLO (MN) / DRY SOCKET / WORLD I HATE (WI) / CULPRIT / CHOPPING BLOCK (WA)",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Original venue calendar · showtime unverified",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Live music",
+      "Hardcore",
+      "Time needs confirmation"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Hardcore"
+    ],
+    "eventFormat": "live",
     "classificationEvidence": "No verified event type or genre",
     "startTimeKind": "date-only",
     "startsAt": "2027-01-17T00:00:00-08:00",
@@ -89682,10 +89756,10 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Date confirmed by venue; no time published Official Black Water public calendar entry",
+    "description": "Black Water’s original December 27 calendar capture lists Giallo (MN), Dry Socket, World I Hate (WI), Culprit and Chopping Block (WA) for January 17. Live hardcore classification is corroborated by artist sources; current venue calendar detail could not be independently reopened. Showtime, admission and age remain unverified.",
     "source": "Black Water",
     "url": "https://bar.blackwaterpdx.com/",
-    "icon": "◇",
+    "icon": "♫",
     "sourceCheckedAt": "2026-12-27",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
@@ -89702,7 +89776,15 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "black-water",
       "method": "primary-source-collection"
-    }
+    },
+    "musicStyleEvidence": {
+      "basis": "Minneapolis Giallo's artist interview and Portland Dry Socket's credited catalog identify hardcore; Black Water original calendar captured the dated roster December 27.",
+      "urls": [
+        "https://www.noecho.net/band-spotlights/giallo-hardcore-band",
+        "https://drysocketpdx.bandcamp.com/"
+      ]
+    },
+    "sourceBilling": "Giallo • Dry Socket • World I Hate • Culprit • Chopping Block"
   },
   {
     "id": "auto-mission-theater-2027-01-17-1b2d51442cdf",
@@ -91176,36 +91258,39 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-hawthorne-theatre-2027-01-20-5a511860449a",
     "title": "Black Flag",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
     "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music",
+      "Hardcore"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "startTimeKind": "listed",
+    "musicStyles": [
+      "Hardcore"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
     "startsAt": "2027-01-20T20:00:00-08:00",
     "endsAt": null,
     "venue": "Hawthorne Theatre",
-    "neighborhood": "Not confirmed",
+    "neighborhood": "Hawthorne",
     "price": "See organizer for current admission",
     "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Venue event-detail page explicitly publishes the full date, year and performance time Official Hawthorne Theatre dated event page; verify the time, format and status before approval",
+    "age": "All ages",
+    "description": "Mammoth NW presents Black Flag. Original Hawthorne Theatre detail confirms the January 20 8 PM show and all ages; doors, price and any support acts have not been verified.",
     "source": "Hawthorne Theatre",
     "url": "https://hawthornetheatre.com/event/black-flag-3/hawthorne-theatre/portland-oregon/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-10-21",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Original dated event or venue calendar reviewed; only explicitly confirmed fields updated",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Hawthorne Theatre",
         "url": "https://hawthornetheatre.com/event/black-flag-3/hawthorne-theatre/portland-oregon/",
         "kind": "organizer",
-        "checkedAt": "2026-10-21",
+        "checkedAt": "2026-12-28",
         "originalCategories": []
       }
     ],
@@ -91220,7 +91305,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "hawthorne-theatre",
       "method": "primary-source-collection"
-    }
+    },
+    "address": "1507 SE 39th Ave, Portland, OR 97214"
   },
   {
     "id": "auto-mississippi-polaris-2027-01-20-afe7e20d71b7",
@@ -92568,39 +92654,42 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "auto-dantes-2027-01-22-deed056645eb",
-    "title": "ALL OUT - ALBUM RELEASE with Not Here (Album Release),",
-    "subtitle": "Source-discovered venue event · details need review",
+    "title": "All Out (album release) / Not Here (album release) / Proleterror / Scontro",
+    "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Source-confirmed show time",
+      "Source-listed live music",
+      "Punk"
     ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
+    "musicStyles": [
+      "Punk"
+    ],
+    "eventFormat": "live",
     "classificationEvidence": "Event-specific source wording",
-    "startTimeKind": "listed",
+    "startTimeKind": "show",
     "startsAt": "2027-01-22T20:00:00-08:00",
     "endsAt": null,
     "venue": "Dante's",
     "address": "350 W Burnside St, Portland, OR 97209",
     "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "price": "$14.94 listed",
+    "free": false,
+    "age": "21+",
+    "description": "Original Dante's event confirms All Out, Not Here (also billed as Not Here Anymore), Proleterror and Scontro, with album releases for All Out and Not Here. 7:30 PM doors, 8 PM show, $14.94 listed, ages 21+.",
     "source": "Dante's",
     "url": "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-12",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "Original dated event or venue calendar reviewed; only explicitly confirmed fields updated",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Dante's",
         "url": "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/",
         "kind": "organizer",
-        "checkedAt": "2026-12-12",
+        "checkedAt": "2026-12-28",
         "originalCategories": []
       }
     ],
@@ -92615,7 +92704,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "dantes",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2027-01-22T19:30:00-08:00",
+    "sourceBilling": "All Out • Not Here Anymore • Proleterror • Scontro"
   },
   {
     "id": "auto-mississippi-polaris-2027-01-22-d77d2cd833fe",
@@ -119511,6 +119602,55 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "als-den",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-alberta-rose-theatre-2027-03-07-2cc1f12b88c9",
+    "title": "Antonio Rey – Flamenco Guitar Master",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-03-07T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Rose Theatre",
+    "address": "3000 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Alberta Rose dated calendar month/year, weekday, exact room and separately labeled SHOW time; doors not substituted. Original theatre calendar; music style and format require event-specific editorial assessment.",
+    "source": "Alberta Rose Theatre",
+    "url": "https://albertarosetheatre.com/event/antonio-rey-flamenco-guitar-master-3/alberta-rose-theatre/portland-oregon/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-28",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Rose Theatre",
+        "url": "https://albertarosetheatre.com/event/antonio-rey-flamenco-guitar-master-3/alberta-rose-theatre/portland-oregon/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-28",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-28",
+    "discovery": {
+      "sourceId": "alberta-rose-theatre",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "alberta-rose-theatre"
     }
   },
   {

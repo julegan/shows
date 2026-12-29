@@ -7,6 +7,8 @@ const program = require("../program");
 const {eligible,reviewedArtistBill,reviewedListeningBill,listeningIdentityLeads} = require("../listing-tags");
 const {extractLineupCandidates} = require("./lineup-candidates");
 const offset = (from,day) => Math.round((Date.parse(day+"T12:00:00Z")-Date.parse(from+"T12:00:00Z"))/86400000);
+const nonActionable = status => ["player","embed-deferred","catalog-not-found"].includes(status);
+const unresolvedArtist = status => !["player","embed-needed","embed-deferred","catalog-not-found"].includes(status);
 const priority = days => days <= 1 ? "P0" : days <= 6 ? "P1" : days <= 18 ? "P2" : "P3+";
 function coverage(records, from) {
   const rows = program.prepare(records).filter(e => eligible(e) &&
@@ -68,6 +70,18 @@ function coverage(records, from) {
         for(const name of candidates) add({name},"research-needed");
       }
     }
+    // Negative research is reusable only for an exact established identity, and
+    // never overrides a subsequently verified catalog link or player.
+    for (const a of acts) {
+      const identity = identities.find(i=>i.artistId===a.artistId);
+      const research = identity?.bandcampResearch;
+      if (!research || research.status!=="not-found" || lineup.some(l=>l.artistId===a.artistId) ||
+          !/^\d{4}-\d{2}-\d{2}$/.test(research.checkedAt||"") ||
+          !/^\d{4}-\d{2}-\d{2}$/.test(research.recheckAfter||"") ||
+          research.checkedAt>from || research.recheckAfter<=research.checkedAt) continue;
+      a.status=from<research.recheckAfter?"catalog-not-found":"catalog-recheck-needed";
+      a.bandcampResearch=research;
+    }
     // Names in the queue may be homonyms. Prior research is a lead only;
     // the actual exact bill or verified profile link must establish continuity.
     for (const a of acts) {
@@ -92,7 +106,7 @@ function coverage(records, from) {
   const scopeHolds = rows.filter(e=>!reviewedIds.has(e.id) && e.category==="Unclassified" &&
     !reviewedListeningBill(e)).map(e=>({id:e.id,date:e.startsAt.slice(0,10),title:e.title,venue:e.venue,url:e.url,
       priority:priority(offset(from,e.startsAt.slice(0,10))),scope:"unreviewed",acts:[],actionableEmbeds:[],deferredEmbeds:[],unresolved:[],rosterUnverified:true}));
-  const reviewQueue = [...events.filter(e=>e.scope==="hold"||e.rosterUnverified||e.acts.some(a=>!["player","embed-deferred"].includes(a.status))),...scopeHolds]
+  const reviewQueue = [...events.filter(e=>e.scope==="hold"||e.rosterUnverified||e.acts.some(a=>!nonActionable(a.status))),...scopeHolds]
     .map(e=>({...e,startsAt:byId.get(e.id).startsAt,genreTier:program.featureTier(byId.get(e.id)),venuePreference:program.featureVenue(byId.get(e.id)).group}));
   const venueRank=e=>({preferred:0,scene:1,unregistered:1,secondary:2})[e.venuePreference]??1;
   reviewQueue.sort((a,b)=>a.date.localeCompare(b.date)||a.genreTier-b.genreTier||venueRank(a)-venueRank(b)||
@@ -103,7 +117,8 @@ function coverage(records, from) {
     linkOnlyArtistOccurrences:group.reduce((n,e)=>n+e.linkOnly.length,0),
     deferredEmbedArtistOccurrences:group.reduce((n,e)=>n+e.deferredEmbeds.length,0),
     actionableEmbedArtistOccurrences:group.reduce((n,e)=>n+e.actionableEmbeds.length,0),
-    unresolvedArtistOccurrences:group.reduce((n,e)=>n+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).length,0),
+    catalogResearchHoldArtistOccurrences:group.reduce((n,e)=>n+e.acts.filter(a=>a.status==="catalog-not-found").length,0),
+    unresolvedArtistOccurrences:group.reduce((n,e)=>n+e.acts.filter(a=>unresolvedArtist(a.status)).length,0),
     unverifiedRosters:group.filter(e=>e.rosterUnverified).length});
   const p0=events.filter(e=>e.priority==="P0");
   const listingIdentityEvidence = (e,a) => {
@@ -127,7 +142,7 @@ function coverage(records, from) {
   const p0ReviewComplete=p0Scope.every(e=>e.scope!=="unreviewed") &&
     p0.every(e=>e.reviewed&&!e.unreviewedNames.length);
   const p0Resolved=p0ReviewComplete && p0.every(e=>e.scope==="music"&&!e.rosterUnverified&&
-    e.acts.every(a=>["player","embed-deferred"].includes(a.status)));
+    e.acts.every(a=>nonActionable(a.status)));
   return {from,p0Scope,p0ReviewComplete,p0Resolved,reviewQueue,embedPunchList,totals:quantify(events),windows:Object.fromEntries(["P0","P1","P2","P3+"].map(w=>[w,quantify(events.filter(e=>e.priority===w))])),
     distinctLinkedArtists:new Set(events.flatMap(e=>[...e.playable,...e.linkOnly].map(a=>a.artistId))).size,
     distinctPlayableArtists:new Set(events.flatMap(e=>e.playable.map(a=>a.artistId))).size,events};
@@ -140,6 +155,7 @@ function report(c) {
     t.withPlayer+" / "+t.occurrences+" music/DJ occurrences offer at least one player; "+t.withBandcamp+" offer a player or verified Bandcamp link.",
     c.distinctPlayableArtists+" distinct matched playable artist IDs; "+c.distinctLinkedArtists+" distinct linked artist IDs (partial identity coverage).",
     t.linkOnlyArtistOccurrences+" linked artist appearances lack a verified embed ("+t.actionableEmbedArtistOccurrences+" actionable; "+t.deferredEmbedArtistOccurrences+" owner-deferred on ensemble bills); "+t.unresolvedArtistOccurrences+" named artist research obligations still need Bandcamp evidence or identity resolution; "+t.unverifiedRosters+" occurrences have unverified/incomplete rosters.",
+    t.catalogResearchHoldArtistOccurrences+" artist appearances have a current, date-limited no-catalog-found research outcome (not a claim of absence).",
     "These are partial-roster counts, not the percentage of all Bandcamp artists served. No absence of Bandcamp or current playback availability is inferred.","",
     "| Date priority | Music/DJ occurrences | With player | With Bandcamp link or player | Actionable embeds | Deferred embeds | Unverified rosters |",
     "|---|---:|---:|---:|---:|---:|---:|"];
@@ -151,13 +167,20 @@ function report(c) {
       (e.scope==="unreviewed"?" · scope unreviewed; establish whether music/DJ":"")+
       (e.actionableEmbeds.length?" · embed needed: "+e.actionableEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
       (e.deferredEmbeds.length?" · deferred individual recordings: "+e.deferredEmbeds.map(a=>safe(a.name)+" ("+a.url+")").join(", "):"")+
-      (e.acts.some(a=>!["player","embed-needed","embed-deferred"].includes(a.status))?" · Bandcamp/identity unverified: "+e.acts.filter(a=>!["player","embed-needed","embed-deferred"].includes(a.status)).map(a=>safe(a.name)+" ("+a.status+(a.checkedAt?", checked "+a.checkedAt:"")+(a.researchUrl?", evidence "+a.researchUrl:"")+(a.identityLeads?.length?", prior identity leads: "+a.identityLeads.map(x=>safe(x.artistId)+" "+x.url).join("; "):"")+")").join(", "):"")+
+      (e.acts.some(a=>unresolvedArtist(a.status))?" · Bandcamp/identity unverified: "+e.acts.filter(a=>unresolvedArtist(a.status)).map(a=>safe(a.name)+" ("+a.status+(a.checkedAt?", checked "+a.checkedAt:"")+(a.researchUrl?", evidence "+a.researchUrl:"")+(a.identityLeads?.length?", prior identity leads: "+a.identityLeads.map(x=>safe(x.artistId)+" "+x.url).join("; "):"")+")").join(", "):"")+
       (e.rosterUnverified?" · roster incomplete/unverified"+(e.unresolved.length?": "+e.unresolved.map(safe).join(", "):""):""));
+  }
+  lines.push("","## Dated catalog research outcomes — exact identity only","");
+  for (const e of c.events) for (const a of e.acts.filter(a=>a.bandcampResearch)) {
+    const r=a.bandcampResearch;
+    lines.push("- "+e.date+" · "+safe(a.name)+" · "+a.status+" · checked "+r.checkedAt+
+      " · recheck "+r.recheckAfter+" · "+safe(r.note)+" · "+r.evidenceUrls.join(" · "));
   }
   lines.push("","## P0 acceptance — every eligible occurrence","");
   lines.push("Scope decisions: "+c.p0Scope.filter(e=>e.scope!=="unreviewed").length+" / "+c.p0Scope.length+
     "; every named research obligation reviewed: "+(c.p0ReviewComplete?"yes":"no")+
     "; all actionable player/identity/roster gaps resolved: "+(c.p0Resolved?"yes":"no")+".");
+  lines.push("A current no-catalog-found outcome defers repeated catalog research until its recheck date; it is not a player and does not resolve incomplete rosters.");
   lines.push("Owner-deferred individual recordings are still direct links, never counted as players or globally resolved identities.");
   lines.push("A hold is an explicit outstanding obligation, never a claim that the artist lacks Bandcamp. Resolve actionable P0 gaps first; retain explicitly blocked gaps and continue identity research in later windows without marking P0 resolved.");
   for (const item of c.p0Scope) {
