@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-28",
-  "coverageThrough": "2027-12-07",
-  "totalOccurrences": 2742,
-  "addedOccurrences": 1,
-  "batchId": "2026-12-28-lookahead-reconciliation",
-  "editorialReview": "December 28 lookahead reconciliation; original-source evidence, stable occurrence IDs, explicitly retained holds.",
+  "sourceCheckedAt": "2026-12-29",
+  "coverageThrough": "2027-12-17",
+  "totalOccurrences": 2767,
+  "addedOccurrences": 25,
+  "batchId": "auto-discovery-2026-12-29-189",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -468,11 +468,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "trusted-original-2026-12-28",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "2026-12-28-lookahead-reconciliation",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 1,
+  "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 1083
+  "musicOccurrences": 1095
 };
 window.SHOWS_EVENTS = [
   {
@@ -71465,6 +71469,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-starday-tavern-2026-12-29-90124cf7e8f4",
+    "title": "DJ Nordictrak",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-29T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Starday Tavern",
+    "address": "6517 SE Foster Rd, Portland, OR 97206",
+    "neighborhood": "Foster-Powell",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Starday public Google calendar publishes the event start and timezone; verify whether this is doors or showtime Original venue calendar entry; lineup, genre, doors/show distinction and original event status require editorial verification",
+    "source": "Starday Tavern",
+    "url": "https://www.google.com/calendar/event?eid=YWE5MWRiOWZmMTMxNGFkMmFkNDc5M2Q5NWExMDIzM2QgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Starday Tavern",
+        "url": "https://www.google.com/calendar/event?eid=YWE5MWRiOWZmMTMxNGFkMmFkNDc5M2Q5NWExMDIzM2QgbTU5dmpodmN2MGlmbHB2Mmlrbm9xbG11cW9AZw",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "starday-tavern",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-high-water-2026-12-29-7c563399179a",
     "title": "Karaoke Night - Free!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -71911,6 +71959,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "high-water",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://www.treetix.com/templates/highwatermark/images/events/2026-12-30-204968-1000019539.png",
+      "sourceUrl": "https://www.treetix.com/event/204968/highwatermark",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
     }
   },
   {
@@ -77611,6 +77666,66 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-the-1905-2027-01-03-3b92bf0199b6",
+    "title": "Behind The Scene with The Christopher Brown Quartet — 1:00 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T13:00:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 52421 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. ++ PLEASE NOTE - THIS IS EVENT IS FOCUSED ON EDUCATION - PLEASE READ DESCRIPTION ++ Behind the Scene with the Christopher Brown Quartet Presented by Montavilla Jazz What does it take to become a great jazz musician? On the first Sunday of each month",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/14358/2027-01-03",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/14358/2027-01-03",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": [
+          "Jazz"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-14358/BehindTheScene-2027.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/14358/2027-01-03",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "52421",
+    "sourceShowId": "14358",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-01-03-289c9dfbd950",
     "title": "Mission Theater History & Art Tour",
     "subtitle": "Arts & culture",
@@ -79575,6 +79690,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-27",
     "discovery": {
       "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-revolution-hall-2027-01-06-43930a7ab625",
+    "title": "The People's Jam (FREE)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-06T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Show Bar at Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/95676374/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/95676374/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/42be0259a32e72be5bd1011caec215fb.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
   },
@@ -81560,6 +81726,57 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
+    "id": "auto-white-eagle-saloon-2027-01-08-42fca854bcd2",
+    "title": "Jerry's Pickle / Dead at the Eagle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "White Eagle Saloon",
+    "address": "836 N Russell St, Portland, OR 97227",
+    "neighborhood": "Eliot",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "White Eagle Saloon",
+    "url": "https://www.mcmenamins.com/events/279617-jerrys-pickle",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "White Eagle Saloon",
+        "url": "https://www.mcmenamins.com/events/279617-jerrys-pickle",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/JerrysPickle26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/279617-jerrys-pickle",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-showdown-2027-01-08-da243b1f84b5",
     "title": "Rose Gerber and The Lowtimers",
     "subtitle": "Source-discovered venue event · details need review",
@@ -81910,6 +82127,59 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems"
+  },
+  {
+    "id": "auto-coffin-club-2027-01-08-76487e5b3848",
+    "title": "DARK DANSE NITE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Shadows stretch across two dance floors, where DJs raise the dead spinning a rotating spellbook of darkwave, 80s, industrial, post-punk, goth, and other sounds from the other side. Descend into Th",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/dark-danse-nite-2027-01-08-the-coffin-portland-290b9d",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/dark-danse-nite-2027-01-08-the-coffin-portland-290b9d",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_88292-a34b0ff7e2247c3e60e1902116940f3459b2a5a49a3bdf90fc7aded3d61e82fd.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/dark-danse-nite-2027-01-08-the-coffin-portland-290b9d",
+      "origin": "official-event-page",
+      "credit": "Jan8 _IN.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "211068",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-realm-pdx-2027-01-09-eec6c92b2603",
@@ -86167,6 +86437,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-13-7bd42bb5b638",
+    "title": "Oubliette",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-13T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Portland's original exclusive Goth Night Oubliette is now once a month at The Coffin Club. Founded in 2005 Oubliette plays the best in Modern and classic Goth, Death Rock, Post Punk. Join us for a",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/oubliette-2027-01-13-the-coffin-portland-84645f",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/oubliette-2027-01-13-the-coffin-portland-84645f",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_43a8282ae3f121dbc7a55a6e95e76ef621c87b17377c7e1973053b665f85acee.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/oubliette-2027-01-13-the-coffin-portland-84645f",
+      "origin": "official-event-page",
+      "credit": "oubliette _IN.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "211102",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-realm-pdx-2027-01-14-6424cbccdab3",
     "title": "Rose City Afro House (Free Event)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -87421,6 +87744,63 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-twilight-2027-01-15-07fd18b6e105",
+    "title": "Dark Oz w/ Barely Man Enough, Dartgun & The Vignettes, Doombia",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "Dark Oz w/ Barely Man Enough, Dartgun & The Vignettes, Doombia",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-15T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Twilight Cafe and Bar",
+    "address": "832 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
+    "source": "Twilight Cafe and Bar",
+    "url": "https://www.twilightcafeandbar.com/event/470487/dark-oz-w-barely-man-enough-dartgun-the-vignettes-doombia",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470487/dark-oz-w-barely-man-enough-dartgun-the-vignettes-doombia",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://files.holdmyticket.com/image/upload/q_68,dn_72,f_auto/v6/uploads/flyers2/ner0mmskr7ih5xmxp5xj.jpg",
+      "sourceUrl": "https://www.twilightcafeandbar.com/event/470487/dark-oz-w-barely-man-enough-dartgun-the-vignettes-doombia",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "twilight",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-01-15-2a2413f2a1bf",
     "title": "Dark Side - A Piece for Assorted Lunatics — 8:00 PM show",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88160,6 +88540,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-coffin-club-2027-01-15-3ff7688a4e3d",
+    "title": "DJ Amargada",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-15T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Dj Amargada Darkwave • EBM • Industrial • Post-Punk GOTH EN ESPAÑOL A night of dark dance decadence Dress to kill or $10 cover at door",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/dj-amargada-2027-01-15-the-coffin-portland-3517df",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/dj-amargada-2027-01-15-the-coffin-portland-3517df",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_88354-487b9a5b23b88b77b99198662d503bc6de84bf8741e5bc8b419e27a040fd794a.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/dj-amargada-2027-01-15-the-coffin-portland-3517df",
+      "origin": "official-event-page",
+      "credit": "DRAFT3JAN15.jpg",
+      "usageApproved": null
+    },
+    "sourceEventId": "209743",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-45-east-2027-01-16-891fa70afae4",
     "title": "ANAMĒ",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88700,60 +89133,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-dantes-2027-01-16-d06529bf7f08",
-    "title": "WACKEN METAL BATTLE",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Source-mentioned Metal",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [
-      "Metal"
-    ],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-16T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Dante's",
-    "address": "350 W Burnside St, Portland, OR 97209",
-    "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
-    "source": "Dante's",
-    "url": "https://www.danteslive.com/tm-event/wacken-metal-battle/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-09",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Dante's",
-        "url": "https://www.danteslive.com/tm-event/wacken-metal-battle/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-09",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/69/47/23_Original.jpg?v=2",
-      "sourceUrl": "https://www.danteslive.com/tm-event/wacken-metal-battle/",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-09",
-    "discovery": {
-      "sourceId": "dantes",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "review-azoth-thief-snakes-of-russia-2027-01-16",
     "title": "Thief / Snakes of Russia / Carrion Empire / Folian / DJ Proxis",
     "category": "Music",
@@ -88815,6 +89194,60 @@ window.SHOWS_EVENTS = [
       "usageApproved": null
     },
     "addedIn": "2026-12-28-lookahead-reconciliation"
+  },
+  {
+    "id": "auto-dantes-2027-01-16-d06529bf7f08",
+    "title": "WACKEN METAL BATTLE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Metal",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Metal"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/wacken-metal-battle/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-09",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/wacken-metal-battle/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-09",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/69/47/23_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/wacken-metal-battle/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-09",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-roseland-2027-01-16-cc924c660bea",
@@ -89251,6 +89684,63 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "The Eye See You's • BLISTER • Sluzz"
   },
   {
+    "id": "auto-twilight-2027-01-16-0b8d802727dc",
+    "title": "The Pantry Boys w/ Thee Daywalkers, Bull Thistle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "The Pantry Boys w/ Thee Daywalkers, Bull Thistle",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Twilight Cafe and Bar",
+    "address": "832 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
+    "source": "Twilight Cafe and Bar",
+    "url": "https://www.twilightcafeandbar.com/event/470489/the-pantry-boys-w-thee-daywalkers-bull-thistle",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470489/the-pantry-boys-w-thee-daywalkers-bull-thistle",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://files.holdmyticket.com/image/upload/q_68,dn_72,f_auto/v6/uploads/flyers2/qqg4m9zr6atvcnrecffp.jpg",
+      "sourceUrl": "https://www.twilightcafeandbar.com/event/470489/the-pantry-boys-w-thee-daywalkers-bull-thistle",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "twilight",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-jack-london-revue-2027-01-16-c8952d085c2d",
     "title": "The Tracy Stone Band",
     "subtitle": "Original venue listing · showtime verified",
@@ -89445,6 +89935,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-26",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-16-e6bbe4483d0a",
+    "title": "Cummunion",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Haus of Whorror Presents: Cummunion What do yah know, we are back again. That means you get to see us flailing around on stage again for your entertainment. Cum help celebrate Izzy Strange's birth",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/cummunion-2027-01-16-the-coffin-portland-3083f2",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/cummunion-2027-01-16-the-coffin-portland-3083f2",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_6211eb2d38ed7ae510538ed79e32b327756dc5ac53589179958033fae471527e.jpg",
+      "sourceUrl": "https://tickets.venuepilot.com/e/cummunion-2027-01-16-the-coffin-portland-3083f2",
+      "origin": "official-event-page",
+      "credit": "The Coffin",
+      "usageApproved": null
+    },
+    "sourceEventId": "195652",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -90505,6 +91048,78 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "alberta-rose-theatre",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-lonely-god-2027-01-18-0a8fe4b4031a",
+    "title": "Kimaya Diggs w/ Lexie + Les Aisles",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-18T19:30:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-18T19:00:00-08:00",
+    "venue": "LaVerne's",
+    "address": "700 Northeast Dekum Street, Portland, OR 97211",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. Kimaya Diggs w/ Lexie + Les Aisles — Monday, January 18, 2027 at LaVerne's , Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "LaVerne's",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/kimaya-diggs-w-lexie-les-aisles",
+        "kind": "promoter",
+        "checkedAt": "2026-12-29",
+        "originalCategories": [
+          "Music"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/822/912/compressed/Screenshot_2026-12-28_at_1.27.54%E2%80%AFAM.jpg?1798450265",
+      "sourceUrl": "https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "lonely-god",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -92257,6 +92872,63 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-twilight-2027-01-21-e23faa621262",
+    "title": "Noche de Reggaeton Y2K w/ NIKKI WILD MIND & DJs Josefina del Norte & Lissex",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "Noche de Reggaeton Y2K w/ NIKKI WILD MIND & DJs Josefina del Norte & Lissex",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-21T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Twilight Cafe and Bar",
+    "address": "832 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
+    "source": "Twilight Cafe and Bar",
+    "url": "https://www.twilightcafeandbar.com/event/470490/noche-de-reggaeton-y2k-w-nikki-wild-mind-djs-josefina-del-norte-lissex",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470490/noche-de-reggaeton-y2k-w-nikki-wild-mind-djs-josefina-del-norte-lissex",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://files.holdmyticket.com/image/upload/q_68,dn_72,f_auto/v6/uploads/flyers2/ny83a5ioqynjapsijtvi.jpg",
+      "sourceUrl": "https://www.twilightcafeandbar.com/event/470490/noche-de-reggaeton-y2k-w-nikki-wild-mind-djs-josefina-del-norte-lissex",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "twilight",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-coffin-club-2027-01-21-9d51b745f350",
     "title": "SHADOWPLAY",
     "subtitle": "Source-discovered venue event · details need review",
@@ -93321,6 +93993,63 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-12",
     "discovery": {
       "sourceId": "soundcontrol-pdx",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-twilight-2027-01-22-d42cd54a345f",
+    "title": "Popular Front w/ Equalize, Chained Heat, Carny Cumm",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "Popular Front w/ Equalize, Chained Heat, Carny Cumm",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-22T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "Twilight Cafe and Bar",
+    "address": "832 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
+    "source": "Twilight Cafe and Bar",
+    "url": "https://www.twilightcafeandbar.com/event/470488/popular-front-w-equalize-chained-heat-carny-cumm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470488/popular-front-w-equalize-chained-heat-carny-cumm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://files.holdmyticket.com/image/upload/q_68,dn_72,f_auto/v6/uploads/flyers2/xni1w7vb8dbnib0qqnhw.jpg",
+      "sourceUrl": "https://www.twilightcafeandbar.com/event/470488/popular-front-w-equalize-chained-heat-carny-cumm",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "twilight",
       "method": "primary-source-collection"
     }
   },
@@ -94978,6 +95707,53 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-23T20:00:00-08:00"
   },
   {
+    "id": "auto-high-water-2027-01-23-67c708826419",
+    "title": "Ils, Glose, Hiss",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "High Water Mark",
+    "url": "https://www.treetix.com/event/204987/highwatermark",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "High Water Mark",
+        "url": "https://www.treetix.com/event/204987/highwatermark",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-23-204987-1000020297.jpg",
+    "sourceEventId": 204987,
+    "sourceCalendar": "highwatermark",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-dantes-2027-01-23-8e200ad20dfc",
     "title": "WESTERN STANDARD TIME (Ska Orchestra) with The Cascadians & Weekend Kids",
     "subtitle": "Source-discovered venue event · details need review",
@@ -95843,6 +96619,105 @@ window.SHOWS_EVENTS = [
       "urls": [
         "https://www.tixr.com/groups/thegetdownpdx/events/city-of-the-sun-198494"
       ]
+    }
+  },
+  {
+    "id": "auto-soundcontrol-pdx-2027-01-24-524e456d8cbe",
+    "title": "Sev Lezu, Dispossessed, Bottom Blade, Andy Black",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "High Water Mark Lounge",
+    "address": "6800 NE Martin Luther King Jr Blvd, Portland, OR 97211",
+    "neighborhood": "Woodlawn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. TreeTix published an event start clock; doors versus performance time still requires confirmation. ",
+    "source": "Soundcontrol PDX",
+    "url": "https://www.treetix.com/event/204988/soundcontrol",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Soundcontrol PDX",
+        "url": "https://www.treetix.com/event/204988/soundcontrol",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "sourceArtworkUrl": "https://www.treetix.com/templates/soundcontrol/images/events/2027-01-24-204988-sev-2-web.jpg",
+    "sourceEventId": 204988,
+    "sourceCalendar": "soundcontrol",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "soundcontrol-pdx",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-star-theater-2027-01-24-1dde8794898c",
+    "title": "CHURCH OF HIVE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/57/71/13_Original.jpg?v=5",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -99007,7 +99882,7 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-mississippi-polaris-2027-01-29-fc504f151515",
     "title": "Port Velvet",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Lost Lander, Night Brunch",
     "category": "Unclassified",
     "tags": [
       "Category needs review",
@@ -99060,15 +99935,14 @@ window.SHOWS_EVENTS = [
       "status": "source-confirmed",
       "sourceId": "mississippi-polaris",
       "sourceUrl": "https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-29",
       "fields": [
-        "startTimeKind",
-        "tags",
-        "doorsAt",
-        "age"
+        "sourceBilling",
+        "subtitle"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
-    }
+    },
+    "sourceBilling": "Lost Lander, Night Brunch"
   },
   {
     "id": "auto-hawthorne-theatre-2027-01-29-0b23ae9d3677",
@@ -101654,6 +102528,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-revolution-hall-2027-02-02-e8908d206aa5",
+    "title": "The Low Bar Chorale",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-02T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Show Bar at Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/84046129/the-low-bar-chorale-portland-show-bar-at-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/84046129/the-low-bar-chorale-portland-show-bar-at-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/6c734edaabecb18cf190de496630a866.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-holocene-2027-02-02-1e31f0ffcec5",
     "title": "Tony Jupiter",
     "subtitle": "Source-discovered venue event · details need review",
@@ -101894,6 +102819,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-27",
     "discovery": {
       "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-revolution-hall-2027-02-03-bd4f57bb6773",
+    "title": "The People's Jam (FREE)",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-03T19:30:00-08:00",
+    "endsAt": null,
+    "venue": "Show Bar at Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review.",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/66400691/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/66400691/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/42be0259a32e72be5bd1011caec215fb.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
   },
@@ -102500,6 +103476,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-27",
     "discovery": {
       "sourceId": "white-eagle-saloon",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-star-theater-2027-02-04-8b093ba6a52c",
+    "title": "Jordan T, Samory I",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-04T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/76/73_Original.jpg?v=2",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "star-theater",
       "method": "primary-source-collection"
     }
   },
@@ -103484,6 +104511,57 @@ window.SHOWS_EVENTS = [
         "subtitle"
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
+    }
+  },
+  {
+    "id": "auto-lolas-room-2027-02-05-b0771ae2e45f",
+    "title": "Preacher's Daughters",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-05T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Lola's Room",
+    "address": "1332 W Burnside St, Portland, OR 97209",
+    "neighborhood": "West End",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Lola's Room calendar date, year-bearing search record and event card agree; time labelled listed. Official Lola's Room event; confirm multiroom venue, format, time and artwork permission before publication.",
+    "source": "Lola's Room",
+    "url": "https://www.mcmenamins.com/events/281108-preachers-daughters",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Lola's Room",
+        "url": "https://www.mcmenamins.com/events/281108-preachers-daughters",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/PreacherDaughter27.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/events/281108-preachers-daughters",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins Lola's Room original event-card image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "lolas-room",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -105098,6 +106176,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-holocene-2027-02-07-554efdcc471d",
+    "title": "Essie and the Hum (single release show) // Chipped Nail Polish // Pillow Spiders",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-07T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-02-07-essie-and-the-hum-single-release-show-chipped-nail-polish-pillow-spiders",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-02-07-essie-and-the-hum-single-release-show-chipped-nail-polish-pillow-spiders",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/faec176d8c2f6090675b53ce4eac203f.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-02-07-essie-and-the-hum-single-release-show-chipped-nail-polish-pillow-spiders",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mississippi-polaris-2027-02-07-b708e8811332",
     "title": "Jeremiah Coughlan’s Super Cool Sunday Live Special Taping",
     "subtitle": "Source-discovered venue event · details need review",
@@ -105857,6 +106986,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-10-29",
     "discovery": {
       "sourceId": "aladdin-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-holocene-2027-02-10-2a11635bab6e",
+    "title": "Myriads (single release show) // mealworm (EP release show) // Frecks",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Source event type: MusicEvent",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-10T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Holocene",
+    "address": "1001 SE Morrison St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Holocene structured event data publishes a date/year and time; the site may label this as doors, not performance start Original venue event page; confirm actual performance start versus doors, event status and image rights during review",
+    "source": "Holocene",
+    "url": "https://www.holocene.org/events/2027-02-10-myriads-single-release-show-mealworm-ep-release-show-frecks",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Holocene",
+        "url": "https://www.holocene.org/events/2027-02-10-myriads-single-release-show-mealworm-ep-release-show-frecks",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/6eca133c92e2a70601bd17fa06e9f405.jpg",
+      "sourceUrl": "https://www.holocene.org/events/2027-02-10-myriads-single-release-show-mealworm-ep-release-show-frecks",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "holocene",
       "method": "primary-source-collection"
     }
   },
@@ -119448,6 +120628,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-dantes-2027-03-06-0a6ffc820541",
+    "title": "TWERK DU SOLEIL 8",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-06T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/twerk-du-soleil-8/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/twerk-du-soleil-8/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/72/88/13_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/twerk-du-soleil-8/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-lolas-room-2027-03-06-76603d4096b4",
     "title": "90's Dance Flashback",
     "subtitle": "Source-discovered venue event · details need review",
@@ -119602,6 +120833,59 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "als-den",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-jack-london-revue-2027-03-06-20d7832a5e13",
+    "title": "BURLY-Q REVUE",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-03-06T22:30:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: Join us at the Jack London for the latest edition of our late-night cabaret spectacular, hosted by the Mad Marquis and featuring some of the finest dancers from the Rose City and beyond. Treat yourself to a sensational evening of sultry and exotic delights, ",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-20/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-20/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/71/17/03_Original.jpg?v=5",
+      "sourceUrl": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-20/",
+      "origin": "official-event-page",
+      "credit": "Original TicketWeb artwork linked by Jack London Revue",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   },
   {
@@ -144288,6 +145572,59 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-aladdin-theater-2027-12-17-277d9f7f04b2",
+    "title": "TATAS for TOYS",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Source-confirmed show time",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-12-17T19:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-12-17T18:00:00-08:00",
+    "venue": "Aladdin Theater",
+    "address": "3017 SE Milwaukie Ave, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Aladdin card independently matches its UTC doors date, printed Pacific doors/show clocks, full weekday/date (or source-backed relative label), and exact ticket event ID. Original Aladdin venue listing. Event type and genres require review.",
+    "source": "Aladdin Theater",
+    "url": "https://www.etix.com/ticket/p/57147742/tatas-for-toys-portland-aladdin-theater",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Aladdin Theater",
+        "url": "https://www.etix.com/ticket/p/57147742/tatas-for-toys-portland-aladdin-theater",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/55cb05b9f716cc9754aff619a355ad5d.jpg",
+      "sourceUrl": "https://www.etix.com/ticket/p/57147742/tatas-for-toys-portland-aladdin-theater",
+      "origin": "official-venue-calendar",
+      "credit": "Aladdin Theater event image via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "aladdin-theater",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
     }
   }
 ];

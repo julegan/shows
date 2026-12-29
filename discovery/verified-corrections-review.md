@@ -10,10 +10,11 @@ Only a uniquely matched first-party ticket and independently labeled SHOW time c
 
 ## Same-clock original detail proposals
 
-**Proposed detail enrichments: 0**. Missing fields only; no change in event identity or clock, no source freshness reset.
+**Proposed detail enrichments: 1**. Missing fields only; no change in event identity or clock, no source freshness reset.
 
 | Event | Newly confirmed details | Original evidence |
 | --- | --- | --- |
+| Mississippi Studios — Port Velvet | sourceBilling, subtitle | https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios |
 
 ## Strict boundaries
 
@@ -26,7 +27,6 @@ Only a uniquely matched first-party ticket and independently labeled SHOW time c
 
 ## Featured freshness rechecks (review-only)
 
-1 exact original-event freshness proposals; 0 deferred by the bounded batch.
+0 exact original-event freshness proposals; 0 deferred by the bounded batch.
 Unchanged URL, event ID, bill, room, date and separately verified show clock required. No source freshness inferred from feed presence; existing editorial fields preserved.
 
-- 2027-01-08 · Rose Gerber and The Lowtimers · https://www.showdownpdx.com/tm-event/rose-gerber-and-the-lowtimers/ · 2026-11-24 → 2026-12-28
