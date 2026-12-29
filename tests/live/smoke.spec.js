@@ -1,7 +1,7 @@
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs');
-const {observe}=require('../../scripts/live-dataset');
-const url=process.env.SHOWS_LIVE_URL || 'https://julieowens.me/projects/shows/';
+const {observe,resolveMonitorTarget}=require('../../scripts/live-dataset');
+const url=resolveMonitorTarget(process.env.SHOWS_LIVE_URL);
 const eventsPath=new URL('events.js',url).pathname;
 test.use({timezoneId:'America/Los_Angeles',viewport:{width:390,height:844}});
 test.beforeEach(async ({page})=>{
@@ -13,8 +13,10 @@ test('deployed calendar loads and core controls work',async({page})=>{
   let eventAsset;
   page.on('response',r=>{if(new URL(r.url()).origin===new URL(url).origin&&new URL(r.url()).pathname===eventsPath)eventAsset=r;});
   page.on('pageerror',e=>errors.push(e.message));
+  console.log('Live monitor target: '+new URL(url).origin+new URL(url).pathname);
   const response=await page.goto(url,{waitUntil:'domcontentloaded'});
   expect(response.status()).toBe(200);
+  expect(new URL(page.url()).origin,'Live calendar must load on the configured origin').toBe(new URL(url).origin);
   await expect(page.locator('#results [data-event]').first()).toBeVisible({timeout:15000});
   // Compare the actual asset loaded by this browser, not an independent cache-busting request.
   const observation=await observe(eventAsset);
