@@ -4,6 +4,10 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 28 — monitor points at standalone beta (proposed)
+
+Issue #331: [Dec 25](https://github.com/julegan/shows/actions/runs/51851546534), [Dec 26](https://github.com/julegan/shows/actions/runs/52004153815) and [Dec 27](https://github.com/julegan/shows/actions/runs/52170712322) failed before the first visible event assertion in both attempts. The runner's SHOWS_LIVE_URL override was blank; the fallback still targeted the portfolio alpha, now redirecting to shows.city. A real browser confirmed both the redirect and the live standalone calendar with 1,367 matching dated listings. Default the monitor directly to shows.city, retain explicit public HTTPS overrides, same-origin isolation, the existing UI assertions and loaded-asset comparison. Add deterministic blank/override/invalid-target fixture coverage and a target/origin diagnostic. No account setting, deployment, workflow trigger, timeout or trust-policy change. Keep #331 open until the post-merge live monitor succeeds; browser observation and fixture pass are not a passed scheduled smoke run.
+
 ## December 28 — Portland Scene Lookahead reconciliation (proposed)
 
 Original artist-linked Verboden ticket and tour sources confirm one absent January 16 AZØTH bill (Thief, Snakes of Russia, Carrion Empire, Folian and DJ Proxis). Preserve listed time rather than guess doors/show and the verified NE Sandy/87th location rather than a street number. Correct six existing original-source listing details (The Six Jan 8 and Jan 15–16, Kenton Jan 15, Hawthorne Jan 20, Dante's Jan 22) and classify Jan 17 Black Water as live hardcore using the retained Dec 27 original roster and artist evidence. No canceled or secondary-only additions, source-trust expansion or schedule changes.
