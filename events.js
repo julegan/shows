@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-29",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2767,
-  "addedOccurrences": 25,
-  "batchId": "auto-discovery-2026-12-29-189",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2769,
+  "addedOccurrences": 2,
+  "batchId": "review-2026-12-29-p0-p1-reconciliation",
+  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -472,11 +472,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "2026-12-28-lookahead-reconciliation",
       "addedOccurrences": 1
+    },
+    {
+      "batchId": "auto-discovery-2026-12-29-189",
+      "addedOccurrences": 25
     }
   ],
-  "newLiveBills": 0,
+  "newLiveBills": 2,
   "newDjNights": 0,
-  "musicOccurrences": 1095
+  "musicOccurrences": 1097
 };
 window.SHOWS_EVENTS = [
   {
@@ -70810,7 +70814,9 @@ window.SHOWS_EVENTS = [
     "tags": [
       "Live music"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Rock"
+    ],
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2026-12-29T18:00:00-08:00",
@@ -70821,11 +70827,11 @@ window.SHOWS_EVENTS = [
     "price": "Free",
     "free": true,
     "age": "21+",
-    "description": "Extended live music set; genre not verified.",
+    "description": "Extended happy-hour performance by Portland’s Phish covers tribute group.",
     "source": "Laurelthirst Public House · original event listing",
     "url": "https://laurelthirst.com/events/the-walkaways-extended/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
     "sourceCategories": [],
     "sources": [
@@ -70833,12 +70839,20 @@ window.SHOWS_EVENTS = [
         "name": "Laurelthirst Public House · original event listing",
         "url": "https://laurelthirst.com/events/the-walkaways-extended/",
         "kind": "organizer",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
     "addedIn": "2026-12-26-deep-live-music-coverage",
-    "classificationEvidence": "Original source confirms live music; specific style not verified."
+    "classificationEvidence": "Original dated venue card and artist site identify a rock jam/Phish covers tribute; no other genre inferred.",
+    "classificationSourceUrl": "https://www.andylohrmusic.com/thewalkawayspdx",
+    "sourcePerformers": [
+      {
+        "name": "The Walkaways",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Walkaways"
   },
   {
     "id": "auto-alberta-street-pub-2026-12-29-f5a51fb66589",
@@ -71210,7 +71224,9 @@ window.SHOWS_EVENTS = [
       "Source-confirmed show time",
       "Source-listed live music"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Folk & bluegrass"
+    ],
     "eventFormat": "live",
     "startTimeKind": "show",
     "startsAt": "2026-12-29T20:00:00-08:00",
@@ -71225,7 +71241,7 @@ window.SHOWS_EVENTS = [
     "source": "No Fun",
     "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-22",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Original dated venue event page and published billing reviewed",
     "sourceCategories": [],
     "sources": [
@@ -71233,7 +71249,7 @@ window.SHOWS_EVENTS = [
         "name": "No Fun",
         "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
         "kind": "organizer",
-        "checkedAt": "2026-12-22",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -71244,8 +71260,8 @@ window.SHOWS_EVENTS = [
       "verifiedOriginalShowTime": true
     },
     "doorsAt": "2026-12-29T19:00:00-08:00",
-    "classificationEvidence": "Organizer explicitly lists music and artist billing",
-    "classificationSourceUrl": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+    "classificationEvidence": "Original No Fun bill identifies Etta Dean; original Hostel Cafe artist bio describes folk-horror. Other artists’ genres remain unresolved.",
+    "classificationSourceUrl": "https://www.hostelcafepdx.com/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-7d92x",
     "sourcePerformers": [
       {
         "name": "Alexa Lee",
@@ -71291,7 +71307,7 @@ window.SHOWS_EVENTS = [
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -71299,6 +71315,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/ofosho-8pm-doors/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -71615,9 +71638,12 @@ window.SHOWS_EVENTS = [
       "Live music",
       "DJ sets"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Jazz",
+      "R&B & soul"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original dated venue social program explicitly describes DJs and musicians; named guest repertoire not independently verified.",
+    "classificationEvidence": "Original venue names Tahirah Memory; Portland Center Stage original artist bill identifies her jazz and R&B repertoire. DJ selections not inferred.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-30T18:00:00-08:00",
     "endsAt": null,
@@ -71655,7 +71681,62 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d"
+    "classificationSourceUrl": "https://www.pcs.org/events/pre-show-music-with-tahirah-memory"
+  },
+  {
+    "id": "laurelthirst-public-house-rhapsody-in-red-2026-12-30",
+    "title": "Rhapsody in Red",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-30T18:00:00-08:00",
+    "endsAt": "2026-12-30T21:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Portland Jerry Garcia tribute, featuring Steely Pete, Hayley Valentine, Jeff Daumen, Chris Petryszak and Chris Carey-Stronck.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue event card/detail confirms the Portland bill, date, published performance clock and free admission. Venue age policy is 21+ after 3 PM; artwork usage not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Laurelthirst Public House · dated homepage card",
+        "url": "https://laurelthirst.com/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original dated venue homepage and occurrence detail describe the Jerry Garcia tribute band; broad rock tag reflects the tribute repertoire, not every musician’s style.",
+    "classificationSourceUrl": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+    "sourcePerformers": [
+      {
+        "name": "Rhapsody in Red",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Rhapsody in Red"
   },
   {
     "id": "auto-the-off-beat-2026-12-30-bb340d9c96da",
@@ -71667,9 +71748,12 @@ window.SHOWS_EVENTS = [
       "Format needs confirmation",
       "Source-confirmed show time"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Hip-hop & rap",
+      "R&B & soul"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Organizer names Hardy Bourbon and Burbya; original artist collective profile describes their hip-hop/R&B sound. Remaining styles and exact named support format held.",
     "startTimeKind": "show",
     "startsAt": "2026-12-30T19:00:00-08:00",
     "endsAt": null,
@@ -71679,11 +71763,11 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "All ages",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 30, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $12.68 Get Tickets 12/30 Hardy Bourbon Burbya Tiff 2 Icy Drew Dru TK Ruskii The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $10 ADV /$15 DOS All Ages • All Acces",
+    "description": "Original Friends of Noise billing: Hardy Bourbon, Burbya, Tiff 2 Icy, Drew Dru, TK, Ruskii. Doors 6:30 PM; listed show 7 PM. All ages.",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-26",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -71691,7 +71775,7 @@ window.SHOWS_EVENTS = [
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
         "kind": "organizer",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -71720,7 +71804,35 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
-    }
+    },
+    "classificationSourceUrl": "https://jankywheelhouse.com/artist-hub",
+    "sourcePerformers": [
+      {
+        "name": "Hardy Bourbon",
+        "urls": []
+      },
+      {
+        "name": "Burbya",
+        "urls": []
+      },
+      {
+        "name": "Tiff 2 Icy",
+        "urls": []
+      },
+      {
+        "name": "Drew Dru",
+        "urls": []
+      },
+      {
+        "name": "TK",
+        "urls": []
+      },
+      {
+        "name": "Ruskii",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Hardy Bourbon / Burbya / Tiff 2 Icy / Drew Dru / TK / Ruskii"
   },
   {
     "id": "auto-als-den-2026-12-30-ae9e08b3fd59",
@@ -72247,7 +72359,7 @@ window.SHOWS_EVENTS = [
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -72255,6 +72367,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/thirsty-city-8pm-doors/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -72574,57 +72693,6 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
-    "id": "auto-45-east-2026-12-31-412f7faff1a4",
-    "title": "NYE 2027: DJ MANDY",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "date-only",
-    "startsAt": "2026-12-31T00:00:00-08:00",
-    "endsAt": null,
-    "venue": "45 East",
-    "address": "315 SE 3rd Ave, Portland, OR 97214",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Red Cube Presents confirms the full date and 45 East venue. Event show/doors start clock is NOT published on this card; no clock was inferred. Original Red Cube Presents 45 East show; music style, doors, show start, admission, cancellation and flyer permission need editorial review.",
-    "source": "45 East",
-    "url": "https://tixr.com/groups/45east/djmandy1231",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-11-02",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "45 East",
-        "url": "https://tixr.com/groups/45east/djmandy1231",
-        "kind": "organizer",
-        "checkedAt": "2026-11-02",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://www.redcubepresents.com/wp-content/uploads/2026/10/45-MANDY_640X359.png",
-      "sourceUrl": "https://www.redcubepresents.com/events/",
-      "origin": "organizer-published-promo-art",
-      "credit": "Red Cube Presents original event image",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-11-02",
-    "discovery": {
-      "sourceId": "45-east",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "auto-black-water-2026-12-31-7577f057aaf7",
     "title": "NYE PARTY!!!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -72872,7 +72940,7 @@ window.SHOWS_EVENTS = [
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Original dated Friends of Noise roster includes five named artists and a surprise guest. Exact style and set format not independently confirmed.",
     "startTimeKind": "show",
     "startsAt": "2026-12-31T19:00:00-08:00",
     "endsAt": null,
@@ -72882,11 +72950,11 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "All ages",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When December 31, 2026 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $10.00 Get Tickets 12/31 Adverse Effects Korvynne Steevee Von Schneedle Suprise Guest Mingus Maps redfishbluefish The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show",
+    "description": "Original Friends of Noise billing: Adverse Effects, Korvyne, Steevee Von Schneedle, Mingus Maps, redfishbluefish. Surprise guest TBA. Doors 6:30 PM; listed show 7 PM. All ages.",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-04",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -72894,7 +72962,7 @@ window.SHOWS_EVENTS = [
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
         "kind": "organizer",
-        "checkedAt": "2026-12-04",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -72923,7 +72991,31 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
-    }
+    },
+    "classificationSourceUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+    "sourcePerformers": [
+      {
+        "name": "Adverse Effects",
+        "urls": []
+      },
+      {
+        "name": "Korvyne",
+        "urls": []
+      },
+      {
+        "name": "Steevee Von Schneedle",
+        "urls": []
+      },
+      {
+        "name": "Mingus Maps",
+        "urls": []
+      },
+      {
+        "name": "redfishbluefish",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Adverse Effects / Korvyne / Steevee Von Schneedle / Mingus Maps / redfishbluefish"
   },
   {
     "id": "high-limit-room-bloody-new-year-s-eve-2026-12-31",
@@ -74275,14 +74367,14 @@ window.SHOWS_EVENTS = [
     "venue": "The Goodfoot",
     "address": "2845 SE Stark St, Portland, OR",
     "neighborhood": "Southeast Portland",
-    "price": "See organizer for current admission",
+    "price": "Advance sold out; upstairs door tickets announced (check availability)",
     "free": null,
     "age": "Not published",
-    "description": "Separate upstairs NYE DJ party: Aquaman, Brad Vachal and guest Soul Mechanic; funk, soul, disco and breakbeats. Doors 9 PM.",
+    "description": "Separate upstairs NYE DJ party: Aquaman, Brad Vachal and guest Soul Mechanic; funk, soul, disco and breakbeats. Doors 9 PM; organizer reports advance sold out and additional door tickets planned.",
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/new-yaers-eve-with-the-soul-stew-djs-upstairs-pub-9pm-doors/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -74290,6 +74382,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/new-yaers-eve-with-the-soul-stew-djs-upstairs-pub-9pm-doors/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -74331,14 +74430,14 @@ window.SHOWS_EVENTS = [
     "venue": "The Goodfoot",
     "address": "2845 SE Stark St, Portland, OR",
     "neighborhood": "Southeast Portland",
-    "price": "$30",
+    "price": "$30; advance sold out, 100 door tickets announced (check availability)",
     "free": false,
     "age": "Not published",
-    "description": "Separate downstairs NYE live electronic bill: Yak Attack blends jungle, house, drum and bass and funk. Doors 9 PM.",
+    "description": "Separate downstairs NYE live electronic bill: Yak Attack blends jungle, house, drum and bass and funk. Doors 9 PM. Organizer reports advance sold out and 100 door tickets planned.",
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -74346,6 +74445,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -74528,7 +74634,7 @@ window.SHOWS_EVENTS = [
     "source": "Laurelthirst Public House · original event listing",
     "url": "https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
     "sourceCategories": [],
     "sources": [
@@ -74536,7 +74642,7 @@ window.SHOWS_EVENTS = [
         "name": "Laurelthirst Public House · original event listing",
         "url": "https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/",
         "kind": "organizer",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -74868,6 +74974,71 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party"
   },
   {
+    "id": "auto-45-east-2026-12-31-412f7faff1a4",
+    "title": "NYE 2027: DJ MANDY",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "DJ sets"
+    ],
+    "musicStyles": [],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original organizer identifies a billed DJ and support TBA; repertoire not independently established for this exact event.",
+    "startTimeKind": "doors",
+    "startsAt": "2026-12-31T22:00:00-08:00",
+    "endsAt": "2027-01-01T02:00:00-08:00",
+    "venue": "45 East",
+    "address": "315 SE 3rd Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Red Cube Presents DJ Mandy on NYE. Doors 10 PM; event hours 10 PM–2 AM. Support TBA; check original ticket listing for current availability.",
+    "source": "45 East",
+    "url": "https://www.tixr.com/groups/45east/events/new-year-s-eve-2027-w-dj-mandy-210926",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated Red Cube/45 East calendar and Tixr organizer listing agree on NYE bill, venue and doors/event hours.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "45 East",
+        "url": "https://tixr.com/groups/45east/djmandy1231",
+        "kind": "organizer",
+        "checkedAt": "2026-11-02",
+        "originalCategories": []
+      },
+      {
+        "name": "45 East · original Tixr organizer ticket",
+        "url": "https://www.tixr.com/groups/45east/events/new-year-s-eve-2027-w-dj-mandy-210926",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://www.redcubepresents.com/wp-content/uploads/2026/10/45-MANDY_640X359.png",
+      "sourceUrl": "https://www.redcubepresents.com/events/",
+      "origin": "organizer-published-promo-art",
+      "credit": "Red Cube Presents original event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-11-02",
+    "discovery": {
+      "sourceId": "45-east",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.tixr.com/groups/45east/events/new-year-s-eve-2027-w-dj-mandy-210926",
+    "sourcePerformers": [
+      {
+        "name": "DJ Mandy",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "DJ Mandy"
+  },
+  {
     "id": "auto-star-theater-2026-12-31-8514db2e6d08",
     "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
     "subtitle": "Performance",
@@ -75188,9 +75359,11 @@ window.SHOWS_EVENTS = [
       "Format needs confirmation",
       "Source-confirmed show time"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Hip-hop & rap"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Original dated Friends of Noise roster names Verde Babii and MGM Flash; original artist music-video publisher identifies Verde Babii as a hip-hop artist. Unnamed friends and MGM Flash genre remain open.",
     "startTimeKind": "show",
     "startsAt": "2027-01-01T19:00:00-08:00",
     "endsAt": null,
@@ -75200,11 +75373,11 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "All ages",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 1, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $25.05 Get Tickets 1/1 Verde Babii MGM Flash & Friends The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $20 ADV /$25 DOS All Ages • All Access • No Booze • No Jerks",
+    "description": "Original Friends of Noise billing: Verde Babii, MGM Flash. Additional friends TBA. Doors 6:30 PM; listed show 7 PM. All ages.",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -75212,7 +75385,7 @@ window.SHOWS_EVENTS = [
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
         "kind": "organizer",
-        "checkedAt": "2026-12-27",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -75251,7 +75424,9 @@ window.SHOWS_EVENTS = [
         "name": "MGM Flash",
         "urls": []
       }
-    ]
+    ],
+    "classificationSourceUrl": "https://www.youtube.com/watch?v=Vb32BZ-V5nE",
+    "sourceBilling": "Verde Babii / MGM Flash"
   },
   {
     "id": "high-limit-room-one-gladiator-fifty-leopards-claire-talking-doll-dial-2027-01-01",
@@ -75495,9 +75670,12 @@ window.SHOWS_EVENTS = [
       "Time needs confirmation",
       "Live music"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Rock",
+      "Punk"
+    ],
     "eventFormat": "live",
-    "classificationEvidence": "Official High Water Mark calendar explicitly identifies the four music acts; headliner's Portland label confirms recorded music. Genres not independently established for the full bill.",
+    "classificationEvidence": "Original High Water Mark dated roster names NOAHTHEGHOST; exact Vague Place Records credited STAY ALIVE release tags rock, grunge and punk. Other three artists’ styles not inferred.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-01T20:30:00-08:00",
     "endsAt": null,
@@ -75531,7 +75709,7 @@ window.SHOWS_EVENTS = [
       "sourceId": "high-water",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.highwatermarklounge.com/",
+    "classificationSourceUrl": "https://vagueplacerecords.bandcamp.com/album/stay-alive",
     "artwork": {
       "url": "https://www.treetix.com/templates/highwatermark/images/events/2027-01-01-204981-noah.jpg",
       "sourceUrl": "https://www.treetix.com/event/204981/highwatermark",
@@ -75655,9 +75833,13 @@ window.SHOWS_EVENTS = [
       "Music",
       "Source-confirmed show time"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Jazz",
+      "R&B & soul",
+      "Global & traditional"
+    ],
     "eventFormat": "live",
-    "classificationEvidence": "Original calendar names Tezeta Band and The Get Tight!; genres pending.",
+    "classificationEvidence": "Original Mississippi Studios calendar confirms Tezeta Band and The Get Tight!; Tezeta Band’s catalog identifies Ethiopian jazz and soul. No genre inferred for other acts from venue.",
     "startTimeKind": "show",
     "startsAt": "2027-01-01T21:00:00-08:00",
     "endsAt": null,
@@ -75696,7 +75878,7 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     },
-    "classificationSourceUrl": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
+    "classificationSourceUrl": "https://tezeta-band.bandcamp.com/album/the-origin-of-nightlife",
     "sourcePerformers": [
       {
         "name": "Tezeta Band",
@@ -76093,6 +76275,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "laurelthirst-public-house-the-resolectrics-2027-01-02",
+    "title": "The Resolectrics",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock",
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T18:00:00-08:00",
+    "endsAt": "2027-01-02T20:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Portland rock and soul trio; Saturday happy-hour performance.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue event card/detail confirms the Portland bill, date, published performance clock and free admission. Venue age policy is 21+ after 3 PM; artwork usage not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original recurrence-specific Jan 2 detail identifies rock and soul trio; artist catalog independently confirms the same repertoire and band.",
+    "classificationSourceUrl": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+    "sourcePerformers": [
+      {
+        "name": "The Resolectrics",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Resolectrics"
+  },
+  {
     "id": "auto-the-1905-2027-01-02-97b10779c88c",
     "title": "Greg Goebel Trio — 6:30 PM show",
     "subtitle": "Source-discovered venue event · details need review",
@@ -76162,9 +76393,11 @@ window.SHOWS_EVENTS = [
       "Format needs confirmation",
       "Source-confirmed show time"
     ],
-    "musicStyles": [],
+    "musicStyles": [
+      "Hip-hop & rap"
+    ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Source event type: MusicEvent",
+    "classificationEvidence": "Original dated Friends of Noise roster names five acts; Portland Swiggle Mandela’s own catalog identifies hip-hop/rap. Other styles and set format remain open.",
     "startTimeKind": "show",
     "startsAt": "2027-01-02T19:00:00-08:00",
     "endsAt": null,
@@ -76174,11 +76407,11 @@ window.SHOWS_EVENTS = [
     "price": "See organizer for current admission",
     "free": null,
     "age": "All ages",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official event schema and source description agree on the dated Pacific performance time; doors are separate. When January 2, 2027 · 7:00 pm - 11:00 pm Doors 6:30 pm Where The Off Beat Portland, OR Ages All Ages Price $10.00 Get Tickets 1/2 GORED Swiggle Mandela HOGZ Adnauseam Frenzi The Off Beat 8440 N Interstate Ave, 6:30 Doors 7:00 Show $10 ADV / $15 DOS All Ages • All Access • No Boo",
+    "description": "Original Friends of Noise billing: GORED, Swiggle Mandela, HOGZ, Adnauseam, Frenzi. Doors 6:30 PM; listed show 7 PM. All ages.",
     "source": "The Off Beat / Friends of Noise",
     "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-15",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -76186,7 +76419,7 @@ window.SHOWS_EVENTS = [
         "name": "The Off Beat / Friends of Noise",
         "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
         "kind": "organizer",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -76215,7 +76448,31 @@ window.SHOWS_EVENTS = [
         "age"
       ],
       "evidence": "Original dated venue roster, scheduled event schema, exact ticket and separately printed showtime agree"
-    }
+    },
+    "classificationSourceUrl": "https://swigglemandela.bandcamp.com/album/the-teachings",
+    "sourcePerformers": [
+      {
+        "name": "GORED",
+        "urls": []
+      },
+      {
+        "name": "Swiggle Mandela",
+        "urls": []
+      },
+      {
+        "name": "HOGZ",
+        "urls": []
+      },
+      {
+        "name": "Adnauseam",
+        "urls": []
+      },
+      {
+        "name": "Frenzi",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "GORED / Swiggle Mandela / HOGZ / Adnauseam / Frenzi"
   },
   {
     "id": "als-den-dead-at-the-den-2027-01-02",
@@ -76901,8 +77158,8 @@ window.SHOWS_EVENTS = [
       "Format needs confirmation"
     ],
     "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Twilight listing explicitly names the DJ dance party and DJ Blanche Deverheaux. Specific repertoire not established.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
@@ -76916,7 +77173,7 @@ window.SHOWS_EVENTS = [
     "source": "Twilight Cafe and Bar",
     "url": "https://www.twilightcafeandbar.com/event/469263/witch-please-sparkle-motion-your-monthly-magical-queer-dance-party-w-dj-blanche-deverheaux",
     "icon": "♫",
-    "sourceCheckedAt": "2026-11-20",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
     "sourceCategories": [],
     "sources": [
@@ -76924,7 +77181,7 @@ window.SHOWS_EVENTS = [
         "name": "Twilight Cafe and Bar",
         "url": "https://www.twilightcafeandbar.com/event/469263/witch-please-sparkle-motion-your-monthly-magical-queer-dance-party-w-dj-blanche-deverheaux",
         "kind": "organizer",
-        "checkedAt": "2026-11-20",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -76939,7 +77196,15 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "twilight",
       "method": "primary-source-collection"
-    }
+    },
+    "classificationSourceUrl": "https://www.twilightcafeandbar.com/event/469263/witch-please-sparkle-motion-your-monthly-magical-queer-dance-party-w-dj-blanche-deverheaux",
+    "sourcePerformers": [
+      {
+        "name": "DJ Blanche Deverheaux",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "DJ Blanche Deverheaux"
   },
   {
     "id": "auto-high-water-2027-01-02-18beeb1320e0",
@@ -77216,7 +77481,7 @@ window.SHOWS_EVENTS = [
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/bretts-house-party-disco-biscuits-afterparty-with-dj-wicked-9pm-doors/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -77224,6 +77489,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/bretts-house-party-disco-biscuits-afterparty-with-dj-wicked-9pm-doors/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -77951,7 +78223,7 @@ window.SHOWS_EVENTS = [
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-5/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -77959,6 +78231,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/shanrocks-triviology-5pm-doors-6pm-start-upstairs-pub-5/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -78274,7 +78553,7 @@ window.SHOWS_EVENTS = [
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -78282,6 +78561,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/under-the-deku-tree-bass-pancake-8pm-doors/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],
@@ -78655,7 +78941,7 @@ window.SHOWS_EVENTS = [
     "source": "The Goodfoot · official event",
     "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-12/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-12-21",
+    "sourceCheckedAt": "2026-12-29",
     "verificationMethod": "Editorial proposal: indexed exact original venue event and dated official roster agree; direct venue request HTTP 403. No automatic source enabled.",
     "sources": [
       {
@@ -78663,6 +78949,13 @@ window.SHOWS_EVENTS = [
         "url": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-12/",
         "kind": "organizer",
         "checkedAt": "2026-12-21",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · original public calendar",
+        "url": "https://thegoodfoot.com/events/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
         "originalCategories": []
       }
     ],

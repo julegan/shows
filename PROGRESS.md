@@ -4,6 +4,25 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 29 — P0/P1 source reconciliation and actual artist players (proposed)
+
+Replay canonical main at `35345ba8` and this review branch using the same December 29 Pacific date: P0 December 29–30, P1 December 31–January 4. Prioritize original, date-specific venue/promoter evidence and previously verified artist identities rather than repeat broad searches.
+
+| Outcome (dated music occurrences unless stated) | P0 before → proposed | P1 before → proposed |
+| --- | ---: | ---: |
+| Music/hold occurrences | 23 → 24 | 85 → 86 |
+| Genre classified | 18 → 22 | 69 → 74 |
+| Shows with at least one configured player | 7 → 11 | 27 → 37 |
+| Playable artist appearances | 12 → 18 | 49 → 69 |
+| Actionable verified-link-only appearances | 7 → 1 | 21 → 3 |
+| Unverified/incomplete bill rosters | 15 → 14 | 49 → 48 |
+
+**Coverage and ingestion.** Add two original Laurelthirst Public House occurrences previously absent: [December 30 Rhapsody in Red](https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/) and [January 2 The Resolectrics](https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/). Both are 6 PM free 21+ shows. Extend the existing review-only source scout to read bounded EventON schema + visible date/time/name cards on [the original homepage](https://laurelthirst.com/), preserve recurrence URL/index and Pacific date, reject mismatched, canceled, malformed or duplicate cards, and compare to the exact canonical occurrence URL *and date*. The observed homepage returned three matching cards after reconciliation; the monthly page did not expose an equivalent dated feed, so this is not a completeness claim. No new request targets, source activation, trust changes, workflow triggers or publication authority. Reconcile [Goodfoot's original calendar](https://thegoodfoot.com/events/) against six already listed near-term music occurrences (plus two nonmusic dates and January 1 closure); both NYE events list sold-out advance inventory but announced door tickets. Direct HTML was restricted; original indexed calendar statements support these limited corrections, not a fresh full-calendar access claim.
+
+**Classification and roster parity.** Preserve stable IDs and original sources. Correct confirmed music/genre/style evidence from original venue calendars, artist descriptions, and NOAHTHEGHOST's credited label release; restore DJ Mandy's actual [Tixr ticket](https://www.tixr.com/groups/45east/events/new-year-s-eve-2027-w-dj-mandy-210926) with published door time, DJ format and age. Twilight's Witch Please is a DJ event. Recover four original Friends of Noise Off Beat rosters and classify only documented genres, including Swiggle Mandela, rather than infer from venue or artist names. Retain unannounced friends/unsupported identities as holds. An increase in named unresolved artist obligations (40→47 P0, 91→103 P1) reflects newly documented names, not a worsening of confirmed coverage. No change to featured policy.
+
+**Listening.** The 24 credited release pages' original `og:video` metadata names the exact published Bandcamp player IDs; preserve original release URL, published embed URL, date, stable identity, verified artist-specific matches, label-release disambiguation and exact bill reuse. No audio downloaded, no access challenge bypass, no claim of live playback. 22 pre-existing link-only identities and two new identities (Resolectrics and Swiggle Mandela). Four residual link-only obligations: Eric Ziegenhagen (original release verification challenged; P0), Beast Parade and Blue Pine (profile pages but no verified release ID; P1), Uncanny Valley Girls (prior release URL returned 404; stale catalog needs recheck, not evidence of absence; P1). Unknown support rosters, unclassified music, and High Limit Room NYE's existing identity/catalog holds remain real open obligations; no guessed player ID. Afton remains on its existing owner/vendor path; no redundant retry. Live availability and exact-head CI/hosted preview need independent verification before merge.
+
 ## December 29 — share-preview snapshot growth (proposed)
 
 The original #421 refresh snapshot contained 2,763 records and 6,048,996 UTF-8 bytes (6,037,885 JavaScript code units); it crossed the old six-million-code-unit parser cap and failed [the security check](https://github.com/julegan/shows/actions/runs/52482068027). The rolling refresh replaced the initially repaired branch. Move the independent code fix onto a stable review branch based on canonical main; leave the rolling event data proposal unchanged.

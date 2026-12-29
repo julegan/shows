@@ -9,6 +9,7 @@ const root=path.resolve(__dirname,"..");
 const seeds=require("../discovery/scene-scout-seeds.json");
 const sourceRegistry=require("../discovery/sources.json");
 const venueRegistry=require("../discovery/venues.json");
+const laurelthirst=require("./laurelthirst-calendar-review");
 const MAX_REGISTRY_PAGES=20;
 const EVENT_RX=/\b(?:event|market|bazaar|fair|festival|fest|show|showcase|concert|gig|tickets?|live[\s-]?music|open[\s-]?mic|cypher|beat[\s-]?battle|listening[\s-]?party|pop[\s-]?up|holiday|calendar|vendors?|exhibition|makers?)\b/i;
 const SCENE_RX=/\b(?:goth(?:ic)?|darkwave|punk|hardcore|metal|indie|independent|zines?|small.press|oddities|oddity|curiosities|peculiar|occult|witch(?:y)?|spooky|horror|weird|diy|queer|lgbtq|vintage|flea|record|vinyl|makers?|arts?|comics?|nerdy?|geeks?|book(?:s)?|media|hip[\s-]?hop|rap(?:pers?|ping)?|r\s*&\s*b|rnb|neo[\s-]?soul|soul)\b/i;
@@ -52,7 +53,7 @@ function anchors(html){
  }
  return rows;
 }
-function inspect(seed,html,knownUrls=new Set()){
+function inspect(seed,html,knownUrls=new Set(),datedRecords){
  const results=new Map(),seedUrl=canon(seed.url,seed.url);
  // An independently documented first-party event page is a research lead itself.
  // The scouting PR merely records its original URL; year/time still need review.
@@ -60,9 +61,23 @@ function inspect(seed,html,knownUrls=new Set()){
   results.set(seedUrl,{url:seedUrl,titleHint:seed.label,source:seed.id,from:seed.url,
    type:seed.kind==="original-event"?"original-event-page":seed.kind==="original-venue"?"original-venue-calendar":"original-organizer-or-vendor-source",
    confidence:"research-only",why:short(seed.focus)});
+ // EventON cards have href="#"; their occurrence schema holds the original
+ // permalink. Scope to the exact already-watched venue page, not arbitrary
+ // JSON-LD from other sites. A dated lead remains research-only.
+ const originalCards=seed.url===laurelthirst.HOME&&seed.kind==="original-venue"?(datedRecords||laurelthirst.parse(html)):[];
+ const cardUrls=new Set(originalCards.map(r=>r.url).filter(Boolean));
+ if(originalCards.length){
+  const knownOccurrences=new Set([...knownUrls].map(laurelthirst.occurrenceUrl).filter(Boolean));
+  for(const record of originalCards){
+   if(record.disposition!=="lead"||knownOccurrences.has(record.url))continue;
+   results.set(record.url,{url:record.url,titleHint:short(record.title),source:seed.id,from:seed.url,
+    type:"possible-original-music-event-link",confidence:"research-only",dateHint:record.dateHint,
+    clockHint:record.clockHint,why:short(record.dateHint+" "+record.clockHint+" · "+record.reason),rank:16});
+  }
+ }
  for(const a of anchors(html)){
   const url=canon(a.rawUrl,seed.url);
-  if(!url||url===seedUrl||knownUrls.has(url))continue;
+  if(!url||url===seedUrl||knownUrls.has(url)||cardUrls.has(laurelthirst.occurrenceUrl(url)))continue;
   // Marketing, rental and application forms are not event announcements.
   if(/\b(?:apply to|vendor application|vendor sign.?up|host your event|rent (?:our|a) space|venue rental|photo (?:credit|courtesy)|courtesy |recap)\b/i.test(a.label))continue;
   if(/(?:hello\.dubsado\.com|forms\.gle|typeform\.com|form\.jotform\.com|google\.com\/forms|\/producers\/|\/pam-venues\/|\/event-recap\/)/i.test(url))continue;
@@ -171,11 +186,17 @@ function readState(file){
  if(j.schemaVersion!==1||!Array.isArray(j.leads))throw Error("Invalid source-scout review state");
  return j;
 }
-function baselineKnown(){
+function baselineKnown(datedOccurrences=new Map()){
  const urls=new Set(),add=u=>{const c=canon(u,"https://example.org/");if(c)urls.add(c);};
  const events=fs.readFileSync(path.join(root,"events.js"),"utf8").match(/window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/);
  if(!events)throw Error("Canonical SHOWS event data is unreadable");
- for(const e of JSON.parse(events[1]))add(e.url);
+ for(const e of JSON.parse(events[1])){
+  add(e.url);
+  if(e.venue==="Laurelthirst Public House"){
+   const u=laurelthirst.occurrenceUrl(e.url);
+   if(u){const rows=datedOccurrences.get(u)||[];rows.push({id:e.id,date:String(e.startsAt||"").slice(0,10)});datedOccurrences.set(u,rows);}
+  }
+ }
  const canonical=require("../discovery/sources.json");
  for(const s of canonical.sources){add(s.url);add(s.baseUrl);}
  const backlog=require("../discovery/scene-source-backlog.json");
@@ -202,6 +223,11 @@ function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],witho
   "## Source health","",
   "| Page | Result | Candidate links |","| --- | --- | ---: |"];
  for(const s of checked)out.push("| "+short(s.label)+" | "+(s.error?"Error — "+short(s.error):"Read-only check succeeded")+" | "+s.count+" |");
+ for(const source of checked.filter(s=>s.datedRecords)){
+  out.push("","### "+short(source.label)+" — dated original homepage cards","",
+   "Only the currently rendered homepage occurrences are measured; not the full monthly calendar. A known URL is not proof of date parity.");
+  for(const r of source.datedRecords)out.push("- "+short(r.dateHint||"Date held")+" · "+short(r.clockHint||"Clock held")+" · "+short(r.title||"Unknown title")+" · "+r.disposition+" — "+short(r.reason)+" · "+short(r.comparison)+(r.url?" · "+r.url:""));
+ }
  const musicPages=checked.filter(s=>s.focus==="music");
  out.push("","Music sources: "+musicPages.length+" attempted, "+musicPages.filter(s=>s.error).length+" failed, "+musicPages.reduce((n,s)=>n+s.count,0)+" candidate links. Remaining pages are selective culture.");
  const noLinks=musicPages.filter(s=>!s.error&&s.count===0);
@@ -233,15 +259,21 @@ function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],witho
  return out.join("\n")+"\n";
 }
 async function run({request=fetch,now=new Date(),write=true,pendingFile=process.env.SCOUT_PENDING_FILE}={}){
- const approved=baselineKnown(),existing=readState(statePath),pending=readState(pendingFile);
+ const datedOccurrences=new Map();
+ const approved=baselineKnown(datedOccurrences),existing=readState(statePath),pending=readState(pendingFile);
  const known=new Map([...existing.leads,...pending.leads].map(x=>[x.url,x]));
  const registry=registryVenueSeeds();
  const checked=[],found=new Map();
  for(const seed of orderedSeeds(seeds.seeds,registry.seeds)){
   try{
    const html=await retrieve(seed,request);
-   const leads=inspect(seed,html,new Set([...approved,...known.keys(),...found.keys()]));
-   checked.push({id:seed.id,label:seed.label,focus:seedFocus(seed),url:seed.url,count:leads.length,rosterHint:rosterHint(seed,html)});
+   const datedRecords=seed.url===laurelthirst.HOME&&seed.kind==="original-venue"?laurelthirst.parse(html).map(r=>{
+    const known=datedOccurrences.get(r.url)||[];
+    return {...r,comparison:r.disposition==="hold"?"original evidence held":known.some(e=>e.date===r.dateHint)?"exact occurrence URL/local date matched":known.length?"URL reused or date changed — manual recheck":"no exact occurrence URL/date match — review candidates, not confirmed missing"};
+   }):null;
+   const leads=inspect(seed,html,new Set([...approved,...known.keys(),...found.keys()]),datedRecords);
+   checked.push({id:seed.id,label:seed.label,focus:seedFocus(seed),url:seed.url,count:leads.length,rosterHint:rosterHint(seed,html),
+    ...(datedRecords?{datedRecords}: {})});
    for(const x of leads)if(!known.has(x.url)&&!found.has(x.url))found.set(x.url,x);
   }catch(e){checked.push({id:seed.id,label:seed.label,focus:seedFocus(seed),count:0,error:String(e.message||e)});}
  }

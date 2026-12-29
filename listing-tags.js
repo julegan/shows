@@ -3809,6 +3809,27 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "resolectrics-pdx": {
+    "name": "The Resolectrics",
+    "url": "https://resolectrics.bandcamp.com/album/high-water-2",
+    "identityUrls": [
+      "https://resolectrics.bandcamp.com/",
+      "https://resolectrics.com/"
+    ],
+    "basis": "Original recurrence-specific Laurelthirst January 2 show identifies the same Portland rock and soul trio and named members; artist-owned High Water release credits match. Public release metadata supplies exact album player ID.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/"
+  },
+  "swiggle-mandela-pdx": {
+    "name": "Swiggle Mandela",
+    "url": "https://swigglemandela.bandcamp.com/album/the-teachings",
+    "identityUrls": [
+      "https://swigglemandela.bandcamp.com/"
+    ],
+    "basis": "Original January 2 Friends of Noise roster names Swiggle Mandela; artist-owned catalog identifies distinctive Portland rapper. The Teachings official public release metadata provides the exact player ID.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234"
+  },
   "steve-drizos-pdx": {
     "name": "Steve Drizos",
     "url": "https://stevedrizos.bandcamp.com/track/katie",
@@ -3827,7 +3848,7 @@
       "https://greggoebel.bandcamp.com/",
       "https://www.greggoebelmusic.com/music"
     ],
-    "basis": "Official venue calendar identifies Greg Goebel on piano with Garrett Baxter and Michael Raynor; the pianist's own music site identifies Rainy City. Numeric player ID not verified.",
+    "basis": "Official venue calendar identifies Greg Goebel on piano with Garrett Baxter and Michael Raynor; the pianist's own music site identifies Rainy City. Numeric player ID not verified. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-28",
     "evidenceUrl": "https://www.greggoebelmusic.com/music"
   },
@@ -4172,7 +4193,7 @@
       "https://underthedt.bandcamp.com/",
       "https://udtmusic.com/"
     ],
-    "basis": "Original Goodfoot bill describes Portland jazz/funk video game group. The band’s official Media page directly links its self-titled artist-owned Bandcamp album.",
+    "basis": "Original Goodfoot bill describes Portland jazz/funk video game group. The band’s official Media page directly links its self-titled artist-owned Bandcamp album. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-28",
     "evidenceUrl": "https://udtmusic.com/media"
   },
@@ -4180,7 +4201,7 @@
     "name": "Mat Randol & Cheyne Queezy",
     "url": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational",
     "identityUrls": [],
-    "basis": "Original Goodfoot names the pair celebrating their recent release (Mat Randal spelling); the artist-owned December release is explicitly co-credited to Mat Randol and Cheyne Queezy. Shared release only, not a shared artist profile.",
+    "basis": "Original Goodfoot names the pair celebrating their recent release (Mat Randal spelling); the artist-owned December release is explicitly co-credited to Mat Randol and Cheyne Queezy. Shared release only, not a shared artist profile. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-28",
     "evidenceUrl": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational"
   },
@@ -4201,7 +4222,7 @@
       "https://254scienceandresearch.bandcamp.com/album/-",
       "https://254scienceandresearch.bandcamp.com/track/xbulletnymphx-ride-it-tribute-2-dj-deeon"
     ],
-    "basis": "Original reviewed Friends of Noise fundraiser names Portland jungle/footwork DJ; Portland label identifies performer on Nympho Sweat EP.",
+    "basis": "Original reviewed Friends of Noise fundraiser names Portland jungle/footwork DJ; Portland label identifies performer on Nympho Sweat EP. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep"
   },
@@ -4212,7 +4233,7 @@
       "https://plmsbeats.bandcamp.com/",
       "https://linktr.ee/plmsmusic"
     ],
-    "basis": "Original reviewed Friends of Noise fundraiser names PLMS; artist catalog identifies Portland producer and DJ. Bologna namesake excluded.",
+    "basis": "Original reviewed Friends of Noise fundraiser names PLMS; artist catalog identifies Portland producer and DJ. Bologna namesake excluded. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://plmsbeats.bandcamp.com/album/the-timeless-project-set-from-abh-oct-19"
   },
@@ -4220,7 +4241,7 @@
     "name": "Toody Cole and Her Band",
     "url": "https://jennydontandthespurs.bandcamp.com/album/dagger-moon-running-out-of-time",
     "identityUrls": [],
-    "basis": "Official Aladdin and True West name Toody's current band; Dagger Moon / Running Out Of Time is credited to Toody Cole & Her Band. Shared catalog root is not an identity link.",
+    "basis": "Official Aladdin and True West name Toody's current band; Dagger Moon / Running Out Of Time is credited to Toody Cole & Her Band. Shared catalog root is not an identity link. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.aladdin-theater.com/"
   },
@@ -4230,7 +4251,7 @@
     "identityUrls": [
       "https://johnnyfranco.bandcamp.com/"
     ],
-    "basis": "Original Aladdin / True West listing names the duo; artist's Bandcamp bio identifies the Portland-based brothers and the live release is jointly credited.",
+    "basis": "Original Aladdin / True West listing names the duo; artist's Bandcamp bio identifies the Portland-based brothers and the live release is jointly credited. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.aladdin-theater.com/"
   },
@@ -4238,7 +4259,7 @@
     "name": "NOAHTHEGHOST",
     "url": "https://vagueplacerecords.bandcamp.com/album/stay-alive",
     "identityUrls": [],
-    "basis": "Official High Water Mark calendar confirms January 1 bill; Portland label lists exact NOAHTHEGHOST album and earlier dated No Fun listing corroborates.",
+    "basis": "Official High Water Mark calendar confirms January 1 bill; Portland label lists exact NOAHTHEGHOST album and earlier dated No Fun listing corroborates. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.highwatermarklounge.com/"
   },
@@ -4291,7 +4312,7 @@
     "identityUrls": [
       "https://talkstoplants.bandcamp.com/"
     ],
-    "basis": "Venue names Portland group and Weird Symmetry; artist catalog confirms release.",
+    "basis": "Venue names Portland group and Weird Symmetry; artist catalog confirms release. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.mcmenamins.com/events/279799-talks-to-plants"
   },
@@ -4321,7 +4342,7 @@
     "identityUrls": [
       "https://theeyeseeyous.bandcamp.com/"
     ],
-    "basis": "Original No Fun venue page explicitly links the band catalog; Atlantis identifies the Portland trio and Trans Panic confirms same bill.",
+    "basis": "Original No Fun venue page explicitly links the band catalog; Atlantis identifies the Portland trio and Trans Panic confirms same bill. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz"
   },
@@ -4341,7 +4362,7 @@
     "identityUrls": [
       "https://djogone.bandcamp.com/"
     ],
-    "basis": "Original event names DJ O.G.ONE; artist catalog and official biography connect the Portland Trail Blazers DJ identity.",
+    "basis": "Original event names DJ O.G.ONE; artist catalog and official biography connect the Portland Trail Blazers DJ identity. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one"
   },
@@ -4366,7 +4387,7 @@
       "https://yakattackpdx.bandcamp.com/",
       "https://yakattackmusic.com/"
     ],
-    "basis": "Original Goodfoot event describes Portland live electronica trio; artist-owned Bandcamp biography and official site match the act. No verified numeric player.",
+    "basis": "Original Goodfoot event describes Portland live electronica trio; artist-owned Bandcamp biography and official site match the act. No verified numeric player. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/"
   },
@@ -4377,7 +4398,7 @@
       "https://mylifeinblackandwhite.bandcamp.com/",
       "https://gunnerrecords.com/product-category/bands/my-life-in-black-and-white/"
     ],
-    "basis": "Original Showdown bill and label identify Portland punk rock act; artist-owned catalog confirms Portland punk rockers and the album. No verified numeric player.",
+    "basis": "Original Showdown bill and label identify Portland punk rock act; artist-owned catalog confirms Portland punk rockers and the album. No verified numeric player. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/"
   },
@@ -4477,7 +4498,7 @@
     "identityUrls": [
       "https://obedient1.bandcamp.com/"
     ],
-    "basis": "Original Black Water calendar names OBEDIENT with two supports; Portland band documented by local venue and artist-owned Portland catalog.",
+    "basis": "Original Black Water calendar names OBEDIENT with two supports; Portland band documented by local venue and artist-owned Portland catalog. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient"
   },
@@ -4517,7 +4538,7 @@
     "identityUrls": [
       "https://thedrycountycrooks.bandcamp.com/"
     ],
-    "basis": "Exact venue bill and artist-owned Portland catalog identify the same distinctive band.",
+    "basis": "Exact venue bill and artist-owned Portland catalog identify the same distinctive band. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/"
   },
@@ -4537,7 +4558,7 @@
     "identityUrls": [
       "https://brites.bandcamp.com/"
     ],
-    "basis": "Venue names Portland band's Oversaturated, matching artist release.",
+    "basis": "Venue names Portland band's Oversaturated, matching artist release. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie"
   },
@@ -4547,7 +4568,7 @@
     "identityUrls": [
       "https://tradie.bandcamp.com/"
     ],
-    "basis": "Venue bio's maintenance/trades theme matches artist-owned Portland Tradie catalog.",
+    "basis": "Venue bio's maintenance/trades theme matches artist-owned Portland Tradie catalog. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie"
   },
@@ -4650,7 +4671,7 @@
     "identityUrls": [
       "https://katedmonson.bandcamp.com/"
     ],
-    "basis": "Canonical dated venue bill and verified artist-owned release corroborated by the artist's official discography.",
+    "basis": "Canonical dated venue bill and verified artist-owned release corroborated by the artist's official discography. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/"
   },
@@ -4660,7 +4681,7 @@
     "identityUrls": [
       "https://brooklyndelandtherevelators.bandcamp.com/"
     ],
-    "basis": "Original Showdown listing and artist-owned Portland catalog match name, musicians from Power of County and Forest Grove Outlaws, and dark country/desert rock biography.",
+    "basis": "Original Showdown listing and artist-owned Portland catalog match name, musicians from Power of County and Forest Grove Outlaws, and dark country/desert rock biography. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/"
   },
@@ -4680,7 +4701,7 @@
     "identityUrls": [
       "https://ktneely.bandcamp.com/"
     ],
-    "basis": "Original Show Bar listing names girlgoyle; artist-owned Portland catalog is titled Girlgoyle, including the artist-specific Midwest release.",
+    "basis": "Original Show Bar listing names girlgoyle; artist-owned Portland catalog is titled Girlgoyle, including the artist-specific Midwest release. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar"
   },
@@ -4753,7 +4774,7 @@
     "identityUrls": [
       "https://dirttwins.bandcamp.com/"
     ],
-    "basis": "Original promoter’s NYE lineup and prior venue listing name the band; artist-owned release identifies Portland five-piece. No independently verified embed reference.",
+    "basis": "Original promoter’s NYE lineup and prior venue listing name the band; artist-owned release identifies Portland five-piece. No independently verified embed reference. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/"
   },
@@ -5754,7 +5775,7 @@
     "styles": [],
     "url": "https://renatocaranto.bandcamp.com/album/the-love-has-only-grown",
     "checkedAt": "2026-12-20",
-    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "evidenceUrl": "https://www.renatocaranto.com/",
     "identityUrls": [
       "https://renatocaranto.bandcamp.com/"
@@ -9684,6 +9705,222 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-the-resolectrics-2027-01-02",
+        "title": "The Resolectrics",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated recurrence detail identifies single billed trio. Representative artist album, not the upcoming performance.",
+    "acts": [
+      {
+        "name": "The Resolectrics",
+        "status": "player-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://resolectrics.bandcamp.com/album/high-water-2",
+        "artistId": "resolectrics-pdx"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-rhapsody-in-red-2026-12-30",
+        "title": "Rhapsody in Red",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated venue card and exact occurrence detail name tribute band and supporting members. No representative band catalog established.",
+    "acts": [
+      {
+        "name": "Rhapsody in Red",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-30-bb340d9c96da",
+        "title": "12/30 NEW YEARS SHOW / HARDY’S ALBUM PRE-RELEASE",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original Friends of Noise page lists six act names. Artist collective confirms Hardy/Burbya collaboration; other names/recordings held.",
+    "acts": [
+      {
+        "name": "Hardy Bourbon",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Burbya",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Tiff 2 Icy",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Drew Dru",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "TK",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Ruskii",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-31-a7d5a41db4fe",
+        "title": "12/31 EXTREME NEW YEARS EVE EXTRAVAGANZA",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original organizer names five acts plus surprise guest. No genre or identities inferred from title.",
+    "acts": [
+      {
+        "name": "Adverse Effects",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Korvyne",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Steevee Von Schneedle",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Mingus Maps",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "redfishbluefish",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2027-01-02-4b5311710b38",
+        "title": "1/2 Icebreaker",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer exact roster confirmed and Portland Swiggle Mandela catalog verified; other aliases/genres held.",
+    "acts": [
+      {
+        "name": "GORED",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Swiggle Mandela",
+        "status": "player-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://swigglemandela.bandcamp.com/album/the-teachings",
+        "artistId": "swiggle-mandela-pdx"
+      },
+      {
+        "name": "HOGZ",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Adnauseam",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Frenzi",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
 {
   "occurrences": [
     {

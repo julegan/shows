@@ -238,3 +238,42 @@ assert.equal(broadMusic.length,3,"Concerts and recitals do not require scene-spe
 const crowded=Array.from({length:25},(_,i)=>'<a href="/events/concert-'+i+'">Concert '+i+'</a>').join("");
 const initial=scout.inspect(musicIndex,crowded), next=scout.inspect(musicIndex,crowded,new Set(initial.map(x=>x.url)));
 assert.equal(initial.length,20);assert.equal(next.length,5,"Previously recorded leads cannot monopolize the bounded next run");
+
+// EventON publishes occurrence URLs in a schema beside its non-link calendar
+// cards. Check both signals, preserve local date, and never infer recurrence.
+{
+ const lt=require("../scripts/laurelthirst-calendar-review");
+ const seed=registryWatch.seeds.find(s=>s.url===lt.HOME);
+ assert(seed,"The existing registered Laurelthirst watch must use this parser");
+ const event={"@context":"https://schema.org","@type":"Event","@id":"event_13310_2",
+  eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
+  eventStatus:"https://schema.org/EventScheduled",name:"Rhapsody in Red",
+  url:"https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+  startDate:"2026-12-30T18:00-8:00",endDate:"2026-12-30T21:00-8:00"};
+ const card=(data=event,day="30",clock="6:00 pm",title="Rhapsody in Red")=>
+  '<div class="evo_event_schema"><script type="application/ld+json">'+JSON.stringify(data)+'</script></div>'+
+  '<p class="desc_trig_outter"><a id="evc_179867160013310" href="#"><span data-smon="December" data-syr="2026">'+
+  '<em class="date">'+day+'</em><em class="time">'+clock+'</em><span itemprop="name">'+title+'</span></span></a></p>';
+ const [record]=lt.parse(card());
+ assert.equal(record.disposition,"lead");
+ assert.equal(record.url,"https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-l1/");
+ assert.equal(record.dateHint,"2026-12-30");assert.equal(record.clockHint,"18:00");
+ assert.equal(lt.occurrenceUrl(event.url.replace("ri-2","ri-3")),record.url.replace("ri-2","ri-3"));
+ const lead=scout.inspect(seed,card(),new Set([lt.HOME])).find(x=>x.url===record.url);
+ assert.equal(lead.confidence,"research-only"); assert.equal(lead.dateHint,"2026-12-30");
+ assert(!lead.startsAt&&!lead.artwork);
+ assert(!scout.inspect(seed,card(),new Set([event.url,lt.HOME])).some(x=>x.url===record.url));
+ for(const html of [card(event,"31"),card(event,"30","7:00 pm"),card(event,"30","6:00 pm","Another act"),
+  card({...event,url:event.url.replace("ri-2","ri-3")}),card({...event,startDate:"2026-12-30T18:00-07:00"}),
+  card({...event,eventStatus:"https://schema.org/EventCancelled"}),card({...event,url:"https://other.example/events/fake/"}),
+  card({...event,endDate:event.startDate}),card()+card()]){
+  assert(lt.parse(html).every(r=>r.disposition==="hold"));
+  for(const held of lt.parse(html).filter(r=>r.url)) assert(!scout.inspect(seed,html+'<a href="'+held.url+'">Rhapsody in Red</a>',new Set([lt.HOME])).some(x=>lt.occurrenceUrl(x.url)===held.url), "Held card cannot reappear as an ordinary anchor");
+ }
+ assert.throws(()=>lt.parse('<div>No dated cards</div>'),/coverage unknown/);
+ assert.throws(()=>lt.parse("x".repeat(2600001)),/review bound/);
+ const dated=new Map();scout.baselineKnown(dated);
+ assert(dated.get(record.url).some(e=>e.date==="2026-12-30"));
+ assert(dated.get("https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-l1/").some(e=>e.date==="2027-01-02"));
+ console.log("PASS — Laurelthirst dated source-card reconciliation, changed/canceled/duplicate holds and no automatic publication");
+}

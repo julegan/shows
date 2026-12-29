@@ -842,7 +842,7 @@
       "priority": "editorial-active",
       "url": "https://laurelthirst.com/",
       "baseUrl": "https://laurelthirst.com",
-      "reason": "Original event detail and public calendar export confirm live independent bills. Export includes long historical archive and recurring entries; validate occurrence semantics before automated review. Select event-specific original listings in manual review.",
+      "reason": "Original EventON homepage returns dated public card/schema pairs (three Dec 29–31 occurrences verified Dec 29, including one confirmed gap). The existing review-only scout extracts recurrence-specific permalinks and holds conflicts. This is current homepage coverage only, not a complete monthly calendar; January detail pages still require review. Export includes extensive historical and repeating entries. Automatic importer remains disabled pending broader occurrence and runner validation.",
       "scoutWatch": true
     },
     {

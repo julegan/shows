@@ -4,6 +4,106 @@
   "reviewedAt": "2026-11-02",
   "entries": [
     {
+      "title": "Witch, Please! \"Sparkle Motion\"-Your Monthly Magical Queer Dance Party w/ Dj Blanche Deverheaux",
+      "venue": "Twilight Cafe and Bar",
+      "url": "https://www.twilightcafeandbar.com/event/469263/witch-please-sparkle-motion-your-monthly-magical-queer-dance-party-w-dj-blanche-deverheaux",
+      "category": "Music",
+      "musicStyles": [],
+      "date": "2027-01-02",
+      "eventFormat": "dj",
+      "evidenceUrl": "https://www.twilightcafeandbar.com/event/469263/witch-please-sparkle-motion-your-monthly-magical-queer-dance-party-w-dj-blanche-deverheaux",
+      "note": "Original dated Twilight listing explicitly names the DJ dance party and DJ Blanche Deverheaux. Specific repertoire not established."
+    },
+    {
+      "title": "NYE 2027: DJ MANDY",
+      "venue": "45 East",
+      "url": "https://www.tixr.com/groups/45east/events/new-year-s-eve-2027-w-dj-mandy-210926",
+      "category": "Music",
+      "musicStyles": [],
+      "date": "2026-12-31",
+      "eventFormat": "dj",
+      "evidenceUrl": "https://www.tixr.com/groups/45east/events/new-year-s-eve-2027-w-dj-mandy-210926",
+      "note": "Original organizer identifies a billed DJ and support TBA; repertoire not independently established for this exact event."
+    },
+    {
+      "title": "Tezeta Band",
+      "venue": "Mississippi Studios",
+      "url": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
+      "category": "Music",
+      "musicStyles": [
+        "Jazz",
+        "R&B & soul",
+        "Global & traditional"
+      ],
+      "date": "2027-01-01",
+      "eventFormat": "live",
+      "evidenceUrl": "https://tezeta-band.bandcamp.com/album/the-origin-of-nightlife",
+      "note": "Original Mississippi Studios calendar confirms Tezeta Band and The Get Tight!; Tezeta Band’s catalog identifies Ethiopian jazz and soul. No genre inferred for other acts from venue."
+    },
+    {
+      "title": "1/2 Icebreaker",
+      "venue": "The Off Beat",
+      "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+      "category": "Music",
+      "musicStyles": [
+        "Hip-hop & rap"
+      ],
+      "date": "2027-01-02",
+      "evidenceUrl": "https://swigglemandela.bandcamp.com/album/the-teachings",
+      "note": "Original dated Friends of Noise roster names five acts; Portland Swiggle Mandela’s own catalog identifies hip-hop/rap. Other styles and set format remain open."
+    },
+    {
+      "title": "1/1 Verde Babii & MGM Flash + Friends",
+      "venue": "The Off Beat",
+      "url": "https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891",
+      "category": "Music",
+      "musicStyles": [
+        "Hip-hop & rap"
+      ],
+      "date": "2027-01-01",
+      "evidenceUrl": "https://www.youtube.com/watch?v=Vb32BZ-V5nE",
+      "note": "Original dated Friends of Noise roster names Verde Babii and MGM Flash; original artist music-video publisher identifies Verde Babii as a hip-hop artist. Unnamed friends and MGM Flash genre remain open."
+    },
+    {
+      "title": "12/30 NEW YEARS SHOW / HARDY’S ALBUM PRE-RELEASE",
+      "venue": "The Off Beat",
+      "url": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+      "category": "Music",
+      "musicStyles": [
+        "Hip-hop & rap",
+        "R&B & soul"
+      ],
+      "date": "2026-12-30",
+      "evidenceUrl": "https://jankywheelhouse.com/artist-hub",
+      "note": "Organizer names Hardy Bourbon and Burbya; original artist collective profile describes their hip-hop/R&B sound. Remaining styles and exact named support format held."
+    },
+    {
+      "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
+      "venue": "Alberta Street Pub",
+      "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
+      "category": "Music",
+      "musicStyles": [
+        "Jazz",
+        "R&B & soul"
+      ],
+      "date": "2026-12-30",
+      "evidenceUrl": "https://www.pcs.org/events/pre-show-music-with-tahirah-memory",
+      "note": "Original venue names Tahirah Memory; Portland Center Stage original artist bill identifies her jazz and R&B repertoire. DJ selections not inferred."
+    },
+    {
+      "title": "Alexa Lee • Fleur Du Mal • Etta Dean",
+      "venue": "No Fun",
+      "url": "https://www.nofunportland.com/events/alexa-lee-fleur-du-mal-etta-dean",
+      "category": "Music",
+      "musicStyles": [
+        "Folk & bluegrass"
+      ],
+      "date": "2026-12-29",
+      "eventFormat": "live",
+      "evidenceUrl": "https://www.hostelcafepdx.com/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-7d92x",
+      "note": "Original No Fun bill identifies Etta Dean; original Hostel Cafe artist bio describes folk-horror. Other artists’ genres remain unresolved."
+    },
+    {
       "title": "Jenny Don't and the Spurs Cowboy Prom NYE 2026",
       "venue": "Aladdin Theater",
       "date": "2026-12-31",
@@ -23,10 +123,13 @@
       "date": "2027-01-01",
       "url": "https://www.treetix.com/event/204981/highwatermark",
       "category": "Music",
-      "musicStyles": [],
+      "musicStyles": [
+        "Rock",
+        "Punk"
+      ],
       "eventFormat": "live",
-      "evidenceUrl": "https://www.highwatermarklounge.com/",
-      "note": "Official High Water Mark calendar explicitly identifies the four music acts; headliner's Portland label confirms recorded music. Genres not independently established for the full bill."
+      "evidenceUrl": "https://vagueplacerecords.bandcamp.com/album/stay-alive",
+      "note": "Original High Water Mark confirms four acts; exact credited NOAHTHEGHOST release tags rock and punk. Other act genres not verified."
     },
     {
       "title": "Lenny's 50TH Birthday!",
