@@ -117,3 +117,13 @@ for(const name of ["Closed Circuit Trio","Holiday Jazz Spectacular","Closed for 
  await assert.rejects(()=>m.fetchEvents({...src,url:"https://bad.example/"},mock),/Unexpected/);
  console.log("PASS — The 1905 original ticketed jazz performance IDs, year/clock/Pacific UTC agreement, standalone source links, artwork review, pagination caveat");
 })().catch(e=>{console.error(e);process.exitCode=1});
+
+// Exact new year closure notices with explicitly corroborating descriptions.
+for(const name of ["CLOSED ON NEW YEAR'S DAY","HAPPY NEW YEAR FROM THE 1905"]){
+ const p=performance(48287,"18:30",{show:{id:13202,name,description:"<p>The 1905 will be closed 12/23/26 - 1/1/27. We will be back for shows on 1/2/27!</p>"}});
+ assert.equal(m.parse(fixture([p]),{now:testNow}).records[0].skip,"Explicit venue closure notice; not a public event");
+}
+for(const description of ["Live jazz celebration","The 1905 will be closed after our live show"]){
+ const p=performance(48287,"18:30",{show:{id:13202,name:"HAPPY NEW YEAR FROM THE 1905",description}});
+ assert(m.parse(fixture([p]),{now:testNow}).records[0].startDate,"An actual holiday concert is not a closure");
+}

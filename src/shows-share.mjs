@@ -17,8 +17,19 @@ const entity = value => String(value ?? "").replace(/[&<>"']/g, c =>
 const compact = value => String(value ?? "").replace(/\s+/g, " ").trim();
 const truncate = (value, limit) => [...compact(value)].slice(0, limit).join("");
 
+// A full Portland calendar grew past the former six-million-character guard.
+// Keep a finite UTF-8 byte budget for the trusted static asset and reject
+// oversized, malformed or executable snapshots rather than fabricate metadata.
+export const MAX_PUBLISHED_SNAPSHOT_BYTES = 8 * 1024 * 1024;
+
 export function parsePublishedSnapshot(source) {
-  if (typeof source !== "string" || source.length > 6000000) throw Error("Unrecognized SHOWS snapshot");
+  if (typeof source !== "string" || source.length > MAX_PUBLISHED_SNAPSHOT_BYTES ||
+      new TextEncoder().encode(source).byteLength > MAX_PUBLISHED_SNAPSHOT_BYTES)
+    throw Error("Unrecognized or oversized SHOWS snapshot");
+  return parseSnapshotJson(source);
+}
+
+function parseSnapshotJson(source) {
   // Matches the strict reviewed JSON assignment used by trusted-shows-sync.cjs.
   const match = source.match(/window\.SHOWS_DATASET\s*=\s*(\{[\s\S]*?\});\s*window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/);
   if (!match) throw Error("Unrecognized SHOWS snapshot format");
@@ -28,6 +39,28 @@ export function parsePublishedSnapshot(source) {
   const events = JSON.parse(match[2]);
   if (!Array.isArray(events) || info.totalOccurrences !== events.length) throw Error("Incomplete SHOWS snapshot");
   return events;
+}
+
+async function readPublishedSnapshot(response) {
+  if (!response.body) throw Error("Missing SHOWS snapshot");
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder("utf-8", {fatal: true});
+  let bytes = 0;
+  const parts = [];
+  try {
+    for (;;) {
+      const {done, value} = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > MAX_PUBLISHED_SNAPSHOT_BYTES) throw Error("Oversized SHOWS snapshot");
+      parts.push(decoder.decode(value, {stream: true}));
+    }
+    parts.push(decoder.decode());
+    return parseSnapshotJson(parts.join(""));
+  } finally {
+    await reader.cancel().catch(() => {});
+    reader.releaseLock();
+  }
 }
 
 function approvedImage(event) {
@@ -119,7 +152,7 @@ export async function serveEventPreview(request, env) {
   try {
     const snapshot = await env.ASSETS.fetch(new Request(new URL(PATH + "events.js", request.url)));
     if (!snapshot.ok) return page;
-    const events = program.prepare(parsePublishedSnapshot(await snapshot.text()));
+    const events = program.prepare(await readPublishedSnapshot(snapshot));
     const destination = program.resolveId(id, events);
     const record = events.find(e => e && e.id === destination);
     const info = eventMetadata(record);

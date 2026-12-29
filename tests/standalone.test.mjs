@@ -131,7 +131,8 @@ test('only a changed published dataset refreshes the timestamp', async () => {
 test('event previews use approved records and previews are excluded from indexing', async () => {
   const {readFile} = await import('node:fs/promises');
   const [html, data] = await Promise.all(['index.html','events.js'].map(path=>readFile(path,'utf8')));
-  const {parsePublishedSnapshot} = await import('../src/shows-share.mjs');
+  const {parsePublishedSnapshot, MAX_PUBLISHED_SNAPSHOT_BYTES} = await import('../src/shows-share.mjs');
+  console.log('SHOWS share snapshot:', Buffer.byteLength(data), '/', MAX_PUBLISHED_SNAPSHOT_BYTES, 'UTF-8 bytes');
   const event = parsePublishedSnapshot(data).find(e=>e.id && e.title && e.startsAt);
   const env={ASSETS:{fetch:async request=>new Response(new URL(request.url).pathname==='/events.js' ? data : html)}};
   const response=await worker.fetch(new Request('https://shows-city.example.workers.dev/?event='+encodeURIComponent(event.id)),env);
@@ -139,6 +140,61 @@ test('event previews use approved records and previews are excluded from indexin
   assert.equal(response.headers.get('x-robots-tag'),'noindex, nofollow');
   assert.equal(response.headers.get('cache-control'),'no-store');
   assert.match(await response.text(),/https:\/\/shows.city\/\?event=/);
+});
+
+test('published snapshot byte budget accepts calendar growth but retains strict data-only validation', async () => {
+  const {parsePublishedSnapshot, MAX_PUBLISHED_SNAPSHOT_BYTES: limit} = await import('../src/shows-share.mjs');
+  const empty = 'window.SHOWS_DATASET = {"totalOccurrences":0,"padding":""}; window.SHOWS_EVENTS = [];';
+  const atLimit = empty.replace('""', '"' + 'x'.repeat(limit - empty.length) + '"');
+  assert.equal(Buffer.byteLength(atLimit), limit);
+  assert.deepEqual(parsePublishedSnapshot(atLimit), []);
+  assert.throws(() => parsePublishedSnapshot(atLimit + ' '), /oversized/);
+  const multiByte = empty.replace('""', '"' + 'é'.repeat(limit / 2) + '"');
+  assert(multiByte.length < limit && Buffer.byteLength(multiByte) > limit);
+  assert.throws(() => parsePublishedSnapshot(multiByte), /oversized/);
+  assert.throws(() => parsePublishedSnapshot('alert(1); ' + empty), /executable/);
+  assert.throws(() => parsePublishedSnapshot(empty + ' alert(1);'), /format/);
+  assert.throws(() => parsePublishedSnapshot(empty.replace('"totalOccurrences":0', '"totalOccurrences":1')), /Incomplete/);
+  assert.throws(() => parsePublishedSnapshot(empty.replace('[];', '[invalid];')), SyntaxError);
+});
+
+test('event metadata reads a bounded UTF-8 asset and falls back safely on overflow', async () => {
+  const {serveEventPreview, MAX_PUBLISHED_SNAPSHOT_BYTES: limit} = await import('../src/shows-share.mjs');
+  const home = '<html><head><title>SHOWS</title></head></html>';
+  const event = {id:'snapshot-fixture',title:'Café show',venue:'Portland Hall',startsAt:'2026-12-29T20:00:00-08:00'};
+  const source = 'window.SHOWS_DATASET = {"totalOccurrences":1}; window.SHOWS_EVENTS = '+JSON.stringify([event])+';';
+  const encode = new TextEncoder();
+  const bytes = encode.encode(source);
+  const split = encode.encode(source.slice(0, source.indexOf('é'))).length + 1;
+  const request = new Request('https://shows.city/?event=snapshot-fixture');
+  const render = body => serveEventPreview(request, {ASSETS:{fetch:async req =>
+    new URL(req.url).pathname === '/events.js' ? new Response(body) : new Response(home)}});
+  const chunked = new ReadableStream({start(controller) {
+    controller.enqueue(bytes.slice(0, split));
+    controller.enqueue(bytes.slice(split));
+    controller.close();
+  }});
+  assert.match(await (await render(chunked)).text(), /Café show/);
+  // The actual Worker path must also accept a valid calendar beyond the
+  // original six-million-code-unit cutoff, right up to the new byte budget.
+  const padded = source.replace('"totalOccurrences":1', '"totalOccurrences":1,"padding":""');
+  const atLimit = padded.replace('""', '"' + 'x'.repeat(limit - Buffer.byteLength(padded)) + '"');
+  assert.equal(Buffer.byteLength(atLimit), limit);
+  assert.match(await (await render(atLimit)).text(), /Café show/);
+  let emitted = 0, cancelled = false;
+  const chunk = new Uint8Array(1024 * 1024);
+  const oversized = new ReadableStream({
+    pull(controller) {
+      if (++emitted > limit / chunk.length + 1) throw Error('Read past byte budget');
+      controller.enqueue(chunk);
+    },
+    cancel() {cancelled = true;}
+  }, {highWaterMark:0});
+  assert.equal(await (await render(oversized)).text(), home);
+  assert.equal(emitted, limit / chunk.length + 1);
+  assert.equal(cancelled, true);
+  assert.equal(await (await render(new Uint8Array([0xff]))).text(), home);
+  assert.equal(await (await render('alert(1); ' + source)).text(), home);
 });
 
 test('review Worker accepts only test reports and stays isolated from live services', async () => {
