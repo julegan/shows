@@ -3809,6 +3809,127 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "western-union-hall-pdx": {
+    "name": "Western Union Hall",
+    "url": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+    "identityUrls": [
+      "https://westernunionhall.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359"
+  },
+  "allison-graves-pdx": {
+    "name": "Allison Graves",
+    "url": "https://allisongraves.bandcamp.com/album/parhelion",
+    "identityUrls": [
+      "https://allisongraves.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359"
+  },
+  "someday-diamonds-pdx": {
+    "name": "Someday Diamonds",
+    "url": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+    "identityUrls": [
+      "https://somedaydiamonds.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm"
+  },
+  "ravines-pdx": {
+    "name": "Ravines",
+    "url": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+    "identityUrls": [
+      "https://ravines.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm"
+  },
+  "madeline-hawthorne-mt": {
+    "name": "Madeline Hawthorne",
+    "url": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+    "identityUrls": [
+      "https://madelinehawthorne.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874"
+  },
+  "blair-borax-pdx": {
+    "name": "Blair Borax",
+    "url": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+    "identityUrls": [
+      "https://blairborax.bandcamp.com/"
+    ],
+    "basis": "Original dated venue/artist billing and credited artist-owned Bandcamp release agree. Original release publishes exact player metadata; representative recording, not the live performance.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874"
+  },
+  "renee-muzquiz-pdx": {
+    "name": "Renée Muzquiz",
+    "url": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "identityUrls": [
+      "https://reneemuzquiz.bandcamp.com/"
+    ],
+    "basis": "Original dated Havalina calendar explicitly credits Renée Muzquiz; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange"
+  },
+  "joel-astley-seattle": {
+    "name": "Joel Astley",
+    "url": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+    "identityUrls": [
+      "https://joelastley.bandcamp.com/"
+    ],
+    "basis": "Original dated The Blue Diamond calendar explicitly credits Joel Astley; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://bluediamondpdx.net/event/joel-astley-2/"
+  },
+  "pete-krebs-pdx": {
+    "name": "Pete Krebs",
+    "url": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "identityUrls": [
+      "https://petekrebs.bandcamp.com/"
+    ],
+    "basis": "Original dated Havalina calendar explicitly credits Pete Krebs; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm"
+  },
+  "jet-black-pearl-pdx": {
+    "name": "Jet Black Pearl",
+    "url": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+    "identityUrls": [
+      "https://jetblackpearl.bandcamp.com/"
+    ],
+    "basis": "Original dated Havalina calendar explicitly credits Jet Black Pearl; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl"
+  },
+  "resolectrics-pdx": {
+    "name": "The Resolectrics",
+    "url": "https://resolectrics.bandcamp.com/album/high-water-2",
+    "identityUrls": [
+      "https://resolectrics.bandcamp.com/",
+      "https://resolectrics.com/"
+    ],
+    "basis": "Original recurrence-specific Laurelthirst January 2 show identifies the same Portland rock and soul trio and named members; artist-owned High Water release credits match. Public release metadata supplies exact album player ID.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/"
+  },
+  "swiggle-mandela-pdx": {
+    "name": "Swiggle Mandela",
+    "url": "https://swigglemandela.bandcamp.com/album/the-teachings",
+    "identityUrls": [
+      "https://swigglemandela.bandcamp.com/"
+    ],
+    "basis": "Original January 2 Friends of Noise roster names Swiggle Mandela; artist-owned catalog identifies distinctive Portland rapper. The Teachings official public release metadata provides the exact player ID.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234"
+  },
   "steve-drizos-pdx": {
     "name": "Steve Drizos",
     "url": "https://stevedrizos.bandcamp.com/track/katie",
@@ -3827,7 +3948,7 @@
       "https://greggoebel.bandcamp.com/",
       "https://www.greggoebelmusic.com/music"
     ],
-    "basis": "Official venue calendar identifies Greg Goebel on piano with Garrett Baxter and Michael Raynor; the pianist's own music site identifies Rainy City. Numeric player ID not verified.",
+    "basis": "Official venue calendar identifies Greg Goebel on piano with Garrett Baxter and Michael Raynor; the pianist's own music site identifies Rainy City. Numeric player ID not verified. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-28",
     "evidenceUrl": "https://www.greggoebelmusic.com/music"
   },
@@ -4172,7 +4293,7 @@
       "https://underthedt.bandcamp.com/",
       "https://udtmusic.com/"
     ],
-    "basis": "Original Goodfoot bill describes Portland jazz/funk video game group. The band’s official Media page directly links its self-titled artist-owned Bandcamp album.",
+    "basis": "Original Goodfoot bill describes Portland jazz/funk video game group. The band’s official Media page directly links its self-titled artist-owned Bandcamp album. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-28",
     "evidenceUrl": "https://udtmusic.com/media"
   },
@@ -4180,7 +4301,7 @@
     "name": "Mat Randol & Cheyne Queezy",
     "url": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational",
     "identityUrls": [],
-    "basis": "Original Goodfoot names the pair celebrating their recent release (Mat Randal spelling); the artist-owned December release is explicitly co-credited to Mat Randol and Cheyne Queezy. Shared release only, not a shared artist profile.",
+    "basis": "Original Goodfoot names the pair celebrating their recent release (Mat Randal spelling); the artist-owned December release is explicitly co-credited to Mat Randol and Cheyne Queezy. Shared release only, not a shared artist profile. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-28",
     "evidenceUrl": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational"
   },
@@ -4201,7 +4322,7 @@
       "https://254scienceandresearch.bandcamp.com/album/-",
       "https://254scienceandresearch.bandcamp.com/track/xbulletnymphx-ride-it-tribute-2-dj-deeon"
     ],
-    "basis": "Original reviewed Friends of Noise fundraiser names Portland jungle/footwork DJ; Portland label identifies performer on Nympho Sweat EP.",
+    "basis": "Original reviewed Friends of Noise fundraiser names Portland jungle/footwork DJ; Portland label identifies performer on Nympho Sweat EP. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep"
   },
@@ -4212,7 +4333,7 @@
       "https://plmsbeats.bandcamp.com/",
       "https://linktr.ee/plmsmusic"
     ],
-    "basis": "Original reviewed Friends of Noise fundraiser names PLMS; artist catalog identifies Portland producer and DJ. Bologna namesake excluded.",
+    "basis": "Original reviewed Friends of Noise fundraiser names PLMS; artist catalog identifies Portland producer and DJ. Bologna namesake excluded. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://plmsbeats.bandcamp.com/album/the-timeless-project-set-from-abh-oct-19"
   },
@@ -4220,7 +4341,7 @@
     "name": "Toody Cole and Her Band",
     "url": "https://jennydontandthespurs.bandcamp.com/album/dagger-moon-running-out-of-time",
     "identityUrls": [],
-    "basis": "Official Aladdin and True West name Toody's current band; Dagger Moon / Running Out Of Time is credited to Toody Cole & Her Band. Shared catalog root is not an identity link.",
+    "basis": "Official Aladdin and True West name Toody's current band; Dagger Moon / Running Out Of Time is credited to Toody Cole & Her Band. Shared catalog root is not an identity link. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.aladdin-theater.com/"
   },
@@ -4230,7 +4351,7 @@
     "identityUrls": [
       "https://johnnyfranco.bandcamp.com/"
     ],
-    "basis": "Original Aladdin / True West listing names the duo; artist's Bandcamp bio identifies the Portland-based brothers and the live release is jointly credited.",
+    "basis": "Original Aladdin / True West listing names the duo; artist's Bandcamp bio identifies the Portland-based brothers and the live release is jointly credited. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.aladdin-theater.com/"
   },
@@ -4238,7 +4359,7 @@
     "name": "NOAHTHEGHOST",
     "url": "https://vagueplacerecords.bandcamp.com/album/stay-alive",
     "identityUrls": [],
-    "basis": "Official High Water Mark calendar confirms January 1 bill; Portland label lists exact NOAHTHEGHOST album and earlier dated No Fun listing corroborates.",
+    "basis": "Official High Water Mark calendar confirms January 1 bill; Portland label lists exact NOAHTHEGHOST album and earlier dated No Fun listing corroborates. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.highwatermarklounge.com/"
   },
@@ -4291,7 +4412,7 @@
     "identityUrls": [
       "https://talkstoplants.bandcamp.com/"
     ],
-    "basis": "Venue names Portland group and Weird Symmetry; artist catalog confirms release.",
+    "basis": "Venue names Portland group and Weird Symmetry; artist catalog confirms release. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.mcmenamins.com/events/279799-talks-to-plants"
   },
@@ -4321,7 +4442,7 @@
     "identityUrls": [
       "https://theeyeseeyous.bandcamp.com/"
     ],
-    "basis": "Original No Fun venue page explicitly links the band catalog; Atlantis identifies the Portland trio and Trans Panic confirms same bill.",
+    "basis": "Original No Fun venue page explicitly links the band catalog; Atlantis identifies the Portland trio and Trans Panic confirms same bill. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.nofunportland.com/events/blister-the-eye-see-yous-sluzz"
   },
@@ -4341,7 +4462,7 @@
     "identityUrls": [
       "https://djogone.bandcamp.com/"
     ],
-    "basis": "Original event names DJ O.G.ONE; artist catalog and official biography connect the Portland Trail Blazers DJ identity.",
+    "basis": "Original event names DJ O.G.ONE; artist catalog and official biography connect the Portland Trail Blazers DJ identity. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one"
   },
@@ -4366,7 +4487,7 @@
       "https://yakattackpdx.bandcamp.com/",
       "https://yakattackmusic.com/"
     ],
-    "basis": "Original Goodfoot event describes Portland live electronica trio; artist-owned Bandcamp biography and official site match the act. No verified numeric player.",
+    "basis": "Original Goodfoot event describes Portland live electronica trio; artist-owned Bandcamp biography and official site match the act. No verified numeric player. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/"
   },
@@ -4377,7 +4498,7 @@
       "https://mylifeinblackandwhite.bandcamp.com/",
       "https://gunnerrecords.com/product-category/bands/my-life-in-black-and-white/"
     ],
-    "basis": "Original Showdown bill and label identify Portland punk rock act; artist-owned catalog confirms Portland punk rockers and the album. No verified numeric player.",
+    "basis": "Original Showdown bill and label identify Portland punk rock act; artist-owned catalog confirms Portland punk rockers and the album. No verified numeric player. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/"
   },
@@ -4477,7 +4598,7 @@
     "identityUrls": [
       "https://obedient1.bandcamp.com/"
     ],
-    "basis": "Original Black Water calendar names OBEDIENT with two supports; Portland band documented by local venue and artist-owned Portland catalog.",
+    "basis": "Original Black Water calendar names OBEDIENT with two supports; Portland band documented by local venue and artist-owned Portland catalog. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient"
   },
@@ -4517,7 +4638,7 @@
     "identityUrls": [
       "https://thedrycountycrooks.bandcamp.com/"
     ],
-    "basis": "Exact venue bill and artist-owned Portland catalog identify the same distinctive band.",
+    "basis": "Exact venue bill and artist-owned Portland catalog identify the same distinctive band. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/"
   },
@@ -4537,7 +4658,7 @@
     "identityUrls": [
       "https://brites.bandcamp.com/"
     ],
-    "basis": "Venue names Portland band's Oversaturated, matching artist release.",
+    "basis": "Venue names Portland band's Oversaturated, matching artist release. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie"
   },
@@ -4547,7 +4668,7 @@
     "identityUrls": [
       "https://tradie.bandcamp.com/"
     ],
-    "basis": "Venue bio's maintenance/trades theme matches artist-owned Portland Tradie catalog.",
+    "basis": "Venue bio's maintenance/trades theme matches artist-owned Portland Tradie catalog. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.holocene.org/events/2027-01-03-the-hugs-brites-tradie"
   },
@@ -4650,7 +4771,7 @@
     "identityUrls": [
       "https://katedmonson.bandcamp.com/"
     ],
-    "basis": "Canonical dated venue bill and verified artist-owned release corroborated by the artist's official discography.",
+    "basis": "Canonical dated venue bill and verified artist-owned release corroborated by the artist's official discography. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/"
   },
@@ -4660,7 +4781,7 @@
     "identityUrls": [
       "https://brooklyndelandtherevelators.bandcamp.com/"
     ],
-    "basis": "Original Showdown listing and artist-owned Portland catalog match name, musicians from Power of County and Forest Grove Outlaws, and dark country/desert rock biography.",
+    "basis": "Original Showdown listing and artist-owned Portland catalog match name, musicians from Power of County and Forest Grove Outlaws, and dark country/desert rock biography. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/"
   },
@@ -4680,7 +4801,7 @@
     "identityUrls": [
       "https://ktneely.bandcamp.com/"
     ],
-    "basis": "Original Show Bar listing names girlgoyle; artist-owned Portland catalog is titled Girlgoyle, including the artist-specific Midwest release.",
+    "basis": "Original Show Bar listing names girlgoyle; artist-owned Portland catalog is titled Girlgoyle, including the artist-specific Midwest release. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.revolutionhall.com/show-bar/?calendar_date=1698796800&style=grid&venue_grouping=show_bar"
   },
@@ -4753,7 +4874,7 @@
     "identityUrls": [
       "https://dirttwins.bandcamp.com/"
     ],
-    "basis": "Original promoter’s NYE lineup and prior venue listing name the band; artist-owned release identifies Portland five-piece. No independently verified embed reference.",
+    "basis": "Original promoter’s NYE lineup and prior venue listing name the band; artist-owned release identifies Portland five-piece. No independently verified embed reference. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "checkedAt": "2026-12-27",
     "evidenceUrl": "https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/"
   },
@@ -5333,10 +5454,10 @@
   "three-ds-pdx": {
     "name": "The Three Ds",
     "styles": [],
-    "url": "https://johndover.bandcamp.com/album/a-little-christmas-nog-ii-nog-harder",
-    "checkedAt": "2026-12-22",
+    "url": "https://johndover.bandcamp.com/album/a-night-like-this",
+    "checkedAt": "2026-12-29",
     "evidenceUrl": "https://www.jacklondonrevue.com/tm-event/the-three-ds/",
-    "basis": "Exact dated venue bill identifies the named trio and holiday album; artist-owned release credits all three front members. Shared John Dover catalog is not an ensemble identity by root alone; exact release only. No independently published player ID.",
+    "basis": "Exact dated venue bills identify the named trio; artist-owned A Night Like This credits the trio and publishes an album player. Shared John Dover catalog is not an ensemble identity by root alone; exact release only.",
     "identityUrls": [
       "https://johndover.bandcamp.com/album/a-little-christmas-nog-ii-nog-harder",
       "https://johndover.bandcamp.com/album/a-night-like-this"
@@ -5754,7 +5875,7 @@
     "styles": [],
     "url": "https://renatocaranto.bandcamp.com/album/the-love-has-only-grown",
     "checkedAt": "2026-12-20",
-    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source.",
+    "basis": "Exact named artist and release or artist-owned profile, checked against the dated bill and corroborating artist/release source. On 2026-12-29 the exact credited release’s public Bandcamp metadata supplied the player ID.",
     "evidenceUrl": "https://www.renatocaranto.com/",
     "identityUrls": [
       "https://renatocaranto.bandcamp.com/"
@@ -9684,6 +9805,1303 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2026-12-31-dj-wicked-new-years-eve",
+        "title": "New Year’s Eve Party with DJ Wicked",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "DJ Wicked",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-01-mystic-mama-band",
+        "title": "Mystic Mama Band — New Year’s Day Celebration",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original January calendar confirms the named band, 9 PM and no cover. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Mystic Mama Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-02-joseph-konty",
+        "title": "Joseph Konty",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Joseph Konty",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-08-andy-moore-blues-band",
+        "title": "Andy Moore Blues Band with Kivett Bednar and Mitch Kashmar",
+        "venue": "The Spare Room",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "date": "2027-01-08"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Andy Moore Blues Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Kivett Bednar",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Mitch Kashmar",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-spare-room-2027-01-15-deepest-darkest-someday-diamonds-ravines",
+        "title": "Deepest Darkest, Someday Diamonds (album release), Ravines",
+        "venue": "The Spare Room",
+        "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+        "date": "2027-01-15"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Deepest Darkest",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Someday Diamonds",
+        "status": "player-verified",
+        "artistId": "someday-diamonds-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Ravines",
+        "status": "player-verified",
+        "artistId": "ravines-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2026-12-31-kc-craine-tin-compass",
+        "title": "East Coast New Year’s Eve with KC Craine and Tin Compass",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer ticket marks this concert sold out; the performance remains listed, not canceled. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "KC Craine and Tin Compass",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-07-the-bridge",
+        "title": "The Bridge with Western Union Hall, Allison Graves and Kanou",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+        "date": "2027-01-07"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer identifies a live concert with Western Union Hall’s classic country/rock and Kanou’s blues influences. The exact genre of each remaining artist is not asserted. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Western Union Hall",
+        "status": "player-verified",
+        "artistId": "western-union-hall-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Allison Graves",
+        "status": "player-verified",
+        "artistId": "allison-graves-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://allisongraves.bandcamp.com/album/parhelion",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Kanou",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-bridge-with-western-union-hall-allison-graves-and-kanou-tickets-2006238165359",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-09-tom-may-doug-smith",
+        "title": "Tom May and Doug Smith",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer’s afternoon concert features acoustic folk guitar and songwriting. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Tom May",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Doug Smith",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/tom-may-and-doug-smith-tickets-2006473304667",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-09-flyover-states-anne-weiss",
+        "title": "Flyover States and Anne Weiss",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Flyover States",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Anne Weiss",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-14-three-ds-jill-townley",
+        "title": "The Three Ds and Jill Townley",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "date": "2027-01-14"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original organizer names the trio and Jill Townley; Jessica Dover, John Dover and Mike Doolin are named members, joined on Jill’s set by Aaron Pruitt and Nate Macy. Ensemble recording belongs to the trio only. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "The Three Ds",
+        "status": "player-verified",
+        "artistId": "three-ds-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://johndover.bandcamp.com/album/a-night-like-this",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Jill Townley",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      },
+      {
+        "name": "Jessica Dover",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "John Dover",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "Mike Doolin",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "Aaron Pruitt",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      },
+      {
+        "name": "Nate Macy",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.eventbrite.com/e/the-three-ds-and-jill-townley-tickets-2004917757985",
+        "note": "Named in original organizer bill; no independently verified artist-specific player for this musician in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-artichoke-music-2027-01-15-madeline-hawthorne-blair-borax",
+        "title": "Madeline Hawthorne with Blair Borax",
+        "venue": "Artichoke Community Music",
+        "url": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874",
+        "date": "2027-01-15"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.eventbrite.com/e/madeline-hawthorne-with-blair-borax-tickets-2005737171874",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer and Blair Borax’s own tour calendar confirm the two singer-songwriters and Portland date. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Madeline Hawthorne",
+        "status": "player-verified",
+        "artistId": "madeline-hawthorne-mt",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      },
+      {
+        "name": "Blair Borax",
+        "status": "player-verified",
+        "artistId": "blair-borax-pdx",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+        "note": "Credited artist release and original published player metadata verified; no live playback claim."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-hostel-cafe-2026-12-29-mr-ben",
+        "title": "Live Music for Families with Mr. Ben",
+        "venue": "Hostel Cafe",
+        "url": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original visibly dated family music card confirms a free children’s performance, 5–6 PM. The older URL slug is not the occurrence date. Open artist identity/player gaps are not no-catalog findings.",
+    "acts": [
+      {
+        "name": "Mr. Ben",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://www.hostelcafepdx.com/event-schedule/2025/11/4/live-music-for-families-with-mr-ben-zjhcc-j6emm-6e7gl-7jlte-h9zww-m4aby-mpj9b-jpdjp-bz3ln-lht7g-ztrwd-s4xr8",
+        "note": "Original billed name confirmed; exact artist-specific catalog/player not independently established in this pass. Not a no-catalog finding."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-hostel-cafe-2026-12-31-old-time-jam",
+        "title": "Old Time Jam",
+        "venue": "Hostel Cafe",
+        "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original dated venue card confirms participatory traditional Appalachian old-time music, 7–10 PM. No named lineup. Participatory music; no individual lineup published.",
+    "acts": []
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2026-12-30-soul-cookin",
+        "title": "Soul Cookin’",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue artist description explicitly identifies R&B and blues. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Soul Cookin’",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2026-12-31-fenix-rising-new-year-s-eve-celebration",
+        "title": "Fenix Rising New Year’s Eve Celebration",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original special identifies the band; venue’s separate original Jan 7 artist description explicitly identifies rhythm and blues. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Fenix Rising",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-02-bruce-thomas-smith",
+        "title": "Bruce Thomas Smith",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue explicitly labels music start; artist style not independently established. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Bruce Thomas Smith",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-03-kevin-selfe-s-blues-jam",
+        "title": "Kevin Selfe’s Blues Jam",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+        "date": "2027-01-03"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original venue identifies blues jam and rotating lineup; individual guest roster held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Kevin Selfe",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-06-pocket-funk",
+        "title": "Pocket Funk",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/pocket-funk-5/",
+        "date": "2027-01-06"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/pocket-funk-5/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue confirms music start; genre held rather than inferred from artist name. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Pocket Funk",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/pocket-funk-5/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-07-fenix-rising",
+        "title": "Fenix Rising",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+        "date": "2027-01-07"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue artist description explicitly identifies rhythm and blues. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Fenix Rising",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-08-mystic-mama-band",
+        "title": "Mystic Mama Band",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+        "date": "2027-01-08"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue confirms music start; exact genre remains unverified. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Mystic Mama Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-09-joel-astley",
+        "title": "Joel Astley",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/joel-astley-2/",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/joel-astley-2/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue names Joel Astley; original credited artist release confirms blues repertoire.",
+    "acts": [
+      {
+        "name": "Joel Astley",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+        "artistId": "joel-astley-seattle"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-10-kevin-selfe-s-blues-jam",
+        "title": "Kevin Selfe’s Blues Jam",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-10/",
+        "date": "2027-01-10"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-10/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original venue identifies blues jam and rotating lineup; individual guest roster held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Kevin Selfe",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-10/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-13-rae-gordon-trio-with-willy-barber",
+        "title": "Rae Gordon Trio with Willy Barber",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+        "date": "2027-01-13"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue confirms music start and exact billed names; trio and guest styles and catalog identities held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Rae Gordon Trio",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Willy Barber",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-kellys-olympian-2026-12-31-re-zero-new-years-eve",
+        "title": "THRDWRLD Presents: RE:ZERO — New Year’s Eve",
+        "venue": "Kelly’s Olympian",
+        "url": "https://kellysolympian.com/shows",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://kellysolympian.com/shows",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue calendar names electronic dance music and UK garage and the five-DJ bill. Calendar displays Thursday, December 31; dated NYE listings corroborate 2026. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Sean P",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "SKTCHR",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "2PASSIONS",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "JAKEUP",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "NOT AIDAN",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-kellys-olympian-2027-01-07-dj-narcissus",
+        "title": "DJ Narcissus",
+        "venue": "Kelly’s Olympian",
+        "url": "https://kellysolympian.com/shows",
+        "date": "2027-01-07"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://kellysolympian.com/shows",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue calendar describes vinyl DJ set, industrial and new wave. Thursday, January 7 follows the December 2026 calendar block. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "DJ Narcissus",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2026-12-29-free-range",
+        "title": "Free Range",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Artist’s original shows page confirms Havalina and original artist description supplies folk/bluegrass. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Free Range",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2026-12-31-the-great-north-string-band",
+        "title": "The Great North String Band",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated live-music calendar and separate event page identify the named music ensemble; narrower style held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Great North String Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2026-12-31-a-rockin-new-year-s-eve-party-with-the-cosmonots-soundbucket",
+        "title": "A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/nye2026",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/nye2026",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original event-specific listing confirms both bands, admission and the cross-midnight clock; artist styles held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Cosmonots",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/nye2026",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Soundbucket",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/nye2026",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-01-ren-e-muzquiz-stephanie-strange",
+        "title": "Renée Muzquiz, Stephanie Strange",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Exact original venue bill names both artists; Renée Muzquiz’s credited artist release supports pop and rock. Stephanie Strange’s solo repertoire held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Renée Muzquiz",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+        "artistId": "renee-muzquiz-pdx"
+      },
+      {
+        "name": "Stephanie Strange",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-01-rome-wood-db-kind",
+        "title": "Rome Wood, DB Kind",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/rome-wood-db-kind",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated Live Music & Events calendar and specific event page identify both billed artists; exact styles held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Rome Wood",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "DB Kind",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-02-bat-water-trio",
+        "title": "Bat Water Trio",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated venue listing identifies the named music trio; exact genre held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Bat Water Trio",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-03-yascha-noonberg-mike-danner",
+        "title": "Yascha Noonberg & Mike Danner",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+        "date": "2027-01-03"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated music calendar and event-specific detail identify both artists; exact styles held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Yascha Noonberg",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Mike Danner",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-05-the-great-st-johns-train-wreck-featuring-pete-krebs",
+        "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+        "date": "2027-01-05"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated calendar names the ensemble and featured artist; recording represents Pete Krebs only, not the ensemble. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Great St. Johns Train Wreck",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Pete Krebs",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+        "artistId": "pete-krebs-pdx"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-06-sunny-south-bluegrass-band",
+        "title": "Sunny South Bluegrass Band",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+        "date": "2027-01-06"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated music calendar explicitly bills a bluegrass band. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Sunny South Bluegrass Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-09-jet-black-pearl",
+        "title": "Jet Black Pearl",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated calendar identifies Jet Black Pearl; artist-owned release confirms exact credit. Specific upcoming set genre held.",
+    "acts": [
+      {
+        "name": "Jet Black Pearl",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+        "artistId": "jet-black-pearl-pdx"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-12-the-great-st-johns-train-wreck-featuring-pete-krebs",
+        "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+        "date": "2027-01-12"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated calendar names the ensemble and featured artist; recording represents Pete Krebs only, not the ensemble. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Great St. Johns Train Wreck",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Pete Krebs",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+        "artistId": "pete-krebs-pdx"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-the-resolectrics-2027-01-02",
+        "title": "The Resolectrics",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated recurrence detail identifies single billed trio. Representative artist album, not the upcoming performance.",
+    "acts": [
+      {
+        "name": "The Resolectrics",
+        "status": "player-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://resolectrics.bandcamp.com/album/high-water-2",
+        "artistId": "resolectrics-pdx"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "laurelthirst-public-house-rhapsody-in-red-2026-12-30",
+        "title": "Rhapsody in Red",
+        "venue": "Laurelthirst Public House",
+        "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated venue card and exact occurrence detail name tribute band and supporting members. No representative band catalog established.",
+    "acts": [
+      {
+        "name": "Rhapsody in Red",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-30-bb340d9c96da",
+        "title": "12/30 NEW YEARS SHOW / HARDY’S ALBUM PRE-RELEASE",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original Friends of Noise page lists six act names. Artist collective confirms Hardy/Burbya collaboration; other names/recordings held.",
+    "acts": [
+      {
+        "name": "Hardy Bourbon",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Burbya",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Tiff 2 Icy",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Drew Dru",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "TK",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Ruskii",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2026-12-31-a7d5a41db4fe",
+        "title": "12/31 EXTREME NEW YEARS EVE EXTRAVAGANZA",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original organizer names five acts plus surprise guest. No genre or identities inferred from title.",
+    "acts": [
+      {
+        "name": "Adverse Effects",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Korvyne",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Steevee Von Schneedle",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Mingus Maps",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "redfishbluefish",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "auto-the-off-beat-2027-01-02-4b5311710b38",
+        "title": "1/2 Icebreaker",
+        "venue": "The Off Beat",
+        "url": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original organizer exact roster confirmed and Portland Swiggle Mandela catalog verified; other aliases/genres held.",
+    "acts": [
+      {
+        "name": "GORED",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Swiggle Mandela",
+        "status": "player-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://swigglemandela.bandcamp.com/album/the-teachings",
+        "artistId": "swiggle-mandela-pdx"
+      },
+      {
+        "name": "HOGZ",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Adnauseam",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      },
+      {
+        "name": "Frenzi",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234",
+        "note": "Exact original billed name confirmed; independently matched artist catalog or specific recording not established."
+      }
+    ]
+  },
 {
   "occurrences": [
     {
@@ -15620,11 +17038,11 @@
   "acts": [
     {
       "name": "The Three Ds",
-      "status": "link-verified",
-      "researchUrl": "https://johndover.bandcamp.com/album/a-little-christmas-nog-ii-nog-harder",
-      "note": "Exact holiday release by trio verified; artist-owned release and venue agree. No independently published numeric ID.",
+      "status": "player-verified",
+      "researchUrl": "https://johndover.bandcamp.com/album/a-night-like-this",
+      "note": "Exact trio release and venue agree; original album publishes the player ID, verified December 29.",
       "artistId": "three-ds-pdx",
-      "checkedAt": "2026-12-22"
+      "checkedAt": "2026-12-29"
     },
     {
       "name": "Jessica Dover",

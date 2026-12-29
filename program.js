@@ -179,6 +179,321 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "western-union-hall-pdx": {
+    "name": "Western Union Hall",
+    "release": "No More Feelings",
+    "trackId": "2572225554",
+    "checkedAt": "2026-12-29",
+    "url": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+    "evidenceUrl": "https://westernunionhall.bandcamp.com/track/no-more-feelings",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2572225554/size=large/tracklist=false/artwork=small/"
+  },
+  "allison-graves-pdx": {
+    "name": "Allison Graves",
+    "release": "parhelion",
+    "albumId": "3180066578",
+    "checkedAt": "2026-12-29",
+    "url": "https://allisongraves.bandcamp.com/album/parhelion",
+    "evidenceUrl": "https://allisongraves.bandcamp.com/album/parhelion",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3180066578/size=large/tracklist=false/artwork=small/"
+  },
+  "someday-diamonds-pdx": {
+    "name": "Someday Diamonds",
+    "release": "Lonely Mansion",
+    "albumId": "2810550108",
+    "checkedAt": "2026-12-29",
+    "url": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+    "evidenceUrl": "https://somedaydiamonds.bandcamp.com/album/lonely-mansion",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2810550108/size=large/tracklist=false/artwork=small/"
+  },
+  "ravines-pdx": {
+    "name": "Ravines",
+    "release": "Fog of War/The Underground",
+    "albumId": "1717129790",
+    "checkedAt": "2026-12-29",
+    "url": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+    "evidenceUrl": "https://ravines.bandcamp.com/album/fog-of-war-the-underground",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1717129790/size=large/tracklist=false/artwork=small/"
+  },
+  "three-ds-pdx": {
+    "name": "The Three Ds",
+    "release": "A Night Like This",
+    "albumId": "2223443415",
+    "checkedAt": "2026-12-29",
+    "url": "https://johndover.bandcamp.com/album/a-night-like-this",
+    "evidenceUrl": "https://johndover.bandcamp.com/album/a-night-like-this",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2223443415/size=large/tracklist=false/artwork=small/"
+  },
+  "madeline-hawthorne-mt": {
+    "name": "Madeline Hawthorne",
+    "release": "Boots",
+    "albumId": "573139580",
+    "checkedAt": "2026-12-29",
+    "url": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+    "evidenceUrl": "https://madelinehawthorne.bandcamp.com/album/boots-2",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=573139580/size=large/tracklist=false/artwork=small/"
+  },
+  "blair-borax-pdx": {
+    "name": "Blair Borax",
+    "release": "Cognitive Dissonance",
+    "albumId": "271325643",
+    "checkedAt": "2026-12-29",
+    "url": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+    "evidenceUrl": "https://blairborax.bandcamp.com/album/cognitive-dissonance",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=271325643/size=large/tracklist=false/artwork=small/"
+  },
+  "renee-muzquiz-pdx": {
+    "name": "Renée Muzquiz",
+    "release": "The Clearing",
+    "albumId": "4228868615",
+    "checkedAt": "2026-12-29",
+    "url": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "evidenceUrl": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=4228868615/size=large/tracklist=false/artwork=small/"
+  },
+  "joel-astley-seattle": {
+    "name": "Joel Astley",
+    "release": "Seattle to Greaseland",
+    "albumId": "1410881805",
+    "checkedAt": "2026-12-29",
+    "url": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+    "evidenceUrl": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1410881805/size=large/tracklist=false/artwork=small/"
+  },
+  "pete-krebs-pdx": {
+    "name": "Pete Krebs",
+    "release": "All My Friends Are Ghosts",
+    "albumId": "775260815",
+    "checkedAt": "2026-12-29",
+    "url": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "evidenceUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=775260815/size=large/tracklist=false/artwork=small/"
+  },
+  "jet-black-pearl-pdx": {
+    "name": "Jet Black Pearl",
+    "release": "Orphan Dream",
+    "albumId": "3653198333",
+    "checkedAt": "2026-12-29",
+    "url": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+    "evidenceUrl": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3653198333/size=large/tracklist=false/artwork=small/"
+  },
+  "brites-pdx": {
+    "name": "Brites",
+    "release": "Oversaturated",
+    "albumId": "1347776206",
+    "checkedAt": "2026-12-29",
+    "url": "https://brites.bandcamp.com/album/oversaturated",
+    "evidenceUrl": "https://brites.bandcamp.com/album/oversaturated",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1347776206/size=large/tracklist=false/artwork=small/"
+  },
+  "brooklyn-del-revelators-pdx": {
+    "name": "Brooklyn Del & The Revelators",
+    "release": "Lights and Last Resorts",
+    "albumId": "3969028282",
+    "checkedAt": "2026-12-29",
+    "url": "https://brooklyndelandtherevelators.bandcamp.com/album/lights-and-last-resorts",
+    "evidenceUrl": "https://brooklyndelandtherevelators.bandcamp.com/album/lights-and-last-resorts",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3969028282/size=large/tracklist=false/artwork=small/"
+  },
+  "dirt-twins-pdx": {
+    "name": "Dirt Twins",
+    "release": "Dirt Twins",
+    "albumId": "2783250889",
+    "checkedAt": "2026-12-29",
+    "url": "https://dirttwins.bandcamp.com/album/dirt-twins",
+    "evidenceUrl": "https://dirttwins.bandcamp.com/album/dirt-twins",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2783250889/size=large/tracklist=false/artwork=small/"
+  },
+  "dj-og-one-pdx": {
+    "name": "DJ O.G.ONE",
+    "release": "DO YOUR DANCE, BE F.L.U.I.D.",
+    "trackId": "2018521751",
+    "checkedAt": "2026-12-29",
+    "url": "https://djogone.bandcamp.com/track/do-your-dance-be-f-l-u-i-d",
+    "evidenceUrl": "https://djogone.bandcamp.com/track/do-your-dance-be-f-l-u-i-d",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/track=2018521751/size=large/tracklist=false/artwork=small/"
+  },
+  "dry-county-crooks-pdx": {
+    "name": "The Dry County Crooks",
+    "release": "Life, Love, And Death",
+    "albumId": "2892513342",
+    "checkedAt": "2026-12-29",
+    "url": "https://thedrycountycrooks.bandcamp.com/album/life-love-and-death",
+    "evidenceUrl": "https://thedrycountycrooks.bandcamp.com/album/life-love-and-death",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2892513342/size=large/tracklist=false/artwork=small/"
+  },
+  "girlgoyle-pdx": {
+    "name": "girlgoyle",
+    "release": "Midwest",
+    "albumId": "1434876462",
+    "checkedAt": "2026-12-29",
+    "url": "https://ktneely.bandcamp.com/album/midwest",
+    "evidenceUrl": "https://ktneely.bandcamp.com/album/midwest",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1434876462/size=large/tracklist=false/artwork=small/"
+  },
+  "greg-goebel-pdx": {
+    "name": "Greg Goebel",
+    "release": "Rainy City",
+    "albumId": "2357578020",
+    "checkedAt": "2026-12-29",
+    "url": "https://greggoebel.bandcamp.com/album/rainy-city",
+    "evidenceUrl": "https://greggoebel.bandcamp.com/album/rainy-city",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2357578020/size=large/tracklist=false/artwork=small/"
+  },
+  "johnny-franco-brother-dom-pdx": {
+    "name": "Johnny Franco and his real Brother Dom",
+    "release": "Ben's Garage (Live)",
+    "albumId": "3706449654",
+    "checkedAt": "2026-12-29",
+    "url": "https://johnnyfranco.bandcamp.com/album/bens-garage-live",
+    "evidenceUrl": "https://johnnyfranco.bandcamp.com/album/bens-garage-live",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3706449654/size=large/tracklist=false/artwork=small/"
+  },
+  "kat-edmonson": {
+    "name": "Kat Edmonson",
+    "release": "DREAMERS DO",
+    "albumId": "2951715822",
+    "checkedAt": "2026-12-29",
+    "url": "https://katedmonson.bandcamp.com/album/dreamers-do",
+    "evidenceUrl": "https://katedmonson.bandcamp.com/album/dreamers-do",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2951715822/size=large/tracklist=false/artwork=small/"
+  },
+  "mat-randol-cheyne-queezy-pdx": {
+    "name": "Mat Randol & Cheyne Queezy",
+    "release": "Mat Randol & Cheyne Queezy - GENERATIONAL",
+    "albumId": "1422574142",
+    "checkedAt": "2026-12-29",
+    "url": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational",
+    "evidenceUrl": "https://matrandolnbg.bandcamp.com/album/mat-randol-cheyne-queezy-generational",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1422574142/size=large/tracklist=false/artwork=small/"
+  },
+  "my-life-in-black-and-white-pdx": {
+    "name": "My Life in Black & White",
+    "release": "Built For This",
+    "albumId": "1520849492",
+    "checkedAt": "2026-12-29",
+    "url": "https://mylifeinblackandwhite.bandcamp.com/album/built-for-this",
+    "evidenceUrl": "https://mylifeinblackandwhite.bandcamp.com/album/built-for-this",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1520849492/size=large/tracklist=false/artwork=small/"
+  },
+  "noahtheghost-pdx": {
+    "name": "NOAHTHEGHOST",
+    "release": "STAY ALIVE",
+    "albumId": "3834359657",
+    "checkedAt": "2026-12-29",
+    "url": "https://vagueplacerecords.bandcamp.com/album/stay-alive",
+    "evidenceUrl": "https://vagueplacerecords.bandcamp.com/album/stay-alive",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3834359657/size=large/tracklist=false/artwork=small/"
+  },
+  "obedient-pdx": {
+    "name": "OBEDIENT",
+    "release": "LIVE 2026",
+    "albumId": "1735954121",
+    "checkedAt": "2026-12-29",
+    "url": "https://obedient1.bandcamp.com/album/live-2026",
+    "evidenceUrl": "https://obedient1.bandcamp.com/album/live-2026",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1735954121/size=large/tracklist=false/artwork=small/"
+  },
+  "plms-pdx": {
+    "name": "PLMS",
+    "release": "The Timeless Project (Set From ABH Oct.19)",
+    "albumId": "675460208",
+    "checkedAt": "2026-12-29",
+    "url": "https://plmsbeats.bandcamp.com/album/the-timeless-project-set-from-abh-oct-19",
+    "evidenceUrl": "https://plmsbeats.bandcamp.com/album/the-timeless-project-set-from-abh-oct-19",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=675460208/size=large/tracklist=false/artwork=small/"
+  },
+  "renato-caranto-pdx": {
+    "name": "Renato Caranto",
+    "release": "The Love Has Only Grown",
+    "albumId": "4237033375",
+    "checkedAt": "2026-12-29",
+    "url": "https://renatocaranto.bandcamp.com/album/the-love-has-only-grown",
+    "evidenceUrl": "https://renatocaranto.bandcamp.com/album/the-love-has-only-grown",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=4237033375/size=large/tracklist=false/artwork=small/"
+  },
+  "resolectrics-pdx": {
+    "name": "The Resolectrics",
+    "release": "High Water",
+    "albumId": "2719390593",
+    "checkedAt": "2026-12-29",
+    "url": "https://resolectrics.bandcamp.com/album/high-water-2",
+    "evidenceUrl": "https://resolectrics.bandcamp.com/album/high-water-2",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2719390593/size=large/tracklist=false/artwork=small/"
+  },
+  "swiggle-mandela-pdx": {
+    "name": "Swiggle Mandela",
+    "release": "The Teachings",
+    "albumId": "2445226195",
+    "checkedAt": "2026-12-29",
+    "url": "https://swigglemandela.bandcamp.com/album/the-teachings",
+    "evidenceUrl": "https://swigglemandela.bandcamp.com/album/the-teachings",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2445226195/size=large/tracklist=false/artwork=small/"
+  },
+  "talks-to-plants-pdx": {
+    "name": "Talks to Plants",
+    "release": "Weird Symmetry",
+    "albumId": "1907876617",
+    "checkedAt": "2026-12-29",
+    "url": "https://talkstoplants.bandcamp.com/album/weird-symmetry",
+    "evidenceUrl": "https://talkstoplants.bandcamp.com/album/weird-symmetry",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1907876617/size=large/tracklist=false/artwork=small/"
+  },
+  "the-eye-see-yous-pdx": {
+    "name": "The Eye See You's",
+    "release": "Time For Turbulence",
+    "albumId": "36586649",
+    "checkedAt": "2026-12-29",
+    "url": "https://theeyeseeyous.bandcamp.com/album/time-for-turbulence",
+    "evidenceUrl": "https://theeyeseeyous.bandcamp.com/album/time-for-turbulence",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=36586649/size=large/tracklist=false/artwork=small/"
+  },
+  "toody-cole-her-band-pdx": {
+    "name": "Toody Cole and Her Band",
+    "release": "Dagger Moon / Running Out Of Time",
+    "albumId": "794173570",
+    "checkedAt": "2026-12-29",
+    "url": "https://jennydontandthespurs.bandcamp.com/album/dagger-moon-running-out-of-time",
+    "evidenceUrl": "https://jennydontandthespurs.bandcamp.com/album/dagger-moon-running-out-of-time",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=794173570/size=large/tracklist=false/artwork=small/"
+  },
+  "tradie-pdx": {
+    "name": "Tradie",
+    "release": "But If I Try",
+    "albumId": "172428205",
+    "checkedAt": "2026-12-29",
+    "url": "https://tradie.bandcamp.com/album/but-if-i-try",
+    "evidenceUrl": "https://tradie.bandcamp.com/album/but-if-i-try",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=172428205/size=large/tracklist=false/artwork=small/"
+  },
+  "under-the-deku-tree-pdx": {
+    "name": "Under the Deku Tree",
+    "release": "Under The Deku Tree",
+    "albumId": "2541232832",
+    "checkedAt": "2026-12-29",
+    "url": "https://underthedt.bandcamp.com/album/under-the-deku-tree",
+    "evidenceUrl": "https://underthedt.bandcamp.com/album/under-the-deku-tree",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2541232832/size=large/tracklist=false/artwork=small/"
+  },
+  "xbulletnymphx-pdx": {
+    "name": "xBulletNymphx",
+    "release": "Nympho Sweat EP",
+    "albumId": "3677255752",
+    "checkedAt": "2026-12-29",
+    "url": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep",
+    "evidenceUrl": "https://254scienceandresearch.bandcamp.com/album/nympho-sweat-ep",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3677255752/size=large/tracklist=false/artwork=small/"
+  },
+  "yak-attack-pdx": {
+    "name": "Yak Attack",
+    "release": "The Radiant Kind",
+    "albumId": "2871972800",
+    "checkedAt": "2026-12-29",
+    "url": "https://yakattackpdx.bandcamp.com/album/the-radiant-kind",
+    "evidenceUrl": "https://yakattackpdx.bandcamp.com/album/the-radiant-kind",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=2871972800/size=large/tracklist=false/artwork=small/"
+  },
   "steve-drizos-pdx": {
     "name": "Steve Drizos",
     "release": "katie",

@@ -238,3 +238,105 @@ assert.equal(broadMusic.length,3,"Concerts and recitals do not require scene-spe
 const crowded=Array.from({length:25},(_,i)=>'<a href="/events/concert-'+i+'">Concert '+i+'</a>').join("");
 const initial=scout.inspect(musicIndex,crowded), next=scout.inspect(musicIndex,crowded,new Set(initial.map(x=>x.url)));
 assert.equal(initial.length,20);assert.equal(next.length,5,"Previously recorded leads cannot monopolize the bounded next run");
+
+// EventON publishes occurrence URLs in a schema beside its non-link calendar
+// cards. Check both signals, preserve local date, and never infer recurrence.
+{
+ const lt=require("../scripts/laurelthirst-calendar-review");
+ const seed=registryWatch.seeds.find(s=>s.url===lt.HOME);
+ assert(seed,"The existing registered Laurelthirst watch must use this parser");
+ const event={"@context":"https://schema.org","@type":"Event","@id":"event_13310_2",
+  eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
+  eventStatus:"https://schema.org/EventScheduled",name:"Rhapsody in Red",
+  url:"https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+  startDate:"2026-12-30T18:00-8:00",endDate:"2026-12-30T21:00-8:00"};
+ const card=(data=event,day="30",clock="6:00 pm",title="Rhapsody in Red")=>
+  '<div class="evo_event_schema"><script type="application/ld+json">'+JSON.stringify(data)+'</script></div>'+
+  '<p class="desc_trig_outter"><a id="evc_179867160013310" href="#"><span data-smon="December" data-syr="2026">'+
+  '<em class="date">'+day+'</em><em class="time">'+clock+'</em><span itemprop="name">'+title+'</span></span></a></p>';
+ const [record]=lt.parse(card());
+ assert.equal(record.disposition,"lead");
+ assert.equal(record.url,"https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-l1/");
+ assert.equal(record.dateHint,"2026-12-30");assert.equal(record.clockHint,"18:00");
+ assert.equal(lt.occurrenceUrl(event.url.replace("ri-2","ri-3")),record.url.replace("ri-2","ri-3"));
+ const lead=scout.inspect(seed,card(),new Set([lt.HOME])).find(x=>x.url===record.url);
+ assert.equal(lead.confidence,"research-only"); assert.equal(lead.dateHint,"2026-12-30");
+ assert(!lead.startsAt&&!lead.artwork);
+ assert(!scout.inspect(seed,card(),new Set([event.url,lt.HOME])).some(x=>x.url===record.url));
+ for(const html of [card(event,"31"),card(event,"30","7:00 pm"),card(event,"30","6:00 pm","Another act"),
+  card({...event,url:event.url.replace("ri-2","ri-3")}),card({...event,startDate:"2026-12-30T18:00-07:00"}),
+  card({...event,eventStatus:"https://schema.org/EventCancelled"}),card({...event,url:"https://other.example/events/fake/"}),
+  card({...event,endDate:event.startDate}),card()+card()]){
+  assert(lt.parse(html).every(r=>r.disposition==="hold"));
+  for(const held of lt.parse(html).filter(r=>r.url)) assert(!scout.inspect(seed,html+'<a href="'+held.url+'">Rhapsody in Red</a>',new Set([lt.HOME])).some(x=>lt.occurrenceUrl(x.url)===held.url), "Held card cannot reappear as an ordinary anchor");
+ }
+ assert.throws(()=>lt.parse('<div>No dated cards</div>'),/coverage unknown/);
+ assert.throws(()=>lt.parse("x".repeat(2600001)),/review bound/);
+ const dated=new Map();scout.baselineKnown(dated);
+ assert(dated.get(record.url).some(e=>e.date==="2026-12-30"));
+ assert(dated.get("https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-l1/").some(e=>e.date==="2027-01-02"));
+ console.log("PASS — Laurelthirst dated source-card reconciliation, changed/canceled/duplicate holds and no automatic publication");
+}
+
+// Original dated sources: corroborate the displayed clock, not just the link,
+// and hold conflicting, canceled, duplicate or malformed original evidence.
+{
+ const d=require("../scripts/dated-venue-calendar-review");
+ const blueUrl="https://bluediamondpdx.net/event/blues-jam/2027-01-03/";
+ const schema={"@type":"Event",name:"Blues Jam",url:blueUrl,startDate:"2027-01-03T17:00:00-08:00",endDate:"2027-01-03T20:00:00-08:00",eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",location:{url:d.BLUE,address:{addressLocality:"Portland",addressRegion:"OR"}}};
+ const bcard='<article class="tribe-events-calendar-list__event"><a class="tribe-events-calendar-list__event-title-link" href="'+blueUrl+'">Blues Jam</a><time class="tribe-events-calendar-list__event-datetime" datetime="2027-01-03"><span>January 3 @ 5:00 pm</span> - <span>8:00 pm</span></time></article>';
+ const blue=(json=schema,card=bcard)=>'<script type="application/ld+json">'+JSON.stringify([json])+'</script>'+card;
+ const b=d.parser(d.BLUE);
+ assert.equal(b.parse(blue())[0].disposition,"lead");
+ assert.equal(b.parse(blue())[0].dateHint,"2027-01-03");
+ assert.equal(b.parse(blue())[0].clockHint,"17:00");
+ assert.equal(b.parse(blue({...schema,eventStatus:"https://schema.org/EventCancelled"}))[0].disposition,"hold");
+ assert.equal(b.parse(blue(schema,bcard.replace("5:00 pm","6:00 pm")))[0].disposition,"hold");
+ assert(b.parse(blue(schema,bcard+bcard)).every(x=>x.disposition==="hold"));
+ assert.equal(b.parse(blue({...schema,location:{url:d.BLUE,address:{addressLocality:"Seattle",addressRegion:"WA"}}}))[0].disposition,"hold");
+ assert.throws(()=>b.parse("nothing"));
+ const havUrl="https://havalinapdx.com/events/nye-special";
+ const hcard='<article class="eventlist-event eventlist-event--upcoming"><a href="/events/nye-special" class="eventlist-title-link">NYE bands</a><time class="event-date" datetime="2026-12-31">Thu, Dec 31, 2026</time><time class="event-time-localized" datetime="2026-12-31">9:00 PM</time><time class="event-date" datetime="2027-01-01">Fri, Jan 1, 2027</time><time class="event-time-localized" datetime="2027-01-01">1:00 AM</time><a href="http://www.google.com/calendar/event?action=TEMPLATE&amp;dates=20270101T050000Z/20270101T090000Z" class="eventlist-meta-export-google">Google Calendar</a></article>';
+ const h=d.parser(d.HAVALINA);
+ assert.equal(h.parse(hcard)[0].url,havUrl);
+ assert.equal(h.parse(hcard)[0].disposition,"lead","Cross-midnight source clocks agree with export");
+ assert.equal(h.parse(hcard)[0].clockHint,"21:00");
+ assert.equal(h.parse(hcard.replace("050000Z","060000Z"))[0].disposition,"hold");
+ assert.equal(h.parse(hcard.replace("NYE bands","NYE bands canceled"))[0].disposition,"hold");
+ assert(h.parse(hcard+hcard).every(x=>x.disposition==="hold"));
+ assert.throws(()=>h.parse("nothing"));
+ const seed={id:"registry-havalina",label:"Havalina",url:d.HAVALINA,kind:"original-venue",focus:"original music calendar"};
+ assert(scout.inspect(seed,hcard).some(x=>x.url===havUrl&&x.dateHint==="2026-12-31"));
+ assert(!scout.inspect(seed,hcard.replace("050000Z","060000Z")).some(x=>x.url===havUrl),"Held original card cannot reappear as a generic link");
+ assert(!scout.inspect(seed,hcard,new Set([havUrl])).some(x=>x.url===havUrl),"Known occurrence not proposed again");
+ for(const id of ["blue-diamond","havalina","kellys-olympian"]){
+  assert(registryWatch.seeds.some(x=>x.id==="registry-"+id));
+  assert.equal(sourceRegistry.sources.find(x=>x.id===id).status,"adapter-needed");
+ }
+ console.log("PASS — Blue Diamond/Havalina dated cards, Pacific rollover, conflict holds, registry watches and review-only deduplication");
+}
+
+// Three original venue watches, still research-only. Older recurring URL slugs
+// are deliberately not used as dates; a monthly page is never one event.
+{
+ const d=require("../scripts/dated-venue-calendar-review");
+ const seed={id:"registry-hostel-cafe",url:d.HOSTEL,kind:"original-venue",label:"Hostel Cafe",focus:"Original music calendar"};
+ const url=d.HOSTEL+"/2025/12/18/old-time-jam-repeat";
+ const card='<article class="eventlist-event eventlist-event--upcoming"><a class="eventlist-title-link" href="'+url+'">Old Time Jam</a><time class="event-date" datetime="2026-12-31">Thursday December 31 2026</time><time class="event-time-12hr-start" datetime="2026-12-31">7:00 PM</time><time class="event-time-12hr-end" datetime="2026-12-31">10:00 PM</time><a class="eventlist-meta-export-google" href="https://www.google.com/calendar/event?dates=20270101T030000Z/20270101T060000Z">Google</a></article>';
+ const records=d.parser(d.HOSTEL).parse(card);
+ assert.equal(records[0].disposition,"lead");assert.equal(records[0].dateHint,"2026-12-31");
+ assert.equal(d.parser(d.HOSTEL).parse(card.replace("7:00 PM","8:00 PM"))[0].disposition,"hold");
+ assert(!scout.inspect(seed,card,new Set([url])).some(x=>x.url===url));
+ assert(scout.inspect(seed,card).some(x=>x.url===url&&x.confidence==="research-only"));
+ const spare={id:"registry-spare-room",url:"https://spareroomrestaurantandlounge.com/events.htm",kind:"original-venue",label:"Spare Room",focus:"Original music calendar"};
+ const month=scout.inspect(spare,'<a href="/jan2027.htm">January 2027</a><a href="https://example.org/jan2027.htm">January 2027</a>');
+ assert(month.some(x=>x.type==="original-month-calendar"&&x.url.endsWith("/jan2027.htm")&&!x.dateHint));
+ assert(!month.some(x=>x.type==="original-month-calendar"&&x.url.includes("example.org")));
+ const art={id:"registry-artichoke-music",url:"https://www.eventbrite.com/cc/live-music-artichoke-4657563/",kind:"original-venue",label:"Artichoke",focus:"Original music collection"};
+ const event="https://www.eventbrite.com/e/artists-tickets-123";
+ const ticket='<a href="'+event+'?aff=odcleoeventsincollection">An artist</a>';
+ assert(scout.inspect(art,ticket).some(x=>x.url===event&&x.confidence==="research-only"));
+ assert(!scout.inspect(art,ticket,new Set([event])).some(x=>x.url===event));
+ for(const id of ["spare-room","artichoke-music","hostel-cafe"])assert(registryWatch.seeds.some(x=>x.id==="registry-"+id));
+ console.log("PASS — official concert collection canonical URLs, monthly research leads and dated Hostel Cafe cards");
+}

@@ -421,5 +421,65 @@ window.SHOWS_PLACES = [
     "aliases": [],
     "editorialPreference": "scene",
     "calendarUrl": "https://www.stumptownmusichall.com/calendar/"
+  },
+  {
+    "id": "blue-diamond",
+    "name": "The Blue Diamond",
+    "aliases": [
+      "Blue Diamond",
+      "The Blue Diamond Bar and Grill",
+      "Blue Diamond Bar & Grill"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://bluediamondpdx.net/venue/blue-diamond/"
+  },
+  {
+    "id": "kellys-olympian",
+    "name": "Kelly’s Olympian",
+    "aliases": [
+      "Kelly's Olympian",
+      "Kellys Olympian"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://kellysolympian.com/shows"
+  },
+  {
+    "id": "havalina",
+    "name": "Havalina",
+    "aliases": [
+      "Havalina PDX",
+      "Havalina Cocktail Lounge"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://havalinapdx.com/events"
+  },
+  {
+    "id": "spare-room",
+    "name": "The Spare Room",
+    "aliases": [
+      "Spare Room Restaurant & Lounge",
+      "Spare Room"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://spareroomrestaurantandlounge.com/events.htm"
+  },
+  {
+    "id": "artichoke-music",
+    "name": "Artichoke Community Music",
+    "aliases": [
+      "Artichoke Music",
+      "Artichoke Community Music Center"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://www.artichokemusic.org/events"
+  },
+  {
+    "id": "hostel-cafe",
+    "name": "Hostel Cafe",
+    "aliases": [
+      "The Hostel Cafe"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://www.hostelcafepdx.com/event-schedule"
   }
 ];

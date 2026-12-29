@@ -842,7 +842,7 @@
       "priority": "editorial-active",
       "url": "https://laurelthirst.com/",
       "baseUrl": "https://laurelthirst.com",
-      "reason": "Original event detail and public calendar export confirm live independent bills. Export includes long historical archive and recurring entries; validate occurrence semantics before automated review. Select event-specific original listings in manual review.",
+      "reason": "Original EventON homepage returns dated public card/schema pairs (three Dec 29–31 occurrences verified Dec 29, including one confirmed gap). The existing review-only scout extracts recurrence-specific permalinks and holds conflicts. This is current homepage coverage only, not a complete monthly calendar; January detail pages still require review. Export includes extensive historical and repeating entries. Automatic importer remains disabled pending broader occurrence and runner validation.",
       "scoutWatch": true
     },
     {
@@ -907,6 +907,84 @@
       "baseUrl": "https://orsymphony.org",
       "reason": "Original concert season roster identifies distinct dates and rooms, including the two New Year concerts. Calendar also lists non-Portland halls; verify exact Portland physical location and date before each event.",
       "scoutWatch": true
+    },
+    {
+      "id": "blue-diamond",
+      "name": "The Blue Diamond",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original Tribe Events venue calendar publishes individual dated performance cards and scheduled Event schemas; review-only discovery, not an enabled importer.",
+      "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+      "baseUrl": "https://bluediamondpdx.net",
+      "venue": "The Blue Diamond",
+      "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+      "neighborhood": "Kerns",
+      "venueRegistryId": "blue-diamond"
+    },
+    {
+      "id": "kellys-olympian",
+      "name": "Kelly’s Olympian",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original shows calendar publishes event dates, clocks and bills. Calendar export returned HTML instead of iCalendar; calendar-only research watch pending reliable dated parsing.",
+      "url": "https://kellysolympian.com/shows",
+      "baseUrl": "https://kellysolympian.com",
+      "venue": "Kelly’s Olympian",
+      "address": "426 SW Washington St, Portland, OR 97204",
+      "neighborhood": "Downtown",
+      "venueRegistryId": "kellys-olympian"
+    },
+    {
+      "id": "havalina",
+      "name": "Havalina",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original Squarespace Live Music & Events calendar has individual dated cards and event-specific permalinks, including distinct same-day performances. Review-only discovery; no automatic recurrence or publication.",
+      "url": "https://havalinapdx.com/events",
+      "baseUrl": "https://havalinapdx.com",
+      "venue": "Havalina",
+      "address": "8927 N Lombard St, Portland, OR 97203",
+      "neighborhood": "St. Johns",
+      "venueRegistryId": "havalina"
+    },
+    {
+      "id": "spare-room",
+      "name": "The Spare Room",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original monthly calendar links explicitly dated pages; review-only calendar leads, not recurring or automatic publication.",
+      "url": "https://spareroomrestaurantandlounge.com/events.htm",
+      "baseUrl": "https://spareroomrestaurantandlounge.com",
+      "venue": "The Spare Room",
+      "address": "4830 NE 42nd Ave., Portland, OR 97218",
+      "neighborhood": "Cully",
+      "venueRegistryId": "spare-room"
+    },
+    {
+      "id": "artichoke-music",
+      "name": "Artichoke Community Music",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Official Artichoke venue links its organizer-owned Eventbrite concert collection. Read event-specific tickets and reconcile conflicting date/inventory fields; review only.",
+      "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "baseUrl": "https://www.eventbrite.com",
+      "venue": "Artichoke Community Music",
+      "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+      "neighborhood": "Brooklyn",
+      "venueRegistryId": "artichoke-music"
+    },
+    {
+      "id": "hostel-cafe",
+      "name": "Hostel Cafe",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original event schedule has visibly dated music cards; recurring article slugs are not event dates. Review exact dates only, no automatic recurrence.",
+      "url": "https://www.hostelcafepdx.com/event-schedule",
+      "baseUrl": "https://www.hostelcafepdx.com",
+      "venue": "Hostel Cafe",
+      "address": "1810 NW Glisan St, Portland, OR 97209",
+      "neighborhood": "Northwest District",
+      "venueRegistryId": "hostel-cafe"
     }
   ],
   "editorialPriority": [
@@ -956,7 +1034,13 @@
     "Mississippi Pizza / Atlantis Lounge",
     "REALM PDX",
     "Oregon Convention Center",
-    "Stumptown Music Hall"
+    "Stumptown Music Hall",
+    "The Blue Diamond",
+    "Kelly’s Olympian",
+    "Havalina",
+    "The Spare Room",
+    "Artichoke Community Music",
+    "Hostel Cafe"
   ],
   "discoveryPriority": "Full source-research priority includes BOTH canonical preferred venues and additional relevant scene venues, equally. These are editorially active even if their importer is blocked, not yet built, or a provider feed is missing. `sources` order and legacy twelve adapter baseline are only technical. New event publication requires human review.",
   "primaryVenuePriority": [
@@ -1021,7 +1105,13 @@
     "atlantis-lounge",
     "realm-pdx",
     "oregon-convention-center",
-    "stumptown-music-hall"
+    "stumptown-music-hall",
+    "blue-diamond",
+    "kellys-olympian",
+    "havalina",
+    "spare-room",
+    "artichoke-music",
+    "hostel-cafe"
   ],
   "sharedSourceCoverage": {
     "mississippi": "mississippi-polaris",
