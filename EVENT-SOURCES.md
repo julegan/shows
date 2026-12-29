@@ -122,3 +122,31 @@ Times below are local to Portland; explicit UTC offsets in events.js change at t
 | 2026-12-12 | 10:00–17:00 | Crafty Wonderland Holiday Art + Craft Market | Oregon Convention Center · Hall D | $4 timed entry · confirm ticket details | [Listing](https://craftywonderland.com/pages/vendor-list) |
 | 2026-12-12 | 12:00–20:00 | Kerns Holiday Market | Kerns Holiday Market · Outlet and neighboring businesses | See organizer for current cost | [Listing](https://www.outletpdx.com/events/kerns-market-2026) |
 | 2026-12-13 | 10:00–17:00 | Crafty Wonderland Holiday Art + Craft Market | Oregon Convention Center · Hall D | $4 timed entry · confirm ticket details | [Listing](https://craftywonderland.com/pages/vendor-list) |
+
+### December 28 lookahead reconciliation
+
+- January 16 AZØTH: [Thief's official tour](https://www.thiefsounds.com/)
+  links the [original Verboden ticket listing](https://verbodentickets.com/events/evt-c38c5815).
+  Both establish the Portland date. The ticket page names the five-act bill,
+  7 PM (listed time), NE Sandy/87th location, and advertised $15 advance
+  admission; actual checkout currency and fees may differ. Age, street
+  number and doors/show distinction remain unknown. Original flyer is a
+  remote reference only. Venue adapter remains a review need, not approved
+  automatic ingestion.
+- January 8 and 15–16 at The Six, January 15 at Kenton Club, January 20
+  Black Flag at Hawthorne Theatre, and January 22 at Dante's: original venue
+  listings checked; only confirmed detail, classification and roster fields
+  changed. January 17 Black Water: prior original calendar capture retained
+  and artist identity/classification corroborated; the original calendar
+  could not be independently reopened, so no new time, price, age or
+  complete-roster claim.
+- No duplicate recommendation added for January 3 Conjurer or previously
+  listed January 10 and January 22 No Fun shows. Afton direct detail was
+  not independently retrievable during this pass: keep Red Room Fest
+  January 9–10 time/roster discrepancies unresolved. January 30 and
+  February 6 prior verified rosters retained; Zum independently corroborates
+  the February 6 date and fourteen names, not the previously listed Fry'd.
+  More acts TBA. World Oddities January 23–24 remained listed with
+  unresolved ticket availability. January 22 River City Ruin / Girl Drink
+  Drunks cancellation was reported in a secondary scene listing; no new
+  event is proposed without original evidence.

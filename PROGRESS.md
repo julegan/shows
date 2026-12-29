@@ -4,6 +4,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+## December 28 — Portland Scene Lookahead reconciliation (proposed)
+
+Original artist-linked Verboden ticket and tour sources confirm one absent January 16 AZØTH bill (Thief, Snakes of Russia, Carrion Empire, Folian and DJ Proxis). Preserve listed time rather than guess doors/show and the verified NE Sandy/87th location rather than a street number. Correct six existing original-source listing details (The Six Jan 8 and Jan 15–16, Kenton Jan 15, Hawthorne Jan 20, Dante's Jan 22) and classify Jan 17 Black Water as live hardcore using the retained Dec 27 original roster and artist evidence. No canceled or secondary-only additions, source-trust expansion or schedule changes.
+
+35 new stable listening identities and eight independently published player IDs, each matched to credited release and exact dated bill; another existing artist identity reused. Across the 12 audited music occurrences, five have configured players (eight playable artist appearances), ten have at least one catalog link/player, 28 link-only appearances still need IDs, 16 named unverified artist obligations remain, and three rosters are incomplete/unverified. Black Flag's verified identity now carries a dated no-authoritative-catalog-found result; reporting requeues on March 28, 2027 (90 days), never counts it as playback, and retains independent support-roster gaps. Afton accessibility and Red Room discrepancies are still open. No current playback availability or coverage completeness claim. Calendar validation, weekly selection and performer provenance pass locally; exact-head CI and preview pending.
+
 ## December 28 — verified Bandcamp player follow-up (proposed)
 
 #420 merged at `683a999b`; [production run 52274867075](https://github.com/julegan/shows/actions/runs/52274867075) verified published bytes and receipt. The actual December 28–January 3 featured selection has eight configured players across four bills (High On Fire/ZEKE, Altar De Fey/Deathcharge, Dreckig, Lab Rat/Conspire/War Hero). Bloody New Year's Eve has a verified four-band roster but no verified artist-specific Bandcamp release IDs; preserve its existing explicit holds, including the unresolved DJ identities on Coffin Club's bill.
