@@ -907,6 +907,45 @@
       "baseUrl": "https://orsymphony.org",
       "reason": "Original concert season roster identifies distinct dates and rooms, including the two New Year concerts. Calendar also lists non-Portland halls; verify exact Portland physical location and date before each event.",
       "scoutWatch": true
+    },
+    {
+      "id": "blue-diamond",
+      "name": "The Blue Diamond",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original Tribe Events venue calendar publishes individual dated performance cards and scheduled Event schemas; review-only discovery, not an enabled importer.",
+      "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+      "baseUrl": "https://bluediamondpdx.net",
+      "venue": "The Blue Diamond",
+      "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+      "neighborhood": "Kerns",
+      "venueRegistryId": "blue-diamond"
+    },
+    {
+      "id": "kellys-olympian",
+      "name": "Kelly’s Olympian",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original shows calendar publishes event dates, clocks and bills. Calendar export returned HTML instead of iCalendar; calendar-only research watch pending reliable dated parsing.",
+      "url": "https://kellysolympian.com/shows",
+      "baseUrl": "https://kellysolympian.com",
+      "venue": "Kelly’s Olympian",
+      "address": "426 SW Washington St, Portland, OR 97204",
+      "neighborhood": "Downtown",
+      "venueRegistryId": "kellys-olympian"
+    },
+    {
+      "id": "havalina",
+      "name": "Havalina",
+      "status": "adapter-needed",
+      "priority": "editorial-active",
+      "reason": "Original Squarespace Live Music & Events calendar has individual dated cards and event-specific permalinks, including distinct same-day performances. Review-only discovery; no automatic recurrence or publication.",
+      "url": "https://havalinapdx.com/events",
+      "baseUrl": "https://havalinapdx.com",
+      "venue": "Havalina",
+      "address": "8927 N Lombard St, Portland, OR 97203",
+      "neighborhood": "St. Johns",
+      "venueRegistryId": "havalina"
     }
   ],
   "editorialPriority": [
@@ -956,7 +995,10 @@
     "Mississippi Pizza / Atlantis Lounge",
     "REALM PDX",
     "Oregon Convention Center",
-    "Stumptown Music Hall"
+    "Stumptown Music Hall",
+    "The Blue Diamond",
+    "Kelly’s Olympian",
+    "Havalina"
   ],
   "discoveryPriority": "Full source-research priority includes BOTH canonical preferred venues and additional relevant scene venues, equally. These are editorially active even if their importer is blocked, not yet built, or a provider feed is missing. `sources` order and legacy twelve adapter baseline are only technical. New event publication requires human review.",
   "primaryVenuePriority": [
@@ -1021,7 +1063,10 @@
     "atlantis-lounge",
     "realm-pdx",
     "oregon-convention-center",
-    "stumptown-music-hall"
+    "stumptown-music-hall",
+    "blue-diamond",
+    "kellys-olympian",
+    "havalina"
   ],
   "sharedSourceCoverage": {
     "mississippi": "mississippi-polaris",

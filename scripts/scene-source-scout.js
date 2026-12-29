@@ -10,6 +10,9 @@ const seeds=require("../discovery/scene-scout-seeds.json");
 const sourceRegistry=require("../discovery/sources.json");
 const venueRegistry=require("../discovery/venues.json");
 const laurelthirst=require("./laurelthirst-calendar-review");
+const datedVenues=require("./dated-venue-calendar-review");
+const datedParser=url=>url===laurelthirst.HOME?laurelthirst:datedVenues.parser(url);
+const datedUrl=url=>laurelthirst.occurrenceUrl(url)||datedVenues.parser(datedVenues.BLUE).occurrenceUrl(url)||datedVenues.parser(datedVenues.HAVALINA).occurrenceUrl(url);
 const MAX_REGISTRY_PAGES=20;
 const EVENT_RX=/\b(?:event|market|bazaar|fair|festival|fest|show|showcase|concert|gig|tickets?|live[\s-]?music|open[\s-]?mic|cypher|beat[\s-]?battle|listening[\s-]?party|pop[\s-]?up|holiday|calendar|vendors?|exhibition|makers?)\b/i;
 const SCENE_RX=/\b(?:goth(?:ic)?|darkwave|punk|hardcore|metal|indie|independent|zines?|small.press|oddities|oddity|curiosities|peculiar|occult|witch(?:y)?|spooky|horror|weird|diy|queer|lgbtq|vintage|flea|record|vinyl|makers?|arts?|comics?|nerdy?|geeks?|book(?:s)?|media|hip[\s-]?hop|rap(?:pers?|ping)?|r\s*&\s*b|rnb|neo[\s-]?soul|soul)\b/i;
@@ -64,10 +67,11 @@ function inspect(seed,html,knownUrls=new Set(),datedRecords){
  // EventON cards have href="#"; their occurrence schema holds the original
  // permalink. Scope to the exact already-watched venue page, not arbitrary
  // JSON-LD from other sites. A dated lead remains research-only.
- const originalCards=seed.url===laurelthirst.HOME&&seed.kind==="original-venue"?(datedRecords||laurelthirst.parse(html)):[];
+ const parser=seed.kind==="original-venue"?datedParser(seed.url):null;
+ const originalCards=parser?(datedRecords||parser.parse(html)):[];
  const cardUrls=new Set(originalCards.map(r=>r.url).filter(Boolean));
  if(originalCards.length){
-  const knownOccurrences=new Set([...knownUrls].map(laurelthirst.occurrenceUrl).filter(Boolean));
+  const knownOccurrences=new Set([...knownUrls].map(datedUrl).filter(Boolean));
   for(const record of originalCards){
    if(record.disposition!=="lead"||knownOccurrences.has(record.url))continue;
    results.set(record.url,{url:record.url,titleHint:short(record.title),source:seed.id,from:seed.url,
@@ -77,7 +81,7 @@ function inspect(seed,html,knownUrls=new Set(),datedRecords){
  }
  for(const a of anchors(html)){
   const url=canon(a.rawUrl,seed.url);
-  if(!url||url===seedUrl||knownUrls.has(url)||cardUrls.has(laurelthirst.occurrenceUrl(url)))continue;
+  if(!url||url===seedUrl||knownUrls.has(url)||cardUrls.has(datedUrl(url)))continue;
   // Marketing, rental and application forms are not event announcements.
   if(/\b(?:apply to|vendor application|vendor sign.?up|host your event|rent (?:our|a) space|venue rental|photo (?:credit|courtesy)|courtesy |recap)\b/i.test(a.label))continue;
   if(/(?:hello\.dubsado\.com|forms\.gle|typeform\.com|form\.jotform\.com|google\.com\/forms|\/producers\/|\/pam-venues\/|\/event-recap\/)/i.test(url))continue;
@@ -192,8 +196,8 @@ function baselineKnown(datedOccurrences=new Map()){
  if(!events)throw Error("Canonical SHOWS event data is unreadable");
  for(const e of JSON.parse(events[1])){
   add(e.url);
-  if(e.venue==="Laurelthirst Public House"){
-   const u=laurelthirst.occurrenceUrl(e.url);
+  if(["Laurelthirst Public House","The Blue Diamond","Havalina"].includes(e.venue)){
+   const u=datedUrl(e.url);
    if(u){const rows=datedOccurrences.get(u)||[];rows.push({id:e.id,date:String(e.startsAt||"").slice(0,10)});datedOccurrences.set(u,rows);}
   }
  }
@@ -224,7 +228,7 @@ function render({checked,failures,newLeads,allLeads,day,registry={seeds:[],witho
   "| Page | Result | Candidate links |","| --- | --- | ---: |"];
  for(const s of checked)out.push("| "+short(s.label)+" | "+(s.error?"Error — "+short(s.error):"Read-only check succeeded")+" | "+s.count+" |");
  for(const source of checked.filter(s=>s.datedRecords)){
-  out.push("","### "+short(source.label)+" — dated original homepage cards","",
+  out.push("","### "+short(source.label)+" — dated original calendar cards","",
    "Only the currently rendered homepage occurrences are measured; not the full monthly calendar. A known URL is not proof of date parity.");
   for(const r of source.datedRecords)out.push("- "+short(r.dateHint||"Date held")+" · "+short(r.clockHint||"Clock held")+" · "+short(r.title||"Unknown title")+" · "+r.disposition+" — "+short(r.reason)+" · "+short(r.comparison)+(r.url?" · "+r.url:""));
  }
@@ -267,7 +271,8 @@ async function run({request=fetch,now=new Date(),write=true,pendingFile=process.
  for(const seed of orderedSeeds(seeds.seeds,registry.seeds)){
   try{
    const html=await retrieve(seed,request);
-   const datedRecords=seed.url===laurelthirst.HOME&&seed.kind==="original-venue"?laurelthirst.parse(html).map(r=>{
+   const parser=seed.kind==="original-venue"?datedParser(seed.url):null;
+   const datedRecords=parser?parser.parse(html).map(r=>{
     const known=datedOccurrences.get(r.url)||[];
     return {...r,comparison:r.disposition==="hold"?"original evidence held":known.some(e=>e.date===r.dateHint)?"exact occurrence URL/local date matched":known.length?"URL reused or date changed — manual recheck":"no exact occurrence URL/date match — review candidates, not confirmed missing"};
    }):null;

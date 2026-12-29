@@ -421,5 +421,36 @@ window.SHOWS_PLACES = [
     "aliases": [],
     "editorialPreference": "scene",
     "calendarUrl": "https://www.stumptownmusichall.com/calendar/"
+  },
+  {
+    "id": "blue-diamond",
+    "name": "The Blue Diamond",
+    "aliases": [
+      "Blue Diamond",
+      "The Blue Diamond Bar and Grill",
+      "Blue Diamond Bar & Grill"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://bluediamondpdx.net/venue/blue-diamond/"
+  },
+  {
+    "id": "kellys-olympian",
+    "name": "Kelly’s Olympian",
+    "aliases": [
+      "Kelly's Olympian",
+      "Kellys Olympian"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://kellysolympian.com/shows"
+  },
+  {
+    "id": "havalina",
+    "name": "Havalina",
+    "aliases": [
+      "Havalina PDX",
+      "Havalina Cocktail Lounge"
+    ],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://havalinapdx.com/events"
   }
 ];

@@ -586,6 +586,46 @@
       "aliases": [],
       "notes": "Announced opening April 27 2027. Authorized AXS public venue roster and dated event detail pages supply performance and doors times; Monqui is a separate original promoter crosscheck. New venue is scene-priority, not automatically preferred for featuring.",
       "editorialPreference": "scene"
+    },
+    {
+      "id": "blue-diamond",
+      "name": "The Blue Diamond",
+      "tier": "core",
+      "ingestionStatus": "adapter-needed",
+      "calendarUrl": "https://bluediamondpdx.net/venue/blue-diamond/",
+      "aliases": [
+        "Blue Diamond",
+        "The Blue Diamond Bar and Grill",
+        "Blue Diamond Bar & Grill"
+      ],
+      "notes": "Original Tribe Events venue calendar publishes individual dated performance cards and scheduled Event schemas; review-only discovery, not an enabled importer.",
+      "editorialPreference": "scene"
+    },
+    {
+      "id": "kellys-olympian",
+      "name": "Kelly’s Olympian",
+      "tier": "core",
+      "ingestionStatus": "adapter-needed",
+      "calendarUrl": "https://kellysolympian.com/shows",
+      "aliases": [
+        "Kelly's Olympian",
+        "Kellys Olympian"
+      ],
+      "notes": "Original shows calendar publishes event dates, clocks and bills. Calendar export returned HTML instead of iCalendar; calendar-only research watch pending reliable dated parsing.",
+      "editorialPreference": "scene"
+    },
+    {
+      "id": "havalina",
+      "name": "Havalina",
+      "tier": "core",
+      "ingestionStatus": "adapter-needed",
+      "calendarUrl": "https://havalinapdx.com/events",
+      "aliases": [
+        "Havalina PDX",
+        "Havalina Cocktail Lounge"
+      ],
+      "notes": "Original Squarespace Live Music & Events calendar has individual dated cards and event-specific permalinks, including distinct same-day performances. Review-only discovery; no automatic recurrence or publication.",
+      "editorialPreference": "scene"
     }
   ],
   "supplementaryDiscovery": [
@@ -651,7 +691,10 @@
     "atlantis-lounge",
     "realm-pdx",
     "oregon-convention-center",
-    "stumptown-music-hall"
+    "stumptown-music-hall",
+    "blue-diamond",
+    "kellys-olympian",
+    "havalina"
   ],
   "editorialPreferenceGroups": {
     "preferred": [
@@ -703,7 +746,10 @@
       "atlantis-lounge",
       "realm-pdx",
       "oregon-convention-center",
-      "stumptown-music-hall"
+      "stumptown-music-hall",
+      "blue-diamond",
+      "kellys-olympian",
+      "havalina"
     ],
     "secondary": [
       "the-fixin-to",
@@ -764,6 +810,9 @@
     "atlantis-lounge",
     "realm-pdx",
     "oregon-convention-center",
-    "stumptown-music-hall"
+    "stumptown-music-hall",
+    "blue-diamond",
+    "kellys-olympian",
+    "havalina"
   ]
 }

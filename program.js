@@ -179,6 +179,42 @@
   // release link. New records preserve the publication or player URL as evidence.
   const recordingCheckedAt = "2026-12-12";
   const bandcampRecordings = {
+  "renee-muzquiz-pdx": {
+    "name": "Renée Muzquiz",
+    "release": "The Clearing",
+    "albumId": "4228868615",
+    "checkedAt": "2026-12-29",
+    "url": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "evidenceUrl": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=4228868615/size=large/tracklist=false/artwork=small/"
+  },
+  "joel-astley-seattle": {
+    "name": "Joel Astley",
+    "release": "Seattle to Greaseland",
+    "albumId": "1410881805",
+    "checkedAt": "2026-12-29",
+    "url": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+    "evidenceUrl": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=1410881805/size=large/tracklist=false/artwork=small/"
+  },
+  "pete-krebs-pdx": {
+    "name": "Pete Krebs",
+    "release": "All My Friends Are Ghosts",
+    "albumId": "775260815",
+    "checkedAt": "2026-12-29",
+    "url": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "evidenceUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=775260815/size=large/tracklist=false/artwork=small/"
+  },
+  "jet-black-pearl-pdx": {
+    "name": "Jet Black Pearl",
+    "release": "Orphan Dream",
+    "albumId": "3653198333",
+    "checkedAt": "2026-12-29",
+    "url": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+    "evidenceUrl": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+    "publishedEmbedUrl": "https://bandcamp.com/EmbeddedPlayer/v=2/album=3653198333/size=large/tracklist=false/artwork=small/"
+  },
   "brites-pdx": {
     "name": "Brites",
     "release": "Oversaturated",

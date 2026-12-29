@@ -994,7 +994,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(day1.sourcePerformers.length,6); assert.equal(day2.sourcePerformers.length,6);
  assert(!day1.sourcePerformers.some(a=>day2.sourcePerformers.some(b=>a.name===b.name)));
  const updated=replay(snapshot,"2026-12-27");
- assert.equal(updated.windows.P2.withBandcamp,21);assert.equal(updated.windows.P2.withPlayer,12);
+ assert.equal(updated.windows.P2.withBandcamp,25);assert.equal(updated.windows.P2.withPlayer,16);
 }
 
 // Published player references are accepted only on exact reviewed bills or
@@ -1021,7 +1021,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([wrong])[0].musicLineup?.some(a=>program.playerType(a)));
  }
  const a=replay(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,43);assert.equal(a.windows.P2.withPlayer,12);
+ assert.equal(a.windows.P1.withPlayer,44);assert.equal(a.windows.P2.withPlayer,16);
  const dark=a.events.find(e=>e.id==="auto-black-water-2027-01-09-395a687be0ab");
  assert.deepEqual(dark.playable.map(x=>x.artistId),["unsheathed-glory-boston","malfet-seattle"]);
  assert.equal(dark.linkOnly.length,3);assert(!dark.rosterUnverified);
@@ -1061,7 +1061,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  const a=replay(snapshot,"2026-12-27");
  assert.equal(a.windows.P0.actionableEmbedArtistOccurrences,6);
  assert.equal(a.windows.P0.playableArtistOccurrences,8);
- assert.equal(a.windows.P2.withPlayer,12);
+ assert.equal(a.windows.P2.withPlayer,16);
  const seven=a.events.find(e=>e.id==="high-limit-room-57jml15w9v-2027-01-07");
  assert.deepEqual(seven.playable.map(x=>x.artistId),["floral-patterns-pdx"]);
  assert.deepEqual(seven.linkOnly.map(x=>x.artistId),["sailor-set-sail-ca","stresser-eugene","dopamean-pdx"]);
@@ -1216,8 +1216,8 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   }
  }
  const audit=replay(snapshot,"2026-12-27");
- assert.equal(audit.windows.P1.withPlayer,43);
- assert.equal(audit.windows.P1.playableArtistOccurrences,78);
+ assert.equal(audit.windows.P1.withPlayer,44);
+ assert.equal(audit.windows.P1.playableArtistOccurrences,79);
  assert.equal(audit.windows.P1.actionableEmbedArtistOccurrences,4);
  for(const [id,artistId] of specs){
   const row=audit.events.find(e=>e.id===id);
@@ -1428,4 +1428,38 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.deepEqual(a.embedPunchList.map(x=>x.artistId).sort(),["beast-parade-pdx","blue-pine-pdx","eric-ziegenhagen-pdx","uncanny-valley-girls-pdx"]);
  assert(a.events.some(e=>e.rosterUnverified),"Confirmed players do not prove complete rosters");
  console.log("PASS — 24 independently published Dec 29 player IDs, exact bill reuse, disambiguation, and residual holds");
+}
+
+// The extended Dec 29 review adds exact artist-level players and preserves
+// unresolved rosters, original source metadata and calendar-only identity.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const rows=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const additions=rows.filter(e=>e.addedIn==="review-2026-12-29-p0-p1-reconciliation"&&/^review-(blue-diamond|havalina|kellys-olympian)-/.test(e.id));
+ assert.equal(additions.length,23);
+ assert.equal(additions.filter(e=>e.venue==="The Blue Diamond").length,10);
+ assert.equal(additions.filter(e=>e.venue==="Havalina").length,11);
+ assert.equal(additions.filter(e=>e.venue==="Kelly’s Olympian").length,2);
+ assert(additions.every(e=>e.category==="Music"&&e.sources.some(s=>s.kind==="organizer"&&s.url===e.url)&&e.sourceCheckedAt==="2026-12-29"));
+ const prepared=program.prepare(additions), expected={"renee-muzquiz-pdx":"4228868615","joel-astley-seattle":"1410881805","pete-krebs-pdx":"775260815","jet-black-pearl-pdx":"3653198333"};
+ const actual=prepared.flatMap(e=>(e.musicLineup||[]).filter(a=>program.playerType(a)));
+ assert.equal(actual.length,5);
+ assert.deepEqual([...new Set(actual.map(a=>a.artistId))].sort(),Object.keys(expected).sort());
+ for(const a of actual){
+  assert.deepEqual(program.playerType(a),["album",expected[a.artistId]]);
+  assert(a.publishedEmbedUrl.includes("/album="+expected[a.artistId]+"/"));
+  const future=make("future-"+a.artistId,{title:a.name,sourcePerformers:[{name:a.name,urls:[a.url]}]});
+  assert.deepEqual(program.playerType(program.prepare([future])[0].musicLineup[0]),["album",expected[a.artistId]]);
+  assert(!program.prepare([{...future,sourcePerformers:[{name:a.name,urls:[]}]}])[0].musicLineup?.some(x=>x.artistId===a.artistId&&program.playerType(x)));
+ }
+ const nye=additions.filter(e=>e.startsAt.slice(0,10)==="2026-12-31");
+ assert.equal(nye.length,4);
+ const hav=nye.filter(e=>e.venue==="Havalina");assert.equal(hav.length,2);
+ assert(hav.some(e=>e.endsAt==="2027-01-01T01:00:00-08:00"));
+ assert.equal(nye.filter(e=>e.venue==="The Blue Diamond").length,1,"NYE special replaces candidate ordinary weekly recurrence");
+ const jam=additions.filter(e=>e.title.includes("Blues Jam"));
+ assert.equal(jam.length,2);assert(jam.every(e=>!reviewedListeningBill(e).rosterComplete));
+ const a=coverage(additions,"2026-12-29");assert.equal(a.windows.P0.occurrences,2);assert.equal(a.windows.P1.occurrences,10);assert.equal(a.windows.P2.occurrences,11);
+ assert.equal(a.windows.P1.playableArtistOccurrences,1);assert.equal(a.windows.P2.playableArtistOccurrences,4);
+ console.log("PASS — 23 new source-confirmed music occurrences, four exact album IDs, five artist appearances and distinct NYE bills");
 }

@@ -277,3 +277,41 @@ assert.equal(initial.length,20);assert.equal(next.length,5,"Previously recorded 
  assert(dated.get("https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-l1/").some(e=>e.date==="2027-01-02"));
  console.log("PASS — Laurelthirst dated source-card reconciliation, changed/canceled/duplicate holds and no automatic publication");
 }
+
+// Original dated sources: corroborate the displayed clock, not just the link,
+// and hold conflicting, canceled, duplicate or malformed original evidence.
+{
+ const d=require("../scripts/dated-venue-calendar-review");
+ const blueUrl="https://bluediamondpdx.net/event/blues-jam/2027-01-03/";
+ const schema={"@type":"Event",name:"Blues Jam",url:blueUrl,startDate:"2027-01-03T17:00:00-08:00",endDate:"2027-01-03T20:00:00-08:00",eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",location:{url:d.BLUE,address:{addressLocality:"Portland",addressRegion:"OR"}}};
+ const bcard='<article class="tribe-events-calendar-list__event"><a class="tribe-events-calendar-list__event-title-link" href="'+blueUrl+'">Blues Jam</a><time class="tribe-events-calendar-list__event-datetime" datetime="2027-01-03"><span>January 3 @ 5:00 pm</span> - <span>8:00 pm</span></time></article>';
+ const blue=(json=schema,card=bcard)=>'<script type="application/ld+json">'+JSON.stringify([json])+'</script>'+card;
+ const b=d.parser(d.BLUE);
+ assert.equal(b.parse(blue())[0].disposition,"lead");
+ assert.equal(b.parse(blue())[0].dateHint,"2027-01-03");
+ assert.equal(b.parse(blue())[0].clockHint,"17:00");
+ assert.equal(b.parse(blue({...schema,eventStatus:"https://schema.org/EventCancelled"}))[0].disposition,"hold");
+ assert.equal(b.parse(blue(schema,bcard.replace("5:00 pm","6:00 pm")))[0].disposition,"hold");
+ assert(b.parse(blue(schema,bcard+bcard)).every(x=>x.disposition==="hold"));
+ assert.equal(b.parse(blue({...schema,location:{url:d.BLUE,address:{addressLocality:"Seattle",addressRegion:"WA"}}}))[0].disposition,"hold");
+ assert.throws(()=>b.parse("nothing"));
+ const havUrl="https://havalinapdx.com/events/nye-special";
+ const hcard='<article class="eventlist-event eventlist-event--upcoming"><a href="/events/nye-special" class="eventlist-title-link">NYE bands</a><time class="event-date" datetime="2026-12-31">Thu, Dec 31, 2026</time><time class="event-time-localized" datetime="2026-12-31">9:00 PM</time><time class="event-date" datetime="2027-01-01">Fri, Jan 1, 2027</time><time class="event-time-localized" datetime="2027-01-01">1:00 AM</time><a href="http://www.google.com/calendar/event?action=TEMPLATE&amp;dates=20270101T050000Z/20270101T090000Z" class="eventlist-meta-export-google">Google Calendar</a></article>';
+ const h=d.parser(d.HAVALINA);
+ assert.equal(h.parse(hcard)[0].url,havUrl);
+ assert.equal(h.parse(hcard)[0].disposition,"lead","Cross-midnight source clocks agree with export");
+ assert.equal(h.parse(hcard)[0].clockHint,"21:00");
+ assert.equal(h.parse(hcard.replace("050000Z","060000Z"))[0].disposition,"hold");
+ assert.equal(h.parse(hcard.replace("NYE bands","NYE bands canceled"))[0].disposition,"hold");
+ assert(h.parse(hcard+hcard).every(x=>x.disposition==="hold"));
+ assert.throws(()=>h.parse("nothing"));
+ const seed={id:"registry-havalina",label:"Havalina",url:d.HAVALINA,kind:"original-venue",focus:"original music calendar"};
+ assert(scout.inspect(seed,hcard).some(x=>x.url===havUrl&&x.dateHint==="2026-12-31"));
+ assert(!scout.inspect(seed,hcard.replace("050000Z","060000Z")).some(x=>x.url===havUrl),"Held original card cannot reappear as a generic link");
+ assert(!scout.inspect(seed,hcard,new Set([havUrl])).some(x=>x.url===havUrl),"Known occurrence not proposed again");
+ for(const id of ["blue-diamond","havalina","kellys-olympian"]){
+  assert(registryWatch.seeds.some(x=>x.id==="registry-"+id));
+  assert.equal(sourceRegistry.sources.find(x=>x.id===id).status,"adapter-needed");
+ }
+ console.log("PASS — Blue Diamond/Havalina dated cards, Pacific rollover, conflict holds, registry watches and review-only deduplication");
+}

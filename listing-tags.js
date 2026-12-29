@@ -3809,6 +3809,46 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "renee-muzquiz-pdx": {
+    "name": "Renée Muzquiz",
+    "url": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+    "identityUrls": [
+      "https://reneemuzquiz.bandcamp.com/"
+    ],
+    "basis": "Original dated Havalina calendar explicitly credits Renée Muzquiz; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange"
+  },
+  "joel-astley-seattle": {
+    "name": "Joel Astley",
+    "url": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+    "identityUrls": [
+      "https://joelastley.bandcamp.com/"
+    ],
+    "basis": "Original dated The Blue Diamond calendar explicitly credits Joel Astley; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://bluediamondpdx.net/event/joel-astley-2/"
+  },
+  "pete-krebs-pdx": {
+    "name": "Pete Krebs",
+    "url": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+    "identityUrls": [
+      "https://petekrebs.bandcamp.com/"
+    ],
+    "basis": "Original dated Havalina calendar explicitly credits Pete Krebs; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm"
+  },
+  "jet-black-pearl-pdx": {
+    "name": "Jet Black Pearl",
+    "url": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+    "identityUrls": [
+      "https://jetblackpearl.bandcamp.com/"
+    ],
+    "basis": "Original dated Havalina calendar explicitly credits Jet Black Pearl; exact artist-owned Bandcamp release credit and published player metadata match. Representative artist recording, not the upcoming live set.",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl"
+  },
   "resolectrics-pdx": {
     "name": "The Resolectrics",
     "url": "https://resolectrics.bandcamp.com/album/high-water-2",
@@ -9705,6 +9745,658 @@
   // (including a repeated bill title) is not a reusable artist binding.
   // Dated lineup research is a separate, exhaustive listening audit, not a genre assertion.
   const listeningBillReviews = [
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2026-12-30-soul-cookin",
+        "title": "Soul Cookin’",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+        "date": "2026-12-30"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue artist description explicitly identifies R&B and blues. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Soul Cookin’",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2026-12-31-fenix-rising-new-year-s-eve-celebration",
+        "title": "Fenix Rising New Year’s Eve Celebration",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original special identifies the band; venue’s separate original Jan 7 artist description explicitly identifies rhythm and blues. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Fenix Rising",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-02-bruce-thomas-smith",
+        "title": "Bruce Thomas Smith",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue explicitly labels music start; artist style not independently established. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Bruce Thomas Smith",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-03-kevin-selfe-s-blues-jam",
+        "title": "Kevin Selfe’s Blues Jam",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+        "date": "2027-01-03"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original venue identifies blues jam and rotating lineup; individual guest roster held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Kevin Selfe",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-06-pocket-funk",
+        "title": "Pocket Funk",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/pocket-funk-5/",
+        "date": "2027-01-06"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/pocket-funk-5/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue confirms music start; genre held rather than inferred from artist name. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Pocket Funk",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/pocket-funk-5/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-07-fenix-rising",
+        "title": "Fenix Rising",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+        "date": "2027-01-07"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue artist description explicitly identifies rhythm and blues. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Fenix Rising",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-08-mystic-mama-band",
+        "title": "Mystic Mama Band",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+        "date": "2027-01-08"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue confirms music start; exact genre remains unverified. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Mystic Mama Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-09-joel-astley",
+        "title": "Joel Astley",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/joel-astley-2/",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/joel-astley-2/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue names Joel Astley; original credited artist release confirms blues repertoire.",
+    "acts": [
+      {
+        "name": "Joel Astley",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+        "artistId": "joel-astley-seattle"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-10-kevin-selfe-s-blues-jam",
+        "title": "Kevin Selfe’s Blues Jam",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-10/",
+        "date": "2027-01-10"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-10/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": false,
+    "notes": "Original venue identifies blues jam and rotating lineup; individual guest roster held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Kevin Selfe",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-10/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-blue-diamond-2027-01-13-rae-gordon-trio-with-willy-barber",
+        "title": "Rae Gordon Trio with Willy Barber",
+        "venue": "The Blue Diamond",
+        "url": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+        "date": "2027-01-13"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Venue confirms music start and exact billed names; trio and guest styles and catalog identities held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Rae Gordon Trio",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Willy Barber",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://bluediamondpdx.net/event/rae-gordon-trio-with-willy-barber/",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-kellys-olympian-2026-12-31-re-zero-new-years-eve",
+        "title": "THRDWRLD Presents: RE:ZERO — New Year’s Eve",
+        "venue": "Kelly’s Olympian",
+        "url": "https://kellysolympian.com/shows",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://kellysolympian.com/shows",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue calendar names electronic dance music and UK garage and the five-DJ bill. Calendar displays Thursday, December 31; dated NYE listings corroborate 2026. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Sean P",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "SKTCHR",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "2PASSIONS",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "JAKEUP",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "NOT AIDAN",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-kellys-olympian-2027-01-07-dj-narcissus",
+        "title": "DJ Narcissus",
+        "venue": "Kelly’s Olympian",
+        "url": "https://kellysolympian.com/shows",
+        "date": "2027-01-07"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://kellysolympian.com/shows",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original venue calendar describes vinyl DJ set, industrial and new wave. Thursday, January 7 follows the December 2026 calendar block. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "DJ Narcissus",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://kellysolympian.com/shows",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2026-12-29-free-range",
+        "title": "Free Range",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+        "date": "2026-12-29"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Artist’s original shows page confirms Havalina and original artist description supplies folk/bluegrass. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Free Range",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2026-12-31-the-great-north-string-band",
+        "title": "The Great North String Band",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated live-music calendar and separate event page identify the named music ensemble; narrower style held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Great North String Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2026-12-31-a-rockin-new-year-s-eve-party-with-the-cosmonots-soundbucket",
+        "title": "A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/nye2026",
+        "date": "2026-12-31"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/nye2026",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original event-specific listing confirms both bands, admission and the cross-midnight clock; artist styles held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Cosmonots",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/nye2026",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Soundbucket",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/nye2026",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-01-ren-e-muzquiz-stephanie-strange",
+        "title": "Renée Muzquiz, Stephanie Strange",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Exact original venue bill names both artists; Renée Muzquiz’s credited artist release supports pop and rock. Stephanie Strange’s solo repertoire held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Renée Muzquiz",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://reneemuzquiz.bandcamp.com/album/the-clearing",
+        "artistId": "renee-muzquiz-pdx"
+      },
+      {
+        "name": "Stephanie Strange",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/rene-muzquiz-stephanie-strange",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-01-rome-wood-db-kind",
+        "title": "Rome Wood, DB Kind",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/rome-wood-db-kind",
+        "date": "2027-01-01"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated Live Music & Events calendar and specific event page identify both billed artists; exact styles held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Rome Wood",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "DB Kind",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-02-bat-water-trio",
+        "title": "Bat Water Trio",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+        "date": "2027-01-02"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated venue listing identifies the named music trio; exact genre held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Bat Water Trio",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-03-yascha-noonberg-mike-danner",
+        "title": "Yascha Noonberg & Mike Danner",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+        "date": "2027-01-03"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated music calendar and event-specific detail identify both artists; exact styles held. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Yascha Noonberg",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Mike Danner",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/yascha-noonberg-mike-danner",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-05-the-great-st-johns-train-wreck-featuring-pete-krebs",
+        "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+        "date": "2027-01-05"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated calendar names the ensemble and featured artist; recording represents Pete Krebs only, not the ensemble. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Great St. Johns Train Wreck",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Pete Krebs",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+        "artistId": "pete-krebs-pdx"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-06-sunny-south-bluegrass-band",
+        "title": "Sunny South Bluegrass Band",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+        "date": "2027-01-06"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated music calendar explicitly bills a bluegrass band. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "Sunny South Bluegrass Band",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/sunny-south-bluegrass-band-epyn5-h525t",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-09-jet-black-pearl",
+        "title": "Jet Black Pearl",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+        "date": "2027-01-09"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated calendar identifies Jet Black Pearl; artist-owned release confirms exact credit. Specific upcoming set genre held.",
+    "acts": [
+      {
+        "name": "Jet Black Pearl",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://jetblackpearl.bandcamp.com/album/orphan-dream",
+        "artistId": "jet-black-pearl-pdx"
+      }
+    ]
+  },
+  {
+    "occurrences": [
+      {
+        "id": "review-havalina-2027-01-12-the-great-st-johns-train-wreck-featuring-pete-krebs",
+        "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+        "venue": "Havalina",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+        "date": "2027-01-12"
+      }
+    ],
+    "scope": "music",
+    "sourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+    "checkedAt": "2026-12-29",
+    "rosterComplete": true,
+    "notes": "Original dated calendar names the ensemble and featured artist; recording represents Pete Krebs only, not the ensemble. Additional players remain held; not a no-catalog finding.",
+    "acts": [
+      {
+        "name": "The Great St. Johns Train Wreck",
+        "status": "identity-hold",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k",
+        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+      },
+      {
+        "name": "Pete Krebs",
+        "status": "link-verified",
+        "checkedAt": "2026-12-29",
+        "researchUrl": "https://petekrebs.bandcamp.com/album/all-my-friends-are-ghosts",
+        "artistId": "pete-krebs-pdx"
+      }
+    ]
+  },
   {
     "occurrences": [
       {
