@@ -1,10 +1,10 @@
-# Portland music & independent culture source scout — 2026-12-27
+# Portland music & independent culture source scout — 2026-12-29
 
 **Research leads only.** Links in this report are NOT approved SHOWS events, proof of a future date, a verified Portland location, permission to use images or a full inventory of any organizer. Venue and date-specific evidence must be checked separately before any canonical event proposal.
 
 This scout checks music sources and unconnected active-scene venue watches first; selective culture sources follow. It reads a bounded, editorially selected mix of original music venues, original organizers, original vendors and secondary Portland listing pages. It never automatically visits new outbound URLs, accesses Instagram private endpoints, or edits the public calendar.
 
-**36 source pages attempted; 5 inaccessible/changed; 1 newly discovered links; 420 total recorded research leads.**
+**36 source pages attempted; 4 inaccessible/changed; 2 newly discovered links; 423 total recorded research leads.**
 
 ## Source health
 
@@ -14,7 +14,7 @@ This scout checks music sources and unconnected active-scene venue watches first
 | Jack London Revue calendar | Read-only check succeeded | 0 |
 | The Goodfoot live music | Error — Seed source returned non-HTML or HTTP 403 | 0 |
 | Alberta Street Pub concerts | Read-only check succeeded | 0 |
-| Alberta Rose Theatre calendar | Read-only check succeeded | 0 |
+| Alberta Rose Theatre calendar | Read-only check succeeded | 2 |
 | Keys Lounge original schedule | Read-only check succeeded | 0 |
 | The Thesis PDX independent hip-hop showcase | Read-only check succeeded | 0 |
 | Mississippi Pizza & Atlantis Lounge original events | Error — fetch failed | 0 |
@@ -27,14 +27,14 @@ This scout checks music sources and unconnected active-scene venue watches first
 | Moda Center — official source watch | Error — Seed source returned non-HTML or HTTP 404 | 0 |
 | Shanghai Tunnel — official source watch | Read-only check succeeded | 0 |
 | The Fixin' To — official source watch | Read-only check succeeded | 0 |
-| Laurelthirst Public House — original music source watch | Read-only check succeeded | 1 |
+| Laurelthirst Public House — original music source watch | Read-only check succeeded | 0 |
 | My Vinyl Underground / Jigsaw Records — original music source watch | Read-only check succeeded | 0 |
 | The Get Down — official Tixr group — original music source watch | Error — Seed source returned non-HTML or HTTP 403 | 0 |
 | Oregon Symphony concert calendar — original music source watch | Read-only check succeeded | 0 |
 | Muse Behavior Runway — Portland | Read-only check succeeded | 0 |
 | FashioNXT — original tickets and schedule | Read-only check succeeded | 0 |
 | Le Pasefika Runway — original producer site | Read-only check succeeded | 0 |
-| Queer Social Club Portland events | Error — Seed source exceeded size cap | 0 |
+| Queer Social Club Portland events | Read-only check succeeded | 0 |
 | Rae Loft public event calendar | Read-only check succeeded | 0 |
 | Past Lives Makerspace events | Read-only check succeeded | 0 |
 | PAM CUT: Plus Plus Bizarre Bazaar | Read-only check succeeded | 0 |
@@ -47,15 +47,20 @@ This scout checks music sources and unconnected active-scene venue watches first
 | Portland Monthly's holiday market guide | Read-only check succeeded | 0 |
 | Portland Bazaar local maker event calendar | Read-only check succeeded | 0 |
 
-Music sources: 21 attempted, 4 failed, 1 candidate links. Remaining pages are selective culture.
+Music sources: 21 attempted, 4 failed, 2 candidate links. Remaining pages are selective culture.
 
-**Music sources with no new links — coverage not established:** The 1905 official jazz tickets; Jack London Revue calendar; Alberta Street Pub concerts; Alberta Rose Theatre calendar; Keys Lounge original schedule; The Thesis PDX independent hip-hop showcase; A Beat Happening local producer and DJ showcases; Late Lyrics independent hip-hop and R&B open mic; PDX Hip Hop Week original organizer calendar; L’Atelier Yaffe local music collaborators; Wilfs Restaurant & Jazz Bar original entertainment calendar; High Limit Room — official source watch; Shanghai Tunnel — official source watch; The Fixin' To — official source watch; My Vinyl Underground / Jigsaw Records — original music source watch; Oregon Symphony concert calendar — original music source watch. Check actual upcoming calendar/known events before treating a successful read as coverage.
+**Music sources with no new links — coverage not established:** The 1905 official jazz tickets; Jack London Revue calendar; Alberta Street Pub concerts; Keys Lounge original schedule; The Thesis PDX independent hip-hop showcase; A Beat Happening local producer and DJ showcases; Late Lyrics independent hip-hop and R&B open mic; PDX Hip Hop Week original organizer calendar; L’Atelier Yaffe local music collaborators; Wilfs Restaurant & Jazz Bar original entertainment calendar; High Limit Room — official source watch; Shanghai Tunnel — official source watch; The Fixin' To — official source watch; Laurelthirst Public House — original music source watch; My Vinyl Underground / Jigsaw Records — original music source watch; Oregon Symphony concert calendar — original music source watch. Check actual upcoming calendar/known events before treating a successful read as coverage.
+
+### Text-only original music rosters (unverified; check year and clock)
+
+- [My Vinyl Underground / Jigsaw Records — original music source watch](https://jigsaw-records.com/pages/shows-at-the-shop) · at the shop! Shows at the shop! Hey, did you know we also host shows at the My Vinyl Underground shop? As bad as we are at the socials, we still always manage t — original event identity/date/time still need review.
 
 ## Newly surfaced unverified music and culture leads
 
 | Found at | Page or possible organizer | Type | Context |
 | --- | --- | --- | --- |
-| registry-source-laurelthirst | [ri 1.l L1](https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1) | possible-original-music-event-link | ent evo_eventtop scheduled event clrW event_13462_1" data-event_id="13462" data-ri="1r" data-time="1798509600-1798516800" data-colr="#00ccff" itemscope itemtype |
+| music-alberta-rose | [Sun, Feb 14](https://albertarosetheatre.com/event/valentine-a-night-of-circus-music-and-love-10/alberta-rose-theatre/portland-oregon/) | possible-original-music-event-link | -event--list"> Sun, Feb 14 <!-- end event left col-sm- |
+| music-alberta-rose | [Buy Tickets](https://www.etix.com/ticket/p/57383480/valentine-a-night-of-circusmusic-and-love-portland-alberta-rose-theatre?partner_id=100) | possible-event-or-market-link | sm-3--> Buy Tickets |
 
 ## First-party venue connection watches
 

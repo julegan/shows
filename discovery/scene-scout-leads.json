@@ -232,6 +232,17 @@
       "firstSeenOn": "2026-11-18"
     },
     {
+      "url": "https://albertarosetheatre.com/event/valentine-a-night-of-circus-music-and-love-10/alberta-rose-theatre/portland-oregon/",
+      "titleHint": "Sun, Feb 14",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "-event--list\"> Sun, Feb 14 <!-- end event left col-sm-",
+      "rank": 14,
+      "firstSeenOn": "2026-12-29"
+    },
+    {
       "url": "https://albertarosetheatre.com/event/valentine-a-night-of-circus-music-and-love-8/alberta-rose-theatre/portland-oregon/",
       "titleHint": "Fri, Feb 12",
       "source": "music-alberta-rose",
@@ -548,6 +559,17 @@
       "why": "ent evo_eventtop scheduled event clrW event_13462_1\" data-event_id=\"13462\" data-ri=\"1r\" data-time=\"1798509600-1798516800\" data-colr=\"#00ccff\" itemscope itemtype",
       "rank": 15,
       "firstSeenOn": "2026-12-27"
+    },
+    {
+      "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1",
+      "titleHint": "ri 2.l L1",
+      "source": "registry-source-laurelthirst",
+      "from": "https://laurelthirst.com/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "ent evo_eventtop scheduled event clrW event_13310_2\" data-event_id=\"13310\" data-ri=\"2r\" data-time=\"1798682400-1798693200\" data-colr=\"#00ccff\" itemscope itemtype",
+      "rank": 12,
+      "firstSeenOn": "2026-12-28"
     },
     {
       "url": "https://laurelthirst.com/events/sleepy-lagoon-11/var/ri-1.l-L1",
@@ -2302,6 +2324,17 @@
       "why": "sm-3--> Buy Tickets",
       "rank": 7,
       "firstSeenOn": "2026-12-20"
+    },
+    {
+      "url": "https://www.etix.com/ticket/p/57383480/valentine-a-night-of-circusmusic-and-love-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-29"
     },
     {
       "url": "https://www.etix.com/ticket/p/59166490/freecovers-only-portland-atlantis-lounge?partner_id=36438",
