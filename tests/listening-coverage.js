@@ -1101,7 +1101,27 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
   assert(!program.prepare([{...raw,title:"Different bill",sourcePerformers:[]}])[0].musicLineup?.some(a=>a.artistId===artistId));
  }
  const a=coverage(snapshot,"2026-12-27");
- assert.equal(a.windows.P1.withPlayer,31);assert.equal(a.windows.P1.withBandcamp,44);assert.equal(a.windows.P1.unverifiedRosters,51);
+ // A dated outcome is a regression for the reviewed cohort, not a ceiling on
+ // the rolling calendar: discovery may add legitimate unreviewed music rows.
+ const cohort=require("./listening-dec27-p1-cohort.json");
+ const ids=new Set(cohort.eventIds);
+ assert.equal(ids.size,91,"The historical cohort retains its exact membership");
+ const baseline=a.events.filter(e=>ids.has(e.id));
+ assert.equal(baseline.length,ids.size,"No baseline occurrence silently disappears");
+ assert(baseline.every(e=>e.priority==="P1"),"The historical window cannot shift");
+ assert.equal(baseline.filter(e=>e.playable.length).length,31);
+ assert.equal(baseline.filter(e=>e.playable.length||e.linkOnly.length).length,44);
+ assert.equal(baseline.filter(e=>e.rosterUnverified).length,51);
+ const additional=a.events.filter(e=>e.priority==="P1"&&!ids.has(e.id));
+ assert.equal(a.windows.P1.unverifiedRosters,51+additional.filter(e=>e.rosterUnverified).length);
+ const additionalUnreviewed=make("new-unreviewed-p1",{title:"New original-source artist",startsAt:"2026-12-29T19:00:00-08:00"});
+ const fixed=snapshot.filter(e=>ids.has(e.id));
+ const expanded=coverage([...fixed,additionalUnreviewed],cohort.from);
+ assert.equal(expanded.windows.P1.occurrences,92);
+ assert.equal(expanded.windows.P1.unverifiedRosters,52,"Real new roster obligations must increase the report count");
+ assert.equal(expanded.windows.P1.withPlayer,31);
+ assert.equal(expanded.windows.P1.withBandcamp,44);
+ assert(expanded.reviewQueue.some(e=>e.id===additionalUnreviewed.id&&e.rosterUnverified));
  const white=a.events.find(e=>e.id===specs[2][0]);assert.equal(white.acts.length,3);assert.equal(white.linkOnly.length,1);assert(!white.rosterUnverified);
  const atl=snapshot.find(e=>e.id==="auto-atlantis-lounge-2027-01-02-58997c2b61bd");
  assert.equal(atl.eventFormat,"live");assert.deepEqual(atl.musicStyles,["Rock","Punk"]);assert.equal(atl.doorsAt,"2027-01-02T19:30:00-08:00");
