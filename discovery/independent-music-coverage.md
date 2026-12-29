@@ -1,4 +1,4 @@
-# Independent original music source reconciliation — 2026-12-28
+# Independent original music source reconciliation — 2026-12-29
 
 This audit covers observed first-party dated events at selected independent music and community sources. It is not a genre quota. Source responses may be incomplete; an empty or failed feed is not evidence of no upcoming events.
 
@@ -8,46 +8,46 @@ This audit covers observed first-party dated events at selected independent musi
 | --- | --- | ---: |
 | The Off Beat / Friends of Noise | checked | 0 |
 | Jack London Revue | checked | 0 |
-| Alberta Street Pub | checked | 4 |
+| Alberta Street Pub | checked | 2 |
 | A Beat Happening | empty | 0 |
-| Mississippi Pizza / Atlantis Lounge | checked | 6 |
-| Lonely God | failed | 1 |
+| Mississippi Pizza / Atlantis Lounge | checked | 5 |
+| Lonely God | checked | 0 |
 | Extradition | checked | 0 |
 
-## 30-day window through 2027-01-27
+## 30-day window through 2027-01-28
+
+| Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| The Off Beat / Friends of Noise | 10 | 10 | 0 | 0 | 7 |
+| Jack London Revue | 20 | 17 | 0 | 3 | 16 |
+| Alberta Street Pub | 45 | 45 | 0 | 0 | 38 |
+| A Beat Happening | 0 | 0 | 0 | 0 | 0 |
+| Mississippi Pizza / Atlantis Lounge | 24 | 22 | 0 | 2 | 12 |
+| Lonely God | 13 | 11 | 1 | 1 | 12 |
+| Extradition | 1 | 1 | 0 | 0 | 0 |
+
+## 60-day window through 2027-02-27
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | The Off Beat / Friends of Noise | 11 | 11 | 0 | 0 | 8 |
-| Jack London Revue | 20 | 17 | 0 | 3 | 17 |
-| Alberta Street Pub | 46 | 46 | 0 | 0 | 39 |
-| A Beat Happening | 0 | 0 | 0 | 0 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 24 | 22 | 0 | 2 | 12 |
-| Lonely God | 12 | 10 | 1 | 1 | 11 |
-| Extradition | 1 | 1 | 0 | 0 | 0 |
-
-## 60-day window through 2027-02-26
-
-| Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 12 | 12 | 0 | 0 | 9 |
 | Jack London Revue | 44 | 38 | 0 | 6 | 37 |
-| Alberta Street Pub | 51 | 51 | 0 | 0 | 43 |
+| Alberta Street Pub | 50 | 50 | 0 | 0 | 42 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 25 | 23 | 0 | 2 | 12 |
-| Lonely God | 18 | 16 | 1 | 1 | 17 |
+| Lonely God | 19 | 17 | 1 | 1 | 18 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
-## 90-day window through 2027-03-28
+## 90-day window through 2027-03-29
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 14 | 14 | 0 | 0 | 11 |
-| Jack London Revue | 50 | 44 | 0 | 6 | 42 |
-| Alberta Street Pub | 52 | 52 | 0 | 0 | 44 |
+| The Off Beat / Friends of Noise | 13 | 13 | 0 | 0 | 10 |
+| Jack London Revue | 50 | 43 | 1 | 6 | 42 |
+| Alberta Street Pub | 51 | 51 | 0 | 0 | 43 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 28 | 26 | 0 | 2 | 14 |
-| Lonely God | 22 | 20 | 1 | 1 | 20 |
+| Lonely God | 23 | 21 | 1 | 1 | 21 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## Original event exceptions (earliest first)
@@ -61,28 +61,24 @@ This audit covers observed first-party dated events at selected independent musi
 - 2027-01-30 · Jack London Revue · BURLY-Q REVUE · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/
 - 2027-02-20 · Jack London Revue · BURLY-Q REVUE · **reconciliation-hold**: Same venue/date; different existing bill; manual comparison · https://www.jacklondonrevue.com/tm-event/burly-q-revue-14/
 - 2027-02-25 · Jack London Revue · MEL BROWN B-3 ORGAN GROUP - Jazz Titan Thursdays · **date-conflict**: Original permalink changed date · https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays/
-- Date unverified · Alberta Street Pub · JT WISE BAND PLAYS DEAD · **source-exclusion**: Outside review period · https://www.albertastreetpub.com/music/2026/12/26/jt-wise-band-plays-dead
-- Date unverified · Alberta Street Pub · Ms Vee · **source-exclusion**: Outside review period · https://www.albertastreetpub.com/music/2026/12/26/ms-vee
-- Date unverified · Alberta Street Pub · CONCRETE LEAF // EACH BOTH · **source-exclusion**: Outside review period · https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both
-- Date unverified · Alberta Street Pub · SUNDAY SESSIONS PRESENTS-DJ RENZ ALL VINYL · **source-exclusion**: Outside review period · https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf
-- Date unverified · Mississippi Pizza / Atlantis Lounge · zephyr + friends · **source-exclusion**: Outside review period · https://mississippipizza.com/event/zephyr-friends/
+- Date unverified · Alberta Street Pub · Monday Night Football Hosted by Hazel Dell Hottie · **source-exclusion**: Outside review period · https://www.albertastreetpub.com/music/2026/10/12/comedy-amp-monday-night-football-with-hazel-dell-hottie-xz6bj-fbyfh-393ph
+- Date unverified · Alberta Street Pub · OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANTÉ MANALO · **source-exclusion**: Outside review period · https://www.albertastreetpub.com/music/2026/12/28/old-friends-tour-junkyard-amy-lee-maray-fuego-dant-manalo
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Temp Lez Bar: NYE · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/temp-lez-bar-nye/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · FREE! School Of Rock · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/free-school-of-rock/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Arthur Buezo + Stephanie Strange · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/arthur-buezo-stephanie-strange/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Mary Eliza and Chipped Nail Polish · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/mary-eliza-and-chipped-nail-polish/
 - Date unverified · Mississippi Pizza / Atlantis Lounge · Midnight Theory · **source-hold**: Event-specific title/Atlantis Lounge room cannot be verified · https://mississippipizza.com/event/midnight-theory/
-- Date unverified · Lonely God · Kaleb's Karaoke · **source-hold**: Original ticket identity, status or clock disagrees with promoter · https://www.lonelygodpdx.com/events/kaleb-s-karaoke
 
 ## Verified original match samples
 
-- 2026-12-28 · The Off Beat / Friends of Noise · The Saratoga St. Band, Dovetail, Ona · published · Style not verified
-- 2026-12-28 · Alberta Street Pub · Monday Night Football Hosted by Hazel Dell Hottie · published · Style not verified
-- 2026-12-28 · Alberta Street Pub · OLD FRIENDS TOUR - JUNKYARD AMY LEE // MARAY FUEGO // DANTÉ MANALO · published · Style not verified
 - 2026-12-29 · The Off Beat / Friends of Noise · 12/29 Melt The Sound, Melt The System · published · Style not verified
 - 2026-12-29 · Jack London Revue · The Sean Holmes Band · published · Style not verified
 - 2026-12-29 · Alberta Street Pub · JASON TATE & THE SURLY UNCLES · published · Style not verified
 - 2026-12-29 · Alberta Street Pub · Bridgetown Trivia on the Heated Patio! · published · Style not verified
 - 2026-12-29 · Lonely God · Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter · published · Style not verified
+- 2026-12-30 · The Off Beat / Friends of Noise · 12/30 NEW YEARS SHOW / HARDY’S ALBUM PRE-RELEASE · published · Style not verified
+- 2026-12-30 · Jack London Revue · JERRY JOSEPH & THE JACKMORMONS · published · Style not verified
+- 2026-12-30 · Alberta Street Pub · PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 
