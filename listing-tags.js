@@ -3809,6 +3809,28 @@
   // same-name artists, unrelated bills and changed lineups inheriting genres.
   // A nonempty remaining roster is explicitly NOT a complete genre review.
   const listeningArtists = {
+  "steve-drizos-pdx": {
+    "name": "Steve Drizos",
+    "url": "https://stevedrizos.bandcamp.com/track/katie",
+    "identityUrls": [
+      "https://stevedrizos.bandcamp.com/",
+      "https://stevedrizos.com/"
+    ],
+    "basis": "Bandleader's dated announcement names Steve Drizos; his own official site confirms the Jackmormons affiliation and publishes the exact artist-owned track player.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://stevedrizos.com/"
+  },
+  "greg-goebel-pdx": {
+    "name": "Greg Goebel",
+    "url": "https://greggoebel.bandcamp.com/album/rainy-city",
+    "identityUrls": [
+      "https://greggoebel.bandcamp.com/",
+      "https://www.greggoebelmusic.com/music"
+    ],
+    "basis": "Official venue calendar identifies Greg Goebel on piano with Garrett Baxter and Michael Raynor; the pianist's own music site identifies Rainy City. Numeric player ID not verified.",
+    "checkedAt": "2026-12-28",
+    "evidenceUrl": "https://www.greggoebelmusic.com/music"
+  },
   "void-dancer-seattle": {
     "name": "Void Dancer",
     "url": "https://voiddancer.bandcamp.com/album/sorrow-from-self-undoing",
@@ -9665,6 +9687,52 @@
 {
   "occurrences": [
     {
+      "id": "auto-the-1905-2027-01-02-97b10779c88c",
+      "title": "Greg Goebel Trio — 6:30 PM show",
+      "venue": "The 1905",
+      "date": "2027-01-02",
+      "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02"
+    },
+    {
+      "id": "auto-the-1905-2027-01-02-31c74a49ead7",
+      "title": "Greg Goebel Trio — 8:30 PM show",
+      "venue": "The 1905",
+      "date": "2027-01-02",
+      "url": "https://the1905.turntabletickets.com/shows/13895/2027-01-02"
+    }
+  ],
+  "scope": "music",
+  "sourceUrl": "https://the1905.turntabletickets.com/",
+  "checkedAt": "2026-12-28",
+  "rosterComplete": true,
+  "notes": "Original dated venue calendar names all three instrumentalists for both separate ticketed performances.",
+  "acts": [
+    {
+      "name": "Greg Goebel",
+      "artistId": "greg-goebel-pdx",
+      "status": "link-verified",
+      "researchUrl": "https://greggoebel.bandcamp.com/album/rainy-city",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "name": "Garrett Baxter",
+      "status": "identity-hold",
+      "researchUrl": "https://the1905.turntabletickets.com/",
+      "note": "Named performer; distinct artist-owned or co-credited representative Bandcamp release not verified.",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "name": "Michael Raynor",
+      "status": "identity-hold",
+      "researchUrl": "https://the1905.turntabletickets.com/",
+      "note": "Named performer; distinct artist-owned or co-credited representative Bandcamp release not verified.",
+      "checkedAt": "2026-12-28"
+    }
+  ]
+},
+{
+  "occurrences": [
+    {
       "id": "pdx-subvert-6b1cc1a3bb17933880ecb462",
       "title": "The Crawlers / No Red Flags / Velvet Merkin",
       "venue": "No Fun",
@@ -14927,10 +14995,11 @@
       },
       {
         "name": "Steve Drizos",
-        "status": "identity-hold",
-        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
-        "note": "Named band member; independent representative catalog not verified.",
-        "checkedAt": "2026-12-22"
+        "artistId": "steve-drizos-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://stevedrizos.com/",
+        "note": "Artist's own site publishes the track player and confirms band membership.",
+        "checkedAt": "2026-12-28"
       },
       {
         "name": "Freddy Trujillo Band",
@@ -14980,10 +15049,11 @@
       },
       {
         "name": "Steve Drizos",
-        "status": "identity-hold",
-        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
-        "note": "Named band member; independent representative catalog not verified.",
-        "checkedAt": "2026-12-22"
+        "artistId": "steve-drizos-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://stevedrizos.com/",
+        "note": "Artist's own site publishes the track player and confirms band membership.",
+        "checkedAt": "2026-12-28"
       },
       {
           "artistId": "brooklyn-del-revelators-pdx",
@@ -15033,10 +15103,11 @@
       },
       {
         "name": "Steve Drizos",
-        "status": "identity-hold",
-        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
-        "note": "Named band member; independent representative catalog not verified.",
-        "checkedAt": "2026-12-22"
+        "artistId": "steve-drizos-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://stevedrizos.com/",
+        "note": "Artist's own site publishes the track player and confirms band membership.",
+        "checkedAt": "2026-12-28"
       },
       {
         "name": "Ezra Meredith & The Deer Lodge All-Stars",
@@ -15086,10 +15157,11 @@
       },
       {
         "name": "Steve Drizos",
-        "status": "identity-hold",
-        "researchUrl": "https://www.jerryjoseph.com/news/jerry-joseph-jackmormons-new-years-eve-run-2026-2027",
-        "note": "Named band member; independent representative catalog not verified.",
-        "checkedAt": "2026-12-22"
+        "artistId": "steve-drizos-pdx",
+        "status": "player-verified",
+        "researchUrl": "https://stevedrizos.com/",
+        "note": "Artist's own site publishes the track player and confirms band membership.",
+        "checkedAt": "2026-12-28"
       },
       {
         "name": "Lordymama",
@@ -18175,6 +18247,15 @@
   }
   function eligible(e) {
     if (isCanceled(e)) return false;
+    // A previously imported operational greeting, not a ticketed performance.
+    // The exact venue/source occurrence and explicit closure text must agree.
+    if (e.id === "auto-the-1905-2026-12-31-864040398772" &&
+        e.venue === "The 1905" && e.title === "HAPPY NEW YEAR FROM THE 1905 — 1:00 PM show" &&
+        e.url === "https://the1905.turntabletickets.com/shows/13798/2026-12-31" &&
+        e.startsAt === "2026-12-31T13:00:00-08:00" &&
+        e.sourcePerformanceId === "50247" && e.sourceShowId === "13798" &&
+        /\bthe 1905 (?:is|will be) closed\b/i.test(e.description || "") &&
+        /\bback for shows on\b/i.test(e.description || "")) return false;
     if (/^(?:closed|closure|venue closed|no events?)\b/i.test(String(e.title || "").trim())) return false;
     if ((e.venue === "Starday Tavern" && /^limited hours$/i.test(e.title.trim())) ||
         (e.venue === "Kenton Club" && /^no show$/i.test(e.title.trim()))) return false;
