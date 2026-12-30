@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-30",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2811,
-  "addedOccurrences": 1,
-  "batchId": "trusted-original-2026-12-30",
-  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
+  "totalOccurrences": 2861,
+  "addedOccurrences": 50,
+  "batchId": "review-2026-12-30-qa-reconciliation",
+  "editorialReview": "Owner review required for source-verified correction and coverage proposals. No trusted-source changes.",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -480,11 +480,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "review-2026-12-29-p0-p1-reconciliation",
       "addedOccurrences": 38
+    },
+    {
+      "batchId": "trusted-original-2026-12-30",
+      "addedOccurrences": 1
     }
   ],
-  "newLiveBills": 0,
-  "newDjNights": 0,
-  "musicOccurrences": 1135
+  "newLiveBills": 40,
+  "newDjNights": 7,
+  "musicOccurrences": 1185
 };
 window.SHOWS_EVENTS = [
   {
@@ -72150,14 +72154,13 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "review-blue-diamond-2026-12-30-soul-cookin",
-    "title": "Soul Cookin’",
+    "title": "Vintage Soul",
     "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
       "Live music"
     ],
     "musicStyles": [
-      "Blues",
       "R&B & soul"
     ],
     "eventFormat": "live",
@@ -72170,39 +72173,39 @@ window.SHOWS_EVENTS = [
     "price": "$6",
     "free": false,
     "age": "21+",
-    "description": "Portland ensemble led by Lloyd Jones; soulful R&B and blues with Louisiana influences.",
+    "description": "Vintage Soul performs classic soul, Motown and R&B. Venue lists this occurrence under the Soul Cookin’ series; 6 PM doors and 7 PM music.",
     "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+    "url": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Current original calendar and event detail identify Vintage Soul as performer and Soul Cookin’ as series; preserve existing occurrence and clocks.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+        "url": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
         "kind": "organizer",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "originalCategories": []
       },
       {
         "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
         "kind": "organizer",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "originalCategories": []
       }
     ],
     "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original venue artist description explicitly identifies R&B and blues.",
-    "classificationSourceUrl": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+    "classificationEvidence": "Original venue's exact dated event describes classic soul, Motown and R&B.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
     "sourcePerformers": [
       {
-        "name": "Soul Cookin’",
+        "name": "Vintage Soul",
         "urls": []
       }
     ],
-    "sourceBilling": "Soul Cookin’",
+    "sourceBilling": "Vintage Soul",
     "doorsAt": "2026-12-30T18:00:00-08:00"
   },
   {
@@ -72641,68 +72644,6 @@ window.SHOWS_EVENTS = [
     ]
   },
   {
-    "id": "auto-coffin-club-2026-12-30-a3aae1c23784",
-    "title": "Return to the Coffin - Batcave Edition",
-    "subtitle": "Music",
-    "category": "Music",
-    "tags": [
-      "Music",
-      "Time needs confirmation"
-    ],
-    "musicStyles": [
-      "Goth & darkwave",
-      "Post-punk"
-    ],
-    "eventFormat": "dj",
-    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-30T20:30:00-08:00",
-    "endsAt": null,
-    "venue": "The Coffin Club",
-    "address": "421 SE Grand Ave, Portland, OR",
-    "neighborhood": "Central Eastside",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. Dark Future Presents DJ AGITIATOR, Return to the Coffin Bat Cave Special TRADITIONAL GOTH ROCK BAT CAVE SELECTIONS CLASSIC DARKWAVE & POST PUNK",
-    "source": "The Coffin Club",
-    "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Coffin Club",
-        "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
-        "kind": "organizer",
-        "checkedAt": "2026-12-21",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_2155af649aed79659eebd013a1c1e97bf0844451c9ad9426b7eeeea658764dbd.png",
-      "sourceUrl": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
-      "origin": "official-event-page",
-      "credit": "COFFIN CLUB 12-30-2026 INSTAGRAM.png",
-      "usageApproved": null
-    },
-    "sourceEventId": "209857",
-    "sourceCalendar": "venuepilot-3434",
-    "addedIn": "auto-discovery-2026-12-15",
-    "discovery": {
-      "sourceId": "coffin-club",
-      "method": "primary-source-collection"
-    },
-    "classificationSourceUrl": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
-    "sourcePerformers": [
-      {
-        "name": "DJ AGITIATOR",
-        "urls": []
-      }
-    ]
-  },
-  {
     "id": "auto-showdown-2026-12-30-fa5ea73db433",
     "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests",
     "subtitle": "Brooklyn Del & The Revelators · special guests TBA",
@@ -72809,6 +72750,68 @@ window.SHOWS_EVENTS = [
       "sourceId": "nova-pdx",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "auto-coffin-club-2026-12-30-a3aae1c23784",
+    "title": "Return to the Coffin - Batcave Edition",
+    "subtitle": "Music",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Goth & darkwave",
+      "Post-punk"
+    ],
+    "eventFormat": "dj",
+    "classificationEvidence": "Original dated Coffin Club VenuePilot description identifies DJ lineup and explicitly names these music styles.",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-30T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Dark Future presents DJ Agitiator for traditional goth rock, Batcave selections, classic darkwave and post-punk. Original VenuePilot event page specifies 8 PM doors and 10 PM show; admission not published.",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Editorial exact VenuePilot public event page verified date, Portland venue, separate doors and show time, and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club · VenuePilot public event",
+        "url": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_2155af649aed79659eebd013a1c1e97bf0844451c9ad9426b7eeeea658764dbd.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+      "origin": "official-event-page",
+      "credit": "COFFIN CLUB 12-30-2026 INSTAGRAM.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "209857",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-15",
+    "discovery": {
+      "sourceId": "coffin-club",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717",
+    "sourcePerformers": [
+      {
+        "name": "DJ AGITIATOR",
+        "urls": []
+      }
+    ],
+    "doorsAt": "2026-12-30T20:00:00-08:00"
   },
   {
     "id": "auto-starday-tavern-2026-12-30-b632631cc475",
@@ -73534,6 +73537,84 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2",
     "sourcePerformers": [],
     "sourceBilling": "Old Time Jam"
+  },
+  {
+    "id": "review-covert-cafe-2026-12-31-unforgettable-new-year-s-bash",
+    "title": "Unforgettable New Year’s Bash",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T19:00:00-08:00",
+    "endsAt": "2027-01-01T00:00:00-08:00",
+    "venue": "Covert Café",
+    "address": "803 SE 82nd Ave, Portland, OR",
+    "neighborhood": "Montavilla",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Venue lists The Last Argonauts, Fairweather Fugitive, Rob & Victor, Masking, Danit Chetron, N0Alarm and Sunflower. Exact program format not published.",
+    "source": "Covert Café · original calendar",
+    "url": "https://www.thecovertcafe.com/events/2026/12/31/unforgettable-new-years-bash-featuring-the-last-argonauts-fairweather-fugitive-rob-victor-masking-danit-chetron-n0alarm-and-sunflower-free-21",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party event page and venue calendar agree on title, local event clocks, address, free admission and age. Listed clock; separate door/show time not published.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Covert Café · official event",
+        "url": "https://www.thecovertcafe.com/events/2026/12/31/unforgettable-new-years-bash-featuring-the-last-argonauts-fairweather-fugitive-rob-victor-masking-danit-chetron-n0alarm-and-sunflower-free-21",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Covert Café · dated original calendar",
+        "url": "https://www.thecovertcafe.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Venue lists The Last Argonauts, Fairweather Fugitive, Rob & Victor, Masking, Danit Chetron, N0Alarm and Sunflower. Exact program format not published.",
+    "classificationSourceUrl": "https://www.thecovertcafe.com/events/2026/12/31/unforgettable-new-years-bash-featuring-the-last-argonauts-fairweather-fugitive-rob-victor-masking-danit-chetron-n0alarm-and-sunflower-free-21",
+    "sourcePerformers": [
+      {
+        "name": "The Last Argonauts",
+        "urls": []
+      },
+      {
+        "name": "Fairweather Fugitive",
+        "urls": []
+      },
+      {
+        "name": "Rob & Victor",
+        "urls": []
+      },
+      {
+        "name": "Masking",
+        "urls": []
+      },
+      {
+        "name": "Danit Chetron",
+        "urls": []
+      },
+      {
+        "name": "N0Alarm",
+        "urls": []
+      },
+      {
+        "name": "Sunflower",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Unforgettable New Year’s Bash"
   },
   {
     "id": "arlene-schnitzer-concert-hall-oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-2026-12-31",
@@ -77135,6 +77216,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-covert-cafe-2027-01-02-chris-alan-cox-friends",
+    "title": "Chris Alan Cox & Friends",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T17:00:00-08:00",
+    "endsAt": "2027-01-02T19:00:00-08:00",
+    "venue": "Covert Café",
+    "address": "803 SE 82nd Ave, Portland, OR",
+    "neighborhood": "Montavilla",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Venue explicitly advertises live music with Chris Alan Cox and friends.",
+    "source": "Covert Café · original calendar",
+    "url": "https://www.thecovertcafe.com/events/2027/01/02/live-music-with-chris-alan-cox-friends-free-21",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party event page and venue calendar agree on title, local event clocks, address, free admission and age. Listed clock; separate door/show time not published.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Covert Café · official event",
+        "url": "https://www.thecovertcafe.com/events/2027/01/02/live-music-with-chris-alan-cox-friends-free-21",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Covert Café · dated original calendar",
+        "url": "https://www.thecovertcafe.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Venue explicitly advertises live music with Chris Alan Cox and friends.",
+    "classificationSourceUrl": "https://www.thecovertcafe.com/events/2027/01/02/live-music-with-chris-alan-cox-friends-free-21",
+    "sourcePerformers": [
+      {
+        "name": "Chris Alan Cox",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Chris Alan Cox & Friends"
+  },
+  {
     "id": "review-havalina-2027-01-02-bat-water-trio",
     "title": "Bat Water Trio",
     "subtitle": "Original event listing · editorial review",
@@ -77565,7 +77699,7 @@ window.SHOWS_EVENTS = [
   },
   {
     "id": "review-blue-diamond-2027-01-02-bruce-thomas-smith",
-    "title": "Bruce Thomas Smith",
+    "title": "Bon Ton Rulers",
     "subtitle": "Original event listing · editorial review",
     "category": "Music",
     "tags": [
@@ -77582,39 +77716,39 @@ window.SHOWS_EVENTS = [
     "price": "$12",
     "free": false,
     "age": "21+",
-    "description": "Live music by Bruce Thomas Smith.",
+    "description": "Bon Ton Rulers are the current original venue billing for this date and showtime. Doors 6 PM, music 8–11 PM.",
     "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+    "url": "https://bluediamondpdx.net/event/bon-ton-rulers/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Current original monthly calendar and dated original event page agree on the same room/date/music clock; prior Bruce Thomas Smith event URL redirects to calendar. This is a same-slot billing reconciliation, not a cancellation assertion.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+        "url": "https://bluediamondpdx.net/event/bon-ton-rulers/",
         "kind": "organizer",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "originalCategories": []
       },
       {
         "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
         "kind": "organizer",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "originalCategories": []
       }
     ],
     "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Venue explicitly labels music start; artist style not independently established.",
-    "classificationSourceUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+    "classificationEvidence": "Original venue explicitly labels music start; genre not independently established.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/bon-ton-rulers/",
     "sourcePerformers": [
       {
-        "name": "Bruce Thomas Smith",
+        "name": "Bon Ton Rulers",
         "urls": []
       }
     ],
-    "sourceBilling": "Bruce Thomas Smith",
+    "sourceBilling": "Bon Ton Rulers",
     "doorsAt": "2027-01-02T18:00:00-08:00"
   },
   {
@@ -79245,6 +79379,56 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Yascha Noonberg / Mike Danner"
   },
   {
+    "id": "review-covert-cafe-2027-01-03-open-mic-singer-songwriters",
+    "title": "Open Mic: Singer-songwriters",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Singer-songwriter"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T16:00:00-08:00",
+    "endsAt": "2027-01-03T18:00:00-08:00",
+    "venue": "Covert Café",
+    "address": "803 SE 82nd Ave, Portland, OR",
+    "neighborhood": "Montavilla",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Music open mic for singer-songwriters. Lineup not announced.",
+    "source": "Covert Café · original calendar",
+    "url": "https://www.thecovertcafe.com/events/2027/01/03/open-mic-singer-songwriters-rejoice-free-21",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party event page and venue calendar agree on title, local event clocks, address, free admission and age. Listed clock; separate door/show time not published.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Covert Café · official event",
+        "url": "https://www.thecovertcafe.com/events/2027/01/03/open-mic-singer-songwriters-rejoice-free-21",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Covert Café · dated original calendar",
+        "url": "https://www.thecovertcafe.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Music open mic for singer-songwriters. Lineup not announced.",
+    "classificationSourceUrl": "https://www.thecovertcafe.com/events/2027/01/03/open-mic-singer-songwriters-rejoice-free-21",
+    "sourcePerformers": [],
+    "sourceBilling": "Open Mic: Singer-songwriters"
+  },
+  {
     "id": "review-blue-diamond-2027-01-03-kevin-selfe-s-blues-jam",
     "title": "Kevin Selfe’s Blues Jam",
     "subtitle": "Original event listing · editorial review",
@@ -79650,6 +79834,54 @@ window.SHOWS_EVENTS = [
         "urls": []
       }
     ]
+  },
+  {
+    "id": "review-covert-cafe-2027-01-03-church-of-jam",
+    "title": "Church of Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T19:00:00-08:00",
+    "endsAt": "2027-01-04T00:00:00-08:00",
+    "venue": "Covert Café",
+    "address": "803 SE 82nd Ave, Portland, OR",
+    "neighborhood": "Montavilla",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Venue describes an open improvised music jam; performers not announced.",
+    "source": "Covert Café · original calendar",
+    "url": "https://www.thecovertcafe.com/events/2027/01/03/church-of-jam-free-21",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party event page and venue calendar agree on title, local event clocks, address, free admission and age. Listed clock; separate door/show time not published.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Covert Café · official event",
+        "url": "https://www.thecovertcafe.com/events/2027/01/03/church-of-jam-free-21",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Covert Café · dated original calendar",
+        "url": "https://www.thecovertcafe.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Venue describes an open improvised music jam; performers not announced.",
+    "classificationSourceUrl": "https://www.thecovertcafe.com/events/2027/01/03/church-of-jam-free-21",
+    "sourcePerformers": [],
+    "sourceBilling": "Church of Jam"
   },
   {
     "id": "auto-twilight-2027-01-03-fb229dc23d12",
@@ -80536,6 +80768,61 @@ window.SHOWS_EVENTS = [
       "sourceId": "twilight",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-covert-cafe-2027-01-05-songwriter-showcase-with-james-tiefenthaler",
+    "title": "Songwriter Showcase with James Tiefenthaler",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Singer-songwriter"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-05T18:00:00-08:00",
+    "endsAt": "2027-01-05T21:00:00-08:00",
+    "venue": "Covert Café",
+    "address": "803 SE 82nd Ave, Portland, OR",
+    "neighborhood": "Montavilla",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Venue advertises a songwriter showcase hosted by James Tiefenthaler, featuring Portland acoustic talent; individual acts not announced.",
+    "source": "Covert Café · original calendar",
+    "url": "https://www.thecovertcafe.com/events/2027/01/05/songwriter-showcase-with-host-james-tiefenthaler-free-21",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party event page and venue calendar agree on title, local event clocks, address, free admission and age. Listed clock; separate door/show time not published.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Covert Café · official event",
+        "url": "https://www.thecovertcafe.com/events/2027/01/05/songwriter-showcase-with-host-james-tiefenthaler-free-21",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Covert Café · dated original calendar",
+        "url": "https://www.thecovertcafe.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Venue advertises a songwriter showcase hosted by James Tiefenthaler, featuring Portland acoustic talent; individual acts not announced.",
+    "classificationSourceUrl": "https://www.thecovertcafe.com/events/2027/01/05/songwriter-showcase-with-host-james-tiefenthaler-free-21",
+    "sourcePerformers": [
+      {
+        "name": "James Tiefenthaler",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Songwriter Showcase with James Tiefenthaler"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-05-0557176bb027",
@@ -81581,6 +81868,59 @@ window.SHOWS_EVENTS = [
       "sourceId": "jack-london-revue",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-01-06-bobby-short-shorts",
+    "title": "Bobby Short Shorts",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-06T20:00:00-08:00",
+    "endsAt": "2027-01-07T00:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Family Mystic musicians debut a Bob Weir-related project. Doors 8 PM; actual music start unannounced.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/bobby-short-shorts-8pm-doors-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/bobby-short-shorts-8pm-doors-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/list/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Family Mystic musicians debut a Bob Weir-related project. Doors 8 PM; actual music start unannounced.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/bobby-short-shorts-8pm-doors-2/",
+    "sourcePerformers": [
+      {
+        "name": "Bobby Short Shorts",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Bobby Short Shorts"
   },
   {
     "id": "auto-nova-pdx-2027-01-06-e3383f6af3e5",
@@ -84158,6 +84498,63 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems"
   },
   {
+    "id": "review-goodfoot-2027-01-08-soul-stew-with-dj-aquaman-friends",
+    "title": "Soul Stew with DJ Aquaman & Friends",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-08T21:00:00-08:00",
+    "endsAt": "2027-01-09T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-9/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-9/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/category/djs/list/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-9/",
+    "sourcePerformers": [
+      {
+        "name": "DJ Aquaman",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Soul Stew with DJ Aquaman & Friends"
+  },
+  {
     "id": "auto-coffin-club-2027-01-08-76487e5b3848",
     "title": "DARK DANSE NITE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -85067,6 +85464,60 @@ window.SHOWS_EVENTS = [
     },
     "billingCheckedAt": "2026-12-27",
     "doorsAt": "2027-01-09T18:00:00-08:00"
+  },
+  {
+    "id": "review-sonder-2027-01-09-saturn-falls-album-video-release-party",
+    "title": "Saturn Falls Album & Video Release Party",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T18:30:00-08:00",
+    "endsAt": "2027-01-09T20:00:00-08:00",
+    "venue": "Sonder Listening Bar",
+    "address": "1925 NE 42nd Ave, Ste E, Portland, OR 97213",
+    "neighborhood": "Hollywood",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Original venue advertises an album and video release party. Live performance not confirmed.",
+    "source": "Sonder Listening Bar · original calendar",
+    "url": "https://www.thesonderbar.com/calendar/saturn-falls-album-video-release-party",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party listing and original venue calendar agree; evening clock listed, performance format and admission held unless explicit.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Sonder Listening Bar · official event",
+        "url": "https://www.thesonderbar.com/calendar/saturn-falls-album-video-release-party",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Sonder Listening Bar · dated original calendar",
+        "url": "https://www.thesonderbar.com/calendar",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Original venue advertises an album and video release party. Live performance not confirmed.",
+    "classificationSourceUrl": "https://www.thesonderbar.com/calendar/saturn-falls-album-video-release-party",
+    "sourcePerformers": [
+      {
+        "name": "Saturn Falls",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Saturn Falls Album & Video Release Party"
   },
   {
     "id": "auto-the-off-beat-2027-01-09-afde6dbfec7c",
@@ -86535,6 +86986,66 @@ window.SHOWS_EVENTS = [
       "sourceId": "star-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-01-09-tropitaal-dj-anjali-the-incredible-kid",
+    "title": "Tropitaal: DJ Anjali & The Incredible Kid",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Electronic & dance",
+      "Global & traditional"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-09T21:00:00-08:00",
+    "endsAt": "2027-01-10T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$13",
+    "free": false,
+    "age": "Not published",
+    "description": "DJ dance night bringing together Indian and Latin American club sounds. Doors 9 PM.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/dj-anjali-the-incredible-kid-present-tropitaal-a-desi-latino-soundclash-9pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/dj-anjali-the-incredible-kid-present-tropitaal-a-desi-latino-soundclash-9pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/category/djs/list/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "DJ dance night bringing together Indian and Latin American club sounds. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/dj-anjali-the-incredible-kid-present-tropitaal-a-desi-latino-soundclash-9pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "DJ Anjali",
+        "urls": []
+      },
+      {
+        "name": "The Incredible Kid",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Tropitaal: DJ Anjali & The Incredible Kid"
   },
   {
     "id": "auto-coffin-club-2027-01-09-0a8962d6a004",
@@ -89181,6 +89692,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-sonder-2027-01-14-something-like-a-residency-groshong",
+    "title": "Something like a Residency: Groshong",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-14T18:30:00-08:00",
+    "endsAt": "2027-01-15T00:00:00-08:00",
+    "venue": "Sonder Listening Bar",
+    "address": "1925 NE 42nd Ave, Ste E, Portland, OR 97213",
+    "neighborhood": "Hollywood",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Original listening bar calendar lists Groshong residency; performance format not confirmed.",
+    "source": "Sonder Listening Bar · original calendar",
+    "url": "https://www.thesonderbar.com/calendar/something-like-a-residency-groshong-1",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party listing and original venue calendar agree; evening clock listed, performance format and admission held unless explicit.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Sonder Listening Bar · official event",
+        "url": "https://www.thesonderbar.com/calendar/something-like-a-residency-groshong-1",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Sonder Listening Bar · dated original calendar",
+        "url": "https://www.thesonderbar.com/calendar",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Original listening bar calendar lists Groshong residency; performance format not confirmed.",
+    "classificationSourceUrl": "https://www.thesonderbar.com/calendar/something-like-a-residency-groshong-1",
+    "sourcePerformers": [
+      {
+        "name": "Groshong",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Something like a Residency: Groshong"
+  },
+  {
     "id": "auto-high-water-2027-01-14-5be3ced904b9",
     "title": "Hear You Loud & Queer!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -89744,6 +90309,62 @@ window.SHOWS_EVENTS = [
       "sourceId": "turn-turn-turn",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-01-14-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-14T20:00:00-08:00",
+    "endsAt": "2027-01-14T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-14/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-14/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising"
   },
   {
     "id": "auto-holocene-2027-01-14-7fe242219d87",
@@ -90869,6 +91490,63 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-15T19:00:00-08:00"
   },
   {
+    "id": "review-blue-diamond-2027-01-15-sportin-lifers-w-erin-wallace",
+    "title": "Sportin’ Lifers w/Erin Wallace",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-15T20:00:00-08:00",
+    "endsAt": "2027-01-15T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Sportin’ Lifers w/Erin Wallace. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/sportin-lifers-w-erin-wallace/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/sportin-lifers-w-erin-wallace/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Sportin’ Lifers w/Erin Wallace. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/sportin-lifers-w-erin-wallace/",
+    "sourcePerformers": [
+      {
+        "name": "Sportin’ Lifers",
+        "urls": []
+      },
+      {
+        "name": "Erin Wallace",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Sportin’ Lifers w/Erin Wallace"
+  },
+  {
     "id": "auto-high-water-2027-01-15-1427970d04aa",
     "title": "Fatal State, Feversleep, Raw Force",
     "subtitle": "Source-discovered venue event · details need review",
@@ -91130,6 +91808,63 @@ window.SHOWS_EVENTS = [
       "sourceId": "holocene",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-01-15-soul-stew-with-dj-aquaman-friends",
+    "title": "Soul Stew with DJ Aquaman & Friends",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-15T21:00:00-08:00",
+    "endsAt": "2027-01-16T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-11/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-11/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/category/djs/list/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-11/",
+    "sourcePerformers": [
+      {
+        "name": "DJ Aquaman",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Soul Stew with DJ Aquaman & Friends"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-15-0b43cf51b4ca",
@@ -92485,6 +93220,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-01-16-michael-osborn-friends",
+    "title": "Michael Osborn & Friends",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-16T20:00:00-08:00",
+    "endsAt": "2027-01-16T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Michael Osborn & Friends. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/michael-osborn-friends/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/michael-osborn-friends/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Michael Osborn & Friends. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/michael-osborn-friends/",
+    "sourcePerformers": [
+      {
+        "name": "Michael Osborn",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Michael Osborn & Friends"
+  },
+  {
     "id": "auto-high-water-2027-01-16-3dd4315b12af",
     "title": "Sandbath, Sleep Debts, Mouthbreather",
     "subtitle": "Source-discovered venue event · details need review",
@@ -93023,6 +93811,61 @@ window.SHOWS_EVENTS = [
       "sourceId": "mission-theater",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-01-17-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-17T17:00:00-08:00",
+    "endsAt": "2027-01-17T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-17/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-17/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-17/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
     "id": "auto-star-theater-2027-01-17-0ecdb5f159ed",
@@ -94515,6 +95358,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-01-20-vintage-soul",
+    "title": "Vintage Soul",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-20T19:00:00-08:00",
+    "endsAt": "2027-01-20T22:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/vintage-soul-8/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/vintage-soul-8/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+    "sourcePerformers": [
+      {
+        "name": "Vintage Soul",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Vintage Soul"
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-01-20-5a511860449a",
     "title": "Black Flag",
     "subtitle": "Original event listing · editorial review",
@@ -95463,6 +96361,62 @@ window.SHOWS_EVENTS = [
       ]
     },
     "doorsAt": "2027-01-21T20:00:00-08:00"
+  },
+  {
+    "id": "review-blue-diamond-2027-01-21-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-21T20:00:00-08:00",
+    "endsAt": "2027-01-21T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-21/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-21/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising"
   },
   {
     "id": "auto-dantes-2027-01-21-067c1986923c",
@@ -96594,6 +97548,63 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-01-22-the-infatuation-nayibe-rojas",
+    "title": "The Infatuation – Nayibe Rojas",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-22T20:00:00-08:00",
+    "endsAt": "2027-01-22T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists The Infatuation – Nayibe Rojas. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/the-infatuation-nayibe-rojas-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/the-infatuation-nayibe-rojas-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists The Infatuation – Nayibe Rojas. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/the-infatuation-nayibe-rojas-2/",
+    "sourcePerformers": [
+      {
+        "name": "The Infatuation",
+        "urls": []
+      },
+      {
+        "name": "Nayibe Rojas",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Infatuation – Nayibe Rojas"
+  },
+  {
     "id": "auto-soundcontrol-pdx-2027-01-22-cbd3d172e62c",
     "title": "Great Falls, Lana del Rabies, Dry Wedding, Victory Over the Sun",
     "subtitle": "Source-discovered venue event · details need review",
@@ -96919,6 +97930,63 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-01-22-soul-stew-with-dj-aquaman-friends",
+    "title": "Soul Stew with DJ Aquaman & Friends",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-22T21:00:00-08:00",
+    "endsAt": "2027-01-23T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-12/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-12/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/category/djs/list/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-12/",
+    "sourcePerformers": [
+      {
+        "name": "DJ Aquaman",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Soul Stew with DJ Aquaman & Friends"
   },
   {
     "id": "auto-coffin-club-2027-01-22-5d8766d417c5",
@@ -98305,6 +99373,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "review-2026-12-22-lookahead-coverage"
   },
   {
+    "id": "review-blue-diamond-2027-01-23-kim-fields-the-perfect-gentlemen",
+    "title": "Kim Fields & The Perfect Gentlemen",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-23T20:00:00-08:00",
+    "endsAt": "2027-01-23T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kim Fields & The Perfect Gentlemen. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kim-fields-the-perfect-gentlemen/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kim-fields-the-perfect-gentlemen/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kim Fields & The Perfect Gentlemen. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kim-fields-the-perfect-gentlemen/",
+    "sourcePerformers": [
+      {
+        "name": "Kim Fields & The Perfect Gentlemen",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kim Fields & The Perfect Gentlemen"
+  },
+  {
     "id": "the-get-down-come-back-to-earth-mac-miller-live-band-tribute-2027-01-23",
     "title": "Come Back to Earth: Mac Miller Live Band Tribute",
     "subtitle": "Original event listing · editorial review",
@@ -99064,6 +100185,61 @@ window.SHOWS_EVENTS = [
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-01-24-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T17:00:00-08:00",
+    "endsAt": "2027-01-24T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-24/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-24/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-24/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
     "id": "auto-als-den-2027-01-24-abb5d03d9753",
@@ -100586,6 +101762,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-01-27-vintage-soul",
+    "title": "Vintage Soul",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-27T19:00:00-08:00",
+    "endsAt": "2027-01-27T22:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/soul-cookin-2/2027-01-27/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/soul-cookin-2/2027-01-27/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+    "sourcePerformers": [
+      {
+        "name": "Vintage Soul",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Vintage Soul"
+  },
+  {
     "id": "auto-jack-london-revue-2027-01-27-87376c330cb8",
     "title": "Olli Soikkeli - Django Trio",
     "subtitle": "Original venue listing · showtime verified",
@@ -101551,6 +102782,62 @@ window.SHOWS_EVENTS = [
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-01-28-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-28T20:00:00-08:00",
+    "endsAt": "2027-01-28T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-28/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-28/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising"
   },
   {
     "id": "auto-high-water-2027-01-28-a7e00d3e2bfd",
@@ -102589,6 +103876,59 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Lost Lander, Night Brunch"
   },
   {
+    "id": "review-blue-diamond-2027-01-29-kivett-bednar",
+    "title": "Kivett Bednar",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-29T20:00:00-08:00",
+    "endsAt": "2027-01-29T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kivett Bednar. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kivett-bednar-4/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kivett-bednar-4/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kivett Bednar. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kivett-bednar-4/",
+    "sourcePerformers": [
+      {
+        "name": "Kivett Bednar",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kivett Bednar"
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-01-29-0b23ae9d3677",
     "title": "Gimme Gimme Disco",
     "subtitle": "Source-discovered venue event · details need review",
@@ -102793,6 +104133,63 @@ window.SHOWS_EVENTS = [
       "sourceId": "high-water",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-01-29-soul-stew-with-dj-aquaman-friends",
+    "title": "Soul Stew with DJ Aquaman & Friends",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2027-01-29T21:00:00-08:00",
+    "endsAt": "2027-01-30T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-13/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-13/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/category/djs/list/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "DJ Aquaman and friends play funk, soul, disco and breakbeats from vinyl. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/soul-stew-with-dj-aquaman-friends-9pm-doors-13/",
+    "sourcePerformers": [
+      {
+        "name": "DJ Aquaman",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Soul Stew with DJ Aquaman & Friends"
   },
   {
     "id": "auto-star-theater-2027-01-29-f04656f99fb6",
@@ -104062,6 +105459,112 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
+    "id": "review-sonder-2027-01-30-a-night-with-joeski",
+    "title": "A Night with Joeski",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-30T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Sonder Listening Bar",
+    "address": "1925 NE 42nd Ave, Ste E, Portland, OR 97213",
+    "neighborhood": "Hollywood",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Original event confirms a four-hour house DJ set by Joeski. Calendar and event description disagree on end time (2:30 AM versus 2 AM); hold end clock.",
+    "source": "Sonder Listening Bar · original calendar",
+    "url": "https://www.thesonderbar.com/calendar/a-night-with-joeski",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Dated first-party listing and original venue calendar agree; evening clock listed, performance format and admission held unless explicit.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Sonder Listening Bar · official event",
+        "url": "https://www.thesonderbar.com/calendar/a-night-with-joeski",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "Sonder Listening Bar · dated original calendar",
+        "url": "https://www.thesonderbar.com/calendar",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Original event confirms a four-hour house DJ set by Joeski. Calendar and event description disagree on end time (2:30 AM versus 2 AM); hold end clock.",
+    "classificationSourceUrl": "https://www.thesonderbar.com/calendar/a-night-with-joeski",
+    "sourcePerformers": [
+      {
+        "name": "Joeski",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "A Night with Joeski"
+  },
+  {
+    "id": "review-blue-diamond-2027-01-30-nw-women-rhythm-blues-tribute-show-carole-king-janis-joplin",
+    "title": "NW Women Rhythm & Blues Tribute Show – Carole King & Janis Joplin",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-30T20:00:00-08:00",
+    "endsAt": "2027-01-30T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists NW Women Rhythm & Blues Tribute Show – Carole King & Janis Joplin. Venue title identifies the rhythm and blues tribute.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/nw-women-rhythm-blues-tribute-show-carole-king-janis-joplin-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/nw-women-rhythm-blues-tribute-show-carole-king-janis-joplin-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists NW Women Rhythm & Blues Tribute Show – Carole King & Janis Joplin. Venue title identifies the rhythm and blues tribute.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/nw-women-rhythm-blues-tribute-show-carole-king-janis-joplin-2/",
+    "sourcePerformers": [],
+    "sourceBilling": "NW Women Rhythm & Blues Tribute Show – Carole King & Janis Joplin"
+  },
+  {
     "id": "auto-high-water-2027-01-30-ba45aa038420",
     "title": "Kill Michael, Ember Vale, Sonnam",
     "subtitle": "Source-discovered venue event · details need review",
@@ -104510,6 +106013,61 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-01-31-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-31T17:00:00-08:00",
+    "endsAt": "2027-01-31T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-31/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-31/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-01/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-31/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
     "id": "auto-holocene-2027-01-31-f31dc79b727d",
@@ -105520,6 +107078,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-03-pocket-funk",
+    "title": "Pocket Funk",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-03T19:00:00-08:00",
+    "endsAt": "2027-02-03T22:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Pocket Funk. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/pocket-funk-6/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/pocket-funk-6/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Pocket Funk. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/pocket-funk-6/",
+    "sourcePerformers": [
+      {
+        "name": "Pocket Funk",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Pocket Funk"
+  },
+  {
     "id": "auto-revolution-hall-2027-02-03-bd4f57bb6773",
     "title": "The People's Jam (FREE)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -106348,6 +107959,139 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-04-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-04T20:00:00-08:00",
+    "endsAt": "2027-02-04T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-04/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-04/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising"
+  },
+  {
+    "id": "review-goodfoot-2027-02-04-glam-country",
+    "title": "Glam Country",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock",
+      "Country",
+      "Folk & bluegrass"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "doors",
+    "startsAt": "2027-02-04T20:00:00-08:00",
+    "endsAt": "2027-02-05T01:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Live rock, country and folk-influenced band; doors 8 PM.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/glam-country-8pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/glam-country-8pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/list/page/3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Live rock, country and folk-influenced band; doors 8 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/glam-country-8pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "Glam Country",
+        "urls": []
+      },
+      {
+        "name": "Nik Kemmer",
+        "urls": []
+      },
+      {
+        "name": "Zoey Bourgazas",
+        "urls": []
+      },
+      {
+        "name": "Kristin Gordon",
+        "urls": []
+      },
+      {
+        "name": "Nolan Gordin",
+        "urls": []
+      },
+      {
+        "name": "Philip Krug",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Glam Country"
+  },
+  {
     "id": "auto-holocene-2027-02-04-7cc4fec77f1c",
     "title": "Romare (live) – 21+",
     "subtitle": "Source-discovered venue event · details need review",
@@ -107025,6 +108769,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-05-lisa-mann",
+    "title": "Lisa Mann",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-05T20:00:00-08:00",
+    "endsAt": "2027-02-05T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$12",
+    "free": false,
+    "age": "21+",
+    "description": "Dated original venue Music Calendar lists Lisa Mann. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/lisa-mann/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. The detail also confirms doors, music, price and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/lisa-mann/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Lisa Mann. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/lisa-mann/",
+    "sourcePerformers": [
+      {
+        "name": "Lisa Mann",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Lisa Mann",
+    "doorsAt": "2027-02-05T18:00:00-08:00"
+  },
+  {
     "id": "auto-lonely-god-2027-02-05-27315963a60c",
     "title": "Bloqueador Solar (album release) + Palmas del Sol + Collar de Lunas",
     "subtitle": "Original promoter and ticket listing",
@@ -107371,6 +109169,67 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-goodfoot-2027-02-05-first-friday-superjam-with-dj-magneto",
+    "title": "First Friday Superjam with DJ Magneto",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "R&B & soul",
+      "Jazz"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "doors",
+    "startsAt": "2027-02-05T21:00:00-08:00",
+    "endsAt": "2027-02-06T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$10",
+    "free": false,
+    "age": "Not published",
+    "description": "Resident DJs Magneto and Mr Jeigh mix funk, soul, disco and jazz. Doors 9 PM.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/first-friday-superjam-with-dj-magneto-9pm-doors/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/first-friday-superjam-with-dj-magneto-9pm-doors/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/category/djs/list/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Resident DJs Magneto and Mr Jeigh mix funk, soul, disco and jazz. Doors 9 PM.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/first-friday-superjam-with-dj-magneto-9pm-doors/",
+    "sourcePerformers": [
+      {
+        "name": "DJ Magneto",
+        "urls": []
+      },
+      {
+        "name": "Mr Jeigh",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "First Friday Superjam with DJ Magneto"
   },
   {
     "id": "auto-als-den-2027-02-05-1b7fa5ffb625",
@@ -108397,6 +110256,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-06-the-strange-tones",
+    "title": "The Strange Tones",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-06T20:00:00-08:00",
+    "endsAt": "2027-02-06T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists The Strange Tones. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/the-strange-tones-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/the-strange-tones-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists The Strange Tones. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/the-strange-tones-2/",
+    "sourcePerformers": [
+      {
+        "name": "The Strange Tones",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Strange Tones"
+  },
+  {
     "id": "auto-holocene-2027-02-06-f6ce26dfbc8f",
     "title": "CLUB CARTER: JAY-Z & BEYONCÉ CLUB NIGHT 👑 Feat. DJ Timothy Bee",
     "subtitle": "Source-discovered venue event · details need review",
@@ -108550,6 +110462,79 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-goodfoot-2027-02-06-patterns-fly-with-mae-sun",
+    "title": "Patterns Fly with MAE.SUN",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Funk & disco",
+      "Jazz",
+      "Noise & experimental"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-06T21:00:00-08:00",
+    "endsAt": "2027-02-07T02:00:00-08:00",
+    "venue": "The Goodfoot",
+    "address": "2845 SE Stark St, Portland, OR",
+    "neighborhood": "Buckman",
+    "price": "$15",
+    "free": false,
+    "age": "Not published",
+    "description": "Patterns Fly combines organ-trio funk, experimental electronic-tinged jazz and psychedelic grooves; Andy Coe, D’Vonne Lewis and Galen Clark. Music start label unconfirmed.",
+    "source": "The Goodfoot · original calendar",
+    "url": "https://thegoodfoot.com/events/patterns-fly-with-mae-sun/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Indexed event-specific original venue listing and independent dated official calendar agree. Direct venue requests previously returned 403; no bypass or automatic integration.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Goodfoot · official event",
+        "url": "https://thegoodfoot.com/events/patterns-fly-with-mae-sun/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Goodfoot · dated original calendar",
+        "url": "https://thegoodfoot.com/tec-events-overview/list/page/3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Patterns Fly combines organ-trio funk, experimental electronic-tinged jazz and psychedelic grooves; Andy Coe, D’Vonne Lewis and Galen Clark. Music start label unconfirmed.",
+    "classificationSourceUrl": "https://thegoodfoot.com/events/patterns-fly-with-mae-sun/",
+    "sourcePerformers": [
+      {
+        "name": "Patterns Fly",
+        "urls": []
+      },
+      {
+        "name": "MAE.SUN",
+        "urls": []
+      },
+      {
+        "name": "Andy Coe",
+        "urls": []
+      },
+      {
+        "name": "D’Vonne Lewis",
+        "urls": []
+      },
+      {
+        "name": "Galen Clark",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Patterns Fly with MAE.SUN"
+  },
+  {
     "id": "auto-jack-london-revue-2027-02-06-7b383784cb53",
     "title": "BURLY-Q REVUE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -108661,6 +110646,61 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
+    "id": "review-blue-diamond-2027-02-07-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-07T17:00:00-08:00",
+    "endsAt": "2027-02-07T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-07/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-07/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-07/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
     "id": "auto-jack-london-revue-2027-02-07-16d49a50a6bd",
@@ -109519,6 +111559,59 @@ window.SHOWS_EVENTS = [
       "sourceId": "als-den",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-02-10-dan-newton",
+    "title": "Dan Newton",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-10T19:00:00-08:00",
+    "endsAt": "2027-02-10T22:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Dan Newton. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/dan-newton/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/dan-newton/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Dan Newton. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/dan-newton/",
+    "sourcePerformers": [
+      {
+        "name": "Dan Newton",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Dan Newton"
   },
   {
     "id": "auto-alberta-rose-theatre-2027-02-10-6237b1ab8a37",
@@ -110474,6 +112567,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-11-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-11T20:00:00-08:00",
+    "endsAt": "2027-02-11T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-11/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-11/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising"
+  },
+  {
     "id": "auto-45-east-2027-02-12-142a6e0ca3b7",
     "title": "COSTA",
     "subtitle": "Source-discovered venue event · details need review",
@@ -111279,6 +113428,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-12-sportin-lifers",
+    "title": "Sportin’ Lifers",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-12T20:00:00-08:00",
+    "endsAt": "2027-02-12T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Sportin’ Lifers. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/sportin-lifers-3/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/sportin-lifers-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Sportin’ Lifers. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/sportin-lifers-3/",
+    "sourcePerformers": [
+      {
+        "name": "Sportin’ Lifers",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Sportin’ Lifers"
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-02-12-75064dd50662",
     "title": "2000’s Rave",
     "subtitle": "Source-discovered venue event · details need review",
@@ -111870,6 +114072,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-13-bottleneck-blues-band",
+    "title": "Bottleneck Blues Band",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-13T20:00:00-08:00",
+    "endsAt": "2027-02-13T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Bottleneck Blues Band. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/bottleneck-blues-band-3/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/bottleneck-blues-band-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Bottleneck Blues Band. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/bottleneck-blues-band-3/",
+    "sourcePerformers": [
+      {
+        "name": "Bottleneck Blues Band",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Bottleneck Blues Band"
+  },
+  {
     "id": "auto-dantes-2027-02-13-2e92c95dc49d",
     "title": "BLACK HEARTS",
     "subtitle": "Source-discovered venue event · details need review",
@@ -112300,6 +114555,61 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-02-14-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-14T17:00:00-08:00",
+    "endsAt": "2027-02-14T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-14/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-14/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-14/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
     "id": "auto-aladdin-theater-2027-02-14-d4111be6e943",
@@ -113312,6 +115622,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-17-vintage-soul",
+    "title": "Vintage Soul",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-17T19:00:00-08:00",
+    "endsAt": "2027-02-17T22:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/vintage-soul-9/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/vintage-soul-9/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+    "sourcePerformers": [
+      {
+        "name": "Vintage Soul",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Vintage Soul"
+  },
+  {
     "id": "auto-twilight-2027-02-17-c2b44a8a5681",
     "title": "Ebenezer & The Scrooges w/ Jeshua Marshal, BAE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -114115,6 +116480,62 @@ window.SHOWS_EVENTS = [
       "sourceId": "holocene",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-02-18-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-18T20:00:00-08:00",
+    "endsAt": "2027-02-18T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-18/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-18/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising"
   },
   {
     "id": "auto-realm-pdx-2027-02-19-6e70e09b2e70",
@@ -115838,6 +118259,59 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-20-sarah-lodge",
+    "title": "Sarah Lodge",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-20T20:00:00-08:00",
+    "endsAt": "2027-02-20T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Sarah Lodge. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/sarah-lodge-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/sarah-lodge-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Sarah Lodge. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/sarah-lodge-2/",
+    "sourcePerformers": [
+      {
+        "name": "Sarah Lodge",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Sarah Lodge"
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-02-20-7b5cbf001d58",
     "title": "Heated Rivalry Night",
     "subtitle": "Source-discovered venue event · details need review",
@@ -116059,6 +118533,61 @@ window.SHOWS_EVENTS = [
       "sourceId": "als-den",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-02-21-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-21T17:00:00-08:00",
+    "endsAt": "2027-02-21T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-21/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-21/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-21/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
     "id": "auto-mississippi-polaris-2027-02-21-0358a070d244",
@@ -117366,6 +119895,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-24-vintage-soul",
+    "title": "Vintage Soul",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-24T19:00:00-08:00",
+    "endsAt": "2027-02-24T22:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/soul-cookin-2/2027-02-24/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/soul-cookin-2/2027-02-24/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Vintage Soul. Original venue description identifies classic soul and R&B.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+    "sourcePerformers": [
+      {
+        "name": "Vintage Soul",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Vintage Soul"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-02-24-a81e84974a51",
     "title": "An Evening with Low Cut Connie (SOLO)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -118215,6 +120799,62 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-02-25-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-25T20:00:00-08:00",
+    "endsAt": "2027-02-25T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-25/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-02-25/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Fenix Rising. Existing exact recurring-band evidence identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising"
+  },
+  {
     "id": "auto-crystal-ballroom-2027-02-25-07fa0cb3d7fd",
     "title": "Dirtwire",
     "subtitle": "Source-discovered venue event · details need review",
@@ -118837,6 +121477,59 @@ window.SHOWS_EVENTS = [
       "sourceId": "white-eagle-saloon",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-02-26-ac-porter-the-livewires",
+    "title": "AC Porter & The Livewires",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-26T20:00:00-08:00",
+    "endsAt": "2027-02-26T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists AC Porter & The Livewires. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/ac-porter-the-livewires-3/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/ac-porter-the-livewires-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists AC Porter & The Livewires. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/ac-porter-the-livewires-3/",
+    "sourcePerformers": [
+      {
+        "name": "AC Porter & The Livewires",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "AC Porter & The Livewires"
   },
   {
     "id": "auto-soundcontrol-pdx-2027-02-26-e47984094271",
@@ -119889,6 +122582,59 @@ window.SHOWS_EVENTS = [
     "sourceTicketUrl": "https://www.etix.com/ticket/p/43112266/valley-do-you-need-to-be-entertained-tour-portland-wonder-ballroom"
   },
   {
+    "id": "review-blue-diamond-2027-02-27-lisa-mann",
+    "title": "Lisa Mann",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-27T20:00:00-08:00",
+    "endsAt": "2027-02-27T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Lisa Mann. Specific genre held pending artist evidence.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/lisa-mann-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/lisa-mann-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Lisa Mann. Specific genre held pending artist evidence.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/lisa-mann-2/",
+    "sourcePerformers": [
+      {
+        "name": "Lisa Mann",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Lisa Mann"
+  },
+  {
     "id": "auto-holocene-2027-02-27-0e4d5f9e0d5f",
     "title": "Azzecca",
     "subtitle": "Source-discovered venue event · details need review",
@@ -120108,6 +122854,61 @@ window.SHOWS_EVENTS = [
       "mode": "trusted-original-addition",
       "sourceId": "jack-london-revue"
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-02-28-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-28T17:00:00-08:00",
+    "endsAt": "2027-02-28T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-28/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Original venue's dated Music Calendar card provides exact date, event title, listed start/end clocks and event-specific link. No recurrence inferred. Individual event detail not independently rechecked; admission, age and exact door/show label held.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · official event",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-28/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated original calendar",
+        "url": "https://bluediamondpdx.net/events/month/2027-02/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-30-qa-reconciliation",
+    "classificationEvidence": "Dated original venue Music Calendar lists Kevin Selfe’s Blues Jam. Venue identifies a blues jam.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-02-28/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
     "id": "auto-aladdin-theater-2027-02-28-8b8fdc69f390",

@@ -10311,24 +10311,24 @@
     "occurrences": [
       {
         "id": "review-blue-diamond-2026-12-30-soul-cookin",
-        "title": "Soul Cookin’",
+        "title": "Vintage Soul",
         "venue": "The Blue Diamond",
-        "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+        "url": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
         "date": "2026-12-30"
       }
     ],
     "scope": "music",
-    "sourceUrl": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
-    "checkedAt": "2026-12-29",
+    "sourceUrl": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+    "checkedAt": "2026-12-30",
     "rosterComplete": true,
-    "notes": "Original venue artist description explicitly identifies R&B and blues. Additional players remain held; not a no-catalog finding.",
+    "notes": "Current original event lists Vintage Soul as performer under Soul Cookin’ series; roster members not named. Exact artist-specific catalog and release ID not verified.",
     "acts": [
       {
-        "name": "Soul Cookin’",
+        "name": "Vintage Soul",
         "status": "identity-hold",
-        "checkedAt": "2026-12-29",
-        "researchUrl": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
-        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+        "checkedAt": "2026-12-30",
+        "researchUrl": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+        "note": "Current original billed name confirmed; verified artist-specific catalog and release ID not established in this review."
       }
     ]
   },
@@ -10361,24 +10361,24 @@
     "occurrences": [
       {
         "id": "review-blue-diamond-2027-01-02-bruce-thomas-smith",
-        "title": "Bruce Thomas Smith",
+        "title": "Bon Ton Rulers",
         "venue": "The Blue Diamond",
-        "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+        "url": "https://bluediamondpdx.net/event/bon-ton-rulers/",
         "date": "2027-01-02"
       }
     ],
     "scope": "music",
-    "sourceUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
-    "checkedAt": "2026-12-29",
+    "sourceUrl": "https://bluediamondpdx.net/event/bon-ton-rulers/",
+    "checkedAt": "2026-12-30",
     "rosterComplete": true,
-    "notes": "Venue explicitly labels music start; artist style not independently established. Additional players remain held; not a no-catalog finding.",
+    "notes": "Current original venue event identifies Bon Ton Rulers; artist style and members not independently established. Exact artist-specific catalog and release ID not verified.",
     "acts": [
       {
-        "name": "Bruce Thomas Smith",
+        "name": "Bon Ton Rulers",
         "status": "identity-hold",
-        "checkedAt": "2026-12-29",
-        "researchUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
-        "note": "Original billed name confirmed; exact artist-specific catalog and release ID not established in this review."
+        "checkedAt": "2026-12-30",
+        "researchUrl": "https://bluediamondpdx.net/event/bon-ton-rulers/",
+        "note": "Current original billed name confirmed; verified artist-specific catalog and release ID not established in this review."
       }
     ]
   },
@@ -20055,20 +20055,19 @@
     ]
   },
   "review-blue-diamond-2026-12-30-soul-cookin": {
-    "title": "Soul Cookin’",
+    "title": "Vintage Soul",
     "venue": "The Blue Diamond",
     "date": "2026-12-30",
-    "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
-    "checkedAt": "2026-12-29",
+    "url": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+    "checkedAt": "2026-12-30",
     "checks": [
       {
-        "subject": "Soul Cookin’",
+        "subject": "Vintage Soul",
         "styles": [
-          "Blues",
           "R&B & soul"
         ],
-        "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
-        "basis": "Exact dated venue listing identifies R&B and blues."
+        "url": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+        "basis": "Exact dated original event identifies Vintage Soul and describes classic soul, Motown and R&B."
       }
     ]
   },
