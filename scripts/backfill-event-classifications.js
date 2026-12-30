@@ -7,6 +7,7 @@
 const fs=require("node:fs"),path=require("node:path");
 const {classifyEvent}=require("./event-classification");
 const reviewed=require("./reviewed-classifications");
+const {genreAccuracyReview}=require("../listing-tags");
 const root=path.resolve(__dirname,".."),file=path.join(root,"events.js");
 function backfill(text){
  const m=text.match(/window\.SHOWS_DATASET\s*=\s*(\{[\s\S]*?\});\s*window\.SHOWS_EVENTS\s*=\s*(\[[\s\S]*?\]);\s*$/);
@@ -21,8 +22,9 @@ function backfill(text){
   const localDate=e.startsAt?.slice(0,10);
   const manual=reviewed.forEvent({url:e.url,title:e.title,venue:e.venue,date:localDate});
   const derived=manual||classifyEvent({title:e.title,categories:e.sourceCategories||[],url:e.url,
-   venue:e.venue,sourceId:e.discovery.sourceId});
+   venue:e.venue,sourceId:e.discovery.sourceId,sourcePerformers:e.sourcePerformers});
   const former=e.category,styles=e.musicStyles||[];
+  const accuracy=genreAccuracyReview(e),removed=new Set(Object.keys(accuracy?.removedStyles||{}));
   if(former==="Unclassified"&&derived.category==="Music"){
    e.category="Music";e.icon="♫";
    e.tags=(e.tags||[]).filter(x=>x!=="Category needs review");
@@ -31,14 +33,26 @@ function backfill(text){
    if(manual)e.classificationSourceUrl=manual.evidenceUrl;
    counts.format++;
   }
-  if(e.category==="Music"&&derived.musicStyles?.length){
-   const newStyles=derived.musicStyles.filter(s=>!styles.includes(s));
+  if(e.category==="Music"){
+   const retained=styles.filter(s=>!removed.has(s));
+   if(retained.length!==styles.length){
+    e.musicStyles=retained;
+    e.tags=(e.tags||[]).filter(t=>![...removed].some(s=>[s,"Source-mentioned "+s,"Editorially verified "+s,"Artist-evidenced "+s].includes(t)));
+   }
+   const checkedStyles=new Set(accuracy?.checks.flatMap(c=>c.styles)||[]);
+   const newStyles=[...new Set([...(derived.musicStyles||[]),...checkedStyles])].filter(s=>!retained.includes(s)&&!removed.has(s));
    if(newStyles.length){
-    e.musicStyles=[...styles,...newStyles];
-    e.tags=[...new Set([...(e.tags||[]),...newStyles.map(style=>(manual?"Editorially verified ":"Source-mentioned ")+style)])];
-    e.classificationEvidence=derived.evidence;
-    if(manual)e.classificationSourceUrl=manual.evidenceUrl;
+    e.musicStyles=[...retained,...newStyles];
+    e.tags=[...new Set([...(e.tags||[]),...newStyles.map(style=>(manual||checkedStyles.has(style)?"Editorially verified ":"Source-mentioned ")+style)])];
+    if(!accuracy){e.classificationEvidence=derived.evidence;
+    if(manual)e.classificationSourceUrl=manual.evidenceUrl;}
     counts.style+=newStyles.length;
+   }
+   if(accuracy?.checks.length&&(newStyles.length||retained.length!==styles.length)){
+    const basis=accuracy.checks.map(c=>c.subject+": "+c.basis).join(" ");
+    e.classificationEvidence=basis;
+    e.classificationSourceUrl=accuracy.checks[0].url;
+    e.musicStyleEvidence={basis,urls:[...new Set(accuracy.checks.map(c=>c.url))]};
    }
   }
   if(manual&&former!=="Music"&&e.category==="Music")counts.reviewed++;

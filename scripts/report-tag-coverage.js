@@ -14,8 +14,18 @@ function coverage(records, from, through) {
   const missing = [], needStyle = [], incompleteBills = [], coreSceneReview = [], musicEvidenceReview = [];
   // Core-scene research is evidence-led; active venues may be music leads, not genre evidence.
   const byVenue = new Map(), byGenre = new Map();
+  const genreAccuracyQueue = [];
+  let genreReviewed=0, genrePartiallyReviewed=0, genreHolds=0;
   let withStyle = 0, musicWithArtistEvidence = 0, structuredMusic = 0;
   for (const e of listings) {
+    const accuracy=e.genreAccuracy;
+    const checked=new Set(accuracy?.checks.flatMap(c=>c.styles)||[]);
+    const unchecked=e.musicStyles.filter(style=>!checked.has(style));
+    const holds=accuracy?.holds||[];
+    if(e.musicStyles.length&&unchecked.length===0)genreReviewed++;
+    else if(e.musicStyles.some(style=>checked.has(style)))genrePartiallyReviewed++;
+    if(holds.length)genreHolds++;
+    if((e.musicStyles.length&&unchecked.length)||holds.length)genreAccuracyQueue.push({id:e.id,date:e.startsAt.slice(0,10),startsAt:e.startsAt,startTimeKind:e.startTimeKind,venue:e.venue,title:e.title,url:e.url,editorialFocus:editorial.focus(e),visibleStyles:e.musicStyles,uncheckedStyles:unchecked,holds});
     const knownMusic = e.musicStyles.length > 0 || e.eventTypes.some(t => ["Music","Live music","DJ sets","Acoustic sets","Singalongs"].includes(t));
     const v = byVenue.get(e.venue) || {venue:e.venue,listings:0,knownMusic:0,withGenre:0,unresolvedType:0,incompleteRoster:0,coreReview:0};
     v.listings++;
@@ -56,7 +66,7 @@ function coverage(records, from, through) {
   for(const e of coreSceneReview)byVenue.get(e.venue).coreReview++;
   const venues=[...byVenue.values()].sort((a,b)=>(b.knownMusic-b.withGenre)-(a.knownMusic-a.withGenre)||a.venue.localeCompare(b.venue));
   const genres=[...byGenre.values()].map(g=>({...g,bills:g.bills.size})).sort((a,b)=>a.genre.localeCompare(b.genre));
-  return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle, incompleteBills, coreSceneReview,musicEvidenceReview,venues,genres,musicWithArtistEvidence,structuredMusic};
+  return {listings: listings.length, withStyle, withInterest:listings.length-missing.length, missing, needStyle, incompleteBills, coreSceneReview,musicEvidenceReview,venues,genres,musicWithArtistEvidence,structuredMusic,genreAccuracyQueue:genreAccuracyQueue.sort(editorial.compare),genreReviewed,genrePartiallyReviewed,genreHolds};
 }
 // One chronological occurrence queue across both overlapping gap types.
 function researchQueue(c) {
@@ -106,13 +116,15 @@ function queueReport(records,from) {
     artistEvidenceReview:artistEvidenceQueue.filter(row=>row.priority===w.priority).length,
     focusCounts:Object.fromEntries(editorial.order.map(lane=>[lane,queue.filter(row=>row.priority===w.priority&&row.editorialFocus===lane).length])),
     sourceCompleteness:null,classificationCorrectness:null}));
+  const genreAccuracyQueue=full.genreAccuracyQueue.map(row=>({...row,priority:priorityFor(row.date,windows)}));
   // Legacy near/full observations retained for comparable historical metrics.
-  return {from,nearThrough:through,near:metrics(near,from),full:metrics(full,from),priorities,queue,artistEvidenceQueue};
+  return {from,nearThrough:through,near:metrics(near,from),full:metrics(full,from),priorities,queue,artistEvidenceQueue,genreAccuracyQueue};
 }
 function metrics(c,from) {
   const confirmedMusic=c.withStyle+c.needStyle.length;
   return {from,listings:c.listings,withInterest:c.withInterest,missingInterest:c.missing.length,withStyle:c.withStyle,confirmedMusic,missingMusicGenre:c.needStyle.length,
     incompleteRosterOccurrences:c.incompleteBills?.length??0,coreReviewOccurrences:c.coreSceneReview?.length??0,
+    genreAccuracy:{allVisibleStylesReviewed:c.genreReviewed??0,someVisibleStylesReviewed:c.genrePartiallyReviewed??0,explicitHolds:c.genreHolds??0,needsReviewOccurrences:c.genreAccuracyQueue?.length??0},
     musicWithArtistEvidence:c.musicWithArtistEvidence??0,structuredMusic:c.structuredMusic??0,venues:c.venues??[],genres:c.genres??[]};
 }
 function report(c, from) {
@@ -121,6 +133,7 @@ function report(c, from) {
     c.withStyle+" listings have a genre. "+c.needStyle.length+" confirmed music listings still need genre evidence.",""];
   const queue=researchQueue(c);
   lines.push("## Music-first review queue","","Within each date, core music, all other music and unresolved music leads precede nonmusic research. Music at every venue enters the same coverage queue; featured preferences never exclude a lead.","", "| Research focus | Occurrences |","| --- | ---: |",...editorial.order.map(lane=>"| "+lane+" | "+queue.filter(r=>r.editorialFocus===lane).length+" |"),"","### Next 20 actionable classification gaps","",...queue.slice(0,20).map(r=>"- "+r.date+" · "+r.editorialFocus+" · "+r.venue+" · "+r.title.replace(/[\r\n]/g," ")+" · "+r.url),"");
+  lines.push("## Existing genre accuracy — original-evidence review","",""+c.genreReviewed+" occurrences have exact review evidence for every displayed genre; "+c.genrePartiallyReviewed+" have partial review; "+c.genreHolds+" have explicit holds. These counts are not an accuracy percentage or a complete roster audit.","","### Next 20 existing-tag review candidates (not confirmed errors)","",...c.genreAccuracyQueue.slice(0,20).map(r=>"- "+r.date+" · "+r.venue+" · "+r.title.replace(/[\r\n]/g," ")+" · "+(r.uncheckedStyles.length?"Review "+r.uncheckedStyles.join(", "):"Remaining evidence hold")+(r.holds.length?" · "+r.holds.join(" / "):"")+" · "+r.url),"");
   for (const [heading,rows] of [["Missing a specific interest tag",c.missing],["Music needing genre research",c.needStyle],["Explicitly incomplete artist rosters (including already tagged bills)",c.incompleteBills],["Music artist-evidence review candidates across genres (not confirmed missing genres)",c.musicEvidenceReview],["Core-scene review candidates (not confirmed missing genres)",c.coreSceneReview]]) {
     const groups = new Map();
     for (const e of [...rows].sort(editorial.compare)) {

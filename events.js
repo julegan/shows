@@ -74306,10 +74306,13 @@ window.SHOWS_EVENTS = [
       "Time needs confirmation"
     ],
     "musicStyles": [
-      "Pop"
+      "Pop",
+      "Electronic & dance",
+      "Rock",
+      "Americana"
     ],
     "eventFormat": "live",
-    "classificationEvidence": "Dated venue listing confirms Glitterfox and synth-pop opening duo Camp Crush.",
+    "classificationEvidence": "Original theater bill identifies Camp Crush as synth-pop; Glitterfox's official bio identifies garage rock, new wave and Americana.",
     "startTimeKind": "listed",
     "startsAt": "2026-12-31T21:00:00-08:00",
     "endsAt": null,
@@ -74347,7 +74350,7 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-rose-theatre",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+    "classificationSourceUrl": "https://glitterfoxband.com/pages/about",
     "sourcePerformers": [
       {
         "name": "Glitterfox",
@@ -74357,7 +74360,14 @@ window.SHOWS_EVENTS = [
         "name": "Camp Crush",
         "urls": []
       }
-    ]
+    ],
+    "musicStyleEvidence": {
+      "basis": "Original theater bill identifies Camp Crush as synth-pop; Glitterfox's official bio identifies garage rock, new wave and Americana.",
+      "urls": [
+        "https://glitterfoxband.com/pages/about",
+        "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/"
+      ]
+    }
   },
   {
     "id": "auto-dantes-2026-12-31-acc28d246b17",
@@ -76226,15 +76236,15 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Source-mentioned Funk & disco",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
     "musicStyles": [
-      "Funk & disco"
+      "Electronic & dance",
+      "Rock"
     ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
+    "classificationEvidence": "Artist's tour identifies this Portland run; original BiscoLand artist bio describes trance-fusion electronic dance and jam rock. Disco in artist name is not genre evidence.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-01T20:00:00-08:00",
     "endsAt": null,
@@ -76271,7 +76281,15 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
-    }
+    },
+    "musicStyleEvidence": {
+      "basis": "Artist's tour identifies this Portland run; original BiscoLand artist bio describes trance-fusion electronic dance and jam rock. Disco in artist name is not genre evidence.",
+      "urls": [
+        "https://www.bisco.land/the-disco-biscuits",
+        "https://www.discobiscuits.com/home-2"
+      ]
+    },
+    "classificationSourceUrl": "https://www.bisco.land/the-disco-biscuits"
   },
   {
     "id": "auto-high-water-2027-01-01-2ef2a0b0de42",
@@ -77360,7 +77378,8 @@ window.SHOWS_EVENTS = [
       "Punk",
       "Hardcore",
       "Noise & experimental",
-      "Indie & alternative"
+      "Indie & alternative",
+      "Emo"
     ],
     "eventFormat": "live",
     "startTimeKind": "show",
@@ -77412,7 +77431,7 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-26-manual-scene-discovery",
     "doorsAt": "2027-01-02T18:30:00-08:00",
     "musicStyleEvidence": {
-      "basis": "Artist event describes screamo, emo, punk, noise and shoegaze.",
+      "basis": "Artist-linked event profile describes screamo, emo, punk, noise and shoegaze. Other roster styles and existing Hardcore tag need independent confirmation.",
       "urls": [
         "https://www.bandsintown.com/e/109240320-lane-amore-at-high-limit-room?came_from=259"
       ]
@@ -77435,10 +77454,11 @@ window.SHOWS_EVENTS = [
       "Metal"
     ],
     "musicStyles": [
-      "Metal"
+      "Metal",
+      "Rock"
     ],
     "eventFormat": "live",
-    "classificationEvidence": "Exact original venue lists four acts and Chronic Illness's metal handle.",
+    "classificationEvidence": "Original Dante's four-act bill; When Empires Fall identifies melodic metalcore; Object Unto Earth identifies progressive rock. Remaining artists not inferred.",
     "startTimeKind": "show",
     "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
@@ -77476,7 +77496,7 @@ window.SHOWS_EVENTS = [
       "sourceId": "dantes",
       "method": "primary-source-collection"
     },
-    "classificationSourceUrl": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+    "classificationSourceUrl": "https://whenempiresfall.bandcamp.com/",
     "sourcePerformers": [
       {
         "name": "Chronic Illness",
@@ -77500,7 +77520,15 @@ window.SHOWS_EVENTS = [
       "support": "with When Empires Fall, Conjuring Up Monsterz, Object Unto Earth"
     },
     "billingCheckedAt": "2026-12-27",
-    "doorsAt": "2027-01-02T19:30:00-08:00"
+    "doorsAt": "2027-01-02T19:30:00-08:00",
+    "musicStyleEvidence": {
+      "basis": "Original Dante's four-act bill; When Empires Fall identifies melodic metalcore; Object Unto Earth identifies progressive rock. Remaining artists not inferred.",
+      "urls": [
+        "https://whenempiresfall.bandcamp.com/",
+        "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+        "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/"
+      ]
+    }
   },
   {
     "id": "pdx-subvert-6b1f75a21a000ff53db909bd",
@@ -77510,12 +77538,15 @@ window.SHOWS_EVENTS = [
       "Live music"
     ],
     "musicStyles": [
-      "Metal"
+      "Hardcore",
+      "Punk"
     ],
     "musicStyleEvidence": {
-      "basis": "Fake Dust tags its recording brutal death metal, deathgrind and grindcore.",
+      "basis": "Owner-reviewed Portland hardcore/punk bill. Iron Lung Records identifies Fake Dust as grindcore and tags punk/grind; Black Water Records describes Verdant Force as hardcore punk, and Zero Sanity self-tags hardcore punk. Earlier Fake Dust releases included metal/deathgrind tags; those alone do not determine this bill's broad scene classification. Level identity remains held.",
       "urls": [
-        "https://fakedust1.bandcamp.com/album/demo-2022"
+        "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
+        "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
+        "https://zerosanitypunk.bandcamp.com/community"
       ]
     },
     "eventFormat": "live",
@@ -77736,15 +77767,15 @@ window.SHOWS_EVENTS = [
     "category": "Music",
     "tags": [
       "Source-listed Music",
-      "Source-mentioned Funk & disco",
       "Time needs confirmation",
       "Format needs confirmation"
     ],
     "musicStyles": [
-      "Funk & disco"
+      "Electronic & dance",
+      "Rock"
     ],
     "eventFormat": "unverified",
-    "classificationEvidence": "Event-specific source genre wording",
+    "classificationEvidence": "Artist's tour identifies this Portland run; original BiscoLand artist bio describes trance-fusion electronic dance and jam rock. Disco in artist name is not genre evidence.",
     "startTimeKind": "listed",
     "startsAt": "2027-01-02T20:00:00-08:00",
     "endsAt": null,
@@ -77781,7 +77812,15 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "revolution-hall",
       "method": "primary-source-collection"
-    }
+    },
+    "musicStyleEvidence": {
+      "basis": "Artist's tour identifies this Portland run; original BiscoLand artist bio describes trance-fusion electronic dance and jam rock. Disco in artist name is not genre evidence.",
+      "urls": [
+        "https://www.bisco.land/the-disco-biscuits",
+        "https://www.discobiscuits.com/home-2"
+      ]
+    },
+    "classificationSourceUrl": "https://www.bisco.land/the-disco-biscuits"
   },
   {
     "id": "auto-no-fun-2027-01-02-a604e3510c8d",

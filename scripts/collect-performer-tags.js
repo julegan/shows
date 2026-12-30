@@ -11,7 +11,7 @@ const {compare}=require("./editorial-research");
 const terms = {
   "Punk":["punk","punk rock","street punk","crust punk","pop punk","oi!"],
   "Post-punk":["post-punk"], "Hardcore":["hardcore","hardcore punk","post-hardcore","powerviolence","power violence"],
-  "Metal":["metal","black metal","death metal","doom metal","heavy metal","thrash metal","grindcore","metalcore","deathcore","sludge metal","stoner metal","technical death metal","progressive metal","djent"],
+  "Metal":["metal","black metal","death metal","doom metal","heavy metal","thrash metal","metalcore","deathcore","sludge metal","stoner metal","technical death metal","progressive metal","djent"],
   "Rock":["rock","hard rock","psychedelic rock","stoner rock","rock n roll","post-rock"],
   "Noise & experimental":["experimental","noise rock","noise"],
   "Goth & darkwave":["goth","gothic rock","dark wave","darkwave"],

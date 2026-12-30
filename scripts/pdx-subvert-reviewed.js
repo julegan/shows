@@ -18,7 +18,7 @@ const reviewed={
  "6b1f75a21a000ff53db909bd":{
   ...blackWater,submitted:["2027-01-02T20:00:00-08:00","Blackwater","Fake Dust / Level / Verdant Force / Zero Sanity","v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg"],
   price:"$12",age:"All ages",description:"The original January 2 flyer lists all four bands, 8 PM, $12 and all-ages admission.",
-  styles:["Metal"],artist:"Fake Dust tags its recording brutal death metal, deathgrind and grindcore.",artistUrl:"https://fakedust1.bandcamp.com/album/demo-2022"
+  styles:["Hardcore","Punk"],artist:"Owner-reviewed Portland hardcore/punk bill. Iron Lung Records identifies Fake Dust as grindcore and tags punk/grind; Black Water Records describes Verdant Force as hardcore punk, and Zero Sanity self-tags hardcore punk. Earlier Fake Dust releases included metal/deathgrind tags; those alone do not determine this bill's broad scene classification. Level identity remains held.",artistUrl:"https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",artistUrls:["https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320", "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites", "https://zerosanitypunk.bandcamp.com/community"],genreCheckedAt:"2026-12-29"
  },
  "6b13468dff81c22f9a654a52":{
   hold:"Submitted Portland date is January 7. The original flyer says January 17, 7 PM doors and 8 PM music. Confirm the date with Black Water before adding."
@@ -67,15 +67,15 @@ function reviewedOccurrence(lead){
   return {hold:"Reviewed submission changed; recheck the original evidence"};
  const offset=submittedAt.slice(-6);
  const clock=time=>lead.date+"T"+time+":00"+offset;
- const evidence=(name,url,kind)=>({name,url,kind,checkedAt,originalCategories:[]});
+ const evidence=(name,url,kind,verifiedAt=checkedAt)=>({name,url,kind,checkedAt:verifiedAt,originalCategories:[]});
  const sources=[evidence("PDX//SUBVERT — dated submission",source,"original-scene-listing"),
-  evidence("Original event flyer",flyer,"organizer"),evidence("Artist or label genre evidence",detail.artistUrl,"artist")];
+  evidence("Original event flyer",flyer,"organizer"),...(detail.artistUrls||[detail.artistUrl]).map(url=>evidence("Artist or label genre evidence",url,"artist",detail.genreCheckedAt||checkedAt))];
  if(detail.official)sources.push(evidence(detail.venue+" — official event",detail.official,"organizer"));
  if(detail.locationUrl)sources.push(evidence(detail.venue+" — venue information",detail.locationUrl,"organizer"));
  if(detail.ticket)sources.push(evidence("Original ticket link — availability unverified",detail.ticket,"official-ticketing"));
  return {event:{
   id:"pdx-subvert-"+lead.id,title:detail.title||bands,category:"Music",tags:["Live music"],
-  musicStyles:detail.styles,musicStyleEvidence:{basis:detail.artist,urls:[detail.artistUrl]},eventFormat:"live",
+  musicStyles:detail.styles,musicStyleEvidence:{basis:detail.artist,urls:detail.artistUrls||[detail.artistUrl]},eventFormat:"live",
   startsAt:detail.show?clock(detail.show):detail.dateOnly?clock("00:00"):submittedAt,
   startTimeKind:detail.show?"show":detail.dateOnly?"date-only":"listed",
   ...(detail.doors?{doorsAt:clock(detail.doors)}:{}),endsAt:null,

@@ -127,7 +127,7 @@ assert.equal(current.meta.musicOccurrences,approvedMusic+newlyRecognized,
  "Dry-run proposed Music count equals approved Music plus only newly source-recognized listings; never silently publish");
 assert.equal(current.meta.totalOccurrences,objects.length,
  "Classification never adds or removes calendar events");
-assert.equal(registry.entries.length,40,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
+assert.equal(registry.entries.length,42,"Reviewed-event registry tracks only individually evidenced bills, without broad artist auto-tagging");
 assert.equal(new Set(registry.entries.map(e=>JSON.stringify([e.url,e.title,e.venue,e.date]))).size,registry.entries.length,"Every reviewed occurrence binding is unique");
 // Keep the unrelated activities in the original High Water Mark calendar out of music.
 for(const title of ["Karaoke Night - Free!","Shady Pines Open Mic!","Kink Nite! Market and party!"]){
@@ -162,7 +162,7 @@ for(const x of ["SOLD OUT: Wednesday Night Special: Kyle Kinane (Early)","SOLD O
 
 console.log("PASS — event-specific format and style evidence with negative comedy, games, brand-name, venue and artist-only cases");
 
-test("Grindcore live show", "Music", ["Metal"]);
+test("Grindcore live show", "Music", []);
 test("Djent concert", "Music", ["Metal"]);
 test("Powerviolence show", "Music", ["Hardcore"]);
 test("D-beat live show", "Music", ["Punk"]);
@@ -366,3 +366,57 @@ console.log("PASS — verified core metal bills and supporting artist coverage")
 assert.equal(classifyEvent({title:"Noah Powell & The Fantastic Happy Hour Band",sourceId:"starday-tavern"}).category,"Music");
 assert.equal(classifyEvent({title:"Happy Hour",sourceId:"starday-tavern"}).category,"Other");
 assert.equal(classifyEvent({title:"Trivia with the Happy Hour Band",sourceId:"starday-tavern"}).category,"Other");
+
+// Genre words in a performer name are not source descriptions, and grindcore
+// alone is not an automatic Metal assignment; explicit metal remains valid.
+for(const name of ["The Disco Biscuits","Disco Biscuits"]){
+ assert.deepEqual(classifyEvent({title:name,sourceEventType:"MusicEvent"}).musicStyles,[]);
+ assert.deepEqual(classifyEvent({title:name,sourceEventType:"MusicEvent",categories:["disco"]}).musicStyles,["Funk & disco"]);
+}
+assert.deepEqual(classifyEvent({title:"The Soul Collective",sourceEventType:"MusicEvent",sourcePerformers:[{name:"The Soul Collective",urls:["https://example.org/artist"]}]}).musicStyles,[]);
+assert.deepEqual(classifyEvent({title:"The Soul Collective",sourceEventType:"MusicEvent",categories:["soul music"],sourcePerformers:[{name:"The Soul Collective",urls:["https://example.org/artist"]}]}).musicStyles,["R&B & soul"]);
+assert.equal(classifyEvent({title:"Grindcore show"}).category,"Music");
+assert.deepEqual(classifyEvent({title:"Grindcore show"}).musicStyles,[]);
+assert.deepEqual(classifyEvent({title:"Metal and grindcore show"}).musicStyles,["Metal"]);
+
+{
+ const fs=require("node:fs"), path=require("node:path");
+ const records=require("../scripts/discover-events").parseFile(fs.readFileSync(path.join(__dirname,"../events.js"),"utf8")).events;
+ const tags=require("../listing-tags"), program=require("../program");
+ const get=id=>records.find(e=>e.id===id);
+ const fake=get("pdx-subvert-6b1f75a21a000ff53db909bd");
+ const stale={...fake,musicStyles:["Metal"],tags:["Metal","Live music","Source-mentioned Metal"]};
+ const fixed=tags.apply(stale);
+ assert.deepEqual(new Set(fixed.musicStyles),new Set(["Hardcore","Punk"]));
+ assert.deepEqual(fixed.tags,["Live music"]);
+ assert.deepEqual(fixed.unreviewedArtists,["Level"]);
+ assert(fixed.genreAccuracy.removedStyles.Metal);
+ for(const change of [{title:"Different bill"},{venue:"Different venue"},{startsAt:"2027-01-03T20:00:00-08:00"},{url:"https://example.org/event"},{sourceCheckedAt:"2026-12-30"},{category:"Other"},{eventStatus:"EventCancelled"}]){
+  assert.equal(tags.genreAccuracyReview({...stale,...change}),null);
+ }
+ const prepared=program.prepare([fake])[0];
+ assert(prepared.musicLineup.some(a=>a.artistId==="fake-dust-pdx"&&program.playerType(a)));
+ assert(prepared.musicLineup.some(a=>a.artistId==="zero-sanity-pdx"&&program.playerType(a)));
+ for(const id of ["auto-revolution-hall-2027-01-01-5ef23f3c02b9","auto-revolution-hall-2027-01-02-9ff60ca0fca0"]){
+  assert.deepEqual(new Set(tags.apply({...get(id),musicStyles:["Funk & disco"]}).musicStyles),new Set(["Electronic & dance","Rock"]));
+ }
+ const high=get("auto-roseland-2026-12-30-e9b883896dc5");
+ assert(tags.apply(high).musicStyles.includes("Metal"));
+ const noah=get("auto-high-water-2027-01-01-2ef2a0b0de42");
+ assert.deepEqual(tags.apply(noah).musicStyles,["Rock","Punk"]);
+ assert(tags.apply(noah).genreAccuracy.holds.length);
+ const dc=get("auto-dantes-2027-01-02-e33bc93ed486");
+ assert.deepEqual(new Set(tags.apply(dc).musicStyles),new Set(["Metal","Rock"]));
+ const result=require("../scripts/report-tag-coverage").coverage([fake,noah,high,dc],"2026-12-29","2027-01-04");
+ assert.equal(result.genreReviewed,3);
+ assert.equal(result.genreHolds,3);
+ assert(result.genreAccuracyQueue.some(r=>r.id===noah.id&&r.uncheckedStyles.includes("Rock")));
+}
+{
+ const e={id:"auto-revolution-hall-2027-01-01-5ef23f3c02b9",title:"The Disco Biscuits",venue:"Revolution Hall",startsAt:"2027-01-01T20:00:00-08:00",url:"https://www.etix.com/ticket/p/55578509/the-disco-biscuits-portland-revolution-hall",category:"Music",tags:["Source-mentioned Funk & disco"],musicStyles:["Funk & disco"],discovery:{sourceId:"revolution-hall"},sourceCheckedAt:"2026-11-20"};
+ const make=record=>"window.SHOWS_DATASET = "+JSON.stringify({totalOccurrences:1})+";\nwindow.SHOWS_EVENTS = "+JSON.stringify([record])+";\n";
+ const result=require("../scripts/backfill-event-classifications").backfill(make(e));
+ assert.deepEqual(result.changed[0].styles,["Electronic & dance","Rock"]);
+ assert(!result.output.includes("Source-mentioned Funk & disco"));
+ assert.equal(require("../scripts/backfill-event-classifications").backfill(result.output).changed.length,0);
+}

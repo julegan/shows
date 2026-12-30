@@ -9,6 +9,13 @@ function render(m){
   for(const w of m.priorities)lines.push('| '+[w.priority,w.from+' to '+(w.through??'end of published horizon'),w.listings,w.withInterest+'/'+w.listings,w.withStyle+'/'+w.confirmedMusic,w.distinctQueued,'Unknown (see discovery reconciliation)'].join(' | ')+' |');
   lines.push('', 'Classification counts describe the inspected snapshot, not calendar completeness or independently verified tag correctness. Zero gaps alone cannot close a priority.');
  }
+ if(m.genreAccuracy){
+  lines.push('', '### Documented genre accuracy review (not an accuracy percentage)','',
+   '| Priority | All displayed genres supported by exact review | Partial | Open review / hold | Explicit holds |',
+   '|---|---:|---:|---:|---:|');
+  for(const w of m.priorities??[m]){const a=w.genreAccuracy||{};lines.push('| '+[w.priority||'Full horizon',a.allVisibleStylesReviewed??0,a.someVisibleStylesReviewed??0,a.needsReviewOccurrences??0,a.explicitHolds??0].join(' | ')+' |');}
+  lines.push('', 'Exact review references named performer/program evidence. A reviewed tag does not establish every artist or missing genre; holds may overlap fully supported visible styles. Unreviewed tags are candidates, not confirmed errors.');
+ }
  lines.push('', '### Artist evidence and research queues','',
   '- Known music occurrences with artist genre evidence: '+(m.musicWithArtistEvidence??0),
   '- Known music occurrences with structured performers: '+(m.structuredMusic??0),
