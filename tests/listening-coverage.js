@@ -1440,7 +1440,17 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(additions.filter(e=>e.venue==="The Blue Diamond").length,10);
  assert.equal(additions.filter(e=>e.venue==="Havalina").length,11);
  assert.equal(additions.filter(e=>e.venue==="Kelly’s Olympian").length,2);
- assert(additions.every(e=>e.category==="Music"&&e.sources.some(s=>s.kind==="organizer"&&s.url===e.url)&&e.sourceCheckedAt==="2026-12-29"));
+ const rechecked = new Map([
+    ["review-blue-diamond-2026-12-30-soul-cookin",{title:"Vintage Soul",url:"https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",startsAt:"2026-12-30T19:00:00-08:00",doorsAt:"2026-12-30T18:00:00-08:00"}],
+    ["review-blue-diamond-2027-01-02-bruce-thomas-smith",{title:"Bon Ton Rulers",url:"https://bluediamondpdx.net/event/bon-ton-rulers/",startsAt:"2027-01-02T20:00:00-08:00",doorsAt:"2027-01-02T18:00:00-08:00"}],
+ ]);
+ assert(additions.every(e=>e.category==="Music"&&e.sources.some(s=>s.kind==="organizer"&&s.url===e.url)&&e.sourceCheckedAt===(rechecked.has(e.id)?"2026-12-30":"2026-12-29")));
+ for(const [id,expected] of rechecked){
+  const e=additions.find(row=>row.id===id);assert(e);
+  for(const [key,value] of Object.entries(expected))assert.equal(e[key],value);
+  assert.equal(e.startTimeKind,"show");assert.equal(e.age,"21+");
+  const review=reviewedListeningBill(e);assert(review);assert.deepEqual(review.acts.map(a=>a.name),[e.title]);
+ }
  const prepared=program.prepare(additions), expected={"renee-muzquiz-pdx":"4228868615","joel-astley-seattle":"1410881805","pete-krebs-pdx":"775260815","jet-black-pearl-pdx":"3653198333"};
  const actual=prepared.flatMap(e=>(e.musicLineup||[]).filter(a=>program.playerType(a)));
  assert.equal(actual.length,5);
@@ -1492,4 +1502,26 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert.equal(a.windows.P0.occurrences,1);assert.equal(a.windows.P1.occurrences,5);assert.equal(a.windows.P2.occurrences,7);
  assert.equal(a.windows.P2.playableArtistOccurrences,7);assert.equal(a.windows.P2.withPlayer,4);
  console.log("PASS — 13 original dated performances, seven credited player IDs, no speculative roster or cancellation");
+}
+
+// Dec 30 QA corrections preserve exact IDs and source/time semantics. All
+// new records are individually dated original-source cards, not inferred repeats.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const rows=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const coffin=rows.find(e=>e.id==="auto-coffin-club-2026-12-30-a3aae1c23784");
+ assert(coffin);assert.equal(coffin.startsAt,"2026-12-30T22:00:00-08:00");
+ assert.equal(coffin.doorsAt,"2026-12-30T20:00:00-08:00");
+ assert.equal(coffin.startTimeKind,"show");assert.equal(coffin.age,"21+");
+ assert(!coffin.tags.includes("Time needs confirmation"));
+ assert.equal(coffin.url,"https://tickets.venuepilot.com/e/return-to-the-coffin-batcave-edition-2026-12-30-the-coffin-portland-06f717");
+ const additions=rows.filter(e=>e.addedIn==="review-2026-12-30-qa-reconciliation");
+ assert.equal(additions.length,50);assert.equal(new Set(additions.map(e=>e.id)).size,50);
+ for(const [venue,count] of [["The Blue Diamond",33],["The Goodfoot",9],["Covert Café",5],["Sonder Listening Bar",3]])assert.equal(additions.filter(e=>e.venue===venue).length,count);
+ assert(additions.every(e=>e.sourceCheckedAt==="2026-12-30"&&e.sources.some(s=>s.url===e.url&&s.kind==="organizer")&&e.startsAt.endsWith("-08:00")&&(!e.endsAt||Date.parse(e.endsAt)>Date.parse(e.startsAt))));
+ const blue=additions.filter(e=>e.venue==="The Blue Diamond");assert.equal(new Set(blue.map(e=>e.url)).size,33);
+ assert(blue.filter(e=>e.title!=="Lisa Mann"||!e.url.endsWith("/lisa-mann/")).every(e=>e.startTimeKind==="listed"&&e.age==="Not published"&&e.free===null));
+ assert(additions.filter(e=>e.venue==="The Goodfoot"&&e.title!=="Patterns Fly with MAE.SUN").every(e=>e.startTimeKind==="doors"));
+ assert.equal(additions.find(e=>e.title==="A Night with Joeski").endsAt,null);
+ console.log("PASS — Dec 30 explicit Coffin timing, original Blue Diamond reconciliation and 50 dated original music records");
 }
