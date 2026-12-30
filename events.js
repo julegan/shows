@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-29",
+  "sourceCheckedAt": "2026-12-30",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2810,
-  "addedOccurrences": 5,
-  "batchId": "auto-discovery-2026-12-29-192",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2811,
+  "addedOccurrences": 1,
+  "batchId": "trusted-original-2026-12-30",
+  "editorialReview": "Only append-only original source additions passed the approved trusted policy; all other changes require review",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -112350,6 +112350,55 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "aladdin-theater",
       "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-jack-london-revue-2027-02-14-6071c4147552",
+    "title": "IF U WERE MINE Valentines Party",
+    "subtitle": "Original venue listing · showtime verified",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "show",
+    "startsAt": "2027-02-14T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Jack London Revue",
+    "address": "529 SW 4th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster. Original venue event: he U-Krew Presents If You Were Mine \"Valentine's Party\" Celebrate Valentine&rsquo;s Day with Portland&rsquo;s own Hip-Hop and R&B pioneers, The U-Krew, as they take over the Jack London Revue on Sunday, February 14, 2027, for the official \"If U Were Mine\" Va",
+    "source": "Jack London Revue",
+    "url": "https://www.jacklondonrevue.com/tm-event/if-u-were-mine-valentines-party/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "SHOWS trusted original calendar plus independent schedule checks",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Jack London Revue",
+        "url": "https://www.jacklondonrevue.com/tm-event/if-u-were-mine-valentines-party/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-30",
+    "discovery": {
+      "sourceId": "jack-london-revue",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    },
+    "trustPublication": {
+      "policyVersion": 1,
+      "mode": "trusted-original-addition",
+      "sourceId": "jack-london-revue"
     }
   },
   {
