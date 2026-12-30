@@ -4,6 +4,23 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
+
+## December 29 — P0/P1 classification accuracy and recurring safeguards (proposed)
+
+Owner QA identified a false Metal classification for the January 2 Black Water Fake Dust / Level / Verdant Force / Zero Sanity bill. Screened all 103 already-tagged upcoming music occurrences in P0 (December 29–30, 24) and P1 (December 31–January 4, 79) in main `35b2913c`; screened provenance, raw/effective genre labels and existing artist bindings. Rechecked original artist, label or organizer evidence for 27 exact occurrences, not a blanket external verification of all 103. The source-backed checks live next to the classification registry; original pages were sometimes indexed or only partly accessible, so no claim of fresh full venue/lineup/ticket verification.
+
+| Documented accuracy review | P0 | P1 |
+| --- | ---: | ---: |
+| Already tagged | 24 | 79 |
+| All displayed genres supported by exact review | 8 | 13 |
+| Some displayed genres supported | 1 | 4 |
+| Explicit holds (overlap with supported genres) | 2 | 7 |
+| Open existing-tag review/hold occurrences | 17 | 68 |
+
+Six occurrence corrections: Black Water Metal → Hardcore/Punk (owner correction, current Iron Lung release and Black Water Records/Zero Sanity artist evidence; Level identity held); January 1 and 2 Disco Biscuits Funk/disco → Electronic/dance and Rock (title false-positive; December 31 already consistent); add Glitterfox's Rock/Americana, Lane Amore's Emo, and Object Unto Earth's Rock on the Dante's bill while retaining When Empires Fall's evidenced Metal. The four confirmed genre-bearing artists formerly held for listening-only identity and Glitterfox retain their stable IDs and existing recording mappings; the Disco Biscuits have a reviewed artist identity, not an invented player. Fake Dust recording genre and original reviewed Subvert stage also corrected. No new player IDs, schedule changes, source freshness renewal, event date/time edits or trust changes.
+
+Explicit holds include prior NOAHTHEGHOST release tags not independently visible on recheck (retain, not proven wrong); Blade Rave goth repertoire, Bridge City Sinners punk repertoire, Lane Amore Hardcore, Conjurer support Hardcore, Jason Tate Americana, and artist-level holds on Black Water, Dante's and Hardy Bourbon supporting bills. These remain open even when another verified artist supports every displayed tag. Correctly classified High on Fire/ZEKE and Church of Hive retained. All review evidence has a named subject, URL and rationale; exact ID/title/room/date/source bounds corrections and newer source captures reopen review. Prevent standalone grindcore/deathgrind from automatically implying Metal, preserve explicit metal/metalcore/deathcore evidence, and suppress pure artist-name genre tokens without suppressing separate source genres. The existing scorecard gains an actionable already-tagged evidence queue separate from coverage/unknown correctness; no new workflow schedule. Local tests include canonical validation, source classification/backfill, performer tags, scorecard, listening, weekly featured, discovery, Subvert and security/preview fixtures; hosted CI and isolated preview still require verification before owner merge.
+
 ## December 29 — additional original-source coverage (same #430 review, proposed)
 
 Add 13 previously absent, explicitly dated music occurrences: [The Spare Room](https://spareroomrestaurantandlounge.com/events.htm) (5), [Artichoke Community Music's organizer concert collection](https://www.eventbrite.com/cc/live-music-artichoke-4657563/) (6), and [Hostel Cafe](https://www.hostelcafepdx.com/event-schedule) (2). One P0, five P1, seven P2. Three NYE additions: DJ Wicked (unknown guests remain held), KC Craine and Tin Compass (sold out according to original organizer; not canceled), and the Old Time Jam (participatory music, no named lineup). The original Deepest Darkest show page independently corroborates the January 15 three-act Spare Room bill. January 30's Lonely God bill already exists, so do not duplicate it. Exclude TBA dates, bingo, ordinary karaoke and generic open mics. Hold Artichoke's January 16 Espacio Flamenco ticket because the structured date and organizer text disagree on the year; hold the secondary conflicting January 8 Spare Room lead rather than displace its original blues bill.

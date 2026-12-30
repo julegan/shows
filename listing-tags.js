@@ -5081,54 +5081,6 @@
     "checkedAt": "2026-12-26",
     "evidenceUrl": "https://jackiegage.bandcamp.com/album/siren-songs"
   },
-  "when-empires-fall-pdx": {
-    "name": "When Empires Fall",
-    "styles": [],
-    "url": "https://whenempiresfall.bandcamp.com/track/purify",
-    "checkedAt": "2026-12-22",
-    "evidenceUrl": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
-    "basis": "Dante’s exact dated original bill names When Empires Fall; artist-owned catalog identifies Portland metalcore band. No independently verified numeric player ID.",
-    "identityUrls": [
-      "https://whenempiresfall.bandcamp.com/track/purify",
-      "https://whenempiresfall.bandcamp.com/"
-    ]
-  },
-  "object-unto-earth-pdx": {
-    "name": "Object Unto Earth",
-    "styles": [],
-    "url": "https://objectuntoearth.bandcamp.com/album/the-grim-village",
-    "checkedAt": "2026-12-22",
-    "evidenceUrl": "https://objectuntoearth.com/",
-    "basis": "Original Dante’s bill names Object Unto Earth; artist website identifies Jonathan Zajdman and his debut album The Grim Village; Bandcamp credits same artist and Portland. No independently verified numeric player ID.",
-    "identityUrls": [
-      "https://objectuntoearth.bandcamp.com/album/the-grim-village",
-      "https://objectuntoearth.bandcamp.com/",
-      "https://objectuntoearth.com/"
-    ]
-  },
-  "verdant-force": {
-    "name": "Verdant Force",
-    "styles": [],
-    "url": "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
-    "checkedAt": "2026-12-22",
-    "evidenceUrl": "https://blackwaterpdx.com/store/product/verdant-force-black-sites/",
-    "basis": "Previously reviewed dated Black Water flyer names Verdant Force; the venue-associated Black Water label independently credits the exact band and album. Only exact label release, not shared label profile. Flyer could not be reopened on this pass. No independently verified numeric player ID.",
-    "identityUrls": [
-      "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites"
-    ]
-  },
-  "zero-sanity-pdx": {
-    "name": "Zero Sanity",
-    "styles": [],
-    "url": "https://zerosanitypunk.bandcamp.com/album/demo-2026",
-    "checkedAt": "2026-12-22",
-    "evidenceUrl": "https://zerosanitypunk.bandcamp.com/",
-    "basis": "Previously reviewed Black Water flyer names Zero Sanity; artist-owned catalog identifies Portland ZERO SANITY and demo. Flyer could not be reopened on this pass. No independently verified numeric player ID.",
-    "identityUrls": [
-      "https://zerosanitypunk.bandcamp.com/album/demo-2026",
-      "https://zerosanitypunk.bandcamp.com/"
-    ]
-  },
   "tito-padrino": {
     "name": "Tito Padrino",
     "styles": [],
@@ -5312,19 +5264,6 @@
     "identityUrls": [
       "https://rllrbll.bandcamp.com/track/lanegan-21",
       "https://rllrbll.bandcamp.com/"
-    ]
-  },
-  "glitterfox-pdx": {
-    "name": "Glitterfox",
-    "styles": [],
-    "url": "https://glitterfoxband.bandcamp.com/album/decoder",
-    "checkedAt": "2026-12-22",
-    "evidenceUrl": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
-    "basis": "Original venue bills Portland indie rock Glitterfox with Camp Crush; artist-owned catalog identifies Portland band and Jealous Butcher release. No independently verified numeric player ID.",
-    "identityUrls": [
-      "https://glitterfoxband.bandcamp.com/album/decoder",
-      "https://glitterfoxband.bandcamp.com/",
-      "https://glitterfoxband.com/"
     ]
   },
   "riley-downing": {
@@ -5944,6 +5883,94 @@
   }
 };
   const artists = {
+  "glitterfox-pdx": {
+    "name": "Glitterfox",
+    "styles": [
+      "Rock",
+      "Americana"
+    ],
+    "url": "https://glitterfoxband.bandcamp.com/album/decoder",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://glitterfoxband.com/pages/about",
+    "basis": "Original venue bills Glitterfox with Camp Crush; artist's official bio describes garage rock, new wave and Americana. Existing credited artist recording retained.",
+    "identityUrls": [
+      "https://glitterfoxband.bandcamp.com/album/decoder",
+      "https://glitterfoxband.bandcamp.com/",
+      "https://glitterfoxband.com/"
+    ]
+  },
+  "verdant-force": {
+    "name": "Verdant Force",
+    "styles": [
+      "Hardcore",
+      "Punk"
+    ],
+    "url": "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
+    "basis": "Original Black Water flyer previously reviewed; Black Water Records describes the exact Black Sites release as fast hardcore punk.",
+    "identityUrls": [
+      "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites"
+    ]
+  },
+  "zero-sanity-pdx": {
+    "name": "Zero Sanity",
+    "styles": [
+      "Hardcore",
+      "Punk"
+    ],
+    "url": "https://zerosanitypunk.bandcamp.com/album/demo-2026",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://zerosanitypunk.bandcamp.com/community",
+    "basis": "Original Black Water flyer previously reviewed; artist-owned Portland ZERO SANITY page self-tags hardcore punk and punk.",
+    "identityUrls": [
+      "https://zerosanitypunk.bandcamp.com/album/demo-2026",
+      "https://zerosanitypunk.bandcamp.com/"
+    ]
+  },
+  "when-empires-fall-pdx": {
+    "name": "When Empires Fall",
+    "styles": [
+      "Metal"
+    ],
+    "url": "https://whenempiresfall.bandcamp.com/track/purify",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://whenempiresfall.bandcamp.com/",
+    "basis": "Original Dante's bill names the act; artist-owned catalog identifies melodic metalcore.",
+    "identityUrls": [
+      "https://whenempiresfall.bandcamp.com/track/purify",
+      "https://whenempiresfall.bandcamp.com/"
+    ]
+  },
+  "object-unto-earth-pdx": {
+    "name": "Object Unto Earth",
+    "styles": [
+      "Rock"
+    ],
+    "url": "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+    "basis": "Dante's exact bill names the act; artist's Portland album page describes progressive rock.",
+    "identityUrls": [
+      "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+      "https://objectuntoearth.bandcamp.com/",
+      "https://objectuntoearth.com/"
+    ]
+  },
+  "disco-biscuits-philadelphia": {
+    "name": "The Disco Biscuits",
+    "styles": [
+      "Electronic & dance",
+      "Rock"
+    ],
+    "url": "https://www.bisco.land/the-disco-biscuits",
+    "checkedAt": "2026-12-29",
+    "basis": "Artist's official festival describes trance-fusion electronic dance and jam rock; artist tour dates confirm the Portland Revolution Hall run, not name-only inference.",
+    "identityUrls": [
+      "https://www.discobiscuits.com/home-2",
+      "https://www.discobiscuits.com/"
+    ]
+  },
   "elvin-bishop": {
     "name": "Elvin Bishop",
     "styles": ["Blues"],
@@ -7758,14 +7785,17 @@
   "fake-dust-pdx": {
     "name": "Fake Dust",
     "styles": [
-      "Metal"
+      "Hardcore",
+      "Punk"
     ],
     "url": "https://ironlungrecords.bigcartel.com/product/fake-dust-decrepitizing-din-of-the-cerebral-psyopticon-lp",
-    "basis": "Original Black Water/Subvert listing names Fake Dust and links its artist release; Iron Lung Records identifies the Portland grindcore band and publishes this release/player.",
+    "basis": "Owner-reviewed Portland hardcore/punk bill. Iron Lung Records identifies Fake Dust as grindcore and tags punk/grind; Black Water Records describes Verdant Force as hardcore punk, and Zero Sanity self-tags hardcore punk. Earlier Fake Dust releases included metal/deathgrind tags; those alone do not determine this bill's broad scene classification. Level identity remains held.",
     "identityUrls": [
       "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
       "https://fakedust1.bandcamp.com/album/demo-2022"
-    ]
+    ],
+    "checkedAt": "2026-12-29",
+    "evidenceUrl": "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320"
   },
   "the-fur-coats-pdx": {
     "name": "The Fur Coats",
@@ -7794,6 +7824,50 @@
   }
 };
   const artistBills = {
+  "auto-revolution-hall-2027-01-02-9ff60ca0fca0": {
+    "title": "The Disco Biscuits",
+    "venue": "Revolution Hall",
+    "date": "2027-01-02",
+    "url": "https://www.etix.com/ticket/p/30191515/the-disco-biscuits-portland-revolution-hall",
+    "artists": [
+      "disco-biscuits-philadelphia"
+    ],
+    "remaining": []
+  },
+  "auto-revolution-hall-2027-01-01-5ef23f3c02b9": {
+    "title": "The Disco Biscuits",
+    "venue": "Revolution Hall",
+    "date": "2027-01-01",
+    "url": "https://www.etix.com/ticket/p/55578509/the-disco-biscuits-portland-revolution-hall",
+    "artists": [
+      "disco-biscuits-philadelphia"
+    ],
+    "remaining": []
+  },
+  "auto-revolution-hall-2026-12-31-6ec0d6aad149": {
+    "title": "SOLD OUT: The Disco Biscuits NYE",
+    "venue": "Revolution Hall",
+    "date": "2026-12-31",
+    "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
+    "artists": [
+      "disco-biscuits-philadelphia"
+    ],
+    "remaining": []
+  },
+  "auto-dantes-2027-01-02-e33bc93ed486": {
+    "title": "CHRONIC ILLNESS with When Empires Fall, Conjuring Up Monsterz, & Object Unto Earth",
+    "venue": "Dante's",
+    "date": "2027-01-02",
+    "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+    "artists": [
+      "when-empires-fall-pdx",
+      "object-unto-earth-pdx"
+    ],
+    "remaining": [
+      "Chronic Illness",
+      "Conjuring Up Monsterz"
+    ]
+  },
   "auto-roseland-2027-01-16-cc924c660bea": {
     "title": "Elvin Bishop & The Hell Raisin’ Revue",
     "venue": "Roseland Theater",
@@ -8399,11 +8473,10 @@
     "date": "2026-12-31",
     "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
     "artists": [
+      "glitterfox-pdx",
       "camp-crush-pdx"
     ],
-    "remaining": [
-      "Glitterfox"
-    ]
+    "remaining": []
   },
   "auto-mississippi-polaris-2026-12-31-6c59fc829cb6": {
     "title": "The Macks",
@@ -9717,12 +9790,12 @@
     "date": "2027-01-02",
     "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
     "artists": [
-      "fake-dust-pdx"
+      "fake-dust-pdx",
+      "verdant-force",
+      "zero-sanity-pdx"
     ],
     "remaining": [
-      "Level",
-      "Verdant Force",
-      "Zero Sanity"
+      "Level"
     ]
   },
   "auto-turn-turn-turn-2026-12-31-bd7f5be03643": {
@@ -19679,6 +19752,598 @@
         (e.venue === "Kenton Club" && /^no show$/i.test(e.title.trim()))) return false;
     return e.category !== "Markets" || !/farmers? markets?|produce market|farm stand/i.test([e.title,e.subtitle,...(e.tags || [])].join(" "));
   }
+  // Exact, dated original-evidence reviews are independent of additive tag coverage.
+  const genreAccuracyReviews = {
+  "pdx-subvert-6b1f75a21a000ff53db909bd": {
+    "title": "Fake Dust / Level / Verdant Force / Zero Sanity",
+    "venue": "Black Water",
+    "date": "2027-01-02",
+    "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Fake Dust",
+        "styles": [
+          "Punk"
+        ],
+        "url": "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
+        "basis": "Current Portland release on Iron Lung is tagged punk/grind/grindcore; owner confirms this bill is not metal."
+      },
+      {
+        "subject": "Verdant Force",
+        "styles": [
+          "Hardcore",
+          "Punk"
+        ],
+        "url": "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites",
+        "basis": "Black Water label describes fast hardcore punk."
+      },
+      {
+        "subject": "Zero Sanity",
+        "styles": [
+          "Hardcore",
+          "Punk"
+        ],
+        "url": "https://zerosanitypunk.bandcamp.com/community",
+        "basis": "Artist's own Portland page tags punk and hardcore punk."
+      }
+    ],
+    "removedStyles": {
+      "Metal": "Owner-confirmed correction; historical release tags are insufficient to override the current scene/lineup evidence."
+    },
+    "holds": [
+      "Level: exact artist identity and genre not independently established."
+    ],
+    "contextUrls": [
+      "https://fakedust1.bandcamp.com/album/demo-2022"
+    ]
+  },
+  "auto-revolution-hall-2026-12-31-6ec0d6aad149": {
+    "title": "SOLD OUT: The Disco Biscuits NYE",
+    "venue": "Revolution Hall",
+    "date": "2026-12-31",
+    "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "The Disco Biscuits",
+        "styles": [
+          "Electronic & dance",
+          "Rock"
+        ],
+        "url": "https://www.bisco.land/the-disco-biscuits",
+        "basis": "Artist's festival bio identifies trance-fusion electronic dance and jam rock; artist tour lists the three Portland Revolution Hall dates."
+      }
+    ],
+    "contextUrls": [
+      "https://www.discobiscuits.com/home-2",
+      "https://www.revolutionhall.com/"
+    ]
+  },
+  "auto-revolution-hall-2027-01-01-5ef23f3c02b9": {
+    "title": "The Disco Biscuits",
+    "venue": "Revolution Hall",
+    "date": "2027-01-01",
+    "url": "https://www.etix.com/ticket/p/55578509/the-disco-biscuits-portland-revolution-hall",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "The Disco Biscuits",
+        "styles": [
+          "Electronic & dance",
+          "Rock"
+        ],
+        "url": "https://www.bisco.land/the-disco-biscuits",
+        "basis": "Artist's festival bio identifies trance-fusion electronic dance and jam rock; artist tour lists the three Portland Revolution Hall dates."
+      }
+    ],
+    "removedStyles": {
+      "Funk & disco": "Band name alone is not repertoire evidence; prior importer label came from the title."
+    },
+    "contextUrls": [
+      "https://www.discobiscuits.com/home-2",
+      "https://www.revolutionhall.com/"
+    ]
+  },
+  "auto-revolution-hall-2027-01-02-9ff60ca0fca0": {
+    "title": "The Disco Biscuits",
+    "venue": "Revolution Hall",
+    "date": "2027-01-02",
+    "url": "https://www.etix.com/ticket/p/30191515/the-disco-biscuits-portland-revolution-hall",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "The Disco Biscuits",
+        "styles": [
+          "Electronic & dance",
+          "Rock"
+        ],
+        "url": "https://www.bisco.land/the-disco-biscuits",
+        "basis": "Artist's festival bio identifies trance-fusion electronic dance and jam rock; artist tour lists the three Portland Revolution Hall dates."
+      }
+    ],
+    "removedStyles": {
+      "Funk & disco": "Band name alone is not repertoire evidence; prior importer label came from the title."
+    },
+    "contextUrls": [
+      "https://www.discobiscuits.com/home-2",
+      "https://www.revolutionhall.com/"
+    ]
+  },
+  "auto-dantes-2027-01-02-e33bc93ed486": {
+    "title": "CHRONIC ILLNESS with When Empires Fall, Conjuring Up Monsterz, & Object Unto Earth",
+    "venue": "Dante's",
+    "date": "2027-01-02",
+    "url": "https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "When Empires Fall",
+        "styles": [
+          "Metal"
+        ],
+        "url": "https://whenempiresfall.bandcamp.com/",
+        "basis": "Artist identifies American melodic metalcore."
+      },
+      {
+        "subject": "Object Unto Earth",
+        "styles": [
+          "Rock"
+        ],
+        "url": "https://objectuntoearth.bandcamp.com/album/the-grim-village",
+        "basis": "Portland artist describes progressive rock on credited album."
+      }
+    ],
+    "holds": [
+      "Chronic Illness and Conjuring Up Monsterz: other styles not independently established."
+    ]
+  },
+  "auto-alberta-rose-theatre-2026-12-31-30b300d0acc3": {
+    "title": "Glitterfox with special guests Camp Crush – New Year’s Eve",
+    "venue": "Alberta Rose Theatre",
+    "date": "2026-12-31",
+    "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Glitterfox",
+        "styles": [
+          "Rock",
+          "Americana"
+        ],
+        "url": "https://glitterfoxband.com/pages/about",
+        "basis": "Official artist bio identifies garage rock, new wave and Americana."
+      },
+      {
+        "subject": "Camp Crush",
+        "styles": [
+          "Pop",
+          "Electronic & dance"
+        ],
+        "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+        "basis": "Original theater listing describes synth-pop duo."
+      }
+    ]
+  },
+  "high-limit-lane-amore-2027-01-02": {
+    "title": "Lane Amore — Sketch Death release / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari",
+    "venue": "High Limit Room",
+    "date": "2027-01-02",
+    "url": "https://aftontickets.com/event/buyticket/om9o17m8jg",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Lane Amore",
+        "styles": [
+          "Emo",
+          "Punk",
+          "Noise & experimental",
+          "Indie & alternative"
+        ],
+        "url": "https://www.bandsintown.com/e/109240320-lane-amore-at-high-limit-room?came_from=259",
+        "basis": "Artist-linked event profile describes emo, screamo, punk, noise and shoegaze."
+      }
+    ],
+    "holds": [
+      "Afton original ticket not reopened; existing Hardcore tag and other four artists remain unverified on this pass."
+    ]
+  },
+  "auto-high-water-2027-01-01-2ef2a0b0de42": {
+    "title": "Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms",
+    "venue": "High Water Mark Lounge",
+    "date": "2027-01-01",
+    "url": "https://www.treetix.com/event/204981/highwatermark",
+    "checkedAt": "2026-12-29",
+    "checks": [],
+    "holds": [
+      "Previously recorded artist release tags rock/grunge/punk were not visible in the currently accessible label page; exact original TreeTix page unavailable. Retain existing Rock/Punk pending source recheck; not a confirmed false classification.",
+      "Jory Hill, Rat Caviar, Snails on Shrooms: artist-specific genres not independently established."
+    ],
+    "contextUrls": [
+      "https://vagueplacerecords.bandcamp.com/album/stay-alive",
+      "https://www.highwatermarklounge.com/"
+    ]
+  },
+  "laurelthirst-public-house-the-walkaways-2026-12-29": {
+    "title": "The Walkaways",
+    "venue": "Laurelthirst Public House",
+    "date": "2026-12-29",
+    "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "The Walkaways",
+        "styles": [
+          "Rock"
+        ],
+        "url": "https://www.andylohrmusic.com/thewalkawayspdx",
+        "basis": "Artist identifies Portland Phish covers repertoire and progressive rock originals."
+      }
+    ]
+  },
+  "review-havalina-2026-12-29-free-range": {
+    "title": "Free Range",
+    "venue": "Havalina",
+    "date": "2026-12-29",
+    "url": "https://havalinapdx.com/events/mc9owlgzkpjqnprd41r8y6zxhyaque",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Free Range",
+        "styles": [
+          "Folk & bluegrass"
+        ],
+        "url": "https://freerangepickin.net/",
+        "basis": "Artist bio identifies folk and bluegrass acoustic repertoire."
+      }
+    ]
+  },
+  "auto-jack-london-revue-2026-12-29-d3a54ad007e5": {
+    "title": "The Sean Holmes Band",
+    "venue": "Jack London Revue",
+    "date": "2026-12-29",
+    "url": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Sean Holmes Band",
+        "styles": [
+          "Jazz",
+          "R&B & soul"
+        ],
+        "url": "https://www.jacklondonrevue.com/tm-event/the-sean-holmes-band/",
+        "basis": "Official venue describes first set as jazz and R&B."
+      }
+    ]
+  },
+  "laurelthirst-public-house-rhapsody-in-red-2026-12-30": {
+    "title": "Rhapsody in Red",
+    "venue": "Laurelthirst Public House",
+    "date": "2026-12-30",
+    "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Rhapsody in Red",
+        "styles": [
+          "Rock"
+        ],
+        "url": "https://laurelthirst.com/",
+        "basis": "Original venue homepage lists December 30 Jerry Garcia tribute; broad rock repertoire."
+      }
+    ]
+  },
+  "auto-the-off-beat-2026-12-30-bb340d9c96da": {
+    "title": "12/30 NEW YEARS SHOW / HARDY’S ALBUM PRE-RELEASE",
+    "venue": "The Off Beat",
+    "date": "2026-12-30",
+    "url": "https://calendar.friendsofnoise.org/shows/12-30-new-years-show-hardy-s-album-pre-release-december-30-2026-804424",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Hardy Bourbon and Burbya",
+        "styles": [
+          "Hip-hop & rap",
+          "R&B & soul"
+        ],
+        "url": "https://jankywheelhouse.com/artist-hub",
+        "basis": "Artist collective explicitly describes hip-hop and R&B sound."
+      }
+    ],
+    "holds": [
+      "Other supporting artists' genres not independently established."
+    ]
+  },
+  "review-blue-diamond-2026-12-30-soul-cookin": {
+    "title": "Soul Cookin’",
+    "venue": "The Blue Diamond",
+    "date": "2026-12-30",
+    "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Soul Cookin’",
+        "styles": [
+          "Blues",
+          "R&B & soul"
+        ],
+        "url": "https://bluediamondpdx.net/event/soul-cookin/2026-12-30/",
+        "basis": "Exact dated venue listing identifies R&B and blues."
+      }
+    ]
+  },
+  "arlene-schnitzer-concert-hall-oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-2026-12-30": {
+    "title": "Oregon Symphony: New Year’s Eve with Beethoven’s Ninth",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "date": "2026-12-30",
+    "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Oregon Symphony",
+        "styles": [
+          "Classical & chamber"
+        ],
+        "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+        "basis": "Official orchestra page confirms both performances of Beethoven's Ninth."
+      }
+    ]
+  },
+  "arlene-schnitzer-concert-hall-oregon-symphony-new-year-s-eve-with-beethoven-s-ninth-2026-12-31": {
+    "title": "Oregon Symphony: New Year’s Eve with Beethoven’s Ninth",
+    "venue": "Arlene Schnitzer Concert Hall",
+    "date": "2026-12-31",
+    "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Oregon Symphony",
+        "styles": [
+          "Classical & chamber"
+        ],
+        "url": "https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth",
+        "basis": "Official orchestra page confirms both performances of Beethoven's Ninth."
+      }
+    ]
+  },
+  "auto-alberta-street-pub-2026-12-31-0a89152e8ada": {
+    "title": "SUITS, SIPS & SLOW JAMS",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-31",
+    "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "DJ O.G.ONE",
+        "styles": [
+          "R&B & soul"
+        ],
+        "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
+        "basis": "Organizer describes soundtrack of R&B for this event."
+      }
+    ]
+  },
+  "auto-alberta-street-pub-2026-12-29-8204974bf20a": {
+    "title": "JASON TATE & THE SURLY UNCLES",
+    "venue": "Alberta Street Pub",
+    "date": "2026-12-29",
+    "url": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Jason Tate & the Surly Uncles",
+        "styles": [
+          "Country"
+        ],
+        "url": "https://songsbyjason.com/bio",
+        "basis": "Artist's official bio identifies country performance."
+      }
+    ],
+    "holds": [
+      "Earlier Americana evidence not independently reverified; retained. Other projects named in the bio do not establish this band's genre."
+    ]
+  },
+  "auto-roseland-2026-12-30-e9b883896dc5": {
+    "title": "High On Fire",
+    "venue": "Roseland Theater",
+    "date": "2026-12-30",
+    "url": "https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "High on Fire",
+        "styles": [
+          "Metal"
+        ],
+        "url": "https://highonfireofficial.com/",
+        "basis": "Artist's own bio describes metal career and Best Metal Performance Grammy."
+      },
+      {
+        "subject": "ZEKE",
+        "styles": [
+          "Punk",
+          "Hardcore"
+        ],
+        "url": "https://houndgawd.com/pages/zeke",
+        "basis": "Artist label identifies Seattle hardcore punk; venue confirms both acts."
+      }
+    ],
+    "contextUrls": [
+      "https://roselandpdx.com/events/"
+    ]
+  },
+  "auto-star-theater-2027-01-03-bf02f63cae43": {
+    "title": "CHURCH OF HIVE",
+    "venue": "Star Theater",
+    "date": "2027-01-03",
+    "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Church of Hive",
+        "styles": [
+          "Goth & darkwave",
+          "Industrial & EBM"
+        ],
+        "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
+        "basis": "Exact date and official venue program identify gothic, industrial and darkwave dance party."
+      }
+    ]
+  },
+  "auto-holocene-2027-01-01-b9d458d054ee": {
+    "title": "Emo Nite at Holocene presented by Emo Nite LA",
+    "venue": "Holocene",
+    "date": "2027-01-01",
+    "url": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Emo Nite",
+        "styles": [
+          "Emo",
+          "Punk"
+        ],
+        "url": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event",
+        "basis": "Original venue describes emo and pop-punk repertoire."
+      }
+    ]
+  },
+  "auto-atlantis-lounge-2027-01-02-58997c2b61bd": {
+    "title": "Uncanny Valley Girls",
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "date": "2027-01-02",
+    "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Uncanny Valley Girls / The Eye See Yous / Trans Panic",
+        "styles": [
+          "Rock",
+          "Punk"
+        ],
+        "url": "https://mississippipizza.com/event/uncanny-valley-girls/",
+        "basis": "Dated original venue identifies first two acts as rock and Trans Panic as punk."
+      }
+    ]
+  },
+  "white-eagle-saloon-talks-to-plants-werewolf-diet-scratching-tongues-2027-01-02": {
+    "title": "Talks to Plants / Werewolf Diet / Scratching Tongues",
+    "venue": "White Eagle Saloon",
+    "date": "2027-01-02",
+    "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Werewolf Diet",
+        "styles": [
+          "Punk",
+          "Post-punk",
+          "Goth & darkwave",
+          "Indie & alternative"
+        ],
+        "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
+        "basis": "Original venue bio identifies punk, post-punk, goth and 90s alternative."
+      },
+      {
+        "subject": "Scratching Tongues",
+        "styles": [
+          "Rock",
+          "Indie & alternative",
+          "Pop"
+        ],
+        "url": "https://www.mcmenamins.com/events/279799-talks-to-plants",
+        "basis": "Original venue bio identifies synth-pop, garage rock and indie rock."
+      }
+    ]
+  },
+  "auto-showdown-2026-12-31-bc329fec9475": {
+    "title": "Tropical Latin Goth Club NYE Pari",
+    "venue": "The Showdown",
+    "date": "2026-12-31",
+    "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Tropical Latin Goth Club / Dreckig",
+        "styles": [
+          "Goth & darkwave",
+          "Electronic & dance",
+          "Global & traditional"
+        ],
+        "url": "https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/",
+        "basis": "Organizer explicitly names a Latin goth club program and describes Dreckig's electronic club sound with Latin dance rhythms."
+      }
+    ]
+  },
+  "auto-roseland-2026-12-31-935c7a7a8b0f": {
+    "title": "The Bridge City Sinners",
+    "venue": "Roseland Theater",
+    "date": "2026-12-31",
+    "url": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Bridge City Sinners",
+        "styles": [
+          "Jazz",
+          "Folk & bluegrass"
+        ],
+        "url": "https://www.bridgecitysinners.com/press",
+        "basis": "Official bio identifies early jazz and Appalachian folk."
+      }
+    ],
+    "holds": [
+      "Punk affiliation is documented by festival appearances, but exact repertoire not independently reverified; prior genre retained."
+    ]
+  },
+  "auto-hawthorne-theatre-2026-12-31-18ac2809ab91": {
+    "title": "Blade Rave",
+    "venue": "Hawthorne Theatre",
+    "date": "2026-12-31",
+    "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Blade Rave",
+        "styles": [
+          "Electronic & dance"
+        ],
+        "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+        "basis": "Original venue identifies a rave/dance program."
+      }
+    ],
+    "holds": [
+      "Vampire theme alone does not establish goth/darkwave repertoire; retain previous tag pending original organizer genre evidence."
+    ]
+  },
+  "auto-twilight-2027-01-03-fb229dc23d12": {
+    "title": "Conjurer w/ Armed for Apocalypse & Guest",
+    "venue": "Twilight Cafe and Bar",
+    "date": "2027-01-03",
+    "url": "https://www.twilightcafeandbar.com/event/468546/conjurer-w-armed-for-apocalypse-guest",
+    "checkedAt": "2026-12-29",
+    "checks": [
+      {
+        "subject": "Conjurer",
+        "styles": [
+          "Metal"
+        ],
+        "url": "https://www.nuclearblast.com/pages/conjurer",
+        "basis": "Artist's label identifies British metal band."
+      }
+    ],
+    "holds": [
+      "Armed for Apocalypse / guest and existing Hardcore tag need fresh artist-level verification."
+    ]
+  }
+};
+  function genreAccuracyReview(e) {
+    const r = genreAccuracyReviews[e.id];
+    if (!r || e.title !== r.title || e.venue !== r.venue || String(e.startsAt || '').slice(0,10) !== r.date || e.url !== r.url || e.category !== 'Music' || isCanceled(e)) return null;
+    // A newer source snapshot may have changed the lineup; require re-review.
+    if (e.sourceCheckedAt && e.sourceCheckedAt > r.checkedAt) return null;
+    return r;
+  }
   function apply(e) {
     const baseTitle = e.title.replace(/ — \d{1,2}:\d{2} [AP]M show$/i,"");
     const bill = bills[e.id];
@@ -19691,18 +20356,22 @@
     for (const [style, pattern] of titleStyles) {
       if (pattern.test(e.title) && !musicStyles.includes(style)) musicStyles.push(style);
     }
+    const accuracy = genreAccuracyReview(e);
+    const removed = new Set(Object.keys(accuracy?.removedStyles || {}));
+    const effectiveStyles = [...new Set([...musicStyles, ...(accuracy?.checks.flatMap(c => c.styles) || [])])].filter(s => !removed.has(s));
+    const effectiveTags = (e.tags || []).filter(t => ![...removed].some(s => [s,'Source-mentioned '+s,'Artist-evidenced '+s,'Editorially verified '+s].includes(t)));
     const types = new Set(review?.types || []);
     for (const [type, pattern] of titleTypes) if (pattern.test(e.title)) types.add(type);
     if (e.eventFormat === "live") types.add("Live music");
     if (e.eventFormat === "dj") types.add("DJ sets");
     if (categoryTypes[e.category]) types.add(categoryTypes[e.category]);
-    if (musicStyles.length || types.has("Live music") || types.has("DJ sets") || types.has("Acoustic sets")) types.add("Music");
+    if (effectiveStyles.length || types.has("Live music") || types.has("DJ sets") || types.has("Acoustic sets")) types.add("Music");
     const artistTagReview = artist?.evidence.length ? {styles: artist.evidence.flatMap(a => a.styles),
       url: artist.evidence[0].url, basis: artist.evidence.map(a => a.name + ": " + a.basis).join(" ")} : undefined;
-    return {...e, musicStyles, eventTypes:[...types], tagReview:review || artistTagReview || undefined,
+    return {...e, musicStyles:effectiveStyles, ...(removed.size ? {tags:effectiveTags} : {}), ...(accuracy ? {genreAccuracy:accuracy} : {}), eventTypes:[...types], tagReview:review || artistTagReview || undefined,
       ...(artist ? {artistGenreEvidence:artist.evidence, unreviewedArtists:artist.remaining} : {})};
   }
-  const api = {apply, eligible, isCanceled, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, diagnoseListeningArtist, listeningIdentityLeads, priorityArtistMatches, priorityArtistLeads};
+  const api = {apply, genreAccuracyReview, eligible, isCanceled, sourceArtistReview, diagnoseSourceArtist, reviewedArtistBill, reviewedArtistIdentities, reviewedListeningBill, diagnoseListeningArtist, listeningIdentityLeads, priorityArtistMatches, priorityArtistLeads};
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else window.SHOWS_TAGS = api;
 })();

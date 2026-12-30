@@ -490,6 +490,32 @@
       ],
       "evidenceUrl": "https://theslightestbits.bandcamp.com/",
       "note": "The organizer lists four billed acts; The Slightest Bits' own Portland artist page identifies its alternative rock."
+    },
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Revolution Hall",
+      "url": "https://www.etix.com/ticket/p/55578509/the-disco-biscuits-portland-revolution-hall",
+      "category": "Music",
+      "musicStyles": [
+        "Electronic & dance",
+        "Rock"
+      ],
+      "date": "2027-01-01",
+      "evidenceUrl": "https://www.bisco.land/the-disco-biscuits",
+      "note": "Artist's tour identifies this Portland run; original BiscoLand artist bio describes trance-fusion electronic dance and jam rock. Disco in artist name is not genre evidence."
+    },
+    {
+      "title": "The Disco Biscuits",
+      "venue": "Revolution Hall",
+      "url": "https://www.etix.com/ticket/p/30191515/the-disco-biscuits-portland-revolution-hall",
+      "category": "Music",
+      "musicStyles": [
+        "Electronic & dance",
+        "Rock"
+      ],
+      "date": "2027-01-02",
+      "evidenceUrl": "https://www.bisco.land/the-disco-biscuits",
+      "note": "Artist's tour identifies this Portland run; original BiscoLand artist bio describes trance-fusion electronic dance and jam rock. Disco in artist name is not genre evidence."
     }
   ]
 }

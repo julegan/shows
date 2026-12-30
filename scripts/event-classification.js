@@ -11,7 +11,7 @@ const STYLES=[
  {label:"Hardcore", rx:/\b(?:hardcore(?:\s+punk)?|powerviolence|power[ -]violence)\b/i},
  {label:"Goth & darkwave", rx:/\b(?:goth(?:ic)?|dark[ -]?wave|cold[ -]?wave|death[ -]?rock)\b/i},
  {label:"Industrial & EBM",rx:/\b(?:industrial\s+(?:music|DJ|night|dance|techno)|EBM|electronic body music)\b/i},
- {label:"Metal",rx:/\b(?:metal|metalcore|deathcore|grindcore|djent|doom metal|black metal|thrash metal|death metal|sludge metal)\b/i},
+ {label:"Metal",rx:/\b(?:metal|metalcore|deathcore|djent|doom metal|black metal|thrash metal|death metal|sludge metal)\b/i},
  {label:"Punk",rx:/\b(?:punk|crust[ -]punk|d[ -]beat)\b/i},
  {label:"Noise & experimental",rx:/\b(?:noise\s+(?:rock|music|show)|experimental\s+(?:music|sound|rock))\b/i},
  {label:"Rock",rx:/\b(?:rock\s+(?:music|show|concert|band|night)|rock[ -]?(?:n[ -]?)?roll)\b/i},
@@ -39,15 +39,29 @@ const EVENT_TYPES={
  Performance:/\b(?:comedy|burlesque|drag show|film screening|movie night|theater performance|improv night|stand[\s-]?up)\b/i,
  Other:/\b(?:trivia|bingo|quiz|happy hour|tournament|game night|board game)\b/i
 };
-const MUSIC_CLAIM=/\b(?:live music|live bands?|music show|concert|live bands?|bands?\s+performing|rock show|gig|record release|album release|DJ(?:\s+set)?|rave)\b/i;
+const MUSIC_CLAIM=/\b(?:live music|live bands?|music show|concert|live bands?|bands?\s+performing|rock show|gig|record release|album release|DJ(?:\s+set)?|rave|grindcore|deathgrind)\b/i;
 function clean(v){return String(v??"").replace(/<[^>]*>/g," ").replace(/&amp;/g,"&").replace(/\s+/g," ").trim();}
 function eventWords(item){
  // Title and source-specific tags/categories ONLY. Do not mine general venue descriptions.
  return [item.title,...(Array.isArray(item.categories)?item.categories:[]),...(Array.isArray(item.tags)?item.tags:[])]
  .filter(x=>typeof x==="string").map(clean).join(" ").slice(0,1250);
 }
+// Artist names may contain genre words. Mask the name span, not actual
+// source categories/tags or separate descriptive wording. The lexical
+// Disco Biscuits guard prevents the known false positive even on old feeds
+// without structured performers; it does not positively identify the artist.
+function genreWords(item){
+ let title=clean(item.title).slice(0,1250).replace(/\b(?:the\s+)?disco biscuits\b/gi," ");
+ for(const performer of Array.isArray(item.sourcePerformers)?item.sourcePerformers.slice(0,30):[]){
+  const name=clean(performer?.name);
+  if(!name || name.length>200 || !Array.isArray(performer.urls) || !performer.urls.some(url=>/^https:\/\//i.test(url)))continue;
+  const literal=name.replace(/[.*+?^$(){}|[\]\\]/g,"\\$&");
+  title=title.replace(new RegExp("(^|[^\\p{L}\\p{N}])"+literal+"(?=$|[^\\p{L}\\p{N}])","giu"),"$1 ");
+ }
+ return eventWords({...item,title});
+}
 function musicStylesFromSource(item){
- const words=eventWords(item);
+ const words=genreWords(item);
  // A documented rap/hip-hop/R&B/soul performance open mic is music, but a
  // generic, poetry or comedy open mic must not acquire a guessed genre.
  const musicOpenMic=/\bopen[\s-]?mic\b/i.test(words)&&

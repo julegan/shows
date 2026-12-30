@@ -1453,7 +1453,7 @@
       evidenceUrl: "https://tobirarecords.com/products/her-new-knife-chrome-is-lullaby-deluxe-lp-color"
     },
     "fake-dust-pdx": {
-      name: "Fake Dust", genre: "Metal", release: "Decrepitizing Din Of The Cerebral Psyopticon (LUNGS-320)", albumId: "3501101779", checkedAt: "2026-12-20",
+      name: "Fake Dust", genre: "Hardcore", release: "Decrepitizing Din Of The Cerebral Psyopticon (LUNGS-320)", albumId: "3501101779", checkedAt: "2026-12-20",
       url: "https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",
       evidenceUrl: "https://ironlungrecords.bigcartel.com/product/fake-dust-decrepitizing-din-of-the-cerebral-psyopticon-lp"
     },
