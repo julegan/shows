@@ -18,36 +18,36 @@ This audit covers observed first-party dated events at selected independent musi
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 10 | 10 | 0 | 0 | 7 |
+| The Off Beat / Friends of Noise | 9 | 9 | 0 | 0 | 3 |
 | Jack London Revue | 20 | 17 | 0 | 3 | 16 |
-| Alberta Street Pub | 45 | 45 | 0 | 0 | 38 |
+| Alberta Street Pub | 45 | 45 | 0 | 0 | 37 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 24 | 22 | 0 | 2 | 12 |
-| Lonely God | 13 | 11 | 1 | 1 | 12 |
+| Lonely God | 13 | 12 | 0 | 1 | 12 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## 60-day window through 2027-02-27
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 11 | 11 | 0 | 0 | 8 |
+| The Off Beat / Friends of Noise | 10 | 10 | 0 | 0 | 4 |
 | Jack London Revue | 44 | 38 | 0 | 6 | 37 |
-| Alberta Street Pub | 50 | 50 | 0 | 0 | 42 |
+| Alberta Street Pub | 50 | 50 | 0 | 0 | 41 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 25 | 23 | 0 | 2 | 12 |
-| Lonely God | 19 | 17 | 1 | 1 | 18 |
+| Lonely God | 19 | 18 | 0 | 1 | 18 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## 90-day window through 2027-03-29
 
 | Source | Observed | Published by original identity | Proposed | Exceptions | Unknown music style / category |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| The Off Beat / Friends of Noise | 13 | 13 | 0 | 0 | 10 |
-| Jack London Revue | 50 | 43 | 1 | 6 | 42 |
-| Alberta Street Pub | 51 | 51 | 0 | 0 | 43 |
+| The Off Beat / Friends of Noise | 12 | 12 | 0 | 0 | 6 |
+| Jack London Revue | 50 | 44 | 0 | 6 | 42 |
+| Alberta Street Pub | 51 | 51 | 0 | 0 | 42 |
 | A Beat Happening | 0 | 0 | 0 | 0 | 0 |
 | Mississippi Pizza / Atlantis Lounge | 28 | 26 | 0 | 2 | 14 |
-| Lonely God | 23 | 21 | 1 | 1 | 21 |
+| Lonely God | 23 | 22 | 0 | 1 | 21 |
 | Extradition | 1 | 1 | 0 | 0 | 0 |
 
 ## Original event exceptions (earliest first)
@@ -71,14 +71,14 @@ This audit covers observed first-party dated events at selected independent musi
 
 ## Verified original match samples
 
-- 2026-12-29 · The Off Beat / Friends of Noise · 12/29 Melt The Sound, Melt The System · published · Style not verified
 - 2026-12-29 · Jack London Revue · The Sean Holmes Band · published · Style not verified
 - 2026-12-29 · Alberta Street Pub · JASON TATE & THE SURLY UNCLES · published · Style not verified
 - 2026-12-29 · Alberta Street Pub · Bridgetown Trivia on the Heated Patio! · published · Style not verified
 - 2026-12-29 · Lonely God · Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter · published · Style not verified
-- 2026-12-30 · The Off Beat / Friends of Noise · 12/30 NEW YEARS SHOW / HARDY’S ALBUM PRE-RELEASE · published · Style not verified
+- 2026-12-30 · The Off Beat / Friends of Noise · 12/30 NEW YEARS SHOW / HARDY’S ALBUM PRE-RELEASE · published · Hip-hop & rap, R&B & soul
 - 2026-12-30 · Jack London Revue · JERRY JOSEPH & THE JACKMORMONS · published · Style not verified
-- 2026-12-30 · Alberta Street Pub · PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory · published · Style not verified
+- 2026-12-30 · Alberta Street Pub · PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory · published · Jazz, R&B & soul
+- 2026-12-30 · Mississippi Pizza / Atlantis Lounge · FREE! Trivia-sippi! Weekly Quiz Night! · published · Style not verified
 
 Unknown music style is a metadata gap, never a reason to suppress verified events. Tentative same-night cross-source matches still need original identity review.
 

@@ -8,8 +8,8 @@ Compared only **uniquely matched event-specific primary URLs** or the same verif
 | --- | --- | --- | --- |
 | Original listing details require review | No Fun — A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative | billing: A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative; new source-billed artists or artist links | https://www.nofunportland.com/events/a-very-nirvana-new-year |
 | Listed time changed | Crystal Ballroom — 2nd Annual Dry January Fest | 14:00 → 11:00 | https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/ |
+| Original listing details require review | Polaris Hall — Stomptown | doors 18:00 → 18:30 | https://www.etix.com/ticket/p/92800626/stomptown-portland-polaris-hall |
 | Listed time changed | Star Theater — Midwinter Indulgence | 18:00 → 19:00 | https://www.startheaterportland.com/tm-event/midwinter-indulgence/ |
-| Original listing details require review | Mississippi Studios — Port Velvet | billing: Lost Lander, Night Brunch | https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios |
 | Original listing details require review | No Fun — Space Vampires • Girl Drink Drunks • The Shitfits | billing: Space Vampires • Girl Drink Drunks • The Shitfits; new source-billed artists or artist links | https://www.nofunportland.com/events/space-vampires-girl-drink-drunks-the-shitfits |
 | Listed time changed | Hawthorne Theatre — CODEFENDANTS + Jakob Nowell and THE CASTLE | 20:00 → 19:00 | https://hawthornetheatre.com/event/codefendants-jakob-nowell-and-the-castle/hawthorne-theatre/portland-oregon/ |
 | Original listing details require review | No Fun — Strangle the Priest • TBA • TBA | billing: Strangle the Priest • The Plane Crash • The Hatchets; new source-billed artists or artist links | https://www.nofunportland.com/events/strangle-the-priest-tba-tba |
