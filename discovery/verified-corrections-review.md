@@ -10,11 +10,10 @@ Only a uniquely matched first-party ticket and independently labeled SHOW time c
 
 ## Same-clock original detail proposals
 
-**Proposed detail enrichments: 1**. Missing fields only; no change in event identity or clock, no source freshness reset.
+**Proposed detail enrichments: 0**. Missing fields only; no change in event identity or clock, no source freshness reset.
 
 | Event | Newly confirmed details | Original evidence |
 | --- | --- | --- |
-| Mississippi Studios — Port Velvet | sourceBilling, subtitle | https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios |
 
 ## Strict boundaries
 

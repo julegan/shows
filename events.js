@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-29",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2805,
-  "addedOccurrences": 38,
-  "batchId": "review-2026-12-29-p0-p1-reconciliation",
-  "editorialReview": "Explicit reviewed additions require human PR approval; trusted-source policy is unchanged",
+  "totalOccurrences": 2810,
+  "addedOccurrences": 5,
+  "batchId": "auto-discovery-2026-12-29-192",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -476,11 +476,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-29-189",
       "addedOccurrences": 25
+    },
+    {
+      "batchId": "review-2026-12-29-p0-p1-reconciliation",
+      "addedOccurrences": 38
     }
   ],
-  "newLiveBills": 35,
-  "newDjNights": 3,
-  "musicOccurrences": 1133
+  "newLiveBills": 0,
+  "newDjNights": 0,
+  "musicOccurrences": 1135
 };
 window.SHOWS_EVENTS = [
   {
@@ -70860,54 +70864,6 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Mr. Ben"
   },
   {
-    "id": "laurelthirst-public-house-the-walkaways-2026-12-29",
-    "title": "The Walkaways",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2026-12-29T18:00:00-08:00",
-    "endsAt": "2026-12-29T21:00:00-08:00",
-    "venue": "Laurelthirst Public House",
-    "address": "2958 NE Glisan St, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "Free",
-    "free": true,
-    "age": "21+",
-    "description": "Extended happy-hour performance by Portland’s Phish covers tribute group.",
-    "source": "Laurelthirst Public House · original event listing",
-    "url": "https://laurelthirst.com/events/the-walkaways-extended/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Laurelthirst Public House · original event listing",
-        "url": "https://laurelthirst.com/events/the-walkaways-extended/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-26-deep-live-music-coverage",
-    "classificationEvidence": "Original dated venue card and artist site identify a rock jam/Phish covers tribute; no other genre inferred.",
-    "classificationSourceUrl": "https://www.andylohrmusic.com/thewalkawayspdx",
-    "sourcePerformers": [
-      {
-        "name": "The Walkaways",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "The Walkaways"
-  },
-  {
     "id": "review-havalina-2026-12-29-free-range",
     "title": "Free Range",
     "subtitle": "Original event listing · editorial review",
@@ -70961,6 +70917,54 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "Free Range"
+  },
+  {
+    "id": "laurelthirst-public-house-the-walkaways-2026-12-29",
+    "title": "The Walkaways",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-29T18:00:00-08:00",
+    "endsAt": "2026-12-29T21:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Extended happy-hour performance by Portland’s Phish covers tribute group.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated event listing confirms the Portland venue, bill and published show clock; admission, ages and end time retained only when stated. Artist identity and artwork rights not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "classificationEvidence": "Original dated venue card and artist site identify a rock jam/Phish covers tribute; no other genre inferred.",
+    "classificationSourceUrl": "https://www.andylohrmusic.com/thewalkawayspdx",
+    "sourcePerformers": [
+      {
+        "name": "The Walkaways",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Walkaways"
   },
   {
     "id": "auto-alberta-street-pub-2026-12-29-f5a51fb66589",
@@ -71387,6 +71391,61 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "Alexa Lee • Fleur Du Mal • Etta Dean"
+  },
+  {
+    "id": "auto-the-six-2026-12-29-551ec027a2fe",
+    "title": "Dark Karaoke w/ KJ Spencer",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Karaoke",
+    "tags": [
+      "Source-listed Karaoke",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-29T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Six (Midnight PDX Bar)",
+    "address": "3341 SE Belmont Street, Portland, OR 97214",
+    "neighborhood": "Sunnyside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. The original dated calendar and event page agree on the listed start; end time and doors/show semantics are not assumed. Join us every every Tuesday from 8pm - 12am for karaoke ! The stage is yours with professional lighting and other bells & whistles to help guide you through your performance. 21+",
+    "source": "The Six (Midnight PDX Bar)",
+    "url": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-w-kj-spencer",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Karaoke"
+    ],
+    "sources": [
+      {
+        "name": "The Six (Midnight PDX Bar)",
+        "url": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-w-kj-spencer",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": [
+          "Karaoke"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/611ddf21a599ba5f28de5e88/1798584562847-YDAXTVJGC60ARFD8TOFB/Siouxsie+B.jpg",
+      "sourceUrl": "https://themidnightsocietypdx.net/the-sx/dark-karaoke-w-kj-spencer",
+      "origin": "official-venue-calendar",
+      "credit": "The Midnight Society official dated event card",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "the-six",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "review-goodfoot-2026-12-29-8d34d0ae0bb6",
@@ -73050,50 +73109,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-atlantis-lounge-2026-12-31-b9202c592a02",
-    "title": "The Mantis",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-31T18:00:00-08:00",
-    "endsAt": null,
-    "venue": "Mississippi Pizza / Atlantis Lounge",
-    "address": "3552 N Mississippi Ave, Portland, OR 97227",
-    "neighborhood": "Mississippi",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: 📖 The Mantis is a monthly storytelling event that invites the queer community to share a story in safe and supportive space. With its open-mic style, The Mantis is quickly growing a following! Hosted by Temp Lez Bar. 🏳️&zwj;🌈 21+ LGBTQIA2s+ & allies of ",
-    "source": "Mississippi Pizza / Atlantis Lounge",
-    "url": "https://mississippipizza.com/event/the-mantis/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Mississippi Pizza / Atlantis Lounge",
-        "url": "https://mississippipizza.com/event/the-mantis/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-18",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "auto-discovery-2026-12-18",
-    "discovery": {
-      "sourceId": "atlantis-lounge",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "review-havalina-2026-12-31-the-great-north-string-band",
     "title": "The Great North String Band",
     "subtitle": "Original event listing · editorial review",
@@ -73145,6 +73160,50 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "The Great North String Band"
+  },
+  {
+    "id": "auto-atlantis-lounge-2026-12-31-b9202c592a02",
+    "title": "The Mantis",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: 📖 The Mantis is a monthly storytelling event that invites the queer community to share a story in safe and supportive space. With its open-mic style, The Mantis is quickly growing a following! Hosted by Temp Lez Bar. 🏳️&zwj;🌈 21+ LGBTQIA2s+ & allies of ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/the-mantis/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-18",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/the-mantis/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-18",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-the-off-beat-2026-12-31-a7d5a41db4fe",
@@ -73320,59 +73379,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "wilfs-new-year-s-eve-tony-pacini-trio-with-tim-rapp-and-ed-bennett-2026-12-31",
-    "title": "New Year’s Eve: Tony Pacini Trio with Tim Rapp and Ed Bennett",
-    "subtitle": "Original event evidence · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Jazz"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2026-12-31T19:00:00-08:00",
-    "endsAt": "2026-12-31T22:00:00-08:00",
-    "venue": "Wilfs Restaurant & Jazz Bar",
-    "address": "800 NW 6th Ave, Portland, OR 97209",
-    "neighborhood": "Old Town/Chinatown",
-    "price": "$20 cover; reservation and non-refundable deposit required",
-    "free": null,
-    "age": "Not published",
-    "description": "Live trio 7–10 PM; dinner 5–9 PM. Venue requires reservations and a deposit.",
-    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
-    "url": "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-26",
-    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
-        "url": "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-26",
-        "originalCategories": []
-      },
-      {
-        "name": "Wilfs · Tony Pacini Jazz Piano January bill",
-        "url": "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-26",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-26-deep-live-music-coverage",
-    "musicStyleEvidence": {
-      "basis": "Trio identified on the original New Year’s Eve and January jazz piano bills.",
-      "urls": [
-        "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
-        "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/"
-      ]
-    }
-  },
-  {
     "id": "review-artichoke-music-2026-12-31-kc-craine-tin-compass",
     "title": "East Coast New Year’s Eve with KC Craine and Tin Compass",
     "subtitle": "Original event listing · editorial review",
@@ -73425,6 +73431,59 @@ window.SHOWS_EVENTS = [
     ],
     "sourceBilling": "KC Craine and Tin Compass",
     "doorsAt": "2026-12-31T18:30:00-08:00"
+  },
+  {
+    "id": "wilfs-new-year-s-eve-tony-pacini-trio-with-tim-rapp-and-ed-bennett-2026-12-31",
+    "title": "New Year’s Eve: Tony Pacini Trio with Tim Rapp and Ed Bennett",
+    "subtitle": "Original event evidence · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T19:00:00-08:00",
+    "endsAt": "2026-12-31T22:00:00-08:00",
+    "venue": "Wilfs Restaurant & Jazz Bar",
+    "address": "800 NW 6th Ave, Portland, OR 97209",
+    "neighborhood": "Old Town/Chinatown",
+    "price": "$20 cover; reservation and non-refundable deposit required",
+    "free": null,
+    "age": "Not published",
+    "description": "Live trio 7–10 PM; dinner 5–9 PM. Venue requires reservations and a deposit.",
+    "source": "Wilfs Restaurant & Jazz Bar · original dated event",
+    "url": "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-26",
+    "verificationMethod": "Original event-specific venue, performer or promoter evidence confirms Portland venue and date; explicit published performance time used where available. Unknown details remain unknown.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Wilfs Restaurant & Jazz Bar · original dated event",
+        "url": "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      },
+      {
+        "name": "Wilfs · Tony Pacini Jazz Piano January bill",
+        "url": "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-26",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-26-deep-live-music-coverage",
+    "musicStyleEvidence": {
+      "basis": "Trio identified on the original New Year’s Eve and January jazz piano bills.",
+      "urls": [
+        "https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/",
+        "https://wilfsrestaurant.com/event/tony-pacini-jazz-piano-w-ed-bennett-tim-rapp/"
+      ]
+    }
   },
   {
     "id": "review-hostel-cafe-2026-12-31-old-time-jam",
@@ -74193,6 +74252,63 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/"
   },
   {
+    "id": "review-havalina-2026-12-31-a-rockin-new-year-s-eve-party-with-the-cosmonots-soundbucket",
+    "title": "A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2027-01-01T01:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": "$15 or 2 for $27",
+    "free": false,
+    "age": null,
+    "description": "Two-band New Year’s Eve party. $15 per person or $27 for two.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/nye2026",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; dated card and published event-specific link; no recurring extrapolation.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina · original event listing",
+        "url": "https://havalinapdx.com/events/nye2026",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · dated venue calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original event-specific listing confirms both bands, admission and the cross-midnight clock; artist styles held.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/nye2026",
+    "sourcePerformers": [
+      {
+        "name": "The Cosmonots",
+        "urls": []
+      },
+      {
+        "name": "Soundbucket",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Cosmonots / Soundbucket"
+  },
+  {
     "id": "review-no-fun-2026-12-31-d5542b779791",
     "title": "A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative",
     "subtitle": "Music",
@@ -74295,6 +74411,63 @@ window.SHOWS_EVENTS = [
       "sourceId": "nova-pdx",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-blue-diamond-2026-12-31-fenix-rising-new-year-s-eve-celebration",
+    "title": "Fenix Rising New Year’s Eve Celebration",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2027-01-01T00:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$10",
+    "free": false,
+    "age": "21+",
+    "description": "New Year’s Eve special by the Fenix Rising Band; music 9 PM to midnight.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · original event listing",
+        "url": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated venue calendar",
+        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original special identifies the band; venue’s separate original Jan 7 artist description explicitly identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix New Year’s Eve Celibration",
+    "doorsAt": "2026-12-31T18:00:00-08:00"
   },
   {
     "id": "auto-alberta-rose-theatre-2026-12-31-30b300d0acc3",
@@ -74547,6 +74720,59 @@ window.SHOWS_EVENTS = [
       "usageApproved": null
     },
     "addedIn": "2026-12-10-coffin-primary-ticket-review"
+  },
+  {
+    "id": "review-spare-room-2026-12-31-dj-wicked-new-years-eve",
+    "title": "New Year’s Eve Party with DJ Wicked",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [],
+    "eventFormat": "dj",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "$20",
+    "free": false,
+    "age": null,
+    "description": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "sourcePerformers": [
+      {
+        "name": "DJ Wicked",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "DJ Wicked"
   },
   {
     "id": "auto-mississippi-polaris-2026-12-31-bcf1616412f4",
@@ -75190,6 +75416,70 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-kellys-olympian-2026-12-31-re-zero-new-years-eve",
+    "title": "THRDWRLD Presents: RE:ZERO — New Year’s Eve",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "DJ sets"
+    ],
+    "musicStyles": [
+      "Electronic & dance"
+    ],
+    "eventFormat": "dj",
+    "startTimeKind": "listed",
+    "startsAt": "2026-12-31T21:00:00-08:00",
+    "endsAt": "2027-01-01T02:00:00-08:00",
+    "venue": "Kelly’s Olympian",
+    "address": "426 SW Washington St, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "$10 at the door",
+    "free": false,
+    "age": "21+",
+    "description": "New Year’s Eve dance party with five local DJs. $10 at the door.",
+    "source": "Kelly’s Olympian · original calendar",
+    "url": "https://kellysolympian.com/shows",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; original date/weekday and NYE year corroborated; calendar-only link, no fabricated permalink.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kelly’s Olympian · original event listing",
+        "url": "https://kellysolympian.com/shows",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue calendar names electronic dance music and UK garage and the five-DJ bill. Calendar displays Thursday, December 31; dated NYE listings corroborate 2026.",
+    "classificationSourceUrl": "https://kellysolympian.com/shows",
+    "sourcePerformers": [
+      {
+        "name": "Sean P",
+        "urls": []
+      },
+      {
+        "name": "SKTCHR",
+        "urls": []
+      },
+      {
+        "name": "2PASSIONS",
+        "urls": []
+      },
+      {
+        "name": "JAKEUP",
+        "urls": []
+      },
+      {
+        "name": "NOT AIDAN",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Sean P / SKTCHR / 2PASSIONS / JAKEUP / NOT AIDAN"
+  },
+  {
     "id": "auto-showdown-2026-12-31-bc329fec9475",
     "title": "Tropical Latin Goth Club NYE Pari",
     "subtitle": "Featuring Dreckig",
@@ -75306,235 +75596,63 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party"
   },
   {
-    "id": "review-blue-diamond-2026-12-31-fenix-rising-new-year-s-eve-celebration",
-    "title": "Fenix Rising New Year’s Eve Celebration",
-    "subtitle": "Original event listing · editorial review",
+    "id": "auto-star-theater-2026-12-31-8514db2e6d08",
+    "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
+    "subtitle": "Performance",
     "category": "Music",
     "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "R&B & soul",
-      "Blues"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2026-12-31T21:00:00-08:00",
-    "endsAt": "2027-01-01T00:00:00-08:00",
-    "venue": "The Blue Diamond",
-    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "$10",
-    "free": false,
-    "age": "21+",
-    "description": "New Year’s Eve special by the Fenix Rising Band; music 9 PM to midnight.",
-    "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original special identifies the band; venue’s separate original Jan 7 artist description explicitly identifies rhythm and blues.",
-    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
-    "sourcePerformers": [
-      {
-        "name": "Fenix Rising",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Fenix New Year’s Eve Celibration",
-    "doorsAt": "2026-12-31T18:00:00-08:00"
-  },
-  {
-    "id": "review-kellys-olympian-2026-12-31-re-zero-new-years-eve",
-    "title": "THRDWRLD Presents: RE:ZERO — New Year’s Eve",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "DJ sets"
-    ],
-    "musicStyles": [
-      "Electronic & dance"
-    ],
-    "eventFormat": "dj",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-31T21:00:00-08:00",
-    "endsAt": "2027-01-01T02:00:00-08:00",
-    "venue": "Kelly’s Olympian",
-    "address": "426 SW Washington St, Portland, OR 97204",
-    "neighborhood": "Downtown",
-    "price": "$10 at the door",
-    "free": false,
-    "age": "21+",
-    "description": "New Year’s Eve dance party with five local DJs. $10 at the door.",
-    "source": "Kelly’s Olympian · original calendar",
-    "url": "https://kellysolympian.com/shows",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; original date/weekday and NYE year corroborated; calendar-only link, no fabricated permalink.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Kelly’s Olympian · original event listing",
-        "url": "https://kellysolympian.com/shows",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original venue calendar names electronic dance music and UK garage and the five-DJ bill. Calendar displays Thursday, December 31; dated NYE listings corroborate 2026.",
-    "classificationSourceUrl": "https://kellysolympian.com/shows",
-    "sourcePerformers": [
-      {
-        "name": "Sean P",
-        "urls": []
-      },
-      {
-        "name": "SKTCHR",
-        "urls": []
-      },
-      {
-        "name": "2PASSIONS",
-        "urls": []
-      },
-      {
-        "name": "JAKEUP",
-        "urls": []
-      },
-      {
-        "name": "NOT AIDAN",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Sean P / SKTCHR / 2PASSIONS / JAKEUP / NOT AIDAN"
-  },
-  {
-    "id": "review-havalina-2026-12-31-a-rockin-new-year-s-eve-party-with-the-cosmonots-soundbucket",
-    "title": "A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-31T21:00:00-08:00",
-    "endsAt": "2027-01-01T01:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": "$15 or 2 for $27",
-    "free": false,
-    "age": null,
-    "description": "Two-band New Year’s Eve party. $15 per person or $27 for two.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/nye2026",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; dated card and published event-specific link; no recurring extrapolation.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Havalina · original event listing",
-        "url": "https://havalinapdx.com/events/nye2026",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · dated venue calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original event-specific listing confirms both bands, admission and the cross-midnight clock; artist styles held.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/nye2026",
-    "sourcePerformers": [
-      {
-        "name": "The Cosmonots",
-        "urls": []
-      },
-      {
-        "name": "Soundbucket",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "The Cosmonots / Soundbucket"
-  },
-  {
-    "id": "review-spare-room-2026-12-31-dj-wicked-new-years-eve",
-    "title": "New Year’s Eve Party with DJ Wicked",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
+      "Performance",
+      "Time needs confirmation",
+      "Drag & burlesque",
       "DJ sets"
     ],
     "musicStyles": [],
     "eventFormat": "dj",
+    "classificationEvidence": "Original dated Star Theater cast includes drag performers and DJ Lyta; genre not confirmed.",
     "startTimeKind": "listed",
-    "startsAt": "2026-12-31T21:00:00-08:00",
+    "startsAt": "2026-12-31T22:00:00-08:00",
     "endsAt": null,
-    "venue": "The Spare Room",
-    "address": "4830 NE 42nd Ave., Portland, OR 97218",
-    "neighborhood": "Cully",
-    "price": "$20",
-    "free": false,
-    "age": null,
-    "description": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover.",
-    "source": "The Spare Room · original calendar",
-    "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCheckedAt": "2026-12-21",
+    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
     "sourceCategories": [],
     "sources": [
       {
-        "name": "The Spare Room · original listing",
-        "url": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
         "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://spareroomrestaurantandlounge.com/events.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-21",
         "originalCategories": []
       }
     ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original December calendar confirms DJ Wicked and unspecified special guests, dance party and $20 cover.",
-    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/dec2026.htm",
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/68/04/33_Original.jpg?v=4",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-04",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    },
+    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
     "sourcePerformers": [
       {
-        "name": "DJ Wicked",
+        "name": "DJ Lyta",
         "urls": []
       }
-    ],
-    "sourceBilling": "DJ Wicked"
+    ]
   },
   {
     "id": "auto-45-east-2026-12-31-412f7faff1a4",
@@ -75600,65 +75718,6 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "DJ Mandy"
-  },
-  {
-    "id": "auto-star-theater-2026-12-31-8514db2e6d08",
-    "title": "MOTHER NYE Drag Extravaganza starring RAJA!",
-    "subtitle": "Performance",
-    "category": "Music",
-    "tags": [
-      "Performance",
-      "Time needs confirmation",
-      "Drag & burlesque",
-      "DJ sets"
-    ],
-    "musicStyles": [],
-    "eventFormat": "dj",
-    "classificationEvidence": "Original dated Star Theater cast includes drag performers and DJ Lyta; genre not confirmed.",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-31T22:00:00-08:00",
-    "endsAt": null,
-    "venue": "Star Theater",
-    "address": "13 NW Sixth Avenue, Portland, OR 97209",
-    "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
-    "source": "Star Theater",
-    "url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-21",
-    "verificationMethod": "Editorially rechecked dated original venue/promoter listing; specific details documented below.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Star Theater",
-        "url": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-21",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/68/04/33_Original.jpg?v=4",
-      "sourceUrl": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-04",
-    "discovery": {
-      "sourceId": "star-theater",
-      "method": "primary-source-collection"
-    },
-    "classificationSourceUrl": "https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/",
-    "sourcePerformers": [
-      {
-        "name": "DJ Lyta",
-        "urls": []
-      }
-    ]
   },
   {
     "id": "auto-jack-london-revue-2026-12-31-334977bac2c2",
@@ -75867,52 +75926,6 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://mississippipizza.com/event/mr-hoo-3/"
   },
   {
-    "id": "kennedy-school-gymnasium-rosebolt-2027-01-01",
-    "title": "Rosebolt",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-01T18:00:00-08:00",
-    "endsAt": null,
-    "venue": "Kennedy School Gymnasium",
-    "address": "5736 NE 33rd Ave, Portland, OR 97211",
-    "neighborhood": "Concordia",
-    "price": "Free",
-    "free": true,
-    "age": "All ages",
-    "description": "Live Grateful Dead interpretations by Rosebolt.",
-    "source": "Kennedy School Gymnasium · original event listing",
-    "url": "https://www.mcmenamins.com/events/280416-rosebolt",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Kennedy School Gymnasium · original event listing",
-        "url": "https://www.mcmenamins.com/events/280416-rosebolt",
-        "kind": "organizer",
-        "checkedAt": "2026-12-27",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "Live Grateful Dead interpretations by Rosebolt.",
-      "urls": [
-        "https://www.mcmenamins.com/events/280416-rosebolt"
-      ]
-    },
-    "doorsAt": "2027-01-01T17:00:00-08:00"
-  },
-  {
     "id": "review-havalina-2027-01-01-ren-e-muzquiz-stephanie-strange",
     "title": "Renée Muzquiz, Stephanie Strange",
     "subtitle": "Original event listing · editorial review",
@@ -75971,6 +75984,52 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "Renée Muzquiz / Stephanie Strange"
+  },
+  {
+    "id": "kennedy-school-gymnasium-rosebolt-2027-01-01",
+    "title": "Rosebolt",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-01T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kennedy School Gymnasium",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Live Grateful Dead interpretations by Rosebolt.",
+    "source": "Kennedy School Gymnasium · original event listing",
+    "url": "https://www.mcmenamins.com/events/280416-rosebolt",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-27",
+    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kennedy School Gymnasium · original event listing",
+        "url": "https://www.mcmenamins.com/events/280416-rosebolt",
+        "kind": "organizer",
+        "checkedAt": "2026-12-27",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live Grateful Dead interpretations by Rosebolt.",
+      "urls": [
+        "https://www.mcmenamins.com/events/280416-rosebolt"
+      ]
+    },
+    "doorsAt": "2027-01-01T17:00:00-08:00"
   },
   {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
@@ -76405,6 +76464,59 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event"
   },
   {
+    "id": "review-spare-room-2027-01-01-mystic-mama-band",
+    "title": "Mystic Mama Band — New Year’s Day Celebration",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "Free",
+    "free": true,
+    "age": null,
+    "description": "Original January calendar confirms the named band, 9 PM and no cover.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original January calendar confirms the named band, 9 PM and no cover.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "sourcePerformers": [
+      {
+        "name": "Mystic Mama Band",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Mystic Mama Band"
+  },
+  {
     "id": "auto-nova-pdx-2027-01-01-12d3c7a106fd",
     "title": "PDX Rated",
     "subtitle": "Source-discovered venue event · details need review",
@@ -76454,6 +76566,63 @@ window.SHOWS_EVENTS = [
       "sourceId": "nova-pdx",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-havalina-2027-01-01-rome-wood-db-kind",
+    "title": "Rome Wood, DB Kind",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T21:00:00-08:00",
+    "endsAt": "2027-01-01T23:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "New Year’s Day evening bill naming Rome Wood and DB Kind.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/rome-wood-db-kind",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; dated card and published event-specific link; no recurring extrapolation.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina · original event listing",
+        "url": "https://havalinapdx.com/events/rome-wood-db-kind",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · dated venue calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original dated Live Music & Events calendar and specific event page identify both billed artists; exact styles held.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
+    "sourcePerformers": [
+      {
+        "name": "Rome Wood",
+        "urls": []
+      },
+      {
+        "name": "DB Kind",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Rome Wood / DB Kind"
   },
   {
     "id": "auto-mississippi-polaris-2027-01-01-987ea8535393",
@@ -76536,116 +76705,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "review-havalina-2027-01-01-rome-wood-db-kind",
-    "title": "Rome Wood, DB Kind",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-01T21:00:00-08:00",
-    "endsAt": "2027-01-01T23:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": null,
-    "free": null,
-    "age": null,
-    "description": "New Year’s Day evening bill naming Rome Wood and DB Kind.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/rome-wood-db-kind",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; dated card and published event-specific link; no recurring extrapolation.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Havalina · original event listing",
-        "url": "https://havalinapdx.com/events/rome-wood-db-kind",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · dated venue calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original dated Live Music & Events calendar and specific event page identify both billed artists; exact styles held.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/rome-wood-db-kind",
-    "sourcePerformers": [
-      {
-        "name": "Rome Wood",
-        "urls": []
-      },
-      {
-        "name": "DB Kind",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Rome Wood / DB Kind"
-  },
-  {
-    "id": "review-spare-room-2027-01-01-mystic-mama-band",
-    "title": "Mystic Mama Band — New Year’s Day Celebration",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-01T21:00:00-08:00",
-    "endsAt": null,
-    "venue": "The Spare Room",
-    "address": "4830 NE 42nd Ave., Portland, OR 97218",
-    "neighborhood": "Cully",
-    "price": "Free",
-    "free": true,
-    "age": null,
-    "description": "Original January calendar confirms the named band, 9 PM and no cover.",
-    "source": "The Spare Room · original calendar",
-    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Spare Room · original listing",
-        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://spareroomrestaurantandlounge.com/events.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original January calendar confirms the named band, 9 PM and no cover.",
-    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-    "sourcePerformers": [
-      {
-        "name": "Mystic Mama Band",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Mystic Mama Band"
   },
   {
     "id": "auto-alberta-street-pub-2027-01-01-4af0d836c981",
@@ -76750,6 +76809,66 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-27",
     "discovery": {
       "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-dantes-2027-01-01-0bb698dfaf1a",
+    "title": "HOTWAX disco~glam~metal~punk~hiphop",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Metal",
+      "Source-mentioned Punk",
+      "Source-mentioned Hip-hop & rap",
+      "Source-mentioned Funk & disco",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Metal",
+      "Punk",
+      "Hip-hop & rap",
+      "Funk & disco"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-01T23:55:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/73/03/13_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "dantes",
       "method": "primary-source-collection"
     }
   },
@@ -77016,55 +77135,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "laurelthirst-public-house-the-resolectrics-2027-01-02",
-    "title": "The Resolectrics",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Rock",
-      "R&B & soul"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-02T18:00:00-08:00",
-    "endsAt": "2027-01-02T20:00:00-08:00",
-    "venue": "Laurelthirst Public House",
-    "address": "2958 NE Glisan St, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "Free",
-    "free": true,
-    "age": "21+",
-    "description": "Portland rock and soul trio; Saturday happy-hour performance.",
-    "source": "Laurelthirst Public House · original event listing",
-    "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated venue event card/detail confirms the Portland bill, date, published performance clock and free admission. Venue age policy is 21+ after 3 PM; artwork usage not assumed.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Laurelthirst Public House · original event listing",
-        "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original recurrence-specific Jan 2 detail identifies rock and soul trio; artist catalog independently confirms the same repertoire and band.",
-    "classificationSourceUrl": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
-    "sourcePerformers": [
-      {
-        "name": "The Resolectrics",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "The Resolectrics"
-  },
-  {
     "id": "review-havalina-2027-01-02-bat-water-trio",
     "title": "Bat Water Trio",
     "subtitle": "Original event listing · editorial review",
@@ -77116,6 +77186,55 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "Bat Water Trio"
+  },
+  {
+    "id": "laurelthirst-public-house-the-resolectrics-2027-01-02",
+    "title": "The Resolectrics",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock",
+      "R&B & soul"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T18:00:00-08:00",
+    "endsAt": "2027-01-02T20:00:00-08:00",
+    "venue": "Laurelthirst Public House",
+    "address": "2958 NE Glisan St, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Portland rock and soul trio; Saturday happy-hour performance.",
+    "source": "Laurelthirst Public House · original event listing",
+    "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue event card/detail confirms the Portland bill, date, published performance clock and free admission. Venue age policy is 21+ after 3 PM; artwork usage not assumed.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Laurelthirst Public House · original event listing",
+        "url": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original recurrence-specific Jan 2 detail identifies rock and soul trio; artist catalog independently confirms the same repertoire and band.",
+    "classificationSourceUrl": "https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/",
+    "sourcePerformers": [
+      {
+        "name": "The Resolectrics",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "The Resolectrics"
   },
   {
     "id": "auto-the-1905-2027-01-02-97b10779c88c",
@@ -77443,6 +77562,60 @@ window.SHOWS_EVENTS = [
       "credit": "High Limit Room / event organizer · Afton-hosted original flyer",
       "usageApproved": null
     }
+  },
+  {
+    "id": "review-blue-diamond-2027-01-02-bruce-thomas-smith",
+    "title": "Bruce Thomas Smith",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-02T20:00:00-08:00",
+    "endsAt": "2027-01-02T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$12",
+    "free": false,
+    "age": "21+",
+    "description": "Live music by Bruce Thomas Smith.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · original event listing",
+        "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated venue calendar",
+        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Venue explicitly labels music start; artist style not independently established.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
+    "sourcePerformers": [
+      {
+        "name": "Bruce Thomas Smith",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Bruce Thomas Smith",
+    "doorsAt": "2027-01-02T18:00:00-08:00"
   },
   {
     "id": "auto-dantes-2027-01-02-e33bc93ed486",
@@ -78022,60 +78195,6 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "DJ Blanche Deverheaux"
   },
   {
-    "id": "review-blue-diamond-2027-01-02-bruce-thomas-smith",
-    "title": "Bruce Thomas Smith",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-02T20:00:00-08:00",
-    "endsAt": "2027-01-02T23:00:00-08:00",
-    "venue": "The Blue Diamond",
-    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "$12",
-    "free": false,
-    "age": "21+",
-    "description": "Live music by Bruce Thomas Smith.",
-    "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Venue explicitly labels music start; artist style not independently established.",
-    "classificationSourceUrl": "https://bluediamondpdx.net/event/bruce-thomas-smith-2/",
-    "sourcePerformers": [
-      {
-        "name": "Bruce Thomas Smith",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Bruce Thomas Smith",
-    "doorsAt": "2027-01-02T18:00:00-08:00"
-  },
-  {
     "id": "auto-high-water-2027-01-02-18beeb1320e0",
     "title": "Fixin to Die, Beast Parade, Heaper",
     "subtitle": "Music",
@@ -78497,6 +78616,66 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-spare-room-2027-01-02-joseph-konty",
+    "title": "Joseph Konty",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-02T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.josephkonty.com/services",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "sourcePerformers": [
+      {
+        "name": "Joseph Konty",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Joseph Konty"
+  },
+  {
     "id": "auto-showdown-2027-01-02-70ca6e4f7676",
     "title": "MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory",
     "subtitle": "My Life in Black & White · The Dry County Crooks · Advisory",
@@ -78631,66 +78810,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "review-spare-room-2027-01-02-joseph-konty",
-    "title": "Joseph Konty",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-02T21:00:00-08:00",
-    "endsAt": null,
-    "venue": "The Spare Room",
-    "address": "4830 NE 42nd Ave., Portland, OR 97218",
-    "neighborhood": "Cully",
-    "price": "Free",
-    "free": true,
-    "age": "21+",
-    "description": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+.",
-    "source": "The Spare Room · original calendar",
-    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Spare Room · original listing",
-        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://www.josephkonty.com/services",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://spareroomrestaurantandlounge.com/events.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original January calendar confirms the artist and no cover; artist’s own calendar resolves the venue clock typo as 9 PM and confirms 21+.",
-    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-    "sourcePerformers": [
-      {
-        "name": "Joseph Konty",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Joseph Konty"
   },
   {
     "id": "auto-coffin-club-2027-01-02-59f44a953c51",
@@ -79126,6 +79245,62 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Yascha Noonberg / Mike Danner"
   },
   {
+    "id": "review-blue-diamond-2027-01-03-kevin-selfe-s-blues-jam",
+    "title": "Kevin Selfe’s Blues Jam",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-03T17:00:00-08:00",
+    "endsAt": "2027-01-03T20:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$6",
+    "free": false,
+    "age": "21+",
+    "description": "Kevin Selfe leads a rotating Portland blues lineup.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · original event listing",
+        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated venue calendar",
+        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue identifies blues jam and rotating lineup; individual guest roster held.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+    "sourcePerformers": [
+      {
+        "name": "Kevin Selfe",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Kevin Selfe",
+    "doorsAt": "2027-01-03T16:00:00-08:00"
+  },
+  {
     "id": "music-millennium-mitch-whitaker-band-2027-01-03",
     "title": "Mitch Whitaker Band — In-store performance & signing",
     "subtitle": "Original source · editorial review",
@@ -79187,60 +79362,69 @@ window.SHOWS_EVENTS = [
     "addedIn": "2026-12-26-independent-live-coverage"
   },
   {
-    "id": "review-blue-diamond-2027-01-03-kevin-selfe-s-blues-jam",
-    "title": "Kevin Selfe’s Blues Jam",
-    "subtitle": "Original event listing · editorial review",
+    "id": "auto-the-1905-2027-01-03-3004232dc761",
+    "title": "Camille Tredoux — 5:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
     "category": "Music",
     "tags": [
-      "Live music"
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Source-mentioned Blues",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
     ],
     "musicStyles": [
+      "Jazz",
       "Blues"
     ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-03T17:00:00-08:00",
-    "endsAt": "2027-01-03T20:00:00-08:00",
-    "venue": "The Blue Diamond",
-    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "$6",
-    "free": false,
-    "age": "21+",
-    "description": "Kevin Selfe leads a rotating Portland blues lineup.",
-    "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-03T17:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50700 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $25 | ALL AGES Camille Tredoux: Lead vocals Delos Erickson: Keys Chris Clark Johnson: Guitar Henry Earle: Bass Machado Mijiga: Drums and soprano saxophone Having earned national recognition as a contestant on NBC's The Voice , where she comp",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13916/2027-01-03",
     "icon": "♫",
     "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
-    "sourceCategories": [],
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz",
+      "Blues"
+    ],
     "sources": [
       {
-        "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13916/2027-01-03",
         "kind": "organizer",
         "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
+        "originalCategories": [
+          "Jazz",
+          "Blues"
+        ]
       }
     ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original venue identifies blues jam and rotating lineup; individual guest roster held.",
-    "classificationSourceUrl": "https://bluediamondpdx.net/event/kevin-selfes-blues-jam/2027-01-03/",
-    "sourcePerformers": [
-      {
-        "name": "Kevin Selfe",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Kevin Selfe",
-    "doorsAt": "2027-01-03T16:00:00-08:00"
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13916/IMG_3226.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13916/2027-01-03",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50700",
+    "sourceShowId": "13916",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "review-goodfoot-2027-01-03-d78abc0048a0",
@@ -80243,6 +80427,57 @@ window.SHOWS_EVENTS = [
       "origin": "official-event-page",
       "credit": "Official event page",
       "usageApproved": null
+    }
+  },
+  {
+    "id": "auto-dantes-2027-01-04-53a5b8881201",
+    "title": "KARAOKE FROM HELL",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Karaoke",
+    "tags": [
+      "Source-listed Karaoke",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-04T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "Dante's",
+    "address": "350 W Burnside St, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Primary Dante's event detail explicitly specifies showtime and Pacific date Official Dante's event detail listing; show type, performance time and cancellation status remain subject to editorial review",
+    "source": "Dante's",
+    "url": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Dante's",
+        "url": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/73/02/23_Original.jpg?v=2",
+      "sourceUrl": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "dantes",
+      "method": "primary-source-collection"
     }
   },
   {
@@ -82155,6 +82390,63 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-07T20:00:00-08:00"
   },
   {
+    "id": "review-blue-diamond-2027-01-07-fenix-rising",
+    "title": "Fenix Rising",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "R&B & soul",
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-07T20:00:00-08:00",
+    "endsAt": "2027-01-07T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$6",
+    "free": false,
+    "age": "21+",
+    "description": "Portland rhythm and blues band led by saxophonist and vocalist Fenix.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · original event listing",
+        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated venue calendar",
+        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue artist description explicitly identifies rhythm and blues.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
+    "sourcePerformers": [
+      {
+        "name": "Fenix Rising",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Fenix Rising",
+    "doorsAt": "2027-01-07T18:00:00-08:00"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-07-2a2f5e6dc042",
     "title": "Jacqueline Hyde (EP Release)",
     "subtitle": "LASKA",
@@ -82222,63 +82514,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "review-blue-diamond-2027-01-07-fenix-rising",
-    "title": "Fenix Rising",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "R&B & soul",
-      "Blues"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-07T20:00:00-08:00",
-    "endsAt": "2027-01-07T23:00:00-08:00",
-    "venue": "The Blue Diamond",
-    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "$6",
-    "free": false,
-    "age": "21+",
-    "description": "Portland rhythm and blues band led by saxophonist and vocalist Fenix.",
-    "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original venue artist description explicitly identifies rhythm and blues.",
-    "classificationSourceUrl": "https://bluediamondpdx.net/event/fenix-rising/2027-01-07/",
-    "sourcePerformers": [
-      {
-        "name": "Fenix Rising",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Fenix Rising",
-    "doorsAt": "2027-01-07T18:00:00-08:00"
   },
   {
     "id": "auto-dantes-2027-01-07-3a1dae316bd6",
@@ -83454,6 +83689,60 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-blue-diamond-2027-01-08-mystic-mama-band",
+    "title": "Mystic Mama Band",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-08T20:00:00-08:00",
+    "endsAt": "2027-01-08T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$12",
+    "free": false,
+    "age": "21+",
+    "description": "Live music by Mystic Mama Band.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · original event listing",
+        "url": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated venue calendar",
+        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Venue confirms music start; exact genre remains unverified.",
+    "classificationSourceUrl": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
+    "sourcePerformers": [
+      {
+        "name": "Mystic Mama Band",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Mystic Mama Band",
+    "doorsAt": "2027-01-08T18:00:00-08:00"
+  },
+  {
     "id": "auto-showdown-2027-01-08-da243b1f84b5",
     "title": "Rose Gerber and The Lowtimers",
     "subtitle": "Source-discovered venue event · details need review",
@@ -83520,60 +83809,6 @@ window.SHOWS_EVENTS = [
       "previousCheckedAt": "2026-11-24",
       "checkedAt": "2026-12-28"
     }
-  },
-  {
-    "id": "review-blue-diamond-2027-01-08-mystic-mama-band",
-    "title": "Mystic Mama Band",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-08T20:00:00-08:00",
-    "endsAt": "2027-01-08T23:00:00-08:00",
-    "venue": "The Blue Diamond",
-    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "$12",
-    "free": false,
-    "age": "21+",
-    "description": "Live music by Mystic Mama Band.",
-    "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Venue confirms music start; exact genre remains unverified.",
-    "classificationSourceUrl": "https://bluediamondpdx.net/event/mystic-mama-band-4/",
-    "sourcePerformers": [
-      {
-        "name": "Mystic Mama Band",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Mystic Mama Band",
-    "doorsAt": "2027-01-08T18:00:00-08:00"
   },
   {
     "id": "auto-high-water-2027-01-08-c34c0e4c1865",
@@ -83668,6 +83903,69 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-26-independent-live-coverage"
+  },
+  {
+    "id": "review-spare-room-2027-01-08-andy-moore-blues-band",
+    "title": "Andy Moore Blues Band with Kivett Bednar and Mitch Kashmar",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-08T21:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "Free",
+    "free": true,
+    "age": null,
+    "description": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published.",
+    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+    "sourcePerformers": [
+      {
+        "name": "Andy Moore Blues Band",
+        "urls": []
+      },
+      {
+        "name": "Kivett Bednar",
+        "urls": []
+      },
+      {
+        "name": "Mitch Kashmar",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Andy Moore Blues Band, Kivett Bednar, Mitch Kashmar"
   },
   {
     "id": "auto-the-six-2027-01-08-0cfc3a78f2d4",
@@ -83858,69 +84156,6 @@ window.SHOWS_EVENTS = [
       "method": "primary-source-collection"
     },
     "classificationSourceUrl": "https://www.holocene.org/events/2027-01-08-party-girl-a-night-of-party-girl-anthems"
-  },
-  {
-    "id": "review-spare-room-2027-01-08-andy-moore-blues-band",
-    "title": "Andy Moore Blues Band with Kivett Bednar and Mitch Kashmar",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Blues"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-08T21:00:00-08:00",
-    "endsAt": null,
-    "venue": "The Spare Room",
-    "address": "4830 NE 42nd Ave., Portland, OR 97218",
-    "neighborhood": "Cully",
-    "price": "Free",
-    "free": true,
-    "age": null,
-    "description": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published.",
-    "source": "The Spare Room · original calendar",
-    "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Spare Room · original listing",
-        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://spareroomrestaurantandlounge.com/events.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original venue bills the blues band and two named guests. No solo recording assigned to the full band. Secondary conflicting show lead not published.",
-    "classificationSourceUrl": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-    "sourcePerformers": [
-      {
-        "name": "Andy Moore Blues Band",
-        "urls": []
-      },
-      {
-        "name": "Kivett Bednar",
-        "urls": []
-      },
-      {
-        "name": "Mitch Kashmar",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Andy Moore Blues Band, Kivett Bednar, Mitch Kashmar"
   },
   {
     "id": "auto-coffin-club-2027-01-08-76487e5b3848",
@@ -84899,6 +85134,129 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-artichoke-music-2027-01-09-flyover-states-anne-weiss",
+    "title": "Flyover States and Anne Weiss",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Folk & bluegrass",
+      "Blues",
+      "Rock",
+      "Funk & disco"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": "2027-01-09T21:00:00-08:00",
+    "venue": "Artichoke Community Music",
+    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
+    "neighborhood": "Brooklyn",
+    "price": null,
+    "free": null,
+    "age": "All ages",
+    "description": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill.",
+    "source": "Artichoke Community Music · original calendar",
+    "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Artichoke Community Music · original listing",
+        "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://anneweiss.com/shows/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill.",
+    "classificationSourceUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
+    "sourcePerformers": [
+      {
+        "name": "Flyover States",
+        "urls": []
+      },
+      {
+        "name": "Anne Weiss",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Flyover States, Anne Weiss",
+    "doorsAt": "2027-01-09T18:30:00-08:00"
+  },
+  {
+    "id": "review-havalina-2027-01-09-jet-black-pearl",
+    "title": "Jet Black Pearl",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": "2027-01-09T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": "All ages until 9 PM",
+    "description": "Live music by Jet Black Pearl.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; dated card and published event-specific link; no recurring extrapolation.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Havalina · original event listing",
+        "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · dated venue calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original dated calendar identifies Jet Black Pearl; artist-owned release confirms exact credit. Specific upcoming set genre held.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
+    "sourcePerformers": [
+      {
+        "name": "Jet Black Pearl",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Jet Black Pearl"
+  },
+  {
     "id": "wilfs-paul-k-ward-trio-2027-01-09",
     "title": "Paul K Ward Trio",
     "subtitle": "Original event evidence · editorial review",
@@ -85054,129 +85412,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "review-havalina-2027-01-09-jet-black-pearl",
-    "title": "Jet Black Pearl",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-09T19:00:00-08:00",
-    "endsAt": "2027-01-09T21:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": null,
-    "free": null,
-    "age": "All ages until 9 PM",
-    "description": "Live music by Jet Black Pearl.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; dated card and published event-specific link; no recurring extrapolation.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Havalina · original event listing",
-        "url": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · dated venue calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original dated calendar identifies Jet Black Pearl; artist-owned release confirms exact credit. Specific upcoming set genre held.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/jet-black-pearl-1-32wya-hbz36-sada2-nzcpj-cder8-z936w-s6nnf-4hdk2-zpyrb-rl2cc-cbxtp-lh3fe-y632z-e2yxd-j5gxk-tkckk-5ll42-zj39h-be9rz-6wg5n-s8fbm-6np5b-5pwjb-ylzkl",
-    "sourcePerformers": [
-      {
-        "name": "Jet Black Pearl",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Jet Black Pearl"
-  },
-  {
-    "id": "review-artichoke-music-2027-01-09-flyover-states-anne-weiss",
-    "title": "Flyover States and Anne Weiss",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Folk & bluegrass",
-      "Blues",
-      "Rock",
-      "Funk & disco"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-09T19:00:00-08:00",
-    "endsAt": "2027-01-09T21:00:00-08:00",
-    "venue": "Artichoke Community Music",
-    "address": "2007 SE Powell Boulevard, Portland, OR 97202",
-    "neighborhood": "Brooklyn",
-    "price": null,
-    "free": null,
-    "age": "All ages",
-    "description": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill.",
-    "source": "Artichoke Community Music · original calendar",
-    "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Artichoke Community Music · original listing",
-        "url": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://anneweiss.com/shows/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original organizer identifies the Portland folk/Americana trio and Anne Weiss’s blues, rock, folk and funk repertoire; Anne Weiss’s own listing confirms the bill.",
-    "classificationSourceUrl": "https://www.eventbrite.com/e/flyover-states-and-anne-weiss-tickets-2001257155023",
-    "sourcePerformers": [
-      {
-        "name": "Flyover States",
-        "urls": []
-      },
-      {
-        "name": "Anne Weiss",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Flyover States, Anne Weiss",
-    "doorsAt": "2027-01-09T18:30:00-08:00"
   },
   {
     "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
@@ -85552,6 +85787,62 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://whisperhiss.bandcamp.com/album/split"
   },
   {
+    "id": "review-blue-diamond-2027-01-09-joel-astley",
+    "title": "Joel Astley",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-09T20:00:00-08:00",
+    "endsAt": "2027-01-09T23:00:00-08:00",
+    "venue": "The Blue Diamond",
+    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
+    "neighborhood": "Kerns",
+    "price": "$12",
+    "free": false,
+    "age": "21+",
+    "description": "Live music by Seattle blues artist Joel Astley.",
+    "source": "The Blue Diamond · original calendar",
+    "url": "https://bluediamondpdx.net/event/joel-astley-2/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Blue Diamond · original event listing",
+        "url": "https://bluediamondpdx.net/event/joel-astley-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "The Blue Diamond · dated venue calendar",
+        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue names Joel Astley; original credited artist release confirms blues repertoire.",
+    "classificationSourceUrl": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
+    "sourcePerformers": [
+      {
+        "name": "Joel Astley",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Joel Astley",
+    "doorsAt": "2027-01-09T18:00:00-08:00"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-09-2b4b375f2ae5",
     "title": "Lil' Lilith Fair",
     "subtitle": "Source-discovered venue event · details need review",
@@ -85776,62 +86067,6 @@ window.SHOWS_EVENTS = [
       }
     ],
     "sourceBilling": "Zero Cool • Walter Moses Band • Cawblin"
-  },
-  {
-    "id": "review-blue-diamond-2027-01-09-joel-astley",
-    "title": "Joel Astley",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Blues"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-09T20:00:00-08:00",
-    "endsAt": "2027-01-09T23:00:00-08:00",
-    "venue": "The Blue Diamond",
-    "address": "2016 NE Sandy Boulevard, Portland, OR 97232",
-    "neighborhood": "Kerns",
-    "price": "$12",
-    "free": false,
-    "age": "21+",
-    "description": "Live music by Seattle blues artist Joel Astley.",
-    "source": "The Blue Diamond · original calendar",
-    "url": "https://bluediamondpdx.net/event/joel-astley-2/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original venue calendar confirms dated local bill and listed clocks; date-specific event permalink with published admission and age.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Blue Diamond · original event listing",
-        "url": "https://bluediamondpdx.net/event/joel-astley-2/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "The Blue Diamond · dated venue calendar",
-        "url": "https://bluediamondpdx.net/venue/blue-diamond/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original venue names Joel Astley; original credited artist release confirms blues repertoire.",
-    "classificationSourceUrl": "https://joelastley.bandcamp.com/album/seattle-to-greaseland",
-    "sourcePerformers": [
-      {
-        "name": "Joel Astley",
-        "urls": []
-      }
-    ],
-    "sourceBilling": "Joel Astley",
-    "doorsAt": "2027-01-09T18:00:00-08:00"
   },
   {
     "id": "auto-hawthorne-theatre-2027-01-09-f9a680ed5337",
@@ -86562,57 +86797,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-alberta-street-pub-2027-01-10-fc47f28cd87a",
-    "title": "St Love Revolts",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-10T17:00:00-08:00",
-    "endsAt": null,
-    "venue": "Alberta Street Pub",
-    "address": "1036 NE Alberta Street, Portland, OR 97211",
-    "neighborhood": "Alberta Arts District",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER: TBA",
-    "source": "Alberta Street Pub",
-    "url": "https://www.albertastreetpub.com/music/2026/12/16/st-love-revolts",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-17",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Alberta Street Pub",
-        "url": "https://www.albertastreetpub.com/music/2026/12/16/st-love-revolts",
-        "kind": "organizer",
-        "checkedAt": "2026-12-17",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1797437201231-67R7EYF55RVANQ3ORSNQ/unsplash-image-Yuz6Z8MZ3bU.jpg",
-      "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/16/st-love-revolts",
-      "origin": "official-venue-calendar",
-      "credit": "Alberta Street Pub official event calendar",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-17",
-    "discovery": {
-      "sourceId": "alberta-street-pub",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "review-blue-diamond-2027-01-10-kevin-selfe-s-blues-jam",
     "title": "Kevin Selfe’s Blues Jam",
     "subtitle": "Original event listing · editorial review",
@@ -86667,6 +86851,57 @@ window.SHOWS_EVENTS = [
     ],
     "sourceBilling": "Kevin Selfe",
     "doorsAt": "2027-01-10T16:00:00-08:00"
+  },
+  {
+    "id": "auto-alberta-street-pub-2027-01-10-fc47f28cd87a",
+    "title": "St Love Revolts",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-10T17:00:00-08:00",
+    "endsAt": null,
+    "venue": "Alberta Street Pub",
+    "address": "1036 NE Alberta Street, Portland, OR 97211",
+    "neighborhood": "Alberta Arts District",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Alberta Street Pub's original Squarespace event record supplies the start and end timestamp; exact performance-versus-doors distinction is unconfirmed. Original venue event listing. COVER: TBA",
+    "source": "Alberta Street Pub",
+    "url": "https://www.albertastreetpub.com/music/2026/12/16/st-love-revolts",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-17",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Alberta Street Pub",
+        "url": "https://www.albertastreetpub.com/music/2026/12/16/st-love-revolts",
+        "kind": "organizer",
+        "checkedAt": "2026-12-17",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://images.squarespace-cdn.com/content/v1/54109e68e4b06b163549a8dc/1797437201231-67R7EYF55RVANQ3ORSNQ/unsplash-image-Yuz6Z8MZ3bU.jpg",
+      "sourceUrl": "https://www.albertastreetpub.com/music/2026/12/16/st-love-revolts",
+      "origin": "official-venue-calendar",
+      "credit": "Alberta Street Pub official event calendar",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-17",
+    "discovery": {
+      "sourceId": "alberta-street-pub",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-10-390bc9b1ef85",
@@ -90188,6 +90423,80 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-spare-room-2027-01-15-deepest-darkest-someday-diamonds-ravines",
+    "title": "Deepest Darkest, Someday Diamonds (album release), Ravines",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-15T20:00:00-08:00",
+    "endsAt": "2027-01-15T23:55:00-08:00",
+    "venue": "The Spare Room",
+    "address": "4830 NE 42nd Ave., Portland, OR 97218",
+    "neighborhood": "Cully",
+    "price": "$10",
+    "free": false,
+    "age": null,
+    "description": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover.",
+    "source": "The Spare Room · original calendar",
+    "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Spare Room · original listing",
+        "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      },
+      {
+        "name": "Original organizer / performer source",
+        "url": "https://spareroomrestaurantandlounge.com/events.htm",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
+    "classificationEvidence": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover.",
+    "classificationSourceUrl": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
+    "sourcePerformers": [
+      {
+        "name": "Deepest Darkest",
+        "urls": []
+      },
+      {
+        "name": "Someday Diamonds",
+        "urls": [
+          "https://somedaydiamonds.bandcamp.com/album/lonely-mansion"
+        ]
+      },
+      {
+        "name": "Ravines",
+        "urls": [
+          "https://ravines.bandcamp.com/album/fog-of-war-the-underground"
+        ]
+      }
+    ],
+    "sourceBilling": "Deepest Darkest, Someday Diamonds, Ravines"
+  },
+  {
     "id": "auto-crystal-ballroom-2027-01-15-ba19a6e420e9",
     "title": "DJ Meredith Marks",
     "subtitle": "Source-discovered venue event · details need review",
@@ -90558,80 +90867,6 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Times Infinity, Sang Bleu",
     "classificationSourceUrl": "https://timesinfinitymusic.bandcamp.com/album/party-to-extinction",
     "doorsAt": "2027-01-15T19:00:00-08:00"
-  },
-  {
-    "id": "review-spare-room-2027-01-15-deepest-darkest-someday-diamonds-ravines",
-    "title": "Deepest Darkest, Someday Diamonds (album release), Ravines",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-15T20:00:00-08:00",
-    "endsAt": "2027-01-15T23:55:00-08:00",
-    "venue": "The Spare Room",
-    "address": "4830 NE 42nd Ave., Portland, OR 97218",
-    "neighborhood": "Cully",
-    "price": "$10",
-    "free": false,
-    "age": null,
-    "description": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover.",
-    "source": "The Spare Room · original calendar",
-    "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Original dated venue/organizer listing confirms Portland room, billing and listed clock. Unknown fields and unsupported music genres remain unset.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "The Spare Room · original listing",
-        "url": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://spareroomrestaurantandlounge.com/jan2027.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      },
-      {
-        "name": "Original organizer / performer source",
-        "url": "https://spareroomrestaurantandlounge.com/events.htm",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "review-2026-12-29-p0-p1-reconciliation",
-    "classificationEvidence": "Original venue and Deepest Darkest’s own show page agree on exact date, room, three acts, album release and $10 cover.",
-    "classificationSourceUrl": "https://deepest-darkest.com/shows/dd-at-spare-room-with-someday-diamonds-and-ravines/",
-    "sourcePerformers": [
-      {
-        "name": "Deepest Darkest",
-        "urls": []
-      },
-      {
-        "name": "Someday Diamonds",
-        "urls": [
-          "https://somedaydiamonds.bandcamp.com/album/lonely-mansion"
-        ]
-      },
-      {
-        "name": "Ravines",
-        "urls": [
-          "https://ravines.bandcamp.com/album/fog-of-war-the-underground"
-        ]
-      }
-    ],
-    "sourceBilling": "Deepest Darkest, Someday Diamonds, Ravines"
   },
   {
     "id": "auto-high-water-2027-01-15-1427970d04aa",
@@ -102607,6 +102842,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-21",
     "discovery": {
       "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-29-11045c4376af",
+    "title": "ALCHEMY",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-29T22:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official public event page verified; ticket and door admission details need review. The magick of ALCHEMY is communal sonic and somatic ritual, exorcising and transmuting inner darkness into a state of euphoric ecstasy. Let yourself be immersed and transformed by the sounds of go",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/alchemy-2027-01-29-the-coffin-portland-d2a375",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-29",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/alchemy-2027-01-29-the-coffin-portland-d2a375",
+        "kind": "organizer",
+        "checkedAt": "2026-12-29",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_4337a16622d0957ba31020957b93bb8501ed58db54217404d70e2b760c3f0299.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/alchemy-2027-01-29-the-coffin-portland-d2a375",
+      "origin": "official-event-page",
+      "credit": "My project-3.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "209925",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-29",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },

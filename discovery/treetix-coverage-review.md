@@ -11,18 +11,17 @@
 
 | Disposition | Records |
 | --- | ---: |
-| approved | 63 |
+| approved | 65 |
 | outside-geography | 15 |
 | possible-cross-source-match | 3 |
-| proposed | 2 |
 | unconnected-producer | 1 |
 
 ## Original producer calendars
 
 | Producer calendar | Source records in reporting scope | Approved by ID | Proposed by ID | Needs review |
 | --- | ---: | ---: | ---: | ---: |
-| highwatermark | 61 | 60 | 1 | 0 |
-| soundcontrol | 7 | 3 | 1 | 3 |
+| highwatermark | 61 | 61 | 0 | 0 |
+| soundcontrol | 7 | 4 | 0 | 3 |
 | wyrdwar | 1 | 0 | 0 | 1 |
 
 ## Near-term source denominator (30 / 60 / 90 days)
@@ -31,18 +30,16 @@ Counts describe the observed feed, not an expected quota. Missing upstream pages
 
 | Horizon | Through | Provider records in scope | Approved by ID | Proposed by ID | Exception / investigation |
 | --- | --- | ---: | ---: | ---: | ---: |
-| 30 days | 2027-01-28 | 22 | 18 | 2 | 2 |
-| 60 days | 2027-02-27 | 33 | 27 | 2 | 4 |
-| 90 days | 2027-03-29 | 38 | 32 | 2 | 4 |
+| 30 days | 2027-01-28 | 22 | 20 | 0 | 2 |
+| 60 days | 2027-02-27 | 33 | 29 | 0 | 4 |
+| 90 days | 2027-03-29 | 38 | 34 | 0 | 4 |
 
 ## Event-by-event exceptions
 
 This review queue shows pending and unresolved rows, with the nearest dated events first. Geographic and date exclusions are in the full inventory.
 
 - 2027-01-15 — [Mustard Plug, The Planet Smashers, The Venomous Pinks](https://www.treetix.com/event/204952/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-15-994729e5f0a0
-- 2027-01-23 — [Ils, Glose, Hiss](https://www.treetix.com/event/204987/highwatermark) · High Water Mark Lounge · producer highwatermark · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-high-water-2027-01-23-67c708826419
 - 2027-01-23 — [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) · Dante's · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-dantes-2027-01-23-8e200ad20dfc
-- 2027-01-24 — [Sev Lezu, Dispossessed, Bottom Blade, Andy Black](https://www.treetix.com/event/204988/soundcontrol) · High Water Mark Lounge · producer soundcontrol · **proposed**: Present in pending discovery dataset, not yet approved. SHOWS ID(s): auto-soundcontrol-pdx-2027-01-24-524e456d8cbe
 - 2027-01-30 — [NOSFERATU (1922) with live score by Attila Csihar](https://www.treetix.com/event/204978/wyrdwar) · Sanctuary Hall · producer wyrdwar · **unconnected-producer**: Portland-labeled original event from a provider calendar not connected to SHOWS; check actual venue and source scope
 - 2027-02-09 — [Wolves in the Throne Room, Stygian Bough, Spirit Possession](https://www.treetix.com/event/204942/soundcontrol) · Wonder Ballroom · producer soundcontrol · **possible-cross-source-match**: Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison. SHOWS ID(s): auto-wonder-ballroom-2027-02-09-cba3ae68a926
 
@@ -71,10 +68,10 @@ Each feed row appears once below. Matching SHOWS IDs are references for investig
 | 17 | whatssofunnynetwork | 204852 | 2027-01-17 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204852/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
 | 18 | highwatermark | 204731 | 2027-01-19 | [Karaoke Night - Free!](https://www.treetix.com/event/204731/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-19-1fc717644e18 | Exact original TreeTix event identity in approved SHOWS data |
 | 19 | soundcontrol | 204971 | 2027-01-22 | [Great Falls, Lana del Rabies, Dry Wedding, Victory Over the Sun](https://www.treetix.com/event/204971/soundcontrol) | High Water Mark Lounge · Portland, OR | approved | auto-soundcontrol-pdx-2027-01-22-cbd3d172e62c | Exact original TreeTix event identity in approved SHOWS data |
-| 20 | highwatermark | 204987 | 2027-01-23 | [Ils, Glose, Hiss](https://www.treetix.com/event/204987/highwatermark) | High Water Mark Lounge · Portland, OR | proposed | auto-high-water-2027-01-23-67c708826419 | Present in pending discovery dataset, not yet approved |
+| 20 | highwatermark | 204987 | 2027-01-23 | [Ils, Glose, Hiss](https://www.treetix.com/event/204987/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-23-67c708826419 | Exact original TreeTix event identity in approved SHOWS data |
 | 21 | soundcontrol | 204960 | 2027-01-23 | [Western Standard Time, The Cascadians, Weekend Kids, Impact Sound!](https://www.treetix.com/event/204960/soundcontrol) | Dante's · Portland, OR | possible-cross-source-match | auto-dantes-2027-01-23-8e200ad20dfc | Likely same bill at the same venue/date based on distinctive title words, but no shared original provider ID; verify before asserting coverage. Intake: Same venue/date; different existing bill; manual comparison |
 | 22 | whatssofunnynetwork | 204853 | 2027-01-24 | [Sucka Free Sundays @Peacock Lounge!](https://www.treetix.com/event/204853/whatssofunnynetwork) | Peacock Lounge · San Francisco, CA | outside-geography |  | Provider city/state is outside Portland, OR |
-| 23 | soundcontrol | 204988 | 2027-01-24 | [Sev Lezu, Dispossessed, Bottom Blade, Andy Black](https://www.treetix.com/event/204988/soundcontrol) | High Water Mark Lounge · Portland, OR | proposed | auto-soundcontrol-pdx-2027-01-24-524e456d8cbe | Present in pending discovery dataset, not yet approved |
+| 23 | soundcontrol | 204988 | 2027-01-24 | [Sev Lezu, Dispossessed, Bottom Blade, Andy Black](https://www.treetix.com/event/204988/soundcontrol) | High Water Mark Lounge · Portland, OR | approved | auto-soundcontrol-pdx-2027-01-24-524e456d8cbe | Exact original TreeTix event identity in approved SHOWS data |
 | 24 | highwatermark | 204732 | 2027-01-26 | [Karaoke Night - Free!](https://www.treetix.com/event/204732/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-26-81ecf6dbb53f | Exact original TreeTix event identity in approved SHOWS data |
 | 25 | highwatermark | 204985 | 2027-01-27 | [Shady Pines Open Mic!](https://www.treetix.com/event/204985/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-27-92d52b3ed6d6 | Exact original TreeTix event identity in approved SHOWS data |
 | 26 | highwatermark | 204986 | 2027-01-28 | [Henderfest III](https://www.treetix.com/event/204986/highwatermark) | High Water Mark Lounge · Portland, OR | approved | auto-high-water-2027-01-28-a7e00d3e2bfd | Exact original TreeTix event identity in approved SHOWS data |
