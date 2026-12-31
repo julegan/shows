@@ -4,10 +4,10 @@
 window.SHOWS_DATASET = {
   "sourceCheckedAt": "2026-12-31",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2910,
-  "addedOccurrences": 3,
-  "batchId": "auto-discovery-2026-12-31-195",
-  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
+  "totalOccurrences": 2918,
+  "addedOccurrences": 8,
+  "batchId": "review-2026-12-31-qa-reconciliation",
+  "editorialReview": "Reviewed original-source correction and dated music intake; no source trust expansion.",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -492,11 +492,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-30-194",
       "addedOccurrences": 46
+    },
+    {
+      "batchId": "auto-discovery-2026-12-31-195",
+      "addedOccurrences": 3
     }
   ],
-  "newLiveBills": 0,
+  "newLiveBills": 6,
   "newDjNights": 0,
-  "musicOccurrences": 1224
+  "musicOccurrences": 1233
 };
 window.SHOWS_EVENTS = [
   {
@@ -73777,57 +73781,6 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/"
   },
   {
-    "id": "auto-turn-turn-turn-2026-12-31-bd7f5be03643",
-    "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
-    "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
-    "startsAt": "2026-12-31T20:00:00-08:00",
-    "endsAt": null,
-    "venue": "Turn! Turn! Turn!",
-    "address": "8 NE Killingsworth St, Portland, OR 97211",
-    "neighborhood": "Kenton",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official venue-embedded OpenDate listing explicitly labels separate doors and show times; scheduled show time is the event start. Original OpenDate event detail: Best Friends NYE Party",
-    "source": "Turn! Turn! Turn!",
-    "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-11",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Turn! Turn! Turn!",
-        "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
-        "kind": "organizer",
-        "checkedAt": "2026-12-11",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/817/030/compressed/2027_%282%29.jpg?1796975189",
-      "sourceUrl": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
-      "origin": "official-event-page",
-      "credit": "Organizer-provided OpenDate event image",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-12-11",
-    "discovery": {
-      "sourceId": "turn-turn-turn",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "white-eagle-saloon-flashback-new-years-eve-with-dj-non-2026-12-31",
     "title": "Flashback New Year’s Eve with DJ NoN",
     "subtitle": "Original event listing · editorial review",
@@ -74239,6 +74192,69 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-11-midnight-dark-scene-review"
+  },
+  {
+    "id": "auto-turn-turn-turn-2026-12-31-bd7f5be03643",
+    "title": "Dirt Twins + The Gutters + The Fur Coats + RLLRBLL",
+    "subtitle": "Best Friends NYE Party",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Current original venue bill lists live bands; no new genre inference.",
+    "startTimeKind": "show",
+    "startsAt": "2026-12-31T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "Turn! Turn! Turn!",
+    "address": "8 NE Killingsworth St, Portland, OR 97211",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Best Friends NYE Party. Current original OpenDate bill lists Dirt Twins, The Gutters, The Fur Coats and RLLRBLL; doors 8 PM, show 8:30 PM, 21+.",
+    "source": "Turn! Turn! Turn!",
+    "url": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Current original OpenDate event detail confirms stable provider ID 817030, same room/date, changed lineup and separate doors/show clocks.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Turn! Turn! Turn! · official OpenDate",
+        "url": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-11",
+    "discovery": {
+      "sourceId": "turn-turn-turn",
+      "method": "primary-source-collection"
+    },
+    "doorsAt": "2026-12-31T20:00:00-08:00",
+    "sourcePerformers": [
+      {
+        "name": "Dirt Twins",
+        "urls": []
+      },
+      {
+        "name": "The Gutters",
+        "urls": []
+      },
+      {
+        "name": "The Fur Coats",
+        "urls": []
+      },
+      {
+        "name": "RLLRBLL",
+        "urls": []
+      }
+    ],
+    "sourceBilling": "Dirt Twins + The Gutters + The Fur Coats + RLLRBLL",
+    "classificationSourceUrl": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030"
   },
   {
     "id": "the-get-down-the-motet-new-year-s-eve-2026-12-31",
@@ -79246,50 +79262,6 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://www.mcmenamins.com/events/280794-mission-theater-history-art-tour"
   },
   {
-    "id": "auto-atlantis-lounge-2027-01-03-05f827ccf03c",
-    "title": "FREE! Acoustic Song Sharing Circle",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-03T15:00:00-08:00",
-    "endsAt": null,
-    "venue": "Mississippi Pizza / Atlantis Lounge",
-    "address": "3552 N Mississippi Ave, Portland, OR 97227",
-    "neighborhood": "Mississippi",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Catherine and Eddie Murphy host this Edinburgh-style session with no stages or mics. A low-key round robin song and tune session, inviting musicians and singers to share music of any acoustic genre.",
-    "source": "Mississippi Pizza / Atlantis Lounge",
-    "url": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-18",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Mississippi Pizza / Atlantis Lounge",
-        "url": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-18",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "auto-discovery-2026-12-18",
-    "discovery": {
-      "sourceId": "atlantis-lounge",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "auto-alberta-street-pub-2027-01-03-afb4cc7a7340",
     "title": "HOT LOV'N JAZZ BABIES",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80552,6 +80524,52 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-havalina-2027-01-04-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-04T19:00:00-08:00",
+    "endsAt": "2027-01-04T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9"
   },
   {
     "id": "auto-als-den-2027-01-04-d6f3fb206cb9",
@@ -87500,6 +87518,55 @@ window.SHOWS_EVENTS = [
     "doorsAt": "2027-01-10T13:00:00-08:00"
   },
   {
+    "id": "auto-atlantis-lounge-2027-01-03-05f827ccf03c",
+    "title": "FREE! Acoustic Song Sharing Circle",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Venue describes participatory acoustic music and singing session; no genre inferred.",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-10T15:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Catherine and Eddie Murphy host a participatory round-robin acoustic song and tune session. Current original calendar and detail both list Jan 10, 3 PM, all ages and free admission; doors vs show not separately labeled.",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Original event-specific and venue calendar agree on Jan 10 date; Jan 3 absent. Exact prior ID and permalink retained; no separate recurrence inferred.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge · calendar",
+        "url": "https://mississippipizza.com/calendar/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-18",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-01-10-1a815dacb4f0",
     "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 1/10 — 3:30 PM show",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88376,6 +88443,52 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-havalina-2027-01-11-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-11T19:00:00-08:00",
+    "endsAt": "2027-01-11T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5"
   },
   {
     "id": "auto-als-den-2027-01-11-c839dd988821",
@@ -95201,6 +95314,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-havalina-2027-01-18-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-18T19:00:00-08:00",
+    "endsAt": "2027-01-18T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x"
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-01-18-415d942d9d17",
     "title": "AJ McLean Presents Alexander James : The Better Man Tour",
     "subtitle": "Source-discovered venue event · details need review",
@@ -95596,6 +95755,52 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
+  },
+  {
+    "id": "review-havalina-2027-01-19-the-great-st-johns-train-wreck-featuring-pete-krebs",
+    "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-19T19:00:00-08:00",
+    "endsAt": "2027-01-19T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Same named ensemble as previously reviewed original event.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Same named ensemble as previously reviewed original event.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg"
   },
   {
     "id": "auto-atlantis-lounge-2027-01-19-5cb1711e1525",
@@ -96730,6 +96935,53 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-havalina-2027-01-21-the-symposium",
+    "title": "The Symposium",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-21T19:00:00-08:00",
+    "endsAt": "2027-01-21T23:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Original description explicitly includes musicians and singers alongside writers and other artists; mixed format.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/pf4n6pwk7zph5zc",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/pf4n6pwk7zph5zc",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Original description explicitly includes musicians and singers alongside writers and other artists; mixed format.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/pf4n6pwk7zph5zc"
   },
   {
     "id": "auto-als-den-2027-01-21-850571727f04",
@@ -100997,6 +101249,53 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-havalina-2027-01-24-village-music-makers-sunday-spotlight",
+    "title": "Village Music Makers Sunday Spotlight",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Music",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-24T15:00:00-08:00",
+    "endsAt": "2027-01-24T17:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Original venue identifies a music-maker spotlight; format and roster unconfirmed.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/v63bd5tecwwglh0cfjxi9hf8cr9w1w-ljzdc-6kb8a",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/v63bd5tecwwglh0cfjxi9hf8cr9w1w-ljzdc-6kb8a",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Original venue identifies a music-maker spotlight; format and roster unconfirmed.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/v63bd5tecwwglh0cfjxi9hf8cr9w1w-ljzdc-6kb8a"
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-01-24-1da6e7a59f02",
     "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
     "subtitle": "Original venue listing · showtime verified",
@@ -101799,6 +102098,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-havalina-2027-01-25-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-25T19:00:00-08:00",
+    "endsAt": "2027-01-25T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b"
+  },
+  {
     "id": "auto-the-off-beat-2027-01-25-9525ae173c54",
     "title": "1/25 SECOND SHOW ADDED! Fifteen, All Girl Summer Fun Band, Divers (Benefit Show)",
     "subtitle": "Source-discovered venue event · details need review",
@@ -102170,6 +102515,52 @@ window.SHOWS_EVENTS = [
       "sourceId": "als-den",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-havalina-2027-01-26-the-great-st-johns-train-wreck-featuring-pete-krebs",
+    "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-26T19:00:00-08:00",
+    "endsAt": "2027-01-26T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Same named ensemble as previously reviewed original event.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg-ysycz",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg-ysycz",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Same named ensemble as previously reviewed original event.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg-ysycz"
   },
   {
     "id": "auto-the-off-beat-2027-01-26-31fabe60e0f2",
