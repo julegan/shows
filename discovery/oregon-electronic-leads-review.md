@@ -2,11 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**182 public table rows checked; 150 distinct relevant research leads (94 registered-venue, 56 new/unregistered venue), 5 date/weekday holds; 0 automatically approved.**
+**181 public table rows checked; 149 distinct relevant research leads (93 registered-venue, 56 new/unregistered venue), 5 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2026-12-29 | [Soul'd Out Presents: The Sean Holmes Band](https://www.ticketweb.com/event/the-sean-holmes-band-jack-london-revue-tickets/14374424) | Jack London Revue | Not categorized / Not listed | Registered venue; verify music format |
 | 2026-12-31 | [CloZee (Two Nights)](https://prod-nts-api.seeticketsusa.us/v1.0.0/promote/6c063591-14cf-4724-a038-a255de63c34c/clickthru) | The Melody Event Center | future bass, downtempo / Not listed | Electronic music lead; verify bill and format |
 | 2026-12-31 | [Dancemode Presents: Nye Family Rave](https://wl.eventim.us/event/dance-mode-noon-years-eve-family-rave/712648) | 116 Se Yamhill St | Not categorized / The Den Portland, Dancemode | Electronic music lead; verify bill and format |
 | 2026-12-31 | [Blade Rave](https://www.etix.com/ticket/p/78504675) | Hawthorne Theatre | Not categorized / Not listed | Registered venue; verify music format |
