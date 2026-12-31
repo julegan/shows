@@ -311,6 +311,19 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://bluediamondpdx.net/event/soul-cookin-2/2026-12-30/",
+      "titleHint": "Vintage Soul",
+      "source": "registry-blue-diamond",
+      "from": "https://bluediamondpdx.net/venue/blue-diamond/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2026-12-30",
+      "clockHint": "19:00",
+      "why": "2026-12-30 19:00 · Original visible card and scheduled Portland event schema agree; review bill and genre before publication",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://bluediamondpdx.net/series/kevin-selfes-blues-jam/",
       "titleHint": "Kevin Selfe&#8217;s Blues Jam",
       "source": "registry-blue-diamond",
@@ -543,6 +556,17 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://havalinapdx.com/events/annie-vergnetti-mathilda-7hl56-9g54p-6ww27-yn58h-kzw9m",
+      "titleHint": "View Event &#8594;",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "View Event &#8594; <article class=\"eventlist-event eventlist-event--past eve",
+      "rank": 14,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://havalinapdx.com/events/annie-vergnetti-mathilda-7hl56-9g54p-6ww27-yn58h-kzw9m-bhlf9",
       "titleHint": "Annie Vergnetti",
       "source": "registry-havalina",
@@ -554,6 +578,30 @@
       "why": "2027-01-23 21:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
       "rank": 16,
       "firstSeenOn": "2026-12-29"
+    },
+    {
+      "url": "https://havalinapdx.com/events/ap99rk23xcd6mn9-ddbp8-wm7eg-9hycf",
+      "titleHint": "View Event &#8594;",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "View Event &#8594; <article class=\"eventlist-event eventlist-event--past eve",
+      "rank": 14,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/ap99rk23xcd6mn9-ddbp8-wm7eg-9hycf-4hhh5",
+      "titleHint": "Dave Provost",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-02",
+      "clockHint": "21:00",
+      "why": "2027-01-02 21:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
     },
     {
       "url": "https://havalinapdx.com/events/arthur-c-lee-ns78s-6rkzr-p89fx-nln42-755ds-nl444-y5yf3-pag7c-m2yyr-hf5p2-95r4z-4fek6-cz35p-zc4g8-6cw2p",
@@ -569,6 +617,17 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://havalinapdx.com/events/arthur-c-lee-ns78s-6rkzr-p89fx-nln42-755ds-nl444-y5yf3-pag7c-m2yyr-hf5p2-95r4z-4fek6-cz35p-zc4g8-rmdz8",
+      "titleHint": "View Event &#8594;",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "View Event &#8594; <article class=\"eventlist-event eventlist-event--past eve",
+      "rank": 14,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://havalinapdx.com/events/chrissie-marie-co",
       "titleHint": "Chrissie Marie & Co",
       "source": "registry-havalina",
@@ -582,6 +641,28 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://havalinapdx.com/events/closed-for-christmas",
+      "titleHint": "View Event &#8594;",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "View Event &#8594; <article class=\"eventlist-event eventlist-event--past eve",
+      "rank": 14,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/dan-pelley-lmxyz-fscgx-5p6n5-wedbg-knr94-r43cd-32yd9-6k8b3-k5rcb-8yxgn-sksf8-4zrps-5xpce-rzwn3-2jdg4-elkn7",
+      "titleHint": "View Event &#8594;",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "View Event &#8594; <article class=\"eventlist-event eventlist-event--past eve",
+      "rank": 14,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://havalinapdx.com/events/dan-pelley-lmxyz-fscgx-5p6n5-wedbg-knr94-r43cd-32yd9-6k8b3-k5rcb-8yxgn-sksf8-4zrps-5xpce-rzwn3-drzj5",
       "titleHint": "Dan Pelley",
       "source": "registry-havalina",
@@ -593,6 +674,17 @@
       "why": "2027-01-17 19:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
       "rank": 16,
       "firstSeenOn": "2026-12-29"
+    },
+    {
+      "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7",
+      "titleHint": "Open Mic hosted by Johnny Franco",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "Open Mic hosted by Johnny Franco <li class=\"eventlist-meta-item",
+      "rank": 14,
+      "firstSeenOn": "2026-12-30"
     },
     {
       "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9",
@@ -658,6 +750,19 @@
       "why": "2027-01-23 13:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
       "rank": 16,
       "firstSeenOn": "2026-12-29"
+    },
+    {
+      "url": "https://havalinapdx.com/events/john-shipe-mike-walker-1-czg3n-f7gaw-3d6zk-c64cz-3ljlj-y59lw-4kd7j-w49cg-9lwl4",
+      "titleHint": "John Shipe & Mike Walker",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-10",
+      "clockHint": "19:00",
+      "why": "2027-01-10 19:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
     },
     {
       "url": "https://havalinapdx.com/events/josh-makosky",
@@ -777,6 +882,71 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://havalinapdx.com/events/portland-standard-time-3-7sk2r-xyfcw-l2rjf-brk8h-k72xf-e36yk-wpzw9-8cr6p",
+      "titleHint": "Portland Standard Time",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-16",
+      "clockHint": "15:00",
+      "why": "2027-01-16 15:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/redray-frazier-ezra-holbrook-1-bl8fp-ygknb-ptket-trxfl-6dnsp-n2t5w-fmhbr",
+      "titleHint": "Redray Frazier & Ezra Holbrook",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-15",
+      "clockHint": "18:00",
+      "why": "2027-01-15 18:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/rome-wood-presents-chad-evans-andi-lion-ms4ek-zf8ht-5c49w-y9kyz-ejkn8-jww7n-xxxey-785me-t9plc-gx37j-awfge-cnmy6-cah35-mm4an-cy3j7",
+      "titleHint": "Rome Woods Presents",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-27",
+      "clockHint": "19:00",
+      "why": "2027-01-27 19:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/sound-bucket",
+      "titleHint": "Sound Bucket",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-14",
+      "clockHint": "19:00",
+      "why": "2027-01-14 19:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/st-johns-yacht-club-1-yrtyd-hyn5f-wwax9-z2n85-r6cwn-ghwya-ybf67-36bst-jk9yp-edjp2-h3e8l-t582h",
+      "titleHint": "The Night Shift: A Monthly Sound Gathering with St. Johns Yacht Club",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-16",
+      "clockHint": "21:00",
+      "why": "2027-01-16 21:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://havalinapdx.com/events/the-great-north-string-band-pa9dc",
       "titleHint": "The Great North String Band",
       "source": "registry-havalina",
@@ -786,6 +956,93 @@
       "why": "The Great North String Band <li class=\"eventlist-meta-item",
       "rank": 17,
       "firstSeenOn": "2026-12-29"
+    },
+    {
+      "url": "https://havalinapdx.com/events/the-symposium-kmx43-59f7c-rda3j-ppdc3-tyhxl-72g94-bhpwd-jyzf5-xmz5n-thczn-ed5ne-9tpdc-h38kk-slbym-js93m-a94ty-mb9hm-5sw89-s5xxc-5pg3m-kc2nk-2x4ar-h6exp-elnww-slzyc-8kxga-ks4ab-nxn9d-m48pc-cza4c-glrlp",
+      "titleHint": "View Event &#8594;",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "artist's to showcase their work. Specifically in a low pressure environment and to facilitate community engagement and collaboration. View Event &#8594; <articl",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/the-tire-kickers-1-mmw4f-faez5",
+      "titleHint": "The Tire Kickers",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-16",
+      "clockHint": "18:00",
+      "why": "2027-01-16 18:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/v63bd5tecwwglh0cfjxi9hf8cr9w1w-ljzdc",
+      "titleHint": "Village Music Makers Sunday Spotlight",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "Village Music Makers Sunday Spotlight <li class=\"eventlist-meta-item",
+      "rank": 15,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/v63bd5tecwwglh0cfjxi9hf8cr9w1w-ljzdc-6kb8a",
+      "titleHint": "Village Music Makers Sunday Spotlight",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-24",
+      "clockHint": "15:00",
+      "why": "2027-01-24 15:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/van-riper",
+      "titleHint": "Van Riper",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-10",
+      "clockHint": "16:00",
+      "why": "2027-01-10 16:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/vince-radostitz-kacey-farrens-ezra-holbrook-9ylmj-s8bbk-n4mmp-jkbrp-z6nf3-w6l87-t43n6-hcade-bzfah-cefhh-jyetd-zga3w-h2d86-36axm-3ge6r-sd7nw-sj3zh-hr8hj-twf7b-md65c",
+      "titleHint": "Vince Radostitz",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-13",
+      "clockHint": "19:00",
+      "why": "2027-01-13 19:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://havalinapdx.com/events/will-morrison-pklzc-h89ck-wg8jf-nwsm4-ybhn5-l797g-d87gr-wd759-zbdms-da9dh-p6x8k",
+      "titleHint": "Will Morrison",
+      "source": "registry-havalina",
+      "from": "https://havalinapdx.com/events",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "dateHint": "2027-01-03",
+      "clockHint": "19:00",
+      "why": "2027-01-03 19:00 · Original visible date, local clocks and encoded export agree; verify music scope and artists before review",
+      "rank": 16,
+      "firstSeenOn": "2026-12-30"
     },
     {
       "url": "https://hogpdx.bandcamp.com/",
@@ -2190,6 +2447,17 @@
       "firstSeenOn": "2026-11-08"
     },
     {
+      "url": "https://www.etix.com/ticket/p/36551966/consider-this-with-rukaiyah-adams-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/36870809/mortified-5-pm-show-portland-alberta-rose-theatre?partner_id=100",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -3301,6 +3569,17 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://www.eventbrite.com/e/river-glen-hayley-lynn-and-john-badger-tickets-2005181085605",
+      "titleHint": "River Glen, Hayley Lynn and John Badger Thu, Jan 28 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> River Glen, Hayley Lynn and John Badger Thu, Jan 28 • 7:",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://www.eventbrite.com/e/runner-and-bobby-chicago-w-guests-tba-tickets-2006363909463?aff=oddtdtcreator",
       "titleHint": "Tickets",
       "source": "registry-kellys-olympian",
@@ -3312,6 +3591,50 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://www.eventbrite.com/e/sold-out-curtis-salgado-tickets-1999195045197",
+      "titleHint": "Sold Out! Curtis Salgado Fri, Nov 27 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> Sold Out! Curtis Salgado Fri, Nov 27 • 7:00 PM From $0.0",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/sold-out-curtis-salgado-tickets-1999195160542",
+      "titleHint": "Sold Out! Curtis Salgado Sat, Nov 28 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> Sold Out! Curtis Salgado Sat, Nov 28 • 7:00 PM From $0.0",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/sold-out-espacio-flamencotablao-flamenco-la-alcachofa-tickets-2002850066464",
+      "titleHint": "SOLD OUT: Espacio Flamenco/Tablao Flamenco la Alcachofa Sat, Nov 21 • 7:30 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> SOLD OUT: Espacio Flamenco/Tablao Flamenco la Alcachofa",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/sold-out-espacio-flamencotablao-flamenco-la-alcachofa-tickets-2004973614052",
+      "titleHint": "Sold Out! Espacio Flamenco/Tablao Flamenco la Alcachofa Sat, Dec 19 • 7:30 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> Sold Out! Espacio Flamenco/Tablao Flamenco la Alcachofa",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://www.eventbrite.com/e/soldiers-songs-and-voices-ssv-benefit-concert-tickets-2002850112602",
       "titleHint": "Soldiers Songs and Voices (SSV) Benefit Concert Sun, Nov 29 • 6:00 PM From $0.00",
       "source": "registry-artichoke-music",
@@ -3321,6 +3644,28 @@
       "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> Soldiers Songs and Voices (SSV) Benefit Concert Sun, Nov",
       "rank": 23,
       "firstSeenOn": "2026-12-29"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/swan-songs-presents-mojo-holler-and-jody-carroll-tickets-2002849054437",
+      "titleHint": "Swan Songs Presents: Mojo Holler and Jody Carroll Thu, Nov 19 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> Swan Songs Presents: Mojo Holler and Jody Carroll Thu, N",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/swan-songs-presents-paisley-and-the-firefly-by-milo-bender-and-willie-aron-tickets-2006470980716",
+      "titleHint": "Swan Songs Presents: Paisley and the Firefly by Milo Bender and Willie Aron Thu, Jan 21 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> Swan Songs Presents: Paisley and the Firefly by Milo Ben",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
     },
     {
       "url": "https://www.eventbrite.com/e/symmetry-w-dj-lampshade-shanghai-tunnel-bar-tickets-1999131582378?aff=ebdsoporgprofile",
@@ -3343,6 +3688,28 @@
       "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> <section style=\"--EventCardDetailsPadding:8px 8px 16px 1",
       "rank": 5,
       "firstSeenOn": "2026-11-06"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/the-bridge-with-samantha-henson-hosea-ako-and-tom-luba-tickets-2002394514897",
+      "titleHint": "THE BRIDGE with Samantha Henson, Hosea Ako and Tom Luba Thu, Dec 3 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> THE BRIDGE with Samantha Henson, Hosea Ako and Tom Luba",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/the-unfaithful-servants-tickets-2005595207254",
+      "titleHint": "The Unfaithful Servants Fri, Feb 19 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> The Unfaithful Servants Fri, Feb 19 • 7:00 PM From $0.00",
+      "rank": 17,
+      "firstSeenOn": "2026-12-30"
     },
     {
       "url": "https://www.eventbrite.com/e/tickets-going-fast-kristen-ford-and-max-hatt-edda-glass-tickets-2000895094089",
@@ -3653,6 +4020,72 @@
       "firstSeenOn": "2026-12-29"
     },
     {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-2hesf",
+      "titleHint": "old time jam aa6hm 3e9pw fsap6 tz32p tjlsh lz26h 2hesf",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "4\" data-title=\"Americana Happy Hour \">",
+      "rank": 5,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-8pdn8",
+      "titleHint": "old time jam aa6hm 3e9pw fsap6 tz32p tjlsh lz26h 8pdn8",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "4\" data-title=\"Americana Happy Hour \">",
+      "rank": 5,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-fe5hn",
+      "titleHint": "old time jam aa6hm 3e9pw fsap6 tz32p tjlsh lz26h fe5hn",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "ll\" data-title=\"Americana Happy Hour\">",
+      "rank": 5,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-gwzyr",
+      "titleHint": "old time jam aa6hm 3e9pw fsap6 tz32p tjlsh lz26h gwzyr",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "r\" data-title=\"Americana Happy Hour \">",
+      "rank": 5,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-ke685",
+      "titleHint": "old time jam aa6hm 3e9pw fsap6 tz32p tjlsh lz26h ke685",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "a\" data-title=\"Americana Happy Hour \">",
+      "rank": 5,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-wd6xz",
+      "titleHint": "old time jam aa6hm 3e9pw fsap6 tz32p tjlsh lz26h wd6xz",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "w\" data-title=\"Americana Happy Hour \">",
+      "rank": 5,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
       "url": "https://www.hostelcafepdx.com/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-btthg-85jn9-wmsdh-wpxy7-kbenr-9fnll",
       "titleHint": "americana happy hour nhexe n4snb znanp jcjpg btthg 85jn9 wmsdh wpxy7 kbenr 9fnll",
       "source": "registry-hostel-cafe",
@@ -3706,6 +4139,39 @@
       "why": "ive Music & Open Mic- (Copy)\"> <a href=\"/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-btthg-85jn9-wmsdh-wpxy7-kbenr-lhra4\" class=\"ev",
       "rank": 11,
       "firstSeenOn": "2026-12-29"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-btthg-85jn9-wmsdh-wpxy7-kbenr-wzm34",
+      "titleHint": "americana happy hour nhexe n4snb znanp jcjpg btthg 85jn9 wmsdh wpxy7 kbenr wzm34",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "itle=\"Live Music & Open Mic-\"> <a href=\"/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-btthg-85jn9-wmsdh-wpxy7-kbenr-wzm34\" class=\"ev",
+      "rank": 11,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-btthg-85jn9-wmsdh-wpxy7-kbenr-ybdem",
+      "titleHint": "americana happy hour nhexe n4snb znanp jcjpg btthg 85jn9 wmsdh wpxy7 kbenr ybdem",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "itle=\"Live Music & Open Mic-\"> <a href=\"/event-schedule/2026/1/3/americana-happy-hour-nhexe-n4snb-znanp-jcjpg-btthg-85jn9-wmsdh-wpxy7-kbenr-ybdem\" class=\"ev",
+      "rank": 11,
+      "firstSeenOn": "2026-12-30"
+    },
+    {
+      "url": "https://www.hostelcafepdx.com/event-schedule/2026/2/28/portland-timbers-watch-party-baykg-zdymg-3s3ne-672xs-sxp97",
+      "titleHint": "portland timbers watch party baykg zdymg 3s3ne 672xs sxp97",
+      "source": "registry-hostel-cafe",
+      "from": "https://www.hostelcafepdx.com/event-schedule",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "tle=\"Live Music & Open Mic- \">",
+      "rank": 4,
+      "firstSeenOn": "2026-12-30"
     },
     {
       "url": "https://www.instagram.com/fallingdovesmusic",
