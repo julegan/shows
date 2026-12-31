@@ -2,11 +2,11 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-30",
+  "sourceCheckedAt": "2026-12-31",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2907,
-  "addedOccurrences": 46,
-  "batchId": "auto-discovery-2026-12-30-194",
+  "totalOccurrences": 2910,
+  "addedOccurrences": 3,
+  "batchId": "auto-discovery-2026-12-31-195",
   "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
@@ -488,11 +488,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "review-2026-12-30-qa-reconciliation",
       "addedOccurrences": 50
+    },
+    {
+      "batchId": "auto-discovery-2026-12-30-194",
+      "addedOccurrences": 46
     }
   ],
   "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 1222
+  "musicOccurrences": 1224
 };
 window.SHOWS_EVENTS = [
   {
@@ -81688,6 +81692,66 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Sunny South Bluegrass Band"
   },
   {
+    "id": "auto-the-1905-2027-01-06-00e173000012",
+    "title": "Christopher Brown Quartet — 6:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-06T18:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50656 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $30 | ALL AGES Christopher Brown - drums John Nastos - sax Greg Goebel - piano Garrett Baxter - bass Christopher Brown is an acclaimed musician, composer, bandleader, and educator who seeks to be a voice within the advocacy of Jazz and Ameri",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13896/2027-01-06",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13896/2027-01-06",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": [
+          "Jazz"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13896/chris-brown-6.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13896/2027-01-06",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50656",
+    "sourceShowId": "13896",
+    "addedIn": "auto-discovery-2026-12-31",
+    "discovery": {
+      "sourceId": "the-1905",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-als-den-2027-01-06-abd2cbedfbf6",
     "title": "Fresh Faces Showcase",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88929,6 +88993,59 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-06",
     "discovery": {
       "sourceId": "showdown",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-coffin-club-2027-01-12-86342d9f3642",
+    "title": "BURLYNOMICON",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-12T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "The Coffin Club",
+    "address": "421 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. VenuePilot official announced-event API startTime; editorial show/doors confirmation required Official VenuePilot event listing. The best way to ring in a new chapter is to indulge in darkly decadent performance art…and Burlynomicon brings you the best of that, 10 months out of the year! Start 2027 off right by joining us on Tuesday, January 12 at The Coffin! 2027 SEASON ",
+    "source": "The Coffin Club",
+    "url": "https://tickets.venuepilot.com/e/burlynomicon-january-2027-01-12-the-coffin-portland-94e06c",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "The Coffin Club",
+        "url": "https://tickets.venuepilot.com/e/burlynomicon-january-2027-01-12-the-coffin-portland-94e06c",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/files.venuepilot.com/attachments/thumb_88531-1534242454d583bd09aec22075a1fc4522b757dc88bdfef3abb26609e0d68f89.png",
+      "sourceUrl": "https://tickets.venuepilot.com/e/burlynomicon-january-2027-01-12-the-coffin-portland-94e06c",
+      "origin": "official-event-page",
+      "credit": "full cast collage.png",
+      "usageApproved": null
+    },
+    "sourceEventId": "211316",
+    "sourceCalendar": "venuepilot-3434",
+    "addedIn": "auto-discovery-2026-12-31",
+    "discovery": {
+      "sourceId": "coffin-club",
       "method": "primary-source-collection"
     }
   },
@@ -109808,7 +109925,14 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-26-deep-live-music-coverage",
-    "doorsAt": "2027-02-05T18:30:00-08:00"
+    "doorsAt": "2027-02-05T18:30:00-08:00",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/28586_701x397.62101790706095.jpg?v=1790706096",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/gl9e7nm7x5",
+      "origin": "official-event-page",
+      "credit": "High Limit Room via Afton Tickets",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-white-eagle-saloon-2027-02-05-4ac37d156bce",
@@ -109909,6 +110033,63 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-10",
     "discovery": {
       "sourceId": "turn-turn-turn",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-twilight-2027-02-05-ad752cf7b0fa",
+    "title": "King Ghidorah w/ The Exploding Whales, The Misery Science, River City Ruin",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "sourcePerformers": [
+      {
+        "name": "King Ghidorah w/ The Exploding Whales, The Misery Science, River City Ruin",
+        "urls": []
+      }
+    ],
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-05T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Twilight Cafe and Bar",
+    "address": "832 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Central Eastside",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Twilight publishes this as performance start Official Twilight event schema",
+    "source": "Twilight Cafe and Bar",
+    "url": "https://www.twilightcafeandbar.com/event/470566/king-ghidorah-w-the-exploding-whales-the-misery-science-river-city-ruin",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Twilight Cafe and Bar",
+        "url": "https://www.twilightcafeandbar.com/event/470566/king-ghidorah-w-the-exploding-whales-the-misery-science-river-city-ruin",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://files.holdmyticket.com/image/upload/q_68,dn_72,f_auto/v6/uploads/flyers2/jz970c1q0xrmknzfhq4u.jpg",
+      "sourceUrl": "https://www.twilightcafeandbar.com/event/470566/king-ghidorah-w-the-exploding-whales-the-misery-science-river-city-ruin",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-12-31",
+    "discovery": {
+      "sourceId": "twilight",
       "method": "primary-source-collection"
     }
   },
@@ -110919,7 +111100,14 @@ window.SHOWS_EVENTS = [
       }
     ],
     "addedIn": "2026-12-26-independent-live-coverage",
-    "doorsAt": "2027-02-06T11:30:00-08:00"
+    "doorsAt": "2027-02-06T11:30:00-08:00",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/30063_701x397.59001797876717.jpg?v=1797876718",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/27x0377dxd",
+      "origin": "official-event-page",
+      "credit": "High Limit Room via Afton Tickets",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-alberta-rose-theatre-2027-02-06-d2c2442bb0c6",
@@ -117965,7 +118153,14 @@ window.SHOWS_EVENTS = [
       "sourceId": "sos-booking",
       "method": "primary-source-collection"
     },
-    "doorsAt": "2027-02-18T18:30:00-08:00"
+    "doorsAt": "2027-02-18T18:30:00-08:00",
+    "artwork": {
+      "url": "https://cdn2.aftontickets.com/event_images/30061_701x397.65161797395805.jpg?v=1797395805",
+      "sourceUrl": "https://aftontickets.com/event/buyticket/8qj4d446jm",
+      "origin": "official-event-page",
+      "credit": "High Limit Room via Afton Tickets",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-aladdin-theater-2027-02-18-021b65e9d68a",
