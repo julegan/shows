@@ -35,6 +35,16 @@ jobs:
           node --check scripts/backfill-artwork.js
           node tests/artwork.js
 
+      - name: Validate historical retention audit
+        run: node tests/history-audit.js
+      - name: Report historical retention changes for review
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          node scripts/audit-history.js --baseline-ref "$BASE_SHA" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Validate Wilfs original calendar export boundaries
         run: node tests/wilfs-calendar-export.js
 
