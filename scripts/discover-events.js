@@ -284,6 +284,7 @@ function extract(item,src,now){
   description:"Automatically discovered from a primary venue or promoter listing. "+tidy(item.timeEvidence||"The listed time may mean doors instead of performance; confirm with organizer.")+" "+tidy(item.description||item.excerpt||item.body||""),
   source:src.name,url,icon:category==="Music"?"♫":"◇",sourceCheckedAt:asof,verificationMethod:"Automated venue data; editorial date, time, event type and cancellation verification required",
   ...(item.venueLocationEvidence?{venueLocationEvidence:item.venueLocationEvidence}:{}),
+  ...(src.adapter==="jack-london-original-html"&&item.verifiedOriginalCancellation===true?{eventStatus:"canceled",sourceCancellationEvidence:"Exact original venue detail TicketWeb link marked Cancelled"}:{}),
   sourceCategories:cat,sources:[{name:src.name,url,kind:"organizer",checkedAt:asof,originalCategories:cat},...(src.adapter==="lonely-god-original"&&lonely.eventUrl(item.organizerUrl)?[{name:"Lonely God original promoter detail",url:lonely.eventUrl(item.organizerUrl),kind:"promoter",checkedAt:asof,originalCategories:cat}]:[])],
   ...(item.artwork?{artwork:item.artwork}:{}),
    ...(item.sourceArtworkUrl?{sourceArtworkUrl:item.sourceArtworkUrl}:{}),
@@ -419,6 +420,7 @@ function reconcile(existing,records){
   }
   const e=x.event,day=e.startsAt.slice(0,10),source=e.discovery?.sourceId;
   const identity=eventIdentity(e,source);
+  if(e.sourceCancellationEvidence){held.push({sourceId:source,hold:"Explicit original cancellation; existing occurrence review only",title:e.title,url:e.url,date:day,venue:e.venue});continue;}
   if(mcRooms.ROOMS[source]){
    const id=mcRoomId(e),matches=id?[...existing,...accepted].filter(v=>mcRoomId(v)===id):[];
    if(observedRooms.get(id)>1||matches.length){
