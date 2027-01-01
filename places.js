@@ -481,5 +481,19 @@ window.SHOWS_PLACES = [
     ],
     "editorialPreference": "scene",
     "calendarUrl": "https://www.hostelcafepdx.com/event-schedule"
+  },
+  {
+    "id": "kennedy-school-gymnasium",
+    "name": "Kennedy School Gymnasium",
+    "aliases": [],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://www.mcmenamins.com/kennedy-school/gymnasium"
+  },
+  {
+    "id": "kennedy-school-honors-bar",
+    "name": "Kennedy School Honors Bar",
+    "aliases": [],
+    "editorialPreference": "scene",
+    "calendarUrl": "https://www.mcmenamins.com/kennedy-school/honors-bar"
   }
 ];
