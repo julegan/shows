@@ -49,6 +49,12 @@ function proposeCorrections(approved,observations,{today,sources=registry}={}){
   if(rows.length!==1||!rows[0].event||approvedByUrl.get(url)?.length!==1)continue;
   const previous=approvedByUrl.get(url)[0],incoming=rows[0].event;
   const oldSource=sourceOf(previous,sources),newSource=sourceOf(incoming,sources);
+  // A canceled ticket link on an independently matched original JLR detail
+  // marks only that exact existing venue occurrence, never another booking.
+  if(oldSource?.id==="jack-london-revue"&&newSource?.id===oldSource.id&&previous.id&&previous.venue===incoming.venue&&previous.address===incoming.address&&norm(previous.title)===norm(incoming.title)&&incoming.sourceCheckedAt===today&&incoming.discovery?.verifiedOriginalShowTime===true&&incoming.discovery?.method==="primary-source-collection"&&incoming.eventStatus==="canceled"&&incoming.sourceCancellationEvidence==="Exact original venue detail TicketWeb link marked Cancelled"&&previous.eventStatus!=="canceled"&&previous.startsAt.slice(0,10)===incoming.startsAt.slice(0,10)&&previous.startsAt.slice(0,10)>=today){
+   const event={...previous,eventStatus:"canceled",statusReview:"Exact original Jack London Revue event ticket is marked Cancelled; this affects this venue occurrence only.",sourceCheckedAt:today,verificationMethod:"Review-only exact original venue cancellation evidence",sources:incoming.sources};
+   details.push({id:previous.id,title:previous.title,venue:previous.venue,url,fields:["eventStatus: canceled"],event});continue;
+  }
   const moved=roomRelocation(previous,incoming,today,sources);
   if(moved){details.push({id:previous.id,title:previous.title,venue:previous.venue,url,fields:["venue → "+moved.venue,"address","doorsAt","original evidence"],event:moved});continue;}
   const changed=previous.startsAt!==incoming.startsAt||norm(previous.title)!==norm(incoming.title)||previous.venue!==incoming.venue;
@@ -128,7 +134,7 @@ function renderReview(result){
  lines.push("","## Strict boundaries","",
   "- Explicit original year/day, room, full showtime distinct from doors, and an official ticket permalink.",
   "- The source identity, title, venue and address must match the existing event exactly.",
-  "- Same-day time changes up to 120 minutes only. Cancellations, date changes and ambiguous moves stay held. Only narrowly corroborated same-ticket Lonely God relocations may propose a venue change.",
+  "- Same-day time changes up to 120 minutes only. Date changes and ambiguous cancellations/moves stay held. Only exact original Jack London venue-ticket cancellation evidence can propose canceled status. Only narrowly corroborated same-ticket Lonely God relocations may propose a venue change.",
   "- Preserve stable event IDs, descriptions, artist styles and all other approved editorial fields.",
   "- No assumption that an event absent from the original feed is canceled.",
   "- Unresolved source disagreements are retained in the uploaded source-change review report.","");
