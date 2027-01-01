@@ -86,3 +86,13 @@ const turnOld=make(turn,"turn","Turn! Turn! Turn!","https://app.opendate.io/e/ex
 const turnNew={...turnOld,startTimeKind:"show",sourceCheckedAt:"2027-01-01",startsAt:"2027-01-01T20:30:00-08:00",doorsAt:"2027-01-01T20:00:00-08:00"};
 const corrected=proposeCorrections([turnOld],[{event:turnNew}],{today:"2027-01-01"});assert.equal(corrected.proposals.length,1);assert.equal(corrected.events[0].doorsAt,turnNew.doorsAt);
 const moved=proposeCorrections([turnOld],[{event:{...turnNew,venue:"Different room"}}],{today:"2027-01-01"});assert.equal(moved.proposals.length,0);assert.equal(moved.holds.length,1);assert(renderReview(moved).includes("Next evidence needed"));
+
+const lg=sources.find(s=>s.id==="lonely-god"), ticket="https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912", prom="https://www.lonelygodpdx.com/events/kimaya-diggs-w-lexie-les-aisles";
+const from=make(lg,"kimaya","LaVerne's",ticket,"2027-01-18T19:30:00-08:00",{address:"700 NE Dekum St, Portland, OR",doorsAt:"2027-01-18T19:00:00-08:00",sources:[{kind:"promoter",url:prom}]});
+const to={...from,venue:"Swan Dive",address:"727 SE Grand Ave, Portland, OR",startTimeKind:"show",sourceCheckedAt:"2027-01-01",venueLocationEvidence:{city:"Portland",region:"OR"},sources:[{kind:"promoter",url:prom,checkedAt:"2027-01-01"},{kind:"organizer",url:ticket,checkedAt:"2027-01-01"}]};
+const mv=proposeCorrections([from],[{event:to}],{today:"2027-01-01"});assert.equal(mv.details.length,1);assert.equal(mv.events[0].id,from.id);assert.equal(mv.events[0].venue,"Swan Dive");assert.equal(mv.events[0].movedFrom,"LaVerne's");
+assert.equal(proposeCorrections([from],[{event:{...to,sources:to.sources.slice(0,1)}}],{today:"2027-01-01"}).details.length,0);
+const oldJack=make(jack,"oldjack","Jack London Revue","https://www.jacklondonrevue.com/tm-event/kimaya-diggs/","2027-01-18T20:00:00-08:00");
+const canceled={...oldJack,sourceCheckedAt:"2027-01-01",eventStatus:"canceled",sourceCancellationEvidence:"Exact original venue detail TicketWeb link marked Cancelled",sources:[{kind:"organizer",url:oldJack.url,checkedAt:"2027-01-01"}]};
+const cx=proposeCorrections([oldJack],[{event:canceled}],{today:"2027-01-01"});assert.equal(cx.details.length,1);assert.equal(cx.events[0].eventStatus,"canceled");assert.equal(cx.events[0].id,oldJack.id);
+assert.equal(proposeCorrections([oldJack],[{event:{...canceled,sourceCancellationEvidence:undefined}}],{today:"2027-01-01"}).details.length,0);
