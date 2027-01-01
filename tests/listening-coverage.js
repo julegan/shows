@@ -286,7 +286,7 @@ for (const [id,name,type,num,url,profile,own] of secondBatch) {
   assert(!program.prepare([{...event,title:"Changed bill"}])[0].musicLineup?.some(a=>a.artistId==="fake-dust-pdx"));
 }
 {
-  const event=make("auto-turn-turn-turn-2026-12-31-bd7f5be03643",{"title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL", "venue": "Turn! Turn! Turn!", "startsAt": "2026-12-31T20:00:00-08:00", "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030"});
+  const event=make("auto-turn-turn-turn-2026-12-31-bd7f5be03643",{"title": "Dirt Twins + The Gutters + The Fur Coats + RLLRBLL", "venue": "Turn! Turn! Turn!", "startsAt": "2026-12-31T20:30:00-08:00", "url": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030"});
   assert(program.prepare([event])[0].musicLineup.some(a=>a.artistId==="the-fur-coats-pdx" && program.playerType(a)));
   assert(!program.prepare([{...event,title:"Changed bill"}])[0].musicLineup?.some(a=>a.artistId==="the-fur-coats-pdx"));
 }
@@ -864,7 +864,7 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert(each.reviewed); assert.equal(each.acts.find(x=>x.name==="Each Both").status,"embed-needed");
  assert.equal(each.playable.length,0,"A verified artist release URL does not establish a player ID");
  const dirt=a.events.find(e=>e.id==="auto-turn-turn-turn-2026-12-31-bd7f5be03643");
- assert.equal(dirt.playable.length,4); assert(dirt.playable.some(x=>x.artistId==="dirt-twins-pdx"));
+ assert.equal(dirt.playable.length,3); assert(!dirt.playable.some(x=>x.artistId==="sad-horse-pdx")); assert(dirt.acts.some(x=>x.name==="The Gutters"&&x.status==="identity-hold")); assert(dirt.playable.some(x=>x.artistId==="dirt-twins-pdx"));
  const sean=a.events.find(e=>e.id==="auto-jack-london-revue-2026-12-29-d3a54ad007e5");
  assert(sean.playable.some(x=>x.artistId==="renato-caranto-pdx"),"Verified solo artist player is reused on the other exact reviewed bill");
 }
@@ -1217,7 +1217,8 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  }
  const audit=replay(snapshot,"2026-12-27");
  assert.equal(audit.windows.P1.withPlayer,44);
- assert.equal(audit.windows.P1.playableArtistOccurrences,79);
+ // Dec 31 original bill replacement removes exactly one former performer player.
+ assert.equal(audit.windows.P1.playableArtistOccurrences,78);
  assert.equal(audit.windows.P1.actionableEmbedArtistOccurrences,4);
  for(const [id,artistId] of specs){
   const row=audit.events.find(e=>e.id===id);
@@ -1524,4 +1525,18 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  assert(additions.filter(e=>e.venue==="The Goodfoot"&&e.title!=="Patterns Fly with MAE.SUN").every(e=>e.startTimeKind==="doors"));
  assert.equal(additions.find(e=>e.title==="A Night with Joeski").endsAt,null);
  console.log("PASS — Dec 30 explicit Coffin timing, original Blue Diamond reconciliation and 50 dated original music records");
+}
+
+// Dec 31 same provider occurrence can have simultaneous bill and clock corrections.
+{
+ const fs=require("node:fs"),{parseFile}=require("../scripts/discover-events");
+ const rows=parseFile(fs.readFileSync(require("node:path").join(__dirname,"../events.js"),"utf8")).events;
+ const event=rows.find(e=>e.id==="auto-turn-turn-turn-2026-12-31-bd7f5be03643");
+ assert.equal(event.title,"Dirt Twins + The Gutters + The Fur Coats + RLLRBLL");assert.equal(event.startsAt,"2026-12-31T20:30:00-08:00");assert.equal(event.doorsAt,"2026-12-31T20:00:00-08:00");assert.equal(event.startTimeKind,"show");assert.equal(event.age,"21+");
+ assert.equal(event.url,"https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030");assert.equal(rows.filter(e=>e.url.endsWith("-817030")).length,1);
+ assert(!program.prepare([event])[0].musicLineup.some(a=>a.artistId==="sad-horse-pdx"));
+ const circle=rows.find(e=>e.id==="auto-atlantis-lounge-2027-01-03-05f827ccf03c");
+ assert.equal(circle.startsAt,"2027-01-10T15:00:00-08:00");assert.equal(circle.age,"All ages");assert.equal(rows.filter(e=>e.url===circle.url).length,1);
+ const fresh=rows.filter(e=>e.addedIn==="review-2026-12-31-qa-reconciliation"); assert.equal(fresh.length,8);assert.equal(new Set(fresh.map(e=>e.url)).size,8);
+ assert.equal(fresh.filter(e=>e.title.startsWith("Open Mic")&&e.startTimeKind==="show").length,4);
 }

@@ -1653,7 +1653,7 @@
   "auto-atlantis-lounge-2027-01-03-05f827ccf03c": {
     "title": "FREE! Acoustic Song Sharing Circle",
     "venue": "Mississippi Pizza / Atlantis Lounge",
-    "date": "2027-01-03",
+    "date": "2027-01-10",
     "eventUrl": "https://mississippipizza.com/event/free-acoustic-song-sharing-circle-2/",
     "styles": [],
     "types": [
@@ -9799,16 +9799,16 @@
     ]
   },
   "auto-turn-turn-turn-2026-12-31-bd7f5be03643": {
-    "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
+    "title": "Dirt Twins + The Gutters + The Fur Coats + RLLRBLL",
     "venue": "Turn! Turn! Turn!",
     "date": "2026-12-31",
-    "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+    "url": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030",
     "artists": [
       "the-fur-coats-pdx"
     ],
     "remaining": [
       "Dirt Twins",
-      "Sad Horse",
+      "The Gutters",
       "RLLRBLL"
     ]
   }
@@ -16211,17 +16211,17 @@
   "occurrences": [
     {
       "id": "auto-turn-turn-turn-2026-12-31-bd7f5be03643",
-      "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
+      "title": "Dirt Twins + The Gutters + The Fur Coats + RLLRBLL",
       "venue": "Turn! Turn! Turn!",
-      "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+      "url": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030",
       "date": "2026-12-31"
     }
   ],
   "scope": "music",
-  "sourceUrl": "https://www.lonelygodpdx.com/events/dirt-twins-the-fur-coats-sad-horse-rllrbll/",
-  "checkedAt": "2026-12-27",
+  "sourceUrl": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030",
+  "checkedAt": "2026-12-31",
   "rosterComplete": true,
-  "notes": "Original promoter confirms four named acts.",
+  "notes": "Current original OpenDate detail 817030 confirms four acts; The Gutters replaces Sad Horse.",
   "acts": [
     {
       "name": "Dirt Twins",
@@ -16238,11 +16238,11 @@
       "checkedAt": "2026-12-22"
     },
     {
-      "artistId": "sad-horse-pdx",
-      "name": "Sad Horse",
-      "status": "link-verified",
-      "researchUrl": "https://sadhorse.bandcamp.com/album/greatest-hits",
-      "checkedAt": "2026-12-22"
+      "name": "The Gutters",
+      "status": "identity-hold",
+      "researchUrl": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030",
+      "note": "Current original bill names The Gutters; catalog identity and player not yet verified.",
+      "checkedAt": "2026-12-31"
     },
     {
       "artistId": "rllrbll-pdx",
