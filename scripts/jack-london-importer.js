@@ -79,12 +79,13 @@ function detail(html,item){
  const norm=v=>clean(v).toLowerCase().replace(/[^a-z0-9]+/g,"");
  if(norm(title)!==norm(item.title))return fail("Original event title does not match roster");
  if(/\b(?:postponed|canceled|cancelled|rescheduled|moved to|vip upgrade)\b/i.test(title))return fail("Changed-status/add-on event");
+ const cancelled=[...body.matchAll(/<a\b[^>]*href=["\'](https:\/\/www\.ticketweb\.com\/[^"\']+)["\'][^>]*>([\s\S]*?)<\/a>/gi)].some(m=>/^cancel(?:l)?ed$/i.test(clean(m[2])));
  const image=body.match(/<img[^>]*class="event-img original"[^>]*src="([^"]+)"/i)?.[1];
  const artwork=art(image,url);
  const description=clean(body.match(/<div class="tw-description">([\s\S]*?)<\/div>/i)?.[1],450);
  const originalMusic=!/\b(?:cabaret|burly[\s-]?q|burlesque|comedy|trivia|karaoke|bingo)\b/i.test(title)&&
   /\b(?:live music|live band|jazz orchestra|live jazz|music concert)\b/i.test(description);
- return {title,fullUrl:url,venue:"Jack London Revue",startDate:when,sourceVerifiedMusic:originalMusic,verifiedOriginalShowTime:true,
+ return {title,fullUrl:url,venue:"Jack London Revue",startDate:when,sourceVerifiedMusic:originalMusic,verifiedOriginalShowTime:true,...(cancelled?{verifiedOriginalCancellation:true}:{}),
   timeEvidence:"Original JLR event detail verifies full date, venue and showtime separately from doors; the date and clocks match the first-party roster.",
   description:"Original venue event: "+description,
   ...(artwork?{artwork}:{})};
