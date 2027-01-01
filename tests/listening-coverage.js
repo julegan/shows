@@ -1217,7 +1217,8 @@ console.log("PASS — exact Coffin Club NYE featuring, common doors time, status
  }
  const audit=replay(snapshot,"2026-12-27");
  assert.equal(audit.windows.P1.withPlayer,44);
- assert.equal(audit.windows.P1.playableArtistOccurrences,79);
+ // Dec 31 original bill replacement removes exactly one former performer player.
+ assert.equal(audit.windows.P1.playableArtistOccurrences,78);
  assert.equal(audit.windows.P1.actionableEmbedArtistOccurrences,4);
  for(const [id,artistId] of specs){
   const row=audit.events.find(e=>e.id===id);
