@@ -23,6 +23,22 @@ function sourceOf(e,sources=registry){
  const url=spec.check(e.url,e.venue);
  return address&&e.address===address&&url&&normalizeUrl(url)===normalizeUrl(e.url)?{id,source}:null;
 }
+// Only Lonely God's two independently checked original scheduled pages may
+// propose a same-ticket room relocation. No inferred cancellation, new ID, or
+// transfer of former-room artwork. Unknown latest data remains unknown.
+const lonely=require("./lonely-god-importer");
+function roomRelocation(previous,incoming,today,sources){
+ const source=sources.find(s=>s.id==="lonely-god");
+ const exact=lonely.ticketUrl(previous.url),next=lonely.ticketUrl(incoming.url);
+ if(source?.status!=="pilot-enabled"||source.adapter!=="lonely-god-original"||!exact||exact!==next||previous.venue===incoming.venue||!previous.id||previous.source!==source.name||incoming.source!==source.name||previous.discovery?.sourceId!==source.id||incoming.discovery?.sourceId!==source.id||incoming.discovery?.method!=="primary-source-collection"||incoming.discovery?.verifiedOriginalShowTime!==true||incoming.sourceCheckedAt!==today||norm(incoming.title)!==norm(previous.title)||previous.statusReview||incoming.statusReview||status.test([previous.title,incoming.title,previous.eventStatus,incoming.eventStatus].join(" "))||!stamp.test(previous.startsAt)||!stamp.test(incoming.startsAt)||previous.startsAt!==incoming.startsAt||previous.startsAt.slice(0,10)<today||incoming.startTimeKind!=="show"||!stamp.test(incoming.doorsAt)||incoming.doorsAt.slice(0,10)!==incoming.startsAt.slice(0,10)||Date.parse(incoming.doorsAt)>Date.parse(incoming.startsAt)||previous.doorsAt&&previous.doorsAt!==incoming.doorsAt||incoming.venueLocationEvidence?.city!=="Portland"||incoming.venueLocationEvidence?.region!=="OR"||!incoming.address||incoming.address===previous.address||!incoming.venue)return null;
+ const promoter=incoming.sources?.find(s=>s.kind==="promoter"&&lonely.eventUrl(s.url)&&s.checkedAt===today);
+ const ticket=incoming.sources?.find(s=>s.kind==="organizer"&&lonely.ticketUrl(s.url)===next&&s.checkedAt===today);
+ const prior=previous.sources?.find(s=>s.kind==="promoter"&&lonely.eventUrl(s.url)===lonely.eventUrl(promoter?.url));
+ if(!promoter||!ticket||!prior)return null;
+ const corrected={...previous,venue:incoming.venue,address:incoming.address,neighborhood:incoming.neighborhood,venueLocationEvidence:incoming.venueLocationEvidence,movedFrom:previous.venue,doorsAt:incoming.doorsAt,startTimeKind:"show",sources:incoming.sources,sourceCheckedAt:today,description:incoming.description,verificationMethod:"Review proposal: exact original promoter and same public scheduled OpenDate ticket independently confirm new Portland room and unchanged show clock",sourceDetailsReview:{status:"source-confirmed",sourceId:source.id,sourceUrl:next,checkedAt:today,fields:["venue","address","neighborhood","doorsAt","sources"],evidence:"Current original promoter and ticket confirm identical event, date and time at new Portland room"}};
+ delete corrected.artwork;
+ return corrected;
+}
 function proposeCorrections(approved,observations,{today,sources=registry}={}){
  if(!Array.isArray(approved)||!Array.isArray(observations)||!/^20\d\d-\d\d-\d\d$/.test(today||""))
   throw Error("Correction planning requires original records and current Pacific date");
@@ -33,6 +49,8 @@ function proposeCorrections(approved,observations,{today,sources=registry}={}){
   if(rows.length!==1||!rows[0].event||approvedByUrl.get(url)?.length!==1)continue;
   const previous=approvedByUrl.get(url)[0],incoming=rows[0].event;
   const oldSource=sourceOf(previous,sources),newSource=sourceOf(incoming,sources);
+  const moved=roomRelocation(previous,incoming,today,sources);
+  if(moved){details.push({id:previous.id,title:previous.title,venue:previous.venue,url,fields:["venue → "+moved.venue,"address","doorsAt","original evidence"],event:moved});continue;}
   const changed=previous.startsAt!==incoming.startsAt||norm(previous.title)!==norm(incoming.title)||previous.venue!==incoming.venue;
   const hold=reason=>{if(changed)holds.push({id:previous.id,title:previous.title,venue:previous.venue,url,reason});};
   if(!oldSource||!newSource||oldSource.id!==newSource.id){hold("No supported exact original source/detail attestation; independently recheck original event and venue calendar");continue;}
@@ -102,7 +120,7 @@ function renderReview(result){
  for(const p of result.proposals)lines.push("| "+(p.venue+" — "+p.title).replace(/\|/g,"/")+" | "+p.previousStartsAt+" | "+p.observedStartsAt+" | "+p.url+" |");
  if(!result.proposals.length)lines.push("| No safe corrections this run | — | — | — |");
  lines.push("","## Same-clock original detail proposals","",
-  "**Proposed detail enrichments: "+(result.details?.length||0)+"**. Missing fields only; no change in event identity or clock, no source freshness reset.","",
+  "**Proposed detail enrichments: "+(result.details?.length||0)+"**. Missing metadata and strictly verified same-ticket room relocation proposals. Stable IDs; no automatic publication.","",
   "| Event | Newly confirmed details | Original evidence |","| --- | --- | --- |");
  for(const row of result.details||[])lines.push("| "+(row.venue+" — "+row.title).replace(/\|/g,"/")+" | "+row.fields.join(", ")+" | "+row.url+" |");
  lines.push("","## Held exact-link changes requiring review","","| Event | Next evidence needed | Original link |","| --- | --- | --- |");
@@ -110,7 +128,7 @@ function renderReview(result){
  lines.push("","## Strict boundaries","",
   "- Explicit original year/day, room, full showtime distinct from doors, and an official ticket permalink.",
   "- The source identity, title, venue and address must match the existing event exactly.",
-  "- Same-day time changes up to 120 minutes only. Cancellations, venue changes, event date changes and status ambiguity stay held.",
+  "- Same-day time changes up to 120 minutes only. Cancellations, date changes and ambiguous moves stay held. Only narrowly corroborated same-ticket Lonely God relocations may propose a venue change.",
   "- Preserve stable event IDs, descriptions, artist styles and all other approved editorial fields.",
   "- No assumption that an event absent from the original feed is canceled.",
   "- Unresolved source disagreements are retained in the uploaded source-change review report.","");
