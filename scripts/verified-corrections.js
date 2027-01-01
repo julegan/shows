@@ -4,7 +4,9 @@
 const {normalizeUrl}=require("./source-change-review");
 const registry=require("../discovery/sources.json").sources;
 const miss=require("./mississippi-polaris-importer"),jlr=require("./jack-london-importer"),rose=require("./alberta-rose-importer"),offbeat=require("./offbeat-importer");
+const turn=require("./turnturnturn-opendate");
 const specs={
+ "turn-turn-turn":{adapter:"turnturnturn-opendate",check:(url,room)=>room===turn.VENUE?turn.officialEventUrl(url):null},
  "the-off-beat":{adapter:"offbeat-official-html",check:(url,room)=>room==="The Off Beat"?offbeat.eventUrl(url):null},
  "mississippi-polaris":{adapter:"mississippi-polaris-html",check:miss.ticketUrl},
  "jack-london-revue":{adapter:"jack-london-original-html",check:(url,room)=>room==="Jack London Revue"?jlr.eventUrl(url):null},
@@ -24,26 +26,30 @@ function sourceOf(e,sources=registry){
 function proposeCorrections(approved,observations,{today,sources=registry}={}){
  if(!Array.isArray(approved)||!Array.isArray(observations)||!/^20\d\d-\d\d-\d\d$/.test(today||""))
   throw Error("Correction planning requires original records and current Pacific date");
- const approvedByUrl=new Map(),seen=new Map(),proposals=[],details=[];
+ const approvedByUrl=new Map(),seen=new Map(),proposals=[],details=[],holds=[];
  for(const e of approved){const url=normalizeUrl(e.url);if(url)approvedByUrl.set(url,[...(approvedByUrl.get(url)||[]),e]);}
  for(const o of observations){const e=o?.event,url=normalizeUrl(e?.url);if(url)seen.set(url,[...(seen.get(url)||[]),o]);}
  for(const [url,rows] of seen){
   if(rows.length!==1||!rows[0].event||approvedByUrl.get(url)?.length!==1)continue;
   const previous=approvedByUrl.get(url)[0],incoming=rows[0].event;
   const oldSource=sourceOf(previous,sources),newSource=sourceOf(incoming,sources);
-  if(!oldSource||!newSource||oldSource.id!==newSource.id||!previous.id||
+  const changed=previous.startsAt!==incoming.startsAt||norm(previous.title)!==norm(incoming.title)||previous.venue!==incoming.venue;
+  const hold=reason=>{if(changed)holds.push({id:previous.id,title:previous.title,venue:previous.venue,url,reason});};
+  if(!oldSource||!newSource||oldSource.id!==newSource.id){hold("No supported exact original source/detail attestation; independently recheck original event and venue calendar");continue;}
+  if(!previous.id||
    previous.venue!==incoming.venue||previous.address!==incoming.address||
    norm(previous.title)!==norm(incoming.title)||status.test([previous.title,incoming.title,previous.status,previous.eventStatus,incoming.status,incoming.eventStatus].join(" "))||
    previous.statusReview||incoming.statusReview||
    incoming.discovery?.verifiedOriginalShowTime!==true||
-   incoming.discovery?.method!=="primary-source-collection")continue;
+   incoming.discovery?.method!=="primary-source-collection"){hold("Billing, room, address or status changed, or detail SHOW evidence missing; review exact provider identity and both original pages");continue;}
   if(!["listed","show"].includes(previous.startTimeKind)||!["listed","show"].includes(incoming.startTimeKind)||
    (previous.endsAt!==null&&previous.endsAt!==undefined)||
    !stamp.test(previous.startsAt||"")||!stamp.test(incoming.startsAt||"")||
    previous.startsAt.slice(0,10)!==incoming.startsAt.slice(0,10)||
-   previous.startsAt.slice(0,10)<today)continue;
+   previous.startsAt.slice(0,10)<today){hold("Date, end time or explicit clock boundary differs; confirm same occurrence before editing");continue;}
   const mins=Math.abs(Date.parse(previous.startsAt)-Date.parse(incoming.startsAt))/60000;
-  if(!Number.isFinite(mins)||mins>120)continue;
+  if(!Number.isFinite(mins)||mins>120){hold("Clock difference exceeds reviewed 120-minute boundary");continue;}
+  if(oldSource.id==="turn-turn-turn"&&(incoming.startTimeKind!=="show"||incoming.sourceCheckedAt!==today)){hold("Current independently labeled Turn showtime is required");continue;}
   // New Mississippi/Polaris observations already label an explicit SHOW
   // clock. Same-clock evidence can fill missing fields, not overwrite any
   // conflicting editorial data. This is review-only, separate from drift.
@@ -69,7 +75,10 @@ function proposeCorrections(approved,observations,{today,sources=registry}={}){
    continue;
   }
   if(oldSource.id==="the-off-beat")continue; // Changed clocks remain advisory for this adapter.
-  const corrected={...previous,startsAt:incoming.startsAt,startTimeKind:"show",
+  const door=incoming.doorsAt;
+  if(door&&(!stamp.test(door)||door.slice(0,10)!==incoming.startsAt.slice(0,10)||Date.parse(door)>Date.parse(incoming.startsAt))){hold("Original doors clock invalid; independently verify clocks");continue;}
+  if(previous.doorsAt&&!door&&Date.parse(previous.doorsAt)>Date.parse(incoming.startsAt)){hold("Prior doors clock would follow corrected show; recheck both");continue;}
+  const corrected={...previous,startsAt:incoming.startsAt,startTimeKind:"show",...(door?{doorsAt:door}:{}),
    sourceCheckedAt:incoming.sourceCheckedAt,
    verificationMethod:"Proposed original-source correction: uniquely matched ticket, room, date and explicitly labeled SHOW time",
    sourceCorrection:{status:"source-confirmed",sourceId:oldSource.id,sourceUrl:url,
@@ -80,9 +89,9 @@ function proposeCorrections(approved,observations,{today,sources=registry}={}){
    previousStartsAt:previous.startsAt,observedStartsAt:incoming.startsAt,event:corrected});
  }
  // Large source drift never becomes an unattended blanket correction proposal.
- if(proposals.length>8)return {events:approved,proposals:[],details:[],heldBatch:proposals.length};
+ if(proposals.length>8)return {events:approved,proposals:[],details:[],heldBatch:proposals.length,holds};
  const patched=new Map([...proposals,...details].map(p=>[p.id,p.event]));
- return {events:approved.map(e=>patched.get(e.id)||e),proposals,details,heldBatch:0};
+ return {events:approved.map(e=>patched.get(e.id)||e),proposals,details,heldBatch:0,holds};
 }
 function renderReview(result){
  const lines=["# Verified original-source schedule correction proposals","",
@@ -96,6 +105,8 @@ function renderReview(result){
   "**Proposed detail enrichments: "+(result.details?.length||0)+"**. Missing fields only; no change in event identity or clock, no source freshness reset.","",
   "| Event | Newly confirmed details | Original evidence |","| --- | --- | --- |");
  for(const row of result.details||[])lines.push("| "+(row.venue+" — "+row.title).replace(/\|/g,"/")+" | "+row.fields.join(", ")+" | "+row.url+" |");
+ lines.push("","## Held exact-link changes requiring review","","| Event | Next evidence needed | Original link |","| --- | --- | --- |");
+ for(const p of result.holds||[])lines.push("| "+(p.venue+" — "+p.title).replace(/\|/g,"/")+" | "+p.reason+" | "+p.url+" |");
  lines.push("","## Strict boundaries","",
   "- Explicit original year/day, room, full showtime distinct from doors, and an official ticket permalink.",
   "- The source identity, title, venue and address must match the existing event exactly.",
