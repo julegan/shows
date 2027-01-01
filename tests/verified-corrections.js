@@ -78,3 +78,11 @@ assert.equal(proposeCorrections([old],[{event:{...same.event,startsAt:'2026-11-2
 const off=sources.find(s=>s.id==='the-off-beat');const offOld=make(off,'off','The Off Beat','https://calendar.friendsofnoise.org/shows/correct-bill-november-21-2026-123456','2026-11-21T20:00:00-08:00');const offNew={event:{...offOld,startTimeKind:'show',doorsAt:'2026-11-21T19:00:00-08:00',age:'All ages'}};
 assert.equal(proposeCorrections([offOld],[offNew],{today:now}).details.length,1);
 assert.equal(proposeCorrections([offOld],[{event:{...offNew.event,startsAt:'2026-11-21T19:30:00-08:00'}}],{today:now}).proposals.length,0,'Off Beat clock changes still require separate research');
+
+// Turn! Turn! Turn! exact same-ticket time edit remains review-only and holds
+// changed title/venue, missing explicit source attestation and invalid doors.
+const turn=sources.find(s=>s.id==="turn-turn-turn");
+const turnOld=make(turn,"turn","Turn! Turn! Turn!","https://app.opendate.io/e/example-january-1-2027-817030","2027-01-01T20:00:00-08:00");
+const turnNew={...turnOld,startTimeKind:"show",sourceCheckedAt:"2027-01-01",startsAt:"2027-01-01T20:30:00-08:00",doorsAt:"2027-01-01T20:00:00-08:00"};
+const corrected=proposeCorrections([turnOld],[{event:turnNew}],{today:"2027-01-01"});assert.equal(corrected.proposals.length,1);assert.equal(corrected.events[0].doorsAt,turnNew.doorsAt);
+const moved=proposeCorrections([turnOld],[{event:{...turnNew,venue:"Different room"}}],{today:"2027-01-01"});assert.equal(moved.proposals.length,0);assert.equal(moved.holds.length,1);assert(renderReview(moved).includes("Next evidence needed"));
