@@ -1,22 +1,22 @@
 # SHOWS artwork backfill — review report
 
-Generated 2026-12-31T21:02:42.464Z; Portland date: 2026-12-31. This workflow does not publish images.
+Generated 2027-01-01T22:24:57.488Z; Portland date: 2027-01-01. This workflow does not publish images.
 Image URLs must be reviewed for event identity, attribution, suitability and usage terms before approval. No files are mirrored.
 
 ## Outcome
 
-- Upcoming music listings: **657**
-- Already have image references: **375**
-- Missing artwork: **282**
-- Missing listings with supported individual source pages: **31**
-- Missing listings needing another source or individual permalink: **251**
-- Highest priority: **2026-12-31 and 2027-01-01** (all event types, including unknown)
-- Near-term events: **70**; eligible source pages: **15**
-- Near-term eligible source rechecks this run: **15** of **15** (never truncated by the backlog budget)
-- Missing music artwork beyond tomorrow: **1** in coming week, **29** beyond
-- Rotating older-art batch: **0** of **0** (requested 195; backlog budget 200; total requests include all eligible today/tomorrow)
+- Upcoming music listings: **622**
+- Already have image references: **356**
+- Missing artwork: **266**
+- Missing listings with supported individual source pages: **27**
+- Missing listings needing another source or individual permalink: **239**
+- Highest priority: **2027-01-01 and 2027-01-02** (all event types, including unknown)
+- Near-term events: **53**; eligible source pages: **12**
+- Near-term eligible source rechecks this run: **12** of **12** (never truncated by the backlog budget)
+- Missing music artwork beyond tomorrow: **1** in coming week, **25** beyond
+- Rotating older-art batch: **0** of **0** (requested 197; backlog budget 200; total requests include all eligible today/tomorrow)
 - Missing older-art entries not examined in this run: **0** (distributed across subsequent runs)
-- Total original event-page requests attempted: **45**; artwork proposed: **3**; other responses: **31**
+- Total original event-page requests attempted: **38**; artwork proposed: **0**; other responses: **32**
 
 ## Today and tomorrow — original-source freshness checks
 
@@ -24,117 +24,110 @@ A source title match confirms the linked page still mentions this bill; it does 
 
 | Event and venue | Previously checked | Current source-page result | Original URL |
 | --- | --- | --- | --- |
-| Bloody New Year’s Eve (High Limit Room) | 2026-12-27 | SOURCE_TITLE_TOKEN_MATCH | https://aftontickets.com/event/buyticket/el95045mj2 |
-| Blade Rave (Hawthorne Theatre) | 2026-12-27 | SOURCE_TITLE_TOKEN_MATCH | https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/ |
-| New Year's Eve Ball: Altar De Fey / Deathcharge (The Coffin Club) | 2026-12-10 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/new-year-s-eve-ball-2026-12-31-the-coffin-portland-24ef1a |
-| Understatement of the Year (Pop-Punk Covers)-A NYE Pop-Punk Dance Party! (Twilight Cafe and Bar) | 2026-12-27 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/469468/understatement-of-the-year-pop-punk-covers-a-nye-pop-punk-dance-party |
-| 12/31 EXTREME NEW YEARS EVE EXTRAVAGANZA (The Off Beat) | 2026-12-29 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855 |
-| Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL (Turn! Turn! Turn!) | 2026-12-11 | SOURCE_TITLE_TOKEN_MATCH | https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030 |
-| JERRY JOSEPH (Dante's) | 2026-10-24 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/jerry-joseph/ |
-| A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative (No Fun) | 2026-12-21 | NO_EVENT_IMAGE | https://www.nofunportland.com/events/a-very-nirvana-new-year |
-| The Bridge City Sinners (Roseland Theater) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/ |
-| MOTHER NYE Drag Extravaganza starring RAJA! (Star Theater) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/mother-nye-drag-extravaganza-starring-raja/ |
-| New Year New Boo! (High Water Mark Lounge) | 2026-12-24 | HTTP_403 | https://www.treetix.com/event/204980/highwatermark |
-| Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms (High Water Mark Lounge) | 2026-12-25 | SOURCE_TITLE_TOKEN_MATCH | https://www.treetix.com/event/204981/highwatermark |
+| Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms (High Water Mark Lounge) | 2026-12-25 | HTTP_403 | https://www.treetix.com/event/204981/highwatermark |
 | HOTWAX disco~glam~metal~punk~hiphop (Dante's) | 2026-12-29 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/ |
 | 1/1 Verde Babii & MGM Flash + Friends (The Off Beat) | 2026-12-29 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891 |
-| One Gladiator, Fifty Leopards / Claire / Talking Doll / Dial (High Limit Room) | 2026-12-27 | SOURCE_TITLE_TOKEN_MATCH | https://aftontickets.com/event/buyticket/gl9e7zm7x5 |
-| New Years Brawl: Lab Rat / Conspire / War Hero (Kenton Club) | 2026-12-22 | Source URL not eligible for original-page recheck | https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/ |
-| The Midnight’s NYE Celebration (The Midnight Society) | 2026-12-11 | Source URL not eligible for original-page recheck | https://themidnightsocietypdx.net/the-sx/undead-on-the-dancefloor-the-midnights-nye-celebration |
-| NONBINARY GIRLFRIEND (Show Bar at Revolution Hall) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall |
-| Tropical Latin Goth Club NYE Pari (The Showdown) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/tropical-latin-goth-club-nye-pari/ |
-| HAPPY NEW YEAR FROM THE 1905 — 1:00 PM show (The 1905) | 2026-12-24 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13798/2026-12-31 |
-| The Great North String Band (Havalina) | 2026-12-29 | Source URL not eligible for original-page recheck | https://havalinapdx.com/events/the-great-north-string-band-pa9dc-rt52r |
-| East Coast New Year’s Eve with KC Craine and Tin Compass (Artichoke Community Music) | 2026-12-29 | Source URL not eligible for original-page recheck | https://www.eventbrite.com/e/sold-out-eastcoast-new-years-eve-with-kc-craine-and-tin-compass-tickets-2001255791946 |
-| Unforgettable New Year’s Bash (Covert Café) | 2026-12-30 | Source URL not eligible for original-page recheck | https://www.thecovertcafe.com/events/2026/12/31/unforgettable-new-years-bash-featuring-the-last-argonauts-fairweather-fugitive-rob-victor-masking-danit-chetron-n0alarm-and-sunflower-free-21 |
-| Old Time Jam (Hostel Cafe) | 2026-12-29 | Source URL not eligible for original-page recheck | https://www.hostelcafepdx.com/event-schedule/2025/12/18/old-time-jam-aa6hm-3e9pw-fsap6-tz32p-tjlsh-lz26h-njmz2 |
-| New Year’s Eve: Tony Pacini Trio with Tim Rapp and Ed Bennett (Wilfs Restaurant & Jazz Bar) | 2026-12-26 | Source URL not eligible for original-page recheck | https://wilfsrestaurant.com/event/start-your-new-years-eve-with-tony-pacini-trio/ |
-| Oregon Symphony: New Year’s Eve with Beethoven’s Ninth (Arlene Schnitzer Concert Hall) | 2026-12-26 | Source URL not eligible for original-page recheck | https://orsymphony.org/productions/2627/new-years-eve-with-beethovens-ninth |
-| STORYVILLE CONFIDENTIAL "EAST COAST" NYE (Jack London Revue) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/storyville-confidential-east-coast-nye/ |
-| Jenny Don't and the Spurs Cowboy Prom NYE 2026 (Aladdin Theater) | 2026-10-29 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater |
-| NEW YEAR, NEW DIVA: NYE DISCO SPA (Holocene) | 2026-11-24 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2026-12-31-new-year-new-diva-nye-disco-spa |
-| New Year's Eve with Garcia Birthday Band (Mission Theater) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/278879-new-years-eve-with-garcia-birthday-band |
-| SOLD OUT: The Disco Biscuits NYE (Revolution Hall) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall |
-| Flashback New Year’s Eve with DJ NoN (White Eagle Saloon) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279537-flashback-new-years-eve-with-dj-non |
-| The Motet: New Year’s Eve (The Get Down) | 2026-12-26 | Source URL not eligible for original-page recheck | https://www.tixr.com/groups/thegetdownpdx/events/the-motet-new-year-s-eve-208944 |
-| New Year’s Eve with Sweet N’ Juicy (Al’s Den) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279536-new-years-eve-with-sweet-n-juicy |
-| Glitterfox with special guests Camp Crush – New Year’s Eve (Alberta Rose Theatre) | 2026-12-21 | Source URL not eligible for original-page recheck | https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/ |
-| SUITS, SIPS & SLOW JAMS (Alberta Street Pub) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one |
-| 2000s New Year’s Eve Y2K Ball (Crystal Ballroom) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/ |
-| A Rockin' New Year's Eve Party with The Cosmonots & Soundbucket (Havalina) | 2026-12-29 | Source URL not eligible for original-page recheck | https://havalinapdx.com/events/nye2026 |
-| THRDWRLD Presents: RE:ZERO — New Year’s Eve (Kelly’s Olympian) | 2026-12-29 | Source URL not eligible for original-page recheck | https://kellysolympian.com/shows |
-| Stragglers’ Jam New Year’s Eve Party (Laurelthirst Public House) | 2026-12-29 | Source URL not eligible for original-page recheck | https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/ |
-| The Macks (Mississippi Studios) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios |
-| New Year's Eve with DJ Anjali and The Incredible Kid (Polaris Hall) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall |
-| New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System (Swan Dive) | 2026-12-27 | Source URL not eligible for original-page recheck | https://app.opendate.io/e/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system-december-31-2026-806285 |
-| Fenix Rising New Year’s Eve Celebration (The Blue Diamond) | 2026-12-29 | Source URL not eligible for original-page recheck | https://bluediamondpdx.net/event/fenix-new-years-eve-celibration/ |
-| New Year’s Eve with the Soul Stew DJs (upstairs) (The Goodfoot) | 2026-12-29 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/new-yaers-eve-with-the-soul-stew-djs-upstairs-pub-9pm-doors/ |
-| New Year’s Eve with Yak Attack (downstairs) (The Goodfoot) | 2026-12-29 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/new-years-eve-with-yak-attack-downstairs-9pm-doors/ |
-| New Year’s Eve Party with DJ Wicked (The Spare Room) | 2026-12-29 | Source URL not eligible for original-page recheck | https://spareroomrestaurantandlounge.com/dec2026.htm |
-| NYE 2027: DJ MANDY (45 East) | 2026-12-29 | Source URL not eligible for original-page recheck | https://www.tixr.com/groups/45east/events/new-year-s-eve-2027-w-dj-mandy-210926 |
-| STORYVILLE CONFIDENTIAL "WEST COAST" NYE (Jack London Revue) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.jacklondonrevue.com/tm-event/storyville-confidential-west-coast-nye/ |
+| One Gladiator, Fifty Leopards / Claire / Talking Doll / Dial (High Limit Room) | 2026-12-27 | TITLE_NOT_VERIFIED | https://aftontickets.com/event/buyticket/gl9e7zm7x5 |
+| Lane Amore — Sketch Death release / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari (High Limit Room) | 2026-12-27 | TITLE_NOT_VERIFIED | https://aftontickets.com/event/buyticket/om9o17m8jg |
+| CHRONIC ILLNESS with When Empires Fall, Conjuring Up Monsterz, & Object Unto Earth (Dante's) | 2026-12-27 | SOURCE_TITLE_TOKEN_MATCH | https://www.danteslive.com/tm-event/chronic-illness-with-when-empires-fall-conjuring-up-monsterz-object-unto-earth/ |
+| Re: Solution (The Coffin Club) | 2026-12-27 | SOURCE_TITLE_TOKEN_MATCH | https://tickets.venuepilot.com/e/re-solution-2027-01-02-the-coffin-portland-153e67 |
+| 1/2 Icebreaker (The Off Beat) | 2026-12-29 | FETCH_ERROR | https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234 |
+| Tito Padrino • 61TO16 • First-Class Martians (No Fun) | 2026-12-22 | NO_EVENT_IMAGE | https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians |
+| Jerry Joseph (Star Theater) | 2026-10-22 | SOURCE_TITLE_TOKEN_MATCH | https://www.startheaterportland.com/tm-event/jerry-joseph/ |
+| Witch, Please! "Sparkle Motion"-Your Monthly Magical Queer Dance Party w/ Dj Blanche Deverheaux (Twilight Cafe and Bar) | 2026-12-29 | SOURCE_TITLE_TOKEN_MATCH | https://www.twilightcafeandbar.com/event/469263/witch-please-sparkle-motion-your-monthly-magical-queer-dance-party-w-dj-blanche-deverheaux |
+| Fixin to Die, Beast Parade, Heaper (High Water Mark Lounge) | 2026-12-21 | SOURCE_TITLE_TOKEN_MATCH | https://www.treetix.com/event/204958/highwatermark |
+| Emo Nite at Holocene presented by Emo Nite LA (Holocene) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2027-01-01-emo-nite-at-holocene-presented-by-emo-nite-la-21-event |
+| CLOSED ON NEW YEAR'S DAY — 1:00 PM show (The 1905) | 2026-12-25 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13799/2027-01-01 |
+| Mr. Hoo (Mississippi Pizza / Atlantis Lounge) | 2026-12-18 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/mr-hoo-3/ |
+| Renée Muzquiz, Stephanie Strange (Havalina) | 2026-12-29 | Source URL not eligible for original-page recheck | https://havalinapdx.com/events/rene-muzquiz-stephanie-strange |
+| Rosebolt (Kennedy School Gymnasium) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/280416-rosebolt |
+| The Disco Biscuits (Revolution Hall) | 2026-11-20 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/55578509/the-disco-biscuits-portland-revolution-hall |
+| JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith (The Showdown) | 2026-12-19 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/ |
+| Rome Wood, DB Kind (Havalina) | 2026-12-29 | Source URL not eligible for original-page recheck | https://havalinapdx.com/events/rome-wood-db-kind |
+| Tezeta Band (Mississippi Studios) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios |
+| Mystic Mama Band — New Year’s Day Celebration (The Spare Room) | 2026-12-29 | Source URL not eligible for original-page recheck | https://spareroomrestaurantandlounge.com/jan2027.htm |
 | CLOZEE: NEW YEAR'S AT REΛLM (SOLD OUT) (REALM PDX) | 2026-12-27 | Source URL not eligible for original-page recheck | https://realmpdx.com/clozee/ |
+| Decadent 80s Dance Party (Lola's Room) | 2026-11-03 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279436-decadent-80s-dance-party |
+| PDX Rated (Nova PDX) | 2026-11-10 | Source URL not eligible for original-page recheck | https://tixr.com/e/214354 |
+| ROTR Showcase (Alberta Street Pub) | 2026-12-09 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2026/12/9/rotr-showcase |
+| Late Night Comedy at Al's Den hosted by Brandon Lyons (Al’s Den) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/venueevent.aspx?id=279577&venueid=156 |
+| Fake Dust / Level / Verdant Force / Zero Sanity (Black Water) | 2026-12-14 | Source URL not eligible for original-page recheck | https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg |
+| Uncanny Valley Girls (Mississippi Pizza / Atlantis Lounge) | 2026-12-27 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/uncanny-valley-girls/ |
+| Talks to Plants / Werewolf Diet / Scratching Tongues (White Eagle Saloon) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279799-talks-to-plants |
+| MY LIFE IN BLACK & WHITE + DRY COUNTY CROOKS CD Release Party and Advisory (The Showdown) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.showdownpdx.com/tm-event/my-life-in-black-white-dry-county-crooks-cd-release-party/ |
+| Blue Pine (Laurelthirst Public House) | 2026-12-27 | Source URL not eligible for original-page recheck | https://laurelthirst.com/events/blue-pine-8/var/ri-1.l-L1/ |
+| 2nd Annual Dry January Fest (Crystal Ballroom) | 2026-12-21 | Source URL not eligible for original-page recheck | https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/ |
+| Chris Alan Cox & Friends (Covert Café) | 2026-12-30 | Source URL not eligible for original-page recheck | https://www.thecovertcafe.com/events/2027/01/02/live-music-with-chris-alan-cox-friends-free-21 |
+| Make Music With Matt (Mississippi Pizza / Atlantis Lounge) | 2026-12-18 | Source URL not eligible for original-page recheck | https://mississippipizza.com/event/make-music-with-matt-2/ |
+| Bat Water Trio (Havalina) | 2026-12-29 | Source URL not eligible for original-page recheck | https://havalinapdx.com/events/bat-water-trio-4j95n-7k6y3-tkfmh-pm4pz-r6d95-7wkd4-xjtc4-b2tt5-a8a8l-gjxb9-6xks3-7988y-se4zp-9lm7m-lzrb8-3eama-6m7kx |
+| The Resolectrics (Laurelthirst Public House) | 2026-12-29 | Source URL not eligible for original-page recheck | https://laurelthirst.com/events/the-resolectrics-26/var/ri-1.l-L1/ |
+| Greg Goebel Trio — 6:30 PM show (The 1905) | 2026-12-26 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13895/2027-01-02 |
+| Dead at the Den: Goatmouth (Al’s Den) | 2026-12-27 | Source URL not eligible for original-page recheck | https://www.mcmenamins.com/events/279554-dead-at-the-den |
+| The Disco Biscuits (Revolution Hall) | 2026-11-21 | Source URL not eligible for original-page recheck | https://www.etix.com/ticket/p/30191515/the-disco-biscuits-portland-revolution-hall |
+| Bon Ton Rulers (The Blue Diamond) | 2026-12-30 | Source URL not eligible for original-page recheck | https://bluediamondpdx.net/event/bon-ton-rulers/ |
+| Greg Goebel Trio — 8:30 PM show (The 1905) | 2026-12-27 | Source URL not eligible for original-page recheck | https://the1905.turntabletickets.com/shows/13895/2027-01-02 |
+| CUMBIATRON: THE CUMBIA RAVE (Holocene) | 2026-11-16 | Source URL not eligible for original-page recheck | https://www.holocene.org/events/2027-01-02-cumbiatron-the-cumbia-rave |
+| Brett’s House Party + DJ Wicked (The Goodfoot) | 2026-12-29 | Source URL not eligible for original-page recheck | https://thegoodfoot.com/events/bretts-house-party-disco-biscuits-afterparty-with-dj-wicked-9pm-doors/ |
+| Joseph Konty (The Spare Room) | 2026-12-29 | Source URL not eligible for original-page recheck | https://spareroomrestaurantandlounge.com/jan2027.htm |
+| NOIZU: NEW YEAR'S REDUX (REALM PDX) | 2026-12-14 | Source URL not eligible for original-page recheck | https://realmpdx.com/nyeredux/ |
+| Ramblin' Rose (Alberta Street Pub) | 2026-12-09 | Source URL not eligible for original-page recheck | https://www.albertastreetpub.com/music/2027/1/2/ramblin-rose |
 
 ## Event-specific original-page check outcomes
 
-- NO_EVENT_IMAGE: 28
-- SOURCE_TITLE_TOKEN_MATCH: 11
-- PROPOSED: 3
+- NO_EVENT_IMAGE: 27
+- SOURCE_TITLE_TOKEN_MATCH: 6
 - FETCH_ERROR: 2
+- TITLE_NOT_VERIFIED: 2
 - HTTP_403: 1
 
 ## Missing music artwork by venue
 
 | Venue | Missing | Eligible individual pages |
 | --- | ---: | ---: |
-| The Blue Diamond | 42 | 0 |
-| Mississippi Pizza / Atlantis Lounge | 30 | 0 |
-| REALM PDX | 30 | 0 |
-| No Fun | 28 | 28 |
-| The Goodfoot | 23 | 0 |
-| Kenton Club | 11 | 0 |
-| Havalina | 10 | 0 |
-| Wilfs Restaurant & Jazz Bar | 10 | 0 |
-| Jack London Revue | 9 | 0 |
-| White Eagle Saloon | 9 | 0 |
+| The Blue Diamond | 41 | 0 |
+| Mississippi Pizza / Atlantis Lounge | 31 | 0 |
+| REALM PDX | 29 | 0 |
+| No Fun | 27 | 27 |
+| The Goodfoot | 21 | 0 |
+| Havalina | 16 | 0 |
+| Kenton Club | 10 | 0 |
+| Wilfs Restaurant & Jazz Bar | 9 | 0 |
 | Black Water | 8 | 0 |
-| Laurelthirst Public House | 8 | 0 |
-| Al’s Den | 7 | 0 |
-| The Get Down | 7 | 0 |
-| Artichoke Community Music | 6 | 0 |
-| Covert Café | 5 | 0 |
+| White Eagle Saloon | 8 | 0 |
+| Jack London Revue | 7 | 0 |
+| Laurelthirst Public House | 7 | 0 |
+| Al’s Den | 6 | 0 |
+| The Get Down | 6 | 0 |
+| Artichoke Community Music | 5 | 0 |
 | Leaven Community | 5 | 0 |
 | Music Millennium | 5 | 0 |
-| The Spare Room | 5 | 0 |
-| High Limit Room | 3 | 3 |
+| Covert Café | 4 | 0 |
+| The Spare Room | 4 | 0 |
 | Sonder Listening Bar | 3 | 0 |
 | Swan Dive | 3 | 0 |
-| Arlene Schnitzer Concert Hall | 2 | 0 |
-| Kelly’s Olympian | 2 | 0 |
 | The Old Church Concert Hall | 2 | 0 |
 | Alberta Rose Theatre | 1 | 0 |
 | Alberta Street Pub | 1 | 0 |
+| Arlene Schnitzer Concert Hall | 1 | 0 |
 | High Water Mark Lounge | 1 | 0 |
-| Hostel Cafe | 1 | 0 |
+| Kelly’s Olympian | 1 | 0 |
 | Kennedy School Gymnasium | 1 | 0 |
 | Shanghai Tunnel Bar | 1 | 0 |
-| The Midnight Society | 1 | 0 |
 | The Six (Midnight PDX Bar) | 1 | 0 |
 | Wyrd Hut | 1 | 0 |
 
 ## Proposed source-linked artwork
 
-- **Sister Wife Swan Song — Sister Wife Sex Strike / Doom Scroll** (High Limit Room): https://aftontickets.com/event/buyticket/gl9e7nm7x5 — image: https://cdn2.aftontickets.com/event_images/28586_701x397.62101790706095.jpg?v=1790706096
-- **Two Piece Fest II: Remo Drive / Sea Moss / Sleevies & more** (High Limit Room): https://aftontickets.com/event/buyticket/27x0377dxd — image: https://cdn2.aftontickets.com/event_images/30063_701x397.59001797876717.jpg?v=1797876718
-- **American Me — Road to Hellfest** (High Limit Room): https://aftontickets.com/event/buyticket/8qj4d446jm — image: https://cdn2.aftontickets.com/event_images/30061_701x397.65161797395805.jpg?v=1797395805
+No new verified images proposed in this batch. The action completed successfully but created no PR.
 
 ## Unsupported or unavailable source pages
 
-- 12/31 EXTREME NEW YEARS EVE EXTRAVAGANZA (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/12-31-extreme-new-years-eve-extravaganza-december-31-2026-813855
-- A Very Nirvana New Year: Sludge FORMATION • Creep O-Negative (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/a-very-nirvana-new-year
-- New Year New Boo! (High Water Mark Lounge) — HTTP_403 — https://www.treetix.com/event/204980/highwatermark
 - 1/1 Verde Babii & MGM Flash + Friends (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/1-1-verde-babii-mgm-flash-friends-january-01-2027-796891
+- Noahtheghost, Jory Hill, Rat Caviar, Snails on Shrooms (High Water Mark Lounge) — HTTP_403 — https://www.treetix.com/event/204981/highwatermark
+- One Gladiator, Fifty Leopards / Claire / Talking Doll / Dial (High Limit Room) — TITLE_NOT_VERIFIED — https://aftontickets.com/event/buyticket/gl9e7zm7x5
 - Tito Padrino • 61TO16 • First-Class Martians (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/tito-padrino-61to16-first-class-martians
+- 1/2 Icebreaker (The Off Beat) — FETCH_ERROR — https://calendar.friendsofnoise.org/shows/1-2-icebreaker-january-02-2027-750234
+- Lane Amore — Sketch Death release / Action Roadster / Lucidity / Christmas in Wisconsin / SabuNari (High Limit Room) — TITLE_NOT_VERIFIED — https://aftontickets.com/event/buyticket/om9o17m8jg
 - Brazen Bull • The Fine Print • Pothole Hotline (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/brazen-bull-the-fine-print-pothole-hotline
 - Zero Cool • Walter Moses Band • Cawblin (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/zero-cool-walter-moses-band-cawblin
 - Somna • The Slow Blade • Death Smoke (No Fun) — NO_EVENT_IMAGE — https://www.nofunportland.com/events/the-slow-blade-somna-death-smoke
