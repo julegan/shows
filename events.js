@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-31",
+  "sourceCheckedAt": "2027-01-01",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2918,
-  "addedOccurrences": 8,
-  "batchId": "review-2026-12-31-qa-reconciliation",
-  "editorialReview": "Reviewed original-source correction and dated music intake; no source trust expansion.",
+  "totalOccurrences": 2921,
+  "addedOccurrences": 3,
+  "batchId": "review-2027-01-01-qa",
+  "editorialReview": "Review-only original correction and room intake.",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -496,11 +496,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-31-195",
       "addedOccurrences": 3
+    },
+    {
+      "batchId": "review-2026-12-31-qa-reconciliation",
+      "addedOccurrences": 8
     }
   ],
-  "newLiveBills": 6,
+  "newLiveBills": 3,
   "newDjNights": 0,
-  "musicOccurrences": 1233
+  "musicOccurrences": 1235
 };
 window.SHOWS_EVENTS = [
   {
@@ -76110,7 +76114,7 @@ window.SHOWS_EVENTS = [
     ],
     "eventFormat": "live",
     "startTimeKind": "show",
-    "startsAt": "2027-01-01T18:00:00-08:00",
+    "startsAt": "2027-01-01T19:00:00-08:00",
     "endsAt": null,
     "venue": "Kennedy School Gymnasium",
     "address": "5736 NE 33rd Ave, Portland, OR 97211",
@@ -76122,15 +76126,22 @@ window.SHOWS_EVENTS = [
     "source": "Kennedy School Gymnasium · original event listing",
     "url": "https://www.mcmenamins.com/events/280416-rosebolt",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-27",
-    "verificationMethod": "Original dated event-specific listing confirms the Portland room, event billing and published time; unknown admission, artwork rights and end time are not inferred.",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Current original event detail and Kennedy School property calendar agree on 6 PM doors / 7 PM show.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Kennedy School Gymnasium · original event listing",
         "url": "https://www.mcmenamins.com/events/280416-rosebolt",
         "kind": "organizer",
-        "checkedAt": "2026-12-27",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      },
+      {
+        "name": "McMenamins Kennedy School current calendar",
+        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
         "originalCategories": []
       }
     ],
@@ -76141,7 +76152,7 @@ window.SHOWS_EVENTS = [
         "https://www.mcmenamins.com/events/280416-rosebolt"
       ]
     },
-    "doorsAt": "2027-01-01T17:00:00-08:00"
+    "doorsAt": "2027-01-01T18:00:00-08:00"
   },
   {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
@@ -86080,6 +86091,54 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-kennedy-school-2027-01-09-opera-on-tap-portland",
+    "title": "Opera On Tap Portland",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Classical & chamber"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": "2027-01-09T21:00:00-08:00",
+    "venue": "Kennedy School Honors Bar",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Live classical/opera performance.",
+    "source": "Kennedy School Honors Bar · original event listing",
+    "url": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Dated original event detail confirms exact room, date, time and admission; calendar cross-reference.",
+    "sources": [
+      {
+        "name": "Kennedy School Honors Bar",
+        "url": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      },
+      {
+        "name": "Kennedy School calendar",
+        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2027-01-01-qa",
+    "classificationEvidence": "Live classical/opera performance.",
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland"
+  },
+  {
     "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
     "title": "80s Video Dance Attack: VJ Kittyrox Birthday Bash!",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94654,37 +94713,36 @@ window.SHOWS_EVENTS = [
     "id": "auto-star-theater-2027-01-17-0ecdb5f159ed",
     "title": "Midwinter Indulgence",
     "subtitle": "Source-discovered venue event · details need review",
-    "category": "Music",
+    "category": "Performance",
     "tags": [
-      "Source-listed Music",
-      "Time needs confirmation",
-      "Format needs confirmation"
+      "Dance performances",
+      "Drag & burlesque"
     ],
     "musicStyles": [],
     "eventFormat": "unverified",
-    "classificationEvidence": "Original source explicitly verifies music",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-17T18:00:00-08:00",
+    "classificationEvidence": "Original venue identifies cabaret and soundtrack, not a live-music bill.",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-17T19:00:00-08:00",
     "endsAt": null,
     "venue": "Star Theater",
     "address": "13 NW Sixth Avenue, Portland, OR 97209",
     "neighborhood": "Old Town",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Official Star Theater listing identifies show time Official Star Theater event calendar listing",
+    "price": "$30.36–$179.71",
+    "free": false,
+    "age": "21+",
+    "description": "Cabaret variety show featuring pole dance, drag, burlesque and other performers, set to recorded or otherwise unspecified music soundtrack; live music is not confirmed.",
     "source": "Star Theater",
     "url": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
     "icon": "♫",
-    "sourceCheckedAt": "2026-10-29",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Original event page confirms date, room, separately labeled clocks and age/admission.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Star Theater",
         "url": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
         "kind": "organizer",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2027-01-01",
         "originalCategories": []
       }
     ],
@@ -94699,7 +94757,8 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "star-theater",
       "method": "primary-source-collection"
-    }
+    },
+    "doorsAt": "2027-01-17T18:00:00-08:00"
   },
   {
     "id": "auto-the-off-beat-2027-01-17-b62b407692d3",
@@ -94846,6 +94905,55 @@ window.SHOWS_EVENTS = [
       "sourceId": "atlantis-lounge",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-kennedy-school-2027-01-17-loosewig-jazz-series-hosted-by-brent-follis",
+    "title": "Loosewig Jazz Series hosted by Brent Follis",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-17T19:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-17T18:30:00-08:00",
+    "venue": "Kennedy School Gymnasium",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "$20 adults / $10 students",
+    "free": false,
+    "age": "All ages",
+    "description": "Original venue names rotating jazz performers and host Brent Follis.",
+    "source": "Kennedy School Gymnasium · original event listing",
+    "url": "https://www.mcmenamins.com/events/280121-loosewig-jazz-series-hosted-by-brent-follis",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Dated original event detail confirms exact room, date, time and admission; calendar cross-reference.",
+    "sources": [
+      {
+        "name": "Kennedy School Gymnasium",
+        "url": "https://www.mcmenamins.com/events/280121-loosewig-jazz-series-hosted-by-brent-follis",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      },
+      {
+        "name": "Kennedy School calendar",
+        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2027-01-01-qa",
+    "classificationEvidence": "Original venue names rotating jazz performers and host Brent Follis.",
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/280121-loosewig-jazz-series-hosted-by-brent-follis"
   },
   {
     "id": "auto-showdown-2027-01-17-4f3730ec9592",
@@ -95413,7 +95521,7 @@ window.SHOWS_EVENTS = [
   {
     "id": "auto-lonely-god-2027-01-18-0a8fe4b4031a",
     "title": "Kimaya Diggs w/ Lexie + Les Aisles",
-    "subtitle": "Source-discovered venue event · details need review",
+    "subtitle": "Moved to Swan Dive",
     "category": "Music",
     "tags": [
       "Source-listed Music",
@@ -95427,22 +95535,22 @@ window.SHOWS_EVENTS = [
     "startsAt": "2027-01-18T19:30:00-08:00",
     "endsAt": null,
     "doorsAt": "2027-01-18T19:00:00-08:00",
-    "venue": "LaVerne's",
-    "address": "700 Northeast Dekum Street, Portland, OR 97211",
-    "neighborhood": "Not confirmed",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR",
+    "neighborhood": "Central Eastside",
     "price": "See organizer for current admission",
     "free": null,
     "age": "21+",
-    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. Kimaya Diggs w/ Lexie + Les Aisles — Monday, January 18, 2027 at LaVerne's , Portland, OR. Presented by Lonely God.",
+    "description": "Lonely God presents Kimaya Diggs with Lexie and Les Aisles at Swan Dive. Doors 7 PM, show 7:30 PM, 21+.",
     "source": "Lonely God",
     "url": "https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-29",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Current exact original promoter detail confirms Swan Dive and Jan 18 clocks, same OpenDate ID 822912.",
     "venueLocationEvidence": {
       "city": "Portland",
       "region": "OR",
-      "sourceVenue": "LaVerne's",
+      "sourceVenue": "Swan Dive",
       "registered": false
     },
     "sourceCategories": [
@@ -95450,37 +95558,27 @@ window.SHOWS_EVENTS = [
     ],
     "sources": [
       {
-        "name": "Lonely God",
-        "url": "https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912",
-        "kind": "organizer",
-        "checkedAt": "2026-12-29",
-        "originalCategories": [
-          "Music"
-        ]
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/kimaya-diggs-w-lexie-les-aisles/",
+        "kind": "promoter",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
       },
       {
-        "name": "Lonely God original promoter detail",
-        "url": "https://www.lonelygodpdx.com/events/kimaya-diggs-w-lexie-les-aisles",
-        "kind": "promoter",
-        "checkedAt": "2026-12-29",
-        "originalCategories": [
-          "Music"
-        ]
+        "name": "Lonely God official ticket",
+        "url": "https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
       }
     ],
-    "artwork": {
-      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/822/912/compressed/Screenshot_2026-12-28_at_1.27.54%E2%80%AFAM.jpg?1798450265",
-      "sourceUrl": "https://app.opendate.io/e/kimaya-diggs-w-lexie-les-aisles-january-18-2027-822912",
-      "origin": "official-event-page",
-      "credit": "Organizer-provided OpenDate event image",
-      "usageApproved": null
-    },
     "addedIn": "auto-discovery-2026-12-29",
     "discovery": {
       "sourceId": "lonely-god",
       "method": "primary-source-collection",
       "verifiedOriginalShowTime": true
-    }
+    },
+    "movedFrom": "LaVerne's"
   },
   {
     "id": "auto-als-den-2027-01-18-99a932eb1dce",
@@ -95563,15 +95661,15 @@ window.SHOWS_EVENTS = [
     "source": "Jack London Revue",
     "url": "https://www.jacklondonrevue.com/tm-event/kimaya-diggs/",
     "icon": "◇",
-    "sourceCheckedAt": "2026-11-06",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Exact original venue page explicitly marks ticket cancelled; preserve historical venue occurrence.",
     "sourceCategories": [],
     "sources": [
       {
         "name": "Jack London Revue",
         "url": "https://www.jacklondonrevue.com/tm-event/kimaya-diggs/",
         "kind": "organizer",
-        "checkedAt": "2026-11-06",
+        "checkedAt": "2027-01-01",
         "originalCategories": []
       }
     ],
@@ -95586,7 +95684,9 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "jack-london-revue",
       "method": "primary-source-collection"
-    }
+    },
+    "eventStatus": "canceled",
+    "statusReview": "The Jack London Revue event-specific original ticket is marked Cancelled. This applies to the Jack London booking only; the promoter lists a separate active Swan Dive show."
   },
   {
     "id": "auto-alberta-street-pub-2027-01-19-f8d0a674c596",
@@ -97976,6 +98076,55 @@ window.SHOWS_EVENTS = [
       "sourceId": "als-den",
       "method": "primary-source-collection"
     }
+  },
+  {
+    "id": "review-kennedy-school-2027-01-22-bottleneck-blues-band",
+    "title": "Bottleneck Blues Band",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-22T19:00:00-08:00",
+    "endsAt": "2027-01-22T21:00:00-08:00",
+    "doorsAt": "2027-01-22T18:00:00-08:00",
+    "venue": "Kennedy School Gymnasium",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Original venue describes live funky blues.",
+    "source": "Kennedy School Gymnasium · original event listing",
+    "url": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Dated original event detail confirms exact room, date, time and admission; calendar cross-reference.",
+    "sources": [
+      {
+        "name": "Kennedy School Gymnasium",
+        "url": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      },
+      {
+        "name": "Kennedy School calendar",
+        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2027-01-01-qa",
+    "classificationEvidence": "Original venue describes live funky blues.",
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band"
   },
   {
     "id": "auto-dantes-2027-01-22-deed056645eb",
