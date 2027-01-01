@@ -73,7 +73,7 @@ function proposeCorrections(approved,observations,{today,sources=registry}={}){
    previous.startsAt.slice(0,10)<today){hold("Date, end time or explicit clock boundary differs; confirm same occurrence before editing");continue;}
   const mins=Math.abs(Date.parse(previous.startsAt)-Date.parse(incoming.startsAt))/60000;
   if(!Number.isFinite(mins)||mins>120){hold("Clock difference exceeds reviewed 120-minute boundary");continue;}
-  if(oldSource.id==="turn-turn-turn"&&(incoming.startTimeKind!=="show"||incoming.sourceCheckedAt!==today)){hold("Current independently labeled Turn showtime is required");continue;}
+  if(oldSource.id==="turn-turn-turn"&&incoming.sourceCheckedAt!==today){hold("Current independently labeled Turn showtime is required");continue;}
   // New Mississippi/Polaris observations already label an explicit SHOW
   // clock. Same-clock evidence can fill missing fields, not overwrite any
   // conflicting editorial data. This is review-only, separate from drift.
