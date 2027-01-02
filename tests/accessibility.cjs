@@ -241,6 +241,10 @@ async function main(){
     for (const route of ["about", "privacy", "accessibility"]) {
      await page.goto(origin + "/" + route + "/");
      issues.push(...await audit(page,route + " " + viewport.width));
+     if(route==="about"){
+      await page.getByRole("button",{name:"Expand all",exact:true}).click();
+      issues.push(...await audit(page,"about FAQ expanded "+viewport.width));
+     }
     }
     // The static server has no receiver. Exercise the real dialog without a live challenge.
     await page.route("**/api/shows/feedback/config", route=>route.fulfill({json:{enabled:true,sitekey:"fixture",flyersEnabled:true}}));

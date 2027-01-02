@@ -32,6 +32,116 @@
       <p>We’re still adding Portland venues. Some shows may be missing, and details can change. Check with the organizer before heading out.</p>
       <h2>Behind the project</h2>
       <p>SHOWS is an independent project by Julie Owens, a Portland designer and product manager. <a href="https://julieowens.me/projects/shows-case-study/">Read the story behind SHOWS</a> on her portfolio.</p>
+
+    <section class="about-faq" aria-labelledby="faq-heading">
+      <div class="faq-header">
+        <h2 id="faq-heading">FAQ</h2>
+        <button type="button" class="faq-all" hidden>Expand all</button>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">What kinds of events does SHOWS list?</h3>
+        <div class="faq-answer" id="faq-answer-1">
+          <p>SHOWS is a music-first calendar covering live music across genres, with an emphasis on underground and independent culture. You'll also find selected art shows, zine fairs, fashion shows and DIY events. We're currently focused on Portland, Oregon.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">Where do the listings come from?</h3>
+        <div class="faq-answer" id="faq-answer-2">
+          <p>SHOWS gathers public announcements from venues, artists, promoters, ticketing sites and community calendars. Listings link back to their original sources whenever possible. We work to keep the calendar accurate, but shows can change, so check with the organizer before heading out.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">Does SHOWS include DIY shows?</h3>
+        <div class="faq-answer" id="faq-answer-3">
+          <p>Yes. A show doesn't need to happen at an established venue or have an online ticketing page to be included. An original flyer or announcement can be enough. If an organizer intentionally withholds a location, we respect that and share their public instructions instead.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">Do I need to submit my shows?</h3>
+        <div class="faq-answer" id="faq-answer-4">
+          <p>No. Keep promoting your shows wherever you already do. SHOWS aims to pick them up without creating extra work for you. If we miss something, use <a href="../#submit-show">Submit a show</a> to send us the details. No account is required.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">How do I report a change or cancellation?</h3>
+        <div class="faq-answer" id="faq-answer-5">
+          <p>Open the event and look under <strong>Sources &amp; listing notes</strong> to report a change. You can also use <a href="../#participate">Feedback, corrections &amp; support</a> at the bottom of the calendar. Reports are typically reviewed within a few days. For private communication, email <a href="mailto:hello@shows.city">hello@shows.city</a>.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">How does SHOWS handle event flyers?</h3>
+        <div class="faq-answer" id="faq-answer-6">
+          <p>Flyers are part of the culture we want to celebrate. SHOWS uses original event artwork with attribution and links to the source. If you're an artist, organizer or rights holder and would like an image corrected or removed, email <a href="mailto:hello@shows.city">hello@shows.city</a>.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">How is SHOWS funded?</h3>
+        <div class="faq-answer" id="faq-answer-7">
+          <p>SHOWS is an independent, self-funded project. It's free to use, with no subscription fees, advertising or paid featured placements. Featured shows are selected for their relevance to the local scene.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">What information does SHOWS collect about me?</h3>
+        <div class="faq-answer" id="faq-answer-8">
+          <p>You don't need an account to use SHOWS. Saved events stay on your device. We use limited Google Analytics to understand how the site is used, not to serve personalized advertising. We don't sell your data. You can opt out of analytics and learn about cookies, third-party players and submissions in our <a href="../privacy/">Privacy policy</a>.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">Is SHOWS accessible?</h3>
+        <div class="faq-answer" id="faq-answer-9">
+          <p>SHOWS aims to meet WCAG 2.2 Level AA and make discovering music, art and independent culture more accessible. If any part of the site is difficult to use, or you have ideas for making it better, please tell us at <a href="mailto:hello@shows.city">hello@shows.city</a>. Venue accessibility information is based on what organizers and venues report, when available, and is not independently certified by SHOWS. Read <a href="../accessibility/">our accessibility statement</a>.</p>
+        </div>
+      </div>
+    </section>
   </main>
+  <script>
+    (() => {
+      "use strict";
+      const faq = document.querySelector(".about-faq");
+      const all = faq.querySelector(".faq-all");
+      const items = [...faq.querySelectorAll(".faq-item")].map(item => {
+        const heading = item.querySelector(".faq-question");
+        const panel = item.querySelector(".faq-answer");
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "faq-toggle";
+        button.setAttribute("aria-controls", panel.id);
+        const label = document.createElement("span");
+        label.textContent = heading.textContent;
+        const icon = document.createElement("span");
+        icon.className = "faq-icon";
+        icon.setAttribute("aria-hidden", "true");
+        button.append(label, icon);
+        heading.replaceChildren(button);
+        return {button, panel, icon};
+      });
+      function setOpen({button, panel, icon}, open) {
+        if (!open && panel.contains(document.activeElement)) button.focus();
+        button.setAttribute("aria-expanded", String(open));
+        icon.textContent = open ? "−" : "+";
+        panel.hidden = !open;
+      }
+      const allOpen = () => items.every(({panel}) => !panel.hidden);
+      function syncAll() {
+        all.textContent = allOpen() ? "Collapse all" : "Expand all";
+      }
+      for (const item of items) {
+        setOpen(item, false);
+        item.button.addEventListener("click", () => {
+          setOpen(item, item.panel.hidden);
+          syncAll();
+        });
+      }
+      all.setAttribute("aria-controls", items.map(({panel}) => panel.id).join(" "));
+      all.addEventListener("click", () => {
+        const open = !allOpen();
+        for (const item of items) setOpen(item, open);
+        syncAll();
+      });
+      faq.classList.add("faq-enhanced");
+      all.hidden = false;
+      syncAll();
+    })();
+  </script>
 </body>
 </html>
