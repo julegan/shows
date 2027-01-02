@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2027-01-01",
+  "sourceCheckedAt": "2027-01-02",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2936,
-  "addedOccurrences": 3,
-  "batchId": "review-2027-01-01-qa",
-  "editorialReview": "Review-only original correction and room intake.",
+  "totalOccurrences": 2946,
+  "addedOccurrences": 10,
+  "batchId": "auto-discovery-2027-01-02-199",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -504,13 +504,16 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2027-01-01-197",
       "addedOccurrences": 15
+    },
+    {
+      "batchId": "review-2027-01-01-qa",
+      "addedOccurrences": 3
     }
   ],
-  "newLiveBills": 3,
+  "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 1236
+  "musicOccurrences": 1244
 };
-
 window.SHOWS_EVENTS = [
   {
     "id": "pzs-sat",
@@ -76107,59 +76110,6 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Renée Muzquiz / Stephanie Strange"
   },
   {
-    "id": "kennedy-school-gymnasium-rosebolt-2027-01-01",
-    "title": "Rosebolt",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Rock"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-01T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Kennedy School Gymnasium",
-    "address": "5736 NE 33rd Ave, Portland, OR 97211",
-    "neighborhood": "Concordia",
-    "price": "Free",
-    "free": true,
-    "age": "All ages",
-    "description": "Live Grateful Dead interpretations by Rosebolt.",
-    "source": "Kennedy School Gymnasium · original event listing",
-    "url": "https://www.mcmenamins.com/events/280416-rosebolt",
-    "icon": "♫",
-    "sourceCheckedAt": "2027-01-01",
-    "verificationMethod": "Current original event detail and Kennedy School property calendar agree on 6 PM doors / 7 PM show.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Kennedy School Gymnasium · original event listing",
-        "url": "https://www.mcmenamins.com/events/280416-rosebolt",
-        "kind": "organizer",
-        "checkedAt": "2027-01-01",
-        "originalCategories": []
-      },
-      {
-        "name": "McMenamins Kennedy School current calendar",
-        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
-        "kind": "organizer",
-        "checkedAt": "2027-01-01",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "2026-12-27-original-room-coverage",
-    "musicStyleEvidence": {
-      "basis": "Live Grateful Dead interpretations by Rosebolt.",
-      "urls": [
-        "https://www.mcmenamins.com/events/280416-rosebolt"
-      ]
-    },
-    "doorsAt": "2027-01-01T18:00:00-08:00"
-  },
-  {
     "id": "auto-the-off-beat-2027-01-01-6c4a11cf3d06",
     "title": "1/1 Verde Babii & MGM Flash + Friends",
     "subtitle": "Verde Babii • MGM Flash • additional friends TBA",
@@ -76237,6 +76187,59 @@ window.SHOWS_EVENTS = [
     ],
     "classificationSourceUrl": "https://www.youtube.com/watch?v=Vb32BZ-V5nE",
     "sourceBilling": "Verde Babii / MGM Flash"
+  },
+  {
+    "id": "kennedy-school-gymnasium-rosebolt-2027-01-01",
+    "title": "Rosebolt",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Rock"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-01T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kennedy School Gymnasium",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Live Grateful Dead interpretations by Rosebolt.",
+    "source": "Kennedy School Gymnasium · original event listing",
+    "url": "https://www.mcmenamins.com/events/280416-rosebolt",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Current original event detail and Kennedy School property calendar agree on 6 PM doors / 7 PM show.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kennedy School Gymnasium · original event listing",
+        "url": "https://www.mcmenamins.com/events/280416-rosebolt",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      },
+      {
+        "name": "McMenamins Kennedy School current calendar",
+        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "2026-12-27-original-room-coverage",
+    "musicStyleEvidence": {
+      "basis": "Live Grateful Dead interpretations by Rosebolt.",
+      "urls": [
+        "https://www.mcmenamins.com/events/280416-rosebolt"
+      ]
+    },
+    "doorsAt": "2027-01-01T18:00:00-08:00"
   },
   {
     "id": "high-limit-room-one-gladiator-fifty-leopards-claire-talking-doll-dial-2027-01-01",
@@ -84035,6 +84038,78 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-lonely-god-2027-01-08-7ca3de92de14",
+    "title": "AndromedA + Zoë Simpson + Felitare",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-confirmed show time",
+      "Source-listed live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-08T20:00:00-08:00",
+    "endsAt": null,
+    "doorsAt": "2027-01-08T19:30:00-08:00",
+    "venue": "Swan Dive",
+    "address": "727 SE Grand Ave, Portland, OR 97214",
+    "neighborhood": "Not confirmed",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "21+",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original promoter and public ticket page agree on Portland venue, date, doors and showtime. AndromedA + Zoë Simpson + Felitare — Friday, January 8, 2027 at Swan Dive, Portland, OR. Presented by Lonely God.",
+    "source": "Lonely God",
+    "url": "https://app.opendate.io/e/andromeda-zoe-simpson-felitare-january-08-2027-823835",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "venueLocationEvidence": {
+      "city": "Portland",
+      "region": "OR",
+      "sourceVenue": "Swan Dive",
+      "registered": false
+    },
+    "sourceCategories": [
+      "Music"
+    ],
+    "sources": [
+      {
+        "name": "Lonely God",
+        "url": "https://app.opendate.io/e/andromeda-zoe-simpson-felitare-january-08-2027-823835",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": [
+          "Music"
+        ]
+      },
+      {
+        "name": "Lonely God original promoter detail",
+        "url": "https://www.lonelygodpdx.com/events/andromeda-zoe-simpson-felitare",
+        "kind": "promoter",
+        "checkedAt": "2027-01-02",
+        "originalCategories": [
+          "Music"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://s3.amazonaws.com/opendate-aws-assets/confirms/main_event_images/000/823/835/compressed/Screenshot_2027-01-01_at_11.30.24%E2%80%AFPM.jpg?1798875175",
+      "sourceUrl": "https://app.opendate.io/e/andromeda-zoe-simpson-felitare-january-08-2027-823835",
+      "origin": "official-event-page",
+      "credit": "Organizer-provided OpenDate event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "lonely-god",
+      "method": "primary-source-collection",
+      "verifiedOriginalShowTime": true
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-01-08-462fb9b8807f",
     "title": "Asher Fulero & Friends featuring Curtis Salgado",
     "subtitle": "Music",
@@ -86028,6 +86103,54 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Jet Black Pearl"
   },
   {
+    "id": "review-kennedy-school-2027-01-09-opera-on-tap-portland",
+    "title": "Opera On Tap Portland",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Classical & chamber"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-09T19:00:00-08:00",
+    "endsAt": "2027-01-09T21:00:00-08:00",
+    "venue": "Kennedy School Honors Bar",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "Free",
+    "free": true,
+    "age": "21+",
+    "description": "Live classical/opera performance.",
+    "source": "Kennedy School Honors Bar · original event listing",
+    "url": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Dated original event detail confirms exact room, date, time and admission; calendar cross-reference.",
+    "sources": [
+      {
+        "name": "Kennedy School Honors Bar",
+        "url": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      },
+      {
+        "name": "Kennedy School calendar",
+        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2027-01-01-qa",
+    "classificationEvidence": "Live classical/opera performance.",
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland"
+  },
+  {
     "id": "wilfs-paul-k-ward-trio-2027-01-09",
     "title": "Paul K Ward Trio",
     "subtitle": "Original event evidence · editorial review",
@@ -86183,54 +86306,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "review-kennedy-school-2027-01-09-opera-on-tap-portland",
-    "title": "Opera On Tap Portland",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Classical & chamber"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-09T19:00:00-08:00",
-    "endsAt": "2027-01-09T21:00:00-08:00",
-    "venue": "Kennedy School Honors Bar",
-    "address": "5736 NE 33rd Ave, Portland, OR 97211",
-    "neighborhood": "Concordia",
-    "price": "Free",
-    "free": true,
-    "age": "21+",
-    "description": "Live classical/opera performance.",
-    "source": "Kennedy School Honors Bar · original event listing",
-    "url": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland",
-    "icon": "♫",
-    "sourceCheckedAt": "2027-01-01",
-    "verificationMethod": "Dated original event detail confirms exact room, date, time and admission; calendar cross-reference.",
-    "sources": [
-      {
-        "name": "Kennedy School Honors Bar",
-        "url": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland",
-        "kind": "organizer",
-        "checkedAt": "2027-01-01",
-        "originalCategories": []
-      },
-      {
-        "name": "Kennedy School calendar",
-        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
-        "kind": "organizer",
-        "checkedAt": "2027-01-01",
-        "originalCategories": []
-      }
-    ],
-    "sourceCategories": [],
-    "addedIn": "review-2027-01-01-qa",
-    "classificationEvidence": "Live classical/opera performance.",
-    "classificationSourceUrl": "https://www.mcmenamins.com/events/280109-opera-on-tap-portland"
   },
   {
     "id": "auto-revolution-hall-2027-01-09-35376a3d5882",
@@ -94818,57 +94893,6 @@ window.SHOWS_EVENTS = [
     "sourceBilling": "Kevin Selfe’s Blues Jam"
   },
   {
-    "id": "auto-star-theater-2027-01-17-0ecdb5f159ed",
-    "title": "Midwinter Indulgence",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Performance",
-    "tags": [
-      "Dance performances",
-      "Drag & burlesque"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "Original venue identifies cabaret and soundtrack, not a live-music bill.",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-17T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Star Theater",
-    "address": "13 NW Sixth Avenue, Portland, OR 97209",
-    "neighborhood": "Old Town",
-    "price": "$30.36–$179.71",
-    "free": false,
-    "age": "21+",
-    "description": "Cabaret variety show featuring pole dance, drag, burlesque and other performers, set to recorded or otherwise unspecified music soundtrack; live music is not confirmed.",
-    "source": "Star Theater",
-    "url": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
-    "icon": "♫",
-    "sourceCheckedAt": "2027-01-01",
-    "verificationMethod": "Original event page confirms date, room, separately labeled clocks and age/admission.",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Star Theater",
-        "url": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
-        "kind": "organizer",
-        "checkedAt": "2027-01-01",
-        "originalCategories": []
-      }
-    ],
-    "artwork": {
-      "url": "https://i.ticketweb.com/i/00/13/11/99/54_Original.jpg?v=3",
-      "sourceUrl": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
-      "origin": "official-event-page",
-      "credit": "Official event page",
-      "usageApproved": null
-    },
-    "addedIn": "auto-discovery-2026-10-29",
-    "discovery": {
-      "sourceId": "star-theater",
-      "method": "primary-source-collection"
-    },
-    "doorsAt": "2027-01-17T18:00:00-08:00"
-  },
-  {
     "id": "auto-the-off-beat-2027-01-17-b62b407692d3",
     "title": "1/17 Local News Legend, Mother’s Day Rogers, Metropolitan Area XGirlfriends",
     "subtitle": "Source-discovered venue event · details need review",
@@ -94971,50 +94995,6 @@ window.SHOWS_EVENTS = [
     }
   },
   {
-    "id": "auto-atlantis-lounge-2027-01-17-c06c3f3d8a3c",
-    "title": "The Occidental Tourists",
-    "subtitle": "Source-discovered venue event · details need review",
-    "category": "Unclassified",
-    "tags": [
-      "Category needs review",
-      "Time needs confirmation",
-      "Format needs confirmation"
-    ],
-    "musicStyles": [],
-    "eventFormat": "unverified",
-    "classificationEvidence": "No verified event type or genre",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-17T19:00:00-08:00",
-    "endsAt": null,
-    "venue": "Mississippi Pizza / Atlantis Lounge",
-    "address": "3552 N Mississippi Ave, Portland, OR 97227",
-    "neighborhood": "Mississippi",
-    "price": "See organizer for current admission",
-    "free": null,
-    "age": "Not published",
-    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: An all-star Portland group of musicians including Eric Stern and Michael Beach, the group performs music from the Middle East and features bellydancers. **Atlantis Lounge is All Ages until 9:00 PM, at that time any minors will be asked to leave the space. ",
-    "source": "Mississippi Pizza / Atlantis Lounge",
-    "url": "https://mississippipizza.com/event/the-occidental-tourists-3/",
-    "icon": "◇",
-    "sourceCheckedAt": "2026-12-30",
-    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
-    "sourceCategories": [],
-    "sources": [
-      {
-        "name": "Mississippi Pizza / Atlantis Lounge",
-        "url": "https://mississippipizza.com/event/the-occidental-tourists-3/",
-        "kind": "organizer",
-        "checkedAt": "2026-12-30",
-        "originalCategories": []
-      }
-    ],
-    "addedIn": "auto-discovery-2026-12-30",
-    "discovery": {
-      "sourceId": "atlantis-lounge",
-      "method": "primary-source-collection"
-    }
-  },
-  {
     "id": "review-kennedy-school-2027-01-17-loosewig-jazz-series-hosted-by-brent-follis",
     "title": "Loosewig Jazz Series hosted by Brent Follis",
     "subtitle": "Original event listing · editorial review",
@@ -95062,6 +95042,101 @@ window.SHOWS_EVENTS = [
     "addedIn": "review-2027-01-01-qa",
     "classificationEvidence": "Original venue names rotating jazz performers and host Brent Follis.",
     "classificationSourceUrl": "https://www.mcmenamins.com/events/280121-loosewig-jazz-series-hosted-by-brent-follis"
+  },
+  {
+    "id": "auto-star-theater-2027-01-17-0ecdb5f159ed",
+    "title": "Midwinter Indulgence",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Dance performances",
+      "Drag & burlesque"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original venue identifies cabaret and soundtrack, not a live-music bill.",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-17T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Star Theater",
+    "address": "13 NW Sixth Avenue, Portland, OR 97209",
+    "neighborhood": "Old Town",
+    "price": "$30.36–$179.71",
+    "free": false,
+    "age": "21+",
+    "description": "Cabaret variety show featuring pole dance, drag, burlesque and other performers, set to recorded or otherwise unspecified music soundtrack; live music is not confirmed.",
+    "source": "Star Theater",
+    "url": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Original event page confirms date, room, separately labeled clocks and age/admission.",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Star Theater",
+        "url": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://i.ticketweb.com/i/00/13/11/99/54_Original.jpg?v=3",
+      "sourceUrl": "https://www.startheaterportland.com/tm-event/midwinter-indulgence/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2026-10-29",
+    "discovery": {
+      "sourceId": "star-theater",
+      "method": "primary-source-collection"
+    },
+    "doorsAt": "2027-01-17T18:00:00-08:00"
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-01-17-c06c3f3d8a3c",
+    "title": "The Occidental Tourists",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-17T19:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: An all-star Portland group of musicians including Eric Stern and Michael Beach, the group performs music from the Middle East and features bellydancers. **Atlantis Lounge is All Ages until 9:00 PM, at that time any minors will be asked to leave the space. ",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/the-occidental-tourists-3/",
+    "icon": "◇",
+    "sourceCheckedAt": "2026-12-30",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/the-occidental-tourists-3/",
+        "kind": "organizer",
+        "checkedAt": "2026-12-30",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2026-12-30",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-showdown-2027-01-17-4f3730ec9592",
@@ -98139,6 +98214,55 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-kennedy-school-2027-01-22-bottleneck-blues-band",
+    "title": "Bottleneck Blues Band",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [
+      "Blues"
+    ],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-22T19:00:00-08:00",
+    "endsAt": "2027-01-22T21:00:00-08:00",
+    "doorsAt": "2027-01-22T18:00:00-08:00",
+    "venue": "Kennedy School Gymnasium",
+    "address": "5736 NE 33rd Ave, Portland, OR 97211",
+    "neighborhood": "Concordia",
+    "price": "Free",
+    "free": true,
+    "age": "All ages",
+    "description": "Original venue describes live funky blues.",
+    "source": "Kennedy School Gymnasium · original event listing",
+    "url": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Dated original event detail confirms exact room, date, time and admission; calendar cross-reference.",
+    "sources": [
+      {
+        "name": "Kennedy School Gymnasium",
+        "url": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      },
+      {
+        "name": "Kennedy School calendar",
+        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2027-01-01-qa",
+    "classificationEvidence": "Original venue describes live funky blues.",
+    "classificationSourceUrl": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band"
+  },
+  {
     "id": "auto-als-den-2027-01-22-39e808559335",
     "title": "Latin Jazz Quartet",
     "subtitle": "Source-discovered venue event · details need review",
@@ -98191,55 +98315,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "als-den",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "review-kennedy-school-2027-01-22-bottleneck-blues-band",
-    "title": "Bottleneck Blues Band",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [
-      "Blues"
-    ],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-22T19:00:00-08:00",
-    "endsAt": "2027-01-22T21:00:00-08:00",
-    "doorsAt": "2027-01-22T18:00:00-08:00",
-    "venue": "Kennedy School Gymnasium",
-    "address": "5736 NE 33rd Ave, Portland, OR 97211",
-    "neighborhood": "Concordia",
-    "price": "Free",
-    "free": true,
-    "age": "All ages",
-    "description": "Original venue describes live funky blues.",
-    "source": "Kennedy School Gymnasium · original event listing",
-    "url": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band",
-    "icon": "♫",
-    "sourceCheckedAt": "2027-01-01",
-    "verificationMethod": "Dated original event detail confirms exact room, date, time and admission; calendar cross-reference.",
-    "sources": [
-      {
-        "name": "Kennedy School Gymnasium",
-        "url": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band",
-        "kind": "organizer",
-        "checkedAt": "2027-01-01",
-        "originalCategories": []
-      },
-      {
-        "name": "Kennedy School calendar",
-        "url": "https://www.mcmenamins.com/find?loc=Kennedy+School",
-        "kind": "organizer",
-        "checkedAt": "2027-01-01",
-        "originalCategories": []
-      }
-    ],
-    "sourceCategories": [],
-    "addedIn": "review-2027-01-01-qa",
-    "classificationEvidence": "Original venue describes live funky blues.",
-    "classificationSourceUrl": "https://www.mcmenamins.com/events/281036-bottleneck-blues-band"
   },
   {
     "id": "auto-dantes-2027-01-22-deed056645eb",
@@ -109070,6 +109145,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-atlantis-lounge-2027-02-03-0201dfab9375",
+    "title": "FREE! Trivia-sippi! Weekly Quiz Night!",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Other",
+    "tags": [
+      "Source-listed Other",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-03T18:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: The Atlantis Lounge at Mississippi Pizza Pub is excited to announce a new weekly trivia event! Michael Rainey, one of the hosts and organizers of the monthly Nerd Nite at the Pub, brings his formidable talents to the new Pub Quiz/Trivia Night. Rainey write",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-8/",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/free-trivia-sippi-weekly-quiz-night-8/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "music-millennium-troll-hart-piano-2027-02-03",
     "title": "Troll Hart Piano — In-store performance & signing",
     "subtitle": "Original source · editorial review",
@@ -115177,6 +115296,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-kenton-club-2027-02-12-53193ee97fc9",
+    "title": "Cowboy Vision-Ray Romano-Mr Boy",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-02-12T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kenton Club",
+    "address": "2025 N Kilpatrick St, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Kenton Club roster lists the date, but no verified showtime. Midnight is a sorting anchor only. Official Kenton Club published upcoming show roster; schedule year verified by weekday and a 120-day rolling boundary. Check lineup and showtime with the venue. Individual event permalink is not available.",
+    "source": "Kenton Club",
+    "url": "https://www.kentonclub.com/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kenton Club",
+        "url": "https://www.kentonclub.com/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "kenton-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-realm-pdx-2027-02-12-fb11c5243893",
     "title": "TROYBOI (360 SET): HEAR2MOVE",
     "subtitle": "Source-discovered venue event · details need review",
@@ -116316,6 +116479,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-14",
     "discovery": {
       "sourceId": "realm-pdx",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-kenton-club-2027-02-13-a9332237b919",
+    "title": "Necrofilth",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-02-13T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kenton Club",
+    "address": "2025 N Kilpatrick St, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Kenton Club roster lists the date, but no verified showtime. Midnight is a sorting anchor only. Official Kenton Club published upcoming show roster; schedule year verified by weekday and a 120-day rolling boundary. Check lineup and showtime with the venue. Individual event permalink is not available.",
+    "source": "Kenton Club",
+    "url": "https://www.kentonclub.com/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kenton Club",
+        "url": "https://www.kentonclub.com/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "kenton-club",
       "method": "primary-source-collection"
     }
   },
@@ -119369,6 +119576,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-kenton-club-2027-02-19-5c931cd7ce46",
+    "title": "High Glow-Laughing about Nothing Storm Boy",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-02-19T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kenton Club",
+    "address": "2025 N Kilpatrick St, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Kenton Club roster lists the date, but no verified showtime. Midnight is a sorting anchor only. Official Kenton Club published upcoming show roster; schedule year verified by weekday and a 120-day rolling boundary. Check lineup and showtime with the venue. Individual event permalink is not available.",
+    "source": "Kenton Club",
+    "url": "https://www.kentonclub.com/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kenton Club",
+        "url": "https://www.kentonclub.com/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "kenton-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-street-pub-2027-02-19-16084872692b",
     "title": "STEVE MIC AND THE HOLD TIGHTS",
     "subtitle": "Source-discovered venue event · details need review",
@@ -120313,6 +120564,50 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-30",
     "discovery": {
       "sourceId": "dantes",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-kenton-club-2027-02-20-f262a4c13749",
+    "title": "City of Echo-OFOSHO",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-02-20T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kenton Club",
+    "address": "2025 N Kilpatrick St, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Kenton Club roster lists the date, but no verified showtime. Midnight is a sorting anchor only. Official Kenton Club published upcoming show roster; schedule year verified by weekday and a 120-day rolling boundary. Check lineup and showtime with the venue. Individual event permalink is not available.",
+    "source": "Kenton Club",
+    "url": "https://www.kentonclub.com/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kenton Club",
+        "url": "https://www.kentonclub.com/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "kenton-club",
       "method": "primary-source-collection"
     }
   },
@@ -122295,6 +122590,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-revolution-hall-2027-02-23-da364b085149",
+    "title": "Lennon Stella - The Sleeping Lion Tour",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-23T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Revolution Hall",
+    "address": "1300 SE Stark St, Portland, OR 97214",
+    "neighborhood": "Buckman",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Revolution Hall event card with complete year, exact room and explicitly labeled show time Official venue listing; lineup and show format need editorial review. Supporting artists: Kate Stephenson",
+    "source": "Revolution Hall",
+    "url": "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Revolution Hall",
+        "url": "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.etix.com/etix/performance-image/performance_image_1200w/751a2391825fa4dd579c3d7636c11038.jpg",
+      "sourceUrl": "https://www.revolutionhall.com/",
+      "origin": "official-event-page",
+      "credit": "Official Revolution Hall event flyer via venue-linked Etix",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "revolution-hall",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-02-23-f2e22b9f1915",
     "title": "Mardi Gras Mambo – featuring the Dirty Dozen Brass Band and Nathan & the Zydeco Cha Chas",
     "subtitle": "Source-discovered venue event · details need review",
@@ -123861,6 +124207,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-kenton-club-2027-02-26-f322dbc07ebe",
+    "title": "Ned & Wendy the Band-Max Field Maggie Ray & the Loved Ones",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-02-26T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kenton Club",
+    "address": "2025 N Kilpatrick St, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Kenton Club roster lists the date, but no verified showtime. Midnight is a sorting anchor only. Official Kenton Club published upcoming show roster; schedule year verified by weekday and a 120-day rolling boundary. Check lineup and showtime with the venue. Individual event permalink is not available.",
+    "source": "Kenton Club",
+    "url": "https://www.kentonclub.com/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kenton Club",
+        "url": "https://www.kentonclub.com/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "kenton-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-02-26-79a4a2cffe7c",
     "title": "LIFE OF AGONY (performing songs from &#8216;River Runs Red&#8217; & &#8216;Ugly&#8217;) with Murphy&#8217;s Law & Guest",
     "subtitle": "Source-discovered venue event · details need review",
@@ -124932,6 +125322,50 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-kenton-club-2027-02-27-4c5e791707f5",
+    "title": "Nephron-Cat Positive-Systemic Collapse Wedding Singer",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Original source explicitly verifies music",
+    "startTimeKind": "date-only",
+    "startsAt": "2027-02-27T00:00:00-08:00",
+    "endsAt": null,
+    "venue": "Kenton Club",
+    "address": "2025 N Kilpatrick St, Portland, OR 97217",
+    "neighborhood": "Kenton",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Official Kenton Club roster lists the date, but no verified showtime. Midnight is a sorting anchor only. Official Kenton Club published upcoming show roster; schedule year verified by weekday and a 120-day rolling boundary. Check lineup and showtime with the venue. Individual event permalink is not available.",
+    "source": "Kenton Club",
+    "url": "https://www.kentonclub.com/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Kenton Club",
+        "url": "https://www.kentonclub.com/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "kenton-club",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-02-27-8cf0d51fa2b6",
     "title": "The Amazing Bubble Man",
     "subtitle": "Source-discovered venue event · details need review",
@@ -125377,6 +125811,53 @@ window.SHOWS_EVENTS = [
     "musicStyles": [],
     "sourceCategories": [],
     "addedIn": "review-2026-12-22-lookahead-coverage"
+  },
+  {
+    "id": "auto-atlantis-lounge-2027-02-27-f3037bd133b8",
+    "title": "Fujiwahra Effect, Pain Soda",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Punk",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [
+      "Punk"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-27T20:00:00-08:00",
+    "endsAt": null,
+    "venue": "Mississippi Pizza / Atlantis Lounge",
+    "address": "3552 N Mississippi Ave, Portland, OR 97227",
+    "neighborhood": "Mississippi",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Atlantis Lounge original event-specific page lists this full date and clock; the page does not explicitly distinguish performance time from doors. Original venue details: Fujiwhara is a three piece instrumental progressive math punk band with experimental tendencies. Their newly released EP titled Folie A Trois combines sounds from a variety of influences, much like the meteorological phenomenon the band is named after.",
+    "source": "Mississippi Pizza / Atlantis Lounge",
+    "url": "https://mississippipizza.com/event/fujiwahra-effect-pain-soda/",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-02",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Mississippi Pizza / Atlantis Lounge",
+        "url": "https://mississippipizza.com/event/fujiwahra-effect-pain-soda/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-02",
+        "originalCategories": []
+      }
+    ],
+    "addedIn": "auto-discovery-2027-01-02",
+    "discovery": {
+      "sourceId": "atlantis-lounge",
+      "method": "primary-source-collection"
+    }
   },
   {
     "id": "auto-aladdin-theater-2027-02-27-99694b350d6e",
