@@ -229,3 +229,19 @@ for(const row of stardaySundayHeld){
  assert.equal(program.prepare([{...row,startsAt:"2027-01-03T17:30:00-08:00"}]).length,1);
  assert.equal(program.prepare([{...row,venue:"Different venue"}]).length,1);
 }
+
+const fakeDustUrl="https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg";
+const fakeDust=make("pdx-subvert-6b1f75a21a000ff53db909bd",["Hardcore","Punk"],{
+ title:"Fake Dust / Level / Verdant Force / Zero Sanity",venue:"Black Water",startsAt:"2027-01-02T20:00:00-08:00",
+ sourceCheckedAt:"2026-12-14",url:fakeDustUrl,sources:[{kind:"organizer",url:fakeDustUrl,checkedAt:"2027-01-02"}],
+ artwork:{url:fakeDustUrl,sourceUrl:"https://subvert.blackwaterpdx.com/",origin:"official-venue-calendar",usageApproved:null}
+});
+const saturday=new Date("2027-01-02T12:00:00-08:00");
+assert.equal(program.featureOverride(fakeDust),true);
+assert.deepEqual(program.selectFeatured([fakeDust],saturday).map(e=>e.id),[fakeDust.id]);
+assert(!program.featureOverride({...fakeDust,title:"Changed lineup"}));
+assert(!program.selectFeatured([{...fakeDust,artwork:{...fakeDust.artwork,usageApproved:false}}],saturday).length);
+assert(!program.selectFeatured([{...fakeDust,eventStatus:"canceled"}],saturday).length);
+assert(!program.selectFeatured([fakeDust],new Date("2027-01-03T12:00:00-08:00")).length);
+
+assert(program.featuredFailures({...fakeDust,sources:[{kind:"organizer",url:fakeDustUrl,checkedAt:"2026-12-14"}]},saturday).includes("source-recheck"));

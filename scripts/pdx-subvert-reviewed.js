@@ -21,7 +21,9 @@ const reviewed={
   styles:["Hardcore","Punk"],artist:"Owner-reviewed Portland hardcore/punk bill. Iron Lung Records identifies Fake Dust as grindcore and tags punk/grind; Black Water Records describes Verdant Force as hardcore punk, and Zero Sanity self-tags hardcore punk. Earlier Fake Dust releases included metal/deathgrind tags; those alone do not determine this bill's broad scene classification. Level identity remains held.",artistUrl:"https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320",artistUrls:["https://ironlungrecords.bandcamp.com/album/decrepitizing-din-of-the-cerebral-psyopticon-lungs-320", "https://blackwaterrecords.bandcamp.com/album/verdant-force-black-sites", "https://zerosanitypunk.bandcamp.com/community"],genreCheckedAt:"2026-12-29"
  },
  "6b13468dff81c22f9a654a52":{
-  hold:"Submitted Portland date is January 7. The original flyer says January 17, 7 PM doors and 8 PM music. Confirm the date with Black Water before adding."
+  hold:"Submitted Portland date is January 7. The original flyer says January 17, 7 PM doors and 8 PM music. Confirm the date with Black Water before adding.",
+  // Jan 2: source corrected the date, original flyer visually confirms this exact bill.
+  resolved:["2027-01-17T19:00:00-08:00","Black Water 5115 NE Sandy Blvd","Giallo / Dry Socket / World IHate / Culprit / Chopping Block","v1796425272/subvert/osmtkwoeynt4ej5kyhej.jpg"]
  },
  "6b1dd30f95e25a5af83b2c2a":{
   ...blackWater,submitted:["2027-01-08T19:00:00-08:00","Black Water","Sweat / Neighborhood Brats / Sneer Brute / Pauses","v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg"],
@@ -60,6 +62,11 @@ const reviewed={
 
 function reviewedOccurrence(lead){
  const detail=Object.hasOwn(reviewed,lead.id)?reviewed[lead.id]:null;
+ if(detail?.hold&&detail.resolved){
+  const [at,venue,bands,flyer]=detail.resolved;
+  if(lead.localStartsAt===at&&lead.venue===venue&&lead.bands.join(" / ")===bands&&
+     lead.flyerReference==="https://res.cloudinary.com/gksbz5nt/image/upload/"+flyer)return null;
+ }
  if(!detail||detail.hold)return detail;
  const [submittedAt,venue,bands,flyerPath]=detail.submitted;
  const flyer="https://res.cloudinary.com/gksbz5nt/image/upload/"+flyerPath;

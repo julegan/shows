@@ -113,3 +113,39 @@ const sameRoom=snapshot([{...candidate,id:"different",title:"Another bill",url:"
 assert.match(s.reconcile([pig],sameRoom,"2026-12-14").rows[0].disposition,/same venue\/date/);
 assert.match(s.reconcile([s.status({...sourcePig,isCancelled:true},december)],snapshot([]),"2026-12-14").rows[0].disposition,/canceled/);
 console.log("PASS — corroborated Subvert listings stage once; changed, unverified, canceled and conflicting records stay in review");
+
+const escaped=JSON.stringify(show(id1,{other:'Quote " and backslash \\'}));
+const stream='x:{"show":'+escaped+'}';
+const boundary=stream.indexOf('\\\"');
+assert(boundary>=0);
+const pageParts=parts=>'<html>'+(' '.repeat(1200))+parts.map(p=>'<script>self.__next_f.push([1,'+JSON.stringify(p)+'])</script>').join('')+'</html>';
+assert.equal(s.extractRecords(pageParts([stream.slice(0,boundary+1),stream.slice(boundary+1)]))[0].other,'Quote " and backslash \\');
+assert.equal(s.extractRecords(pageParts([stream.slice(0,4),stream.slice(4,75),stream.slice(75)]))[0].id,id1);
+assert.throws(()=>s.extractRecords(pageParts([stream.slice(0,-4)])),/malformed original show object/);
+assert.throws(()=>s.extractRecords(pageParts([stream])+'<script>self.__next_f.push([1,"broken</script>'),/malformed serialized Flight chunk/);
+assert.throws(()=>s.extractRecords(pageParts([stream,'x:{"show":'+JSON.stringify(show(id1,{cost:"20"}))+'}'])),/conflicting duplicate/);
+const original=linked[0].event;
+const staged=s.stageBlackWaterArtwork(found.records,snapshot([original]),"2026-11-07");
+assert.equal(staged.proposed.length,1);
+assert.equal(staged.proposed[0].event.artwork.usageApproved,null);
+assert.equal(staged.proposed[0].event.startsAt,original.startsAt);
+assert.equal(s.stageBlackWaterArtwork(found.records,staged.output,"2026-11-07").output,staged.output);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([original]),"2026-11-08").proposed.length,0);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...original,statusReview:"Unconfirmed"}]),"2026-11-07").proposed.length,0);
+const direct={...original,title:"Unusual spelling",url:found.records[0].flyerReference,sources:[{kind:"organizer",url:found.records[0].flyerReference}]};
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([direct]),"2026-11-07").proposed.length,1);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...direct,artwork:{usageApproved:false}}]),"2026-11-07").proposed.length,0);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...original,title:"Changed pending roster"}]),"2026-11-07",snapshot([original])).proposed.length,0);
+console.log("PASS — split Flight records and review-only approved flyer proposals, no-op replay, conflict and rights safeguards");
+
+const correctedGiallo=s.status(show("6b13468dff81c22f9a654a52",{
+ dateOfShow:"$D2027-01-18T03:00:00.000Z",location:"Black Water 5115 NE Sandy Blvd",
+ bands:["Giallo","Dry Socket","World IHate","Culprit","Chopping Block"],
+ imageUrl:"https://res.cloudinary.com/gksbz5nt/image/upload/v1796425272/subvert/osmtkwoeynt4ej5kyhej.jpg"
+}),new Date("2027-01-02T16:00:00Z"));
+const giallo={id:"giallo",title:"GIALLO (MN) / DRY SOCKET / WORLD I HATE (WI) / CULPRIT / CHOPPING BLOCK (WA)",venue:"Black Water",startsAt:"2027-01-17T00:00:00-08:00"};
+assert.equal(s.stageBlackWaterArtwork([correctedGiallo],snapshot([giallo]),"2027-01-02").proposed.length,1);
+assert.equal(s.reconcile([correctedGiallo],snapshot([]),"2027-01-02").accepted.length,0,"Resolved stale source-date hold is not permission to stage a new listing");
+assert.equal(s.stageBlackWaterArtwork([{...correctedGiallo,localStartsAt:"2027-01-07T19:00:00-08:00"}],snapshot([giallo]),"2027-01-02").proposed.length,0);
+
+assert.equal(s.stageBlackWaterArtwork([{...found.records[0],sourceNotCancelled:false}],snapshot([original]),"2026-11-07").proposed.length,0);

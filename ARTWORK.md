@@ -16,6 +16,10 @@ The [combined discovery workflow](.github/workflows/discover.yml) runs discovery
 
 The current [artwork collector](scripts/backfill-artwork.js) prioritizes **all eligible today/tomorrow original event pages**, including events that already have artwork and events of unconfirmed or non-music type. These freshness checks are not capped by the older-artwork backlog budget. Beyond tomorrow, the collector rotates bounded missing-music-artwork batches across the coming week and longer horizon. It does not backfill past events. A matching source title alone does not establish that the date, time or event status is correct.
 
+### Black Water flyer matching
+
+The combined refresh reuses the bounded PDX//SUBVERT public roster collector for original Black Water flyers. Its decoded Flight chunks are joined before parsing records. A failed/ambiguous payload is a source-health warning and explicit failed-source report, not a clean zero-result scan. A unique approved occurrence must match the original local date and Black Water room plus either its exact already-reviewed flyer link or at least two distinct whole artist names. Held or cancelled source records, pending status/identity changes, competing matches and existing artwork (including denied rights) are excluded. Proposals add original image URL and attribution with rights pending to the rolling review PR; no images are mirrored, no clock or other approved facts are changed, and the trusted lane cannot publish these edits. The artwork backfill report still separately measures supported individual HTML event pages; this additional roster path is documented in the PDX//SUBVERT report.
+
 ## Manual backfills and troubleshooting
 
 The separate **Propose existing event flyers** GitHub Action remains available for focused manual batches. Use zero-based batch inputs and inspect the current workflow and collector for applicable limits. The combined refresh also supports a manual older-artwork batch override while retaining eligible near-term checks.
