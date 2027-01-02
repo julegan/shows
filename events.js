@@ -2,12 +2,12 @@
  * See EVENT-SOURCES.md, MUSIC-SOURCES.md, VENUE-COVERAGE.md and EDITORIAL.md for source checks and priorities.
  * Unknown cost/end times remain null. startTimeKind="doors" explicitly labels doors-only times. */
 window.SHOWS_DATASET = {
-  "sourceCheckedAt": "2026-12-31",
+  "sourceCheckedAt": "2027-01-01",
   "coverageThrough": "2027-12-17",
-  "totalOccurrences": 2918,
-  "addedOccurrences": 8,
-  "batchId": "review-2026-12-31-qa-reconciliation",
-  "editorialReview": "Reviewed original-source correction and dated music intake; no source trust expansion.",
+  "totalOccurrences": 2933,
+  "addedOccurrences": 15,
+  "batchId": "auto-discovery-2027-01-01-197",
+  "editorialReview": "Automatically discovered candidates require explicit human PR approval",
   "previousBatches": [
     {
       "batchId": "2026-10-17-expansion",
@@ -496,11 +496,15 @@ window.SHOWS_DATASET = {
     {
       "batchId": "auto-discovery-2026-12-31-195",
       "addedOccurrences": 3
+    },
+    {
+      "batchId": "review-2026-12-31-qa-reconciliation",
+      "addedOccurrences": 8
     }
   ],
-  "newLiveBills": 6,
+  "newLiveBills": 0,
   "newDjNights": 0,
-  "musicOccurrences": 1233
+  "musicOccurrences": 1234
 };
 window.SHOWS_EVENTS = [
   {
@@ -80475,6 +80479,52 @@ window.SHOWS_EVENTS = [
     "classificationSourceUrl": "https://thegoodfoot.com/events/laugh-basement-stand-up-comedy-showcase-7pm-doors-12/"
   },
   {
+    "id": "review-havalina-2027-01-04-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-04T19:00:00-08:00",
+    "endsAt": "2027-01-04T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9"
+  },
+  {
     "id": "auto-showdown-2027-01-04-8cfca436615f",
     "title": "Square Dancing with Caller Tighe Hauze and Wild Geese String Band / Karaoke @ 9:30",
     "subtitle": "Source-discovered venue event · details need review",
@@ -80524,52 +80574,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "review-havalina-2027-01-04-open-mic-hosted-by-johnny-franco",
-    "title": "Open Mic hosted by Johnny Franco",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-04T19:00:00-08:00",
-    "endsAt": "2027-01-04T21:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": null,
-    "free": null,
-    "age": null,
-    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-31",
-    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
-    "sources": [
-      {
-        "name": "Havalina · original detail",
-        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      }
-    ],
-    "sourceCategories": [],
-    "addedIn": "review-2026-12-31-qa-reconciliation",
-    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-m86s9"
   },
   {
     "id": "auto-als-den-2027-01-04-d6f3fb206cb9",
@@ -82077,6 +82081,67 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-06",
     "discovery": {
       "sourceId": "jack-london-revue",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-the-1905-2027-01-06-b5cdb09d589a",
+    "title": "Christopher Brown Quartet — 8:30 PM show",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Music",
+    "tags": [
+      "Source-listed Music",
+      "Source-mentioned Jazz",
+      "Time needs confirmation",
+      "Format needs confirmation",
+      "Separate same-day source listing; review bill and room"
+    ],
+    "musicStyles": [
+      "Jazz"
+    ],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source genre wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-06T20:30:00-08:00",
+    "endsAt": null,
+    "venue": "The 1905",
+    "address": "830 N Shaver St, Portland, OR 97227",
+    "neighborhood": "Boise",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original The 1905 performance 50657 supplies a ticketed show time (not doors) with independently matching Pacific and UTC timestamps. Original ticketed performance. TICKETS $30 | ALL AGES Christopher Brown - drums John Nastos - sax Greg Goebel - piano Garrett Baxter - bass Christopher Brown is an acclaimed musician, composer, bandleader, and educator who seeks to be a voice within the advocacy of Jazz and Ameri",
+    "source": "The 1905",
+    "url": "https://the1905.turntabletickets.com/shows/13896/2027-01-06",
+    "icon": "♫",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Jazz"
+    ],
+    "sources": [
+      {
+        "name": "The 1905",
+        "url": "https://the1905.turntabletickets.com/shows/13896/2027-01-06",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": [
+          "Jazz"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://assets-prod.turntabletickets.com/media/the1905/show-13896/chris-brown-6.jpg",
+      "sourceUrl": "https://the1905.turntabletickets.com/shows/13896/2027-01-06",
+      "origin": "official-event-page",
+      "credit": "The 1905 original ticket listing",
+      "usageApproved": null
+    },
+    "sourcePerformanceId": "50657",
+    "sourceShowId": "13896",
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "the-1905",
       "method": "primary-source-collection"
     }
   },
@@ -88343,6 +88408,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-havalina-2027-01-11-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-11T19:00:00-08:00",
+    "endsAt": "2027-01-11T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5"
+  },
+  {
     "id": "auto-showdown-2027-01-11-513e65152144",
     "title": "Square Dancing with Caller Andy Grummon and Probably Polly String Band",
     "subtitle": "Source-discovered venue event · details need review",
@@ -88443,52 +88554,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "alberta-street-pub",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "review-havalina-2027-01-11-open-mic-hosted-by-johnny-franco",
-    "title": "Open Mic hosted by Johnny Franco",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-11T19:00:00-08:00",
-    "endsAt": "2027-01-11T21:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": null,
-    "free": null,
-    "age": null,
-    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-31",
-    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
-    "sources": [
-      {
-        "name": "Havalina · original detail",
-        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      }
-    ],
-    "sourceCategories": [],
-    "addedIn": "review-2026-12-31-qa-reconciliation",
-    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5"
   },
   {
     "id": "auto-als-den-2027-01-11-c839dd988821",
@@ -95263,6 +95328,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-havalina-2027-01-18-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-18T19:00:00-08:00",
+    "endsAt": "2027-01-18T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x"
+  },
+  {
     "id": "auto-showdown-2027-01-18-0d2cc0e68b0e",
     "title": "Square Dancing with Caller Steph Noll and Big Chimney Barn Dance",
     "subtitle": "Source-discovered venue event · details need review",
@@ -95312,52 +95423,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "review-havalina-2027-01-18-open-mic-hosted-by-johnny-franco",
-    "title": "Open Mic hosted by Johnny Franco",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-18T19:00:00-08:00",
-    "endsAt": "2027-01-18T21:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": null,
-    "free": null,
-    "age": null,
-    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-31",
-    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
-    "sources": [
-      {
-        "name": "Havalina · original detail",
-        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      }
-    ],
-    "sourceCategories": [],
-    "addedIn": "review-2026-12-31-qa-reconciliation",
-    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x"
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-18-415d942d9d17",
@@ -95691,6 +95756,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-havalina-2027-01-19-the-great-st-johns-train-wreck-featuring-pete-krebs",
+    "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "listed",
+    "startsAt": "2027-01-19T19:00:00-08:00",
+    "endsAt": "2027-01-19T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Same named ensemble as previously reviewed original event.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Same named ensemble as previously reviewed original event.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg"
+  },
+  {
     "id": "auto-mississippi-polaris-2027-01-19-b9e8db9421bd",
     "title": "The Magic Of 7",
     "subtitle": "Source-discovered venue event · details need review",
@@ -95755,52 +95866,6 @@ window.SHOWS_EVENTS = [
       ],
       "evidence": "Original venue roster and exact dated room-specific ticket; same show clock"
     }
-  },
-  {
-    "id": "review-havalina-2027-01-19-the-great-st-johns-train-wreck-featuring-pete-krebs",
-    "title": "The Great St. Johns Train Wreck, featuring Pete Krebs",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "listed",
-    "startsAt": "2027-01-19T19:00:00-08:00",
-    "endsAt": "2027-01-19T21:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": null,
-    "free": null,
-    "age": null,
-    "description": "Same named ensemble as previously reviewed original event.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-31",
-    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
-    "sources": [
-      {
-        "name": "Havalina · original detail",
-        "url": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      }
-    ],
-    "sourceCategories": [],
-    "addedIn": "review-2026-12-31-qa-reconciliation",
-    "classificationEvidence": "Same named ensemble as previously reviewed original event.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/pete-krebs-plus-one-67ylh-4wsgp-xbtyz-359fy-fa8am-2dkmy-bnp2x-3m3tm-p9lks-y3dgm-e2tdw-csfpt-mf5ma-njejg-3hh3l-63dge-m4563-pssm7-jkd29-d4xy4-yk88b-wlk9r-wrydm-ddz4k-bz6tg"
   },
   {
     "id": "auto-atlantis-lounge-2027-01-19-5cb1711e1525",
@@ -102047,6 +102112,52 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "review-havalina-2027-01-25-open-mic-hosted-by-johnny-franco",
+    "title": "Open Mic hosted by Johnny Franco",
+    "subtitle": "Original event listing · editorial review",
+    "category": "Music",
+    "tags": [
+      "Live music"
+    ],
+    "musicStyles": [],
+    "eventFormat": "live",
+    "startTimeKind": "show",
+    "startsAt": "2027-01-25T19:00:00-08:00",
+    "endsAt": "2027-01-25T21:00:00-08:00",
+    "venue": "Havalina",
+    "address": "8927 N Lombard St, Portland, OR 97203",
+    "neighborhood": "St. Johns",
+    "price": null,
+    "free": null,
+    "age": null,
+    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "source": "Havalina · original calendar",
+    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b",
+    "icon": "♫",
+    "sourceCheckedAt": "2026-12-31",
+    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
+    "sources": [
+      {
+        "name": "Havalina · original detail",
+        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      },
+      {
+        "name": "Havalina · calendar",
+        "url": "https://havalinapdx.com/events",
+        "kind": "organizer",
+        "checkedAt": "2026-12-31",
+        "originalCategories": []
+      }
+    ],
+    "sourceCategories": [],
+    "addedIn": "review-2026-12-31-qa-reconciliation",
+    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
+    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b"
+  },
+  {
     "id": "auto-showdown-2027-01-25-5acabecf5b84",
     "title": "Square Dancing with Caller Amy Hofer and Old Time Highway",
     "subtitle": "Source-discovered venue event · details need review",
@@ -102096,52 +102207,6 @@ window.SHOWS_EVENTS = [
       "sourceId": "showdown",
       "method": "primary-source-collection"
     }
-  },
-  {
-    "id": "review-havalina-2027-01-25-open-mic-hosted-by-johnny-franco",
-    "title": "Open Mic hosted by Johnny Franco",
-    "subtitle": "Original event listing · editorial review",
-    "category": "Music",
-    "tags": [
-      "Live music"
-    ],
-    "musicStyles": [],
-    "eventFormat": "live",
-    "startTimeKind": "show",
-    "startsAt": "2027-01-25T19:00:00-08:00",
-    "endsAt": "2027-01-25T21:00:00-08:00",
-    "venue": "Havalina",
-    "address": "8927 N Lombard St, Portland, OR 97203",
-    "neighborhood": "St. Johns",
-    "price": null,
-    "free": null,
-    "age": null,
-    "description": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "source": "Havalina · original calendar",
-    "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b",
-    "icon": "♫",
-    "sourceCheckedAt": "2026-12-31",
-    "verificationMethod": "Dated original calendar and event-specific page agree; no synthetic recurrence or inferred admission.",
-    "sources": [
-      {
-        "name": "Havalina · original detail",
-        "url": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      },
-      {
-        "name": "Havalina · calendar",
-        "url": "https://havalinapdx.com/events",
-        "kind": "organizer",
-        "checkedAt": "2026-12-31",
-        "originalCategories": []
-      }
-    ],
-    "sourceCategories": [],
-    "addedIn": "review-2026-12-31-qa-reconciliation",
-    "classificationEvidence": "Sign up 6 PM. Venue explicitly says music 7–9 PM.",
-    "classificationSourceUrl": "https://havalinapdx.com/events/h8rxjc5y2fm235h-gp7zz-x8fzt-mlbxn-es4ah-xcrw6-lx326-5wp7l-ar7yr-czrw7-ewg7p-r3mm5-ta33x-ala7b"
   },
   {
     "id": "auto-the-off-beat-2027-01-25-9525ae173c54",
@@ -108431,6 +108496,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-15",
     "discovery": {
       "sourceId": "holocene",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-crystal-ballroom-2027-02-02-d27a18b7b7a1",
+    "title": "100% Green Crab x Fisher Poets",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-02-02T16:00:00-08:00",
+    "endsAt": null,
+    "venue": "Crystal Ballroom",
+    "address": "1332 W Burnside St, Portland, OR 97209",
+    "neighborhood": "West End",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original Crystal Ballroom Event structured data publishes exact Pacific date/year and starting time Original Crystal Ballroom event page; verify doors versus event start, lineup, event status and artwork rights before approval",
+    "source": "Crystal Ballroom",
+    "url": "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Crystal Ballroom",
+        "url": "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://www.crystalballroompdx.com/wp-content/uploads/2025/10/CrystalBallroom-Generic-p8SVfB.jpg",
+      "sourceUrl": "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/",
+      "origin": "official-event-page",
+      "credit": "Official event page",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "crystal-ballroom",
       "method": "primary-source-collection"
     }
   },
@@ -139494,6 +139610,61 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-01-9d7b1f880d35",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-01T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279986&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279986&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279986&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-aladdin-theater-2027-04-01-1acd4ba41904",
     "title": "Black Belt Eagle Scout",
     "subtitle": "Source-discovered venue event · details need review",
@@ -141415,6 +141586,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-06-7c9c8b90b702",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-06T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279875&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279875&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279875&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-mission-theater-2027-04-06-8fa307de62d4",
     "title": "OMSI Science Pub",
     "subtitle": "Source-discovered venue event · details need review",
@@ -141563,6 +141785,57 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-04-07-5c28eb2594f6",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-07T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279929&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279929&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279929&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -141880,6 +142153,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-02",
     "discovery": {
       "sourceId": "high-water",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-04-08-129b9f764da6",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-08T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279985&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279985&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279985&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -142965,6 +143293,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-13-eceed8855492",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-13T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279874&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279874&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279874&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-star-theater-2027-04-13-2b15599ddfce",
     "title": "Shabaka",
     "subtitle": "Source-discovered venue event · details need review",
@@ -143113,6 +143492,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-14-01dd76b09d55",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-14T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279928&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279928&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279928&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-roseland-2027-04-14-8fd30b95e922",
     "title": "Hippie Sabotage: High Off Revolution Tour 2027",
     "subtitle": "Source-discovered venue event · details need review",
@@ -143159,6 +143589,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-08",
     "discovery": {
       "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-04-15-d1e059894c7f",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-15T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279984&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279984&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279984&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -144188,6 +144673,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-20-55b3469014e6",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-20T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279873&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279873&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279873&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-04-20-d8247133539d",
     "title": "FKJ",
     "subtitle": "Source-discovered venue event · details need review",
@@ -144336,6 +144872,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-21-1ccfcfe87d33",
+    "title": "Fresh Faces Showcase",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-21T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279927&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279927&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/freshfaces25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279927&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-hawthorne-theatre-2027-04-21-4ed7e82bdddf",
     "title": "SiM – HOOMAN AFTER ALL WORLD TOUR",
     "subtitle": "Source-discovered venue event · details need review",
@@ -144382,6 +144969,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-11-10",
     "discovery": {
       "sourceId": "hawthorne-theatre",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-04-22-7575b381c3b6",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-22T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279983&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279983&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279983&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
@@ -145371,6 +146013,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-27-af2a0992459f",
+    "title": "Off the Cuff",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-27T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279872&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279872&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/OfftheCuff26.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279872&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-crystal-ballroom-2027-04-27-1c13a803bdd5",
     "title": "The Interrupters",
     "subtitle": "Source-discovered venue event · details need review",
@@ -145763,6 +146456,57 @@ window.SHOWS_EVENTS = [
     }
   },
   {
+    "id": "auto-als-den-2027-04-28-7dd574b72097",
+    "title": "BYO Story",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Unclassified",
+    "tags": [
+      "Category needs review",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "No verified event type or genre",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-28T19:00:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: listed. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279968&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279968&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": []
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/byostory25.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279968&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
+      "method": "primary-source-collection"
+    }
+  },
+  {
     "id": "auto-alberta-rose-theatre-2027-04-28-f678b2fbe712",
     "title": "Science On Tap – The Relationship Anarchist: Deepening Connections with Friends, Lovers, and Others",
     "subtitle": "Source-discovered venue event · details need review",
@@ -146002,6 +146746,61 @@ window.SHOWS_EVENTS = [
     "addedIn": "auto-discovery-2026-12-15",
     "discovery": {
       "sourceId": "roseland",
+      "method": "primary-source-collection"
+    }
+  },
+  {
+    "id": "auto-als-den-2027-04-29-e5b4aea6b180",
+    "title": "Open Mic Comedy Night",
+    "subtitle": "Source-discovered venue event · details need review",
+    "category": "Performance",
+    "tags": [
+      "Source-listed Performance",
+      "Time needs confirmation",
+      "Format needs confirmation"
+    ],
+    "musicStyles": [],
+    "eventFormat": "unverified",
+    "classificationEvidence": "Event-specific source wording",
+    "startTimeKind": "listed",
+    "startsAt": "2027-04-29T19:30:00-07:00",
+    "endsAt": null,
+    "venue": "Al’s Den",
+    "address": "303 SW 12th Ave, Portland, OR 97204",
+    "neighborhood": "Downtown",
+    "price": "See organizer for current admission",
+    "free": null,
+    "age": "Not published",
+    "description": "Automatically discovered from a primary venue or promoter listing. Original room card and full-year index agree on date and billing; published time label: show. Original room calendar listing; review music format, full bill and clock before publication.",
+    "source": "Al’s Den",
+    "url": "https://www.mcmenamins.com/venueevent.aspx?id=279982&venueid=156",
+    "icon": "◇",
+    "sourceCheckedAt": "2027-01-01",
+    "verificationMethod": "Automated venue data; editorial date, time, event type and cancellation verification required",
+    "sourceCategories": [
+      "Comedy"
+    ],
+    "sources": [
+      {
+        "name": "Al’s Den",
+        "url": "https://www.mcmenamins.com/venueevent.aspx?id=279982&venueid=156",
+        "kind": "organizer",
+        "checkedAt": "2027-01-01",
+        "originalCategories": [
+          "Comedy"
+        ]
+      }
+    ],
+    "artwork": {
+      "url": "https://cdn.mcmenamins.com/system/uploads/MadborgAssets/Open-Mic-Poster.jpg",
+      "sourceUrl": "https://www.mcmenamins.com/venueevent.aspx?id=279982&venueid=156",
+      "origin": "official-venue-calendar",
+      "credit": "McMenamins original room event image",
+      "usageApproved": null
+    },
+    "addedIn": "auto-discovery-2027-01-01",
+    "discovery": {
+      "sourceId": "als-den",
       "method": "primary-source-collection"
     }
   },
