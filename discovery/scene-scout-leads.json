@@ -2426,6 +2426,17 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://wilfsrestaurant.com/events/2026-12/",
+      "titleHint": "&laquo; December",
+      "source": "music-wilfs",
+      "from": "https://wilfsrestaurant.com/events/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "=\"https://wilfsrestaurant.com/events/month/\"> &laquo; December <!-- .",
+      "rank": 12,
+      "firstSeenOn": "2027-01-01"
+    },
+    {
       "url": "https://wilfsrestaurant.com/events/2027-01/",
       "titleHint": "January &raquo;",
       "source": "music-wilfs",
@@ -3470,6 +3481,17 @@
       "firstSeenOn": "2026-12-26"
     },
     {
+      "url": "https://www.etix.com/ticket/p/82959106/the-smithereens-with-special-guests-star-collector-portland-alberta-rose-theatre?partner_id=100",
+      "titleHint": "Buy Tickets",
+      "source": "music-alberta-rose",
+      "from": "https://albertarosetheatre.com/",
+      "type": "possible-event-or-market-link",
+      "confidence": "research-only",
+      "why": "-sm-3--> Buy Tickets",
+      "rank": 7,
+      "firstSeenOn": "2027-01-01"
+    },
+    {
       "url": "https://www.etix.com/ticket/p/84325889/celtic-light-orchestra-celebrates-robert-burns-a-celebration-of-scottish-musicdanceand-poetry-portland-alberta-rose-theatre?partner_id=100",
       "titleHint": "Buy Tickets",
       "source": "music-alberta-rose",
@@ -3941,6 +3963,17 @@
       "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> <section style=\"--EventCardDetailsPadding:8px 8px 16px 1",
       "rank": 5,
       "firstSeenOn": "2026-11-06"
+    },
+    {
+      "url": "https://www.eventbrite.com/e/the-bridge-with-owen-the-outsider-your-jack-and-don-taylordawn-tickets-2008234934750",
+      "titleHint": "THE BRIDGE with Owen The Outsider, Your Jack and Don TaylorDawn Thu, Feb 4 • 7:00 PM From $0.00",
+      "source": "registry-artichoke-music",
+      "from": "https://www.eventbrite.com/cc/live-music-artichoke-4657563/",
+      "type": "possible-original-music-event-link",
+      "confidence": "research-only",
+      "why": "08);--ContainerElevationHover:0px 2px 8px rgba(30, 10, 60, 0.06), 0px 4px 12px rgba(30, 10, 60, 0.08)\"> THE BRIDGE with Owen The Outsider, Your Jack and Don Tay",
+      "rank": 17,
+      "firstSeenOn": "2027-01-01"
     },
     {
       "url": "https://www.eventbrite.com/e/the-bridge-with-samantha-henson-hosea-ako-and-tom-luba-tickets-2002394514897",
