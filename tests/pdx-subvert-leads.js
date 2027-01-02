@@ -113,3 +113,27 @@ const sameRoom=snapshot([{...candidate,id:"different",title:"Another bill",url:"
 assert.match(s.reconcile([pig],sameRoom,"2026-12-14").rows[0].disposition,/same venue\/date/);
 assert.match(s.reconcile([s.status({...sourcePig,isCancelled:true},december)],snapshot([]),"2026-12-14").rows[0].disposition,/canceled/);
 console.log("PASS — corroborated Subvert listings stage once; changed, unverified, canceled and conflicting records stay in review");
+
+const escaped=JSON.stringify(show(id1,{other:'Quote " and backslash \\'}));
+const stream='x:{"show":'+escaped+'}';
+const boundary=stream.indexOf('\\\"');
+assert(boundary>=0);
+const pageParts=parts=>'<html>'+(' '.repeat(1200))+parts.map(p=>'<script>self.__next_f.push([1,'+JSON.stringify(p)+'])</script>').join('')+'</html>';
+assert.equal(s.extractRecords(pageParts([stream.slice(0,boundary+1),stream.slice(boundary+1)]))[0].other,'Quote " and backslash \\');
+assert.equal(s.extractRecords(pageParts([stream.slice(0,4),stream.slice(4,75),stream.slice(75)]))[0].id,id1);
+assert.throws(()=>s.extractRecords(pageParts([stream.slice(0,-4)])),/malformed original show object/);
+assert.throws(()=>s.extractRecords(pageParts([stream])+'<script>self.__next_f.push([1,"broken</script>'),/malformed serialized Flight chunk/);
+assert.throws(()=>s.extractRecords(pageParts([stream,'x:{"show":'+JSON.stringify(show(id1,{cost:"20"}))+'}'])),/conflicting duplicate/);
+const original=linked[0].event;
+const staged=s.stageBlackWaterArtwork(found.records,snapshot([original]),"2026-11-07");
+assert.equal(staged.proposed.length,1);
+assert.equal(staged.proposed[0].event.artwork.usageApproved,null);
+assert.equal(staged.proposed[0].event.startsAt,original.startsAt);
+assert.equal(s.stageBlackWaterArtwork(found.records,staged.output,"2026-11-07").output,staged.output);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([original]),"2026-11-08").proposed.length,0);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...original,statusReview:"Unconfirmed"}]),"2026-11-07").proposed.length,0);
+const direct={...original,title:"Unusual spelling",url:found.records[0].flyerReference,sources:[{kind:"organizer",url:found.records[0].flyerReference}]};
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([direct]),"2026-11-07").proposed.length,1);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...direct,artwork:{usageApproved:false}}]),"2026-11-07").proposed.length,0);
+assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...original,title:"Changed pending roster"}]),"2026-11-07",snapshot([original])).proposed.length,0);
+console.log("PASS — split Flight records and review-only approved flyer proposals, no-op replay, conflict and rights safeguards");

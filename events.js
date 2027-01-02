@@ -77917,7 +77917,7 @@ window.SHOWS_EVENTS = [
     "source": "PDX//SUBVERT · original event flyer",
     "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
     "icon": "♫",
-    "sourceCheckedAt": "2026-12-14",
+    "sourceCheckedAt": "2027-01-02",
     "verificationMethod": "Original dated event flyer and event-specific venue details where available",
     "sourceCategories": [],
     "sources": [
@@ -77925,14 +77925,14 @@ window.SHOWS_EVENTS = [
         "name": "PDX//SUBVERT — dated submission",
         "url": "https://subvert.blackwaterpdx.com/",
         "kind": "original-scene-listing",
-        "checkedAt": "2026-12-14",
+        "checkedAt": "2027-01-02",
         "originalCategories": []
       },
       {
         "name": "Original event flyer",
         "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
         "kind": "organizer",
-        "checkedAt": "2026-12-14",
+        "checkedAt": "2027-01-02",
         "originalCategories": []
       },
       {
@@ -77943,7 +77943,14 @@ window.SHOWS_EVENTS = [
         "originalCategories": []
       }
     ],
-    "addedIn": "2026-12-14-subvert-original-review"
+    "addedIn": "2026-12-14-subvert-original-review",
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-star-theater-2027-01-02-b28ee40ab6dc",
@@ -79119,6 +79126,13 @@ window.SHOWS_EVENTS = [
       "urls": [
         "https://themidnightsocietypdx.net/the-sx/club-deluxe-with-zookraught-obedient"
       ]
+    },
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1798492469/subvert/sfodifkxmdjhbg8eapmq.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
     }
   },
   {
@@ -84011,7 +84025,14 @@ window.SHOWS_EVENTS = [
         "originalCategories": []
       }
     ],
-    "addedIn": "2026-12-14-subvert-original-review"
+    "addedIn": "2026-12-14-subvert-original-review",
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797116587/subvert/p2q99foifvf7v5q6fzei.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-alberta-rose-theatre-2027-01-08-462fb9b8807f",
@@ -85159,6 +85180,13 @@ window.SHOWS_EVENTS = [
       "urls": [
         "https://www.oregonmusicnews.com/night-of-dark-fables2027"
       ]
+    },
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1798498857/subvert/tecdghscfqbbajcppbjd.png",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
     }
   },
   {
@@ -93063,7 +93091,14 @@ window.SHOWS_EVENTS = [
         "originalCategories": []
       }
     ],
-    "addedIn": "2026-12-14-subvert-original-review"
+    "addedIn": "2026-12-14-subvert-original-review",
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1794851168/subvert/tabz1bjrrli2qqdbrukt.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-atlantis-lounge-2027-01-16-1e11684947f5",
@@ -94667,7 +94702,14 @@ window.SHOWS_EVENTS = [
         "https://drysocketpdx.bandcamp.com/"
       ]
     },
-    "sourceBilling": "Giallo • Dry Socket • World I Hate • Culprit • Chopping Block"
+    "sourceBilling": "Giallo • Dry Socket • World I Hate • Culprit • Chopping Block",
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1796425272/subvert/osmtkwoeynt4ej5kyhej.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-mission-theater-2027-01-17-1b2d51442cdf",
@@ -97937,6 +97979,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "black-water",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1798490275/subvert/niholiri71n1ftczx2u0.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
     }
   },
   {
@@ -104789,6 +104838,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "black-water",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1798499154/subvert/as3gedhpw3moxmlbsoyl.png",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
     }
   },
   {
@@ -106199,6 +106255,13 @@ window.SHOWS_EVENTS = [
     "discovery": {
       "sourceId": "black-water",
       "method": "primary-source-collection"
+    },
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1798646750/subvert/ksckku5p66otsz1v6d1u.jpg",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
     }
   },
   {
@@ -114422,7 +114485,14 @@ window.SHOWS_EVENTS = [
         "originalCategories": []
       }
     ],
-    "addedIn": "2026-12-14-subvert-original-review"
+    "addedIn": "2026-12-14-subvert-original-review",
+    "artwork": {
+      "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1796425138/subvert/xvv5gxewnwva0d4nmkri.png",
+      "sourceUrl": "https://subvert.blackwaterpdx.com/",
+      "origin": "official-venue-calendar",
+      "credit": "Original event flyer via PDX//SUBVERT / Black Water",
+      "usageApproved": null
+    }
   },
   {
     "id": "auto-realm-pdx-2027-02-11-fb11c5243893",

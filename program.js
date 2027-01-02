@@ -67,11 +67,15 @@
   const kentonNYEUrl = "https://www.travelportland.com/event/6b1a0e38dce1fa2a9f2352cf/";
   const kentonNYEIdentity = e => e.id===kentonNYE && e.title==="New Years Brawl: Lab Rat / Conspire / War Hero" &&
     e.venue==="Kenton Club" && e.url===kentonNYEUrl && e.startsAt==="2026-12-31T20:00:00-08:00";
+  // Owner-authorized Jan 2 weekend pick; retain ordinary evidence and expiry gates.
+  const fakeDustJan2 = "pdx-subvert-6b1f75a21a000ff53db909bd";
+  const fakeDustJan2Identity=e=>e.title==="Fake Dust / Level / Verdant Force / Zero Sanity"&&e.venue==="Black Water"&&e.startsAt==="2027-01-02T20:00:00-08:00"&&e.url==="https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg";
   const featuredOverrides = [
     coffinNYE,
     bloodyNYE,
     showdownNYE,
     kentonNYE,
+    fakeDustJan2,
     "auto-black-water-2026-12-18-b020152f227a",
     "auto-twilight-2026-12-17-0e8fa286da6f",
     yob,
@@ -119,7 +123,8 @@
     (e.id!==coffinNYE || coffinNYEIdentity(e)) &&
     (e.id!==bloodyNYE || bloodyNYEIdentity(e)) &&
     (e.id!==showdownNYE || showdownNYEIdentity(e)) &&
-    (e.id!==kentonNYE || kentonNYEIdentity(e));
+    (e.id!==kentonNYE || kentonNYEIdentity(e)) &&
+    (e.id!==fakeDustJan2 || fakeDustJan2Identity(e));
   const priorityArtists=e=>listingTags.priorityArtistMatches(e);
   const featureOverride=e=>explicitEventOverride(e)||priorityArtists(e).length>0;
   const billKey=e=>String(e.title||"").toLowerCase().replace(/\s*[—–-]\s*\d{1,2}:\d{2}\s*(?:am|pm)\s*show\s*$/i,"").trim();

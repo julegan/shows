@@ -5,6 +5,12 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## January 2 — Black Water artwork and weekend feature (proposed)
+
+- Actual original PDX//SUBVERT GET returned 8 decoded Flight chunks and 20 distinct show records, including 10 Black Water bookings. Previous parser failed on a show object split across chunks; joined bounded decoded stream now recovers all 20. Explicit malformed/oversized/conflicting payloads cause source-health warnings rather than clean zeros.
+- The ten original flyers were visually rechecked against existing dated bills (Jan 2/3/8/9/16/17/22/29/30 and Feb 11), no new occurrence, no invented clocks or admission changes. Attach original remote URLs only, attribution and pending rights; Jan 23 Alienator and Jan 24 brunch lack corroborated flyer evidence. Existing art/denied rights and ambiguous/changed records are protected. The rolling refresh stages unique date/room/artist matches or exact previously reviewed direct flyer evidence for existing approved records, never automatic publication.
+- Owner-approved weekend feature: Jan 2 Fake Dust / Level / Verdant Force / Zero Sanity. Original dated flyer and current roster agree; retains listed 8 PM, $12, all ages, Punk/Hardcore. Exact override and normal evidence, status and expiry safeguards apply; other owner choices unchanged.
+
 ## January 1 — review-only QA fixes and Kennedy School intake
 
 - Rosebolt exact original detail plus current property calendar: 6 PM doors / 7 PM show, free all ages. Stable ID preserved.

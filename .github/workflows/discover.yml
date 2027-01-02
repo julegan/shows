@@ -38,6 +38,9 @@ on:
       - 'discovery/trusted-sources.json'
       - 'scripts/*-importer.js'
       - 'scripts/backfill-artwork.js'
+      - 'scripts/pdx-subvert-leads.js'
+      - 'scripts/pdx-subvert-reviewed.js'
+      - 'tests/pdx-subvert-leads.js'
       - 'scripts/*-leads.js'
       - 'discovery/sources.json'
       - 'discovery/venues.json'
@@ -128,7 +131,7 @@ jobs:
           if-no-files-found: error
       - name: Collect original underground-show leads (review-only)
         run: node scripts/doomtown-leads.js
-      - name: Reconcile PDX//SUBVERT shows and stage verified additions for review
+      - name: Reconcile PDX//SUBVERT shows and stage verified additions and original flyer proposals for review
         run: |
           git show HEAD:events.js > /tmp/shows-stage-approved-events.js
           node scripts/pdx-subvert-leads.js events.js discovery/latest-review.md /tmp/shows-stage-approved-events.js

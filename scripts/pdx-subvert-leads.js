@@ -20,6 +20,8 @@ function clean(s){return String(s||"").replace(/[<>\r\n|]/g," ").replace(/\s+/g,
 function getFlight(html){
  const re=/self\.__next_f\.push\(\[1,("(?:\\.|[^"\\])*")\]\)/g;
  const matches=[...html.matchAll(re)];
+ const markers=[...html.matchAll(/self\.__next_f\.push\(\[1,/g)].length;
+ if(markers!==matches.length)throw Error("PDX//SUBVERT malformed serialized Flight chunk");
  if(!matches.length||matches.length>MAX_FLIGHT)throw Error("PDX//SUBVERT Next.js show-data format not found or over bound");
  const data=[];
  for(const match of matches){try{data.push(JSON.parse(match[1]));}catch{throw Error("PDX//SUBVERT invalid serialized public show data");}}
@@ -37,9 +39,10 @@ function jsonObjectAfter(s,start){
  return null;
 }
 function extractRecords(html){
- const scripts=getFlight(html);
- const result=[],ids=new Set();
- for(const fragment of scripts){
+ const fragment=getFlight(html).join("");
+ if(fragment.length>MAX_BYTES)throw Error("PDX//SUBVERT decoded stream exceeds bound");
+ const result=[],ids=new Map();
+ {
   let index=0;
   for(;;){
    const p=fragment.indexOf('"show":{',index);if(p<0)break;
@@ -48,7 +51,8 @@ function extractRecords(html){
    const end=p+7+value.length;index=end;
    let item;try{item=JSON.parse(value);}catch{throw Error("PDX//SUBVERT invalid original show JSON");}
    if(!item||typeof item!=="object"||!/^[a-f0-9]{24}$/.test(String(item.id||"")))throw Error("PDX//SUBVERT original show has no stable id");
-   if(ids.has(item.id))continue;ids.add(item.id);result.push(item);
+   if(ids.has(item.id)){if(JSON.stringify(ids.get(item.id))!==JSON.stringify(item))throw Error("PDX//SUBVERT conflicting duplicate original show id");continue;}
+   ids.set(item.id,item);result.push(item);
   }
  }
  if(!result.length||result.length>MAX_SHOWS)throw Error("PDX//SUBVERT had no valid original show objects (NOT proof of zero upcoming concerts)");
@@ -93,21 +97,43 @@ function parse(html,now=new Date()){
 // A scene-guide flyer is only a candidate for an already-listed Black Water
 // bill when date, true venue and multiple named acts match uniquely.
 // Never attach artwork automatically: usage and event identity need approval.
+const validFlyer=url=>/^https:\/\/res\.cloudinary\.com\/gksbz5nt\/image\/upload\/v\d+\/subvert\/[a-zA-Z0-9_-]+\.(?:jpg|jpeg|png|webp)$/.test(String(url||""));
+function exactFlyerEvidence(event,lead){
+ return event.url===lead.flyerReference && (event.sources||[]).some(x=>x.kind==="organizer"&&x.url===lead.flyerReference);
+}
+function blackWaterIdentity(lead,event){
+ if(event.venue!=="Black Water"||event.startsAt?.slice(0,10)!==lead.date)return false;
+ const acts=[...new Set((lead.bands||[]).map(words).filter(x=>x.length>=4))];
+ const title=" "+words(event.title)+" ";
+ return exactFlyerEvidence(event,lead)||(acts.length>=2&&acts.filter(x=>title.includes(" "+x+" ")).length>=2);
+}
 function matchBlackWaterFlyers(records,events){
- const norm=v=>String(v||"").toLowerCase().normalize("NFKD")
-  .replace(/[\u0300-\u036f]/g,"").replace(/\([^)]*\)/g," ")
-  .replace(/[^a-z0-9]+/g," ").trim();
- const out=[];
+ const matches=[];
  for(const lead of records){
-  if(venueKey(lead.venue)!=="black water"||!lead.flyerReference||lead.hold||reviewedOccurrence(lead)?.hold||!lead.date)continue;
-  const artists=(lead.bands||[]).map(norm).filter(x=>x.length>=4);
-  if(artists.length<2)continue;
-  const candidates=events.filter(e=>e.venue==="Black Water"&&e.startsAt?.slice(0,10)===lead.date&&!e.artwork
-   &&artists.filter(artist=>norm(e.title).includes(artist)).length>=2);
+  if(venueKey(lead.venue)!=="black water"||!validFlyer(lead.flyerReference)||lead.hold||reviewedOccurrence(lead)?.hold||!lead.date)continue;
+  const candidates=events.filter(e=>blackWaterIdentity(lead,e));
   if(candidates.length!==1)continue;
-  out.push({event:candidates[0],source:lead,matchBasis:"Same Black Water date and at least two distinct acts; still needs editorial review"});
+  const event=candidates[0];
+  if(event.artwork||event.statusReview||/cancel|postpon|reschedul|withdrawn/i.test(String(event.eventStatus||event.status||"")))continue;
+  matches.push({event,source:lead,matchBasis:exactFlyerEvidence(event,lead)?"Exact original event flyer already recorded for approved bill":"Same Black Water date and at least two distinct acts; still needs editorial review"});
  }
- return out;
+ // Conflicting source images or reuse on multiple occurrences stay held.
+ return matches.filter(x=>matches.filter(y=>y.event.id===x.event.id||y.source.flyerReference===x.source.flyerReference).length===1);
+}
+function stageBlackWaterArtwork(records,input,today,baseline=input){
+ const approved=parseFile(baseline).events;
+ const pending=parseFile(input);
+ const matches=matchBlackWaterFlyers(records,approved).filter(x=>x.source.date>=today);
+ const proposed=[];
+ for(const match of matches){
+  const current=pending.events.find(e=>e.id===match.event.id);
+  if(!current||current.artwork||current.statusReview||current.title!==match.event.title||
+     current.venue!==match.event.venue||current.startsAt!==match.event.startsAt||current.url!==match.event.url||
+     /cancel|postpon|reschedul|withdrawn/i.test(String(current.eventStatus||current.status||"")))continue;
+  current.artwork={url:match.source.flyerReference,sourceUrl:SOURCE,origin:"official-venue-calendar",credit:"Original event flyer via PDX//SUBVERT / Black Water",usageApproved:null};
+  proposed.push({event:current,source:match.source});
+ }
+ return {proposed,output:proposed.length?pending.prefix+"window.SHOWS_DATASET = "+JSON.stringify(pending.meta,null,2)+";\n\nwindow.SHOWS_EVENTS = "+JSON.stringify(pending.events,null,2)+";\n":input};
 }
 // High Limit Room is not covered by a full first-party feed. Reuse this
 // already-fetched scene source rather than making a second network request.
@@ -137,13 +163,13 @@ function report(result,error,matches=[],highLimit=[],reconciled=[]){
  const lines=["# PDX//SUBVERT — Portland punk/metal original scene listings (review-only)","",
  "**Original source:** [PDX//SUBVERT](https://subvert.blackwaterpdx.com/), revived by Black Water Records in October 2026. These are **research leads**, not verified or approved SHOWS events. Source records are directly read from the public homepage's embedded show metadata; there is no login, private API or ticket checkout request.","",
  "Submitted UTC instants are shown below in America/Los_Angeles. The date and doors/show label require original corroboration; submitted dates and flyers can disagree. All-ages flags and possible locations remain source claims.",""];
- if(error){lines.push("**Source hold:** "+clean(error)+". No existing SHOWS events changed or deleted.","");return lines.join("\n")+"\n";}
+ if(error){lines.push("**Source hold: FAILED — source health degraded.** "+clean(error)+". This is not zero events; no existing SHOWS events changed or deleted.","");return lines.join("\n")+"\n";}
  const held=result.records.filter(x=>x.hold),review=result.records.filter(x=>!x.hold);
  const blackWater=result.records.filter(x=>venueKey(x.venue)==="black water");
  const blackWithArt=blackWater.filter(x=>x.flyerReference);
  lines.push("**Black Water priority:** "+blackWater.length+" dated source leads; "+blackWithArt.length+" original flyer references available for rights and event-identity review. PDX//SUBVERT is a cross-venue scene guide, not the official calendar for every listed venue.","");
  lines.push("## Proposed Black Water matches to already listed SHOWS events","",
-  "These links are **review-only**, not approved for embedding. Match checks compare the original source date, physical venue, and multiple named artists; the original poster, time and reuse terms still need human confirmation.","");
+  "These links may be staged only in the rolling **review-only** PR, not automatically approved for embedding. Match checks compare the original source date, physical venue, and multiple named artists; the original poster, time and reuse terms still need human confirmation.","");
  if(!matches.length)lines.push("No unique two-artist Black Water matches without existing artwork in the approved calendar. Review the source leads below; do not infer a missing or duplicate event.","");
  for(const x of matches)lines.push("- **"+clean(x.event.title)+"** ("+clean(x.source.date)+") — SHOWS id `"+clean(x.event.id)+"`; [original PDX//SUBVERT source]("+SOURCE+"); [view source flyer]("+x.source.flyerReference+"). **Rights not yet approved.**");
  lines.push("");
@@ -157,7 +183,7 @@ function report(result,error,matches=[],highLimit=[],reconciled=[]){
   lines.push("| "+clean(x.date+" "+x.displayedClock)+" | "+clean(x.bands.join(" / "))+" | "+clean(x.venue)+" | "+clean(x.age)+" | "+details+" |");
  }
  lines.push(...highLimitLines(highLimit));
- lines.push("","Flyer links provide evidence for editorial review. This step does not embed or mirror source artwork. Event counts do not measure venue-feed completeness.","");
+ lines.push("","Flyer links provide evidence for editorial review. This step stages original URLs only; it does not mirror images or approve rights. Event counts do not measure venue-feed completeness.","");
  return lines.join("\n")+"\n";
 }
 async function fetchLeads({request=fetch,now=new Date()}={}){
@@ -218,8 +244,13 @@ async function main(){
   matches=matchBlackWaterFlyers(result.records,events);
   const staging=reconcile(result.records,input,today,baseline);
   rows=staging.rows;
+  const artwork=stageBlackWaterArtwork(result.records,staging.output,today,baseline);
+  if(reviewFile&&baselineFile&&artwork.proposed.length){
+   fs.writeFileSync(file,artwork.output);
+   fs.appendFileSync(reviewFile,"\n## Black Water — original flyer proposals for review\n\n"+artwork.proposed.map(x=>"- "+x.source.date+" · "+x.event.title+" — "+x.source.flyerReference+" (rights not approved)").join("\n")+"\n");
+  }
   if(reviewFile&&baselineFile&&staging.accepted.length){
-   fs.writeFileSync(file,staging.output);
+   if(!artwork.proposed.length)fs.writeFileSync(file,staging.output);
    fs.appendFileSync(reviewFile,"\n## PDX//SUBVERT — corroborated additions for review\n\n"+
     staging.accepted.map(e=>"- "+e.startsAt.slice(0,10)+" · "+e.title+" · "+e.venue+" — "+e.url).join("\n")+"\n");
   }else if(!reviewFile||!baselineFile){
@@ -228,8 +259,9 @@ async function main(){
   highLimit=highLimitWorklist(result.records,events,today).map(lead=>({...lead,disposition:rows.find(row=>row.id===lead.id)?.disposition||lead.disposition}));
  }
  fs.writeFileSync(REPORT,report(result,error,matches,highLimit,rows));
+ if(error)console.warn("::warning title=PDX//SUBVERT source health::"+clean(error)+"; no source data staged");
  console.log("PDX//SUBVERT: "+(result?.records.length||0)+" original show listings; "+
   rows.filter(x=>x.disposition==="Proposed in rolling calendar PR").length+" proposed; 0 published"+(error?" — source hold "+error:""));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={SOURCE,MAX_BYTES,getFlight,jsonObjectAfter,extractRecords,status,parse,report,fetchLeads,matchBlackWaterFlyers,highLimitWorklist,highLimitLines,reconcile};
+module.exports={SOURCE,MAX_BYTES,getFlight,jsonObjectAfter,extractRecords,status,parse,report,fetchLeads,matchBlackWaterFlyers,highLimitWorklist,highLimitLines,reconcile,stageBlackWaterArtwork};
