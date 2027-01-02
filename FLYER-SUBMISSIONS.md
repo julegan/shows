@@ -1,6 +1,6 @@
 # Optional flyer submission beta — #333
 
-Status: draft, not active. Owner will decide activation. Keep the existing
+Status: private intake implementation merged; production bindings proposed separately. Uploads remain off until the owner verifies and activates them. Keep the existing
 text-only form regardless of the upload status. SHOWS does not guarantee
 acceptance, and an attachment is not event or rights verification.
 
@@ -80,26 +80,28 @@ No production binding, secret, real file upload or reviewer service is used.
    uniquely named dedicated R2 Standard bucket (suggest `shows-flyer-intake`).
    Do **not** enable r2.dev, a public custom domain, CORS, or public tokens.
    Set a lifecycle delete rule for `pending/` objects after 30 days.
-2. A follow-up reviewed deploy configuration is needed to add the specific
-   bucket and SQLite namespace bindings, and the Images binding. Do not bind
-   production data to the existing review Worker. Proposed Wrangler fields
-   (adapt the actual approved bucket name; not installed in the draft):
-
-       "r2_buckets": [{"binding":"FLYER_BUCKET","bucket_name":"shows-flyer-intake"}],
-       "images": {"binding":"FLYER_IMAGES"},
-       "durable_objects": {"bindings":[{"name":"FLYER_ADMISSION","class_name":"FlyerAdmission"}]},
-       "migrations": [{"tag":"flyer-admission-v1","new_sqlite_classes":["FlyerAdmission"]}]
-
-   Check any existing migration history before adding a tag; the current
-   production config has no new bindings/migrations in this PR. Do not create
+2. The follow-up reviewed Wrangler configuration binds the intended
+   `shows-flyer-intake` bucket, Images and SQLite admission namespace.
+   Keep the review Worker unchanged. Confirm the actual private bucket name,
+   lifecycle and existing migration history before merging. Do not create a
+   namespace manually: the reviewed migration creates it on deployment.
+   Keep uploads off throughout this deployment.
+   The proposed first tag is `flyer-admission-v1`; stop if the
+   production Worker already has an incompatible migration history. Do not create
    extra API tokens or give the Worker account-wide R2 permissions. The owner
    generates and sets the separate random 32+ character
    `SHOWS_FLYER_VISITOR_SECRET` in the production Worker's secret store
    (never in source/chat); the existing Turnstile sitekey/secret remain.
 3. Keep `SHOWS_FLYERS_ENABLED` off (unset or 0). Set a conservative edge rule
-   on the exact `/api/shows/flyers/authorize` and `/api/shows/flyers/upload`
-   paths for per-client flooding, and set account usage notifications. Confirm
-   quotas and private R2 lifecycle are effective. Config limits
+   on the shows.city zone, with the following path-only match (works with
+   Free-plan URI Path field restrictions), per IP, Block action, 10 requests
+   per 10 seconds, block for 10 seconds. Do not replace an existing rule
+   without review. Configure billing/usage notifications for existing account
+   usage, including R2, Images and Workers; notifications are not spending caps.
+
+       (http.request.uri.path eq "/api/shows/flyers/authorize" or http.request.uri.path eq "/api/shows/flyers/upload")
+
+   Confirm quotas and private R2 lifecycle are effective. Config limits
    `SHOWS_FLYER_DAILY_LIMIT` (1–100, default 30),
    `SHOWS_FLYER_VISITOR_LIMIT` (1–20, default 5),
    `SHOWS_FLYER_CONCURRENT_LIMIT` (1–3, default 3) can be adjusted within
@@ -109,12 +111,30 @@ No production binding, secret, real file upload or reviewer service is used.
 4. Prove actual provider metadata removal, input/decoded size rejection,
    animation handling, aspect/orientation, color fidelity, output bounds and
    child format conversion on harmless synthetic fixtures in an isolated test
-   environment. Review allowed processor behavior, pricing, malformed image
-   handling and quotas. Exercise private access, expiration, reporting, review
+   environment. From the reviewed branch in the local repository, the owner
+   runs the pinned Wrangler command (authenticate locally with `wrangler login`
+   if prompted; do not share credentials):
+
+       npm exec --yes --package wrangler@4.173.1 -- wrangler dev --config wrangler.flyer-check.jsonc --ip 127.0.0.1 --port 8787
+
+   Open http://127.0.0.1:8787, select **Run verification** and require
+   all 10 checks to pass, including the browser's decoded orientation and
+   pixel color check. Share only the test result summary. Stop with Ctrl-C.
+   Never deploy this harness or use real submissions; it has only a remote
+   Images binding, no production storage, and uses fixed synthetic images.
+   The test exercises live Images calls (subject to account usage limits),
+   not live R2 or the production admission object. If the real provider
+   differs from our assumptions, keep uploads disabled and fix the processor
+   before activation. Review pricing, malformed image handling and quotas.
+   Exercise private access, expiration, reporting, review
    and cleanup; no real public test uploads without owner authorization.
 5. Only after all gates pass, Julie approves and applies activation of
    `SHOWS_FLYERS_ENABLED=1`; verify the actual apex configuration and a
-   controlled owner test submission. Remove the test.
+   controlled owner test submission. Inspect the R2 manifest and sanitized
+   image in the private dashboard, ensure no public issue was created, verify
+   they are not anonymously accessible, and delete both test objects. The
+   owner also checks a phone's native picker and a rejected/failed upload.
+   If any test fails, disable immediately and investigate.
    Kill switch: set `SHOWS_FLYERS_ENABLED=0` (or unset) and verify the
    upload route fails closed while normal calendar and text-only form still
    work. Storage retention and abuse handling continue when uploads are off.

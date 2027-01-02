@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import worker from "../src/worker.mjs";
 import "./flyer-intake.test.mjs";
 import "./flyer-submissions.test.mjs";
+import "./flyer-configuration.test.mjs";
 
 const address = "https://shows.city/api/shows/feedback";
 const enabled = {
