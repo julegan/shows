@@ -160,3 +160,34 @@ html:has(.handbill-masthead) { overflow-anchor: none; }
 @media (prefers-reduced-motion: reduce) {
   .midnight-cue { transition: none; }
 }
+
+/* About FAQ: ordinary headings and visible answers before enhancement. */
+.about-faq { margin-block-start: 2.5rem; }
+.about-faq .faq-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .35rem 1rem; margin-block-end: .4rem; }
+.shows-info .about-faq h2, .about-faq .faq-question { margin: 0; }
+.about-faq .faq-item { border-block-start: 1px solid var(--hair); }
+.about-faq .faq-item:last-child { border-block-end: 1px solid var(--hair); }
+.about-faq .faq-question { font-size: 1.05rem; line-height: 1.35; padding-block: .75rem; }
+.about-faq.faq-enhanced .faq-question { padding: 0; }
+.about-faq .faq-toggle {
+  display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 1rem;
+  min-height: 48px; padding: .75rem .25rem; border: 0; border-radius: 0;
+  font: inherit; font-weight: 650; line-height: inherit; text-align: start;
+  background: transparent; color: var(--ink); cursor: pointer; white-space: normal;
+}
+.about-faq .faq-icon { flex: 0 0 1.2rem; text-align: center; font-size: 1.4rem; font-weight: 400; }
+.about-faq .faq-answer { padding: 0 .25rem 1rem; }
+.about-faq .faq-answer p { margin: 0; overflow-wrap: anywhere; }
+.about-faq .faq-all {
+  min-height: 44px; padding: .35rem .5rem; border: 0; border-radius: 0;
+  background: transparent; color: var(--ink); font: inherit; font-size: .9rem;
+  font-weight: 650; text-decoration: underline; text-underline-offset: .2em; cursor: pointer;
+}
+.about-faq .faq-toggle:focus-visible, .about-faq .faq-all:focus-visible {
+  outline: 2px solid var(--focus); outline-offset: -2px;
+}
+.about-faq [hidden] { display: none !important; }
+@media (prefers-reduced-motion: no-preference) {
+  .about-faq.faq-enhanced .faq-answer:not([hidden]) { animation: faq-reveal 140ms ease-out; }
+  @keyframes faq-reveal { from { opacity: .65; transform: translateY(-2px); } to { opacity: 1; transform: none; } }
+}
