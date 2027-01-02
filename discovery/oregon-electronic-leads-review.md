@@ -2,14 +2,10 @@
 
 **19hz explicitly says its calendar is automatically generated and not reviewed for accuracy.** These rows are discovery leads only, **not verified SHOWS events**, not an event importer. Follow the original ticket, artist or venue link and check the actual bill, local year/date and time type before proposing anything.
 
-**183 public table rows checked; 151 distinct relevant research leads (91 registered-venue, 60 new/unregistered venue), 5 date/weekday holds; 0 automatically approved.**
+**179 public table rows checked; 147 distinct relevant research leads (89 registered-venue, 58 new/unregistered venue), 5 date/weekday holds; 0 automatically approved.**
 
 | Date (unverified) | Event / original link | Venue | 19hz category / promoter | Research relevance |
 | --- | --- | --- | --- | --- |
-| 2027-01-01 | [The Disco Biscuits](https://www.etix.com/ticket/p/55578509) | Revolution Hall | livetronica, jam band / Not listed | Registered venue; verify music format |
-| 2027-01-01 | [CloZee, Chmura, Lab Rat, Cloo](https://wl.eventim.us/event/clozee-two-nights/705131) | Realm | future bass, downtempo / Realm Nightclub | Registered venue; verify music format |
-| 2027-01-01 | [Process New Years Day](https://ra.co/events/2604524) | Process Pdx | Not categorized / Not listed | Electronic music lead; verify bill and format |
-| 2027-01-01 | [DJ Brownie (Of The Disco Biscuits)](https://ra.co/events/2605492) | The Get Down | livetronica, jam band / Elana | Electronic music lead; verify bill and format |
 | 2027-01-02 | [Soul'd Out Presents: Kota Dosa w/ Special Guests](https://www.ticketweb.com/event/kota-dosa-with-special-guests-jack-london-revue-tickets/14447164) | Jack London Revue | Not categorized / Not listed | Registered venue; verify music format |
 | 2027-01-02 | [The Disco Biscuits](https://www.etix.com/ticket/p/30191515) | Revolution Hall | livetronica, jam band / Not listed | Registered venue; verify music format |
 | 2027-01-02 | [Cumbiatron: The Cumbia Rave - 21+](https://www.etix.com/ticket/p/95528223/cumbiatronthe-cumbia-rave-21-portland-holocene) | Holocene | Not categorized / Not listed | Registered venue; verify music format |
