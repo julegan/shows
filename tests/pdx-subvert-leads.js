@@ -137,3 +137,15 @@ assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([direct]),"2026-11-
 assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...direct,artwork:{usageApproved:false}}]),"2026-11-07").proposed.length,0);
 assert.equal(s.stageBlackWaterArtwork(found.records,snapshot([{...original,title:"Changed pending roster"}]),"2026-11-07",snapshot([original])).proposed.length,0);
 console.log("PASS — split Flight records and review-only approved flyer proposals, no-op replay, conflict and rights safeguards");
+
+const correctedGiallo=s.status(show("6b13468dff81c22f9a654a52",{
+ dateOfShow:"$D2027-01-18T03:00:00.000Z",location:"Black Water 5115 NE Sandy Blvd",
+ bands:["Giallo","Dry Socket","World IHate","Culprit","Chopping Block"],
+ imageUrl:"https://res.cloudinary.com/gksbz5nt/image/upload/v1796425272/subvert/osmtkwoeynt4ej5kyhej.jpg"
+}),new Date("2027-01-02T16:00:00Z"));
+const giallo={id:"giallo",title:"GIALLO (MN) / DRY SOCKET / WORLD I HATE (WI) / CULPRIT / CHOPPING BLOCK (WA)",venue:"Black Water",startsAt:"2027-01-17T00:00:00-08:00"};
+assert.equal(s.stageBlackWaterArtwork([correctedGiallo],snapshot([giallo]),"2027-01-02").proposed.length,1);
+assert.equal(s.reconcile([correctedGiallo],snapshot([]),"2027-01-02").accepted.length,0,"Resolved stale source-date hold is not permission to stage a new listing");
+assert.equal(s.stageBlackWaterArtwork([{...correctedGiallo,localStartsAt:"2027-01-07T19:00:00-08:00"}],snapshot([giallo]),"2027-01-02").proposed.length,0);
+
+assert.equal(s.stageBlackWaterArtwork([{...found.records[0],sourceNotCancelled:false}],snapshot([original]),"2026-11-07").proposed.length,0);

@@ -78,6 +78,7 @@ function status(record,now=new Date()){
  const row={id,sourceUrl:SOURCE,date:siteDate,displayedClock:siteClock,localStartsAt,bands,venue,age,
   cost:clean(record.cost),notes,other,flyerReference:hasArt?image:null,
   artRights:"Not approved; original Cloudinary flyer URL is research provenance, not a reuse license",
+  sourceNotCancelled:record.isCancelled===false,
   timeEvidence:"Submitted UTC instant rendered in America/Los_Angeles; event date and doors/show semantics are not independently confirmed",
   publishable:false};
  if(record.isCancelled===true)row.hold="Source marks this show canceled; do NOT publish";
@@ -110,7 +111,7 @@ function blackWaterIdentity(lead,event){
 function matchBlackWaterFlyers(records,events){
  const matches=[];
  for(const lead of records){
-  if(venueKey(lead.venue)!=="black water"||!validFlyer(lead.flyerReference)||lead.hold||reviewedOccurrence(lead)?.hold||!lead.date)continue;
+  if(venueKey(lead.venue)!=="black water"||lead.sourceNotCancelled!==true||!validFlyer(lead.flyerReference)||lead.hold||reviewedOccurrence(lead)?.hold||!lead.date)continue;
   const candidates=events.filter(e=>blackWaterIdentity(lead,e));
   if(candidates.length!==1)continue;
   const event=candidates[0];
