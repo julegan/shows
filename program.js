@@ -173,10 +173,11 @@
       }
     }
     // Explicit owner ordering wins, but never bypasses the evidence gates.
-    add(candidates.filter(explicitEventOverride).sort((a,b)=>overrideRank(a.id)-overrideRank(b.id)),false);
+    const activeExplicit=e=>explicitEventOverride(e)&&(e.id!==fakeDustJan2||localDay(now)==="2027-01-02");
+    add(candidates.filter(activeExplicit).sort((a,b)=>overrideRank(a.id)-overrideRank(b.id)),false);
     // A verified named priority artist is a standing owner override, not an
     // inferred local act. Exact occurrence overrides remain most specific.
-    add(candidates.filter(e=>!explicitEventOverride(e)&&priorityArtists(e).length),true);
+    add(candidates.filter(e=>!activeExplicit(e)&&priorityArtists(e).length),true);
     // Exhaust the stronger genre tier before broadening or favoring variety.
     for(const t of [0,1])add(candidates.filter(e=>tier(e)===t&&!featureOverride(e)));
     // A broad verified show is a review option, not an automatic filler.
