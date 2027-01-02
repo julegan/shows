@@ -43,7 +43,7 @@ for(const viewport of [{width:1440,height:900},{width:390,height:844},{width:320
   await expect(panels.filter({visible:true})).toHaveCount(9);
   await expect(faq.getByRole('button',{name:'Collapse all'})).toBeFocused();
   await expect(panels.nth(7).getByRole('link',{name:'Privacy policy'})).toHaveAttribute('href','../privacy/');
-  await expect(panels.nth(8).getByRole('link',{name:'our accessibility statement'})).toHaveAttribute('href','../accessibility/');
+  await expect(panels.nth(8).getByRole('link',{name:'the accessibility statement'})).toHaveAttribute('href','../accessibility/');
   await expect(panels.nth(5).getByRole('link',{name:'hello@shows.city'})).toHaveAttribute('href','mailto:hello@shows.city');
   await faq.getByRole('button',{name:'Collapse all'}).click();
   await expect(panels.filter({visible:true})).toHaveCount(0);
