@@ -77917,7 +77917,7 @@ window.SHOWS_EVENTS = [
     "source": "PDX//SUBVERT · original event flyer",
     "url": "https://res.cloudinary.com/gksbz5nt/image/upload/v1797223734/subvert/vabgbvs1jkkswv5as1as.jpg",
     "icon": "♫",
-    "sourceCheckedAt": "2027-01-02",
+    "sourceCheckedAt": "2026-12-14",
     "verificationMethod": "Original dated event flyer and event-specific venue details where available",
     "sourceCategories": [],
     "sources": [

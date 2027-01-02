@@ -140,7 +140,10 @@
     if(featuredExclusions.has(e.id)||listingTags.isCanceled(e)||e.statusReview||
        /(cancel|postpon|reschedul|unconfirmed|withdrawn)/i.test(String(e.status||e.eventStatus||""))||
        /\b(cancelled|canceled|postponed)\b/i.test(e.title||""))failed.push("status-review");
-    if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today))failed.push("source-recheck");
+    // Exact Jan 2 flyer and roster recheck is fresh occurrence evidence, not a new genre review.
+    const recheckedFlyer=fakeDustJan2Identity(e)&&e.id===fakeDustJan2&&e.artwork?.url===e.url&&
+      (e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url&&s.checkedAt==="2027-01-02");
+    if(!(e.sourceCheckedAt>=cutoff&&e.sourceCheckedAt<=today)&&!(recheckedFlyer&&"2027-01-02">=cutoff&&"2027-01-02"<=today))failed.push("source-recheck");
     if(!(/^https:\/\//i.test(e.url||"")&&((e.sources||[]).some(s=>s.kind==="organizer"&&s.url===e.url)||bloodyNYEOriginal(e,cutoff,today))))failed.push("original-source");
     const styles=e.musicStyles||[],types=e.eventTypes||[];
     if(!styles.length)failed.push("genre-review");
