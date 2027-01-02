@@ -5,6 +5,13 @@ Owner-directed outcomes, not a count of PRs. See [PRODUCT.md](PRODUCT.md) for du
 **Last reviewed:** 2026-12-21 (Pacific). **Scope:** Portland, approved geography, full upcoming calendar. Current measured baseline below is a dated observation, not a claim about the current live site.
 
 
+## January 1 — review-only QA fixes and Kennedy School intake
+
+- Rosebolt exact original detail plus current property calendar: 6 PM doors / 7 PM show, free all ages. Stable ID preserved.
+- Kimaya Diggs active same OpenDate ID 822912 now Swan Dive (7 doors/7:30 show); Jack London Revue's own ticket is explicitly cancelled so retain old occurrence marked canceled, not an entire-tour cancellation. Midwinter is cabaret, 6 doors/7 show, 21+; soundtrack not presumed live.
+- Add 3 original dates at Kennedy School (Opera On Tap Jan 9, Loosewig Jazz Jan 17, Bottleneck Blues Jan 22). Register exact Gymnasium and Honors Bar as separate rooms with existing bounded review-only McMenamins collector; no trust expansion or recurrence synthesis; assess current runner yield before asserting completeness. Calendar rows alone are not definitive music/clock details.
+- Verified-corrections adds exact uniquely matched Turn clock review proposals only with current explicit SHOW and existing original attestation; holds changed venue/roster/date/status and reports precise next evidence needed. No unattended move/cancellation or trust changes.
+
 ## December 31 — time-sensitive same-occurrence reconciliation (proposed)
 
 - Turn! Turn! Turn! original OpenDate event 817030 confirms the 8 PM doors / 8:30 PM show, 21+, and new billing: Dirt Twins, The Gutters, The Fur Coats, RLLRBLL. Keep existing occurrence ID; remove stale artwork reference pending a current flyer, replace stale Sad Horse bill association with an identity hold for The Gutters, and preserve artist-owned recordings for unchanged performers.

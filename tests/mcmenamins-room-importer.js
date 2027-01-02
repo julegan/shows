@@ -62,3 +62,13 @@ assert.equal(discovery.reconcile([],[candidate,{event:foreign}]).accepted.length
  await assert.rejects(importer.fetchEvents(src,{request:async()=>new Response("",{status:429})}),/not zero events/);
  console.log("PASS — original room/date identity, URL and date/clock holds, one bounded read, cross-room duplicate prevention, review-only intake");
 })().catch(e=>{console.error(e);process.exitCode=1;});
+
+// Kennedy School: room aliases are separate; same property is not same room.
+for(const [id,room,printed] of [["kennedy-school-gymnasium","Kennedy School Gymnasium","Gymnasium"],["kennedy-school-honors-bar","Kennedy School Honors Bar","Honors Bar"]]){
+ const uri="https://www.mcmenamins.com/events/280416-rosebolt";
+ const data=index([{title:"Rosebolt",url:uri,date:"1/1/2027"}]);
+ const row=card({name:"Rosebolt",link:uri,venue:printed,date:"Friday, January 1",time:"6pm doors, 7pm show"});
+ const found=importer.roster(data+row,id);assert.equal(found[0].venue,room);assert.equal(found[0].sourceVerifiedMusic,false);
+ assert.equal(found[0].startDate,"2027-01-02T03:00:00.000Z");
+ assert.throws(()=>importer.roster(data+card({name:"Rosebolt",link:uri,venue:"Kennedy School Theater"}),id),/No original room-owned/);
+}

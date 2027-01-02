@@ -664,6 +664,26 @@
       ],
       "notes": "Original event schedule has visibly dated music cards; recurring article slugs are not event dates. Review exact dates only, no automatic recurrence.",
       "editorialPreference": "scene"
+    },
+    {
+      "id": "kennedy-school-gymnasium",
+      "name": "Kennedy School Gymnasium",
+      "tier": "core",
+      "ingestionStatus": "active-adapter",
+      "calendarUrl": "https://www.mcmenamins.com/kennedy-school/gymnasium",
+      "aliases": [],
+      "notes": "Original room dated cards, review only; not trusted publishing.",
+      "editorialPreference": "scene"
+    },
+    {
+      "id": "kennedy-school-honors-bar",
+      "name": "Kennedy School Honors Bar",
+      "tier": "core",
+      "ingestionStatus": "active-adapter",
+      "calendarUrl": "https://www.mcmenamins.com/kennedy-school/honors-bar",
+      "aliases": [],
+      "notes": "Original room dated cards, review only; not trusted publishing.",
+      "editorialPreference": "scene"
     }
   ],
   "supplementaryDiscovery": [
@@ -735,7 +755,9 @@
     "havalina",
     "spare-room",
     "artichoke-music",
-    "hostel-cafe"
+    "hostel-cafe",
+    "kennedy-school-gymnasium",
+    "kennedy-school-honors-bar"
   ],
   "editorialPreferenceGroups": {
     "preferred": [
@@ -793,7 +815,9 @@
       "havalina",
       "spare-room",
       "artichoke-music",
-      "hostel-cafe"
+      "hostel-cafe",
+      "kennedy-school-gymnasium",
+      "kennedy-school-honors-bar"
     ],
     "secondary": [
       "the-fixin-to",
@@ -860,6 +884,8 @@
     "havalina",
     "spare-room",
     "artichoke-music",
-    "hostel-cafe"
+    "hostel-cafe",
+    "kennedy-school-gymnasium",
+    "kennedy-school-honors-bar"
   ]
 }

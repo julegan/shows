@@ -1,5 +1,5 @@
 "use strict";
-// Two original Portland room calendars. No detail-page fanout, private API,
+// Original Portland room calendars. No detail-page fanout, private API,
 // recurrence inference, or trust promotion. A dated card is not proof of music.
 const {plain}=require("./aladdin-importer");
 const mission=require("./mission-importer");
@@ -7,6 +7,8 @@ const {dateFromRecord}=require("./lolas-importer");
 const {wallToPacific,time24,artworkCandidate}=require("./priority-importers");
 const ROOT="https://www.mcmenamins.com";
 const ROOMS={
+ "kennedy-school-gymnasium":{path:"/kennedy-school/gymnasium",venue:"Kennedy School Gymnasium",printed:"Gymnasium"},
+ "kennedy-school-honors-bar":{path:"/kennedy-school/honors-bar",venue:"Kennedy School Honors Bar",printed:"Honors Bar"},
  "white-eagle-saloon":{path:"/white-eagle-saloon-hotel/white-eagle",venue:"White Eagle Saloon",printed:"White Eagle Saloon"},
  "als-den":{path:"/crystal-hotel/als-den/music-events/",venue:"Al’s Den",printed:"Al's Den",venueId:"156"}
 };

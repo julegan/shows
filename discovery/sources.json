@@ -985,6 +985,38 @@
       "address": "1810 NW Glisan St, Portland, OR 97209",
       "neighborhood": "Northwest District",
       "venueRegistryId": "hostel-cafe"
+    },
+    {
+      "id": "kennedy-school-gymnasium",
+      "name": "Kennedy School Gymnasium",
+      "venue": "Kennedy School Gymnasium",
+      "status": "pilot-enabled",
+      "priority": "editorial-active",
+      "url": "https://www.mcmenamins.com/kennedy-school/gymnasium",
+      "baseUrl": "https://www.mcmenamins.com",
+      "reason": "Original exact room cards with year-bearing index, date, billing and listed clock corroboration. All music format/detail and status require review; no inferred repeats.",
+      "adapter": "mcmenamins-room-html",
+      "address": "5736 NE 33rd Ave, Portland, OR 97211",
+      "neighborhood": "Concordia",
+      "scoutWatch": true,
+      "enabledReason": "January 1 original dated venue detail and room calendars identified; same bounded adapter and fixture checks. Review-only; no trusted publication.",
+      "venueRegistryId": "kennedy-school-gymnasium"
+    },
+    {
+      "id": "kennedy-school-honors-bar",
+      "name": "Kennedy School Honors Bar",
+      "venue": "Kennedy School Honors Bar",
+      "status": "pilot-enabled",
+      "priority": "editorial-active",
+      "url": "https://www.mcmenamins.com/kennedy-school/honors-bar",
+      "baseUrl": "https://www.mcmenamins.com",
+      "reason": "Original exact room cards with year-bearing index, date, billing and listed clock corroboration. All music format/detail and status require review; no inferred repeats.",
+      "adapter": "mcmenamins-room-html",
+      "address": "5736 NE 33rd Ave, Portland, OR 97211",
+      "neighborhood": "Concordia",
+      "scoutWatch": true,
+      "enabledReason": "January 1 original dated venue detail and room calendars identified; same bounded adapter and fixture checks. Review-only; no trusted publication.",
+      "venueRegistryId": "kennedy-school-honors-bar"
     }
   ],
   "editorialPriority": [
@@ -1040,7 +1072,9 @@
     "Havalina",
     "The Spare Room",
     "Artichoke Community Music",
-    "Hostel Cafe"
+    "Hostel Cafe",
+    "Kennedy School Gymnasium",
+    "Kennedy School Honors Bar"
   ],
   "discoveryPriority": "Full source-research priority includes BOTH canonical preferred venues and additional relevant scene venues, equally. These are editorially active even if their importer is blocked, not yet built, or a provider feed is missing. `sources` order and legacy twelve adapter baseline are only technical. New event publication requires human review.",
   "primaryVenuePriority": [
@@ -1111,7 +1145,9 @@
     "havalina",
     "spare-room",
     "artichoke-music",
-    "hostel-cafe"
+    "hostel-cafe",
+    "kennedy-school-gymnasium",
+    "kennedy-school-honors-bar"
   ],
   "sharedSourceCoverage": {
     "mississippi": "mississippi-polaris",
